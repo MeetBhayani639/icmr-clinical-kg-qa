@@ -1,0 +1,1406 @@
+{
+  "document_id": "ICMR_STW_acne-roseacea_cb62357e",
+  "guideline_title": "Acne Roseacea",
+  "source_checksum": "4f95449f43ba97a35ac5a1469a71cdfc4199ea21e16bda593ec125edcc5bbc37",
+  "extraction_method": "rule_nlp_extracted",
+  "node_count": 25,
+  "relationship_count": 44,
+  "nodes": [
+    {
+      "id": "guideline:acne-roseacea",
+      "label": "Guideline",
+      "name": "Acne Roseacea",
+      "document_id": "ICMR_STW_acne-roseacea_cb62357e",
+      "guideline_title": "Acne Roseacea",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_acne-roseacea_cb62357e",
+          "guideline_title": "Acne Roseacea",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Acne Roseacea"
+        }
+      ],
+      "properties": {
+        "source_url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1725967368_acne_roseacea.pdf",
+        "original_filename": "ICMR_STW_acne-roseacea_cb62357e.pdf",
+        "specialty": "Dermatology"
+      }
+    },
+    {
+      "id": "organization:department-of-health-research",
+      "label": "Organization",
+      "name": "Department of Health Research",
+      "document_id": "ICMR_STW_acne-roseacea_cb62357e",
+      "guideline_title": "Acne Roseacea",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_acne-roseacea_cb62357e",
+          "guideline_title": "Acne Roseacea",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Department of Health Research"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "disease:acne-and-rosacea",
+      "label": "Disease",
+      "name": "ACNE AND ROSACEA",
+      "document_id": "ICMR_STW_acne-roseacea_cb62357e",
+      "guideline_title": "Acne Roseacea",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_acne-roseacea_cb62357e",
+          "guideline_title": "Acne Roseacea",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "ACNE AND ROSACEA"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "workflow:acne-and-rosacea",
+      "label": "Workflow",
+      "name": "ACNE AND ROSACEA",
+      "document_id": "ICMR_STW_acne-roseacea_cb62357e",
+      "guideline_title": "Acne Roseacea",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_acne-roseacea_cb62357e",
+          "guideline_title": "Acne Roseacea",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "ACNE AND ROSACEA"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "specialty:dermatology",
+      "label": "Specialty",
+      "name": "Dermatology",
+      "document_id": "ICMR_STW_acne-roseacea_cb62357e",
+      "guideline_title": "Acne Roseacea",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_acne-roseacea_cb62357e",
+          "guideline_title": "Acne Roseacea",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "ACNE AND ROSACEA"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "section:acne-and-rosacea-management",
+      "label": "Section",
+      "name": "ACNE AND ROSACEA — Management",
+      "document_id": "ICMR_STW_acne-roseacea_cb62357e",
+      "guideline_title": "Acne Roseacea",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_acne-roseacea_cb62357e",
+          "guideline_title": "Acne Roseacea",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "MANAGEMENT"
+        }
+      ],
+      "properties": {
+        "section_type": "Management"
+      }
+    },
+    {
+      "id": "clinicalchunk:8f64368f2e7c8eb31d3012ae",
+      "label": "ClinicalChunk",
+      "name": "July/ 2022 Department of Health Research Ministry of Health and Family Welfare, Government of India Standard Treatment Workflow (STW) ACNE AND ROSACEA ICD-10-L70-71 This STW has been prepared by national experts of India with feasibility considerations for various levels of healthcare system in the country. These broad guidelines are advisory, and are based on expert opinions and available scientific evidence. There may be variations in the management of an individual patient based on his/her specific condition, as decided by the treating physician. There will be no indemnity for direct or indirect consequences. Kindly visit the website of DHR for more information: (stw.icmr.org.in) for more information. ©Department of Health Research, Ministry of Health & Family Welfare, Government of India. ACNE • Comedones (open-blackheads, closed-whiteheads) ± any one or more of the following > Papules,",
+      "document_id": "ICMR_STW_acne-roseacea_cb62357e",
+      "guideline_title": "Acne Roseacea",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_acne-roseacea_cb62357e",
+          "guideline_title": "Acne Roseacea",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "July/ 2022 Department of Health Research Ministry of Health and Family Welfare, Government of India Standard Treatment Workﬂow (STW) ACNE AND ROSACEA ICD-10-L70-71 This STW has been prepared by national experts of India with feasibility considerations for various levels of healthcare system in the country. These broad guidelines are advisory, and are based on expert opinions and available scientiﬁc evidence. There may be variations in the management of an individual patient based on his/her spec"
+        }
+      ],
+      "properties": {
+        "text": "July/ 2022 Department of Health Research Ministry of Health and Family Welfare, Government of India Standard Treatment Workﬂow (STW) ACNE AND ROSACEA ICD-10-L70-71 This STW has been prepared by national experts of India with feasibility considerations for various levels of healthcare system in the country. These broad guidelines are advisory, and are based on expert opinions and available scientiﬁc evidence. There may be variations in the management of an individual patient based on his/her speciﬁc condition, as decided by the treating physician. There will be no indemnity for direct or indirect consequences. Kindly visit the website of DHR for more information: (stw.icmr.org.in) for more information. ©Department of Health Research, Ministry of Health & Family Welfare, Government of India. ACNE • Comedones (open-blackheads, closed-whiteheads) ± any one or more of the following > Papules,",
+        "status": "extracted"
+      }
+    },
+    {
+      "id": "clinicalchunk:7fcb2bb2f3750b5d0616efa5",
+      "label": "ClinicalChunk",
+      "name": "pustules > Painful nodules containing pus > Cysts > Scarring • Sites: Face and/or trunk • Symptoms: None/pain/pricking • Acne and rosacea can co-exist • It is important to treat acne early so that scarring is minimal • In Indian scenario, consider ‘topical corticosteroid induced acne and rosacea’ • History of cosmetics/topical steroid use- as such, or in combination with creams/fairness creams • Age of onset usually around puberty; onset before 8 years of age requires hormonal evaluation • History of recent drug intake (>fortnight/ month)- Drug induced acne • History of contact with cutting oils/ halogens (ingestion of iodides/ bromides) USEFUL INFORMATION WHEN TO SUSPECT? • Acne conglobata: Severe scarring on trunk and face with nodular lesions • Drug induced acne (with corticosteroids/ antiepileptic drugs/ antitubercular drugs/ vitamin and protein supplements): Extensive, monomorphic",
+      "document_id": "ICMR_STW_acne-roseacea_cb62357e",
+      "guideline_title": "Acne Roseacea",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_acne-roseacea_cb62357e",
+          "guideline_title": "Acne Roseacea",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "pustules > Painful nodules containing pus > Cysts > Scarring • Sites: Face and/or trunk • Symptoms: None/pain/pricking • Acne and rosacea can co-exist • It is important to treat acne early so that scarring is minimal • In Indian scenario, consider ‘topical corticosteroid induced acne and rosacea’ • History of cosmetics/topical steroid use- as such, or in combination with creams/fairness creams • Age of onset usually around puberty; onset before 8 years of age requires hormonal evaluation • Histo"
+        }
+      ],
+      "properties": {
+        "text": "pustules > Painful nodules containing pus > Cysts > Scarring • Sites: Face and/or trunk • Symptoms: None/pain/pricking • Acne and rosacea can co-exist • It is important to treat acne early so that scarring is minimal • In Indian scenario, consider ‘topical corticosteroid induced acne and rosacea’ • History of cosmetics/topical steroid use- as such, or in combination with creams/fairness creams • Age of onset usually around puberty; onset before 8 years of age requires hormonal evaluation • History of recent drug intake (>fortnight/ month)- Drug induced acne • History of contact with cutting oils/ halogens (ingestion of iodides/ bromides) USEFUL INFORMATION WHEN TO SUSPECT? • Acne conglobata: Severe scarring on trunk and face with nodular lesions • Drug induced acne (with corticosteroids/ antiepileptic drugs/ antitubercular drugs/ vitamin and protein supplements): Extensive, monomorphic",
+        "status": "extracted"
+      }
+    },
+    {
+      "id": "clinicalchunk:b97dd08f95a13523e4488db9",
+      "label": "ClinicalChunk",
+      "name": "papules and pustules in absence of comedones • Topical corticosteroid induced acne: Hypertrichosis, shiny, thin skin, pigmentary changes with papulo-pustules • Hormonal acne: Adult female with seborrhea, hirsutism, androgenetic alopecia, insulin resistance and PCOS, premenstrual flare, menstrual irregularities and prominent involvement of mandibular area • Occupational acne: Predominantly comedones with history of exposure to cutting oil/ petroleum products • Acne excoriee: Predominantly picked and excoriated lesions with prominent pigmentation • Acne fulminans: Fever and bone pains in association with severe necrotic acne lesions • Hidradenitis suppurativa: Association to consider when axillae/groins/ other flexures are involved with polyporous comedones/ pustules/ nodules/ abscesses/ scarring ROSACEA • Photosensitivity • Persistent erythema, telangiectasia ± papules and pustules in absen",
+      "document_id": "ICMR_STW_acne-roseacea_cb62357e",
+      "guideline_title": "Acne Roseacea",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_acne-roseacea_cb62357e",
+          "guideline_title": "Acne Roseacea",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "papules and pustules in absence of comedones • Topical corticosteroid induced acne: Hypertrichosis, shiny, thin skin, pigmentary changes with papulo-pustules • Hormonal acne: Adult female with seborrhea, hirsutism, androgenetic alopecia, insulin resistance and PCOS, premenstrual ﬂare, menstrual irregularities and prominent involvement of mandibular area • Occupational acne: Predominantly comedones with history of exposure to cutting oil/ petroleum products • Acne excoriee: Predominantly picked a"
+        }
+      ],
+      "properties": {
+        "text": "papules and pustules in absence of comedones • Topical corticosteroid induced acne: Hypertrichosis, shiny, thin skin, pigmentary changes with papulo-pustules • Hormonal acne: Adult female with seborrhea, hirsutism, androgenetic alopecia, insulin resistance and PCOS, premenstrual ﬂare, menstrual irregularities and prominent involvement of mandibular area • Occupational acne: Predominantly comedones with history of exposure to cutting oil/ petroleum products • Acne excoriee: Predominantly picked and excoriated lesions with prominent pigmentation • Acne fulminans: Fever and bone pains in association with severe necrotic acne lesions • Hidradenitis suppurativa: Association to consider when axillae/groins/ other ﬂexures are involved with polyporous comedones/ pustules/ nodules/ abscesses/ scarring ROSACEA • Photosensitivity • Persistent erythema, telangiectasia ± papules and pustules in absen",
+        "status": "extracted"
+      }
+    },
+    {
+      "id": "clinicalchunk:a7ced3c25a49acd5c642d66f",
+      "label": "ClinicalChunk",
+      "name": "ce of comedones • Sites: Convexities of the face (cheeks, forehead, nose, chin) • Bulbous enlargement of nose- rhinophyma • Symptoms: Sensitivity to hot and spicy food, and emotional triggers • History of menstrual irregularities (oligomenorrhea), weight gain and hirsutism- look for polycystic ovarian syndrome • History of premenstrual flare • Persistence or onset/ recurrence after 25 years of age • History of dry and gritty eyes- requires ophthalmologic evaluation for ocular rosacea ROSACEA • Avoid triggers (alcohol, caffeine, spicy food, cosmetics, topical steroids) • Photoprotection • Mild papulopustular rosacea: topical Azelaic acid (15%) or Metronidazole (1%) or Ivermectin (1%) • Moderate disease, not controlled with topicals: Cap Doxycycline 100mg OD for minimum of 4-6 weeks • Severe/phymatous/ ocular rosacea: refer to a specialist for low dose Isotretinoin/interventional treatment",
+      "document_id": "ICMR_STW_acne-roseacea_cb62357e",
+      "guideline_title": "Acne Roseacea",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_acne-roseacea_cb62357e",
+          "guideline_title": "Acne Roseacea",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "ce of comedones • Sites: Convexities of the face (cheeks, forehead, nose, chin) • Bulbous enlargement of nose- rhinophyma • Symptoms: Sensitivity to hot and spicy food, and emotional triggers • History of menstrual irregularities (oligomenorrhea), weight gain and hirsutism- look for polycystic ovarian syndrome • History of premenstrual ﬂare • Persistence or onset/ recurrence after 25 years of age • History of dry and gritty eyes- requires ophthalmologic evaluation for ocular rosacea ROSACEA • Av"
+        }
+      ],
+      "properties": {
+        "text": "ce of comedones • Sites: Convexities of the face (cheeks, forehead, nose, chin) • Bulbous enlargement of nose- rhinophyma • Symptoms: Sensitivity to hot and spicy food, and emotional triggers • History of menstrual irregularities (oligomenorrhea), weight gain and hirsutism- look for polycystic ovarian syndrome • History of premenstrual ﬂare • Persistence or onset/ recurrence after 25 years of age • History of dry and gritty eyes- requires ophthalmologic evaluation for ocular rosacea ROSACEA • Avoid triggers (alcohol, caffeine, spicy food, cosmetics, topical steroids) • Photoprotection • Mild papulopustular rosacea: topical Azelaic acid (15%) or Metronidazole (1%) or Ivermectin (1%) • Moderate disease, not controlled with topicals: Cap Doxycycline 100mg OD for minimum of 4-6 weeks • Severe/phymatous/ ocular rosacea: refer to a specialist for low dose Isotretinoin/interventional treatment",
+        "status": "extracted"
+      }
+    },
+    {
+      "id": "clinicalchunk:fcebbd5c352668a5f8b276ee",
+      "label": "ClinicalChunk",
+      "name": "ACNE EXCORIEE ACNE VULGARIS DRUG INDUCED ACNE NODULOCYSTIC ACNE ROSACEA • Connective tissue diseases like lupus erythematous or dermatomyositis: Photosensitivity, presence of Raynaud’s phenomenon, arthralgia, muscle weakness, dyspnea, dysphagia, oral/ genital ulcers, abdominal pain, frothy urine, seizures, or alopecia • Steroid induced rosacea: Photosensitivity, hypertrichosis, atrophy and pigmentary changes, prior history of topical corticosteroid application for a long time • Seborrheic dermatitis: Predominant involvement of nasolabial folds, eyebrows with erythema and greasy scales • Contact dermatitis or atopic dermatitis: Significant itching, exudation and crusting • ACNE VARIANTS AND DIFFERENTIALS DIFFERENTIALS OF ROSACEA Acne is a common dermatosis of adolescence and often persists into adulthood Rosacea often mimics acne but has distinct management issues ACNE • Stop unsupervised",
+      "document_id": "ICMR_STW_acne-roseacea_cb62357e",
+      "guideline_title": "Acne Roseacea",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_acne-roseacea_cb62357e",
+          "guideline_title": "Acne Roseacea",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "ACNE EXCORIEE ACNE VULGARIS DRUG INDUCED ACNE NODULOCYSTIC ACNE ROSACEA • Connective tissue diseases like lupus erythematous or dermatomyositis: Photosensitivity, presence of Raynaud’s phenomenon, arthralgia, muscle weakness, dyspnea, dysphagia, oral/ genital ulcers, abdominal pain, frothy urine, seizures, or alopecia • Steroid induced rosacea: Photosensitivity, hypertrichosis, atrophy and pigmentary changes, prior history of topical corticosteroid application for a long time • Seborrheic dermat"
+        }
+      ],
+      "properties": {
+        "text": "ACNE EXCORIEE ACNE VULGARIS DRUG INDUCED ACNE NODULOCYSTIC ACNE ROSACEA • Connective tissue diseases like lupus erythematous or dermatomyositis: Photosensitivity, presence of Raynaud’s phenomenon, arthralgia, muscle weakness, dyspnea, dysphagia, oral/ genital ulcers, abdominal pain, frothy urine, seizures, or alopecia • Steroid induced rosacea: Photosensitivity, hypertrichosis, atrophy and pigmentary changes, prior history of topical corticosteroid application for a long time • Seborrheic dermatitis: Predominant involvement of nasolabial folds, eyebrows with erythema and greasy scales • Contact dermatitis or atopic dermatitis: Signiﬁcant itching, exudation and crusting • ACNE VARIANTS AND DIFFERENTIALS DIFFERENTIALS OF ROSACEA Acne is a common dermatosis of adolescence and often persists into adulthood Rosacea often mimics acne but has distinct management issues ACNE • Stop unsupervised",
+        "status": "extracted"
+      }
+    },
+    {
+      "id": "clinicalchunk:7b659d6f50b60956952f3031",
+      "label": "ClinicalChunk",
+      "name": "topical corticosteroid and cosmetic use on face • Clean face with soap/ mild cleanser • Mild-moderate acne: 2.5% Benzoyl peroxide gel or 0.025% Tretinoin cream or 1% Adapalene gel ± Clindamycin gel for local application, at night time • Moderate acne, not controlled with topicals: Cap Doxycycline 100mg OD for minimum of 4-6 weeks • Severe nodulocystic acne: Isotretinoin treatment at tertiary level after documentation of normal lipid profile and liver functions • Acne fulminans: start Prednisolone 0.5-1 mg/kg/day and refer to higher center • Hormonal acne: Treatment with anti-androgens at tertiary level • Drug induced acne: Stop offending drugs if feasible; treatment as per severtiy as detailed above TREAT ACNE EARLY TO PREVENT SCARRING MANAGEMENT ADDITIONAL INFORMATION FOR CLINICAL EVALUATION",
+      "document_id": "ICMR_STW_acne-roseacea_cb62357e",
+      "guideline_title": "Acne Roseacea",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_acne-roseacea_cb62357e",
+          "guideline_title": "Acne Roseacea",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "topical corticosteroid and cosmetic use on face • Clean face with soap/ mild cleanser • Mild-moderate acne: 2.5% Benzoyl peroxide gel or 0.025% Tretinoin cream or 1% Adapalene gel ± Clindamycin gel for local application, at night time • Moderate acne, not controlled with topicals: Cap Doxycycline 100mg OD for minimum of 4-6 weeks • Severe nodulocystic acne: Isotretinoin treatment at tertiary level after documentation of normal lipid proﬁle and liver functions • Acne fulminans: start Prednisolone"
+        }
+      ],
+      "properties": {
+        "text": "topical corticosteroid and cosmetic use on face • Clean face with soap/ mild cleanser • Mild-moderate acne: 2.5% Benzoyl peroxide gel or 0.025% Tretinoin cream or 1% Adapalene gel ± Clindamycin gel for local application, at night time • Moderate acne, not controlled with topicals: Cap Doxycycline 100mg OD for minimum of 4-6 weeks • Severe nodulocystic acne: Isotretinoin treatment at tertiary level after documentation of normal lipid proﬁle and liver functions • Acne fulminans: start Prednisolone 0.5-1 mg/kg/day and refer to higher center • Hormonal acne: Treatment with anti-androgens at tertiary level • Drug induced acne: Stop offending drugs if feasible; treatment as per severtiy as detailed above TREAT ACNE EARLY TO PREVENT SCARRING MANAGEMENT ADDITIONAL INFORMATION FOR CLINICAL EVALUATION",
+        "status": "extracted"
+      }
+    },
+    {
+      "id": "icd10code:l70",
+      "label": "ICD10Code",
+      "name": "L70",
+      "document_id": "ICMR_STW_acne-roseacea_cb62357e",
+      "guideline_title": "Acne Roseacea",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_acne-roseacea_cb62357e",
+          "guideline_title": "Acne Roseacea",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "ICD-10-L70-71"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "medication:insulin",
+      "label": "Medication",
+      "name": "insulin",
+      "document_id": "ICMR_STW_acne-roseacea_cb62357e",
+      "guideline_title": "Acne Roseacea",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_acne-roseacea_cb62357e",
+          "guideline_title": "Acne Roseacea",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "alopecia, insulin resistance and PCOS, premenstrual flare, menstrual"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "symptom:fever",
+      "label": "Symptom",
+      "name": "fever",
+      "document_id": "ICMR_STW_acne-roseacea_cb62357e",
+      "guideline_title": "Acne Roseacea",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_acne-roseacea_cb62357e",
+          "guideline_title": "Acne Roseacea",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Acne fulminans: Fever and bone pains in association with severe"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "medication:metronidazole",
+      "label": "Medication",
+      "name": "metronidazole",
+      "document_id": "ICMR_STW_acne-roseacea_cb62357e",
+      "guideline_title": "Acne Roseacea",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_acne-roseacea_cb62357e",
+          "guideline_title": "Acne Roseacea",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Azelaic acid (15%) or Metronidazole"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "medication:ivermectin",
+      "label": "Medication",
+      "name": "ivermectin",
+      "document_id": "ICMR_STW_acne-roseacea_cb62357e",
+      "guideline_title": "Acne Roseacea",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_acne-roseacea_cb62357e",
+          "guideline_title": "Acne Roseacea",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "(1%) or Ivermectin (1%)"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "medication:doxycycline",
+      "label": "Medication",
+      "name": "doxycycline",
+      "document_id": "ICMR_STW_acne-roseacea_cb62357e",
+      "guideline_title": "Acne Roseacea",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_acne-roseacea_cb62357e",
+          "guideline_title": "Acne Roseacea",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "topicals: Cap Doxycycline 100mg OD"
+        },
+        {
+          "document_id": "ICMR_STW_acne-roseacea_cb62357e",
+          "guideline_title": "Acne Roseacea",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Moderate acne, not controlled with topicals: Cap Doxycycline 100mg OD for"
+        }
+      ],
+      "properties": {
+        "dosage_mentions": [
+          "100mg OD"
+        ]
+      }
+    },
+    {
+      "id": "symptom:joint-pain",
+      "label": "Symptom",
+      "name": "joint pain",
+      "document_id": "ICMR_STW_acne-roseacea_cb62357e",
+      "guideline_title": "Acne Roseacea",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_acne-roseacea_cb62357e",
+          "guideline_title": "Acne Roseacea",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "phenomenon, arthralgia, muscle weakness,"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "symptom:weakness",
+      "label": "Symptom",
+      "name": "weakness",
+      "document_id": "ICMR_STW_acne-roseacea_cb62357e",
+      "guideline_title": "Acne Roseacea",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_acne-roseacea_cb62357e",
+          "guideline_title": "Acne Roseacea",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "phenomenon, arthralgia, muscle weakness,"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "symptom:shortness-of-breath",
+      "label": "Symptom",
+      "name": "shortness of breath",
+      "document_id": "ICMR_STW_acne-roseacea_cb62357e",
+      "guideline_title": "Acne Roseacea",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_acne-roseacea_cb62357e",
+          "guideline_title": "Acne Roseacea",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "dyspnea, dysphagia, oral/ genital ulcers, abdominal"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "symptom:itching",
+      "label": "Symptom",
+      "name": "itching",
+      "document_id": "ICMR_STW_acne-roseacea_cb62357e",
+      "guideline_title": "Acne Roseacea",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_acne-roseacea_cb62357e",
+          "guideline_title": "Acne Roseacea",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Significant itching, exudation and crusting"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "medication:prednisolone",
+      "label": "Medication",
+      "name": "prednisolone",
+      "document_id": "ICMR_STW_acne-roseacea_cb62357e",
+      "guideline_title": "Acne Roseacea",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_acne-roseacea_cb62357e",
+          "guideline_title": "Acne Roseacea",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Acne fulminans: start Prednisolone 0.5-1 mg/kg/day and refer to higher center"
+        }
+      ],
+      "properties": {
+        "dosage_mentions": [
+          "1 mg/kg"
+        ]
+      }
+    },
+    {
+      "id": "referralcriteria:refer-to-a-specialist-for-low-dose",
+      "label": "ReferralCriteria",
+      "name": "refer to a specialist for low dose",
+      "document_id": "ICMR_STW_acne-roseacea_cb62357e",
+      "guideline_title": "Acne Roseacea",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_acne-roseacea_cb62357e",
+          "guideline_title": "Acne Roseacea",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "refer to a specialist for low dose"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "referralcriteria:acne-fulminans-start-prednisolone-0-5-1-mg-kg-day-and-refer-to-higher-center",
+      "label": "ReferralCriteria",
+      "name": "Acne fulminans: start Prednisolone 0.5-1 mg/kg/day and refer to higher center",
+      "document_id": "ICMR_STW_acne-roseacea_cb62357e",
+      "guideline_title": "Acne Roseacea",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_acne-roseacea_cb62357e",
+          "guideline_title": "Acne Roseacea",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Acne fulminans: start Prednisolone 0.5-1 mg/kg/day and refer to higher center"
+        }
+      ],
+      "properties": {}
+    }
+  ],
+  "relationships": [
+    {
+      "id": "393c778e3c33b20640cd0767e23608fd832989610439d49813b463e428e3cc82",
+      "type": "PUBLISHED_BY",
+      "source_id": "guideline:acne-roseacea",
+      "source_label": "Guideline",
+      "target_id": "organization:department-of-health-research",
+      "target_label": "Organization",
+      "document_id": "ICMR_STW_acne-roseacea_cb62357e",
+      "guideline_title": "Acne Roseacea",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_acne-roseacea_cb62357e",
+        "guideline_title": "Acne Roseacea",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Department of Health Research"
+      },
+      "source_text": "Department of Health Research"
+    },
+    {
+      "id": "dda05c4f36fa46fca2fb95709402bb5b73688e19f0d067e9cc22784f649204f4",
+      "type": "PART_OF_GUIDELINE",
+      "source_id": "workflow:acne-and-rosacea",
+      "source_label": "Workflow",
+      "target_id": "guideline:acne-roseacea",
+      "target_label": "Guideline",
+      "document_id": "ICMR_STW_acne-roseacea_cb62357e",
+      "guideline_title": "Acne Roseacea",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_acne-roseacea_cb62357e",
+        "guideline_title": "Acne Roseacea",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "ACNE AND ROSACEA"
+      },
+      "source_text": "ACNE AND ROSACEA"
+    },
+    {
+      "id": "bc3ede15ab8b5c177b6026e6485e76f410a201f9f856e8ba6ce623b3e6a5c161",
+      "type": "MENTIONS",
+      "source_id": "workflow:acne-and-rosacea",
+      "source_label": "Workflow",
+      "target_id": "disease:acne-and-rosacea",
+      "target_label": "Disease",
+      "document_id": "ICMR_STW_acne-roseacea_cb62357e",
+      "guideline_title": "Acne Roseacea",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_acne-roseacea_cb62357e",
+        "guideline_title": "Acne Roseacea",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "ACNE AND ROSACEA"
+      },
+      "source_text": "ACNE AND ROSACEA"
+    },
+    {
+      "id": "0851576b754fa47a945ae5c7a77f9c9021ac2e7fdc3f0f9c6da7830d1eef14f2",
+      "type": "BELONGS_TO_SPECIALTY",
+      "source_id": "workflow:acne-and-rosacea",
+      "source_label": "Workflow",
+      "target_id": "specialty:dermatology",
+      "target_label": "Specialty",
+      "document_id": "ICMR_STW_acne-roseacea_cb62357e",
+      "guideline_title": "Acne Roseacea",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_acne-roseacea_cb62357e",
+        "guideline_title": "Acne Roseacea",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "ACNE AND ROSACEA"
+      },
+      "source_text": "ACNE AND ROSACEA"
+    },
+    {
+      "id": "f53af54ff05719bf3c10d3a13a7abdeeea73e3e2a992ec3f351d015272525dd2",
+      "type": "HAS_SECTION",
+      "source_id": "workflow:acne-and-rosacea",
+      "source_label": "Workflow",
+      "target_id": "section:acne-and-rosacea-management",
+      "target_label": "Section",
+      "document_id": "ICMR_STW_acne-roseacea_cb62357e",
+      "guideline_title": "Acne Roseacea",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_acne-roseacea_cb62357e",
+        "guideline_title": "Acne Roseacea",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "MANAGEMENT"
+      },
+      "source_text": "MANAGEMENT"
+    },
+    {
+      "id": "bb54c2219d7632a48950ae3e7fea6987b6765ddcb59fed074a110098178e9729",
+      "type": "HAS_CHUNK",
+      "source_id": "workflow:acne-and-rosacea",
+      "source_label": "Workflow",
+      "target_id": "clinicalchunk:8f64368f2e7c8eb31d3012ae",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_acne-roseacea_cb62357e",
+      "guideline_title": "Acne Roseacea",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_acne-roseacea_cb62357e",
+        "guideline_title": "Acne Roseacea",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "July/ 2022 Department of Health Research Ministry of Health and Family Welfare, Government of India Standard Treatment Workﬂow (STW) ACNE AND ROSACEA ICD-10-L70-71 This STW has been prepared by national experts of India with feasibility considerations for various levels of healthcare system in the country. These broad guidelines are advisory, and are based on expert opinions and available scientiﬁc evidence. There may be variations in the management of an individual patient based on his/her spec"
+      },
+      "source_text": "July/ 2022 Department of Health Research Ministry of Health and Family Welfare, Government of India Standard Treatment Workﬂow (STW) ACNE AND ROSACEA ICD-10-L70-71 This STW has been prepared by national experts of India with feasibility considerations for various levels of healthcare system in the country. These broad guidelines are advisory, and are based on expert opinions and available scientiﬁc evidence. There may be variations in the management of an individual patient based on his/her spec"
+    },
+    {
+      "id": "62486cc02dbbd4842513c98c857e9ebdafc437b29ab8fd5f4785ce60c8690e89",
+      "type": "HAS_CHUNK",
+      "source_id": "workflow:acne-and-rosacea",
+      "source_label": "Workflow",
+      "target_id": "clinicalchunk:7fcb2bb2f3750b5d0616efa5",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_acne-roseacea_cb62357e",
+      "guideline_title": "Acne Roseacea",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_acne-roseacea_cb62357e",
+        "guideline_title": "Acne Roseacea",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "pustules > Painful nodules containing pus > Cysts > Scarring • Sites: Face and/or trunk • Symptoms: None/pain/pricking • Acne and rosacea can co-exist • It is important to treat acne early so that scarring is minimal • In Indian scenario, consider ‘topical corticosteroid induced acne and rosacea’ • History of cosmetics/topical steroid use- as such, or in combination with creams/fairness creams • Age of onset usually around puberty; onset before 8 years of age requires hormonal evaluation • Histo"
+      },
+      "source_text": "pustules > Painful nodules containing pus > Cysts > Scarring • Sites: Face and/or trunk • Symptoms: None/pain/pricking • Acne and rosacea can co-exist • It is important to treat acne early so that scarring is minimal • In Indian scenario, consider ‘topical corticosteroid induced acne and rosacea’ • History of cosmetics/topical steroid use- as such, or in combination with creams/fairness creams • Age of onset usually around puberty; onset before 8 years of age requires hormonal evaluation • Histo"
+    },
+    {
+      "id": "ad26871754a76a2f04cbee223987bb67a010d5387d899bfc8310964e549141ca",
+      "type": "HAS_CHUNK",
+      "source_id": "workflow:acne-and-rosacea",
+      "source_label": "Workflow",
+      "target_id": "clinicalchunk:b97dd08f95a13523e4488db9",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_acne-roseacea_cb62357e",
+      "guideline_title": "Acne Roseacea",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_acne-roseacea_cb62357e",
+        "guideline_title": "Acne Roseacea",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "papules and pustules in absence of comedones • Topical corticosteroid induced acne: Hypertrichosis, shiny, thin skin, pigmentary changes with papulo-pustules • Hormonal acne: Adult female with seborrhea, hirsutism, androgenetic alopecia, insulin resistance and PCOS, premenstrual ﬂare, menstrual irregularities and prominent involvement of mandibular area • Occupational acne: Predominantly comedones with history of exposure to cutting oil/ petroleum products • Acne excoriee: Predominantly picked a"
+      },
+      "source_text": "papules and pustules in absence of comedones • Topical corticosteroid induced acne: Hypertrichosis, shiny, thin skin, pigmentary changes with papulo-pustules • Hormonal acne: Adult female with seborrhea, hirsutism, androgenetic alopecia, insulin resistance and PCOS, premenstrual ﬂare, menstrual irregularities and prominent involvement of mandibular area • Occupational acne: Predominantly comedones with history of exposure to cutting oil/ petroleum products • Acne excoriee: Predominantly picked a"
+    },
+    {
+      "id": "a4dbdf06f5bfffc8c70f090ce44bf9dadc27990870fac268851bef248d3b0be2",
+      "type": "HAS_CHUNK",
+      "source_id": "workflow:acne-and-rosacea",
+      "source_label": "Workflow",
+      "target_id": "clinicalchunk:a7ced3c25a49acd5c642d66f",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_acne-roseacea_cb62357e",
+      "guideline_title": "Acne Roseacea",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_acne-roseacea_cb62357e",
+        "guideline_title": "Acne Roseacea",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "ce of comedones • Sites: Convexities of the face (cheeks, forehead, nose, chin) • Bulbous enlargement of nose- rhinophyma • Symptoms: Sensitivity to hot and spicy food, and emotional triggers • History of menstrual irregularities (oligomenorrhea), weight gain and hirsutism- look for polycystic ovarian syndrome • History of premenstrual ﬂare • Persistence or onset/ recurrence after 25 years of age • History of dry and gritty eyes- requires ophthalmologic evaluation for ocular rosacea ROSACEA • Av"
+      },
+      "source_text": "ce of comedones • Sites: Convexities of the face (cheeks, forehead, nose, chin) • Bulbous enlargement of nose- rhinophyma • Symptoms: Sensitivity to hot and spicy food, and emotional triggers • History of menstrual irregularities (oligomenorrhea), weight gain and hirsutism- look for polycystic ovarian syndrome • History of premenstrual ﬂare • Persistence or onset/ recurrence after 25 years of age • History of dry and gritty eyes- requires ophthalmologic evaluation for ocular rosacea ROSACEA • Av"
+    },
+    {
+      "id": "5789a6db51623d1488c2dc4727787a1412c153652ab90b2292080cd8684dea00",
+      "type": "HAS_CHUNK",
+      "source_id": "workflow:acne-and-rosacea",
+      "source_label": "Workflow",
+      "target_id": "clinicalchunk:fcebbd5c352668a5f8b276ee",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_acne-roseacea_cb62357e",
+      "guideline_title": "Acne Roseacea",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_acne-roseacea_cb62357e",
+        "guideline_title": "Acne Roseacea",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "ACNE EXCORIEE ACNE VULGARIS DRUG INDUCED ACNE NODULOCYSTIC ACNE ROSACEA • Connective tissue diseases like lupus erythematous or dermatomyositis: Photosensitivity, presence of Raynaud’s phenomenon, arthralgia, muscle weakness, dyspnea, dysphagia, oral/ genital ulcers, abdominal pain, frothy urine, seizures, or alopecia • Steroid induced rosacea: Photosensitivity, hypertrichosis, atrophy and pigmentary changes, prior history of topical corticosteroid application for a long time • Seborrheic dermat"
+      },
+      "source_text": "ACNE EXCORIEE ACNE VULGARIS DRUG INDUCED ACNE NODULOCYSTIC ACNE ROSACEA • Connective tissue diseases like lupus erythematous or dermatomyositis: Photosensitivity, presence of Raynaud’s phenomenon, arthralgia, muscle weakness, dyspnea, dysphagia, oral/ genital ulcers, abdominal pain, frothy urine, seizures, or alopecia • Steroid induced rosacea: Photosensitivity, hypertrichosis, atrophy and pigmentary changes, prior history of topical corticosteroid application for a long time • Seborrheic dermat"
+    },
+    {
+      "id": "329ffb52507df177c47fbcbe2dd5d8c1956798a825757be1f8a29394d0f51f47",
+      "type": "HAS_CHUNK",
+      "source_id": "workflow:acne-and-rosacea",
+      "source_label": "Workflow",
+      "target_id": "clinicalchunk:7b659d6f50b60956952f3031",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_acne-roseacea_cb62357e",
+      "guideline_title": "Acne Roseacea",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_acne-roseacea_cb62357e",
+        "guideline_title": "Acne Roseacea",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "topical corticosteroid and cosmetic use on face • Clean face with soap/ mild cleanser • Mild-moderate acne: 2.5% Benzoyl peroxide gel or 0.025% Tretinoin cream or 1% Adapalene gel ± Clindamycin gel for local application, at night time • Moderate acne, not controlled with topicals: Cap Doxycycline 100mg OD for minimum of 4-6 weeks • Severe nodulocystic acne: Isotretinoin treatment at tertiary level after documentation of normal lipid proﬁle and liver functions • Acne fulminans: start Prednisolone"
+      },
+      "source_text": "topical corticosteroid and cosmetic use on face • Clean face with soap/ mild cleanser • Mild-moderate acne: 2.5% Benzoyl peroxide gel or 0.025% Tretinoin cream or 1% Adapalene gel ± Clindamycin gel for local application, at night time • Moderate acne, not controlled with topicals: Cap Doxycycline 100mg OD for minimum of 4-6 weeks • Severe nodulocystic acne: Isotretinoin treatment at tertiary level after documentation of normal lipid proﬁle and liver functions • Acne fulminans: start Prednisolone"
+    },
+    {
+      "id": "5040e1850ad60730fc7ca0f22c4a769648c6f39fb2647562bb883bb057567101",
+      "type": "HAS_CHUNK",
+      "source_id": "section:acne-and-rosacea-management",
+      "source_label": "Section",
+      "target_id": "clinicalchunk:7b659d6f50b60956952f3031",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_acne-roseacea_cb62357e",
+      "guideline_title": "Acne Roseacea",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_acne-roseacea_cb62357e",
+        "guideline_title": "Acne Roseacea",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "topical corticosteroid and cosmetic use on face • Clean face with soap/ mild cleanser • Mild-moderate acne: 2.5% Benzoyl peroxide gel or 0.025% Tretinoin cream or 1% Adapalene gel ± Clindamycin gel for local application, at night time • Moderate acne, not controlled with topicals: Cap Doxycycline 100mg OD for minimum of 4-6 weeks • Severe nodulocystic acne: Isotretinoin treatment at tertiary level after documentation of normal lipid proﬁle and liver functions • Acne fulminans: start Prednisolone"
+      },
+      "source_text": "topical corticosteroid and cosmetic use on face • Clean face with soap/ mild cleanser • Mild-moderate acne: 2.5% Benzoyl peroxide gel or 0.025% Tretinoin cream or 1% Adapalene gel ± Clindamycin gel for local application, at night time • Moderate acne, not controlled with topicals: Cap Doxycycline 100mg OD for minimum of 4-6 weeks • Severe nodulocystic acne: Isotretinoin treatment at tertiary level after documentation of normal lipid proﬁle and liver functions • Acne fulminans: start Prednisolone"
+    },
+    {
+      "id": "1831d8860bfb4af2780a0daa67b6449a715213c487f62978acbe9f5d78be2b51",
+      "type": "SUPPORTED_BY",
+      "source_id": "icd10code:l70",
+      "source_label": "ICD10Code",
+      "target_id": "clinicalchunk:8f64368f2e7c8eb31d3012ae",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_acne-roseacea_cb62357e",
+      "guideline_title": "Acne Roseacea",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_acne-roseacea_cb62357e",
+        "guideline_title": "Acne Roseacea",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "ICD-10-L70-71"
+      },
+      "source_text": "ICD-10-L70-71"
+    },
+    {
+      "id": "6494222a98ee42cdca7705b97fe62f5d3a693e5a5240948b0d02ded6145d6d6f",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:8f64368f2e7c8eb31d3012ae",
+      "source_label": "ClinicalChunk",
+      "target_id": "icd10code:l70",
+      "target_label": "ICD10Code",
+      "document_id": "ICMR_STW_acne-roseacea_cb62357e",
+      "guideline_title": "Acne Roseacea",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_acne-roseacea_cb62357e",
+        "guideline_title": "Acne Roseacea",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "ICD-10-L70-71"
+      },
+      "source_text": "ICD-10-L70-71"
+    },
+    {
+      "id": "de3f13a1d24dc8a96a760e995bceb2d495d50e4ac74a685f34ffdd26b98d3125",
+      "type": "MENTIONS",
+      "source_id": "disease:acne-and-rosacea",
+      "source_label": "Disease",
+      "target_id": "icd10code:l70",
+      "target_label": "ICD10Code",
+      "document_id": "ICMR_STW_acne-roseacea_cb62357e",
+      "guideline_title": "Acne Roseacea",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_acne-roseacea_cb62357e",
+        "guideline_title": "Acne Roseacea",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "ICD-10-L70-71"
+      },
+      "source_text": "ICD-10-L70-71"
+    },
+    {
+      "id": "7a5a80ca25444ea5c732c8a9dd5fcd277b97adf885e5ec4d300df3476eb485aa",
+      "type": "SUPPORTED_BY",
+      "source_id": "medication:insulin",
+      "source_label": "Medication",
+      "target_id": "clinicalchunk:b97dd08f95a13523e4488db9",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_acne-roseacea_cb62357e",
+      "guideline_title": "Acne Roseacea",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_acne-roseacea_cb62357e",
+        "guideline_title": "Acne Roseacea",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "alopecia, insulin resistance and PCOS, premenstrual flare, menstrual"
+      },
+      "source_text": "alopecia, insulin resistance and PCOS, premenstrual flare, menstrual"
+    },
+    {
+      "id": "4a40f939c18509cb510f5cdabfaaefa8b71ed9b83165ee0056c7cf9c5184401b",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:b97dd08f95a13523e4488db9",
+      "source_label": "ClinicalChunk",
+      "target_id": "medication:insulin",
+      "target_label": "Medication",
+      "document_id": "ICMR_STW_acne-roseacea_cb62357e",
+      "guideline_title": "Acne Roseacea",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_acne-roseacea_cb62357e",
+        "guideline_title": "Acne Roseacea",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "alopecia, insulin resistance and PCOS, premenstrual flare, menstrual"
+      },
+      "source_text": "alopecia, insulin resistance and PCOS, premenstrual flare, menstrual"
+    },
+    {
+      "id": "cd31ddc1635bf37516d49bf9afdebe619bfe8fb459c25a04a1db8c4ce87bcbc2",
+      "type": "SUPPORTED_BY",
+      "source_id": "symptom:fever",
+      "source_label": "Symptom",
+      "target_id": "clinicalchunk:b97dd08f95a13523e4488db9",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_acne-roseacea_cb62357e",
+      "guideline_title": "Acne Roseacea",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_acne-roseacea_cb62357e",
+        "guideline_title": "Acne Roseacea",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Acne fulminans: Fever and bone pains in association with severe"
+      },
+      "source_text": "Acne fulminans: Fever and bone pains in association with severe"
+    },
+    {
+      "id": "f925d7d6859a8118b7d9fb66fb375d6053e0f8d08b30a07402abab7b09d03896",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:b97dd08f95a13523e4488db9",
+      "source_label": "ClinicalChunk",
+      "target_id": "symptom:fever",
+      "target_label": "Symptom",
+      "document_id": "ICMR_STW_acne-roseacea_cb62357e",
+      "guideline_title": "Acne Roseacea",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_acne-roseacea_cb62357e",
+        "guideline_title": "Acne Roseacea",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Acne fulminans: Fever and bone pains in association with severe"
+      },
+      "source_text": "Acne fulminans: Fever and bone pains in association with severe"
+    },
+    {
+      "id": "24ac1b21c53f31d3af5c22c194d1506579fc554c98043f371df83adb964564cd",
+      "type": "HAS_SYMPTOM",
+      "source_id": "disease:acne-and-rosacea",
+      "source_label": "Disease",
+      "target_id": "symptom:fever",
+      "target_label": "Symptom",
+      "document_id": "ICMR_STW_acne-roseacea_cb62357e",
+      "guideline_title": "Acne Roseacea",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_acne-roseacea_cb62357e",
+        "guideline_title": "Acne Roseacea",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Acne fulminans: Fever and bone pains in association with severe"
+      },
+      "source_text": "Acne fulminans: Fever and bone pains in association with severe"
+    },
+    {
+      "id": "e4feb01ae0e99aa271fbd2c996f10bcb0fa5429c7c2319a0d4a2599150649a92",
+      "type": "SUPPORTED_BY",
+      "source_id": "medication:metronidazole",
+      "source_label": "Medication",
+      "target_id": "clinicalchunk:a7ced3c25a49acd5c642d66f",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_acne-roseacea_cb62357e",
+      "guideline_title": "Acne Roseacea",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_acne-roseacea_cb62357e",
+        "guideline_title": "Acne Roseacea",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Azelaic acid (15%) or Metronidazole"
+      },
+      "source_text": "Azelaic acid (15%) or Metronidazole"
+    },
+    {
+      "id": "516607bce00efdc25129bc5fc80fedf1a899140a7b844ca8b634d0a021bb78aa",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:a7ced3c25a49acd5c642d66f",
+      "source_label": "ClinicalChunk",
+      "target_id": "medication:metronidazole",
+      "target_label": "Medication",
+      "document_id": "ICMR_STW_acne-roseacea_cb62357e",
+      "guideline_title": "Acne Roseacea",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_acne-roseacea_cb62357e",
+        "guideline_title": "Acne Roseacea",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Azelaic acid (15%) or Metronidazole"
+      },
+      "source_text": "Azelaic acid (15%) or Metronidazole"
+    },
+    {
+      "id": "1a2e40c78090d7db021ef947743070ae59d2e3a652ca680e13947cb43cc94edb",
+      "type": "SUPPORTED_BY",
+      "source_id": "medication:ivermectin",
+      "source_label": "Medication",
+      "target_id": "clinicalchunk:a7ced3c25a49acd5c642d66f",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_acne-roseacea_cb62357e",
+      "guideline_title": "Acne Roseacea",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_acne-roseacea_cb62357e",
+        "guideline_title": "Acne Roseacea",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "(1%) or Ivermectin (1%)"
+      },
+      "source_text": "(1%) or Ivermectin (1%)"
+    },
+    {
+      "id": "46c1b77dcd10dd1005513fda743bf9bf54482955b9fa02ade8dc7feda1f4e292",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:a7ced3c25a49acd5c642d66f",
+      "source_label": "ClinicalChunk",
+      "target_id": "medication:ivermectin",
+      "target_label": "Medication",
+      "document_id": "ICMR_STW_acne-roseacea_cb62357e",
+      "guideline_title": "Acne Roseacea",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_acne-roseacea_cb62357e",
+        "guideline_title": "Acne Roseacea",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "(1%) or Ivermectin (1%)"
+      },
+      "source_text": "(1%) or Ivermectin (1%)"
+    },
+    {
+      "id": "2ae3e4c8e6aa8d8a43c9b28d2ac3656fb2bf6671a371eca722183c070725c5b0",
+      "type": "SUPPORTED_BY",
+      "source_id": "medication:doxycycline",
+      "source_label": "Medication",
+      "target_id": "clinicalchunk:a7ced3c25a49acd5c642d66f",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_acne-roseacea_cb62357e",
+      "guideline_title": "Acne Roseacea",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_acne-roseacea_cb62357e",
+        "guideline_title": "Acne Roseacea",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "topicals: Cap Doxycycline 100mg OD"
+      },
+      "source_text": "topicals: Cap Doxycycline 100mg OD"
+    },
+    {
+      "id": "3a7036ddf6ebbe431610abfdc82dbc88e736bfeb3cb0d7e19b74f80033662dc2",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:a7ced3c25a49acd5c642d66f",
+      "source_label": "ClinicalChunk",
+      "target_id": "medication:doxycycline",
+      "target_label": "Medication",
+      "document_id": "ICMR_STW_acne-roseacea_cb62357e",
+      "guideline_title": "Acne Roseacea",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_acne-roseacea_cb62357e",
+        "guideline_title": "Acne Roseacea",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "topicals: Cap Doxycycline 100mg OD"
+      },
+      "source_text": "topicals: Cap Doxycycline 100mg OD"
+    },
+    {
+      "id": "82afb297b2b024ff3ac4cee03ba032303d18b4679617a8b2f0367a0800f44373",
+      "type": "SUPPORTED_BY",
+      "source_id": "symptom:joint-pain",
+      "source_label": "Symptom",
+      "target_id": "clinicalchunk:fcebbd5c352668a5f8b276ee",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_acne-roseacea_cb62357e",
+      "guideline_title": "Acne Roseacea",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_acne-roseacea_cb62357e",
+        "guideline_title": "Acne Roseacea",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "phenomenon, arthralgia, muscle weakness,"
+      },
+      "source_text": "phenomenon, arthralgia, muscle weakness,"
+    },
+    {
+      "id": "c60754214a04f86bd3619bcdc8dc1c1dab8d989910a9691008863ef3d5a7f8d9",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:fcebbd5c352668a5f8b276ee",
+      "source_label": "ClinicalChunk",
+      "target_id": "symptom:joint-pain",
+      "target_label": "Symptom",
+      "document_id": "ICMR_STW_acne-roseacea_cb62357e",
+      "guideline_title": "Acne Roseacea",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_acne-roseacea_cb62357e",
+        "guideline_title": "Acne Roseacea",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "phenomenon, arthralgia, muscle weakness,"
+      },
+      "source_text": "phenomenon, arthralgia, muscle weakness,"
+    },
+    {
+      "id": "abb0f41fbb9b075d3487eafec0b9c3c340d8457a46a87db2bb6ea07df7f60e69",
+      "type": "HAS_SYMPTOM",
+      "source_id": "disease:acne-and-rosacea",
+      "source_label": "Disease",
+      "target_id": "symptom:joint-pain",
+      "target_label": "Symptom",
+      "document_id": "ICMR_STW_acne-roseacea_cb62357e",
+      "guideline_title": "Acne Roseacea",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_acne-roseacea_cb62357e",
+        "guideline_title": "Acne Roseacea",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "phenomenon, arthralgia, muscle weakness,"
+      },
+      "source_text": "phenomenon, arthralgia, muscle weakness,"
+    },
+    {
+      "id": "df25958f28e0fbb857e8ad3f4c1c274c7d5554459618d60c9f8989ba9e385a40",
+      "type": "SUPPORTED_BY",
+      "source_id": "symptom:weakness",
+      "source_label": "Symptom",
+      "target_id": "clinicalchunk:fcebbd5c352668a5f8b276ee",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_acne-roseacea_cb62357e",
+      "guideline_title": "Acne Roseacea",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_acne-roseacea_cb62357e",
+        "guideline_title": "Acne Roseacea",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "phenomenon, arthralgia, muscle weakness,"
+      },
+      "source_text": "phenomenon, arthralgia, muscle weakness,"
+    },
+    {
+      "id": "dd8d58b54c88124ac61b27cfdaa208b0ac53ddee4ea280192c5a4eaf5ef3f835",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:fcebbd5c352668a5f8b276ee",
+      "source_label": "ClinicalChunk",
+      "target_id": "symptom:weakness",
+      "target_label": "Symptom",
+      "document_id": "ICMR_STW_acne-roseacea_cb62357e",
+      "guideline_title": "Acne Roseacea",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_acne-roseacea_cb62357e",
+        "guideline_title": "Acne Roseacea",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "phenomenon, arthralgia, muscle weakness,"
+      },
+      "source_text": "phenomenon, arthralgia, muscle weakness,"
+    },
+    {
+      "id": "423034dbe8eba70478f7e11e7e5fa44dede514b8e9f151b91aa5aa1ca9212707",
+      "type": "HAS_SYMPTOM",
+      "source_id": "disease:acne-and-rosacea",
+      "source_label": "Disease",
+      "target_id": "symptom:weakness",
+      "target_label": "Symptom",
+      "document_id": "ICMR_STW_acne-roseacea_cb62357e",
+      "guideline_title": "Acne Roseacea",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_acne-roseacea_cb62357e",
+        "guideline_title": "Acne Roseacea",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "phenomenon, arthralgia, muscle weakness,"
+      },
+      "source_text": "phenomenon, arthralgia, muscle weakness,"
+    },
+    {
+      "id": "f3af21e5acc4656e6faa08813f33588f86595048463556d13de2e98d136f9b7a",
+      "type": "SUPPORTED_BY",
+      "source_id": "symptom:shortness-of-breath",
+      "source_label": "Symptom",
+      "target_id": "clinicalchunk:fcebbd5c352668a5f8b276ee",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_acne-roseacea_cb62357e",
+      "guideline_title": "Acne Roseacea",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_acne-roseacea_cb62357e",
+        "guideline_title": "Acne Roseacea",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "dyspnea, dysphagia, oral/ genital ulcers, abdominal"
+      },
+      "source_text": "dyspnea, dysphagia, oral/ genital ulcers, abdominal"
+    },
+    {
+      "id": "8ff89425c3c6d6b4096d49e3d502bfee9ae75d929af9e3dc5cdbe5f779bfa92a",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:fcebbd5c352668a5f8b276ee",
+      "source_label": "ClinicalChunk",
+      "target_id": "symptom:shortness-of-breath",
+      "target_label": "Symptom",
+      "document_id": "ICMR_STW_acne-roseacea_cb62357e",
+      "guideline_title": "Acne Roseacea",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_acne-roseacea_cb62357e",
+        "guideline_title": "Acne Roseacea",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "dyspnea, dysphagia, oral/ genital ulcers, abdominal"
+      },
+      "source_text": "dyspnea, dysphagia, oral/ genital ulcers, abdominal"
+    },
+    {
+      "id": "9060def5dfa1106a2c0be3b1e4758a139b6f17af628d8a18365839278c474cff",
+      "type": "HAS_SYMPTOM",
+      "source_id": "disease:acne-and-rosacea",
+      "source_label": "Disease",
+      "target_id": "symptom:shortness-of-breath",
+      "target_label": "Symptom",
+      "document_id": "ICMR_STW_acne-roseacea_cb62357e",
+      "guideline_title": "Acne Roseacea",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_acne-roseacea_cb62357e",
+        "guideline_title": "Acne Roseacea",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "dyspnea, dysphagia, oral/ genital ulcers, abdominal"
+      },
+      "source_text": "dyspnea, dysphagia, oral/ genital ulcers, abdominal"
+    },
+    {
+      "id": "d445999ecba2e03e8c4247cc87b4d9385de832ee5fabb7fbdfa9d057c2f501bd",
+      "type": "SUPPORTED_BY",
+      "source_id": "symptom:itching",
+      "source_label": "Symptom",
+      "target_id": "clinicalchunk:fcebbd5c352668a5f8b276ee",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_acne-roseacea_cb62357e",
+      "guideline_title": "Acne Roseacea",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_acne-roseacea_cb62357e",
+        "guideline_title": "Acne Roseacea",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Significant itching, exudation and crusting"
+      },
+      "source_text": "Significant itching, exudation and crusting"
+    },
+    {
+      "id": "5ebd563d20ffd280e2f81f29a6ab06fdccd7d38dc29f6f1c3cf0e6e03c2a91b3",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:fcebbd5c352668a5f8b276ee",
+      "source_label": "ClinicalChunk",
+      "target_id": "symptom:itching",
+      "target_label": "Symptom",
+      "document_id": "ICMR_STW_acne-roseacea_cb62357e",
+      "guideline_title": "Acne Roseacea",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_acne-roseacea_cb62357e",
+        "guideline_title": "Acne Roseacea",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Significant itching, exudation and crusting"
+      },
+      "source_text": "Significant itching, exudation and crusting"
+    },
+    {
+      "id": "f2a7b3e626199b2652da7c1af1343b7bb9e211843d3d1c21fd94f01cb866bb7a",
+      "type": "HAS_SYMPTOM",
+      "source_id": "disease:acne-and-rosacea",
+      "source_label": "Disease",
+      "target_id": "symptom:itching",
+      "target_label": "Symptom",
+      "document_id": "ICMR_STW_acne-roseacea_cb62357e",
+      "guideline_title": "Acne Roseacea",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_acne-roseacea_cb62357e",
+        "guideline_title": "Acne Roseacea",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Significant itching, exudation and crusting"
+      },
+      "source_text": "Significant itching, exudation and crusting"
+    },
+    {
+      "id": "134ef84504edb85f2ea4f785cd312c67a33e71a82d1c488015b745ef01d78853",
+      "type": "SUPPORTED_BY",
+      "source_id": "medication:prednisolone",
+      "source_label": "Medication",
+      "target_id": "clinicalchunk:7b659d6f50b60956952f3031",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_acne-roseacea_cb62357e",
+      "guideline_title": "Acne Roseacea",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_acne-roseacea_cb62357e",
+        "guideline_title": "Acne Roseacea",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Acne fulminans: start Prednisolone 0.5-1 mg/kg/day and refer to higher center"
+      },
+      "source_text": "Acne fulminans: start Prednisolone 0.5-1 mg/kg/day and refer to higher center"
+    },
+    {
+      "id": "ce2fa121be9d395de8689ba4dd94d5e3edb29d9d7a2cffd6ddbf0d29ddd8ed8b",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:7b659d6f50b60956952f3031",
+      "source_label": "ClinicalChunk",
+      "target_id": "medication:prednisolone",
+      "target_label": "Medication",
+      "document_id": "ICMR_STW_acne-roseacea_cb62357e",
+      "guideline_title": "Acne Roseacea",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_acne-roseacea_cb62357e",
+        "guideline_title": "Acne Roseacea",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Acne fulminans: start Prednisolone 0.5-1 mg/kg/day and refer to higher center"
+      },
+      "source_text": "Acne fulminans: start Prednisolone 0.5-1 mg/kg/day and refer to higher center"
+    },
+    {
+      "id": "398e6b4749556d0cb3f4ea3519922622345cfee0d36007c86ddfb44786e3d957",
+      "type": "SUPPORTED_BY",
+      "source_id": "referralcriteria:refer-to-a-specialist-for-low-dose",
+      "source_label": "ReferralCriteria",
+      "target_id": "clinicalchunk:a7ced3c25a49acd5c642d66f",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_acne-roseacea_cb62357e",
+      "guideline_title": "Acne Roseacea",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_acne-roseacea_cb62357e",
+        "guideline_title": "Acne Roseacea",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "refer to a specialist for low dose"
+      },
+      "source_text": "refer to a specialist for low dose"
+    },
+    {
+      "id": "27211b74f5e7948070efceac91db4f9b0c712067eeccc69045947bfdef987e5a",
+      "type": "REFER_IF",
+      "source_id": "disease:acne-and-rosacea",
+      "source_label": "Disease",
+      "target_id": "referralcriteria:refer-to-a-specialist-for-low-dose",
+      "target_label": "ReferralCriteria",
+      "document_id": "ICMR_STW_acne-roseacea_cb62357e",
+      "guideline_title": "Acne Roseacea",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_acne-roseacea_cb62357e",
+        "guideline_title": "Acne Roseacea",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "refer to a specialist for low dose"
+      },
+      "source_text": "refer to a specialist for low dose"
+    },
+    {
+      "id": "88318e3c78ac13e7b322bee3ba9c076003860563a8ed73a5660bc4f86be2cbc6",
+      "type": "SUPPORTED_BY",
+      "source_id": "referralcriteria:acne-fulminans-start-prednisolone-0-5-1-mg-kg-day-and-refer-to-higher-center",
+      "source_label": "ReferralCriteria",
+      "target_id": "clinicalchunk:7b659d6f50b60956952f3031",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_acne-roseacea_cb62357e",
+      "guideline_title": "Acne Roseacea",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_acne-roseacea_cb62357e",
+        "guideline_title": "Acne Roseacea",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Acne fulminans: start Prednisolone 0.5-1 mg/kg/day and refer to higher center"
+      },
+      "source_text": "Acne fulminans: start Prednisolone 0.5-1 mg/kg/day and refer to higher center"
+    },
+    {
+      "id": "426a978d517d5dce421cd1b3dcd7edac61c61a25419ba758dd662a5fe10ce745",
+      "type": "REFER_IF",
+      "source_id": "disease:acne-and-rosacea",
+      "source_label": "Disease",
+      "target_id": "referralcriteria:acne-fulminans-start-prednisolone-0-5-1-mg-kg-day-and-refer-to-higher-center",
+      "target_label": "ReferralCriteria",
+      "document_id": "ICMR_STW_acne-roseacea_cb62357e",
+      "guideline_title": "Acne Roseacea",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_acne-roseacea_cb62357e",
+        "guideline_title": "Acne Roseacea",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Acne fulminans: start Prednisolone 0.5-1 mg/kg/day and refer to higher center"
+      },
+      "source_text": "Acne fulminans: start Prednisolone 0.5-1 mg/kg/day and refer to higher center"
+    }
+  ]
+}

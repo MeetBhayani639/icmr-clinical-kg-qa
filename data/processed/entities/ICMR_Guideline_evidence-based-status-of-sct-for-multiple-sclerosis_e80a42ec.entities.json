@@ -1,0 +1,1864 @@
+{
+  "document_id": "ICMR_Guideline_evidence-based-status-of-sct-for-multiple-sclerosis_e80a42ec",
+  "guideline_title": "Evidence Based Status of SCT for Multiple Sclerosis",
+  "source_checksum": "ecff6d3307a8a28033cee6d850459c309845eda95423559a6295d435b7485422",
+  "extraction_method": "rule_nlp_extracted",
+  "node_count": 41,
+  "relationship_count": 48,
+  "nodes": [
+    {
+      "id": "guideline:evidence-based-status-of-sct-for-multiple-sclerosis",
+      "label": "Guideline",
+      "name": "Evidence Based Status of SCT for Multiple Sclerosis",
+      "document_id": "ICMR_Guideline_evidence-based-status-of-sct-for-multiple-sclerosis_e80a42ec",
+      "guideline_title": "Evidence Based Status of SCT for Multiple Sclerosis",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_Guideline_evidence-based-status-of-sct-for-multiple-sclerosis_e80a42ec",
+          "guideline_title": "Evidence Based Status of SCT for Multiple Sclerosis",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Evidence Based Status of SCT for Multiple Sclerosis"
+        }
+      ],
+      "properties": {
+        "source_url": "https://www.icmr.gov.in/icmrobject/custom_data/pdf/resource-guidelines/Evidence_Based_Status_of_SCT_for_Multiple_Sclerosis.pdf",
+        "original_filename": "ICMR_Guideline_evidence-based-status-of-sct-for-multiple-sclerosis_e80a42ec.pdf",
+        "specialty": "Evidence Based Status of SCT"
+      }
+    },
+    {
+      "id": "clinicalchunk:2ddc992a88af23f8f8155fd1",
+      "label": "ClinicalChunk",
+      "name": "Evidence Based Status of Stem Cell Therapy for Human Diseases - 2021 1 Introduction Stem cells and their unique properties: Stem cells are special cells which not only have the ability of self-renewal but can also be a lifelong source of specialised functional cells of different human organs. Development of a human embryo into a healthy new-born child is possible because of the unique ability of embryonic stem cells to form different tissues and organs. Most adult human tissues and organs also have stem cells that can produce their functional specialised cells as and when required. The self-renewal ability of stem cells ensures that stem cells are not depleted and enough stem cells remain to produce sufficient number of specialized cells of that organ during the long human lifespan, until aging starts affecting stem cells. Stem cells in Regenerative Medicine and human diseases: When a di",
+      "document_id": "ICMR_Guideline_evidence-based-status-of-sct-for-multiple-sclerosis_e80a42ec",
+      "guideline_title": "Evidence Based Status of SCT for Multiple Sclerosis",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_Guideline_evidence-based-status-of-sct-for-multiple-sclerosis_e80a42ec",
+          "guideline_title": "Evidence Based Status of SCT for Multiple Sclerosis",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Evidence Based Status of Stem Cell Therapy for Human Diseases - 2021 1 Introduction Stem cells and their unique properties: Stem cells are special cells which not only have the ability of self-renewal but can also be a lifelong source of specialised functional cells of different human organs. Development of a human embryo into a healthy new-born child is possible because of the unique ability of embryonic stem cells to form different tissues and organs. Most adult human tissues and organs also h"
+        }
+      ],
+      "properties": {
+        "text": "Evidence Based Status of Stem Cell Therapy for Human Diseases - 2021 1 Introduction Stem cells and their unique properties: Stem cells are special cells which not only have the ability of self-renewal but can also be a lifelong source of specialised functional cells of different human organs. Development of a human embryo into a healthy new-born child is possible because of the unique ability of embryonic stem cells to form different tissues and organs. Most adult human tissues and organs also have stem cells that can produce their functional specialised cells as and when required. The self-renewal ability of stem cells ensures that stem cells are not depleted and enough stem cells remain to produce sufficient number of specialized cells of that organ during the long human lifespan, until aging starts affecting stem cells. Stem cells in Regenerative Medicine and human diseases: When a di",
+        "status": "extracted"
+      }
+    },
+    {
+      "id": "clinicalchunk:ec43e09dcb7e3ad18c733c18",
+      "label": "ClinicalChunk",
+      "name": "sease or injury causes severe depletion of the functional cells of a human organ or system, the function of that organ or organ system is lost. In the natural healing process, some organs such as skin, blood, liver etc. can often regenerate its form and function by producing sufficient numbers of new functional cells from the stem cells present in them. However, specialized cells of some organs like the nerve cells in the brain, spinal cord, eyes and muscles have limited or no capacity to regenerate and restore full function. In the last two decades, medical science has undertaken extensive research to explore the potential of stem cells from the same organ or tissue type (homologous use) or from a different organ or tissue type (non-homologous use) to restore some lost bodily function. These stem cells may be from the same person (autologous source) or from another person (allogeneic so",
+      "document_id": "ICMR_Guideline_evidence-based-status-of-sct-for-multiple-sclerosis_e80a42ec",
+      "guideline_title": "Evidence Based Status of SCT for Multiple Sclerosis",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_Guideline_evidence-based-status-of-sct-for-multiple-sclerosis_e80a42ec",
+          "guideline_title": "Evidence Based Status of SCT for Multiple Sclerosis",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "sease or injury causes severe depletion of the functional cells of a human organ or system, the function of that organ or organ system is lost. In the natural healing process, some organs such as skin, blood, liver etc. can often regenerate its form and function by producing sufficient numbers of new functional cells from the stem cells present in them. However, specialized cells of some organs like the nerve cells in the brain, spinal cord, eyes and muscles have limited or no capacity to regene"
+        }
+      ],
+      "properties": {
+        "text": "sease or injury causes severe depletion of the functional cells of a human organ or system, the function of that organ or organ system is lost. In the natural healing process, some organs such as skin, blood, liver etc. can often regenerate its form and function by producing sufficient numbers of new functional cells from the stem cells present in them. However, specialized cells of some organs like the nerve cells in the brain, spinal cord, eyes and muscles have limited or no capacity to regenerate and restore full function. In the last two decades, medical science has undertaken extensive research to explore the potential of stem cells from the same organ or tissue type (homologous use) or from a different organ or tissue type (non-homologous use) to restore some lost bodily function. These stem cells may be from the same person (autologous source) or from another person (allogeneic so",
+        "status": "extracted"
+      }
+    },
+    {
+      "id": "clinicalchunk:af84a686e468385a60119b8a",
+      "label": "ClinicalChunk",
+      "name": "urce). Research to regenerate the form and function of a human organ or organ system from stem cells or tissue engineering is called ‘Regenerative Medicine’. Status of Stem cells in Regenerative Medicine and human diseases: Unfortunately, the promise of Regenerative Medicine in general, and stem cells in particular, is yet to be realized due to several technical, biological, ethical and medical challenges. To produce sufficient number of specialised cells for restoring a lost body function with just a small number of stem cells or by using stem cells from one organ to restore cells and function of a different organ (such as mesenchymal stem cells in bone marrow or fat tissue to restore nerve or muscle function) has proven to be far more difficult in humans than what was thought based on animal experiments. As a result, the inherent appeal of stem cells has remained largely unfulfilled in",
+      "document_id": "ICMR_Guideline_evidence-based-status-of-sct-for-multiple-sclerosis_e80a42ec",
+      "guideline_title": "Evidence Based Status of SCT for Multiple Sclerosis",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_Guideline_evidence-based-status-of-sct-for-multiple-sclerosis_e80a42ec",
+          "guideline_title": "Evidence Based Status of SCT for Multiple Sclerosis",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "urce). Research to regenerate the form and function of a human organ or organ system from stem cells or tissue engineering is called ‘Regenerative Medicine’. Status of Stem cells in Regenerative Medicine and human diseases: Unfortunately, the promise of Regenerative Medicine in general, and stem cells in particular, is yet to be realized due to several technical, biological, ethical and medical challenges. To produce sufficient number of specialised cells for restoring a lost body function with "
+        }
+      ],
+      "properties": {
+        "text": "urce). Research to regenerate the form and function of a human organ or organ system from stem cells or tissue engineering is called ‘Regenerative Medicine’. Status of Stem cells in Regenerative Medicine and human diseases: Unfortunately, the promise of Regenerative Medicine in general, and stem cells in particular, is yet to be realized due to several technical, biological, ethical and medical challenges. To produce sufficient number of specialised cells for restoring a lost body function with just a small number of stem cells or by using stem cells from one organ to restore cells and function of a different organ (such as mesenchymal stem cells in bone marrow or fat tissue to restore nerve or muscle function) has proven to be far more difficult in humans than what was thought based on animal experiments. As a result, the inherent appeal of stem cells has remained largely unfulfilled in",
+        "status": "extracted"
+      }
+    },
+    {
+      "id": "clinicalchunk:65c6a95acee828db47708d6a",
+      "label": "ClinicalChunk",
+      "name": "human diseases. The exception is however the use of “Haematopoietic Stem Cells” for reconstituting or regenerating the bone marrow in order to start producing blood and immune cells. Transplantation of enough number of “Haematopoietic Stem Cell” in a procedure called",
+      "document_id": "ICMR_Guideline_evidence-based-status-of-sct-for-multiple-sclerosis_e80a42ec",
+      "guideline_title": "Evidence Based Status of SCT for Multiple Sclerosis",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_Guideline_evidence-based-status-of-sct-for-multiple-sclerosis_e80a42ec",
+          "guideline_title": "Evidence Based Status of SCT for Multiple Sclerosis",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "human diseases. The exception is however the use of “Haematopoietic Stem Cells” for reconstituting or regenerating the bone marrow in order to start producing blood and immune cells. Transplantation of enough number of “Haematopoietic Stem Cell” in a procedure called"
+        }
+      ],
+      "properties": {
+        "text": "human diseases. The exception is however the use of “Haematopoietic Stem Cells” for reconstituting or regenerating the bone marrow in order to start producing blood and immune cells. Transplantation of enough number of “Haematopoietic Stem Cell” in a procedure called",
+        "status": "extracted"
+      }
+    },
+    {
+      "id": "clinicalchunk:dc2d998a452bc88824b040df",
+      "label": "ClinicalChunk",
+      "name": "Evidence Based Status of Stem Cell Therapy for Human Diseases - 2021 2 Bone Marrow Transplantation or Haematopoietic Stem Cell Transplantation from the same person (autologous) or from another human donor (allogenic) is a recognized medical indication of stem cell use for benign and malignant life threatening haemato-lymphoid diseases or few immune related diseases. Haematopoetic stem cells are also progenitors for other cells like osteoclasts and have successfully used in osteopetrosis and some inborn errors of metabolism like Gaucher disease, mucopolysaccharidosis. Use of other types of stem cells and even the bone marrow derived stem cells to restore function of other organs remains experimental and is subject of ongoing controlled clinical trials. Not only the efficacy of these experimental stem cell use is uncertain, the process of taking out stem cells, culturing or growing them, s",
+      "document_id": "ICMR_Guideline_evidence-based-status-of-sct-for-multiple-sclerosis_e80a42ec",
+      "guideline_title": "Evidence Based Status of SCT for Multiple Sclerosis",
+      "page_number": 2,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_Guideline_evidence-based-status-of-sct-for-multiple-sclerosis_e80a42ec",
+          "guideline_title": "Evidence Based Status of SCT for Multiple Sclerosis",
+          "page_number": 2,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Evidence Based Status of Stem Cell Therapy for Human Diseases - 2021 2 Bone Marrow Transplantation or Haematopoietic Stem Cell Transplantation from the same person (autologous) or from another human donor (allogenic) is a recognized medical indication of stem cell use for benign and malignant life threatening haemato-lymphoid diseases or few immune related diseases. Haematopoetic stem cells are also progenitors for other cells like osteoclasts and have successfully used in osteopetrosis and some"
+        }
+      ],
+      "properties": {
+        "text": "Evidence Based Status of Stem Cell Therapy for Human Diseases - 2021 2 Bone Marrow Transplantation or Haematopoietic Stem Cell Transplantation from the same person (autologous) or from another human donor (allogenic) is a recognized medical indication of stem cell use for benign and malignant life threatening haemato-lymphoid diseases or few immune related diseases. Haematopoetic stem cells are also progenitors for other cells like osteoclasts and have successfully used in osteopetrosis and some inborn errors of metabolism like Gaucher disease, mucopolysaccharidosis. Use of other types of stem cells and even the bone marrow derived stem cells to restore function of other organs remains experimental and is subject of ongoing controlled clinical trials. Not only the efficacy of these experimental stem cell use is uncertain, the process of taking out stem cells, culturing or growing them, s",
+        "status": "extracted"
+      }
+    },
+    {
+      "id": "clinicalchunk:73c31a5cc710f4540fb29095",
+      "label": "ClinicalChunk",
+      "name": "toring them and putting them back can cause changes in these cells and sometimes serious side effects, including some reported cases of cancers. Why Stem cells continue to be used for debilitating or incurable conditions outside controlled research studies: A large number of controlled prospective research studies (phase I, II and III clinical trials) investigating the safety and efficacy of stem cells for different diseases have been completed or are ongoing in Europe, USA, Korea and Japan. A small number of such research studies are also being conducted in other countries, including India. All developed countries have taken a very cautious and stringent regulatory approach regarding how different types of stem cells can be procured, processed, stored and used for preclinical or clinical research or as stem cell therapy outside research studies. Participants of regulated interventional",
+      "document_id": "ICMR_Guideline_evidence-based-status-of-sct-for-multiple-sclerosis_e80a42ec",
+      "guideline_title": "Evidence Based Status of SCT for Multiple Sclerosis",
+      "page_number": 2,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_Guideline_evidence-based-status-of-sct-for-multiple-sclerosis_e80a42ec",
+          "guideline_title": "Evidence Based Status of SCT for Multiple Sclerosis",
+          "page_number": 2,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "toring them and putting them back can cause changes in these cells and sometimes serious side effects, including some reported cases of cancers. Why Stem cells continue to be used for debilitating or incurable conditions outside controlled research studies: A large number of controlled prospective research studies (phase I, II and III clinical trials) investigating the safety and efficacy of stem cells for different diseases have been completed or are ongoing in Europe, USA, Korea and Japan. A s"
+        }
+      ],
+      "properties": {
+        "text": "toring them and putting them back can cause changes in these cells and sometimes serious side effects, including some reported cases of cancers. Why Stem cells continue to be used for debilitating or incurable conditions outside controlled research studies: A large number of controlled prospective research studies (phase I, II and III clinical trials) investigating the safety and efficacy of stem cells for different diseases have been completed or are ongoing in Europe, USA, Korea and Japan. A small number of such research studies are also being conducted in other countries, including India. All developed countries have taken a very cautious and stringent regulatory approach regarding how different types of stem cells can be procured, processed, stored and used for preclinical or clinical research or as stem cell therapy outside research studies. Participants of regulated interventional",
+        "status": "extracted"
+      }
+    },
+    {
+      "id": "clinicalchunk:e01613f8d9c0c5524982785d",
+      "label": "ClinicalChunk",
+      "name": "research in any field, including stem cells, are made aware through a detailed written informed consent process about the experimental nature of the therapy, unproven efficacy and uncertainty regarding the benefits and risks of stem cells, the natural history of the disease, current standard therapy for that disease and any alternative treatments. It is the duty of the research sponsors to provide free of cost medical tests and treatments done as part of stem cell clinical trial and research, including the cost of procuring, storing and using stem cells. Circumventing the route of rigorous research studies to establish the safety and efficacy of a particular type of stem cells for a specific disease or aging condition, some unlicensed or even licenced and registered medical practitioners engage in unethical practices of selling unproven stem cell therapy as a magical remedy to desperate",
+      "document_id": "ICMR_Guideline_evidence-based-status-of-sct-for-multiple-sclerosis_e80a42ec",
+      "guideline_title": "Evidence Based Status of SCT for Multiple Sclerosis",
+      "page_number": 2,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_Guideline_evidence-based-status-of-sct-for-multiple-sclerosis_e80a42ec",
+          "guideline_title": "Evidence Based Status of SCT for Multiple Sclerosis",
+          "page_number": 2,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "research in any field, including stem cells, are made aware through a detailed written informed consent process about the experimental nature of the therapy, unproven efficacy and uncertainty regarding the benefits and risks of stem cells, the natural history of the disease, current standard therapy for that disease and any alternative treatments. It is the duty of the research sponsors to provide free of cost medical tests and treatments done as part of stem cell clinical trial and research, in"
+        }
+      ],
+      "properties": {
+        "text": "research in any field, including stem cells, are made aware through a detailed written informed consent process about the experimental nature of the therapy, unproven efficacy and uncertainty regarding the benefits and risks of stem cells, the natural history of the disease, current standard therapy for that disease and any alternative treatments. It is the duty of the research sponsors to provide free of cost medical tests and treatments done as part of stem cell clinical trial and research, including the cost of procuring, storing and using stem cells. Circumventing the route of rigorous research studies to establish the safety and efficacy of a particular type of stem cells for a specific disease or aging condition, some unlicensed or even licenced and registered medical practitioners engage in unethical practices of selling unproven stem cell therapy as a magical remedy to desperate",
+        "status": "extracted"
+      }
+    },
+    {
+      "id": "clinicalchunk:baba55a521d21d4b3f712313",
+      "label": "ClinicalChunk",
+      "name": "families with incurable and potentially fatal diseases with little or no hope of cure from other methods. Desperate patients from around the world including USA and Europe with stricter enforcement of regulations for stem cell use outside clinical trials get lured to stem cell clinics in South America, China, Russia and India. The US FDA and European Medical Agency has warned against this practice through several such advisories. https://www.fda.gov/consumers/consumer-updates/fda-warns-about-stem-cell-therapies https://www.fda.gov/news-events/press-announcements/statement-stem-cell-clinic- permanent-injunction-and-fdas-ongoing-efforts-protect-patients-risks",
+      "document_id": "ICMR_Guideline_evidence-based-status-of-sct-for-multiple-sclerosis_e80a42ec",
+      "guideline_title": "Evidence Based Status of SCT for Multiple Sclerosis",
+      "page_number": 2,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_Guideline_evidence-based-status-of-sct-for-multiple-sclerosis_e80a42ec",
+          "guideline_title": "Evidence Based Status of SCT for Multiple Sclerosis",
+          "page_number": 2,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "families with incurable and potentially fatal diseases with little or no hope of cure from other methods. Desperate patients from around the world including USA and Europe with stricter enforcement of regulations for stem cell use outside clinical trials get lured to stem cell clinics in South America, China, Russia and India. The US FDA and European Medical Agency has warned against this practice through several such advisories. https://www.fda.gov/consumers/consumer-updates/fda-warns-about-ste"
+        }
+      ],
+      "properties": {
+        "text": "families with incurable and potentially fatal diseases with little or no hope of cure from other methods. Desperate patients from around the world including USA and Europe with stricter enforcement of regulations for stem cell use outside clinical trials get lured to stem cell clinics in South America, China, Russia and India. The US FDA and European Medical Agency has warned against this practice through several such advisories. https://www.fda.gov/consumers/consumer-updates/fda-warns-about-stem-cell-therapies https://www.fda.gov/news-events/press-announcements/statement-stem-cell-clinic- permanent-injunction-and-fdas-ongoing-efforts-protect-patients-risks",
+        "status": "extracted"
+      }
+    },
+    {
+      "id": "clinicalchunk:836dbf21e0f74422300a97cd",
+      "label": "ClinicalChunk",
+      "name": "Evidence Based Status of Stem Cell Therapy for Human Diseases - 2021 3 https://www.fda.gov/news-events/press-announcements/federal-court-issues-decision- holding-us-stem-cell-clinics-and-owner-adulterated-and-misbranded-stem Is Stem cell research permitted or encouraged by the governmental agencies? The unethical and unregulated use of stem cells as, often promoted as a magical remedy is not allowed by the government in the developed world and many Low and Middle Income Countries (LMIC) including India. However, considering the incurable nature of many diseases, and the acknowledged potential of stem cells, most countries, including India, encourage and fund scientific, ethical and regulated research in the field of stem cells. The purpose of such research is to obtain safety and efficacy data with the use of a particular type of stem cell in a particular condition. To provide guidance a",
+      "document_id": "ICMR_Guideline_evidence-based-status-of-sct-for-multiple-sclerosis_e80a42ec",
+      "guideline_title": "Evidence Based Status of SCT for Multiple Sclerosis",
+      "page_number": 3,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_Guideline_evidence-based-status-of-sct-for-multiple-sclerosis_e80a42ec",
+          "guideline_title": "Evidence Based Status of SCT for Multiple Sclerosis",
+          "page_number": 3,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Evidence Based Status of Stem Cell Therapy for Human Diseases - 2021 3 https://www.fda.gov/news-events/press-announcements/federal-court-issues-decision- holding-us-stem-cell-clinics-and-owner-adulterated-and-misbranded-stem Is Stem cell research permitted or encouraged by the governmental agencies? The unethical and unregulated use of stem cells as, often promoted as a magical remedy is not allowed by the government in the developed world and many Low and Middle Income Countries (LMIC) includin"
+        }
+      ],
+      "properties": {
+        "text": "Evidence Based Status of Stem Cell Therapy for Human Diseases - 2021 3 https://www.fda.gov/news-events/press-announcements/federal-court-issues-decision- holding-us-stem-cell-clinics-and-owner-adulterated-and-misbranded-stem Is Stem cell research permitted or encouraged by the governmental agencies? The unethical and unregulated use of stem cells as, often promoted as a magical remedy is not allowed by the government in the developed world and many Low and Middle Income Countries (LMIC) including India. However, considering the incurable nature of many diseases, and the acknowledged potential of stem cells, most countries, including India, encourage and fund scientific, ethical and regulated research in the field of stem cells. The purpose of such research is to obtain safety and efficacy data with the use of a particular type of stem cell in a particular condition. To provide guidance a",
+        "status": "extracted"
+      }
+    },
+    {
+      "id": "clinicalchunk:5363b3e363a82cd5f9f8bf41",
+      "label": "ClinicalChunk",
+      "name": "nd to facilitate human research in stem cells, while curbing exploitation of vulnerable patients, the Indian government through the Indian Council of Medical Research (ICMR) has come out with successive National Guidelines in this field since 2007. The most recent National Guidelines for Stem Cell Research with inputs from all stakeholders including various government agencies and regulators, patients, medical and scientific experts and the industry, was released in 2017. These guidelines are revised at regular intervals to incorporate any new evidence for the safety or efficacy of stem cells. https://www.icmr.nic.in/sites/default/files/guidelines/Guidelines_for_stem_cell_research_201 7.pdf Need for National Guidelines for evidence-based use of Stem cells as a routine or standard treatment option: In many countries including India, there is a lack of clarity among patients, and to some e",
+      "document_id": "ICMR_Guideline_evidence-based-status-of-sct-for-multiple-sclerosis_e80a42ec",
+      "guideline_title": "Evidence Based Status of SCT for Multiple Sclerosis",
+      "page_number": 3,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_Guideline_evidence-based-status-of-sct-for-multiple-sclerosis_e80a42ec",
+          "guideline_title": "Evidence Based Status of SCT for Multiple Sclerosis",
+          "page_number": 3,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "nd to facilitate human research in stem cells, while curbing exploitation of vulnerable patients, the Indian government through the Indian Council of Medical Research (ICMR) has come out with successive National Guidelines in this field since 2007. The most recent National Guidelines for Stem Cell Research with inputs from all stakeholders including various government agencies and regulators, patients, medical and scientific experts and the industry, was released in 2017. These guidelines are re"
+        }
+      ],
+      "properties": {
+        "text": "nd to facilitate human research in stem cells, while curbing exploitation of vulnerable patients, the Indian government through the Indian Council of Medical Research (ICMR) has come out with successive National Guidelines in this field since 2007. The most recent National Guidelines for Stem Cell Research with inputs from all stakeholders including various government agencies and regulators, patients, medical and scientific experts and the industry, was released in 2017. These guidelines are revised at regular intervals to incorporate any new evidence for the safety or efficacy of stem cells. https://www.icmr.nic.in/sites/default/files/guidelines/Guidelines_for_stem_cell_research_201 7.pdf Need for National Guidelines for evidence-based use of Stem cells as a routine or standard treatment option: In many countries including India, there is a lack of clarity among patients, and to some e",
+        "status": "extracted"
+      }
+    },
+    {
+      "id": "clinicalchunk:790557d422ab04f5c5be0c38",
+      "label": "ClinicalChunk",
+      "name": "xtent among the medical community, whether stem cell therapy can be considered as a standard treatment option for a specific medical condition or should remain as an unproven experimental approach. There are several reports of increasing use of stem cells therapy for a wide range of diseases, often with little or no scientific evidence of efficacy or cure. Unethical promotions with false claims and misleading advertisements have been widely used to promote unscientific stem cell therapy. Several instances of public exploitation and grievances from members of the public have been received by the ICMR and other government agencies from aggrieved patients describing how they were lured into unproven stem cell therapies. Often the complainants demanded actions to be taken by the regulatory agencies and professional bodies to curb such practices. With this background, the Govt. of India has e",
+      "document_id": "ICMR_Guideline_evidence-based-status-of-sct-for-multiple-sclerosis_e80a42ec",
+      "guideline_title": "Evidence Based Status of SCT for Multiple Sclerosis",
+      "page_number": 3,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_Guideline_evidence-based-status-of-sct-for-multiple-sclerosis_e80a42ec",
+          "guideline_title": "Evidence Based Status of SCT for Multiple Sclerosis",
+          "page_number": 3,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "xtent among the medical community, whether stem cell therapy can be considered as a standard treatment option for a specific medical condition or should remain as an unproven experimental approach. There are several reports of increasing use of stem cells therapy for a wide range of diseases, often with little or no scientific evidence of efficacy or cure. Unethical promotions with false claims and misleading advertisements have been widely used to promote unscientific stem cell therapy. Several"
+        }
+      ],
+      "properties": {
+        "text": "xtent among the medical community, whether stem cell therapy can be considered as a standard treatment option for a specific medical condition or should remain as an unproven experimental approach. There are several reports of increasing use of stem cells therapy for a wide range of diseases, often with little or no scientific evidence of efficacy or cure. Unethical promotions with false claims and misleading advertisements have been widely used to promote unscientific stem cell therapy. Several instances of public exploitation and grievances from members of the public have been received by the ICMR and other government agencies from aggrieved patients describing how they were lured into unproven stem cell therapies. Often the complainants demanded actions to be taken by the regulatory agencies and professional bodies to curb such practices. With this background, the Govt. of India has e",
+        "status": "extracted"
+      }
+    },
+    {
+      "id": "clinicalchunk:dabb6fb2977766d0315e1fab",
+      "label": "ClinicalChunk",
+      "name": "ntrusted the ICMR to frame guidelines on stem cell therapy. In order to develop a scientific and unbiased guideline for evidence based use of stem cell as a routine or standard treatment option in India, the ICMR has solicited opinion from expert clinicians, professional medical societies and through its website from any clinician or member of public to submit level I or level II scientific evidence for clinical efficacy of stem cells in any",
+      "document_id": "ICMR_Guideline_evidence-based-status-of-sct-for-multiple-sclerosis_e80a42ec",
+      "guideline_title": "Evidence Based Status of SCT for Multiple Sclerosis",
+      "page_number": 3,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_Guideline_evidence-based-status-of-sct-for-multiple-sclerosis_e80a42ec",
+          "guideline_title": "Evidence Based Status of SCT for Multiple Sclerosis",
+          "page_number": 3,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "ntrusted the ICMR to frame guidelines on stem cell therapy. In order to develop a scientific and unbiased guideline for evidence based use of stem cell as a routine or standard treatment option in India, the ICMR has solicited opinion from expert clinicians, professional medical societies and through its website from any clinician or member of public to submit level I or level II scientific evidence for clinical efficacy of stem cells in any"
+        }
+      ],
+      "properties": {
+        "text": "ntrusted the ICMR to frame guidelines on stem cell therapy. In order to develop a scientific and unbiased guideline for evidence based use of stem cell as a routine or standard treatment option in India, the ICMR has solicited opinion from expert clinicians, professional medical societies and through its website from any clinician or member of public to submit level I or level II scientific evidence for clinical efficacy of stem cells in any",
+        "status": "extracted"
+      }
+    },
+    {
+      "id": "clinicalchunk:2c5561ab5953301433911ea0",
+      "label": "ClinicalChunk",
+      "name": "Evidence Based Status of Stem Cell Therapy for Human Diseases - 2021 4 disease indications with reference for such evidence from peer reviewed Pubmed indexed medical and scientific journals. https://icmr.nic.in/content/icmr-inviting-level-i-or-level-ii-scientific-evidence-and-grade-or-b- recommendation-use-stem A critical review of the comments and evidence provided by medical experts and their professional societies or any member of the public and the scientific literature was done to draft guidelines and statements for evidence-based use of stem cell therapy. Statements have been prepared for individual diseases or groups of diseases or conditions on the “EVIDENCE BASED STATUS FOR THE USE OF STEM CELLS IN (Disease condition)”. In these statements the first section is for the public and patients using layman terms while the second section is for doctors, scientists and allied healthcare",
+      "document_id": "ICMR_Guideline_evidence-based-status-of-sct-for-multiple-sclerosis_e80a42ec",
+      "guideline_title": "Evidence Based Status of SCT for Multiple Sclerosis",
+      "page_number": 4,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_Guideline_evidence-based-status-of-sct-for-multiple-sclerosis_e80a42ec",
+          "guideline_title": "Evidence Based Status of SCT for Multiple Sclerosis",
+          "page_number": 4,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Evidence Based Status of Stem Cell Therapy for Human Diseases - 2021 4 disease indications with reference for such evidence from peer reviewed Pubmed indexed medical and scientific journals. https://icmr.nic.in/content/icmr-inviting-level-i-or-level-ii-scientific-evidence-and-grade-or-b- recommendation-use-stem A critical review of the comments and evidence provided by medical experts and their professional societies or any member of the public and the scientific literature was done to draft gui"
+        }
+      ],
+      "properties": {
+        "text": "Evidence Based Status of Stem Cell Therapy for Human Diseases - 2021 4 disease indications with reference for such evidence from peer reviewed Pubmed indexed medical and scientific journals. https://icmr.nic.in/content/icmr-inviting-level-i-or-level-ii-scientific-evidence-and-grade-or-b- recommendation-use-stem A critical review of the comments and evidence provided by medical experts and their professional societies or any member of the public and the scientific literature was done to draft guidelines and statements for evidence-based use of stem cell therapy. Statements have been prepared for individual diseases or groups of diseases or conditions on the “EVIDENCE BASED STATUS FOR THE USE OF STEM CELLS IN (Disease condition)”. In these statements the first section is for the public and patients using layman terms while the second section is for doctors, scientists and allied healthcare",
+        "status": "extracted"
+      }
+    },
+    {
+      "id": "clinicalchunk:971cf693e1ee2102eeeb5eb5",
+      "label": "ClinicalChunk",
+      "name": "professionals providing major research studies in the scientific literature, scientific level of evidence and a summary recommendation based on the current scientific evidence. International Society for Stem Cell Research (ISSCR) The International Society for Stem Cell Research (https://www.isscr.org/) is the leading professional organization of stem cell scientists and represents over 4,000 members in 67 countries including India. Like ICMR in India, FDA in USA, EMA in Europe, this international society also felt the urgent need to address the growing public concern regarding the unscientific or unethical use of stem cell therapy. The ISSCR has also issued a statement on reporting false marketing claims and adverse events from clinics offering unapproved stem cell therapies. https://www.closerlookatstemcells.org/patient-resources/how-to-report-false-marketing- claims-and-adverse-events",
+      "document_id": "ICMR_Guideline_evidence-based-status-of-sct-for-multiple-sclerosis_e80a42ec",
+      "guideline_title": "Evidence Based Status of SCT for Multiple Sclerosis",
+      "page_number": 4,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_Guideline_evidence-based-status-of-sct-for-multiple-sclerosis_e80a42ec",
+          "guideline_title": "Evidence Based Status of SCT for Multiple Sclerosis",
+          "page_number": 4,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "professionals providing major research studies in the scientific literature, scientific level of evidence and a summary recommendation based on the current scientific evidence. International Society for Stem Cell Research (ISSCR) The International Society for Stem Cell Research (https://www.isscr.org/) is the leading professional organization of stem cell scientists and represents over 4,000 members in 67 countries including India. Like ICMR in India, FDA in USA, EMA in Europe, this internationa"
+        }
+      ],
+      "properties": {
+        "text": "professionals providing major research studies in the scientific literature, scientific level of evidence and a summary recommendation based on the current scientific evidence. International Society for Stem Cell Research (ISSCR) The International Society for Stem Cell Research (https://www.isscr.org/) is the leading professional organization of stem cell scientists and represents over 4,000 members in 67 countries including India. Like ICMR in India, FDA in USA, EMA in Europe, this international society also felt the urgent need to address the growing public concern regarding the unscientific or unethical use of stem cell therapy. The ISSCR has also issued a statement on reporting false marketing claims and adverse events from clinics offering unapproved stem cell therapies. https://www.closerlookatstemcells.org/patient-resources/how-to-report-false-marketing- claims-and-adverse-events",
+        "status": "extracted"
+      }
+    },
+    {
+      "id": "clinicalchunk:453c7be482da41cccf312082",
+      "label": "ClinicalChunk",
+      "name": "-from-clinics-offering-unapproved-stem-cell-therapies/. In parallel with the ICMR initiative and public advertisement inviting comments and evidence for stem cell use from public and medical professionals, the ISSCR has also come out with factsheets on current status of stem cell use. The ISSCR document highlights that other than Hematopoietic stem cell (also called Bone Marrow) transplant for certain haematological or immune system disorder, the “list of diseases for which stem cell treatments have been proven to be beneficial and/or have obtained regulatory approval for use is still very short” and that “some bone, skin and corneal (eye) injuries and diseases can be treated by grafting or implanting tissues in which stem cells are essential for the healing process”. The ISSCR cautions that “However, clinics around the world continue to provide unproven stem cell treatments and often ma",
+      "document_id": "ICMR_Guideline_evidence-based-status-of-sct-for-multiple-sclerosis_e80a42ec",
+      "guideline_title": "Evidence Based Status of SCT for Multiple Sclerosis",
+      "page_number": 4,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_Guideline_evidence-based-status-of-sct-for-multiple-sclerosis_e80a42ec",
+          "guideline_title": "Evidence Based Status of SCT for Multiple Sclerosis",
+          "page_number": 4,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "-from-clinics-offering-unapproved-stem-cell-therapies/. In parallel with the ICMR initiative and public advertisement inviting comments and evidence for stem cell use from public and medical professionals, the ISSCR has also come out with factsheets on current status of stem cell use. The ISSCR document highlights that other than Hematopoietic stem cell (also called Bone Marrow) transplant for certain haematological or immune system disorder, the “list of diseases for which stem cell treatments "
+        }
+      ],
+      "properties": {
+        "text": "-from-clinics-offering-unapproved-stem-cell-therapies/. In parallel with the ICMR initiative and public advertisement inviting comments and evidence for stem cell use from public and medical professionals, the ISSCR has also come out with factsheets on current status of stem cell use. The ISSCR document highlights that other than Hematopoietic stem cell (also called Bone Marrow) transplant for certain haematological or immune system disorder, the “list of diseases for which stem cell treatments have been proven to be beneficial and/or have obtained regulatory approval for use is still very short” and that “some bone, skin and corneal (eye) injuries and diseases can be treated by grafting or implanting tissues in which stem cells are essential for the healing process”. The ISSCR cautions that “However, clinics around the world continue to provide unproven stem cell treatments and often ma",
+        "status": "extracted"
+      }
+    },
+    {
+      "id": "clinicalchunk:5a34a71d119c1f5bef1b69df",
+      "label": "ClinicalChunk",
+      "name": "rket them as cures for a variety of diseases and conditions without sound scientific",
+      "document_id": "ICMR_Guideline_evidence-based-status-of-sct-for-multiple-sclerosis_e80a42ec",
+      "guideline_title": "Evidence Based Status of SCT for Multiple Sclerosis",
+      "page_number": 4,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_Guideline_evidence-based-status-of-sct-for-multiple-sclerosis_e80a42ec",
+          "guideline_title": "Evidence Based Status of SCT for Multiple Sclerosis",
+          "page_number": 4,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "rket them as cures for a variety of diseases and conditions without sound scientific"
+        }
+      ],
+      "properties": {
+        "text": "rket them as cures for a variety of diseases and conditions without sound scientific",
+        "status": "extracted"
+      }
+    },
+    {
+      "id": "clinicalchunk:332f91e0d46e9037282262d8",
+      "label": "ClinicalChunk",
+      "name": "Evidence Based Status of Stem Cell Therapy for Human Diseases - 2021 5 evidence or regulatory approval. These so-called treatments have, in some cases, caused patients great harm physically, and at great expense financially”. https://www.isscr.org/professional-resources/scientific-professional-resources/disease-fact- sheets https://www.isscr.org/scientific-clinical-resources/disease-fact- sheetshttps://www.closerlookatstemcells.org/2020/01/14/truths-around-stem-cell-treatments/ The ISSCR concise factsheets provide the current state of stem cell science for specific diseases, including background on the disease, rationale for using cell-based therapies, evidence for specific approaches and current status of the field with respect to clinical trials. A total of 11 conditions have been covered so far. 1. Age-related macular degeneration 2. Amyotrophic lateral sclerosis 3. Chronic obstructiv",
+      "document_id": "ICMR_Guideline_evidence-based-status-of-sct-for-multiple-sclerosis_e80a42ec",
+      "guideline_title": "Evidence Based Status of SCT for Multiple Sclerosis",
+      "page_number": 5,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_Guideline_evidence-based-status-of-sct-for-multiple-sclerosis_e80a42ec",
+          "guideline_title": "Evidence Based Status of SCT for Multiple Sclerosis",
+          "page_number": 5,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Evidence Based Status of Stem Cell Therapy for Human Diseases - 2021 5 evidence or regulatory approval. These so-called treatments have, in some cases, caused patients great harm physically, and at great expense financially”. https://www.isscr.org/professional-resources/scientific-professional-resources/disease-fact- sheets https://www.isscr.org/scientific-clinical-resources/disease-fact- sheetshttps://www.closerlookatstemcells.org/2020/01/14/truths-around-stem-cell-treatments/ The ISSCR concise"
+        }
+      ],
+      "properties": {
+        "text": "Evidence Based Status of Stem Cell Therapy for Human Diseases - 2021 5 evidence or regulatory approval. These so-called treatments have, in some cases, caused patients great harm physically, and at great expense financially”. https://www.isscr.org/professional-resources/scientific-professional-resources/disease-fact- sheets https://www.isscr.org/scientific-clinical-resources/disease-fact- sheetshttps://www.closerlookatstemcells.org/2020/01/14/truths-around-stem-cell-treatments/ The ISSCR concise factsheets provide the current state of stem cell science for specific diseases, including background on the disease, rationale for using cell-based therapies, evidence for specific approaches and current status of the field with respect to clinical trials. A total of 11 conditions have been covered so far. 1. Age-related macular degeneration 2. Amyotrophic lateral sclerosis 3. Chronic obstructiv",
+        "status": "extracted"
+      }
+    },
+    {
+      "id": "clinicalchunk:4fa541979207e284b8de07b3",
+      "label": "ClinicalChunk",
+      "name": "e pulmonary disease 4. Diabetes 5. Huntington's disease 6. Liver disease 7. Multiple sclerosis 8. Myocardial infarction / Heart failure 9. Osteoarthritis 10. Parkinson's disease 11. Paediatric leukodystrophies",
+      "document_id": "ICMR_Guideline_evidence-based-status-of-sct-for-multiple-sclerosis_e80a42ec",
+      "guideline_title": "Evidence Based Status of SCT for Multiple Sclerosis",
+      "page_number": 5,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_Guideline_evidence-based-status-of-sct-for-multiple-sclerosis_e80a42ec",
+          "guideline_title": "Evidence Based Status of SCT for Multiple Sclerosis",
+          "page_number": 5,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "e pulmonary disease 4. Diabetes 5. Huntington's disease 6. Liver disease 7. Multiple sclerosis 8. Myocardial infarction / Heart failure 9. Osteoarthritis 10. Parkinson's disease 11. Paediatric leukodystrophies"
+        }
+      ],
+      "properties": {
+        "text": "e pulmonary disease 4. Diabetes 5. Huntington's disease 6. Liver disease 7. Multiple sclerosis 8. Myocardial infarction / Heart failure 9. Osteoarthritis 10. Parkinson's disease 11. Paediatric leukodystrophies",
+        "status": "extracted"
+      }
+    },
+    {
+      "id": "disease:chronic-obstructive-pulmonary-disease",
+      "label": "Disease",
+      "name": "chronic obstructive pulmonary disease",
+      "document_id": "ICMR_Guideline_evidence-based-status-of-sct-for-multiple-sclerosis_e80a42ec",
+      "guideline_title": "Evidence Based Status of SCT for Multiple Sclerosis",
+      "page_number": 5,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_Guideline_evidence-based-status-of-sct-for-multiple-sclerosis_e80a42ec",
+          "guideline_title": "Evidence Based Status of SCT for Multiple Sclerosis",
+          "page_number": 5,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Chronic obstructive pulmonary disease"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "disease:myocardial-infarction",
+      "label": "Disease",
+      "name": "myocardial infarction",
+      "document_id": "ICMR_Guideline_evidence-based-status-of-sct-for-multiple-sclerosis_e80a42ec",
+      "guideline_title": "Evidence Based Status of SCT for Multiple Sclerosis",
+      "page_number": 5,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_Guideline_evidence-based-status-of-sct-for-multiple-sclerosis_e80a42ec",
+          "guideline_title": "Evidence Based Status of SCT for Multiple Sclerosis",
+          "page_number": 5,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Myocardial infarction / Heart failure"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "disease:heart-failure",
+      "label": "Disease",
+      "name": "heart failure",
+      "document_id": "ICMR_Guideline_evidence-based-status-of-sct-for-multiple-sclerosis_e80a42ec",
+      "guideline_title": "Evidence Based Status of SCT for Multiple Sclerosis",
+      "page_number": 5,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_Guideline_evidence-based-status-of-sct-for-multiple-sclerosis_e80a42ec",
+          "guideline_title": "Evidence Based Status of SCT for Multiple Sclerosis",
+          "page_number": 5,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Myocardial infarction / Heart failure"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "clinicalchunk:0bc58830ee473a5380fe00be",
+      "label": "ClinicalChunk",
+      "name": "Evidence Based Status of Stem Cell Therapy for Human Diseases - 2021 6 Evidence Based Status of Use of Stem Cells in Multiple Sclerosis (MS) A. Information for public and patients What is Multiple Sclerosis (MS)? Multiple sclerosis (MS) is an autoimmune disease due to breakdown of immunological tolerance toward the central nervous system. MS is initially characterized by repeated acute attacks of focal inflammation causing neurologic events called relapses, characterized by the development of neurological disabilities and lesions in MRI Brain. As the acute inflammation resolves over the course of several weeks, neurologic symptoms may partially or completely resolve. Over time, these attacks tend to occur less frequently, and patients experience progression, an accumulation of long-lasting disabilities from the consequences of repeated damage to the central nervous system. What is the tr",
+      "document_id": "ICMR_Guideline_evidence-based-status-of-sct-for-multiple-sclerosis_e80a42ec",
+      "guideline_title": "Evidence Based Status of SCT for Multiple Sclerosis",
+      "page_number": 6,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_Guideline_evidence-based-status-of-sct-for-multiple-sclerosis_e80a42ec",
+          "guideline_title": "Evidence Based Status of SCT for Multiple Sclerosis",
+          "page_number": 6,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Evidence Based Status of Stem Cell Therapy for Human Diseases - 2021 6 Evidence Based Status of Use of Stem Cells in Multiple Sclerosis (MS) A. Information for public and patients What is Multiple Sclerosis (MS)? Multiple sclerosis (MS) is an autoimmune disease due to breakdown of immunological tolerance toward the central nervous system. MS is initially characterized by repeated acute attacks of focal inflammation causing neurologic events called relapses, characterized by the development of ne"
+        }
+      ],
+      "properties": {
+        "text": "Evidence Based Status of Stem Cell Therapy for Human Diseases - 2021 6 Evidence Based Status of Use of Stem Cells in Multiple Sclerosis (MS) A. Information for public and patients What is Multiple Sclerosis (MS)? Multiple sclerosis (MS) is an autoimmune disease due to breakdown of immunological tolerance toward the central nervous system. MS is initially characterized by repeated acute attacks of focal inflammation causing neurologic events called relapses, characterized by the development of neurological disabilities and lesions in MRI Brain. As the acute inflammation resolves over the course of several weeks, neurologic symptoms may partially or completely resolve. Over time, these attacks tend to occur less frequently, and patients experience progression, an accumulation of long-lasting disabilities from the consequences of repeated damage to the central nervous system. What is the tr",
+        "status": "extracted"
+      }
+    },
+    {
+      "id": "clinicalchunk:c54b854568d845763f1b9ffc",
+      "label": "ClinicalChunk",
+      "name": "eatment of MS? At present, there is no cure for MS. Acute attacks are treated with steroids though they do not affect the course of the disease. Several drugs are used to treat various forms of MS. They act by decreasing attack frequency/severity, delaying disease progression or treating relapses. Some drugs are taken intravenously, some by infusion, and some oral. All drugs should be prescribed and closely monitored by specially trained physicians, as some medications have serious side effects. Symptomatic treatment consists of treatment of spasticity (increased stiffness of muscles), urinary symptoms, psychological symptoms and physiotherapy. Have stem cells been used in MS? Along with disease modifying therapies, supportive therapies and rehabilitation, few studies have reported their experience with the use of different types of stem cells for patients with MS. From the published stu",
+      "document_id": "ICMR_Guideline_evidence-based-status-of-sct-for-multiple-sclerosis_e80a42ec",
+      "guideline_title": "Evidence Based Status of SCT for Multiple Sclerosis",
+      "page_number": 6,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_Guideline_evidence-based-status-of-sct-for-multiple-sclerosis_e80a42ec",
+          "guideline_title": "Evidence Based Status of SCT for Multiple Sclerosis",
+          "page_number": 6,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "eatment of MS? At present, there is no cure for MS. Acute attacks are treated with steroids though they do not affect the course of the disease. Several drugs are used to treat various forms of MS. They act by decreasing attack frequency/severity, delaying disease progression or treating relapses. Some drugs are taken intravenously, some by infusion, and some oral. All drugs should be prescribed and closely monitored by specially trained physicians, as some medications have serious side effects."
+        }
+      ],
+      "properties": {
+        "text": "eatment of MS? At present, there is no cure for MS. Acute attacks are treated with steroids though they do not affect the course of the disease. Several drugs are used to treat various forms of MS. They act by decreasing attack frequency/severity, delaying disease progression or treating relapses. Some drugs are taken intravenously, some by infusion, and some oral. All drugs should be prescribed and closely monitored by specially trained physicians, as some medications have serious side effects. Symptomatic treatment consists of treatment of spasticity (increased stiffness of muscles), urinary symptoms, psychological symptoms and physiotherapy. Have stem cells been used in MS? Along with disease modifying therapies, supportive therapies and rehabilitation, few studies have reported their experience with the use of different types of stem cells for patients with MS. From the published stu",
+        "status": "extracted"
+      }
+    },
+    {
+      "id": "clinicalchunk:3a8a4168beb01af86e1b7ffd",
+      "label": "ClinicalChunk",
+      "name": "dies, websites and other sources, it has come to our knowledge that many Indian patients with MS have been offered different types of stem cell therapies within and outside clinical trial / research. ICMR with inputs from medical specialists in this field has reviewed the existing scientific and medical literature and submissions from practicing doctors and their professional societies regarding any evidence-based safety and efficacy of stem cells in MS. Critical review of the studies reported so far do not support the use of stem cell therapy over and above the disease modifying treatment, behavioural and supportive therapies for MS RECOMMENDATIONS (2021) Based on a critical review of the available scientific evidence by the ICMR experts, stem cell therapy should NOT be offered as a standard or routine therapy to patients with MS. These",
+      "document_id": "ICMR_Guideline_evidence-based-status-of-sct-for-multiple-sclerosis_e80a42ec",
+      "guideline_title": "Evidence Based Status of SCT for Multiple Sclerosis",
+      "page_number": 6,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_Guideline_evidence-based-status-of-sct-for-multiple-sclerosis_e80a42ec",
+          "guideline_title": "Evidence Based Status of SCT for Multiple Sclerosis",
+          "page_number": 6,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "dies, websites and other sources, it has come to our knowledge that many Indian patients with MS have been offered different types of stem cell therapies within and outside clinical trial / research. ICMR with inputs from medical specialists in this field has reviewed the existing scientific and medical literature and submissions from practicing doctors and their professional societies regarding any evidence-based safety and efficacy of stem cells in MS. Critical review of the studies reported s"
+        }
+      ],
+      "properties": {
+        "text": "dies, websites and other sources, it has come to our knowledge that many Indian patients with MS have been offered different types of stem cell therapies within and outside clinical trial / research. ICMR with inputs from medical specialists in this field has reviewed the existing scientific and medical literature and submissions from practicing doctors and their professional societies regarding any evidence-based safety and efficacy of stem cells in MS. Critical review of the studies reported so far do not support the use of stem cell therapy over and above the disease modifying treatment, behavioural and supportive therapies for MS RECOMMENDATIONS (2021) Based on a critical review of the available scientific evidence by the ICMR experts, stem cell therapy should NOT be offered as a standard or routine therapy to patients with MS. These",
+        "status": "extracted"
+      }
+    },
+    {
+      "id": "diagnostictest:magnetic-resonance-imaging",
+      "label": "DiagnosticTest",
+      "name": "magnetic resonance imaging",
+      "document_id": "ICMR_Guideline_evidence-based-status-of-sct-for-multiple-sclerosis_e80a42ec",
+      "guideline_title": "Evidence Based Status of SCT for Multiple Sclerosis",
+      "page_number": 6,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_Guideline_evidence-based-status-of-sct-for-multiple-sclerosis_e80a42ec",
+          "guideline_title": "Evidence Based Status of SCT for Multiple Sclerosis",
+          "page_number": 6,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "development of neurological disabilities and lesions in MRI Brain. As the acute inflammation"
+        },
+        {
+          "document_id": "ICMR_Guideline_evidence-based-status-of-sct-for-multiple-sclerosis_e80a42ec",
+          "guideline_title": "Evidence Based Status of SCT for Multiple Sclerosis",
+          "page_number": 8,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "activity, including fewer relapses, improved MRI lesion load, higher proportion of patients"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "treatment:physiotherapy",
+      "label": "Treatment",
+      "name": "physiotherapy",
+      "document_id": "ICMR_Guideline_evidence-based-status-of-sct-for-multiple-sclerosis_e80a42ec",
+      "guideline_title": "Evidence Based Status of SCT for Multiple Sclerosis",
+      "page_number": 6,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_Guideline_evidence-based-status-of-sct-for-multiple-sclerosis_e80a42ec",
+          "guideline_title": "Evidence Based Status of SCT for Multiple Sclerosis",
+          "page_number": 6,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "physiotherapy."
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "clinicalchunk:fd348d91592fcbcd83d641dc",
+      "label": "ClinicalChunk",
+      "name": "Evidence Based Status of Stem Cell Therapy for Human Diseases - 2021 7 guidelines will be periodically reviewed for any new evidence showing benefit or harm with the use of stem cells for MS. CAUTIONARY NOTE From various websites and other sources, it has come to our knowledge that some doctors and clinics in India continue to offer stem cells as a standard treatment option to MS patients outside the purview of regulated and approved clinical trials. Patients with MS from India and those coming from outside India should be aware that any type of stem cell therapy for MS should be offered only as part of ongoing clinical trials that have all the approvals from the regulatory authorities in India. These trials should follow the national guidelines on stem cell research(https://www.icmr.nic.in/sites/default/files/guidelines/Guidelines_for_stem_cell_rese arch_2017.pdf). As part of regulated",
+      "document_id": "ICMR_Guideline_evidence-based-status-of-sct-for-multiple-sclerosis_e80a42ec",
+      "guideline_title": "Evidence Based Status of SCT for Multiple Sclerosis",
+      "page_number": 7,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_Guideline_evidence-based-status-of-sct-for-multiple-sclerosis_e80a42ec",
+          "guideline_title": "Evidence Based Status of SCT for Multiple Sclerosis",
+          "page_number": 7,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Evidence Based Status of Stem Cell Therapy for Human Diseases - 2021 7 guidelines will be periodically reviewed for any new evidence showing benefit or harm with the use of stem cells for MS. CAUTIONARY NOTE From various websites and other sources, it has come to our knowledge that some doctors and clinics in India continue to offer stem cells as a standard treatment option to MS patients outside the purview of regulated and approved clinical trials. Patients with MS from India and those coming "
+        }
+      ],
+      "properties": {
+        "text": "Evidence Based Status of Stem Cell Therapy for Human Diseases - 2021 7 guidelines will be periodically reviewed for any new evidence showing benefit or harm with the use of stem cells for MS. CAUTIONARY NOTE From various websites and other sources, it has come to our knowledge that some doctors and clinics in India continue to offer stem cells as a standard treatment option to MS patients outside the purview of regulated and approved clinical trials. Patients with MS from India and those coming from outside India should be aware that any type of stem cell therapy for MS should be offered only as part of ongoing clinical trials that have all the approvals from the regulatory authorities in India. These trials should follow the national guidelines on stem cell research(https://www.icmr.nic.in/sites/default/files/guidelines/Guidelines_for_stem_cell_rese arch_2017.pdf). As part of regulated",
+        "status": "extracted"
+      }
+    },
+    {
+      "id": "clinicalchunk:9efb9be6aec3e564573a599d",
+      "label": "ClinicalChunk",
+      "name": "clinical trials, patients should be closely monitored not only for objective measures of clinical benefit but also for any possible harms with use of stem cells. As per the ICMR National Bioethics guidelines 2017 (https://www.icmr.nic.in/sites/default/files/guidelines/ICMR_Ethical_Guidelines_2017.pdf) clinical trial participants should have read and signed the informed consent form which explains them standard and alternative therapies, possible benefits and harms due to experimental treatments like stem cell therapy. Participants should not be made to pay for any expenses incurred beyond routine clinical care and which are research related including tests, investigations and any interventions (such as stem cells). This is applicable to all participants, including those in comparator/control groups. Participants in a clinical trial should be provided compensation in the event of any harm",
+      "document_id": "ICMR_Guideline_evidence-based-status-of-sct-for-multiple-sclerosis_e80a42ec",
+      "guideline_title": "Evidence Based Status of SCT for Multiple Sclerosis",
+      "page_number": 7,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_Guideline_evidence-based-status-of-sct-for-multiple-sclerosis_e80a42ec",
+          "guideline_title": "Evidence Based Status of SCT for Multiple Sclerosis",
+          "page_number": 7,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "clinical trials, patients should be closely monitored not only for objective measures of clinical benefit but also for any possible harms with use of stem cells. As per the ICMR National Bioethics guidelines 2017 (https://www.icmr.nic.in/sites/default/files/guidelines/ICMR_Ethical_Guidelines_2017.pdf) clinical trial participants should have read and signed the informed consent form which explains them standard and alternative therapies, possible benefits and harms due to experimental treatments "
+        }
+      ],
+      "properties": {
+        "text": "clinical trials, patients should be closely monitored not only for objective measures of clinical benefit but also for any possible harms with use of stem cells. As per the ICMR National Bioethics guidelines 2017 (https://www.icmr.nic.in/sites/default/files/guidelines/ICMR_Ethical_Guidelines_2017.pdf) clinical trial participants should have read and signed the informed consent form which explains them standard and alternative therapies, possible benefits and harms due to experimental treatments like stem cell therapy. Participants should not be made to pay for any expenses incurred beyond routine clinical care and which are research related including tests, investigations and any interventions (such as stem cells). This is applicable to all participants, including those in comparator/control groups. Participants in a clinical trial should be provided compensation in the event of any harm",
+        "status": "extracted"
+      }
+    },
+    {
+      "id": "clinicalchunk:3d85b34546fefee127ec2d6a",
+      "label": "ClinicalChunk",
+      "name": "or permanent injury or death due to the use of experimental stem cell therapy. B. Information for Medical / Scientific / Allied Health Professional The diagnosis of MS is made after a detailed neurological and neuroimaging evaluation, after ruling out many conditions which can mimic MS. There are no established causes of MS and it is an active area of research. Patients with MS are managed with disease modifying therapies, supportive care, rehabilitation and management of complications. Several studies have been reported on the use of stem cells in this condition. Many Indian patients with MS have also been offered different types of stem cell therapies as part of research studies and also as a standard treatment option which is outside the purview of approved clinical trial. ICMR with inputs from experts in this field has reviewed the existing scientific and medical literature and subm",
+      "document_id": "ICMR_Guideline_evidence-based-status-of-sct-for-multiple-sclerosis_e80a42ec",
+      "guideline_title": "Evidence Based Status of SCT for Multiple Sclerosis",
+      "page_number": 7,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_Guideline_evidence-based-status-of-sct-for-multiple-sclerosis_e80a42ec",
+          "guideline_title": "Evidence Based Status of SCT for Multiple Sclerosis",
+          "page_number": 7,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "or permanent injury or death due to the use of experimental stem cell therapy. B. Information for Medical / Scientific / Allied Health Professional The diagnosis of MS is made after a detailed neurological and neuroimaging evaluation, after ruling out many conditions which can mimic MS. There are no established causes of MS and it is an active area of research. Patients with MS are managed with disease modifying therapies, supportive care, rehabilitation and management of complications. Several "
+        }
+      ],
+      "properties": {
+        "text": "or permanent injury or death due to the use of experimental stem cell therapy. B. Information for Medical / Scientific / Allied Health Professional The diagnosis of MS is made after a detailed neurological and neuroimaging evaluation, after ruling out many conditions which can mimic MS. There are no established causes of MS and it is an active area of research. Patients with MS are managed with disease modifying therapies, supportive care, rehabilitation and management of complications. Several studies have been reported on the use of stem cells in this condition. Many Indian patients with MS have also been offered different types of stem cell therapies as part of research studies and also as a standard treatment option which is outside the purview of approved clinical trial. ICMR with inputs from experts in this field has reviewed the existing scientific and medical literature and subm",
+        "status": "extracted"
+      }
+    },
+    {
+      "id": "clinicalchunk:ec656631a16087ffd01c98b9",
+      "label": "ClinicalChunk",
+      "name": "issions from practicing doctors and their professional societies regarding level of evidence for efficacy and safety of stem cells in MS. A critical review of the published human studies that are either randomized controlled trials or have been submitted in response to the ICMR call for Level I/II evidence supporting the use of stem cells in MS has been undertaken. Summary of some representative studies is outlined below:",
+      "document_id": "ICMR_Guideline_evidence-based-status-of-sct-for-multiple-sclerosis_e80a42ec",
+      "guideline_title": "Evidence Based Status of SCT for Multiple Sclerosis",
+      "page_number": 7,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_Guideline_evidence-based-status-of-sct-for-multiple-sclerosis_e80a42ec",
+          "guideline_title": "Evidence Based Status of SCT for Multiple Sclerosis",
+          "page_number": 7,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "issions from practicing doctors and their professional societies regarding level of evidence for efficacy and safety of stem cells in MS. A critical review of the published human studies that are either randomized controlled trials or have been submitted in response to the ICMR call for Level I/II evidence supporting the use of stem cells in MS has been undertaken. Summary of some representative studies is outlined below:"
+        }
+      ],
+      "properties": {
+        "text": "issions from practicing doctors and their professional societies regarding level of evidence for efficacy and safety of stem cells in MS. A critical review of the published human studies that are either randomized controlled trials or have been submitted in response to the ICMR call for Level I/II evidence supporting the use of stem cells in MS has been undertaken. Summary of some representative studies is outlined below:",
+        "status": "extracted"
+      }
+    },
+    {
+      "id": "treatment:supportive-care",
+      "label": "Treatment",
+      "name": "supportive care",
+      "document_id": "ICMR_Guideline_evidence-based-status-of-sct-for-multiple-sclerosis_e80a42ec",
+      "guideline_title": "Evidence Based Status of SCT for Multiple Sclerosis",
+      "page_number": 7,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_Guideline_evidence-based-status-of-sct-for-multiple-sclerosis_e80a42ec",
+          "guideline_title": "Evidence Based Status of SCT for Multiple Sclerosis",
+          "page_number": 7,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "supportive care, rehabilitation and management of complications. Several studies have been"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "clinicalchunk:2f1f5865558f0e9ba03be046",
+      "label": "ClinicalChunk",
+      "name": "Evidence Based Status of Stem Cell Therapy for Human Diseases - 2021 8 Autologous hematopoietic stem cell transplantation (HSCT) have been studied to improve outcomes in aggressive MS. A randomised controlled trial of 110 patients with MS whose disease remained immunologically active despite treatment with DMT compared outcomes following treatment with either HSCT or a different conventional DMT selected by the treating neurologist. The study focused on whether HSCT offers an advantage by preventing development or worsening of permanent disability over a 5-year follow-up period. A validated EDSS scale was used to assess the outcome. The authors found that clinically significant progression occurred much less frequently in the HSCT-treated group compared with the DMT- treated group. Further- more, the benefit of HSCT was apparent in other measures of disease activity, including fewer rela",
+      "document_id": "ICMR_Guideline_evidence-based-status-of-sct-for-multiple-sclerosis_e80a42ec",
+      "guideline_title": "Evidence Based Status of SCT for Multiple Sclerosis",
+      "page_number": 8,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_Guideline_evidence-based-status-of-sct-for-multiple-sclerosis_e80a42ec",
+          "guideline_title": "Evidence Based Status of SCT for Multiple Sclerosis",
+          "page_number": 8,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Evidence Based Status of Stem Cell Therapy for Human Diseases - 2021 8 Autologous hematopoietic stem cell transplantation (HSCT) have been studied to improve outcomes in aggressive MS. A randomised controlled trial of 110 patients with MS whose disease remained immunologically active despite treatment with DMT compared outcomes following treatment with either HSCT or a different conventional DMT selected by the treating neurologist. The study focused on whether HSCT offers an advantage by preven"
+        }
+      ],
+      "properties": {
+        "text": "Evidence Based Status of Stem Cell Therapy for Human Diseases - 2021 8 Autologous hematopoietic stem cell transplantation (HSCT) have been studied to improve outcomes in aggressive MS. A randomised controlled trial of 110 patients with MS whose disease remained immunologically active despite treatment with DMT compared outcomes following treatment with either HSCT or a different conventional DMT selected by the treating neurologist. The study focused on whether HSCT offers an advantage by preventing development or worsening of permanent disability over a 5-year follow-up period. A validated EDSS scale was used to assess the outcome. The authors found that clinically significant progression occurred much less frequently in the HSCT-treated group compared with the DMT- treated group. Further- more, the benefit of HSCT was apparent in other measures of disease activity, including fewer rela",
+        "status": "extracted"
+      }
+    },
+    {
+      "id": "clinicalchunk:3855f93eb2c7a87c5d52ed04",
+      "label": "ClinicalChunk",
+      "name": "pses, improved MRI lesion load, higher proportion of patients maintaining no evidence of disease activity, and better quality of life. However, this is a preliminary study and further research is needed to replicate these findings and to assess long- term outcomes and safety. Till then, the current evidence does not support the routine use of stem cell therapy in Multiple Sclerosis. Hence stem cell therapy should not be offered as one of the standard or routine therapy to patients with MS. Use of any type of stem cell in MS should therefore be restricted to rigorously designed and executed clinical trials which are initiated after obtaining approval from all regulatory authorities in India, follow the national guidelines and are closely monitored for the possibility of any harm to the patients by the use of stem cell. Participants of any such trials should have read and signed the inform",
+      "document_id": "ICMR_Guideline_evidence-based-status-of-sct-for-multiple-sclerosis_e80a42ec",
+      "guideline_title": "Evidence Based Status of SCT for Multiple Sclerosis",
+      "page_number": 8,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_Guideline_evidence-based-status-of-sct-for-multiple-sclerosis_e80a42ec",
+          "guideline_title": "Evidence Based Status of SCT for Multiple Sclerosis",
+          "page_number": 8,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "pses, improved MRI lesion load, higher proportion of patients maintaining no evidence of disease activity, and better quality of life. However, this is a preliminary study and further research is needed to replicate these findings and to assess long- term outcomes and safety. Till then, the current evidence does not support the routine use of stem cell therapy in Multiple Sclerosis. Hence stem cell therapy should not be offered as one of the standard or routine therapy to patients with MS. Use o"
+        }
+      ],
+      "properties": {
+        "text": "pses, improved MRI lesion load, higher proportion of patients maintaining no evidence of disease activity, and better quality of life. However, this is a preliminary study and further research is needed to replicate these findings and to assess long- term outcomes and safety. Till then, the current evidence does not support the routine use of stem cell therapy in Multiple Sclerosis. Hence stem cell therapy should not be offered as one of the standard or routine therapy to patients with MS. Use of any type of stem cell in MS should therefore be restricted to rigorously designed and executed clinical trials which are initiated after obtaining approval from all regulatory authorities in India, follow the national guidelines and are closely monitored for the possibility of any harm to the patients by the use of stem cell. Participants of any such trials should have read and signed the inform",
+        "status": "extracted"
+      }
+    },
+    {
+      "id": "clinicalchunk:54a13d7f2beed193b9a75d1e",
+      "label": "ClinicalChunk",
+      "name": "ed consent form which has to clearly explain the alternative therapies, the design and phase of the clinical trial, possible benefit and harm due to stem cell therapy and what compensation will be provided to the patient or the family in the event of any harm or permanent injury or death due to the use of experimental stem cell therapy. Multiple Sclerosis S.No Publications and Author’s conclusions or critique i Effect of nonmyeloablative hematopoietic stem cell transplantation vs continued disease- modifying therapy on disease progression in patients with relapsing-remitting multiple sclerosis: a randomized clinical trial [published January 15, 2019]. JAMA. Burt RK, Balabanov R, Burman J et al. doi:10.1001/jama.2018.18743 Study conclusion (expert opinion): The authors found that clinically significant progression occurred much less frequently in the HSCT-treated group compared with the D",
+      "document_id": "ICMR_Guideline_evidence-based-status-of-sct-for-multiple-sclerosis_e80a42ec",
+      "guideline_title": "Evidence Based Status of SCT for Multiple Sclerosis",
+      "page_number": 8,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_Guideline_evidence-based-status-of-sct-for-multiple-sclerosis_e80a42ec",
+          "guideline_title": "Evidence Based Status of SCT for Multiple Sclerosis",
+          "page_number": 8,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "ed consent form which has to clearly explain the alternative therapies, the design and phase of the clinical trial, possible benefit and harm due to stem cell therapy and what compensation will be provided to the patient or the family in the event of any harm or permanent injury or death due to the use of experimental stem cell therapy. Multiple Sclerosis S.No Publications and Author’s conclusions or critique i Effect of nonmyeloablative hematopoietic stem cell transplantation vs continued disea"
+        }
+      ],
+      "properties": {
+        "text": "ed consent form which has to clearly explain the alternative therapies, the design and phase of the clinical trial, possible benefit and harm due to stem cell therapy and what compensation will be provided to the patient or the family in the event of any harm or permanent injury or death due to the use of experimental stem cell therapy. Multiple Sclerosis S.No Publications and Author’s conclusions or critique i Effect of nonmyeloablative hematopoietic stem cell transplantation vs continued disease- modifying therapy on disease progression in patients with relapsing-remitting multiple sclerosis: a randomized clinical trial [published January 15, 2019]. JAMA. Burt RK, Balabanov R, Burman J et al. doi:10.1001/jama.2018.18743 Study conclusion (expert opinion): The authors found that clinically significant progression occurred much less frequently in the HSCT-treated group compared with the D",
+        "status": "extracted"
+      }
+    },
+    {
+      "id": "clinicalchunk:a4dba5f61b06aef45d557baa",
+      "label": "ClinicalChunk",
+      "name": "MT-treated group. But there are concerns about the rigor of HSCT and the risks associated with the procedure as many patients experienced moderate to severe acute toxicity in the immediate period after HSCT. Even though no treatment related mortality was reported in this study, deaths have been reported using the same HSCT procedure in other autoimmune diseases. Moreover the DMT cohort probably did not have access to the most effective DMT. The study included highly active MS only and in routine practice only a small proportion of MS patients exhibit this kind of activity. Overall, this is a preliminary study and further research is needed to replicate these findings and to assess long-term outcomes and safety.",
+      "document_id": "ICMR_Guideline_evidence-based-status-of-sct-for-multiple-sclerosis_e80a42ec",
+      "guideline_title": "Evidence Based Status of SCT for Multiple Sclerosis",
+      "page_number": 8,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_Guideline_evidence-based-status-of-sct-for-multiple-sclerosis_e80a42ec",
+          "guideline_title": "Evidence Based Status of SCT for Multiple Sclerosis",
+          "page_number": 8,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "MT-treated group. But there are concerns about the rigor of HSCT and the risks associated with the procedure as many patients experienced moderate to severe acute toxicity in the immediate period after HSCT. Even though no treatment related mortality was reported in this study, deaths have been reported using the same HSCT procedure in other autoimmune diseases. Moreover the DMT cohort probably did not have access to the most effective DMT. The study included highly active MS only and in routine"
+        }
+      ],
+      "properties": {
+        "text": "MT-treated group. But there are concerns about the rigor of HSCT and the risks associated with the procedure as many patients experienced moderate to severe acute toxicity in the immediate period after HSCT. Even though no treatment related mortality was reported in this study, deaths have been reported using the same HSCT procedure in other autoimmune diseases. Moreover the DMT cohort probably did not have access to the most effective DMT. The study included highly active MS only and in routine practice only a small proportion of MS patients exhibit this kind of activity. Overall, this is a preliminary study and further research is needed to replicate these findings and to assess long-term outcomes and safety.",
+        "status": "extracted"
+      }
+    },
+    {
+      "id": "clinicalchunk:e2e76a874ab53e80a1701072",
+      "label": "ClinicalChunk",
+      "name": "Evidence Based Status of Stem Cell Therapy for Human Diseases - 2021 9 Ii Cell-based therapeutic strategies for multiple sclerosis. Scolding NJ et al. BRAIN 2017: 140; 2776–2796 Study conclusion: The authors reviewed the evidence regarding cell based therapeutic strategies for MS. The concluded that “Immunoablation followed by autologous haematopoietic stem cell transplantation appears to have potent and durable efficacy in relapsing-remitting multiple sclerosis though with significant safety concerns. Mostly the cell- based therapy of multiple sclerosis should be pursued in clinical trials. All forms of cell-based therapy for multiple sclerosis should be considered experimental at this time. When it is pursued, comprehensive safety and efficacy data should be collected and submitted to existing registries, with the expectation that the results will be published. Because important biolog",
+      "document_id": "ICMR_Guideline_evidence-based-status-of-sct-for-multiple-sclerosis_e80a42ec",
+      "guideline_title": "Evidence Based Status of SCT for Multiple Sclerosis",
+      "page_number": 9,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_Guideline_evidence-based-status-of-sct-for-multiple-sclerosis_e80a42ec",
+          "guideline_title": "Evidence Based Status of SCT for Multiple Sclerosis",
+          "page_number": 9,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Evidence Based Status of Stem Cell Therapy for Human Diseases - 2021 9 Ii Cell-based therapeutic strategies for multiple sclerosis. Scolding NJ et al. BRAIN 2017: 140; 2776–2796 Study conclusion: The authors reviewed the evidence regarding cell based therapeutic strategies for MS. The concluded that “Immunoablation followed by autologous haematopoietic stem cell transplantation appears to have potent and durable efficacy in relapsing-remitting multiple sclerosis though with significant safety co"
+        }
+      ],
+      "properties": {
+        "text": "Evidence Based Status of Stem Cell Therapy for Human Diseases - 2021 9 Ii Cell-based therapeutic strategies for multiple sclerosis. Scolding NJ et al. BRAIN 2017: 140; 2776–2796 Study conclusion: The authors reviewed the evidence regarding cell based therapeutic strategies for MS. The concluded that “Immunoablation followed by autologous haematopoietic stem cell transplantation appears to have potent and durable efficacy in relapsing-remitting multiple sclerosis though with significant safety concerns. Mostly the cell- based therapy of multiple sclerosis should be pursued in clinical trials. All forms of cell-based therapy for multiple sclerosis should be considered experimental at this time. When it is pursued, comprehensive safety and efficacy data should be collected and submitted to existing registries, with the expectation that the results will be published. Because important biolog",
+        "status": "extracted"
+      }
+    },
+    {
+      "id": "clinicalchunk:1cfd3a4d442826ee9554dbc2",
+      "label": "ClinicalChunk",
+      "name": "ical questions remain for all forms of cell-based therapy, mechanistic studies should be included.” Summary of Evidence and Recommendations for Medical / Scientific Professionals (2021) Based on the review of available scientific evidence, stem cell therapy should NOT be offered as a standard or routine therapy to patients with Multiple Sclerosis (MS) The experts observed that MS is an immunological disease affecting central nervous system with disease severity varies from mild to highly active state. Even though there are various disease modifying treatments available, there is no curative therapy available as of now. Preliminary research on Stem cell therapy in MS has shown some promise but with safety concerns. When conventional management fails to significantly delay control symptoms in many cases, such families see a hope in some miraculous recovery with the use of stem cells withou",
+      "document_id": "ICMR_Guideline_evidence-based-status-of-sct-for-multiple-sclerosis_e80a42ec",
+      "guideline_title": "Evidence Based Status of SCT for Multiple Sclerosis",
+      "page_number": 9,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_Guideline_evidence-based-status-of-sct-for-multiple-sclerosis_e80a42ec",
+          "guideline_title": "Evidence Based Status of SCT for Multiple Sclerosis",
+          "page_number": 9,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "ical questions remain for all forms of cell-based therapy, mechanistic studies should be included.” Summary of Evidence and Recommendations for Medical / Scientific Professionals (2021) Based on the review of available scientific evidence, stem cell therapy should NOT be offered as a standard or routine therapy to patients with Multiple Sclerosis (MS) The experts observed that MS is an immunological disease affecting central nervous system with disease severity varies from mild to highly active "
+        }
+      ],
+      "properties": {
+        "text": "ical questions remain for all forms of cell-based therapy, mechanistic studies should be included.” Summary of Evidence and Recommendations for Medical / Scientific Professionals (2021) Based on the review of available scientific evidence, stem cell therapy should NOT be offered as a standard or routine therapy to patients with Multiple Sclerosis (MS) The experts observed that MS is an immunological disease affecting central nervous system with disease severity varies from mild to highly active state. Even though there are various disease modifying treatments available, there is no curative therapy available as of now. Preliminary research on Stem cell therapy in MS has shown some promise but with safety concerns. When conventional management fails to significantly delay control symptoms in many cases, such families see a hope in some miraculous recovery with the use of stem cells withou",
+        "status": "extracted"
+      }
+    },
+    {
+      "id": "clinicalchunk:3ca3674fdd40da29a5554b07",
+      "label": "ClinicalChunk",
+      "name": "t understanding the risks versus benefit ratio. It is therefore imperative that use of any type of stem cell in MS should be restricted to clinical trials with due approvals from regulatory authorities in India and as per the national guidelines on stem cell research (https://www.icmr.nic.in/sites/default/files/guidelines/Guidelines_for_stem_cell_research_2 017.pdf) As part of regulated clinical trials, patients should be closely monitored not only for objective measures of clinical benefit but also for any possible harms with use of stem cells. As per the ICMR National Bioethics guidelines 2017. (https://www.icmr.nic.in/sites/default/files/guidelines/ICMR_Ethical_Guidelines_2017.pdf), trial participants should have read and signed the informed consent form which explains them alternative therapies, possible benefits as well as harm due to experimental treatments like stem cell therapy.",
+      "document_id": "ICMR_Guideline_evidence-based-status-of-sct-for-multiple-sclerosis_e80a42ec",
+      "guideline_title": "Evidence Based Status of SCT for Multiple Sclerosis",
+      "page_number": 9,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_Guideline_evidence-based-status-of-sct-for-multiple-sclerosis_e80a42ec",
+          "guideline_title": "Evidence Based Status of SCT for Multiple Sclerosis",
+          "page_number": 9,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "t understanding the risks versus benefit ratio. It is therefore imperative that use of any type of stem cell in MS should be restricted to clinical trials with due approvals from regulatory authorities in India and as per the national guidelines on stem cell research (https://www.icmr.nic.in/sites/default/files/guidelines/Guidelines_for_stem_cell_research_2 017.pdf) As part of regulated clinical trials, patients should be closely monitored not only for objective measures of clinical benefit but "
+        }
+      ],
+      "properties": {
+        "text": "t understanding the risks versus benefit ratio. It is therefore imperative that use of any type of stem cell in MS should be restricted to clinical trials with due approvals from regulatory authorities in India and as per the national guidelines on stem cell research (https://www.icmr.nic.in/sites/default/files/guidelines/Guidelines_for_stem_cell_research_2 017.pdf) As part of regulated clinical trials, patients should be closely monitored not only for objective measures of clinical benefit but also for any possible harms with use of stem cells. As per the ICMR National Bioethics guidelines 2017. (https://www.icmr.nic.in/sites/default/files/guidelines/ICMR_Ethical_Guidelines_2017.pdf), trial participants should have read and signed the informed consent form which explains them alternative therapies, possible benefits as well as harm due to experimental treatments like stem cell therapy.",
+        "status": "extracted"
+      }
+    },
+    {
+      "id": "clinicalchunk:e55933e8ec5231bcca87c53f",
+      "label": "ClinicalChunk",
+      "name": "Participants should not be made to pay for any expenses incurred beyond routine clinical care and which are research related including tests, investigations and any interventions (such as stem cells). This is applicable to all participants, including those in comparator/control groups. Participants in a clinical trial should be provided compensation in the event of any harm or permanent injury or death due to the use of experimental stem cell therapy.",
+      "document_id": "ICMR_Guideline_evidence-based-status-of-sct-for-multiple-sclerosis_e80a42ec",
+      "guideline_title": "Evidence Based Status of SCT for Multiple Sclerosis",
+      "page_number": 9,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_Guideline_evidence-based-status-of-sct-for-multiple-sclerosis_e80a42ec",
+          "guideline_title": "Evidence Based Status of SCT for Multiple Sclerosis",
+          "page_number": 9,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Participants should not be made to pay for any expenses incurred beyond routine clinical care and which are research related including tests, investigations and any interventions (such as stem cells). This is applicable to all participants, including those in comparator/control groups. Participants in a clinical trial should be provided compensation in the event of any harm or permanent injury or death due to the use of experimental stem cell therapy."
+        }
+      ],
+      "properties": {
+        "text": "Participants should not be made to pay for any expenses incurred beyond routine clinical care and which are research related including tests, investigations and any interventions (such as stem cells). This is applicable to all participants, including those in comparator/control groups. Participants in a clinical trial should be provided compensation in the event of any harm or permanent injury or death due to the use of experimental stem cell therapy.",
+        "status": "extracted"
+      }
+    },
+    {
+      "id": "clinicalchunk:24dd77137df6695930280953",
+      "label": "ClinicalChunk",
+      "name": "Evidence Based Status of Stem Cell Therapy for Human Diseases - 2021 10 These guidelines will be periodically reviewed for any new evidence showing benefit or harm with the use of stem cells for MS.",
+      "document_id": "ICMR_Guideline_evidence-based-status-of-sct-for-multiple-sclerosis_e80a42ec",
+      "guideline_title": "Evidence Based Status of SCT for Multiple Sclerosis",
+      "page_number": 10,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_Guideline_evidence-based-status-of-sct-for-multiple-sclerosis_e80a42ec",
+          "guideline_title": "Evidence Based Status of SCT for Multiple Sclerosis",
+          "page_number": 10,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Evidence Based Status of Stem Cell Therapy for Human Diseases - 2021 10 These guidelines will be periodically reviewed for any new evidence showing benefit or harm with the use of stem cells for MS."
+        }
+      ],
+      "properties": {
+        "text": "Evidence Based Status of Stem Cell Therapy for Human Diseases - 2021 10 These guidelines will be periodically reviewed for any new evidence showing benefit or harm with the use of stem cells for MS.",
+        "status": "extracted"
+      }
+    }
+  ],
+  "relationships": [
+    {
+      "id": "ed0abece65e12747c2dc047e31424c351ad70f8aaf8f76828e9ca0f398bba1b5",
+      "type": "HAS_CHUNK",
+      "source_id": "guideline:evidence-based-status-of-sct-for-multiple-sclerosis",
+      "source_label": "Guideline",
+      "target_id": "clinicalchunk:2ddc992a88af23f8f8155fd1",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_Guideline_evidence-based-status-of-sct-for-multiple-sclerosis_e80a42ec",
+      "guideline_title": "Evidence Based Status of SCT for Multiple Sclerosis",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_Guideline_evidence-based-status-of-sct-for-multiple-sclerosis_e80a42ec",
+        "guideline_title": "Evidence Based Status of SCT for Multiple Sclerosis",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Evidence Based Status of Stem Cell Therapy for Human Diseases - 2021 1 Introduction Stem cells and their unique properties: Stem cells are special cells which not only have the ability of self-renewal but can also be a lifelong source of specialised functional cells of different human organs. Development of a human embryo into a healthy new-born child is possible because of the unique ability of embryonic stem cells to form different tissues and organs. Most adult human tissues and organs also h"
+      },
+      "source_text": "Evidence Based Status of Stem Cell Therapy for Human Diseases - 2021 1 Introduction Stem cells and their unique properties: Stem cells are special cells which not only have the ability of self-renewal but can also be a lifelong source of specialised functional cells of different human organs. Development of a human embryo into a healthy new-born child is possible because of the unique ability of embryonic stem cells to form different tissues and organs. Most adult human tissues and organs also h"
+    },
+    {
+      "id": "6656065f4b799da08876f6f0f01426246613a4d5922c87fd7372025afbf16316",
+      "type": "HAS_CHUNK",
+      "source_id": "guideline:evidence-based-status-of-sct-for-multiple-sclerosis",
+      "source_label": "Guideline",
+      "target_id": "clinicalchunk:ec43e09dcb7e3ad18c733c18",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_Guideline_evidence-based-status-of-sct-for-multiple-sclerosis_e80a42ec",
+      "guideline_title": "Evidence Based Status of SCT for Multiple Sclerosis",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_Guideline_evidence-based-status-of-sct-for-multiple-sclerosis_e80a42ec",
+        "guideline_title": "Evidence Based Status of SCT for Multiple Sclerosis",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "sease or injury causes severe depletion of the functional cells of a human organ or system, the function of that organ or organ system is lost. In the natural healing process, some organs such as skin, blood, liver etc. can often regenerate its form and function by producing sufficient numbers of new functional cells from the stem cells present in them. However, specialized cells of some organs like the nerve cells in the brain, spinal cord, eyes and muscles have limited or no capacity to regene"
+      },
+      "source_text": "sease or injury causes severe depletion of the functional cells of a human organ or system, the function of that organ or organ system is lost. In the natural healing process, some organs such as skin, blood, liver etc. can often regenerate its form and function by producing sufficient numbers of new functional cells from the stem cells present in them. However, specialized cells of some organs like the nerve cells in the brain, spinal cord, eyes and muscles have limited or no capacity to regene"
+    },
+    {
+      "id": "5a4a0be0d17d178bef104b839fa3567433b76e84b3c1d2efda4f6ded8fbf2f78",
+      "type": "HAS_CHUNK",
+      "source_id": "guideline:evidence-based-status-of-sct-for-multiple-sclerosis",
+      "source_label": "Guideline",
+      "target_id": "clinicalchunk:af84a686e468385a60119b8a",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_Guideline_evidence-based-status-of-sct-for-multiple-sclerosis_e80a42ec",
+      "guideline_title": "Evidence Based Status of SCT for Multiple Sclerosis",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_Guideline_evidence-based-status-of-sct-for-multiple-sclerosis_e80a42ec",
+        "guideline_title": "Evidence Based Status of SCT for Multiple Sclerosis",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "urce). Research to regenerate the form and function of a human organ or organ system from stem cells or tissue engineering is called ‘Regenerative Medicine’. Status of Stem cells in Regenerative Medicine and human diseases: Unfortunately, the promise of Regenerative Medicine in general, and stem cells in particular, is yet to be realized due to several technical, biological, ethical and medical challenges. To produce sufficient number of specialised cells for restoring a lost body function with "
+      },
+      "source_text": "urce). Research to regenerate the form and function of a human organ or organ system from stem cells or tissue engineering is called ‘Regenerative Medicine’. Status of Stem cells in Regenerative Medicine and human diseases: Unfortunately, the promise of Regenerative Medicine in general, and stem cells in particular, is yet to be realized due to several technical, biological, ethical and medical challenges. To produce sufficient number of specialised cells for restoring a lost body function with "
+    },
+    {
+      "id": "9604ca93c0408a71f9c5c0373f622f1f86e02a7c4ce96690765bae0f8e968fda",
+      "type": "HAS_CHUNK",
+      "source_id": "guideline:evidence-based-status-of-sct-for-multiple-sclerosis",
+      "source_label": "Guideline",
+      "target_id": "clinicalchunk:65c6a95acee828db47708d6a",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_Guideline_evidence-based-status-of-sct-for-multiple-sclerosis_e80a42ec",
+      "guideline_title": "Evidence Based Status of SCT for Multiple Sclerosis",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_Guideline_evidence-based-status-of-sct-for-multiple-sclerosis_e80a42ec",
+        "guideline_title": "Evidence Based Status of SCT for Multiple Sclerosis",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "human diseases. The exception is however the use of “Haematopoietic Stem Cells” for reconstituting or regenerating the bone marrow in order to start producing blood and immune cells. Transplantation of enough number of “Haematopoietic Stem Cell” in a procedure called"
+      },
+      "source_text": "human diseases. The exception is however the use of “Haematopoietic Stem Cells” for reconstituting or regenerating the bone marrow in order to start producing blood and immune cells. Transplantation of enough number of “Haematopoietic Stem Cell” in a procedure called"
+    },
+    {
+      "id": "ff188a30d64d06aa87898af54b38836fb3dea298b2320311015ec0471bdd8498",
+      "type": "HAS_CHUNK",
+      "source_id": "guideline:evidence-based-status-of-sct-for-multiple-sclerosis",
+      "source_label": "Guideline",
+      "target_id": "clinicalchunk:dc2d998a452bc88824b040df",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_Guideline_evidence-based-status-of-sct-for-multiple-sclerosis_e80a42ec",
+      "guideline_title": "Evidence Based Status of SCT for Multiple Sclerosis",
+      "page_number": 2,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_Guideline_evidence-based-status-of-sct-for-multiple-sclerosis_e80a42ec",
+        "guideline_title": "Evidence Based Status of SCT for Multiple Sclerosis",
+        "page_number": 2,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Evidence Based Status of Stem Cell Therapy for Human Diseases - 2021 2 Bone Marrow Transplantation or Haematopoietic Stem Cell Transplantation from the same person (autologous) or from another human donor (allogenic) is a recognized medical indication of stem cell use for benign and malignant life threatening haemato-lymphoid diseases or few immune related diseases. Haematopoetic stem cells are also progenitors for other cells like osteoclasts and have successfully used in osteopetrosis and some"
+      },
+      "source_text": "Evidence Based Status of Stem Cell Therapy for Human Diseases - 2021 2 Bone Marrow Transplantation or Haematopoietic Stem Cell Transplantation from the same person (autologous) or from another human donor (allogenic) is a recognized medical indication of stem cell use for benign and malignant life threatening haemato-lymphoid diseases or few immune related diseases. Haematopoetic stem cells are also progenitors for other cells like osteoclasts and have successfully used in osteopetrosis and some"
+    },
+    {
+      "id": "c99f64ef3fa489023f492191f95be8c7ca7d58a9ca4cc7f6ef586741765c7266",
+      "type": "HAS_CHUNK",
+      "source_id": "guideline:evidence-based-status-of-sct-for-multiple-sclerosis",
+      "source_label": "Guideline",
+      "target_id": "clinicalchunk:73c31a5cc710f4540fb29095",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_Guideline_evidence-based-status-of-sct-for-multiple-sclerosis_e80a42ec",
+      "guideline_title": "Evidence Based Status of SCT for Multiple Sclerosis",
+      "page_number": 2,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_Guideline_evidence-based-status-of-sct-for-multiple-sclerosis_e80a42ec",
+        "guideline_title": "Evidence Based Status of SCT for Multiple Sclerosis",
+        "page_number": 2,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "toring them and putting them back can cause changes in these cells and sometimes serious side effects, including some reported cases of cancers. Why Stem cells continue to be used for debilitating or incurable conditions outside controlled research studies: A large number of controlled prospective research studies (phase I, II and III clinical trials) investigating the safety and efficacy of stem cells for different diseases have been completed or are ongoing in Europe, USA, Korea and Japan. A s"
+      },
+      "source_text": "toring them and putting them back can cause changes in these cells and sometimes serious side effects, including some reported cases of cancers. Why Stem cells continue to be used for debilitating or incurable conditions outside controlled research studies: A large number of controlled prospective research studies (phase I, II and III clinical trials) investigating the safety and efficacy of stem cells for different diseases have been completed or are ongoing in Europe, USA, Korea and Japan. A s"
+    },
+    {
+      "id": "7a72f59687b3736ee2de1ba26f9c0f46de0e22b045d955d726d65f09e671cbe0",
+      "type": "HAS_CHUNK",
+      "source_id": "guideline:evidence-based-status-of-sct-for-multiple-sclerosis",
+      "source_label": "Guideline",
+      "target_id": "clinicalchunk:e01613f8d9c0c5524982785d",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_Guideline_evidence-based-status-of-sct-for-multiple-sclerosis_e80a42ec",
+      "guideline_title": "Evidence Based Status of SCT for Multiple Sclerosis",
+      "page_number": 2,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_Guideline_evidence-based-status-of-sct-for-multiple-sclerosis_e80a42ec",
+        "guideline_title": "Evidence Based Status of SCT for Multiple Sclerosis",
+        "page_number": 2,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "research in any field, including stem cells, are made aware through a detailed written informed consent process about the experimental nature of the therapy, unproven efficacy and uncertainty regarding the benefits and risks of stem cells, the natural history of the disease, current standard therapy for that disease and any alternative treatments. It is the duty of the research sponsors to provide free of cost medical tests and treatments done as part of stem cell clinical trial and research, in"
+      },
+      "source_text": "research in any field, including stem cells, are made aware through a detailed written informed consent process about the experimental nature of the therapy, unproven efficacy and uncertainty regarding the benefits and risks of stem cells, the natural history of the disease, current standard therapy for that disease and any alternative treatments. It is the duty of the research sponsors to provide free of cost medical tests and treatments done as part of stem cell clinical trial and research, in"
+    },
+    {
+      "id": "85bc777f8e0cc717057517a17b8d671d6256bd6d6d3068ebb0b3aa8d2201238f",
+      "type": "HAS_CHUNK",
+      "source_id": "guideline:evidence-based-status-of-sct-for-multiple-sclerosis",
+      "source_label": "Guideline",
+      "target_id": "clinicalchunk:baba55a521d21d4b3f712313",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_Guideline_evidence-based-status-of-sct-for-multiple-sclerosis_e80a42ec",
+      "guideline_title": "Evidence Based Status of SCT for Multiple Sclerosis",
+      "page_number": 2,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_Guideline_evidence-based-status-of-sct-for-multiple-sclerosis_e80a42ec",
+        "guideline_title": "Evidence Based Status of SCT for Multiple Sclerosis",
+        "page_number": 2,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "families with incurable and potentially fatal diseases with little or no hope of cure from other methods. Desperate patients from around the world including USA and Europe with stricter enforcement of regulations for stem cell use outside clinical trials get lured to stem cell clinics in South America, China, Russia and India. The US FDA and European Medical Agency has warned against this practice through several such advisories. https://www.fda.gov/consumers/consumer-updates/fda-warns-about-ste"
+      },
+      "source_text": "families with incurable and potentially fatal diseases with little or no hope of cure from other methods. Desperate patients from around the world including USA and Europe with stricter enforcement of regulations for stem cell use outside clinical trials get lured to stem cell clinics in South America, China, Russia and India. The US FDA and European Medical Agency has warned against this practice through several such advisories. https://www.fda.gov/consumers/consumer-updates/fda-warns-about-ste"
+    },
+    {
+      "id": "7047aeddb64adc0d60ef35cb55f190997c789bd576ec9ab1e139e1289aab6af3",
+      "type": "HAS_CHUNK",
+      "source_id": "guideline:evidence-based-status-of-sct-for-multiple-sclerosis",
+      "source_label": "Guideline",
+      "target_id": "clinicalchunk:836dbf21e0f74422300a97cd",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_Guideline_evidence-based-status-of-sct-for-multiple-sclerosis_e80a42ec",
+      "guideline_title": "Evidence Based Status of SCT for Multiple Sclerosis",
+      "page_number": 3,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_Guideline_evidence-based-status-of-sct-for-multiple-sclerosis_e80a42ec",
+        "guideline_title": "Evidence Based Status of SCT for Multiple Sclerosis",
+        "page_number": 3,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Evidence Based Status of Stem Cell Therapy for Human Diseases - 2021 3 https://www.fda.gov/news-events/press-announcements/federal-court-issues-decision- holding-us-stem-cell-clinics-and-owner-adulterated-and-misbranded-stem Is Stem cell research permitted or encouraged by the governmental agencies? The unethical and unregulated use of stem cells as, often promoted as a magical remedy is not allowed by the government in the developed world and many Low and Middle Income Countries (LMIC) includin"
+      },
+      "source_text": "Evidence Based Status of Stem Cell Therapy for Human Diseases - 2021 3 https://www.fda.gov/news-events/press-announcements/federal-court-issues-decision- holding-us-stem-cell-clinics-and-owner-adulterated-and-misbranded-stem Is Stem cell research permitted or encouraged by the governmental agencies? The unethical and unregulated use of stem cells as, often promoted as a magical remedy is not allowed by the government in the developed world and many Low and Middle Income Countries (LMIC) includin"
+    },
+    {
+      "id": "68cbf2bc326e9cf143dcafb2b2572899923a09f1d68ad23c3a06bfac4b0daa84",
+      "type": "HAS_CHUNK",
+      "source_id": "guideline:evidence-based-status-of-sct-for-multiple-sclerosis",
+      "source_label": "Guideline",
+      "target_id": "clinicalchunk:5363b3e363a82cd5f9f8bf41",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_Guideline_evidence-based-status-of-sct-for-multiple-sclerosis_e80a42ec",
+      "guideline_title": "Evidence Based Status of SCT for Multiple Sclerosis",
+      "page_number": 3,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_Guideline_evidence-based-status-of-sct-for-multiple-sclerosis_e80a42ec",
+        "guideline_title": "Evidence Based Status of SCT for Multiple Sclerosis",
+        "page_number": 3,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "nd to facilitate human research in stem cells, while curbing exploitation of vulnerable patients, the Indian government through the Indian Council of Medical Research (ICMR) has come out with successive National Guidelines in this field since 2007. The most recent National Guidelines for Stem Cell Research with inputs from all stakeholders including various government agencies and regulators, patients, medical and scientific experts and the industry, was released in 2017. These guidelines are re"
+      },
+      "source_text": "nd to facilitate human research in stem cells, while curbing exploitation of vulnerable patients, the Indian government through the Indian Council of Medical Research (ICMR) has come out with successive National Guidelines in this field since 2007. The most recent National Guidelines for Stem Cell Research with inputs from all stakeholders including various government agencies and regulators, patients, medical and scientific experts and the industry, was released in 2017. These guidelines are re"
+    },
+    {
+      "id": "c409596f1d3e9f8cbf98dc05f21b9f717af23c40c9046e89dff201b0e5db8633",
+      "type": "HAS_CHUNK",
+      "source_id": "guideline:evidence-based-status-of-sct-for-multiple-sclerosis",
+      "source_label": "Guideline",
+      "target_id": "clinicalchunk:790557d422ab04f5c5be0c38",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_Guideline_evidence-based-status-of-sct-for-multiple-sclerosis_e80a42ec",
+      "guideline_title": "Evidence Based Status of SCT for Multiple Sclerosis",
+      "page_number": 3,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_Guideline_evidence-based-status-of-sct-for-multiple-sclerosis_e80a42ec",
+        "guideline_title": "Evidence Based Status of SCT for Multiple Sclerosis",
+        "page_number": 3,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "xtent among the medical community, whether stem cell therapy can be considered as a standard treatment option for a specific medical condition or should remain as an unproven experimental approach. There are several reports of increasing use of stem cells therapy for a wide range of diseases, often with little or no scientific evidence of efficacy or cure. Unethical promotions with false claims and misleading advertisements have been widely used to promote unscientific stem cell therapy. Several"
+      },
+      "source_text": "xtent among the medical community, whether stem cell therapy can be considered as a standard treatment option for a specific medical condition or should remain as an unproven experimental approach. There are several reports of increasing use of stem cells therapy for a wide range of diseases, often with little or no scientific evidence of efficacy or cure. Unethical promotions with false claims and misleading advertisements have been widely used to promote unscientific stem cell therapy. Several"
+    },
+    {
+      "id": "c2fec0a8b88e7f6e2fa55c2ac1f4e8827f68006151600df3e50e1610f3e7910e",
+      "type": "HAS_CHUNK",
+      "source_id": "guideline:evidence-based-status-of-sct-for-multiple-sclerosis",
+      "source_label": "Guideline",
+      "target_id": "clinicalchunk:dabb6fb2977766d0315e1fab",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_Guideline_evidence-based-status-of-sct-for-multiple-sclerosis_e80a42ec",
+      "guideline_title": "Evidence Based Status of SCT for Multiple Sclerosis",
+      "page_number": 3,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_Guideline_evidence-based-status-of-sct-for-multiple-sclerosis_e80a42ec",
+        "guideline_title": "Evidence Based Status of SCT for Multiple Sclerosis",
+        "page_number": 3,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "ntrusted the ICMR to frame guidelines on stem cell therapy. In order to develop a scientific and unbiased guideline for evidence based use of stem cell as a routine or standard treatment option in India, the ICMR has solicited opinion from expert clinicians, professional medical societies and through its website from any clinician or member of public to submit level I or level II scientific evidence for clinical efficacy of stem cells in any"
+      },
+      "source_text": "ntrusted the ICMR to frame guidelines on stem cell therapy. In order to develop a scientific and unbiased guideline for evidence based use of stem cell as a routine or standard treatment option in India, the ICMR has solicited opinion from expert clinicians, professional medical societies and through its website from any clinician or member of public to submit level I or level II scientific evidence for clinical efficacy of stem cells in any"
+    },
+    {
+      "id": "4f008fc3b69f36e01973c5144b921dc176dca6409a5b2b70e1bed912c7474da5",
+      "type": "HAS_CHUNK",
+      "source_id": "guideline:evidence-based-status-of-sct-for-multiple-sclerosis",
+      "source_label": "Guideline",
+      "target_id": "clinicalchunk:2c5561ab5953301433911ea0",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_Guideline_evidence-based-status-of-sct-for-multiple-sclerosis_e80a42ec",
+      "guideline_title": "Evidence Based Status of SCT for Multiple Sclerosis",
+      "page_number": 4,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_Guideline_evidence-based-status-of-sct-for-multiple-sclerosis_e80a42ec",
+        "guideline_title": "Evidence Based Status of SCT for Multiple Sclerosis",
+        "page_number": 4,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Evidence Based Status of Stem Cell Therapy for Human Diseases - 2021 4 disease indications with reference for such evidence from peer reviewed Pubmed indexed medical and scientific journals. https://icmr.nic.in/content/icmr-inviting-level-i-or-level-ii-scientific-evidence-and-grade-or-b- recommendation-use-stem A critical review of the comments and evidence provided by medical experts and their professional societies or any member of the public and the scientific literature was done to draft gui"
+      },
+      "source_text": "Evidence Based Status of Stem Cell Therapy for Human Diseases - 2021 4 disease indications with reference for such evidence from peer reviewed Pubmed indexed medical and scientific journals. https://icmr.nic.in/content/icmr-inviting-level-i-or-level-ii-scientific-evidence-and-grade-or-b- recommendation-use-stem A critical review of the comments and evidence provided by medical experts and their professional societies or any member of the public and the scientific literature was done to draft gui"
+    },
+    {
+      "id": "aeff1089e0e41ced9092f33b72763ee9b13912fea22b98b44ebb49db23d604f9",
+      "type": "HAS_CHUNK",
+      "source_id": "guideline:evidence-based-status-of-sct-for-multiple-sclerosis",
+      "source_label": "Guideline",
+      "target_id": "clinicalchunk:971cf693e1ee2102eeeb5eb5",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_Guideline_evidence-based-status-of-sct-for-multiple-sclerosis_e80a42ec",
+      "guideline_title": "Evidence Based Status of SCT for Multiple Sclerosis",
+      "page_number": 4,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_Guideline_evidence-based-status-of-sct-for-multiple-sclerosis_e80a42ec",
+        "guideline_title": "Evidence Based Status of SCT for Multiple Sclerosis",
+        "page_number": 4,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "professionals providing major research studies in the scientific literature, scientific level of evidence and a summary recommendation based on the current scientific evidence. International Society for Stem Cell Research (ISSCR) The International Society for Stem Cell Research (https://www.isscr.org/) is the leading professional organization of stem cell scientists and represents over 4,000 members in 67 countries including India. Like ICMR in India, FDA in USA, EMA in Europe, this internationa"
+      },
+      "source_text": "professionals providing major research studies in the scientific literature, scientific level of evidence and a summary recommendation based on the current scientific evidence. International Society for Stem Cell Research (ISSCR) The International Society for Stem Cell Research (https://www.isscr.org/) is the leading professional organization of stem cell scientists and represents over 4,000 members in 67 countries including India. Like ICMR in India, FDA in USA, EMA in Europe, this internationa"
+    },
+    {
+      "id": "3e97b01cce41932dd219cb5093346a88a5237debc1a152e3f5696fc8abd672d9",
+      "type": "HAS_CHUNK",
+      "source_id": "guideline:evidence-based-status-of-sct-for-multiple-sclerosis",
+      "source_label": "Guideline",
+      "target_id": "clinicalchunk:453c7be482da41cccf312082",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_Guideline_evidence-based-status-of-sct-for-multiple-sclerosis_e80a42ec",
+      "guideline_title": "Evidence Based Status of SCT for Multiple Sclerosis",
+      "page_number": 4,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_Guideline_evidence-based-status-of-sct-for-multiple-sclerosis_e80a42ec",
+        "guideline_title": "Evidence Based Status of SCT for Multiple Sclerosis",
+        "page_number": 4,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "-from-clinics-offering-unapproved-stem-cell-therapies/. In parallel with the ICMR initiative and public advertisement inviting comments and evidence for stem cell use from public and medical professionals, the ISSCR has also come out with factsheets on current status of stem cell use. The ISSCR document highlights that other than Hematopoietic stem cell (also called Bone Marrow) transplant for certain haematological or immune system disorder, the “list of diseases for which stem cell treatments "
+      },
+      "source_text": "-from-clinics-offering-unapproved-stem-cell-therapies/. In parallel with the ICMR initiative and public advertisement inviting comments and evidence for stem cell use from public and medical professionals, the ISSCR has also come out with factsheets on current status of stem cell use. The ISSCR document highlights that other than Hematopoietic stem cell (also called Bone Marrow) transplant for certain haematological or immune system disorder, the “list of diseases for which stem cell treatments "
+    },
+    {
+      "id": "1372ec65e50981f07d3355d56d5a70a58c5da54bf4e7b98bc0598cd97e8e3a37",
+      "type": "HAS_CHUNK",
+      "source_id": "guideline:evidence-based-status-of-sct-for-multiple-sclerosis",
+      "source_label": "Guideline",
+      "target_id": "clinicalchunk:5a34a71d119c1f5bef1b69df",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_Guideline_evidence-based-status-of-sct-for-multiple-sclerosis_e80a42ec",
+      "guideline_title": "Evidence Based Status of SCT for Multiple Sclerosis",
+      "page_number": 4,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_Guideline_evidence-based-status-of-sct-for-multiple-sclerosis_e80a42ec",
+        "guideline_title": "Evidence Based Status of SCT for Multiple Sclerosis",
+        "page_number": 4,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "rket them as cures for a variety of diseases and conditions without sound scientific"
+      },
+      "source_text": "rket them as cures for a variety of diseases and conditions without sound scientific"
+    },
+    {
+      "id": "19e8668267c6b166e9c3c856fc6572ccaebdb77c3008cc6301b55fa7a88ec456",
+      "type": "HAS_CHUNK",
+      "source_id": "guideline:evidence-based-status-of-sct-for-multiple-sclerosis",
+      "source_label": "Guideline",
+      "target_id": "clinicalchunk:332f91e0d46e9037282262d8",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_Guideline_evidence-based-status-of-sct-for-multiple-sclerosis_e80a42ec",
+      "guideline_title": "Evidence Based Status of SCT for Multiple Sclerosis",
+      "page_number": 5,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_Guideline_evidence-based-status-of-sct-for-multiple-sclerosis_e80a42ec",
+        "guideline_title": "Evidence Based Status of SCT for Multiple Sclerosis",
+        "page_number": 5,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Evidence Based Status of Stem Cell Therapy for Human Diseases - 2021 5 evidence or regulatory approval. These so-called treatments have, in some cases, caused patients great harm physically, and at great expense financially”. https://www.isscr.org/professional-resources/scientific-professional-resources/disease-fact- sheets https://www.isscr.org/scientific-clinical-resources/disease-fact- sheetshttps://www.closerlookatstemcells.org/2020/01/14/truths-around-stem-cell-treatments/ The ISSCR concise"
+      },
+      "source_text": "Evidence Based Status of Stem Cell Therapy for Human Diseases - 2021 5 evidence or regulatory approval. These so-called treatments have, in some cases, caused patients great harm physically, and at great expense financially”. https://www.isscr.org/professional-resources/scientific-professional-resources/disease-fact- sheets https://www.isscr.org/scientific-clinical-resources/disease-fact- sheetshttps://www.closerlookatstemcells.org/2020/01/14/truths-around-stem-cell-treatments/ The ISSCR concise"
+    },
+    {
+      "id": "d0427cd764e7235cde457d079e979b195b5a8a390fd79658191236682e1e5f63",
+      "type": "HAS_CHUNK",
+      "source_id": "guideline:evidence-based-status-of-sct-for-multiple-sclerosis",
+      "source_label": "Guideline",
+      "target_id": "clinicalchunk:4fa541979207e284b8de07b3",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_Guideline_evidence-based-status-of-sct-for-multiple-sclerosis_e80a42ec",
+      "guideline_title": "Evidence Based Status of SCT for Multiple Sclerosis",
+      "page_number": 5,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_Guideline_evidence-based-status-of-sct-for-multiple-sclerosis_e80a42ec",
+        "guideline_title": "Evidence Based Status of SCT for Multiple Sclerosis",
+        "page_number": 5,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "e pulmonary disease 4. Diabetes 5. Huntington's disease 6. Liver disease 7. Multiple sclerosis 8. Myocardial infarction / Heart failure 9. Osteoarthritis 10. Parkinson's disease 11. Paediatric leukodystrophies"
+      },
+      "source_text": "e pulmonary disease 4. Diabetes 5. Huntington's disease 6. Liver disease 7. Multiple sclerosis 8. Myocardial infarction / Heart failure 9. Osteoarthritis 10. Parkinson's disease 11. Paediatric leukodystrophies"
+    },
+    {
+      "id": "8a2e549eaaa1c23f61f9be2fea51102ba8be07827594c43d6812d5bb72cc3629",
+      "type": "SUPPORTED_BY",
+      "source_id": "disease:chronic-obstructive-pulmonary-disease",
+      "source_label": "Disease",
+      "target_id": "clinicalchunk:332f91e0d46e9037282262d8",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_Guideline_evidence-based-status-of-sct-for-multiple-sclerosis_e80a42ec",
+      "guideline_title": "Evidence Based Status of SCT for Multiple Sclerosis",
+      "page_number": 5,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_Guideline_evidence-based-status-of-sct-for-multiple-sclerosis_e80a42ec",
+        "guideline_title": "Evidence Based Status of SCT for Multiple Sclerosis",
+        "page_number": 5,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Chronic obstructive pulmonary disease"
+      },
+      "source_text": "Chronic obstructive pulmonary disease"
+    },
+    {
+      "id": "4769159eeea28d5b955dcafc1f2088638ac19b0bfb673dc8f1c54ff171445d68",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:332f91e0d46e9037282262d8",
+      "source_label": "ClinicalChunk",
+      "target_id": "disease:chronic-obstructive-pulmonary-disease",
+      "target_label": "Disease",
+      "document_id": "ICMR_Guideline_evidence-based-status-of-sct-for-multiple-sclerosis_e80a42ec",
+      "guideline_title": "Evidence Based Status of SCT for Multiple Sclerosis",
+      "page_number": 5,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_Guideline_evidence-based-status-of-sct-for-multiple-sclerosis_e80a42ec",
+        "guideline_title": "Evidence Based Status of SCT for Multiple Sclerosis",
+        "page_number": 5,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Chronic obstructive pulmonary disease"
+      },
+      "source_text": "Chronic obstructive pulmonary disease"
+    },
+    {
+      "id": "cc5e24748f2f2effbe5a1e8dc816f68da5c7d71d4916c597a246650573d5c3ca",
+      "type": "SUPPORTED_BY",
+      "source_id": "disease:myocardial-infarction",
+      "source_label": "Disease",
+      "target_id": "clinicalchunk:4fa541979207e284b8de07b3",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_Guideline_evidence-based-status-of-sct-for-multiple-sclerosis_e80a42ec",
+      "guideline_title": "Evidence Based Status of SCT for Multiple Sclerosis",
+      "page_number": 5,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_Guideline_evidence-based-status-of-sct-for-multiple-sclerosis_e80a42ec",
+        "guideline_title": "Evidence Based Status of SCT for Multiple Sclerosis",
+        "page_number": 5,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Myocardial infarction / Heart failure"
+      },
+      "source_text": "Myocardial infarction / Heart failure"
+    },
+    {
+      "id": "063f5768788a566ae4382bbb1628830495d6283d3a503e804cf11cf3cd886db5",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:4fa541979207e284b8de07b3",
+      "source_label": "ClinicalChunk",
+      "target_id": "disease:myocardial-infarction",
+      "target_label": "Disease",
+      "document_id": "ICMR_Guideline_evidence-based-status-of-sct-for-multiple-sclerosis_e80a42ec",
+      "guideline_title": "Evidence Based Status of SCT for Multiple Sclerosis",
+      "page_number": 5,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_Guideline_evidence-based-status-of-sct-for-multiple-sclerosis_e80a42ec",
+        "guideline_title": "Evidence Based Status of SCT for Multiple Sclerosis",
+        "page_number": 5,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Myocardial infarction / Heart failure"
+      },
+      "source_text": "Myocardial infarction / Heart failure"
+    },
+    {
+      "id": "2849d608dd625f074a2dbe5f7f4b6bef41c37195f40189276af99dc282996d24",
+      "type": "SUPPORTED_BY",
+      "source_id": "disease:heart-failure",
+      "source_label": "Disease",
+      "target_id": "clinicalchunk:4fa541979207e284b8de07b3",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_Guideline_evidence-based-status-of-sct-for-multiple-sclerosis_e80a42ec",
+      "guideline_title": "Evidence Based Status of SCT for Multiple Sclerosis",
+      "page_number": 5,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_Guideline_evidence-based-status-of-sct-for-multiple-sclerosis_e80a42ec",
+        "guideline_title": "Evidence Based Status of SCT for Multiple Sclerosis",
+        "page_number": 5,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Myocardial infarction / Heart failure"
+      },
+      "source_text": "Myocardial infarction / Heart failure"
+    },
+    {
+      "id": "5831066b73d8c4ac8586bacce5d6f4eea5f4198413a68e32c45b70dda583242a",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:4fa541979207e284b8de07b3",
+      "source_label": "ClinicalChunk",
+      "target_id": "disease:heart-failure",
+      "target_label": "Disease",
+      "document_id": "ICMR_Guideline_evidence-based-status-of-sct-for-multiple-sclerosis_e80a42ec",
+      "guideline_title": "Evidence Based Status of SCT for Multiple Sclerosis",
+      "page_number": 5,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_Guideline_evidence-based-status-of-sct-for-multiple-sclerosis_e80a42ec",
+        "guideline_title": "Evidence Based Status of SCT for Multiple Sclerosis",
+        "page_number": 5,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Myocardial infarction / Heart failure"
+      },
+      "source_text": "Myocardial infarction / Heart failure"
+    },
+    {
+      "id": "a6c90c82ba52f2ecd341f5a843af4a93c79a61278d1ea62acce9f2dc5342d1ff",
+      "type": "HAS_CHUNK",
+      "source_id": "guideline:evidence-based-status-of-sct-for-multiple-sclerosis",
+      "source_label": "Guideline",
+      "target_id": "clinicalchunk:0bc58830ee473a5380fe00be",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_Guideline_evidence-based-status-of-sct-for-multiple-sclerosis_e80a42ec",
+      "guideline_title": "Evidence Based Status of SCT for Multiple Sclerosis",
+      "page_number": 6,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_Guideline_evidence-based-status-of-sct-for-multiple-sclerosis_e80a42ec",
+        "guideline_title": "Evidence Based Status of SCT for Multiple Sclerosis",
+        "page_number": 6,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Evidence Based Status of Stem Cell Therapy for Human Diseases - 2021 6 Evidence Based Status of Use of Stem Cells in Multiple Sclerosis (MS) A. Information for public and patients What is Multiple Sclerosis (MS)? Multiple sclerosis (MS) is an autoimmune disease due to breakdown of immunological tolerance toward the central nervous system. MS is initially characterized by repeated acute attacks of focal inflammation causing neurologic events called relapses, characterized by the development of ne"
+      },
+      "source_text": "Evidence Based Status of Stem Cell Therapy for Human Diseases - 2021 6 Evidence Based Status of Use of Stem Cells in Multiple Sclerosis (MS) A. Information for public and patients What is Multiple Sclerosis (MS)? Multiple sclerosis (MS) is an autoimmune disease due to breakdown of immunological tolerance toward the central nervous system. MS is initially characterized by repeated acute attacks of focal inflammation causing neurologic events called relapses, characterized by the development of ne"
+    },
+    {
+      "id": "86a7031d8e3a93f4e6aa920bf975ddafea179772295ae78be89b8aaebf79de1a",
+      "type": "HAS_CHUNK",
+      "source_id": "guideline:evidence-based-status-of-sct-for-multiple-sclerosis",
+      "source_label": "Guideline",
+      "target_id": "clinicalchunk:c54b854568d845763f1b9ffc",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_Guideline_evidence-based-status-of-sct-for-multiple-sclerosis_e80a42ec",
+      "guideline_title": "Evidence Based Status of SCT for Multiple Sclerosis",
+      "page_number": 6,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_Guideline_evidence-based-status-of-sct-for-multiple-sclerosis_e80a42ec",
+        "guideline_title": "Evidence Based Status of SCT for Multiple Sclerosis",
+        "page_number": 6,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "eatment of MS? At present, there is no cure for MS. Acute attacks are treated with steroids though they do not affect the course of the disease. Several drugs are used to treat various forms of MS. They act by decreasing attack frequency/severity, delaying disease progression or treating relapses. Some drugs are taken intravenously, some by infusion, and some oral. All drugs should be prescribed and closely monitored by specially trained physicians, as some medications have serious side effects."
+      },
+      "source_text": "eatment of MS? At present, there is no cure for MS. Acute attacks are treated with steroids though they do not affect the course of the disease. Several drugs are used to treat various forms of MS. They act by decreasing attack frequency/severity, delaying disease progression or treating relapses. Some drugs are taken intravenously, some by infusion, and some oral. All drugs should be prescribed and closely monitored by specially trained physicians, as some medications have serious side effects."
+    },
+    {
+      "id": "8ec7670b9b4d4e302113a84afe40fb587b9bdea6dcc4a1ab31f4101c2cb3cc07",
+      "type": "HAS_CHUNK",
+      "source_id": "guideline:evidence-based-status-of-sct-for-multiple-sclerosis",
+      "source_label": "Guideline",
+      "target_id": "clinicalchunk:3a8a4168beb01af86e1b7ffd",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_Guideline_evidence-based-status-of-sct-for-multiple-sclerosis_e80a42ec",
+      "guideline_title": "Evidence Based Status of SCT for Multiple Sclerosis",
+      "page_number": 6,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_Guideline_evidence-based-status-of-sct-for-multiple-sclerosis_e80a42ec",
+        "guideline_title": "Evidence Based Status of SCT for Multiple Sclerosis",
+        "page_number": 6,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "dies, websites and other sources, it has come to our knowledge that many Indian patients with MS have been offered different types of stem cell therapies within and outside clinical trial / research. ICMR with inputs from medical specialists in this field has reviewed the existing scientific and medical literature and submissions from practicing doctors and their professional societies regarding any evidence-based safety and efficacy of stem cells in MS. Critical review of the studies reported s"
+      },
+      "source_text": "dies, websites and other sources, it has come to our knowledge that many Indian patients with MS have been offered different types of stem cell therapies within and outside clinical trial / research. ICMR with inputs from medical specialists in this field has reviewed the existing scientific and medical literature and submissions from practicing doctors and their professional societies regarding any evidence-based safety and efficacy of stem cells in MS. Critical review of the studies reported s"
+    },
+    {
+      "id": "914ff78b2a5350760fb7edfda8cc49d8314c6dc88a3a0a20c4004c712f37c563",
+      "type": "SUPPORTED_BY",
+      "source_id": "diagnostictest:magnetic-resonance-imaging",
+      "source_label": "DiagnosticTest",
+      "target_id": "clinicalchunk:0bc58830ee473a5380fe00be",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_Guideline_evidence-based-status-of-sct-for-multiple-sclerosis_e80a42ec",
+      "guideline_title": "Evidence Based Status of SCT for Multiple Sclerosis",
+      "page_number": 6,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_Guideline_evidence-based-status-of-sct-for-multiple-sclerosis_e80a42ec",
+        "guideline_title": "Evidence Based Status of SCT for Multiple Sclerosis",
+        "page_number": 6,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "development of neurological disabilities and lesions in MRI Brain. As the acute inflammation"
+      },
+      "source_text": "development of neurological disabilities and lesions in MRI Brain. As the acute inflammation"
+    },
+    {
+      "id": "79546e44ec091039f27a5b6ed55837a5bac11d8e82d24e2bd6400d15bd676dc4",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:0bc58830ee473a5380fe00be",
+      "source_label": "ClinicalChunk",
+      "target_id": "diagnostictest:magnetic-resonance-imaging",
+      "target_label": "DiagnosticTest",
+      "document_id": "ICMR_Guideline_evidence-based-status-of-sct-for-multiple-sclerosis_e80a42ec",
+      "guideline_title": "Evidence Based Status of SCT for Multiple Sclerosis",
+      "page_number": 6,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_Guideline_evidence-based-status-of-sct-for-multiple-sclerosis_e80a42ec",
+        "guideline_title": "Evidence Based Status of SCT for Multiple Sclerosis",
+        "page_number": 6,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "development of neurological disabilities and lesions in MRI Brain. As the acute inflammation"
+      },
+      "source_text": "development of neurological disabilities and lesions in MRI Brain. As the acute inflammation"
+    },
+    {
+      "id": "2f3e1044f48f74c3481be78b3e9d19752f8cd6985ed391c8f377f465c8e23e98",
+      "type": "SUPPORTED_BY",
+      "source_id": "treatment:physiotherapy",
+      "source_label": "Treatment",
+      "target_id": "clinicalchunk:c54b854568d845763f1b9ffc",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_Guideline_evidence-based-status-of-sct-for-multiple-sclerosis_e80a42ec",
+      "guideline_title": "Evidence Based Status of SCT for Multiple Sclerosis",
+      "page_number": 6,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_Guideline_evidence-based-status-of-sct-for-multiple-sclerosis_e80a42ec",
+        "guideline_title": "Evidence Based Status of SCT for Multiple Sclerosis",
+        "page_number": 6,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "physiotherapy."
+      },
+      "source_text": "physiotherapy."
+    },
+    {
+      "id": "d58e9645256a77af0208a23b6cc1fe87c5fc35d68885b7833ec0d427252f0c92",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:c54b854568d845763f1b9ffc",
+      "source_label": "ClinicalChunk",
+      "target_id": "treatment:physiotherapy",
+      "target_label": "Treatment",
+      "document_id": "ICMR_Guideline_evidence-based-status-of-sct-for-multiple-sclerosis_e80a42ec",
+      "guideline_title": "Evidence Based Status of SCT for Multiple Sclerosis",
+      "page_number": 6,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_Guideline_evidence-based-status-of-sct-for-multiple-sclerosis_e80a42ec",
+        "guideline_title": "Evidence Based Status of SCT for Multiple Sclerosis",
+        "page_number": 6,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "physiotherapy."
+      },
+      "source_text": "physiotherapy."
+    },
+    {
+      "id": "83c838ae9aff4ff4ecbb0e0ec63775ab8b199d85730c227e2fceb4720109084d",
+      "type": "HAS_CHUNK",
+      "source_id": "guideline:evidence-based-status-of-sct-for-multiple-sclerosis",
+      "source_label": "Guideline",
+      "target_id": "clinicalchunk:fd348d91592fcbcd83d641dc",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_Guideline_evidence-based-status-of-sct-for-multiple-sclerosis_e80a42ec",
+      "guideline_title": "Evidence Based Status of SCT for Multiple Sclerosis",
+      "page_number": 7,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_Guideline_evidence-based-status-of-sct-for-multiple-sclerosis_e80a42ec",
+        "guideline_title": "Evidence Based Status of SCT for Multiple Sclerosis",
+        "page_number": 7,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Evidence Based Status of Stem Cell Therapy for Human Diseases - 2021 7 guidelines will be periodically reviewed for any new evidence showing benefit or harm with the use of stem cells for MS. CAUTIONARY NOTE From various websites and other sources, it has come to our knowledge that some doctors and clinics in India continue to offer stem cells as a standard treatment option to MS patients outside the purview of regulated and approved clinical trials. Patients with MS from India and those coming "
+      },
+      "source_text": "Evidence Based Status of Stem Cell Therapy for Human Diseases - 2021 7 guidelines will be periodically reviewed for any new evidence showing benefit or harm with the use of stem cells for MS. CAUTIONARY NOTE From various websites and other sources, it has come to our knowledge that some doctors and clinics in India continue to offer stem cells as a standard treatment option to MS patients outside the purview of regulated and approved clinical trials. Patients with MS from India and those coming "
+    },
+    {
+      "id": "4f86a08f13a3ebb7c52322b8cfd434abd5cf46a6056f781ca4025893d9b84742",
+      "type": "HAS_CHUNK",
+      "source_id": "guideline:evidence-based-status-of-sct-for-multiple-sclerosis",
+      "source_label": "Guideline",
+      "target_id": "clinicalchunk:9efb9be6aec3e564573a599d",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_Guideline_evidence-based-status-of-sct-for-multiple-sclerosis_e80a42ec",
+      "guideline_title": "Evidence Based Status of SCT for Multiple Sclerosis",
+      "page_number": 7,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_Guideline_evidence-based-status-of-sct-for-multiple-sclerosis_e80a42ec",
+        "guideline_title": "Evidence Based Status of SCT for Multiple Sclerosis",
+        "page_number": 7,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "clinical trials, patients should be closely monitored not only for objective measures of clinical benefit but also for any possible harms with use of stem cells. As per the ICMR National Bioethics guidelines 2017 (https://www.icmr.nic.in/sites/default/files/guidelines/ICMR_Ethical_Guidelines_2017.pdf) clinical trial participants should have read and signed the informed consent form which explains them standard and alternative therapies, possible benefits and harms due to experimental treatments "
+      },
+      "source_text": "clinical trials, patients should be closely monitored not only for objective measures of clinical benefit but also for any possible harms with use of stem cells. As per the ICMR National Bioethics guidelines 2017 (https://www.icmr.nic.in/sites/default/files/guidelines/ICMR_Ethical_Guidelines_2017.pdf) clinical trial participants should have read and signed the informed consent form which explains them standard and alternative therapies, possible benefits and harms due to experimental treatments "
+    },
+    {
+      "id": "0236b9b3a1e429856e40381e4ca71e4365a16b045a4455b6d3131719709d3dba",
+      "type": "HAS_CHUNK",
+      "source_id": "guideline:evidence-based-status-of-sct-for-multiple-sclerosis",
+      "source_label": "Guideline",
+      "target_id": "clinicalchunk:3d85b34546fefee127ec2d6a",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_Guideline_evidence-based-status-of-sct-for-multiple-sclerosis_e80a42ec",
+      "guideline_title": "Evidence Based Status of SCT for Multiple Sclerosis",
+      "page_number": 7,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_Guideline_evidence-based-status-of-sct-for-multiple-sclerosis_e80a42ec",
+        "guideline_title": "Evidence Based Status of SCT for Multiple Sclerosis",
+        "page_number": 7,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "or permanent injury or death due to the use of experimental stem cell therapy. B. Information for Medical / Scientific / Allied Health Professional The diagnosis of MS is made after a detailed neurological and neuroimaging evaluation, after ruling out many conditions which can mimic MS. There are no established causes of MS and it is an active area of research. Patients with MS are managed with disease modifying therapies, supportive care, rehabilitation and management of complications. Several "
+      },
+      "source_text": "or permanent injury or death due to the use of experimental stem cell therapy. B. Information for Medical / Scientific / Allied Health Professional The diagnosis of MS is made after a detailed neurological and neuroimaging evaluation, after ruling out many conditions which can mimic MS. There are no established causes of MS and it is an active area of research. Patients with MS are managed with disease modifying therapies, supportive care, rehabilitation and management of complications. Several "
+    },
+    {
+      "id": "3406b6972d43fc376b7c3630189f7d5a8a0b42fe75624c193bdff96fde9fbfb9",
+      "type": "HAS_CHUNK",
+      "source_id": "guideline:evidence-based-status-of-sct-for-multiple-sclerosis",
+      "source_label": "Guideline",
+      "target_id": "clinicalchunk:ec656631a16087ffd01c98b9",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_Guideline_evidence-based-status-of-sct-for-multiple-sclerosis_e80a42ec",
+      "guideline_title": "Evidence Based Status of SCT for Multiple Sclerosis",
+      "page_number": 7,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_Guideline_evidence-based-status-of-sct-for-multiple-sclerosis_e80a42ec",
+        "guideline_title": "Evidence Based Status of SCT for Multiple Sclerosis",
+        "page_number": 7,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "issions from practicing doctors and their professional societies regarding level of evidence for efficacy and safety of stem cells in MS. A critical review of the published human studies that are either randomized controlled trials or have been submitted in response to the ICMR call for Level I/II evidence supporting the use of stem cells in MS has been undertaken. Summary of some representative studies is outlined below:"
+      },
+      "source_text": "issions from practicing doctors and their professional societies regarding level of evidence for efficacy and safety of stem cells in MS. A critical review of the published human studies that are either randomized controlled trials or have been submitted in response to the ICMR call for Level I/II evidence supporting the use of stem cells in MS has been undertaken. Summary of some representative studies is outlined below:"
+    },
+    {
+      "id": "f754622b9f690dd656fbb68ac89a023802e55d90cff1fa47b81bd3a93fa8de2c",
+      "type": "SUPPORTED_BY",
+      "source_id": "treatment:supportive-care",
+      "source_label": "Treatment",
+      "target_id": "clinicalchunk:3d85b34546fefee127ec2d6a",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_Guideline_evidence-based-status-of-sct-for-multiple-sclerosis_e80a42ec",
+      "guideline_title": "Evidence Based Status of SCT for Multiple Sclerosis",
+      "page_number": 7,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_Guideline_evidence-based-status-of-sct-for-multiple-sclerosis_e80a42ec",
+        "guideline_title": "Evidence Based Status of SCT for Multiple Sclerosis",
+        "page_number": 7,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "supportive care, rehabilitation and management of complications. Several studies have been"
+      },
+      "source_text": "supportive care, rehabilitation and management of complications. Several studies have been"
+    },
+    {
+      "id": "dc983bee5587b5d16db518304225b7d259747898c9d8ceae54a1eec237b917b9",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:3d85b34546fefee127ec2d6a",
+      "source_label": "ClinicalChunk",
+      "target_id": "treatment:supportive-care",
+      "target_label": "Treatment",
+      "document_id": "ICMR_Guideline_evidence-based-status-of-sct-for-multiple-sclerosis_e80a42ec",
+      "guideline_title": "Evidence Based Status of SCT for Multiple Sclerosis",
+      "page_number": 7,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_Guideline_evidence-based-status-of-sct-for-multiple-sclerosis_e80a42ec",
+        "guideline_title": "Evidence Based Status of SCT for Multiple Sclerosis",
+        "page_number": 7,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "supportive care, rehabilitation and management of complications. Several studies have been"
+      },
+      "source_text": "supportive care, rehabilitation and management of complications. Several studies have been"
+    },
+    {
+      "id": "c967500b230bae4a97bee6e3b57f15b85f36ed38d7ba8fc4819784949ff405f7",
+      "type": "HAS_CHUNK",
+      "source_id": "guideline:evidence-based-status-of-sct-for-multiple-sclerosis",
+      "source_label": "Guideline",
+      "target_id": "clinicalchunk:2f1f5865558f0e9ba03be046",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_Guideline_evidence-based-status-of-sct-for-multiple-sclerosis_e80a42ec",
+      "guideline_title": "Evidence Based Status of SCT for Multiple Sclerosis",
+      "page_number": 8,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_Guideline_evidence-based-status-of-sct-for-multiple-sclerosis_e80a42ec",
+        "guideline_title": "Evidence Based Status of SCT for Multiple Sclerosis",
+        "page_number": 8,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Evidence Based Status of Stem Cell Therapy for Human Diseases - 2021 8 Autologous hematopoietic stem cell transplantation (HSCT) have been studied to improve outcomes in aggressive MS. A randomised controlled trial of 110 patients with MS whose disease remained immunologically active despite treatment with DMT compared outcomes following treatment with either HSCT or a different conventional DMT selected by the treating neurologist. The study focused on whether HSCT offers an advantage by preven"
+      },
+      "source_text": "Evidence Based Status of Stem Cell Therapy for Human Diseases - 2021 8 Autologous hematopoietic stem cell transplantation (HSCT) have been studied to improve outcomes in aggressive MS. A randomised controlled trial of 110 patients with MS whose disease remained immunologically active despite treatment with DMT compared outcomes following treatment with either HSCT or a different conventional DMT selected by the treating neurologist. The study focused on whether HSCT offers an advantage by preven"
+    },
+    {
+      "id": "318f9166522739f38bee828dc6785b221d54329f53c28a008c348cc009b944e5",
+      "type": "HAS_CHUNK",
+      "source_id": "guideline:evidence-based-status-of-sct-for-multiple-sclerosis",
+      "source_label": "Guideline",
+      "target_id": "clinicalchunk:3855f93eb2c7a87c5d52ed04",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_Guideline_evidence-based-status-of-sct-for-multiple-sclerosis_e80a42ec",
+      "guideline_title": "Evidence Based Status of SCT for Multiple Sclerosis",
+      "page_number": 8,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_Guideline_evidence-based-status-of-sct-for-multiple-sclerosis_e80a42ec",
+        "guideline_title": "Evidence Based Status of SCT for Multiple Sclerosis",
+        "page_number": 8,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "pses, improved MRI lesion load, higher proportion of patients maintaining no evidence of disease activity, and better quality of life. However, this is a preliminary study and further research is needed to replicate these findings and to assess long- term outcomes and safety. Till then, the current evidence does not support the routine use of stem cell therapy in Multiple Sclerosis. Hence stem cell therapy should not be offered as one of the standard or routine therapy to patients with MS. Use o"
+      },
+      "source_text": "pses, improved MRI lesion load, higher proportion of patients maintaining no evidence of disease activity, and better quality of life. However, this is a preliminary study and further research is needed to replicate these findings and to assess long- term outcomes and safety. Till then, the current evidence does not support the routine use of stem cell therapy in Multiple Sclerosis. Hence stem cell therapy should not be offered as one of the standard or routine therapy to patients with MS. Use o"
+    },
+    {
+      "id": "03a5ad2e59b90d7448888a8eb49828aaed7ab394b74d837f6dc23fccc64bc836",
+      "type": "HAS_CHUNK",
+      "source_id": "guideline:evidence-based-status-of-sct-for-multiple-sclerosis",
+      "source_label": "Guideline",
+      "target_id": "clinicalchunk:54a13d7f2beed193b9a75d1e",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_Guideline_evidence-based-status-of-sct-for-multiple-sclerosis_e80a42ec",
+      "guideline_title": "Evidence Based Status of SCT for Multiple Sclerosis",
+      "page_number": 8,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_Guideline_evidence-based-status-of-sct-for-multiple-sclerosis_e80a42ec",
+        "guideline_title": "Evidence Based Status of SCT for Multiple Sclerosis",
+        "page_number": 8,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "ed consent form which has to clearly explain the alternative therapies, the design and phase of the clinical trial, possible benefit and harm due to stem cell therapy and what compensation will be provided to the patient or the family in the event of any harm or permanent injury or death due to the use of experimental stem cell therapy. Multiple Sclerosis S.No Publications and Author’s conclusions or critique i Effect of nonmyeloablative hematopoietic stem cell transplantation vs continued disea"
+      },
+      "source_text": "ed consent form which has to clearly explain the alternative therapies, the design and phase of the clinical trial, possible benefit and harm due to stem cell therapy and what compensation will be provided to the patient or the family in the event of any harm or permanent injury or death due to the use of experimental stem cell therapy. Multiple Sclerosis S.No Publications and Author’s conclusions or critique i Effect of nonmyeloablative hematopoietic stem cell transplantation vs continued disea"
+    },
+    {
+      "id": "69af8c3dd6903aec81d87d2ee7dcba56433e805982de1778c2d00b1857b0dd74",
+      "type": "HAS_CHUNK",
+      "source_id": "guideline:evidence-based-status-of-sct-for-multiple-sclerosis",
+      "source_label": "Guideline",
+      "target_id": "clinicalchunk:a4dba5f61b06aef45d557baa",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_Guideline_evidence-based-status-of-sct-for-multiple-sclerosis_e80a42ec",
+      "guideline_title": "Evidence Based Status of SCT for Multiple Sclerosis",
+      "page_number": 8,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_Guideline_evidence-based-status-of-sct-for-multiple-sclerosis_e80a42ec",
+        "guideline_title": "Evidence Based Status of SCT for Multiple Sclerosis",
+        "page_number": 8,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "MT-treated group. But there are concerns about the rigor of HSCT and the risks associated with the procedure as many patients experienced moderate to severe acute toxicity in the immediate period after HSCT. Even though no treatment related mortality was reported in this study, deaths have been reported using the same HSCT procedure in other autoimmune diseases. Moreover the DMT cohort probably did not have access to the most effective DMT. The study included highly active MS only and in routine"
+      },
+      "source_text": "MT-treated group. But there are concerns about the rigor of HSCT and the risks associated with the procedure as many patients experienced moderate to severe acute toxicity in the immediate period after HSCT. Even though no treatment related mortality was reported in this study, deaths have been reported using the same HSCT procedure in other autoimmune diseases. Moreover the DMT cohort probably did not have access to the most effective DMT. The study included highly active MS only and in routine"
+    },
+    {
+      "id": "fbf2d0fc124737c4b1b0b2767131efd73f362274a870cfdc8a79b6b1860e7665",
+      "type": "SUPPORTED_BY",
+      "source_id": "diagnostictest:magnetic-resonance-imaging",
+      "source_label": "DiagnosticTest",
+      "target_id": "clinicalchunk:2f1f5865558f0e9ba03be046",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_Guideline_evidence-based-status-of-sct-for-multiple-sclerosis_e80a42ec",
+      "guideline_title": "Evidence Based Status of SCT for Multiple Sclerosis",
+      "page_number": 8,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_Guideline_evidence-based-status-of-sct-for-multiple-sclerosis_e80a42ec",
+        "guideline_title": "Evidence Based Status of SCT for Multiple Sclerosis",
+        "page_number": 8,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "activity, including fewer relapses, improved MRI lesion load, higher proportion of patients"
+      },
+      "source_text": "activity, including fewer relapses, improved MRI lesion load, higher proportion of patients"
+    },
+    {
+      "id": "6088c85ee357dcf596f2fc2d1fb9eae74f264457a5466b99cf5272884938e795",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:2f1f5865558f0e9ba03be046",
+      "source_label": "ClinicalChunk",
+      "target_id": "diagnostictest:magnetic-resonance-imaging",
+      "target_label": "DiagnosticTest",
+      "document_id": "ICMR_Guideline_evidence-based-status-of-sct-for-multiple-sclerosis_e80a42ec",
+      "guideline_title": "Evidence Based Status of SCT for Multiple Sclerosis",
+      "page_number": 8,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_Guideline_evidence-based-status-of-sct-for-multiple-sclerosis_e80a42ec",
+        "guideline_title": "Evidence Based Status of SCT for Multiple Sclerosis",
+        "page_number": 8,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "activity, including fewer relapses, improved MRI lesion load, higher proportion of patients"
+      },
+      "source_text": "activity, including fewer relapses, improved MRI lesion load, higher proportion of patients"
+    },
+    {
+      "id": "508288bd49787b74779d0995af4c885e66063caddb2e102b6f4ac253de253ad3",
+      "type": "HAS_CHUNK",
+      "source_id": "guideline:evidence-based-status-of-sct-for-multiple-sclerosis",
+      "source_label": "Guideline",
+      "target_id": "clinicalchunk:e2e76a874ab53e80a1701072",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_Guideline_evidence-based-status-of-sct-for-multiple-sclerosis_e80a42ec",
+      "guideline_title": "Evidence Based Status of SCT for Multiple Sclerosis",
+      "page_number": 9,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_Guideline_evidence-based-status-of-sct-for-multiple-sclerosis_e80a42ec",
+        "guideline_title": "Evidence Based Status of SCT for Multiple Sclerosis",
+        "page_number": 9,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Evidence Based Status of Stem Cell Therapy for Human Diseases - 2021 9 Ii Cell-based therapeutic strategies for multiple sclerosis. Scolding NJ et al. BRAIN 2017: 140; 2776–2796 Study conclusion: The authors reviewed the evidence regarding cell based therapeutic strategies for MS. The concluded that “Immunoablation followed by autologous haematopoietic stem cell transplantation appears to have potent and durable efficacy in relapsing-remitting multiple sclerosis though with significant safety co"
+      },
+      "source_text": "Evidence Based Status of Stem Cell Therapy for Human Diseases - 2021 9 Ii Cell-based therapeutic strategies for multiple sclerosis. Scolding NJ et al. BRAIN 2017: 140; 2776–2796 Study conclusion: The authors reviewed the evidence regarding cell based therapeutic strategies for MS. The concluded that “Immunoablation followed by autologous haematopoietic stem cell transplantation appears to have potent and durable efficacy in relapsing-remitting multiple sclerosis though with significant safety co"
+    },
+    {
+      "id": "e7611f095c6fdeda0809ebf0629931c498f70f5e516c7c0319adf3600cc71919",
+      "type": "HAS_CHUNK",
+      "source_id": "guideline:evidence-based-status-of-sct-for-multiple-sclerosis",
+      "source_label": "Guideline",
+      "target_id": "clinicalchunk:1cfd3a4d442826ee9554dbc2",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_Guideline_evidence-based-status-of-sct-for-multiple-sclerosis_e80a42ec",
+      "guideline_title": "Evidence Based Status of SCT for Multiple Sclerosis",
+      "page_number": 9,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_Guideline_evidence-based-status-of-sct-for-multiple-sclerosis_e80a42ec",
+        "guideline_title": "Evidence Based Status of SCT for Multiple Sclerosis",
+        "page_number": 9,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "ical questions remain for all forms of cell-based therapy, mechanistic studies should be included.” Summary of Evidence and Recommendations for Medical / Scientific Professionals (2021) Based on the review of available scientific evidence, stem cell therapy should NOT be offered as a standard or routine therapy to patients with Multiple Sclerosis (MS) The experts observed that MS is an immunological disease affecting central nervous system with disease severity varies from mild to highly active "
+      },
+      "source_text": "ical questions remain for all forms of cell-based therapy, mechanistic studies should be included.” Summary of Evidence and Recommendations for Medical / Scientific Professionals (2021) Based on the review of available scientific evidence, stem cell therapy should NOT be offered as a standard or routine therapy to patients with Multiple Sclerosis (MS) The experts observed that MS is an immunological disease affecting central nervous system with disease severity varies from mild to highly active "
+    },
+    {
+      "id": "42958d2a81dd349ff1bd1954e195d8eb06d730683d3bfa9ea30e03d3c0b6fd98",
+      "type": "HAS_CHUNK",
+      "source_id": "guideline:evidence-based-status-of-sct-for-multiple-sclerosis",
+      "source_label": "Guideline",
+      "target_id": "clinicalchunk:3ca3674fdd40da29a5554b07",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_Guideline_evidence-based-status-of-sct-for-multiple-sclerosis_e80a42ec",
+      "guideline_title": "Evidence Based Status of SCT for Multiple Sclerosis",
+      "page_number": 9,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_Guideline_evidence-based-status-of-sct-for-multiple-sclerosis_e80a42ec",
+        "guideline_title": "Evidence Based Status of SCT for Multiple Sclerosis",
+        "page_number": 9,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "t understanding the risks versus benefit ratio. It is therefore imperative that use of any type of stem cell in MS should be restricted to clinical trials with due approvals from regulatory authorities in India and as per the national guidelines on stem cell research (https://www.icmr.nic.in/sites/default/files/guidelines/Guidelines_for_stem_cell_research_2 017.pdf) As part of regulated clinical trials, patients should be closely monitored not only for objective measures of clinical benefit but "
+      },
+      "source_text": "t understanding the risks versus benefit ratio. It is therefore imperative that use of any type of stem cell in MS should be restricted to clinical trials with due approvals from regulatory authorities in India and as per the national guidelines on stem cell research (https://www.icmr.nic.in/sites/default/files/guidelines/Guidelines_for_stem_cell_research_2 017.pdf) As part of regulated clinical trials, patients should be closely monitored not only for objective measures of clinical benefit but "
+    },
+    {
+      "id": "29d4e15bc2a155b23c99c64b7baa1065d51f3061dd5189192a9793372454e71b",
+      "type": "HAS_CHUNK",
+      "source_id": "guideline:evidence-based-status-of-sct-for-multiple-sclerosis",
+      "source_label": "Guideline",
+      "target_id": "clinicalchunk:e55933e8ec5231bcca87c53f",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_Guideline_evidence-based-status-of-sct-for-multiple-sclerosis_e80a42ec",
+      "guideline_title": "Evidence Based Status of SCT for Multiple Sclerosis",
+      "page_number": 9,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_Guideline_evidence-based-status-of-sct-for-multiple-sclerosis_e80a42ec",
+        "guideline_title": "Evidence Based Status of SCT for Multiple Sclerosis",
+        "page_number": 9,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Participants should not be made to pay for any expenses incurred beyond routine clinical care and which are research related including tests, investigations and any interventions (such as stem cells). This is applicable to all participants, including those in comparator/control groups. Participants in a clinical trial should be provided compensation in the event of any harm or permanent injury or death due to the use of experimental stem cell therapy."
+      },
+      "source_text": "Participants should not be made to pay for any expenses incurred beyond routine clinical care and which are research related including tests, investigations and any interventions (such as stem cells). This is applicable to all participants, including those in comparator/control groups. Participants in a clinical trial should be provided compensation in the event of any harm or permanent injury or death due to the use of experimental stem cell therapy."
+    },
+    {
+      "id": "4713862a5612b2563b04850be297075a2d65467d8dfc09a2afe1e06f6251f12e",
+      "type": "HAS_CHUNK",
+      "source_id": "guideline:evidence-based-status-of-sct-for-multiple-sclerosis",
+      "source_label": "Guideline",
+      "target_id": "clinicalchunk:24dd77137df6695930280953",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_Guideline_evidence-based-status-of-sct-for-multiple-sclerosis_e80a42ec",
+      "guideline_title": "Evidence Based Status of SCT for Multiple Sclerosis",
+      "page_number": 10,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_Guideline_evidence-based-status-of-sct-for-multiple-sclerosis_e80a42ec",
+        "guideline_title": "Evidence Based Status of SCT for Multiple Sclerosis",
+        "page_number": 10,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Evidence Based Status of Stem Cell Therapy for Human Diseases - 2021 10 These guidelines will be periodically reviewed for any new evidence showing benefit or harm with the use of stem cells for MS."
+      },
+      "source_text": "Evidence Based Status of Stem Cell Therapy for Human Diseases - 2021 10 These guidelines will be periodically reviewed for any new evidence showing benefit or harm with the use of stem cells for MS."
+    }
+  ]
+}

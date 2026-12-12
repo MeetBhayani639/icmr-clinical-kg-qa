@@ -1,0 +1,1948 @@
+{
+  "document_id": "ICMR_STW_diabetes-type-i_e8521df0",
+  "guideline_title": "Diabetes Type I",
+  "source_checksum": "cc3dc5bc01a0a70ef2ae591c334aa7381858bc5350022c59be5f6dd61a3f2263",
+  "extraction_method": "rule_nlp_extracted",
+  "node_count": 30,
+  "relationship_count": 61,
+  "nodes": [
+    {
+      "id": "guideline:diabetes-type-i",
+      "label": "Guideline",
+      "name": "Diabetes Type I",
+      "document_id": "ICMR_STW_diabetes-type-i_e8521df0",
+      "guideline_title": "Diabetes Type I",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_diabetes-type-i_e8521df0",
+          "guideline_title": "Diabetes Type I",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Diabetes Type I"
+        }
+      ],
+      "properties": {
+        "source_url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1726567249_diabetes_mellitus_type_1.pdf",
+        "original_filename": "ICMR_STW_diabetes-type-i_e8521df0.pdf",
+        "specialty": "Endocrinology"
+      }
+    },
+    {
+      "id": "organization:department-of-health-research",
+      "label": "Organization",
+      "name": "Department of Health Research",
+      "document_id": "ICMR_STW_diabetes-type-i_e8521df0",
+      "guideline_title": "Diabetes Type I",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_diabetes-type-i_e8521df0",
+          "guideline_title": "Diabetes Type I",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "©Department of Health Research, Ministry of Health & Family Welfare, Government of India."
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "disease:diabetes-mellitus-type-1",
+      "label": "Disease",
+      "name": "DIABETES MELLITUS TYPE 1",
+      "document_id": "ICMR_STW_diabetes-type-i_e8521df0",
+      "guideline_title": "Diabetes Type I",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_diabetes-type-i_e8521df0",
+          "guideline_title": "Diabetes Type I",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "DIABETES MELLITUS TYPE 1"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "workflow:diabetes-mellitus-type-1",
+      "label": "Workflow",
+      "name": "DIABETES MELLITUS TYPE 1",
+      "document_id": "ICMR_STW_diabetes-type-i_e8521df0",
+      "guideline_title": "Diabetes Type I",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_diabetes-type-i_e8521df0",
+          "guideline_title": "Diabetes Type I",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "DIABETES MELLITUS TYPE 1"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "specialty:endocrinology",
+      "label": "Specialty",
+      "name": "Endocrinology",
+      "document_id": "ICMR_STW_diabetes-type-i_e8521df0",
+      "guideline_title": "Diabetes Type I",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_diabetes-type-i_e8521df0",
+          "guideline_title": "Diabetes Type I",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "DIABETES MELLITUS TYPE 1"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "section:diabetes-mellitus-type-1-clinical-presentation",
+      "label": "Section",
+      "name": "DIABETES MELLITUS TYPE 1 — Clinical Presentation",
+      "document_id": "ICMR_STW_diabetes-type-i_e8521df0",
+      "guideline_title": "Diabetes Type I",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_diabetes-type-i_e8521df0",
+          "guideline_title": "Diabetes Type I",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "presentation"
+        }
+      ],
+      "properties": {
+        "section_type": "Clinical Presentation"
+      }
+    },
+    {
+      "id": "section:diabetes-mellitus-type-1-investigations",
+      "label": "Section",
+      "name": "DIABETES MELLITUS TYPE 1 — Investigations",
+      "document_id": "ICMR_STW_diabetes-type-i_e8521df0",
+      "guideline_title": "Diabetes Type I",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_diabetes-type-i_e8521df0",
+          "guideline_title": "Diabetes Type I",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "INVESTIGATIONS"
+        }
+      ],
+      "properties": {
+        "section_type": "Investigations"
+      }
+    },
+    {
+      "id": "section:diabetes-mellitus-type-1-symptoms",
+      "label": "Section",
+      "name": "DIABETES MELLITUS TYPE 1 — Symptoms",
+      "document_id": "ICMR_STW_diabetes-type-i_e8521df0",
+      "guideline_title": "Diabetes Type I",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_diabetes-type-i_e8521df0",
+          "guideline_title": "Diabetes Type I",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "SYMPTOMS"
+        },
+        {
+          "document_id": "ICMR_STW_diabetes-type-i_e8521df0",
+          "guideline_title": "Diabetes Type I",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "symptoms"
+        }
+      ],
+      "properties": {
+        "section_type": "Symptoms"
+      }
+    },
+    {
+      "id": "section:diabetes-mellitus-type-1-complications",
+      "label": "Section",
+      "name": "DIABETES MELLITUS TYPE 1 — Complications",
+      "document_id": "ICMR_STW_diabetes-type-i_e8521df0",
+      "guideline_title": "Diabetes Type I",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_diabetes-type-i_e8521df0",
+          "guideline_title": "Diabetes Type I",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "complications"
+        }
+      ],
+      "properties": {
+        "section_type": "Complications"
+      }
+    },
+    {
+      "id": "section:diabetes-mellitus-type-1-monitoring",
+      "label": "Section",
+      "name": "DIABETES MELLITUS TYPE 1 — Monitoring",
+      "document_id": "ICMR_STW_diabetes-type-i_e8521df0",
+      "guideline_title": "Diabetes Type I",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_diabetes-type-i_e8521df0",
+          "guideline_title": "Diabetes Type I",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "MONITORING"
+        }
+      ],
+      "properties": {
+        "section_type": "Monitoring"
+      }
+    },
+    {
+      "id": "section:diabetes-mellitus-type-1-diagnosis",
+      "label": "Section",
+      "name": "DIABETES MELLITUS TYPE 1 — Diagnosis",
+      "document_id": "ICMR_STW_diabetes-type-i_e8521df0",
+      "guideline_title": "Diabetes Type I",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_diabetes-type-i_e8521df0",
+          "guideline_title": "Diabetes Type I",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "DIAGNOSIS"
+        }
+      ],
+      "properties": {
+        "section_type": "Diagnosis"
+      }
+    },
+    {
+      "id": "clinicalchunk:b0c3c3ecedfe500c810416a1",
+      "label": "ClinicalChunk",
+      "name": "Standard Treatment Workflow (STW) DIABETES MELLITUS TYPE 1 ICD-10-E10 Polydipsia Polyuria / Nocturia Polyphagia Weight loss Short duration of complaints Diabetic ketoacidosis as first presentation INVESTIGATIONS SYMPTOMS Uncontrolled hyperglycemia For education of patient & family For insulin injection techniques/ SBGM/ identifying hypoglycemia s/s Recurrent hypoglycemia Severe diabetic ketoacidosis (altered sensorium, rapid breathing) Chronic diabetes specific complications Insulin administration (0.25 to 1.0U/kg depending on age and pubertal status) ∙ Basal: glargine or detemir or NPH 40-50% of daily requirement ∙Bolus: regular or rapid acting 50% of daily requirement/3 injections before each meal Insulin doses can be adjusted depending upon 1. Pre-meal and post-meal glucose level 2.Carbohydrates in the meal 3.Excercise pattern NUTRITION ∙ Calories should be appropriate to the expected bo",
+      "document_id": "ICMR_STW_diabetes-type-i_e8521df0",
+      "guideline_title": "Diabetes Type I",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_diabetes-type-i_e8521df0",
+          "guideline_title": "Diabetes Type I",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Standard Treatment Workﬂow (STW) DIABETES MELLITUS TYPE 1 ICD-10-E10 Polydipsia Polyuria / Nocturia Polyphagia Weight loss Short duration of complaints Diabetic ketoacidosis as ﬁrst presentation INVESTIGATIONS SYMPTOMS Uncontrolled hyperglycemia For education of patient & family For insulin injection techniques/ SBGM/ identifying hypoglycemia s/s Recurrent hypoglycemia Severe diabetic ketoacidosis (altered sensorium, rapid breathing) Chronic diabetes speciﬁc complications Insulin administration "
+        }
+      ],
+      "properties": {
+        "text": "Standard Treatment Workﬂow (STW) DIABETES MELLITUS TYPE 1 ICD-10-E10 Polydipsia Polyuria / Nocturia Polyphagia Weight loss Short duration of complaints Diabetic ketoacidosis as ﬁrst presentation INVESTIGATIONS SYMPTOMS Uncontrolled hyperglycemia For education of patient & family For insulin injection techniques/ SBGM/ identifying hypoglycemia s/s Recurrent hypoglycemia Severe diabetic ketoacidosis (altered sensorium, rapid breathing) Chronic diabetes speciﬁc complications Insulin administration (0.25 to 1.0U/kg depending on age and pubertal status) ∙ Basal: glargine or detemir or NPH 40-50% of daily requirement ∙Bolus: regular or rapid acting 50% of daily requirement/3 injections before each meal Insulin doses can be adjusted depending upon 1. Pre-meal and post-meal glucose level 2.Carbohydrates in the meal 3.Excercise pattern NUTRITION ∙ Calories should be appropriate to the expected bo",
+        "status": "extracted"
+      }
+    },
+    {
+      "id": "clinicalchunk:abb9f63bd93d85b9bf26d278",
+      "label": "ClinicalChunk",
+      "name": "dy weight, pubertal status, activity ∙ Balanced diet including all food groups ∙ Simple sugars and excessive fats to be avoided ∙ Meals/snacks to be individualized and reflect insulin schedule (usually 3 meals, 2 snacks) REGULAR EXERCISE ∙ Beneficial and should be encouraged EDUCATION ∙ Emphasize diabetes related education to patient and caregivers COMPLICATIONS & COMORBIDITIES (5 YEARS AFTER DIAGNOSIS, THEN ANNUALLY) • Fundus examination (Retinopathy) • Foot examination (Neuropathy) • Urine albumin/creatinine ratio • Other investigations (S-creatinine, TSH), lipid profile EVERY THREE MONTHS • Glycated hemoglobin (HbA1c) • Target: <7% (should be individualized) KEEP A HIGH THRESHOLD FOR INVASIVE PROCEDURES MONITORING • Diagnosis of diabetes: Fasting plasma glucose ≥ 126 mg%; post-glucose ≥ 200 mg%; HbA1c ≥ 6.5% (all to be re-confirmed); random glucose ≥ 200 mg% with symptoms • Characteristic",
+      "document_id": "ICMR_STW_diabetes-type-i_e8521df0",
+      "guideline_title": "Diabetes Type I",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_diabetes-type-i_e8521df0",
+          "guideline_title": "Diabetes Type I",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "dy weight, pubertal status, activity ∙ Balanced diet including all food groups ∙ Simple sugars and excessive fats to be avoided ∙ Meals/snacks to be individualized and reﬂect insulin schedule (usually 3 meals, 2 snacks) REGULAR EXERCISE ∙ Beneﬁcial and should be encouraged EDUCATION ∙ Emphasize diabetes related education to patient and caregivers COMPLICATIONS & COMORBIDITIES (5 YEARS AFTER DIAGNOSIS, THEN ANNUALLY) • Fundus examination (Retinopathy) • Foot examination (Neuropathy) • Urine album"
+        }
+      ],
+      "properties": {
+        "text": "dy weight, pubertal status, activity ∙ Balanced diet including all food groups ∙ Simple sugars and excessive fats to be avoided ∙ Meals/snacks to be individualized and reﬂect insulin schedule (usually 3 meals, 2 snacks) REGULAR EXERCISE ∙ Beneﬁcial and should be encouraged EDUCATION ∙ Emphasize diabetes related education to patient and caregivers COMPLICATIONS & COMORBIDITIES (5 YEARS AFTER DIAGNOSIS, THEN ANNUALLY) • Fundus examination (Retinopathy) • Foot examination (Neuropathy) • Urine albumin/creatinine ratio • Other investigations (S-creatinine, TSH), lipid proﬁle EVERY THREE MONTHS • Glycated hemoglobin (HbA1c) • Target: <7% (should be individualized) KEEP A HIGH THRESHOLD FOR INVASIVE PROCEDURES MONITORING • Diagnosis of diabetes: Fasting plasma glucose ≥ 126 mg%; post-glucose ≥ 200 mg%; HbA1c ≥ 6.5% (all to be re-conﬁrmed); random glucose ≥ 200 mg% with symptoms • Characteristic",
+        "status": "extracted"
+      }
+    },
+    {
+      "id": "clinicalchunk:58eb4676d638022383015a91",
+      "label": "ClinicalChunk",
+      "name": "of T1 diabetes; urine/blood ketones: moderate-large (in > 50%) • Continuous requirement of insulin since diagnosis HbA1c, creatinine, hemoglobin, TSH, tTG (tissue transglutaminase) antibody, lipid profile REASONS FOR REFERRAL TO HIGHER CENTRES This STW has been prepared by national experts of India with feasibility considerations for various levels of healthcare system in the country. These broad guidelines are advisory, and are based on expert opinions and available scientific evidence. There may be variations in the management of an individual patient based on his/her specific condition, as decided by the treating physician. There will be no indemnity for direct or indirect consequences. Kindly visit the website of DHR for more information: (stw.icmr.org.in) for more information. ©Department of Health Research, Ministry of Health & Family Welfare, Government of India. 1. American Diabete",
+      "document_id": "ICMR_STW_diabetes-type-i_e8521df0",
+      "guideline_title": "Diabetes Type I",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_diabetes-type-i_e8521df0",
+          "guideline_title": "Diabetes Type I",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "of T1 diabetes; urine/blood ketones: moderate-large (in > 50%) • Continuous requirement of insulin since diagnosis HbA1c, creatinine, hemoglobin, TSH, tTG (tissue transglutaminase) antibody, lipid proﬁle REASONS FOR REFERRAL TO HIGHER CENTRES This STW has been prepared by national experts of India with feasibility considerations for various levels of healthcare system in the country. These broad guidelines are advisory, and are based on expert opinions and available scientiﬁc evidence. There may"
+        }
+      ],
+      "properties": {
+        "text": "of T1 diabetes; urine/blood ketones: moderate-large (in > 50%) • Continuous requirement of insulin since diagnosis HbA1c, creatinine, hemoglobin, TSH, tTG (tissue transglutaminase) antibody, lipid proﬁle REASONS FOR REFERRAL TO HIGHER CENTRES This STW has been prepared by national experts of India with feasibility considerations for various levels of healthcare system in the country. These broad guidelines are advisory, and are based on expert opinions and available scientiﬁc evidence. There may be variations in the management of an individual patient based on his/her speciﬁc condition, as decided by the treating physician. There will be no indemnity for direct or indirect consequences. Kindly visit the website of DHR for more information: (stw.icmr.org.in) for more information. ©Department of Health Research, Ministry of Health & Family Welfare, Government of India. 1. American Diabete",
+        "status": "extracted"
+      }
+    },
+    {
+      "id": "clinicalchunk:9251e73488ee5e15bf30a089",
+      "label": "ClinicalChunk",
+      "name": "s Association; Standards of Medical Care in Diabetes—2022 Abridged for Primary Care Providers. Clin Diabetes 1 January 2022; 40 (1): 10–38. https://doi.org/10.2337/cd22-as01 IN CASE OF SICKNESS / INFECTION • Measure glucose frequently, check for urine ketones if glucose >250 mg% • Drink plenty of fluids, monitor urine output • Eat small light meals 4-5 times/day • In addition to usual insulin doses, take extra regular insulin s.c. every 6 hourly (10-15% of total daily insulin dose) • If glucose not falling, excess vomiting, low urine output, high or rising ketone, admit the patient DKA MANAGEMENT • As per STW on Diabetic Ketoacidosis (DKA) • Symptoms and signs: Sweating, hunger, tremors, irritability, weakness, drowsiness / seizures / unconsciousness (late stage) • Diagnosis: Mild / moderate: glucose <70 mg% with or without symptoms • Severe hypoglycemia: coma / seizures / inability to tr",
+      "document_id": "ICMR_STW_diabetes-type-i_e8521df0",
+      "guideline_title": "Diabetes Type I",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_diabetes-type-i_e8521df0",
+          "guideline_title": "Diabetes Type I",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "s Association; Standards of Medical Care in Diabetes—2022 Abridged for Primary Care Providers. Clin Diabetes 1 January 2022; 40 (1): 10–38. https://doi.org/10.2337/cd22-as01 IN CASE OF SICKNESS / INFECTION • Measure glucose frequently, check for urine ketones if glucose >250 mg% • Drink plenty of ﬂuids, monitor urine output • Eat small light meals 4-5 times/day • In addition to usual insulin doses, take extra regular insulin s.c. every 6 hourly (10-15% of total daily insulin dose) • If glucose n"
+        }
+      ],
+      "properties": {
+        "text": "s Association; Standards of Medical Care in Diabetes—2022 Abridged for Primary Care Providers. Clin Diabetes 1 January 2022; 40 (1): 10–38. https://doi.org/10.2337/cd22-as01 IN CASE OF SICKNESS / INFECTION • Measure glucose frequently, check for urine ketones if glucose >250 mg% • Drink plenty of ﬂuids, monitor urine output • Eat small light meals 4-5 times/day • In addition to usual insulin doses, take extra regular insulin s.c. every 6 hourly (10-15% of total daily insulin dose) • If glucose not falling, excess vomiting, low urine output, high or rising ketone, admit the patient DKA MANAGEMENT • As per STW on Diabetic Ketoacidosis (DKA) • Symptoms and signs: Sweating, hunger, tremors, irritability, weakness, drowsiness / seizures / unconsciousness (late stage) • Diagnosis: Mild / moderate: glucose <70 mg% with or without symptoms • Severe hypoglycemia: coma / seizures / inability to tr",
+        "status": "extracted"
+      }
+    },
+    {
+      "id": "clinicalchunk:b786692754192ac7e8b6a72b",
+      "label": "ClinicalChunk",
+      "name": "eat oneself • Treatment: If glucose <70 mg% take 3 tsf glucose powder or sugar; if severe: caregiver should give inj. glucagon 1 mg s.c./ i.m. OTHERWISE IMMEDIATELY take to hospital for intravenous glucose injection (1-2 ml/kg of 25% dextrose) • Prevention: Identify mismatch of food, exercise, insulin SICK DAY RULES/DKA HYPOGLYCAEMIA Department of Health Research Ministry of Health and Family Welfare, Government of India AT EVERY VISIT • Growth & pubertal development (for children and adolescents) • Dietary and medication compliance • BP, Weight monitoring • Insulin site and injection technique • Review SMBG record • Hypoglycemia AMBULATORY MANAGEMENT INSULIN TREATMENT Basal and bolus regimen BP: Blood pressure DKA: Diabetic ketoacidosis SBMG: Self-monitoring of blood glucose TSH: Thyroid-stimulating hormone tTG: Tissue transglutaminase SMBG ∙ Check before each meal and at bedtime ∙ Shou",
+      "document_id": "ICMR_STW_diabetes-type-i_e8521df0",
+      "guideline_title": "Diabetes Type I",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_diabetes-type-i_e8521df0",
+          "guideline_title": "Diabetes Type I",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "eat oneself • Treatment: If glucose <70 mg% take 3 tsf glucose powder or sugar; if severe: caregiver should give inj. glucagon 1 mg s.c./ i.m. OTHERWISE IMMEDIATELY take to hospital for intravenous glucose injection (1-2 ml/kg of 25% dextrose) • Prevention: Identify mismatch of food, exercise, insulin SICK DAY RULES/DKA HYPOGLYCAEMIA Department of Health Research Ministry of Health and Family Welfare, Government of India AT EVERY VISIT • Growth & pubertal development (for children and adolescent"
+        }
+      ],
+      "properties": {
+        "text": "eat oneself • Treatment: If glucose <70 mg% take 3 tsf glucose powder or sugar; if severe: caregiver should give inj. glucagon 1 mg s.c./ i.m. OTHERWISE IMMEDIATELY take to hospital for intravenous glucose injection (1-2 ml/kg of 25% dextrose) • Prevention: Identify mismatch of food, exercise, insulin SICK DAY RULES/DKA HYPOGLYCAEMIA Department of Health Research Ministry of Health and Family Welfare, Government of India AT EVERY VISIT • Growth & pubertal development (for children and adolescents) • Dietary and medication compliance • BP, Weight monitoring • Insulin site and injection technique • Review SMBG record • Hypoglycemia AMBULATORY MANAGEMENT INSULIN TREATMENT Basal and bolus regimen BP: Blood pressure DKA: Diabetic ketoacidosis SBMG: Self-monitoring of blood glucose TSH: Thyroid-stimulating hormone tTG: Tissue transglutaminase SMBG ∙ Check before each meal and at bedtime ∙ Shou",
+        "status": "extracted"
+      }
+    },
+    {
+      "id": "clinicalchunk:a4dd61952fd244330188b203",
+      "label": "ClinicalChunk",
+      "name": "ld be checked more frequently in case A1c is not controlled, frequent hypoglycemia ∙ Glucose at midnight (12.00-2.00 am) occasionally to rule out nocturnal hypoglycemia ∙ Ketones should be checked if blood glucose is > 250 mg/dl TARGET ∙ Pre-meal 80-130 mg% ∙ 2 hours post-meal: 120-180 mg% DIAGNOSIS ABBREVIATIONS REFERENCES July/ 2022",
+      "document_id": "ICMR_STW_diabetes-type-i_e8521df0",
+      "guideline_title": "Diabetes Type I",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_diabetes-type-i_e8521df0",
+          "guideline_title": "Diabetes Type I",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "ld be checked more frequently in case A1c is not controlled, frequent hypoglycemia ∙ Glucose at midnight (12.00-2.00 am) occasionally to rule out nocturnal hypoglycemia ∙ Ketones should be checked if blood glucose is > 250 mg/dl TARGET ∙ Pre-meal 80-130 mg% ∙ 2 hours post-meal: 120-180 mg% DIAGNOSIS ABBREVIATIONS REFERENCES July/ 2022"
+        }
+      ],
+      "properties": {
+        "text": "ld be checked more frequently in case A1c is not controlled, frequent hypoglycemia ∙ Glucose at midnight (12.00-2.00 am) occasionally to rule out nocturnal hypoglycemia ∙ Ketones should be checked if blood glucose is > 250 mg/dl TARGET ∙ Pre-meal 80-130 mg% ∙ 2 hours post-meal: 120-180 mg% DIAGNOSIS ABBREVIATIONS REFERENCES July/ 2022",
+        "status": "extracted"
+      }
+    },
+    {
+      "id": "icd10code:e10",
+      "label": "ICD10Code",
+      "name": "E10",
+      "document_id": "ICMR_STW_diabetes-type-i_e8521df0",
+      "guideline_title": "Diabetes Type I",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_diabetes-type-i_e8521df0",
+          "guideline_title": "Diabetes Type I",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "ICD-10-E10"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "symptom:weight-loss",
+      "label": "Symptom",
+      "name": "weight loss",
+      "document_id": "ICMR_STW_diabetes-type-i_e8521df0",
+      "guideline_title": "Diabetes Type I",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_diabetes-type-i_e8521df0",
+          "guideline_title": "Diabetes Type I",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Weight loss"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "medication:insulin",
+      "label": "Medication",
+      "name": "insulin",
+      "document_id": "ICMR_STW_diabetes-type-i_e8521df0",
+      "guideline_title": "Diabetes Type I",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_diabetes-type-i_e8521df0",
+          "guideline_title": "Diabetes Type I",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "For insulin injection techniques/"
+        },
+        {
+          "document_id": "ICMR_STW_diabetes-type-i_e8521df0",
+          "guideline_title": "Diabetes Type I",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Insulin administration (0.25"
+        },
+        {
+          "document_id": "ICMR_STW_diabetes-type-i_e8521df0",
+          "guideline_title": "Diabetes Type I",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Insulin doses can be adjusted depending"
+        },
+        {
+          "document_id": "ICMR_STW_diabetes-type-i_e8521df0",
+          "guideline_title": "Diabetes Type I",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "and reflect insulin schedule (usually"
+        },
+        {
+          "document_id": "ICMR_STW_diabetes-type-i_e8521df0",
+          "guideline_title": "Diabetes Type I",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Continuous requirement of insulin since diagnosis"
+        },
+        {
+          "document_id": "ICMR_STW_diabetes-type-i_e8521df0",
+          "guideline_title": "Diabetes Type I",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "In addition to usual insulin doses, take extra"
+        },
+        {
+          "document_id": "ICMR_STW_diabetes-type-i_e8521df0",
+          "guideline_title": "Diabetes Type I",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "regular insulin s.c. every 6 hourly (10-15% of total"
+        },
+        {
+          "document_id": "ICMR_STW_diabetes-type-i_e8521df0",
+          "guideline_title": "Diabetes Type I",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "daily insulin dose)"
+        },
+        {
+          "document_id": "ICMR_STW_diabetes-type-i_e8521df0",
+          "guideline_title": "Diabetes Type I",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "insulin"
+        },
+        {
+          "document_id": "ICMR_STW_diabetes-type-i_e8521df0",
+          "guideline_title": "Diabetes Type I",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Insulin site and injection technique"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "clinicalfinding:altered-sensorium",
+      "label": "ClinicalFinding",
+      "name": "altered sensorium",
+      "document_id": "ICMR_STW_diabetes-type-i_e8521df0",
+      "guideline_title": "Diabetes Type I",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_diabetes-type-i_e8521df0",
+          "guideline_title": "Diabetes Type I",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "(altered sensorium, rapid"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "diagnostictest:serum-creatinine",
+      "label": "DiagnosticTest",
+      "name": "serum creatinine",
+      "document_id": "ICMR_STW_diabetes-type-i_e8521df0",
+      "guideline_title": "Diabetes Type I",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_diabetes-type-i_e8521df0",
+          "guideline_title": "Diabetes Type I",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Urine albumin/creatinine ratio"
+        },
+        {
+          "document_id": "ICMR_STW_diabetes-type-i_e8521df0",
+          "guideline_title": "Diabetes Type I",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Other investigations (S-creatinine, TSH), lipid"
+        },
+        {
+          "document_id": "ICMR_STW_diabetes-type-i_e8521df0",
+          "guideline_title": "Diabetes Type I",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "HbA1c, creatinine, hemoglobin, TSH, tTG (tissue"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "diagnostictest:haemoglobin",
+      "label": "DiagnosticTest",
+      "name": "haemoglobin",
+      "document_id": "ICMR_STW_diabetes-type-i_e8521df0",
+      "guideline_title": "Diabetes Type I",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_diabetes-type-i_e8521df0",
+          "guideline_title": "Diabetes Type I",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Glycated hemoglobin"
+        },
+        {
+          "document_id": "ICMR_STW_diabetes-type-i_e8521df0",
+          "guideline_title": "Diabetes Type I",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "HbA1c, creatinine, hemoglobin, TSH, tTG (tissue"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "diagnostictest:glycated-haemoglobin",
+      "label": "DiagnosticTest",
+      "name": "glycated haemoglobin",
+      "document_id": "ICMR_STW_diabetes-type-i_e8521df0",
+      "guideline_title": "Diabetes Type I",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_diabetes-type-i_e8521df0",
+          "guideline_title": "Diabetes Type I",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "(HbA1c)"
+        },
+        {
+          "document_id": "ICMR_STW_diabetes-type-i_e8521df0",
+          "guideline_title": "Diabetes Type I",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "mg%; post-glucose ≥ 200 mg%; HbA1c ≥ 6.5% (all to"
+        },
+        {
+          "document_id": "ICMR_STW_diabetes-type-i_e8521df0",
+          "guideline_title": "Diabetes Type I",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "HbA1c, creatinine, hemoglobin, TSH, tTG (tissue"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "symptom:characteristic-of-t1-diabetes",
+      "label": "Symptom",
+      "name": "Characteristic of T1 diabetes",
+      "document_id": "ICMR_STW_diabetes-type-i_e8521df0",
+      "guideline_title": "Diabetes Type I",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_diabetes-type-i_e8521df0",
+          "guideline_title": "Diabetes Type I",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "• Characteristic of T1 diabetes; urine/blood ketones:"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "symptom:urine-blood-ketones",
+      "label": "Symptom",
+      "name": "urine/blood ketones",
+      "document_id": "ICMR_STW_diabetes-type-i_e8521df0",
+      "guideline_title": "Diabetes Type I",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_diabetes-type-i_e8521df0",
+          "guideline_title": "Diabetes Type I",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "• Characteristic of T1 diabetes; urine/blood ketones:"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "symptom:continuous-requirement-of-insulin-since-diagnosis",
+      "label": "Symptom",
+      "name": "Continuous requirement of insulin since diagnosis",
+      "document_id": "ICMR_STW_diabetes-type-i_e8521df0",
+      "guideline_title": "Diabetes Type I",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_diabetes-type-i_e8521df0",
+          "guideline_title": "Diabetes Type I",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "• Continuous requirement of insulin since diagnosis"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "symptom:vomiting",
+      "label": "Symptom",
+      "name": "vomiting",
+      "document_id": "ICMR_STW_diabetes-type-i_e8521df0",
+      "guideline_title": "Diabetes Type I",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_diabetes-type-i_e8521df0",
+          "guideline_title": "Diabetes Type I",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "If glucose not falling, excess vomiting, low urine"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "symptom:weakness",
+      "label": "Symptom",
+      "name": "weakness",
+      "document_id": "ICMR_STW_diabetes-type-i_e8521df0",
+      "guideline_title": "Diabetes Type I",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_diabetes-type-i_e8521df0",
+          "guideline_title": "Diabetes Type I",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "irritability, weakness, drowsiness / seizures /"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "diagnostictest:blood-glucose",
+      "label": "DiagnosticTest",
+      "name": "blood glucose",
+      "document_id": "ICMR_STW_diabetes-type-i_e8521df0",
+      "guideline_title": "Diabetes Type I",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_diabetes-type-i_e8521df0",
+          "guideline_title": "Diabetes Type I",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "SBMG: Self-monitoring of blood glucose"
+        },
+        {
+          "document_id": "ICMR_STW_diabetes-type-i_e8521df0",
+          "guideline_title": "Diabetes Type I",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "∙ Ketones should be checked if blood glucose is >"
+        }
+      ],
+      "properties": {}
+    }
+  ],
+  "relationships": [
+    {
+      "id": "dea647cbc3805994ba420c440fbe59d4d28a9c1131a37774c820158eab89c138",
+      "type": "PUBLISHED_BY",
+      "source_id": "guideline:diabetes-type-i",
+      "source_label": "Guideline",
+      "target_id": "organization:department-of-health-research",
+      "target_label": "Organization",
+      "document_id": "ICMR_STW_diabetes-type-i_e8521df0",
+      "guideline_title": "Diabetes Type I",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_diabetes-type-i_e8521df0",
+        "guideline_title": "Diabetes Type I",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "©Department of Health Research, Ministry of Health & Family Welfare, Government of India."
+      },
+      "source_text": "©Department of Health Research, Ministry of Health & Family Welfare, Government of India."
+    },
+    {
+      "id": "ccf69282ff9ebc2f4a696c16fdd522497527c23bd6de110cb44c014ac7041940",
+      "type": "PART_OF_GUIDELINE",
+      "source_id": "workflow:diabetes-mellitus-type-1",
+      "source_label": "Workflow",
+      "target_id": "guideline:diabetes-type-i",
+      "target_label": "Guideline",
+      "document_id": "ICMR_STW_diabetes-type-i_e8521df0",
+      "guideline_title": "Diabetes Type I",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_diabetes-type-i_e8521df0",
+        "guideline_title": "Diabetes Type I",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "DIABETES MELLITUS TYPE 1"
+      },
+      "source_text": "DIABETES MELLITUS TYPE 1"
+    },
+    {
+      "id": "c4b744cba3d91808eef61c2efe257e9655db3826b7631afd01ba97dda518ec69",
+      "type": "MENTIONS",
+      "source_id": "workflow:diabetes-mellitus-type-1",
+      "source_label": "Workflow",
+      "target_id": "disease:diabetes-mellitus-type-1",
+      "target_label": "Disease",
+      "document_id": "ICMR_STW_diabetes-type-i_e8521df0",
+      "guideline_title": "Diabetes Type I",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_diabetes-type-i_e8521df0",
+        "guideline_title": "Diabetes Type I",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "DIABETES MELLITUS TYPE 1"
+      },
+      "source_text": "DIABETES MELLITUS TYPE 1"
+    },
+    {
+      "id": "5ff2b307038a467bd5db27bb5055106ddad0e81a8f1f72338154e254f70f929b",
+      "type": "BELONGS_TO_SPECIALTY",
+      "source_id": "workflow:diabetes-mellitus-type-1",
+      "source_label": "Workflow",
+      "target_id": "specialty:endocrinology",
+      "target_label": "Specialty",
+      "document_id": "ICMR_STW_diabetes-type-i_e8521df0",
+      "guideline_title": "Diabetes Type I",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_diabetes-type-i_e8521df0",
+        "guideline_title": "Diabetes Type I",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "DIABETES MELLITUS TYPE 1"
+      },
+      "source_text": "DIABETES MELLITUS TYPE 1"
+    },
+    {
+      "id": "71ce957b4be93dfaa20faeac39cef9160e88c8b642c5e7d6a248763d3ab56233",
+      "type": "HAS_SECTION",
+      "source_id": "workflow:diabetes-mellitus-type-1",
+      "source_label": "Workflow",
+      "target_id": "section:diabetes-mellitus-type-1-clinical-presentation",
+      "target_label": "Section",
+      "document_id": "ICMR_STW_diabetes-type-i_e8521df0",
+      "guideline_title": "Diabetes Type I",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_diabetes-type-i_e8521df0",
+        "guideline_title": "Diabetes Type I",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "presentation"
+      },
+      "source_text": "presentation"
+    },
+    {
+      "id": "5da76b74021dc875a27b898a7dd1935f19b06bf5d13ea9b11737b741d5a49525",
+      "type": "HAS_SECTION",
+      "source_id": "workflow:diabetes-mellitus-type-1",
+      "source_label": "Workflow",
+      "target_id": "section:diabetes-mellitus-type-1-investigations",
+      "target_label": "Section",
+      "document_id": "ICMR_STW_diabetes-type-i_e8521df0",
+      "guideline_title": "Diabetes Type I",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_diabetes-type-i_e8521df0",
+        "guideline_title": "Diabetes Type I",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "INVESTIGATIONS"
+      },
+      "source_text": "INVESTIGATIONS"
+    },
+    {
+      "id": "285a22fed2374158211cff99539e9211acd9704236cbf14addd70d323175edaf",
+      "type": "HAS_SECTION",
+      "source_id": "workflow:diabetes-mellitus-type-1",
+      "source_label": "Workflow",
+      "target_id": "section:diabetes-mellitus-type-1-symptoms",
+      "target_label": "Section",
+      "document_id": "ICMR_STW_diabetes-type-i_e8521df0",
+      "guideline_title": "Diabetes Type I",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_diabetes-type-i_e8521df0",
+        "guideline_title": "Diabetes Type I",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "SYMPTOMS"
+      },
+      "source_text": "SYMPTOMS"
+    },
+    {
+      "id": "08e6ade643b1c44a07ef5e1bdc90d1c4d3fc83b83cf7e27728ded1f246cf9070",
+      "type": "HAS_SECTION",
+      "source_id": "workflow:diabetes-mellitus-type-1",
+      "source_label": "Workflow",
+      "target_id": "section:diabetes-mellitus-type-1-complications",
+      "target_label": "Section",
+      "document_id": "ICMR_STW_diabetes-type-i_e8521df0",
+      "guideline_title": "Diabetes Type I",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_diabetes-type-i_e8521df0",
+        "guideline_title": "Diabetes Type I",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "complications"
+      },
+      "source_text": "complications"
+    },
+    {
+      "id": "b02cecd9841621d40f38ec11b9036b250adb708e94f15f501a5974748912bf34",
+      "type": "HAS_SECTION",
+      "source_id": "workflow:diabetes-mellitus-type-1",
+      "source_label": "Workflow",
+      "target_id": "section:diabetes-mellitus-type-1-monitoring",
+      "target_label": "Section",
+      "document_id": "ICMR_STW_diabetes-type-i_e8521df0",
+      "guideline_title": "Diabetes Type I",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_diabetes-type-i_e8521df0",
+        "guideline_title": "Diabetes Type I",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "MONITORING"
+      },
+      "source_text": "MONITORING"
+    },
+    {
+      "id": "0a1dd62598dfc8d8c7e04e5bac8ea6b7c903a77888e6384bacfa599821096b6a",
+      "type": "HAS_SECTION",
+      "source_id": "workflow:diabetes-mellitus-type-1",
+      "source_label": "Workflow",
+      "target_id": "section:diabetes-mellitus-type-1-diagnosis",
+      "target_label": "Section",
+      "document_id": "ICMR_STW_diabetes-type-i_e8521df0",
+      "guideline_title": "Diabetes Type I",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_diabetes-type-i_e8521df0",
+        "guideline_title": "Diabetes Type I",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "DIAGNOSIS"
+      },
+      "source_text": "DIAGNOSIS"
+    },
+    {
+      "id": "c361ae9a3ba60ee4b4a8fc8a7e98eb8372e8305b318f8e82bc1f9b3bc42aa9f7",
+      "type": "HAS_CHUNK",
+      "source_id": "workflow:diabetes-mellitus-type-1",
+      "source_label": "Workflow",
+      "target_id": "clinicalchunk:b0c3c3ecedfe500c810416a1",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_diabetes-type-i_e8521df0",
+      "guideline_title": "Diabetes Type I",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_diabetes-type-i_e8521df0",
+        "guideline_title": "Diabetes Type I",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Standard Treatment Workﬂow (STW) DIABETES MELLITUS TYPE 1 ICD-10-E10 Polydipsia Polyuria / Nocturia Polyphagia Weight loss Short duration of complaints Diabetic ketoacidosis as ﬁrst presentation INVESTIGATIONS SYMPTOMS Uncontrolled hyperglycemia For education of patient & family For insulin injection techniques/ SBGM/ identifying hypoglycemia s/s Recurrent hypoglycemia Severe diabetic ketoacidosis (altered sensorium, rapid breathing) Chronic diabetes speciﬁc complications Insulin administration "
+      },
+      "source_text": "Standard Treatment Workﬂow (STW) DIABETES MELLITUS TYPE 1 ICD-10-E10 Polydipsia Polyuria / Nocturia Polyphagia Weight loss Short duration of complaints Diabetic ketoacidosis as ﬁrst presentation INVESTIGATIONS SYMPTOMS Uncontrolled hyperglycemia For education of patient & family For insulin injection techniques/ SBGM/ identifying hypoglycemia s/s Recurrent hypoglycemia Severe diabetic ketoacidosis (altered sensorium, rapid breathing) Chronic diabetes speciﬁc complications Insulin administration "
+    },
+    {
+      "id": "5bc3f3c560c7b66e22e3d8241f5941adb6f8a46929a0df1b70661b3dd3a470f5",
+      "type": "HAS_CHUNK",
+      "source_id": "section:diabetes-mellitus-type-1-clinical-presentation",
+      "source_label": "Section",
+      "target_id": "clinicalchunk:b0c3c3ecedfe500c810416a1",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_diabetes-type-i_e8521df0",
+      "guideline_title": "Diabetes Type I",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_diabetes-type-i_e8521df0",
+        "guideline_title": "Diabetes Type I",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Standard Treatment Workﬂow (STW) DIABETES MELLITUS TYPE 1 ICD-10-E10 Polydipsia Polyuria / Nocturia Polyphagia Weight loss Short duration of complaints Diabetic ketoacidosis as ﬁrst presentation INVESTIGATIONS SYMPTOMS Uncontrolled hyperglycemia For education of patient & family For insulin injection techniques/ SBGM/ identifying hypoglycemia s/s Recurrent hypoglycemia Severe diabetic ketoacidosis (altered sensorium, rapid breathing) Chronic diabetes speciﬁc complications Insulin administration "
+      },
+      "source_text": "Standard Treatment Workﬂow (STW) DIABETES MELLITUS TYPE 1 ICD-10-E10 Polydipsia Polyuria / Nocturia Polyphagia Weight loss Short duration of complaints Diabetic ketoacidosis as ﬁrst presentation INVESTIGATIONS SYMPTOMS Uncontrolled hyperglycemia For education of patient & family For insulin injection techniques/ SBGM/ identifying hypoglycemia s/s Recurrent hypoglycemia Severe diabetic ketoacidosis (altered sensorium, rapid breathing) Chronic diabetes speciﬁc complications Insulin administration "
+    },
+    {
+      "id": "fe26bff11a2f22a6d1767e7a3473b1ef4bbe580119956a2373f9c807a52618cd",
+      "type": "HAS_CHUNK",
+      "source_id": "section:diabetes-mellitus-type-1-investigations",
+      "source_label": "Section",
+      "target_id": "clinicalchunk:b0c3c3ecedfe500c810416a1",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_diabetes-type-i_e8521df0",
+      "guideline_title": "Diabetes Type I",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_diabetes-type-i_e8521df0",
+        "guideline_title": "Diabetes Type I",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Standard Treatment Workﬂow (STW) DIABETES MELLITUS TYPE 1 ICD-10-E10 Polydipsia Polyuria / Nocturia Polyphagia Weight loss Short duration of complaints Diabetic ketoacidosis as ﬁrst presentation INVESTIGATIONS SYMPTOMS Uncontrolled hyperglycemia For education of patient & family For insulin injection techniques/ SBGM/ identifying hypoglycemia s/s Recurrent hypoglycemia Severe diabetic ketoacidosis (altered sensorium, rapid breathing) Chronic diabetes speciﬁc complications Insulin administration "
+      },
+      "source_text": "Standard Treatment Workﬂow (STW) DIABETES MELLITUS TYPE 1 ICD-10-E10 Polydipsia Polyuria / Nocturia Polyphagia Weight loss Short duration of complaints Diabetic ketoacidosis as ﬁrst presentation INVESTIGATIONS SYMPTOMS Uncontrolled hyperglycemia For education of patient & family For insulin injection techniques/ SBGM/ identifying hypoglycemia s/s Recurrent hypoglycemia Severe diabetic ketoacidosis (altered sensorium, rapid breathing) Chronic diabetes speciﬁc complications Insulin administration "
+    },
+    {
+      "id": "14f4605d4938d7adb5f244fc51d41d583997ed753e4a148f745127b8530eb7ca",
+      "type": "HAS_CHUNK",
+      "source_id": "section:diabetes-mellitus-type-1-symptoms",
+      "source_label": "Section",
+      "target_id": "clinicalchunk:b0c3c3ecedfe500c810416a1",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_diabetes-type-i_e8521df0",
+      "guideline_title": "Diabetes Type I",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_diabetes-type-i_e8521df0",
+        "guideline_title": "Diabetes Type I",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Standard Treatment Workﬂow (STW) DIABETES MELLITUS TYPE 1 ICD-10-E10 Polydipsia Polyuria / Nocturia Polyphagia Weight loss Short duration of complaints Diabetic ketoacidosis as ﬁrst presentation INVESTIGATIONS SYMPTOMS Uncontrolled hyperglycemia For education of patient & family For insulin injection techniques/ SBGM/ identifying hypoglycemia s/s Recurrent hypoglycemia Severe diabetic ketoacidosis (altered sensorium, rapid breathing) Chronic diabetes speciﬁc complications Insulin administration "
+      },
+      "source_text": "Standard Treatment Workﬂow (STW) DIABETES MELLITUS TYPE 1 ICD-10-E10 Polydipsia Polyuria / Nocturia Polyphagia Weight loss Short duration of complaints Diabetic ketoacidosis as ﬁrst presentation INVESTIGATIONS SYMPTOMS Uncontrolled hyperglycemia For education of patient & family For insulin injection techniques/ SBGM/ identifying hypoglycemia s/s Recurrent hypoglycemia Severe diabetic ketoacidosis (altered sensorium, rapid breathing) Chronic diabetes speciﬁc complications Insulin administration "
+    },
+    {
+      "id": "5c1578455b0271dd5bf678ea237dafaecee1956280fa3536f426b2c12f37bf72",
+      "type": "HAS_CHUNK",
+      "source_id": "section:diabetes-mellitus-type-1-complications",
+      "source_label": "Section",
+      "target_id": "clinicalchunk:b0c3c3ecedfe500c810416a1",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_diabetes-type-i_e8521df0",
+      "guideline_title": "Diabetes Type I",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_diabetes-type-i_e8521df0",
+        "guideline_title": "Diabetes Type I",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Standard Treatment Workﬂow (STW) DIABETES MELLITUS TYPE 1 ICD-10-E10 Polydipsia Polyuria / Nocturia Polyphagia Weight loss Short duration of complaints Diabetic ketoacidosis as ﬁrst presentation INVESTIGATIONS SYMPTOMS Uncontrolled hyperglycemia For education of patient & family For insulin injection techniques/ SBGM/ identifying hypoglycemia s/s Recurrent hypoglycemia Severe diabetic ketoacidosis (altered sensorium, rapid breathing) Chronic diabetes speciﬁc complications Insulin administration "
+      },
+      "source_text": "Standard Treatment Workﬂow (STW) DIABETES MELLITUS TYPE 1 ICD-10-E10 Polydipsia Polyuria / Nocturia Polyphagia Weight loss Short duration of complaints Diabetic ketoacidosis as ﬁrst presentation INVESTIGATIONS SYMPTOMS Uncontrolled hyperglycemia For education of patient & family For insulin injection techniques/ SBGM/ identifying hypoglycemia s/s Recurrent hypoglycemia Severe diabetic ketoacidosis (altered sensorium, rapid breathing) Chronic diabetes speciﬁc complications Insulin administration "
+    },
+    {
+      "id": "5556c14d5736428a95a30ec2b9324a6797d5e2b8913ab0a563553b80a66f113a",
+      "type": "HAS_CHUNK",
+      "source_id": "section:diabetes-mellitus-type-1-complications",
+      "source_label": "Section",
+      "target_id": "clinicalchunk:abb9f63bd93d85b9bf26d278",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_diabetes-type-i_e8521df0",
+      "guideline_title": "Diabetes Type I",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_diabetes-type-i_e8521df0",
+        "guideline_title": "Diabetes Type I",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "dy weight, pubertal status, activity ∙ Balanced diet including all food groups ∙ Simple sugars and excessive fats to be avoided ∙ Meals/snacks to be individualized and reﬂect insulin schedule (usually 3 meals, 2 snacks) REGULAR EXERCISE ∙ Beneﬁcial and should be encouraged EDUCATION ∙ Emphasize diabetes related education to patient and caregivers COMPLICATIONS & COMORBIDITIES (5 YEARS AFTER DIAGNOSIS, THEN ANNUALLY) • Fundus examination (Retinopathy) • Foot examination (Neuropathy) • Urine album"
+      },
+      "source_text": "dy weight, pubertal status, activity ∙ Balanced diet including all food groups ∙ Simple sugars and excessive fats to be avoided ∙ Meals/snacks to be individualized and reﬂect insulin schedule (usually 3 meals, 2 snacks) REGULAR EXERCISE ∙ Beneﬁcial and should be encouraged EDUCATION ∙ Emphasize diabetes related education to patient and caregivers COMPLICATIONS & COMORBIDITIES (5 YEARS AFTER DIAGNOSIS, THEN ANNUALLY) • Fundus examination (Retinopathy) • Foot examination (Neuropathy) • Urine album"
+    },
+    {
+      "id": "46850093d37965a0ce42d85fbd6deeba6e2ea0e97861758ccb962a50e7ad18d9",
+      "type": "HAS_CHUNK",
+      "source_id": "section:diabetes-mellitus-type-1-monitoring",
+      "source_label": "Section",
+      "target_id": "clinicalchunk:abb9f63bd93d85b9bf26d278",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_diabetes-type-i_e8521df0",
+      "guideline_title": "Diabetes Type I",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_diabetes-type-i_e8521df0",
+        "guideline_title": "Diabetes Type I",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "dy weight, pubertal status, activity ∙ Balanced diet including all food groups ∙ Simple sugars and excessive fats to be avoided ∙ Meals/snacks to be individualized and reﬂect insulin schedule (usually 3 meals, 2 snacks) REGULAR EXERCISE ∙ Beneﬁcial and should be encouraged EDUCATION ∙ Emphasize diabetes related education to patient and caregivers COMPLICATIONS & COMORBIDITIES (5 YEARS AFTER DIAGNOSIS, THEN ANNUALLY) • Fundus examination (Retinopathy) • Foot examination (Neuropathy) • Urine album"
+      },
+      "source_text": "dy weight, pubertal status, activity ∙ Balanced diet including all food groups ∙ Simple sugars and excessive fats to be avoided ∙ Meals/snacks to be individualized and reﬂect insulin schedule (usually 3 meals, 2 snacks) REGULAR EXERCISE ∙ Beneﬁcial and should be encouraged EDUCATION ∙ Emphasize diabetes related education to patient and caregivers COMPLICATIONS & COMORBIDITIES (5 YEARS AFTER DIAGNOSIS, THEN ANNUALLY) • Fundus examination (Retinopathy) • Foot examination (Neuropathy) • Urine album"
+    },
+    {
+      "id": "708b81a0f993ad543f37aa211ee5f6f5f7226cb8cce30cd8a0fb077de0ca84ac",
+      "type": "HAS_CHUNK",
+      "source_id": "section:diabetes-mellitus-type-1-symptoms",
+      "source_label": "Section",
+      "target_id": "clinicalchunk:abb9f63bd93d85b9bf26d278",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_diabetes-type-i_e8521df0",
+      "guideline_title": "Diabetes Type I",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_diabetes-type-i_e8521df0",
+        "guideline_title": "Diabetes Type I",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "dy weight, pubertal status, activity ∙ Balanced diet including all food groups ∙ Simple sugars and excessive fats to be avoided ∙ Meals/snacks to be individualized and reﬂect insulin schedule (usually 3 meals, 2 snacks) REGULAR EXERCISE ∙ Beneﬁcial and should be encouraged EDUCATION ∙ Emphasize diabetes related education to patient and caregivers COMPLICATIONS & COMORBIDITIES (5 YEARS AFTER DIAGNOSIS, THEN ANNUALLY) • Fundus examination (Retinopathy) • Foot examination (Neuropathy) • Urine album"
+      },
+      "source_text": "dy weight, pubertal status, activity ∙ Balanced diet including all food groups ∙ Simple sugars and excessive fats to be avoided ∙ Meals/snacks to be individualized and reﬂect insulin schedule (usually 3 meals, 2 snacks) REGULAR EXERCISE ∙ Beneﬁcial and should be encouraged EDUCATION ∙ Emphasize diabetes related education to patient and caregivers COMPLICATIONS & COMORBIDITIES (5 YEARS AFTER DIAGNOSIS, THEN ANNUALLY) • Fundus examination (Retinopathy) • Foot examination (Neuropathy) • Urine album"
+    },
+    {
+      "id": "ba876291fa7940688856d8bfec2f6d4165d692d800a533b38a13d74b61f07c77",
+      "type": "HAS_CHUNK",
+      "source_id": "section:diabetes-mellitus-type-1-symptoms",
+      "source_label": "Section",
+      "target_id": "clinicalchunk:58eb4676d638022383015a91",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_diabetes-type-i_e8521df0",
+      "guideline_title": "Diabetes Type I",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_diabetes-type-i_e8521df0",
+        "guideline_title": "Diabetes Type I",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "of T1 diabetes; urine/blood ketones: moderate-large (in > 50%) • Continuous requirement of insulin since diagnosis HbA1c, creatinine, hemoglobin, TSH, tTG (tissue transglutaminase) antibody, lipid proﬁle REASONS FOR REFERRAL TO HIGHER CENTRES This STW has been prepared by national experts of India with feasibility considerations for various levels of healthcare system in the country. These broad guidelines are advisory, and are based on expert opinions and available scientiﬁc evidence. There may"
+      },
+      "source_text": "of T1 diabetes; urine/blood ketones: moderate-large (in > 50%) • Continuous requirement of insulin since diagnosis HbA1c, creatinine, hemoglobin, TSH, tTG (tissue transglutaminase) antibody, lipid proﬁle REASONS FOR REFERRAL TO HIGHER CENTRES This STW has been prepared by national experts of India with feasibility considerations for various levels of healthcare system in the country. These broad guidelines are advisory, and are based on expert opinions and available scientiﬁc evidence. There may"
+    },
+    {
+      "id": "2b7239aaaa6dce7a2cffed6146cb911ca878f4d68f6f73e8ee5fae4ce708b6fc",
+      "type": "HAS_CHUNK",
+      "source_id": "section:diabetes-mellitus-type-1-symptoms",
+      "source_label": "Section",
+      "target_id": "clinicalchunk:9251e73488ee5e15bf30a089",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_diabetes-type-i_e8521df0",
+      "guideline_title": "Diabetes Type I",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_diabetes-type-i_e8521df0",
+        "guideline_title": "Diabetes Type I",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "s Association; Standards of Medical Care in Diabetes—2022 Abridged for Primary Care Providers. Clin Diabetes 1 January 2022; 40 (1): 10–38. https://doi.org/10.2337/cd22-as01 IN CASE OF SICKNESS / INFECTION • Measure glucose frequently, check for urine ketones if glucose >250 mg% • Drink plenty of ﬂuids, monitor urine output • Eat small light meals 4-5 times/day • In addition to usual insulin doses, take extra regular insulin s.c. every 6 hourly (10-15% of total daily insulin dose) • If glucose n"
+      },
+      "source_text": "s Association; Standards of Medical Care in Diabetes—2022 Abridged for Primary Care Providers. Clin Diabetes 1 January 2022; 40 (1): 10–38. https://doi.org/10.2337/cd22-as01 IN CASE OF SICKNESS / INFECTION • Measure glucose frequently, check for urine ketones if glucose >250 mg% • Drink plenty of ﬂuids, monitor urine output • Eat small light meals 4-5 times/day • In addition to usual insulin doses, take extra regular insulin s.c. every 6 hourly (10-15% of total daily insulin dose) • If glucose n"
+    },
+    {
+      "id": "7eebd1e2320fb62514216145928461124b0bfe2f21777afcb88c8763eb01860a",
+      "type": "HAS_CHUNK",
+      "source_id": "section:diabetes-mellitus-type-1-symptoms",
+      "source_label": "Section",
+      "target_id": "clinicalchunk:b786692754192ac7e8b6a72b",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_diabetes-type-i_e8521df0",
+      "guideline_title": "Diabetes Type I",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_diabetes-type-i_e8521df0",
+        "guideline_title": "Diabetes Type I",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "eat oneself • Treatment: If glucose <70 mg% take 3 tsf glucose powder or sugar; if severe: caregiver should give inj. glucagon 1 mg s.c./ i.m. OTHERWISE IMMEDIATELY take to hospital for intravenous glucose injection (1-2 ml/kg of 25% dextrose) • Prevention: Identify mismatch of food, exercise, insulin SICK DAY RULES/DKA HYPOGLYCAEMIA Department of Health Research Ministry of Health and Family Welfare, Government of India AT EVERY VISIT • Growth & pubertal development (for children and adolescent"
+      },
+      "source_text": "eat oneself • Treatment: If glucose <70 mg% take 3 tsf glucose powder or sugar; if severe: caregiver should give inj. glucagon 1 mg s.c./ i.m. OTHERWISE IMMEDIATELY take to hospital for intravenous glucose injection (1-2 ml/kg of 25% dextrose) • Prevention: Identify mismatch of food, exercise, insulin SICK DAY RULES/DKA HYPOGLYCAEMIA Department of Health Research Ministry of Health and Family Welfare, Government of India AT EVERY VISIT • Growth & pubertal development (for children and adolescent"
+    },
+    {
+      "id": "32652eeda81f054e6d749b397d1b3c382359c064bdd76ec4e2207a5be4e9dde8",
+      "type": "HAS_CHUNK",
+      "source_id": "section:diabetes-mellitus-type-1-symptoms",
+      "source_label": "Section",
+      "target_id": "clinicalchunk:a4dd61952fd244330188b203",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_diabetes-type-i_e8521df0",
+      "guideline_title": "Diabetes Type I",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_diabetes-type-i_e8521df0",
+        "guideline_title": "Diabetes Type I",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "ld be checked more frequently in case A1c is not controlled, frequent hypoglycemia ∙ Glucose at midnight (12.00-2.00 am) occasionally to rule out nocturnal hypoglycemia ∙ Ketones should be checked if blood glucose is > 250 mg/dl TARGET ∙ Pre-meal 80-130 mg% ∙ 2 hours post-meal: 120-180 mg% DIAGNOSIS ABBREVIATIONS REFERENCES July/ 2022"
+      },
+      "source_text": "ld be checked more frequently in case A1c is not controlled, frequent hypoglycemia ∙ Glucose at midnight (12.00-2.00 am) occasionally to rule out nocturnal hypoglycemia ∙ Ketones should be checked if blood glucose is > 250 mg/dl TARGET ∙ Pre-meal 80-130 mg% ∙ 2 hours post-meal: 120-180 mg% DIAGNOSIS ABBREVIATIONS REFERENCES July/ 2022"
+    },
+    {
+      "id": "f4619fc0d78607373abd72954da914317e6d633a50643339fc49620e37fa2e6a",
+      "type": "HAS_CHUNK",
+      "source_id": "section:diabetes-mellitus-type-1-diagnosis",
+      "source_label": "Section",
+      "target_id": "clinicalchunk:a4dd61952fd244330188b203",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_diabetes-type-i_e8521df0",
+      "guideline_title": "Diabetes Type I",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_diabetes-type-i_e8521df0",
+        "guideline_title": "Diabetes Type I",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "ld be checked more frequently in case A1c is not controlled, frequent hypoglycemia ∙ Glucose at midnight (12.00-2.00 am) occasionally to rule out nocturnal hypoglycemia ∙ Ketones should be checked if blood glucose is > 250 mg/dl TARGET ∙ Pre-meal 80-130 mg% ∙ 2 hours post-meal: 120-180 mg% DIAGNOSIS ABBREVIATIONS REFERENCES July/ 2022"
+      },
+      "source_text": "ld be checked more frequently in case A1c is not controlled, frequent hypoglycemia ∙ Glucose at midnight (12.00-2.00 am) occasionally to rule out nocturnal hypoglycemia ∙ Ketones should be checked if blood glucose is > 250 mg/dl TARGET ∙ Pre-meal 80-130 mg% ∙ 2 hours post-meal: 120-180 mg% DIAGNOSIS ABBREVIATIONS REFERENCES July/ 2022"
+    },
+    {
+      "id": "725821b2c94d39a5ee32a5a5f4d492298f6e2818884977523bdeebb1d216d804",
+      "type": "SUPPORTED_BY",
+      "source_id": "icd10code:e10",
+      "source_label": "ICD10Code",
+      "target_id": "clinicalchunk:b0c3c3ecedfe500c810416a1",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_diabetes-type-i_e8521df0",
+      "guideline_title": "Diabetes Type I",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_diabetes-type-i_e8521df0",
+        "guideline_title": "Diabetes Type I",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "ICD-10-E10"
+      },
+      "source_text": "ICD-10-E10"
+    },
+    {
+      "id": "2cffc2fa6ea962b15eca247ed493b8ce73b8e94b79900fdc7363b32331651a4d",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:b0c3c3ecedfe500c810416a1",
+      "source_label": "ClinicalChunk",
+      "target_id": "icd10code:e10",
+      "target_label": "ICD10Code",
+      "document_id": "ICMR_STW_diabetes-type-i_e8521df0",
+      "guideline_title": "Diabetes Type I",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_diabetes-type-i_e8521df0",
+        "guideline_title": "Diabetes Type I",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "ICD-10-E10"
+      },
+      "source_text": "ICD-10-E10"
+    },
+    {
+      "id": "d84092cff406ae571b09dd0bda07206710c4b5bf9aca893997b1a33c605bed94",
+      "type": "MENTIONS",
+      "source_id": "disease:diabetes-mellitus-type-1",
+      "source_label": "Disease",
+      "target_id": "icd10code:e10",
+      "target_label": "ICD10Code",
+      "document_id": "ICMR_STW_diabetes-type-i_e8521df0",
+      "guideline_title": "Diabetes Type I",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_diabetes-type-i_e8521df0",
+        "guideline_title": "Diabetes Type I",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "ICD-10-E10"
+      },
+      "source_text": "ICD-10-E10"
+    },
+    {
+      "id": "1194e9797fb89f69982d7886b4ac96f15f012816903ced95b0c298c09b487ee6",
+      "type": "SUPPORTED_BY",
+      "source_id": "symptom:weight-loss",
+      "source_label": "Symptom",
+      "target_id": "clinicalchunk:b0c3c3ecedfe500c810416a1",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_diabetes-type-i_e8521df0",
+      "guideline_title": "Diabetes Type I",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_diabetes-type-i_e8521df0",
+        "guideline_title": "Diabetes Type I",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Weight loss"
+      },
+      "source_text": "Weight loss"
+    },
+    {
+      "id": "365c6e25d022b806226c61f4f6a71f39403389a27a2063e4430dd3806e94f8c6",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:b0c3c3ecedfe500c810416a1",
+      "source_label": "ClinicalChunk",
+      "target_id": "symptom:weight-loss",
+      "target_label": "Symptom",
+      "document_id": "ICMR_STW_diabetes-type-i_e8521df0",
+      "guideline_title": "Diabetes Type I",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_diabetes-type-i_e8521df0",
+        "guideline_title": "Diabetes Type I",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Weight loss"
+      },
+      "source_text": "Weight loss"
+    },
+    {
+      "id": "4fe1de3b158272d08d429ff756c008ecb8b139da9b643176a7c7aea45ada13a5",
+      "type": "HAS_SYMPTOM",
+      "source_id": "disease:diabetes-mellitus-type-1",
+      "source_label": "Disease",
+      "target_id": "symptom:weight-loss",
+      "target_label": "Symptom",
+      "document_id": "ICMR_STW_diabetes-type-i_e8521df0",
+      "guideline_title": "Diabetes Type I",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_diabetes-type-i_e8521df0",
+        "guideline_title": "Diabetes Type I",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Weight loss"
+      },
+      "source_text": "Weight loss"
+    },
+    {
+      "id": "970753278f313aeccdf7c68de7a0792ec34c2ceafccc48cce91f77fa7888a0fd",
+      "type": "SUPPORTED_BY",
+      "source_id": "medication:insulin",
+      "source_label": "Medication",
+      "target_id": "clinicalchunk:b0c3c3ecedfe500c810416a1",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_diabetes-type-i_e8521df0",
+      "guideline_title": "Diabetes Type I",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_diabetes-type-i_e8521df0",
+        "guideline_title": "Diabetes Type I",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "For insulin injection techniques/"
+      },
+      "source_text": "For insulin injection techniques/"
+    },
+    {
+      "id": "c0ced7a468529d536469459daa79a0cecb19e5f7e32dbd926cbf79ab6462153d",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:b0c3c3ecedfe500c810416a1",
+      "source_label": "ClinicalChunk",
+      "target_id": "medication:insulin",
+      "target_label": "Medication",
+      "document_id": "ICMR_STW_diabetes-type-i_e8521df0",
+      "guideline_title": "Diabetes Type I",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_diabetes-type-i_e8521df0",
+        "guideline_title": "Diabetes Type I",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "For insulin injection techniques/"
+      },
+      "source_text": "For insulin injection techniques/"
+    },
+    {
+      "id": "f8c846e55660e169303f9aff1aa98d5453953b81547665378698068e11b2770f",
+      "type": "SUPPORTED_BY",
+      "source_id": "clinicalfinding:altered-sensorium",
+      "source_label": "ClinicalFinding",
+      "target_id": "clinicalchunk:b0c3c3ecedfe500c810416a1",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_diabetes-type-i_e8521df0",
+      "guideline_title": "Diabetes Type I",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_diabetes-type-i_e8521df0",
+        "guideline_title": "Diabetes Type I",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "(altered sensorium, rapid"
+      },
+      "source_text": "(altered sensorium, rapid"
+    },
+    {
+      "id": "06e472031d95055513659cd8946d93d2b76fbc5ed54d051b5667f6cea84ed004",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:b0c3c3ecedfe500c810416a1",
+      "source_label": "ClinicalChunk",
+      "target_id": "clinicalfinding:altered-sensorium",
+      "target_label": "ClinicalFinding",
+      "document_id": "ICMR_STW_diabetes-type-i_e8521df0",
+      "guideline_title": "Diabetes Type I",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_diabetes-type-i_e8521df0",
+        "guideline_title": "Diabetes Type I",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "(altered sensorium, rapid"
+      },
+      "source_text": "(altered sensorium, rapid"
+    },
+    {
+      "id": "a443b3e9ad87692cbb5a62a7ee8db10be9f98655d5efc39b320d40069a2f0351",
+      "type": "HAS_FINDING",
+      "source_id": "disease:diabetes-mellitus-type-1",
+      "source_label": "Disease",
+      "target_id": "clinicalfinding:altered-sensorium",
+      "target_label": "ClinicalFinding",
+      "document_id": "ICMR_STW_diabetes-type-i_e8521df0",
+      "guideline_title": "Diabetes Type I",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_diabetes-type-i_e8521df0",
+        "guideline_title": "Diabetes Type I",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "(altered sensorium, rapid"
+      },
+      "source_text": "(altered sensorium, rapid"
+    },
+    {
+      "id": "322137db6c162de42e3ca5ec448c08b50cd6c0074b6bcb9afd2565243ebb35b3",
+      "type": "SUPPORTED_BY",
+      "source_id": "diagnostictest:serum-creatinine",
+      "source_label": "DiagnosticTest",
+      "target_id": "clinicalchunk:abb9f63bd93d85b9bf26d278",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_diabetes-type-i_e8521df0",
+      "guideline_title": "Diabetes Type I",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_diabetes-type-i_e8521df0",
+        "guideline_title": "Diabetes Type I",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Urine albumin/creatinine ratio"
+      },
+      "source_text": "Urine albumin/creatinine ratio"
+    },
+    {
+      "id": "6331e4a714391c4b3e8cf4df2d4ca9f1dbd8726706abb03e88cd08390c40d8b0",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:abb9f63bd93d85b9bf26d278",
+      "source_label": "ClinicalChunk",
+      "target_id": "diagnostictest:serum-creatinine",
+      "target_label": "DiagnosticTest",
+      "document_id": "ICMR_STW_diabetes-type-i_e8521df0",
+      "guideline_title": "Diabetes Type I",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_diabetes-type-i_e8521df0",
+        "guideline_title": "Diabetes Type I",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Urine albumin/creatinine ratio"
+      },
+      "source_text": "Urine albumin/creatinine ratio"
+    },
+    {
+      "id": "461a31b96c0b31476e49c6a347f7950eb931d50a0c22c471f5c52a86b3bcf9a0",
+      "type": "REQUIRES_TEST",
+      "source_id": "disease:diabetes-mellitus-type-1",
+      "source_label": "Disease",
+      "target_id": "diagnostictest:serum-creatinine",
+      "target_label": "DiagnosticTest",
+      "document_id": "ICMR_STW_diabetes-type-i_e8521df0",
+      "guideline_title": "Diabetes Type I",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_diabetes-type-i_e8521df0",
+        "guideline_title": "Diabetes Type I",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Urine albumin/creatinine ratio"
+      },
+      "source_text": "Urine albumin/creatinine ratio"
+    },
+    {
+      "id": "8ee9ab4d5ae1db9d0e97390b42c05684ba6f1da61ad3948fdf9b1d5e67912a3a",
+      "type": "SUPPORTED_BY",
+      "source_id": "diagnostictest:haemoglobin",
+      "source_label": "DiagnosticTest",
+      "target_id": "clinicalchunk:abb9f63bd93d85b9bf26d278",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_diabetes-type-i_e8521df0",
+      "guideline_title": "Diabetes Type I",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_diabetes-type-i_e8521df0",
+        "guideline_title": "Diabetes Type I",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Glycated hemoglobin"
+      },
+      "source_text": "Glycated hemoglobin"
+    },
+    {
+      "id": "6fafa0289804d4ddec4a4d73617e51710da373113386d5d46e53eac72975c93f",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:abb9f63bd93d85b9bf26d278",
+      "source_label": "ClinicalChunk",
+      "target_id": "diagnostictest:haemoglobin",
+      "target_label": "DiagnosticTest",
+      "document_id": "ICMR_STW_diabetes-type-i_e8521df0",
+      "guideline_title": "Diabetes Type I",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_diabetes-type-i_e8521df0",
+        "guideline_title": "Diabetes Type I",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Glycated hemoglobin"
+      },
+      "source_text": "Glycated hemoglobin"
+    },
+    {
+      "id": "f046c1b019034dbc639781031580bc4788a39e5c2f90ab62c70dd9148f8809fb",
+      "type": "REQUIRES_TEST",
+      "source_id": "disease:diabetes-mellitus-type-1",
+      "source_label": "Disease",
+      "target_id": "diagnostictest:haemoglobin",
+      "target_label": "DiagnosticTest",
+      "document_id": "ICMR_STW_diabetes-type-i_e8521df0",
+      "guideline_title": "Diabetes Type I",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_diabetes-type-i_e8521df0",
+        "guideline_title": "Diabetes Type I",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Glycated hemoglobin"
+      },
+      "source_text": "Glycated hemoglobin"
+    },
+    {
+      "id": "5cbc0b2362d59b903a9539fb775184b19b260228e2715f99d0a09ef968212bc2",
+      "type": "SUPPORTED_BY",
+      "source_id": "diagnostictest:glycated-haemoglobin",
+      "source_label": "DiagnosticTest",
+      "target_id": "clinicalchunk:abb9f63bd93d85b9bf26d278",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_diabetes-type-i_e8521df0",
+      "guideline_title": "Diabetes Type I",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_diabetes-type-i_e8521df0",
+        "guideline_title": "Diabetes Type I",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "(HbA1c)"
+      },
+      "source_text": "(HbA1c)"
+    },
+    {
+      "id": "cd0b3d140128f2f25e038039c1ca8e298b077968fccf40f58fb5f0238ff906b2",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:abb9f63bd93d85b9bf26d278",
+      "source_label": "ClinicalChunk",
+      "target_id": "diagnostictest:glycated-haemoglobin",
+      "target_label": "DiagnosticTest",
+      "document_id": "ICMR_STW_diabetes-type-i_e8521df0",
+      "guideline_title": "Diabetes Type I",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_diabetes-type-i_e8521df0",
+        "guideline_title": "Diabetes Type I",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "(HbA1c)"
+      },
+      "source_text": "(HbA1c)"
+    },
+    {
+      "id": "0e6841bd5850ecbd1e88fb2c953e331b5845b7ccd0592b75c7aea6612bd92e19",
+      "type": "REQUIRES_TEST",
+      "source_id": "disease:diabetes-mellitus-type-1",
+      "source_label": "Disease",
+      "target_id": "diagnostictest:glycated-haemoglobin",
+      "target_label": "DiagnosticTest",
+      "document_id": "ICMR_STW_diabetes-type-i_e8521df0",
+      "guideline_title": "Diabetes Type I",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_diabetes-type-i_e8521df0",
+        "guideline_title": "Diabetes Type I",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "(HbA1c)"
+      },
+      "source_text": "(HbA1c)"
+    },
+    {
+      "id": "500d749aef531db3cf7e021d3438078d6e6e105729c223d1f125bdb6dfda140c",
+      "type": "SUPPORTED_BY",
+      "source_id": "symptom:characteristic-of-t1-diabetes",
+      "source_label": "Symptom",
+      "target_id": "clinicalchunk:b0c3c3ecedfe500c810416a1",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_diabetes-type-i_e8521df0",
+      "guideline_title": "Diabetes Type I",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_diabetes-type-i_e8521df0",
+        "guideline_title": "Diabetes Type I",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Characteristic of T1 diabetes; urine/blood ketones:"
+      },
+      "source_text": "• Characteristic of T1 diabetes; urine/blood ketones:"
+    },
+    {
+      "id": "4ca93456bbf7a8eed3da281104b5a034ea285f3583f37cbcb7895a8ae2db3f35",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:b0c3c3ecedfe500c810416a1",
+      "source_label": "ClinicalChunk",
+      "target_id": "symptom:characteristic-of-t1-diabetes",
+      "target_label": "Symptom",
+      "document_id": "ICMR_STW_diabetes-type-i_e8521df0",
+      "guideline_title": "Diabetes Type I",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_diabetes-type-i_e8521df0",
+        "guideline_title": "Diabetes Type I",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Characteristic of T1 diabetes; urine/blood ketones:"
+      },
+      "source_text": "• Characteristic of T1 diabetes; urine/blood ketones:"
+    },
+    {
+      "id": "5e3ba8066d7dd6097659dcf7f5ccf3a92d712b14e9673c3a9b41fc86a13a55b0",
+      "type": "HAS_SYMPTOM",
+      "source_id": "disease:diabetes-mellitus-type-1",
+      "source_label": "Disease",
+      "target_id": "symptom:characteristic-of-t1-diabetes",
+      "target_label": "Symptom",
+      "document_id": "ICMR_STW_diabetes-type-i_e8521df0",
+      "guideline_title": "Diabetes Type I",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_diabetes-type-i_e8521df0",
+        "guideline_title": "Diabetes Type I",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Characteristic of T1 diabetes; urine/blood ketones:"
+      },
+      "source_text": "• Characteristic of T1 diabetes; urine/blood ketones:"
+    },
+    {
+      "id": "79421647cb5b7a0948b9f2ae6272052d457b7b962017b7d664b4eff92fd58fac",
+      "type": "SUPPORTED_BY",
+      "source_id": "symptom:urine-blood-ketones",
+      "source_label": "Symptom",
+      "target_id": "clinicalchunk:b0c3c3ecedfe500c810416a1",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_diabetes-type-i_e8521df0",
+      "guideline_title": "Diabetes Type I",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_diabetes-type-i_e8521df0",
+        "guideline_title": "Diabetes Type I",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Characteristic of T1 diabetes; urine/blood ketones:"
+      },
+      "source_text": "• Characteristic of T1 diabetes; urine/blood ketones:"
+    },
+    {
+      "id": "e01c4a9e5886e62330c9ee8db799c76de5ffcccdfa0fe7512451131da620bc36",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:b0c3c3ecedfe500c810416a1",
+      "source_label": "ClinicalChunk",
+      "target_id": "symptom:urine-blood-ketones",
+      "target_label": "Symptom",
+      "document_id": "ICMR_STW_diabetes-type-i_e8521df0",
+      "guideline_title": "Diabetes Type I",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_diabetes-type-i_e8521df0",
+        "guideline_title": "Diabetes Type I",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Characteristic of T1 diabetes; urine/blood ketones:"
+      },
+      "source_text": "• Characteristic of T1 diabetes; urine/blood ketones:"
+    },
+    {
+      "id": "d70b37d59c4c8f2feafa8a18475154bf549a7d4762a52279c52815ddaab1cfe6",
+      "type": "HAS_SYMPTOM",
+      "source_id": "disease:diabetes-mellitus-type-1",
+      "source_label": "Disease",
+      "target_id": "symptom:urine-blood-ketones",
+      "target_label": "Symptom",
+      "document_id": "ICMR_STW_diabetes-type-i_e8521df0",
+      "guideline_title": "Diabetes Type I",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_diabetes-type-i_e8521df0",
+        "guideline_title": "Diabetes Type I",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Characteristic of T1 diabetes; urine/blood ketones:"
+      },
+      "source_text": "• Characteristic of T1 diabetes; urine/blood ketones:"
+    },
+    {
+      "id": "78fd29ab638e74110a90212ca85341ffa999e33d1ed169a18feea340e8aa5a75",
+      "type": "SUPPORTED_BY",
+      "source_id": "symptom:continuous-requirement-of-insulin-since-diagnosis",
+      "source_label": "Symptom",
+      "target_id": "clinicalchunk:58eb4676d638022383015a91",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_diabetes-type-i_e8521df0",
+      "guideline_title": "Diabetes Type I",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_diabetes-type-i_e8521df0",
+        "guideline_title": "Diabetes Type I",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Continuous requirement of insulin since diagnosis"
+      },
+      "source_text": "• Continuous requirement of insulin since diagnosis"
+    },
+    {
+      "id": "a283fdff41bd33d05f83506e36604ed3f6a6795704ccb2587c28883f51b0746e",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:58eb4676d638022383015a91",
+      "source_label": "ClinicalChunk",
+      "target_id": "symptom:continuous-requirement-of-insulin-since-diagnosis",
+      "target_label": "Symptom",
+      "document_id": "ICMR_STW_diabetes-type-i_e8521df0",
+      "guideline_title": "Diabetes Type I",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_diabetes-type-i_e8521df0",
+        "guideline_title": "Diabetes Type I",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Continuous requirement of insulin since diagnosis"
+      },
+      "source_text": "• Continuous requirement of insulin since diagnosis"
+    },
+    {
+      "id": "ee2dcc62686247de842a5a225d419c960fe46c565edc9b4b6cd0112a1c59478b",
+      "type": "HAS_SYMPTOM",
+      "source_id": "disease:diabetes-mellitus-type-1",
+      "source_label": "Disease",
+      "target_id": "symptom:continuous-requirement-of-insulin-since-diagnosis",
+      "target_label": "Symptom",
+      "document_id": "ICMR_STW_diabetes-type-i_e8521df0",
+      "guideline_title": "Diabetes Type I",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_diabetes-type-i_e8521df0",
+        "guideline_title": "Diabetes Type I",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Continuous requirement of insulin since diagnosis"
+      },
+      "source_text": "• Continuous requirement of insulin since diagnosis"
+    },
+    {
+      "id": "74f1cf0d9e1276339f6091fcc9e5e50ce45a69f9de0656deb6b594bef338d2d0",
+      "type": "SUPPORTED_BY",
+      "source_id": "symptom:vomiting",
+      "source_label": "Symptom",
+      "target_id": "clinicalchunk:9251e73488ee5e15bf30a089",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_diabetes-type-i_e8521df0",
+      "guideline_title": "Diabetes Type I",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_diabetes-type-i_e8521df0",
+        "guideline_title": "Diabetes Type I",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "If glucose not falling, excess vomiting, low urine"
+      },
+      "source_text": "If glucose not falling, excess vomiting, low urine"
+    },
+    {
+      "id": "0f7e53f1b031089647c10a39aabc61611f7ee083b84c36d92e3b2d0466f00e9a",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:9251e73488ee5e15bf30a089",
+      "source_label": "ClinicalChunk",
+      "target_id": "symptom:vomiting",
+      "target_label": "Symptom",
+      "document_id": "ICMR_STW_diabetes-type-i_e8521df0",
+      "guideline_title": "Diabetes Type I",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_diabetes-type-i_e8521df0",
+        "guideline_title": "Diabetes Type I",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "If glucose not falling, excess vomiting, low urine"
+      },
+      "source_text": "If glucose not falling, excess vomiting, low urine"
+    },
+    {
+      "id": "77ca02d93bcd11161cef2dab2832b06a01e8181e7afcf751a43b9c80c6165130",
+      "type": "HAS_SYMPTOM",
+      "source_id": "disease:diabetes-mellitus-type-1",
+      "source_label": "Disease",
+      "target_id": "symptom:vomiting",
+      "target_label": "Symptom",
+      "document_id": "ICMR_STW_diabetes-type-i_e8521df0",
+      "guideline_title": "Diabetes Type I",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_diabetes-type-i_e8521df0",
+        "guideline_title": "Diabetes Type I",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "If glucose not falling, excess vomiting, low urine"
+      },
+      "source_text": "If glucose not falling, excess vomiting, low urine"
+    },
+    {
+      "id": "c8ceaa3adad8b9f3fbb5e9bd604a40daa2e2aa75678a4cc79094d1de01cda4d5",
+      "type": "SUPPORTED_BY",
+      "source_id": "symptom:weakness",
+      "source_label": "Symptom",
+      "target_id": "clinicalchunk:9251e73488ee5e15bf30a089",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_diabetes-type-i_e8521df0",
+      "guideline_title": "Diabetes Type I",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_diabetes-type-i_e8521df0",
+        "guideline_title": "Diabetes Type I",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "irritability, weakness, drowsiness / seizures /"
+      },
+      "source_text": "irritability, weakness, drowsiness / seizures /"
+    },
+    {
+      "id": "40aa4f59cd80d6227ea1d4cf6a9efc5461b331ec6d48c0cff69815ea1bead662",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:9251e73488ee5e15bf30a089",
+      "source_label": "ClinicalChunk",
+      "target_id": "symptom:weakness",
+      "target_label": "Symptom",
+      "document_id": "ICMR_STW_diabetes-type-i_e8521df0",
+      "guideline_title": "Diabetes Type I",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_diabetes-type-i_e8521df0",
+        "guideline_title": "Diabetes Type I",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "irritability, weakness, drowsiness / seizures /"
+      },
+      "source_text": "irritability, weakness, drowsiness / seizures /"
+    },
+    {
+      "id": "81eeaa02afb332b56ead4e0d00b252f2a9ed544028c7ccc78029bebe22681efc",
+      "type": "HAS_SYMPTOM",
+      "source_id": "disease:diabetes-mellitus-type-1",
+      "source_label": "Disease",
+      "target_id": "symptom:weakness",
+      "target_label": "Symptom",
+      "document_id": "ICMR_STW_diabetes-type-i_e8521df0",
+      "guideline_title": "Diabetes Type I",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_diabetes-type-i_e8521df0",
+        "guideline_title": "Diabetes Type I",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "irritability, weakness, drowsiness / seizures /"
+      },
+      "source_text": "irritability, weakness, drowsiness / seizures /"
+    },
+    {
+      "id": "708ec4bd963f7fb4875aa4981512e249db8882640e07e62539eed7109484657c",
+      "type": "SUPPORTED_BY",
+      "source_id": "diagnostictest:blood-glucose",
+      "source_label": "DiagnosticTest",
+      "target_id": "clinicalchunk:b786692754192ac7e8b6a72b",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_diabetes-type-i_e8521df0",
+      "guideline_title": "Diabetes Type I",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_diabetes-type-i_e8521df0",
+        "guideline_title": "Diabetes Type I",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "SBMG: Self-monitoring of blood glucose"
+      },
+      "source_text": "SBMG: Self-monitoring of blood glucose"
+    },
+    {
+      "id": "b54337ad094703a69bd2a3cd8776bfee83302295376ca310d2e12029be3a87f8",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:b786692754192ac7e8b6a72b",
+      "source_label": "ClinicalChunk",
+      "target_id": "diagnostictest:blood-glucose",
+      "target_label": "DiagnosticTest",
+      "document_id": "ICMR_STW_diabetes-type-i_e8521df0",
+      "guideline_title": "Diabetes Type I",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_diabetes-type-i_e8521df0",
+        "guideline_title": "Diabetes Type I",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "SBMG: Self-monitoring of blood glucose"
+      },
+      "source_text": "SBMG: Self-monitoring of blood glucose"
+    },
+    {
+      "id": "5fc5be92db5394394250b8afe478f19db234164dc28ad527cac2fe9b23a7f865",
+      "type": "REQUIRES_TEST",
+      "source_id": "disease:diabetes-mellitus-type-1",
+      "source_label": "Disease",
+      "target_id": "diagnostictest:blood-glucose",
+      "target_label": "DiagnosticTest",
+      "document_id": "ICMR_STW_diabetes-type-i_e8521df0",
+      "guideline_title": "Diabetes Type I",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_diabetes-type-i_e8521df0",
+        "guideline_title": "Diabetes Type I",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "SBMG: Self-monitoring of blood glucose"
+      },
+      "source_text": "SBMG: Self-monitoring of blood glucose"
+    }
+  ]
+}

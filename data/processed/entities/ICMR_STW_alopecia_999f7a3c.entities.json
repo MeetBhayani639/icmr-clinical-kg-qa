@@ -1,0 +1,2826 @@
+{
+  "document_id": "ICMR_STW_alopecia_999f7a3c",
+  "guideline_title": "Alopecia",
+  "source_checksum": "f4727472a9d99e2084256df805517d738fb344fb25c230f7c007f2dcc635d036",
+  "extraction_method": "rule_nlp_extracted",
+  "node_count": 43,
+  "relationship_count": 97,
+  "nodes": [
+    {
+      "id": "guideline:alopecia",
+      "label": "Guideline",
+      "name": "Alopecia",
+      "document_id": "ICMR_STW_alopecia_999f7a3c",
+      "guideline_title": "Alopecia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_alopecia_999f7a3c",
+          "guideline_title": "Alopecia",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Alopecia"
+        }
+      ],
+      "properties": {
+        "source_url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1725967368_alopecia.pdf",
+        "original_filename": "ICMR_STW_alopecia_999f7a3c.pdf",
+        "specialty": "Dermatology"
+      }
+    },
+    {
+      "id": "organization:department-of-health-research",
+      "label": "Organization",
+      "name": "Department of Health Research",
+      "document_id": "ICMR_STW_alopecia_999f7a3c",
+      "guideline_title": "Alopecia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_alopecia_999f7a3c",
+          "guideline_title": "Alopecia",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Department of Health Research"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "disease:alopecia-hair-loss",
+      "label": "Disease",
+      "name": "ALOPECIA / HAIR LOSS",
+      "document_id": "ICMR_STW_alopecia_999f7a3c",
+      "guideline_title": "Alopecia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_alopecia_999f7a3c",
+          "guideline_title": "Alopecia",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "ALOPECIA / HAIR LOSS"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "workflow:alopecia-hair-loss",
+      "label": "Workflow",
+      "name": "ALOPECIA / HAIR LOSS",
+      "document_id": "ICMR_STW_alopecia_999f7a3c",
+      "guideline_title": "Alopecia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_alopecia_999f7a3c",
+          "guideline_title": "Alopecia",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "ALOPECIA / HAIR LOSS"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "specialty:dermatology",
+      "label": "Specialty",
+      "name": "Dermatology",
+      "document_id": "ICMR_STW_alopecia_999f7a3c",
+      "guideline_title": "Alopecia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_alopecia_999f7a3c",
+          "guideline_title": "Alopecia",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "ALOPECIA / HAIR LOSS"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "section:alopecia-hair-loss-investigations",
+      "label": "Section",
+      "name": "ALOPECIA / HAIR LOSS — Investigations",
+      "document_id": "ICMR_STW_alopecia_999f7a3c",
+      "guideline_title": "Alopecia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_alopecia_999f7a3c",
+          "guideline_title": "Alopecia",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Investigation"
+        },
+        {
+          "document_id": "ICMR_STW_alopecia_999f7a3c",
+          "guideline_title": "Alopecia",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Investigations:"
+        }
+      ],
+      "properties": {
+        "section_type": "Investigations"
+      }
+    },
+    {
+      "id": "section:alopecia-hair-loss-treatment",
+      "label": "Section",
+      "name": "ALOPECIA / HAIR LOSS — Treatment",
+      "document_id": "ICMR_STW_alopecia_999f7a3c",
+      "guideline_title": "Alopecia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_alopecia_999f7a3c",
+          "guideline_title": "Alopecia",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Treatment:"
+        }
+      ],
+      "properties": {
+        "section_type": "Treatment"
+      }
+    },
+    {
+      "id": "clinicalchunk:10931c093f8e476634f6d604",
+      "label": "ClinicalChunk",
+      "name": "• Adult males with fronto-temporal hairline thinning or recession, it may progressively involve vertex & parietal areas with usual sparing of occipital area • Treat with 1mL of topical 5% Minoxidil solution BD • If effective continue this treatment to maintain hair growth • Addition of oral Finasteride 1 mg/day may be considered • Can be referred to trained specialist for hair transplant, if required • Hair thinning with widening of partition usually in postmenopausal women • In premenopausal, look for signs of hyperandrogenism. If present, hormonal workup to rule out PCOS or virilising tumors of ovary/ adrenal glands • 1 ml of 5% Minoxidil solution OD for local application • Treatment of underlying condition • Severe non-responsive: refer to tertiary care • Oral anti-androgens (Finasteride, Spironolactone, cyproterone acetate with oral contraceptives may be added) Alopecia due to inheri",
+      "document_id": "ICMR_STW_alopecia_999f7a3c",
+      "guideline_title": "Alopecia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_alopecia_999f7a3c",
+          "guideline_title": "Alopecia",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "• Adult males with fronto-temporal hairline thinning or recession, it may progressively involve vertex & parietal areas with usual sparing of occipital area • Treat with 1mL of topical 5% Minoxidil solution BD • If effective continue this treatment to maintain hair growth • Addition of oral Finasteride 1 mg/day may be considered • Can be referred to trained specialist for hair transplant, if required • Hair thinning with widening of partition usually in postmenopausal women • In premenopausal, l"
+        }
+      ],
+      "properties": {
+        "text": "• Adult males with fronto-temporal hairline thinning or recession, it may progressively involve vertex & parietal areas with usual sparing of occipital area • Treat with 1mL of topical 5% Minoxidil solution BD • If effective continue this treatment to maintain hair growth • Addition of oral Finasteride 1 mg/day may be considered • Can be referred to trained specialist for hair transplant, if required • Hair thinning with widening of partition usually in postmenopausal women • In premenopausal, look for signs of hyperandrogenism. If present, hormonal workup to rule out PCOS or virilising tumors of ovary/ adrenal glands • 1 ml of 5% Minoxidil solution OD for local application • Treatment of underlying condition • Severe non-responsive: refer to tertiary care • Oral anti-androgens (Finasteride, Spironolactone, cyproterone acetate with oral contraceptives may be added) Alopecia due to inheri",
+        "status": "extracted"
+      }
+    },
+    {
+      "id": "clinicalchunk:d3fe947aa9f27de2e3b607cd",
+      "label": "ClinicalChunk",
+      "name": "ted/ congenital disorders with or without easy hair breakage • Congenital hypotrichosis • Monilethrix • Trichorrhexis nodosa • Loose anagen hair syndrome • Woolly hair syndrome Refer to tertiary centre for further evaluation HIGH REGROWTH POTENTIAL WITH NON-SCARRING ALOPECIA, GUARDED REGROWTH POTENTIAL WITH SCARRING ALOPECIA Standard Treatment Workflow (STW) ALOPECIA / HAIR LOSS ICD-10-L63.9 July/ 2022 Department of Health Research Ministry of Health and Family Welfare, Government of India DEFINITION Excessive hair shedding and/ or sparsening leading to visible scalp that may be either patchy or diffuse HISTORY AND EXAMINATION Elicit history pertaining to • Duration and age of onset of hair loss • Whether patchy or diffuse scalp involvement, and if other hair bearing areas are affected • Relevant medical history pertaining to specific entities mentioned below • Hair care practices includin",
+      "document_id": "ICMR_STW_alopecia_999f7a3c",
+      "guideline_title": "Alopecia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_alopecia_999f7a3c",
+          "guideline_title": "Alopecia",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "ted/ congenital disorders with or without easy hair breakage • Congenital hypotrichosis • Monilethrix • Trichorrhexis nodosa • Loose anagen hair syndrome • Woolly hair syndrome Refer to tertiary centre for further evaluation HIGH REGROWTH POTENTIAL WITH NON-SCARRING ALOPECIA, GUARDED REGROWTH POTENTIAL WITH SCARRING ALOPECIA Standard Treatment Workﬂow (STW) ALOPECIA / HAIR LOSS ICD-10-L63.9 July/ 2022 Department of Health Research Ministry of Health and Family Welfare, Government of India DEFINI"
+        }
+      ],
+      "properties": {
+        "text": "ted/ congenital disorders with or without easy hair breakage • Congenital hypotrichosis • Monilethrix • Trichorrhexis nodosa • Loose anagen hair syndrome • Woolly hair syndrome Refer to tertiary centre for further evaluation HIGH REGROWTH POTENTIAL WITH NON-SCARRING ALOPECIA, GUARDED REGROWTH POTENTIAL WITH SCARRING ALOPECIA Standard Treatment Workﬂow (STW) ALOPECIA / HAIR LOSS ICD-10-L63.9 July/ 2022 Department of Health Research Ministry of Health and Family Welfare, Government of India DEFINITION Excessive hair shedding and/ or sparsening leading to visible scalp that may be either patchy or diffuse HISTORY AND EXAMINATION Elicit history pertaining to • Duration and age of onset of hair loss • Whether patchy or diffuse scalp involvement, and if other hair bearing areas are affected • Relevant medical history pertaining to speciﬁc entities mentioned below • Hair care practices includin",
+        "status": "extracted"
+      }
+    },
+    {
+      "id": "clinicalchunk:233cf09d34dc617d7fed339b",
+      "label": "ClinicalChunk",
+      "name": "g cosmetic hair procedures Examine scalp for scarring vs non-scarring by looking for • Loss of skin markings • Loss of hair follicle ostia • Pigmentary changes GENERAL HAIR CARE PRINCIPLES • Hair fall of upto 100 per day may be normal and need not cause alarm • Regular cleaning of scalp and hair with plain shampoo • Avoid hair oil application and damaging mechanical/ chemical hair care procedures This STW has been prepared by national experts of India with feasibility considerations for various levels of healthcare system in the country. These broad guidelines are advisory, and are based on expert opinions and available scientific evidence. There may be variations in the management of an individual patient based on his/her specific condition, as decided by the treating physician. There will be no indemnity for direct or indirect consequences. Kindly visit the website of DHR for more inform",
+      "document_id": "ICMR_STW_alopecia_999f7a3c",
+      "guideline_title": "Alopecia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_alopecia_999f7a3c",
+          "guideline_title": "Alopecia",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "g cosmetic hair procedures Examine scalp for scarring vs non-scarring by looking for • Loss of skin markings • Loss of hair follicle ostia • Pigmentary changes GENERAL HAIR CARE PRINCIPLES • Hair fall of upto 100 per day may be normal and need not cause alarm • Regular cleaning of scalp and hair with plain shampoo • Avoid hair oil application and damaging mechanical/ chemical hair care procedures This STW has been prepared by national experts of India with feasibility considerations for various "
+        }
+      ],
+      "properties": {
+        "text": "g cosmetic hair procedures Examine scalp for scarring vs non-scarring by looking for • Loss of skin markings • Loss of hair follicle ostia • Pigmentary changes GENERAL HAIR CARE PRINCIPLES • Hair fall of upto 100 per day may be normal and need not cause alarm • Regular cleaning of scalp and hair with plain shampoo • Avoid hair oil application and damaging mechanical/ chemical hair care procedures This STW has been prepared by national experts of India with feasibility considerations for various levels of healthcare system in the country. These broad guidelines are advisory, and are based on expert opinions and available scientiﬁc evidence. There may be variations in the management of an individual patient based on his/her speciﬁc condition, as decided by the treating physician. There will be no indemnity for direct or indirect consequences. Kindly visit the website of DHR for more inform",
+        "status": "extracted"
+      }
+    },
+    {
+      "id": "clinicalchunk:f6c9fbf193a3752b1d68b79e",
+      "label": "ClinicalChunk",
+      "name": "ation: (stw.icmr.org.in) for more information. ©Department of Health Research, Ministry of Health & Family Welfare, Government of India. NON SCARRING ALOPECIA (SMOOTH BALD AREAS WITH SMALL BLACK INTACT HAIR FOLLICLES) • Asymptomatic, single/ multiple smooth bald patches; can progress to involve whole scalp (alopecia totalis) or all body hairs (alopecia universalis) • H/o atopy, examine for nail pitting • <50% of scalp: Topical 0.05% Betamethasone lotion OD, intralesional Triamcinolone once in 2-4 weeks ( 5 mg/ml for scalp and 2.5 mg/ml for beard or eyebrows) only for limited involvement, topical Minoxidil 5% OD • >50% of scalp or involvement of facial and body hairs or margin of occipital area: refer to tertiary centre to be worked up for immunosuppressants such as oral steroids mini pulse, Methotrexate or Cyclosporine • Children with patches of hair loss with scaling and/ or signs of in",
+      "document_id": "ICMR_STW_alopecia_999f7a3c",
+      "guideline_title": "Alopecia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_alopecia_999f7a3c",
+          "guideline_title": "Alopecia",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "ation: (stw.icmr.org.in) for more information. ©Department of Health Research, Ministry of Health & Family Welfare, Government of India. NON SCARRING ALOPECIA (SMOOTH BALD AREAS WITH SMALL BLACK INTACT HAIR FOLLICLES) • Asymptomatic, single/ multiple smooth bald patches; can progress to involve whole scalp (alopecia totalis) or all body hairs (alopecia universalis) • H/o atopy, examine for nail pitting • <50% of scalp: Topical 0.05% Betamethasone lotion OD, intralesional Triamcinolone once in 2-"
+        }
+      ],
+      "properties": {
+        "text": "ation: (stw.icmr.org.in) for more information. ©Department of Health Research, Ministry of Health & Family Welfare, Government of India. NON SCARRING ALOPECIA (SMOOTH BALD AREAS WITH SMALL BLACK INTACT HAIR FOLLICLES) • Asymptomatic, single/ multiple smooth bald patches; can progress to involve whole scalp (alopecia totalis) or all body hairs (alopecia universalis) • H/o atopy, examine for nail pitting • <50% of scalp: Topical 0.05% Betamethasone lotion OD, intralesional Triamcinolone once in 2-4 weeks ( 5 mg/ml for scalp and 2.5 mg/ml for beard or eyebrows) only for limited involvement, topical Minoxidil 5% OD • >50% of scalp or involvement of facial and body hairs or margin of occipital area: refer to tertiary centre to be worked up for immunosuppressants such as oral steroids mini pulse, Methotrexate or Cyclosporine • Children with patches of hair loss with scaling and/ or signs of in",
+        "status": "extracted"
+      }
+    },
+    {
+      "id": "clinicalchunk:c30d5dee2fb82d3819556fe9",
+      "label": "ClinicalChunk",
+      "name": "flammation (erythema, pustulation, boggy swelling). Easy pluckability of hair within the patch • KOH mount for confirmation, if available • Oral antifungals- Griseofulvin 10-20 mg/kg, Terbinafine 5 mg/kg; for 6-8 weeks • Topical antifungal shampoos • Avoid comb sharing • Children or young adults with bizzare shaped bald patches with broken hair of different length and focal scalp hemorrhages • Look for other signs of impulsive behaviour • Counselling and referral to psychiatrist if needed SCARRING ALOPECIA (AREAS WITH FIBROSIS AND DAMAGE TO HAIR FOLLICLES) All cases of scarring alopecia must be referred to a dermatologist for histological confirmation & further management Due to trauma/ burns/ dermatoses like morphea, pemphigus, neoplasms affecting the scalp Pustules or boggy lesions Pigmentary changes Lichen plano pilaris Violaceous plaques and follicular plugs. Examine for lichen planus of",
+      "document_id": "ICMR_STW_alopecia_999f7a3c",
+      "guideline_title": "Alopecia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_alopecia_999f7a3c",
+          "guideline_title": "Alopecia",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "ﬂammation (erythema, pustulation, boggy swelling). Easy pluckability of hair within the patch • KOH mount for conﬁrmation, if available • Oral antifungals- Griseofulvin 10-20 mg/kg, Terbinaﬁne 5 mg/kg; for 6-8 weeks • Topical antifungal shampoos • Avoid comb sharing • Children or young adults with bizzare shaped bald patches with broken hair of different length and focal scalp hemorrhages • Look for other signs of impulsive behaviour • Counselling and referral to psychiatrist if needed SCARRING "
+        }
+      ],
+      "properties": {
+        "text": "ﬂammation (erythema, pustulation, boggy swelling). Easy pluckability of hair within the patch • KOH mount for conﬁrmation, if available • Oral antifungals- Griseofulvin 10-20 mg/kg, Terbinaﬁne 5 mg/kg; for 6-8 weeks • Topical antifungal shampoos • Avoid comb sharing • Children or young adults with bizzare shaped bald patches with broken hair of different length and focal scalp hemorrhages • Look for other signs of impulsive behaviour • Counselling and referral to psychiatrist if needed SCARRING ALOPECIA (AREAS WITH FIBROSIS AND DAMAGE TO HAIR FOLLICLES) All cases of scarring alopecia must be referred to a dermatologist for histological conﬁrmation & further management Due to trauma/ burns/ dermatoses like morphea, pemphigus, neoplasms affecting the scalp Pustules or boggy lesions Pigmentary changes Lichen plano pilaris Violaceous plaques and follicular plugs. Examine for lichen planus of",
+        "status": "extracted"
+      }
+    },
+    {
+      "id": "clinicalchunk:bda5961577e458f84ef680c2",
+      "label": "ClinicalChunk",
+      "name": "other sites Investigation and treatment of underlying disorder Investigations: • Trichoscopy, scalp biopsy for histopathology Treatment: • Long term oral antibiotics: Doxycycline/ Clindamycin for 10-12 weeks • Consider low dose oral steroids • Isotretinoin Primary Secondary ACQUIRED CONGENITAL Diffuse Telogen effluvium Pattern hair loss • History to rule out underlying medical illness, drug intake, menstrual irregularities, hypo/ hyperthyroidism, anemia, physical/ mental stress • Labs- Hemogram, and if indicated serum ferritin, TSH • Reassurance and treatment of underlying disorder. If persistent, consider 1 ml of 5% topical Minoxidil once a day Androgenetic alopecia: males Female pattern hair loss Tinea capitis Alopecia areata Trichotillomania Patchy Investigations: • Trichoscopy, scalp biopsy for histopathology Treatment: • Oral steroid mini pulse +/- Methotrexate/ Azathioprine/ Cyclos",
+      "document_id": "ICMR_STW_alopecia_999f7a3c",
+      "guideline_title": "Alopecia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_alopecia_999f7a3c",
+          "guideline_title": "Alopecia",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "other sites Investigation and treatment of underlying disorder Investigations: • Trichoscopy, scalp biopsy for histopathology Treatment: • Long term oral antibiotics: Doxycycline/ Clindamycin for 10-12 weeks • Consider low dose oral steroids • Isotretinoin Primary Secondary ACQUIRED CONGENITAL Diffuse Telogen efﬂuvium Pattern hair loss • History to rule out underlying medical illness, drug intake, menstrual irregularities, hypo/ hyperthyroidism, anemia, physical/ mental stress • Labs- Hemogram, "
+        }
+      ],
+      "properties": {
+        "text": "other sites Investigation and treatment of underlying disorder Investigations: • Trichoscopy, scalp biopsy for histopathology Treatment: • Long term oral antibiotics: Doxycycline/ Clindamycin for 10-12 weeks • Consider low dose oral steroids • Isotretinoin Primary Secondary ACQUIRED CONGENITAL Diffuse Telogen efﬂuvium Pattern hair loss • History to rule out underlying medical illness, drug intake, menstrual irregularities, hypo/ hyperthyroidism, anemia, physical/ mental stress • Labs- Hemogram, and if indicated serum ferritin, TSH • Reassurance and treatment of underlying disorder. If persistent, consider 1 ml of 5% topical Minoxidil once a day Androgenetic alopecia: males Female pattern hair loss Tinea capitis Alopecia areata Trichotillomania Patchy Investigations: • Trichoscopy, scalp biopsy for histopathology Treatment: • Oral steroid mini pulse +/- Methotrexate/ Azathioprine/ Cyclos",
+        "status": "extracted"
+      }
+    },
+    {
+      "id": "clinicalchunk:246357946a489d9a906da6dc",
+      "label": "ClinicalChunk",
+      "name": "porine for halting active progression • Strict laboratory monitoring for any adverse drug events • For burnt out disease- wigs and camouflage Investigations: • Trichoscopy, scalp biopsy for histopathology, direct immunofluorescence, workup to rule out SLE Treatment: • Photoprotection • Topical steroids • Hydroxychloroquine 5mg/kg/day after baseline ocular examination; usually required for 6-12 months Discoid lupus erythematosus Erythematous to depigmented plaques with atrophy, scaling and follicular plugs Folliculitis decalvans Dissecting cellulitis of scalp",
+      "document_id": "ICMR_STW_alopecia_999f7a3c",
+      "guideline_title": "Alopecia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_alopecia_999f7a3c",
+          "guideline_title": "Alopecia",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "porine for halting active progression • Strict laboratory monitoring for any adverse drug events • For burnt out disease- wigs and camouﬂage Investigations: • Trichoscopy, scalp biopsy for histopathology, direct immunoﬂuorescence, workup to rule out SLE Treatment: • Photoprotection • Topical steroids • Hydroxychloroquine 5mg/kg/day after baseline ocular examination; usually required for 6-12 months Discoid lupus erythematosus Erythematous to depigmented plaques with atrophy, scaling and follicul"
+        }
+      ],
+      "properties": {
+        "text": "porine for halting active progression • Strict laboratory monitoring for any adverse drug events • For burnt out disease- wigs and camouﬂage Investigations: • Trichoscopy, scalp biopsy for histopathology, direct immunoﬂuorescence, workup to rule out SLE Treatment: • Photoprotection • Topical steroids • Hydroxychloroquine 5mg/kg/day after baseline ocular examination; usually required for 6-12 months Discoid lupus erythematosus Erythematous to depigmented plaques with atrophy, scaling and follicular plugs Folliculitis decalvans Dissecting cellulitis of scalp",
+        "status": "extracted"
+      }
+    },
+    {
+      "id": "medication:spironolactone",
+      "label": "Medication",
+      "name": "spironolactone",
+      "document_id": "ICMR_STW_alopecia_999f7a3c",
+      "guideline_title": "Alopecia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_alopecia_999f7a3c",
+          "guideline_title": "Alopecia",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Spironolactone, cyproterone acetate"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "icd10code:l63-9",
+      "label": "ICD10Code",
+      "name": "L63.9",
+      "document_id": "ICMR_STW_alopecia_999f7a3c",
+      "guideline_title": "Alopecia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_alopecia_999f7a3c",
+          "guideline_title": "Alopecia",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "ICD-10-L63.9"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "medication:methotrexate",
+      "label": "Medication",
+      "name": "methotrexate",
+      "document_id": "ICMR_STW_alopecia_999f7a3c",
+      "guideline_title": "Alopecia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_alopecia_999f7a3c",
+          "guideline_title": "Alopecia",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "steroids mini pulse, Methotrexate or Cyclosporine"
+        },
+        {
+          "document_id": "ICMR_STW_alopecia_999f7a3c",
+          "guideline_title": "Alopecia",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Oral steroid mini pulse +/- Methotrexate/"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "symptom:swelling",
+      "label": "Symptom",
+      "name": "swelling",
+      "document_id": "ICMR_STW_alopecia_999f7a3c",
+      "guideline_title": "Alopecia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_alopecia_999f7a3c",
+          "guideline_title": "Alopecia",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "pustulation, boggy swelling). Easy"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "diagnostictest:biopsy",
+      "label": "DiagnosticTest",
+      "name": "biopsy",
+      "document_id": "ICMR_STW_alopecia_999f7a3c",
+      "guideline_title": "Alopecia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_alopecia_999f7a3c",
+          "guideline_title": "Alopecia",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Trichoscopy, scalp biopsy for"
+        },
+        {
+          "document_id": "ICMR_STW_alopecia_999f7a3c",
+          "guideline_title": "Alopecia",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Trichoscopy, scalp biopsy for histopathology"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "diagnostictest:trichoscopy",
+      "label": "DiagnosticTest",
+      "name": "Trichoscopy",
+      "document_id": "ICMR_STW_alopecia_999f7a3c",
+      "guideline_title": "Alopecia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_alopecia_999f7a3c",
+          "guideline_title": "Alopecia",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "• Trichoscopy, scalp biopsy for"
+        },
+        {
+          "document_id": "ICMR_STW_alopecia_999f7a3c",
+          "guideline_title": "Alopecia",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "• Trichoscopy, scalp biopsy for histopathology"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "diagnostictest:scalp-biopsy-for",
+      "label": "DiagnosticTest",
+      "name": "scalp biopsy for",
+      "document_id": "ICMR_STW_alopecia_999f7a3c",
+      "guideline_title": "Alopecia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_alopecia_999f7a3c",
+          "guideline_title": "Alopecia",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "• Trichoscopy, scalp biopsy for"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "treatment:long-term-oral-antibiotics",
+      "label": "Treatment",
+      "name": "Long term oral antibiotics",
+      "document_id": "ICMR_STW_alopecia_999f7a3c",
+      "guideline_title": "Alopecia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_alopecia_999f7a3c",
+          "guideline_title": "Alopecia",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "• Long term oral antibiotics:"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "medication:doxycycline",
+      "label": "Medication",
+      "name": "doxycycline",
+      "document_id": "ICMR_STW_alopecia_999f7a3c",
+      "guideline_title": "Alopecia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_alopecia_999f7a3c",
+          "guideline_title": "Alopecia",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Doxycycline/ Clindamycin for"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "treatment:consider-low-dose-oral-steroids",
+      "label": "Treatment",
+      "name": "Consider low dose oral steroids",
+      "document_id": "ICMR_STW_alopecia_999f7a3c",
+      "guideline_title": "Alopecia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_alopecia_999f7a3c",
+          "guideline_title": "Alopecia",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "• Consider low dose oral steroids"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "recommendation:a91c3dba1ce162d67d7747ad",
+      "label": "Recommendation",
+      "name": "Consider low dose oral steroids",
+      "document_id": "ICMR_STW_alopecia_999f7a3c",
+      "guideline_title": "Alopecia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_alopecia_999f7a3c",
+          "guideline_title": "Alopecia",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "• Consider low dose oral steroids"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "treatment:isotretinoin",
+      "label": "Treatment",
+      "name": "Isotretinoin",
+      "document_id": "ICMR_STW_alopecia_999f7a3c",
+      "guideline_title": "Alopecia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_alopecia_999f7a3c",
+          "guideline_title": "Alopecia",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "• Isotretinoin"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "treatment:history-to-rule-out-underlying-medical",
+      "label": "Treatment",
+      "name": "History to rule out underlying medical",
+      "document_id": "ICMR_STW_alopecia_999f7a3c",
+      "guideline_title": "Alopecia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_alopecia_999f7a3c",
+          "guideline_title": "Alopecia",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "• History to rule out underlying medical"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "clinicalfinding:anaemia",
+      "label": "ClinicalFinding",
+      "name": "anaemia",
+      "document_id": "ICMR_STW_alopecia_999f7a3c",
+      "guideline_title": "Alopecia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_alopecia_999f7a3c",
+          "guideline_title": "Alopecia",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "hypo/ hyperthyroidism, anemia, physical/"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "disease:anemia",
+      "label": "Disease",
+      "name": "anemia",
+      "document_id": "ICMR_STW_alopecia_999f7a3c",
+      "guideline_title": "Alopecia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_alopecia_999f7a3c",
+          "guideline_title": "Alopecia",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "hypo/ hyperthyroidism, anemia, physical/"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "treatment:labs-hemogram",
+      "label": "Treatment",
+      "name": "Labs- Hemogram",
+      "document_id": "ICMR_STW_alopecia_999f7a3c",
+      "guideline_title": "Alopecia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_alopecia_999f7a3c",
+          "guideline_title": "Alopecia",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "• Labs- Hemogram, and if indicated serum"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "treatment:if-indicated-serum",
+      "label": "Treatment",
+      "name": "if indicated serum",
+      "document_id": "ICMR_STW_alopecia_999f7a3c",
+      "guideline_title": "Alopecia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_alopecia_999f7a3c",
+          "guideline_title": "Alopecia",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "• Labs- Hemogram, and if indicated serum"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "treatment:reassurance-and-treatment-of-underlying",
+      "label": "Treatment",
+      "name": "Reassurance and treatment of underlying",
+      "document_id": "ICMR_STW_alopecia_999f7a3c",
+      "guideline_title": "Alopecia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_alopecia_999f7a3c",
+          "guideline_title": "Alopecia",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "• Reassurance and treatment of underlying"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "recommendation:90022c220c5ce862d1b33019",
+      "label": "Recommendation",
+      "name": "disorder. If persistent, consider 1 ml of 5%",
+      "document_id": "ICMR_STW_alopecia_999f7a3c",
+      "guideline_title": "Alopecia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_alopecia_999f7a3c",
+          "guideline_title": "Alopecia",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "disorder. If persistent, consider 1 ml of 5%"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "diagnostictest:scalp-biopsy-for-histopathology",
+      "label": "DiagnosticTest",
+      "name": "scalp biopsy for histopathology",
+      "document_id": "ICMR_STW_alopecia_999f7a3c",
+      "guideline_title": "Alopecia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_alopecia_999f7a3c",
+          "guideline_title": "Alopecia",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "• Trichoscopy, scalp biopsy for histopathology"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "medication:azathioprine",
+      "label": "Medication",
+      "name": "azathioprine",
+      "document_id": "ICMR_STW_alopecia_999f7a3c",
+      "guideline_title": "Alopecia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_alopecia_999f7a3c",
+          "guideline_title": "Alopecia",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Azathioprine/ Cyclosporine for halting active"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "treatment:strict-laboratory-monitoring-for-any-adverse",
+      "label": "Treatment",
+      "name": "Strict laboratory monitoring for any adverse",
+      "document_id": "ICMR_STW_alopecia_999f7a3c",
+      "guideline_title": "Alopecia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_alopecia_999f7a3c",
+          "guideline_title": "Alopecia",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "• Strict laboratory monitoring for any adverse"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "treatment:for-burnt-out-disease-wigs-and-camouflage",
+      "label": "Treatment",
+      "name": "For burnt out disease- wigs and camouflage",
+      "document_id": "ICMR_STW_alopecia_999f7a3c",
+      "guideline_title": "Alopecia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_alopecia_999f7a3c",
+          "guideline_title": "Alopecia",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "• For burnt out disease- wigs and camouﬂage"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "treatment:photoprotection",
+      "label": "Treatment",
+      "name": "Photoprotection",
+      "document_id": "ICMR_STW_alopecia_999f7a3c",
+      "guideline_title": "Alopecia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_alopecia_999f7a3c",
+          "guideline_title": "Alopecia",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "• Photoprotection"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "treatment:topical-steroids",
+      "label": "Treatment",
+      "name": "Topical steroids",
+      "document_id": "ICMR_STW_alopecia_999f7a3c",
+      "guideline_title": "Alopecia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_alopecia_999f7a3c",
+          "guideline_title": "Alopecia",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "• Topical steroids"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "referralcriteria:severe-non-responsive-refer-to-tertiary",
+      "label": "ReferralCriteria",
+      "name": "Severe non-responsive: refer to tertiary",
+      "document_id": "ICMR_STW_alopecia_999f7a3c",
+      "guideline_title": "Alopecia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_alopecia_999f7a3c",
+          "guideline_title": "Alopecia",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Severe non-responsive: refer to tertiary"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "referralcriteria:refer-to-tertiary-centre-for",
+      "label": "ReferralCriteria",
+      "name": "Refer to tertiary centre for",
+      "document_id": "ICMR_STW_alopecia_999f7a3c",
+      "guideline_title": "Alopecia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_alopecia_999f7a3c",
+          "guideline_title": "Alopecia",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Refer to tertiary centre for"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "referralcriteria:or-margin-of-occipital-area-refer-to-tertiary-centre-to",
+      "label": "ReferralCriteria",
+      "name": "or margin of occipital area: refer to tertiary centre to",
+      "document_id": "ICMR_STW_alopecia_999f7a3c",
+      "guideline_title": "Alopecia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_alopecia_999f7a3c",
+          "guideline_title": "Alopecia",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "or margin of occipital area: refer to tertiary centre to"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "referralcriteria:counselling-and-referral-to",
+      "label": "ReferralCriteria",
+      "name": "Counselling and referral to",
+      "document_id": "ICMR_STW_alopecia_999f7a3c",
+      "guideline_title": "Alopecia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_alopecia_999f7a3c",
+          "guideline_title": "Alopecia",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Counselling and referral to"
+        }
+      ],
+      "properties": {}
+    }
+  ],
+  "relationships": [
+    {
+      "id": "7cb6cb0d095975a63da710509b340af0a131cfed0f3f35a2e0830d8245580964",
+      "type": "PUBLISHED_BY",
+      "source_id": "guideline:alopecia",
+      "source_label": "Guideline",
+      "target_id": "organization:department-of-health-research",
+      "target_label": "Organization",
+      "document_id": "ICMR_STW_alopecia_999f7a3c",
+      "guideline_title": "Alopecia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_alopecia_999f7a3c",
+        "guideline_title": "Alopecia",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Department of Health Research"
+      },
+      "source_text": "Department of Health Research"
+    },
+    {
+      "id": "92892c91cb461ed0616951b180e60621407f8970b70b51c2452d0517abfb8b60",
+      "type": "PART_OF_GUIDELINE",
+      "source_id": "workflow:alopecia-hair-loss",
+      "source_label": "Workflow",
+      "target_id": "guideline:alopecia",
+      "target_label": "Guideline",
+      "document_id": "ICMR_STW_alopecia_999f7a3c",
+      "guideline_title": "Alopecia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_alopecia_999f7a3c",
+        "guideline_title": "Alopecia",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "ALOPECIA / HAIR LOSS"
+      },
+      "source_text": "ALOPECIA / HAIR LOSS"
+    },
+    {
+      "id": "a7bbe161fd2bce49c3d3ede9716305687d2294c0edc106b4a036655980d415cb",
+      "type": "MENTIONS",
+      "source_id": "workflow:alopecia-hair-loss",
+      "source_label": "Workflow",
+      "target_id": "disease:alopecia-hair-loss",
+      "target_label": "Disease",
+      "document_id": "ICMR_STW_alopecia_999f7a3c",
+      "guideline_title": "Alopecia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_alopecia_999f7a3c",
+        "guideline_title": "Alopecia",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "ALOPECIA / HAIR LOSS"
+      },
+      "source_text": "ALOPECIA / HAIR LOSS"
+    },
+    {
+      "id": "454a7396504fe11105b727d76017c68ea55163675a70c59dc45bbf1dd4b0397d",
+      "type": "BELONGS_TO_SPECIALTY",
+      "source_id": "workflow:alopecia-hair-loss",
+      "source_label": "Workflow",
+      "target_id": "specialty:dermatology",
+      "target_label": "Specialty",
+      "document_id": "ICMR_STW_alopecia_999f7a3c",
+      "guideline_title": "Alopecia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_alopecia_999f7a3c",
+        "guideline_title": "Alopecia",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "ALOPECIA / HAIR LOSS"
+      },
+      "source_text": "ALOPECIA / HAIR LOSS"
+    },
+    {
+      "id": "e431e5ef79b04c7b4c06c3aa6020576dc4ed1ea4d8770df369cdf942e05fdf47",
+      "type": "HAS_SECTION",
+      "source_id": "workflow:alopecia-hair-loss",
+      "source_label": "Workflow",
+      "target_id": "section:alopecia-hair-loss-investigations",
+      "target_label": "Section",
+      "document_id": "ICMR_STW_alopecia_999f7a3c",
+      "guideline_title": "Alopecia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_alopecia_999f7a3c",
+        "guideline_title": "Alopecia",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Investigation"
+      },
+      "source_text": "Investigation"
+    },
+    {
+      "id": "aaf83d18886744d78e847b02a45c80ed50722685946d0a82c4bd3f1e5f8a3edb",
+      "type": "HAS_SECTION",
+      "source_id": "workflow:alopecia-hair-loss",
+      "source_label": "Workflow",
+      "target_id": "section:alopecia-hair-loss-investigations",
+      "target_label": "Section",
+      "document_id": "ICMR_STW_alopecia_999f7a3c",
+      "guideline_title": "Alopecia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_alopecia_999f7a3c",
+        "guideline_title": "Alopecia",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Investigations:"
+      },
+      "source_text": "Investigations:"
+    },
+    {
+      "id": "19270b17b82adacf6768ebb250925fe219dbc3401c36a45b4786cbd26d0ceaa4",
+      "type": "HAS_SECTION",
+      "source_id": "workflow:alopecia-hair-loss",
+      "source_label": "Workflow",
+      "target_id": "section:alopecia-hair-loss-treatment",
+      "target_label": "Section",
+      "document_id": "ICMR_STW_alopecia_999f7a3c",
+      "guideline_title": "Alopecia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_alopecia_999f7a3c",
+        "guideline_title": "Alopecia",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Treatment:"
+      },
+      "source_text": "Treatment:"
+    },
+    {
+      "id": "9b01e1dfdc6bf467464f539edfe9398cbf9c577139dc9c9ee910a03ee6df47ad",
+      "type": "HAS_CHUNK",
+      "source_id": "workflow:alopecia-hair-loss",
+      "source_label": "Workflow",
+      "target_id": "clinicalchunk:10931c093f8e476634f6d604",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_alopecia_999f7a3c",
+      "guideline_title": "Alopecia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_alopecia_999f7a3c",
+        "guideline_title": "Alopecia",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Adult males with fronto-temporal hairline thinning or recession, it may progressively involve vertex & parietal areas with usual sparing of occipital area • Treat with 1mL of topical 5% Minoxidil solution BD • If effective continue this treatment to maintain hair growth • Addition of oral Finasteride 1 mg/day may be considered • Can be referred to trained specialist for hair transplant, if required • Hair thinning with widening of partition usually in postmenopausal women • In premenopausal, l"
+      },
+      "source_text": "• Adult males with fronto-temporal hairline thinning or recession, it may progressively involve vertex & parietal areas with usual sparing of occipital area • Treat with 1mL of topical 5% Minoxidil solution BD • If effective continue this treatment to maintain hair growth • Addition of oral Finasteride 1 mg/day may be considered • Can be referred to trained specialist for hair transplant, if required • Hair thinning with widening of partition usually in postmenopausal women • In premenopausal, l"
+    },
+    {
+      "id": "2b7f2b394078365a90a3d358ab853b3b94f98c437ecf6dbbb76168f80176180f",
+      "type": "HAS_CHUNK",
+      "source_id": "workflow:alopecia-hair-loss",
+      "source_label": "Workflow",
+      "target_id": "clinicalchunk:d3fe947aa9f27de2e3b607cd",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_alopecia_999f7a3c",
+      "guideline_title": "Alopecia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_alopecia_999f7a3c",
+        "guideline_title": "Alopecia",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "ted/ congenital disorders with or without easy hair breakage • Congenital hypotrichosis • Monilethrix • Trichorrhexis nodosa • Loose anagen hair syndrome • Woolly hair syndrome Refer to tertiary centre for further evaluation HIGH REGROWTH POTENTIAL WITH NON-SCARRING ALOPECIA, GUARDED REGROWTH POTENTIAL WITH SCARRING ALOPECIA Standard Treatment Workﬂow (STW) ALOPECIA / HAIR LOSS ICD-10-L63.9 July/ 2022 Department of Health Research Ministry of Health and Family Welfare, Government of India DEFINI"
+      },
+      "source_text": "ted/ congenital disorders with or without easy hair breakage • Congenital hypotrichosis • Monilethrix • Trichorrhexis nodosa • Loose anagen hair syndrome • Woolly hair syndrome Refer to tertiary centre for further evaluation HIGH REGROWTH POTENTIAL WITH NON-SCARRING ALOPECIA, GUARDED REGROWTH POTENTIAL WITH SCARRING ALOPECIA Standard Treatment Workﬂow (STW) ALOPECIA / HAIR LOSS ICD-10-L63.9 July/ 2022 Department of Health Research Ministry of Health and Family Welfare, Government of India DEFINI"
+    },
+    {
+      "id": "fe688708aee8668415ece898fd2a4e4bfb9219f40db043b36a3286afcb330710",
+      "type": "HAS_CHUNK",
+      "source_id": "workflow:alopecia-hair-loss",
+      "source_label": "Workflow",
+      "target_id": "clinicalchunk:233cf09d34dc617d7fed339b",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_alopecia_999f7a3c",
+      "guideline_title": "Alopecia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_alopecia_999f7a3c",
+        "guideline_title": "Alopecia",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "g cosmetic hair procedures Examine scalp for scarring vs non-scarring by looking for • Loss of skin markings • Loss of hair follicle ostia • Pigmentary changes GENERAL HAIR CARE PRINCIPLES • Hair fall of upto 100 per day may be normal and need not cause alarm • Regular cleaning of scalp and hair with plain shampoo • Avoid hair oil application and damaging mechanical/ chemical hair care procedures This STW has been prepared by national experts of India with feasibility considerations for various "
+      },
+      "source_text": "g cosmetic hair procedures Examine scalp for scarring vs non-scarring by looking for • Loss of skin markings • Loss of hair follicle ostia • Pigmentary changes GENERAL HAIR CARE PRINCIPLES • Hair fall of upto 100 per day may be normal and need not cause alarm • Regular cleaning of scalp and hair with plain shampoo • Avoid hair oil application and damaging mechanical/ chemical hair care procedures This STW has been prepared by national experts of India with feasibility considerations for various "
+    },
+    {
+      "id": "1a645155c0f05cb55b28fca85df27c4a65d6164c748716a465fa1702fcc1303d",
+      "type": "HAS_CHUNK",
+      "source_id": "workflow:alopecia-hair-loss",
+      "source_label": "Workflow",
+      "target_id": "clinicalchunk:f6c9fbf193a3752b1d68b79e",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_alopecia_999f7a3c",
+      "guideline_title": "Alopecia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_alopecia_999f7a3c",
+        "guideline_title": "Alopecia",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "ation: (stw.icmr.org.in) for more information. ©Department of Health Research, Ministry of Health & Family Welfare, Government of India. NON SCARRING ALOPECIA (SMOOTH BALD AREAS WITH SMALL BLACK INTACT HAIR FOLLICLES) • Asymptomatic, single/ multiple smooth bald patches; can progress to involve whole scalp (alopecia totalis) or all body hairs (alopecia universalis) • H/o atopy, examine for nail pitting • <50% of scalp: Topical 0.05% Betamethasone lotion OD, intralesional Triamcinolone once in 2-"
+      },
+      "source_text": "ation: (stw.icmr.org.in) for more information. ©Department of Health Research, Ministry of Health & Family Welfare, Government of India. NON SCARRING ALOPECIA (SMOOTH BALD AREAS WITH SMALL BLACK INTACT HAIR FOLLICLES) • Asymptomatic, single/ multiple smooth bald patches; can progress to involve whole scalp (alopecia totalis) or all body hairs (alopecia universalis) • H/o atopy, examine for nail pitting • <50% of scalp: Topical 0.05% Betamethasone lotion OD, intralesional Triamcinolone once in 2-"
+    },
+    {
+      "id": "c409da7c75e8e008b8b80a7101e7658018f1ee7a7d14133bd1fd893ae602a95e",
+      "type": "HAS_CHUNK",
+      "source_id": "workflow:alopecia-hair-loss",
+      "source_label": "Workflow",
+      "target_id": "clinicalchunk:c30d5dee2fb82d3819556fe9",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_alopecia_999f7a3c",
+      "guideline_title": "Alopecia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_alopecia_999f7a3c",
+        "guideline_title": "Alopecia",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "ﬂammation (erythema, pustulation, boggy swelling). Easy pluckability of hair within the patch • KOH mount for conﬁrmation, if available • Oral antifungals- Griseofulvin 10-20 mg/kg, Terbinaﬁne 5 mg/kg; for 6-8 weeks • Topical antifungal shampoos • Avoid comb sharing • Children or young adults with bizzare shaped bald patches with broken hair of different length and focal scalp hemorrhages • Look for other signs of impulsive behaviour • Counselling and referral to psychiatrist if needed SCARRING "
+      },
+      "source_text": "ﬂammation (erythema, pustulation, boggy swelling). Easy pluckability of hair within the patch • KOH mount for conﬁrmation, if available • Oral antifungals- Griseofulvin 10-20 mg/kg, Terbinaﬁne 5 mg/kg; for 6-8 weeks • Topical antifungal shampoos • Avoid comb sharing • Children or young adults with bizzare shaped bald patches with broken hair of different length and focal scalp hemorrhages • Look for other signs of impulsive behaviour • Counselling and referral to psychiatrist if needed SCARRING "
+    },
+    {
+      "id": "8d837b0de2c085e27dfe71e4ca98e6aa322b3f05e3f8a360b8e2713c607781ea",
+      "type": "HAS_CHUNK",
+      "source_id": "workflow:alopecia-hair-loss",
+      "source_label": "Workflow",
+      "target_id": "clinicalchunk:bda5961577e458f84ef680c2",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_alopecia_999f7a3c",
+      "guideline_title": "Alopecia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_alopecia_999f7a3c",
+        "guideline_title": "Alopecia",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "other sites Investigation and treatment of underlying disorder Investigations: • Trichoscopy, scalp biopsy for histopathology Treatment: • Long term oral antibiotics: Doxycycline/ Clindamycin for 10-12 weeks • Consider low dose oral steroids • Isotretinoin Primary Secondary ACQUIRED CONGENITAL Diffuse Telogen efﬂuvium Pattern hair loss • History to rule out underlying medical illness, drug intake, menstrual irregularities, hypo/ hyperthyroidism, anemia, physical/ mental stress • Labs- Hemogram, "
+      },
+      "source_text": "other sites Investigation and treatment of underlying disorder Investigations: • Trichoscopy, scalp biopsy for histopathology Treatment: • Long term oral antibiotics: Doxycycline/ Clindamycin for 10-12 weeks • Consider low dose oral steroids • Isotretinoin Primary Secondary ACQUIRED CONGENITAL Diffuse Telogen efﬂuvium Pattern hair loss • History to rule out underlying medical illness, drug intake, menstrual irregularities, hypo/ hyperthyroidism, anemia, physical/ mental stress • Labs- Hemogram, "
+    },
+    {
+      "id": "50f07c037a48b7c31b3bcbe4585c642e30ca857db003a8ee7f287d4461efa8bd",
+      "type": "HAS_CHUNK",
+      "source_id": "section:alopecia-hair-loss-investigations",
+      "source_label": "Section",
+      "target_id": "clinicalchunk:bda5961577e458f84ef680c2",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_alopecia_999f7a3c",
+      "guideline_title": "Alopecia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_alopecia_999f7a3c",
+        "guideline_title": "Alopecia",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "other sites Investigation and treatment of underlying disorder Investigations: • Trichoscopy, scalp biopsy for histopathology Treatment: • Long term oral antibiotics: Doxycycline/ Clindamycin for 10-12 weeks • Consider low dose oral steroids • Isotretinoin Primary Secondary ACQUIRED CONGENITAL Diffuse Telogen efﬂuvium Pattern hair loss • History to rule out underlying medical illness, drug intake, menstrual irregularities, hypo/ hyperthyroidism, anemia, physical/ mental stress • Labs- Hemogram, "
+      },
+      "source_text": "other sites Investigation and treatment of underlying disorder Investigations: • Trichoscopy, scalp biopsy for histopathology Treatment: • Long term oral antibiotics: Doxycycline/ Clindamycin for 10-12 weeks • Consider low dose oral steroids • Isotretinoin Primary Secondary ACQUIRED CONGENITAL Diffuse Telogen efﬂuvium Pattern hair loss • History to rule out underlying medical illness, drug intake, menstrual irregularities, hypo/ hyperthyroidism, anemia, physical/ mental stress • Labs- Hemogram, "
+    },
+    {
+      "id": "b14ce62f84d5b471e008bf44754a3dbdb49696350c26538d53bc26abe685ab50",
+      "type": "HAS_CHUNK",
+      "source_id": "section:alopecia-hair-loss-treatment",
+      "source_label": "Section",
+      "target_id": "clinicalchunk:bda5961577e458f84ef680c2",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_alopecia_999f7a3c",
+      "guideline_title": "Alopecia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_alopecia_999f7a3c",
+        "guideline_title": "Alopecia",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "other sites Investigation and treatment of underlying disorder Investigations: • Trichoscopy, scalp biopsy for histopathology Treatment: • Long term oral antibiotics: Doxycycline/ Clindamycin for 10-12 weeks • Consider low dose oral steroids • Isotretinoin Primary Secondary ACQUIRED CONGENITAL Diffuse Telogen efﬂuvium Pattern hair loss • History to rule out underlying medical illness, drug intake, menstrual irregularities, hypo/ hyperthyroidism, anemia, physical/ mental stress • Labs- Hemogram, "
+      },
+      "source_text": "other sites Investigation and treatment of underlying disorder Investigations: • Trichoscopy, scalp biopsy for histopathology Treatment: • Long term oral antibiotics: Doxycycline/ Clindamycin for 10-12 weeks • Consider low dose oral steroids • Isotretinoin Primary Secondary ACQUIRED CONGENITAL Diffuse Telogen efﬂuvium Pattern hair loss • History to rule out underlying medical illness, drug intake, menstrual irregularities, hypo/ hyperthyroidism, anemia, physical/ mental stress • Labs- Hemogram, "
+    },
+    {
+      "id": "4301700bbbcd984c31e0899d20d350698d30a93218561fe3be8940317c9d0124",
+      "type": "HAS_CHUNK",
+      "source_id": "section:alopecia-hair-loss-treatment",
+      "source_label": "Section",
+      "target_id": "clinicalchunk:246357946a489d9a906da6dc",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_alopecia_999f7a3c",
+      "guideline_title": "Alopecia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_alopecia_999f7a3c",
+        "guideline_title": "Alopecia",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "porine for halting active progression • Strict laboratory monitoring for any adverse drug events • For burnt out disease- wigs and camouﬂage Investigations: • Trichoscopy, scalp biopsy for histopathology, direct immunoﬂuorescence, workup to rule out SLE Treatment: • Photoprotection • Topical steroids • Hydroxychloroquine 5mg/kg/day after baseline ocular examination; usually required for 6-12 months Discoid lupus erythematosus Erythematous to depigmented plaques with atrophy, scaling and follicul"
+      },
+      "source_text": "porine for halting active progression • Strict laboratory monitoring for any adverse drug events • For burnt out disease- wigs and camouﬂage Investigations: • Trichoscopy, scalp biopsy for histopathology, direct immunoﬂuorescence, workup to rule out SLE Treatment: • Photoprotection • Topical steroids • Hydroxychloroquine 5mg/kg/day after baseline ocular examination; usually required for 6-12 months Discoid lupus erythematosus Erythematous to depigmented plaques with atrophy, scaling and follicul"
+    },
+    {
+      "id": "a42361475573070f7f490edbc2a1f05c2b7cdf0c8f12ba1c70ee07410e9f76bd",
+      "type": "HAS_CHUNK",
+      "source_id": "section:alopecia-hair-loss-investigations",
+      "source_label": "Section",
+      "target_id": "clinicalchunk:246357946a489d9a906da6dc",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_alopecia_999f7a3c",
+      "guideline_title": "Alopecia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_alopecia_999f7a3c",
+        "guideline_title": "Alopecia",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "porine for halting active progression • Strict laboratory monitoring for any adverse drug events • For burnt out disease- wigs and camouﬂage Investigations: • Trichoscopy, scalp biopsy for histopathology, direct immunoﬂuorescence, workup to rule out SLE Treatment: • Photoprotection • Topical steroids • Hydroxychloroquine 5mg/kg/day after baseline ocular examination; usually required for 6-12 months Discoid lupus erythematosus Erythematous to depigmented plaques with atrophy, scaling and follicul"
+      },
+      "source_text": "porine for halting active progression • Strict laboratory monitoring for any adverse drug events • For burnt out disease- wigs and camouﬂage Investigations: • Trichoscopy, scalp biopsy for histopathology, direct immunoﬂuorescence, workup to rule out SLE Treatment: • Photoprotection • Topical steroids • Hydroxychloroquine 5mg/kg/day after baseline ocular examination; usually required for 6-12 months Discoid lupus erythematosus Erythematous to depigmented plaques with atrophy, scaling and follicul"
+    },
+    {
+      "id": "682fc50c2b9658653b88e4c329f46d31b20f27230bd8aafcc737c327c61ce581",
+      "type": "SUPPORTED_BY",
+      "source_id": "medication:spironolactone",
+      "source_label": "Medication",
+      "target_id": "clinicalchunk:10931c093f8e476634f6d604",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_alopecia_999f7a3c",
+      "guideline_title": "Alopecia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_alopecia_999f7a3c",
+        "guideline_title": "Alopecia",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Spironolactone, cyproterone acetate"
+      },
+      "source_text": "Spironolactone, cyproterone acetate"
+    },
+    {
+      "id": "77de9b692581d99cb76f195d273ddf8666dca1de70a4e9c7e316462625e25a63",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:10931c093f8e476634f6d604",
+      "source_label": "ClinicalChunk",
+      "target_id": "medication:spironolactone",
+      "target_label": "Medication",
+      "document_id": "ICMR_STW_alopecia_999f7a3c",
+      "guideline_title": "Alopecia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_alopecia_999f7a3c",
+        "guideline_title": "Alopecia",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Spironolactone, cyproterone acetate"
+      },
+      "source_text": "Spironolactone, cyproterone acetate"
+    },
+    {
+      "id": "65af52ceeb683052fe69feb13c125951a5af69aea81aeb109dcc55acae52c2cb",
+      "type": "SUPPORTED_BY",
+      "source_id": "icd10code:l63-9",
+      "source_label": "ICD10Code",
+      "target_id": "clinicalchunk:d3fe947aa9f27de2e3b607cd",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_alopecia_999f7a3c",
+      "guideline_title": "Alopecia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_alopecia_999f7a3c",
+        "guideline_title": "Alopecia",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "ICD-10-L63.9"
+      },
+      "source_text": "ICD-10-L63.9"
+    },
+    {
+      "id": "217779cd4c771d355319f1b1e874999fd376c101dd766903df38e7a04bb7c460",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:d3fe947aa9f27de2e3b607cd",
+      "source_label": "ClinicalChunk",
+      "target_id": "icd10code:l63-9",
+      "target_label": "ICD10Code",
+      "document_id": "ICMR_STW_alopecia_999f7a3c",
+      "guideline_title": "Alopecia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_alopecia_999f7a3c",
+        "guideline_title": "Alopecia",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "ICD-10-L63.9"
+      },
+      "source_text": "ICD-10-L63.9"
+    },
+    {
+      "id": "b406f3a88b4623b4ff7cc539ced624c26ea55dbba91529b30284bc940691ebfb",
+      "type": "MENTIONS",
+      "source_id": "disease:alopecia-hair-loss",
+      "source_label": "Disease",
+      "target_id": "icd10code:l63-9",
+      "target_label": "ICD10Code",
+      "document_id": "ICMR_STW_alopecia_999f7a3c",
+      "guideline_title": "Alopecia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_alopecia_999f7a3c",
+        "guideline_title": "Alopecia",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "ICD-10-L63.9"
+      },
+      "source_text": "ICD-10-L63.9"
+    },
+    {
+      "id": "6f1ea7e14fd2343491feead5872c25df928dd06360679583e7b68505f6192ff9",
+      "type": "SUPPORTED_BY",
+      "source_id": "medication:methotrexate",
+      "source_label": "Medication",
+      "target_id": "clinicalchunk:f6c9fbf193a3752b1d68b79e",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_alopecia_999f7a3c",
+      "guideline_title": "Alopecia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_alopecia_999f7a3c",
+        "guideline_title": "Alopecia",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "steroids mini pulse, Methotrexate or Cyclosporine"
+      },
+      "source_text": "steroids mini pulse, Methotrexate or Cyclosporine"
+    },
+    {
+      "id": "26ddaaf2accc9c3f1e2f66b980611b20aaafdff0f15913e22eaad029de84c352",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:f6c9fbf193a3752b1d68b79e",
+      "source_label": "ClinicalChunk",
+      "target_id": "medication:methotrexate",
+      "target_label": "Medication",
+      "document_id": "ICMR_STW_alopecia_999f7a3c",
+      "guideline_title": "Alopecia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_alopecia_999f7a3c",
+        "guideline_title": "Alopecia",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "steroids mini pulse, Methotrexate or Cyclosporine"
+      },
+      "source_text": "steroids mini pulse, Methotrexate or Cyclosporine"
+    },
+    {
+      "id": "f6a71607ad3fedf3d2e29d1760e0ee58521db8585fa4c113182222304ca1592b",
+      "type": "SUPPORTED_BY",
+      "source_id": "symptom:swelling",
+      "source_label": "Symptom",
+      "target_id": "clinicalchunk:c30d5dee2fb82d3819556fe9",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_alopecia_999f7a3c",
+      "guideline_title": "Alopecia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_alopecia_999f7a3c",
+        "guideline_title": "Alopecia",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "pustulation, boggy swelling). Easy"
+      },
+      "source_text": "pustulation, boggy swelling). Easy"
+    },
+    {
+      "id": "d66d8b0f8164aea9f381d380bb75a1b83409fa6e4333673440cbc7de6944f644",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:c30d5dee2fb82d3819556fe9",
+      "source_label": "ClinicalChunk",
+      "target_id": "symptom:swelling",
+      "target_label": "Symptom",
+      "document_id": "ICMR_STW_alopecia_999f7a3c",
+      "guideline_title": "Alopecia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_alopecia_999f7a3c",
+        "guideline_title": "Alopecia",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "pustulation, boggy swelling). Easy"
+      },
+      "source_text": "pustulation, boggy swelling). Easy"
+    },
+    {
+      "id": "d5d2bf5750be44de92ae8b4b32c6b2397613d7355f312e540ad08fd99d99aee3",
+      "type": "HAS_SYMPTOM",
+      "source_id": "disease:alopecia-hair-loss",
+      "source_label": "Disease",
+      "target_id": "symptom:swelling",
+      "target_label": "Symptom",
+      "document_id": "ICMR_STW_alopecia_999f7a3c",
+      "guideline_title": "Alopecia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_alopecia_999f7a3c",
+        "guideline_title": "Alopecia",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "pustulation, boggy swelling). Easy"
+      },
+      "source_text": "pustulation, boggy swelling). Easy"
+    },
+    {
+      "id": "d6c64cbd0cf81253408220b359c0ef768b707ec326dd1d7d68c0425fe820282d",
+      "type": "SUPPORTED_BY",
+      "source_id": "diagnostictest:biopsy",
+      "source_label": "DiagnosticTest",
+      "target_id": "clinicalchunk:bda5961577e458f84ef680c2",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_alopecia_999f7a3c",
+      "guideline_title": "Alopecia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_alopecia_999f7a3c",
+        "guideline_title": "Alopecia",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Trichoscopy, scalp biopsy for"
+      },
+      "source_text": "Trichoscopy, scalp biopsy for"
+    },
+    {
+      "id": "d2beaaf67c7cfc3137191bf642487f173dd86b3bfba09c60d08b321d673bd020",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:bda5961577e458f84ef680c2",
+      "source_label": "ClinicalChunk",
+      "target_id": "diagnostictest:biopsy",
+      "target_label": "DiagnosticTest",
+      "document_id": "ICMR_STW_alopecia_999f7a3c",
+      "guideline_title": "Alopecia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_alopecia_999f7a3c",
+        "guideline_title": "Alopecia",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Trichoscopy, scalp biopsy for"
+      },
+      "source_text": "Trichoscopy, scalp biopsy for"
+    },
+    {
+      "id": "8675aaf3b19bdca53fe4e32b49a59cf3cfab197e2b9ee8549217bbf3ba84e70b",
+      "type": "REQUIRES_TEST",
+      "source_id": "disease:alopecia-hair-loss",
+      "source_label": "Disease",
+      "target_id": "diagnostictest:biopsy",
+      "target_label": "DiagnosticTest",
+      "document_id": "ICMR_STW_alopecia_999f7a3c",
+      "guideline_title": "Alopecia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_alopecia_999f7a3c",
+        "guideline_title": "Alopecia",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Trichoscopy, scalp biopsy for"
+      },
+      "source_text": "Trichoscopy, scalp biopsy for"
+    },
+    {
+      "id": "b38f0504cc519aead6895fbc55044c4e22acb05778db3e15edff3b69a2059349",
+      "type": "SUPPORTED_BY",
+      "source_id": "diagnostictest:trichoscopy",
+      "source_label": "DiagnosticTest",
+      "target_id": "clinicalchunk:bda5961577e458f84ef680c2",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_alopecia_999f7a3c",
+      "guideline_title": "Alopecia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_alopecia_999f7a3c",
+        "guideline_title": "Alopecia",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Trichoscopy, scalp biopsy for"
+      },
+      "source_text": "• Trichoscopy, scalp biopsy for"
+    },
+    {
+      "id": "6ac7bac6b7b1d0de74c8ca0b45dfab5f9568fcfb7b6630cb9cd27c103dba44a4",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:bda5961577e458f84ef680c2",
+      "source_label": "ClinicalChunk",
+      "target_id": "diagnostictest:trichoscopy",
+      "target_label": "DiagnosticTest",
+      "document_id": "ICMR_STW_alopecia_999f7a3c",
+      "guideline_title": "Alopecia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_alopecia_999f7a3c",
+        "guideline_title": "Alopecia",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Trichoscopy, scalp biopsy for"
+      },
+      "source_text": "• Trichoscopy, scalp biopsy for"
+    },
+    {
+      "id": "b8db7c8f0e7dbd4e6efe44855d6dd285817dac25de0b1946fe311602db8a0858",
+      "type": "REQUIRES_TEST",
+      "source_id": "disease:alopecia-hair-loss",
+      "source_label": "Disease",
+      "target_id": "diagnostictest:trichoscopy",
+      "target_label": "DiagnosticTest",
+      "document_id": "ICMR_STW_alopecia_999f7a3c",
+      "guideline_title": "Alopecia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_alopecia_999f7a3c",
+        "guideline_title": "Alopecia",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Trichoscopy, scalp biopsy for"
+      },
+      "source_text": "• Trichoscopy, scalp biopsy for"
+    },
+    {
+      "id": "d9ec8ff850d6b237d511a00eee2ccc56efc860e708fef09aba2e32b95683afd8",
+      "type": "SUPPORTED_BY",
+      "source_id": "diagnostictest:scalp-biopsy-for",
+      "source_label": "DiagnosticTest",
+      "target_id": "clinicalchunk:bda5961577e458f84ef680c2",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_alopecia_999f7a3c",
+      "guideline_title": "Alopecia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_alopecia_999f7a3c",
+        "guideline_title": "Alopecia",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Trichoscopy, scalp biopsy for"
+      },
+      "source_text": "• Trichoscopy, scalp biopsy for"
+    },
+    {
+      "id": "5b037d4c08d73cef8226cc5f9b6e3d3808b22b76c4e6f428b00262e70ea1fb5b",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:bda5961577e458f84ef680c2",
+      "source_label": "ClinicalChunk",
+      "target_id": "diagnostictest:scalp-biopsy-for",
+      "target_label": "DiagnosticTest",
+      "document_id": "ICMR_STW_alopecia_999f7a3c",
+      "guideline_title": "Alopecia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_alopecia_999f7a3c",
+        "guideline_title": "Alopecia",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Trichoscopy, scalp biopsy for"
+      },
+      "source_text": "• Trichoscopy, scalp biopsy for"
+    },
+    {
+      "id": "f7ff5e4c3483e57556aef6aa5ae3c746f93c156b744ecd7182877d6a41404c26",
+      "type": "REQUIRES_TEST",
+      "source_id": "disease:alopecia-hair-loss",
+      "source_label": "Disease",
+      "target_id": "diagnostictest:scalp-biopsy-for",
+      "target_label": "DiagnosticTest",
+      "document_id": "ICMR_STW_alopecia_999f7a3c",
+      "guideline_title": "Alopecia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_alopecia_999f7a3c",
+        "guideline_title": "Alopecia",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Trichoscopy, scalp biopsy for"
+      },
+      "source_text": "• Trichoscopy, scalp biopsy for"
+    },
+    {
+      "id": "acb94a516e4475a332e271e18914215755dbea3d74b26ee7a9516a97ed16af8c",
+      "type": "SUPPORTED_BY",
+      "source_id": "treatment:long-term-oral-antibiotics",
+      "source_label": "Treatment",
+      "target_id": "clinicalchunk:bda5961577e458f84ef680c2",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_alopecia_999f7a3c",
+      "guideline_title": "Alopecia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_alopecia_999f7a3c",
+        "guideline_title": "Alopecia",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Long term oral antibiotics:"
+      },
+      "source_text": "• Long term oral antibiotics:"
+    },
+    {
+      "id": "8813a7d69334760bd88f75bcdf7e532a60921ad344d4bb0f6ac54da3757bfb29",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:bda5961577e458f84ef680c2",
+      "source_label": "ClinicalChunk",
+      "target_id": "treatment:long-term-oral-antibiotics",
+      "target_label": "Treatment",
+      "document_id": "ICMR_STW_alopecia_999f7a3c",
+      "guideline_title": "Alopecia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_alopecia_999f7a3c",
+        "guideline_title": "Alopecia",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Long term oral antibiotics:"
+      },
+      "source_text": "• Long term oral antibiotics:"
+    },
+    {
+      "id": "f7aa30ffc019ab305074ca364f237aacd65b41ac3152d5e11a84b78f7b427d4f",
+      "type": "TREATED_WITH",
+      "source_id": "disease:alopecia-hair-loss",
+      "source_label": "Disease",
+      "target_id": "treatment:long-term-oral-antibiotics",
+      "target_label": "Treatment",
+      "document_id": "ICMR_STW_alopecia_999f7a3c",
+      "guideline_title": "Alopecia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_alopecia_999f7a3c",
+        "guideline_title": "Alopecia",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Long term oral antibiotics:"
+      },
+      "source_text": "• Long term oral antibiotics:"
+    },
+    {
+      "id": "1507dddee3e34aa120460fdc3788b90f8dd1fdd4a672edc16218f81d28b8d9af",
+      "type": "SUPPORTED_BY",
+      "source_id": "medication:doxycycline",
+      "source_label": "Medication",
+      "target_id": "clinicalchunk:bda5961577e458f84ef680c2",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_alopecia_999f7a3c",
+      "guideline_title": "Alopecia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_alopecia_999f7a3c",
+        "guideline_title": "Alopecia",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Doxycycline/ Clindamycin for"
+      },
+      "source_text": "Doxycycline/ Clindamycin for"
+    },
+    {
+      "id": "1b468a45e2e12ed27840e7de0aeef967300d589c711c2ee28ec323fb89b05c64",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:bda5961577e458f84ef680c2",
+      "source_label": "ClinicalChunk",
+      "target_id": "medication:doxycycline",
+      "target_label": "Medication",
+      "document_id": "ICMR_STW_alopecia_999f7a3c",
+      "guideline_title": "Alopecia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_alopecia_999f7a3c",
+        "guideline_title": "Alopecia",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Doxycycline/ Clindamycin for"
+      },
+      "source_text": "Doxycycline/ Clindamycin for"
+    },
+    {
+      "id": "c4740e946e2c9262da08e487c9ba13405a5cb9894018dc713bf576df2f17bb04",
+      "type": "TREATED_WITH",
+      "source_id": "disease:alopecia-hair-loss",
+      "source_label": "Disease",
+      "target_id": "medication:doxycycline",
+      "target_label": "Medication",
+      "document_id": "ICMR_STW_alopecia_999f7a3c",
+      "guideline_title": "Alopecia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_alopecia_999f7a3c",
+        "guideline_title": "Alopecia",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Doxycycline/ Clindamycin for"
+      },
+      "source_text": "Doxycycline/ Clindamycin for"
+    },
+    {
+      "id": "4008f0ebad207c50f7427ec980456821f8cd2a8505f6926811f3866b7649e2dd",
+      "type": "SUPPORTED_BY",
+      "source_id": "treatment:consider-low-dose-oral-steroids",
+      "source_label": "Treatment",
+      "target_id": "clinicalchunk:bda5961577e458f84ef680c2",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_alopecia_999f7a3c",
+      "guideline_title": "Alopecia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_alopecia_999f7a3c",
+        "guideline_title": "Alopecia",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Consider low dose oral steroids"
+      },
+      "source_text": "• Consider low dose oral steroids"
+    },
+    {
+      "id": "1438b25a5921f3a0b0cd7414f52de15febd4ffbab6b93f5f469fa30304eea313",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:bda5961577e458f84ef680c2",
+      "source_label": "ClinicalChunk",
+      "target_id": "treatment:consider-low-dose-oral-steroids",
+      "target_label": "Treatment",
+      "document_id": "ICMR_STW_alopecia_999f7a3c",
+      "guideline_title": "Alopecia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_alopecia_999f7a3c",
+        "guideline_title": "Alopecia",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Consider low dose oral steroids"
+      },
+      "source_text": "• Consider low dose oral steroids"
+    },
+    {
+      "id": "2d6c6d7a029d38d439524bf44fcf214fa58552f97ff8b04c91620b5e06dc7551",
+      "type": "TREATED_WITH",
+      "source_id": "disease:alopecia-hair-loss",
+      "source_label": "Disease",
+      "target_id": "treatment:consider-low-dose-oral-steroids",
+      "target_label": "Treatment",
+      "document_id": "ICMR_STW_alopecia_999f7a3c",
+      "guideline_title": "Alopecia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_alopecia_999f7a3c",
+        "guideline_title": "Alopecia",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Consider low dose oral steroids"
+      },
+      "source_text": "• Consider low dose oral steroids"
+    },
+    {
+      "id": "83118e3069471e1a60adfea54562f6c6c171f4f6f2958ede48ff92646639d623",
+      "type": "HAS_RECOMMENDATION",
+      "source_id": "section:alopecia-hair-loss-treatment",
+      "source_label": "Section",
+      "target_id": "recommendation:a91c3dba1ce162d67d7747ad",
+      "target_label": "Recommendation",
+      "document_id": "ICMR_STW_alopecia_999f7a3c",
+      "guideline_title": "Alopecia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_alopecia_999f7a3c",
+        "guideline_title": "Alopecia",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Consider low dose oral steroids"
+      },
+      "source_text": "• Consider low dose oral steroids"
+    },
+    {
+      "id": "d9f54f24569d69dc558670aaefc3868b81cc4f352613609f9260d17dbe579c72",
+      "type": "SUPPORTED_BY",
+      "source_id": "recommendation:a91c3dba1ce162d67d7747ad",
+      "source_label": "Recommendation",
+      "target_id": "clinicalchunk:bda5961577e458f84ef680c2",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_alopecia_999f7a3c",
+      "guideline_title": "Alopecia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_alopecia_999f7a3c",
+        "guideline_title": "Alopecia",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Consider low dose oral steroids"
+      },
+      "source_text": "• Consider low dose oral steroids"
+    },
+    {
+      "id": "ba3eeb73b79e123ecda378683df2134f63f4f9a9c4662fd0c254f22e96a63cc0",
+      "type": "HAS_RECOMMENDATION",
+      "source_id": "disease:alopecia-hair-loss",
+      "source_label": "Disease",
+      "target_id": "recommendation:a91c3dba1ce162d67d7747ad",
+      "target_label": "Recommendation",
+      "document_id": "ICMR_STW_alopecia_999f7a3c",
+      "guideline_title": "Alopecia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_alopecia_999f7a3c",
+        "guideline_title": "Alopecia",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Consider low dose oral steroids"
+      },
+      "source_text": "• Consider low dose oral steroids"
+    },
+    {
+      "id": "bfab55dd1872406ce80dbb0b00abce05819e3570ffe6e2979580ac09cb80c254",
+      "type": "SUPPORTED_BY",
+      "source_id": "treatment:isotretinoin",
+      "source_label": "Treatment",
+      "target_id": "clinicalchunk:bda5961577e458f84ef680c2",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_alopecia_999f7a3c",
+      "guideline_title": "Alopecia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_alopecia_999f7a3c",
+        "guideline_title": "Alopecia",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Isotretinoin"
+      },
+      "source_text": "• Isotretinoin"
+    },
+    {
+      "id": "676bf494e78d6e0757c1301fb084b99bd0578af757df7877e76868013c939c94",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:bda5961577e458f84ef680c2",
+      "source_label": "ClinicalChunk",
+      "target_id": "treatment:isotretinoin",
+      "target_label": "Treatment",
+      "document_id": "ICMR_STW_alopecia_999f7a3c",
+      "guideline_title": "Alopecia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_alopecia_999f7a3c",
+        "guideline_title": "Alopecia",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Isotretinoin"
+      },
+      "source_text": "• Isotretinoin"
+    },
+    {
+      "id": "c8dca4fc29a3ff18dbe40022fe67d36a635bd60d6bfc2bfb98b42435cfd8c784",
+      "type": "TREATED_WITH",
+      "source_id": "disease:alopecia-hair-loss",
+      "source_label": "Disease",
+      "target_id": "treatment:isotretinoin",
+      "target_label": "Treatment",
+      "document_id": "ICMR_STW_alopecia_999f7a3c",
+      "guideline_title": "Alopecia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_alopecia_999f7a3c",
+        "guideline_title": "Alopecia",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Isotretinoin"
+      },
+      "source_text": "• Isotretinoin"
+    },
+    {
+      "id": "8215915282f7101ce3f7c63ad0ef0a4e7e8c3a37fe0bba37a4cd1573c20eebdd",
+      "type": "SUPPORTED_BY",
+      "source_id": "treatment:history-to-rule-out-underlying-medical",
+      "source_label": "Treatment",
+      "target_id": "clinicalchunk:bda5961577e458f84ef680c2",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_alopecia_999f7a3c",
+      "guideline_title": "Alopecia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_alopecia_999f7a3c",
+        "guideline_title": "Alopecia",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• History to rule out underlying medical"
+      },
+      "source_text": "• History to rule out underlying medical"
+    },
+    {
+      "id": "9222a2aa41c226b800665f3d8e2673d17c1f6f82ae52cdfd34cbed6ff98274cc",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:bda5961577e458f84ef680c2",
+      "source_label": "ClinicalChunk",
+      "target_id": "treatment:history-to-rule-out-underlying-medical",
+      "target_label": "Treatment",
+      "document_id": "ICMR_STW_alopecia_999f7a3c",
+      "guideline_title": "Alopecia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_alopecia_999f7a3c",
+        "guideline_title": "Alopecia",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• History to rule out underlying medical"
+      },
+      "source_text": "• History to rule out underlying medical"
+    },
+    {
+      "id": "ab6ced457d336261d15e0e05a68444405a4aa177705237f9a29b907fbd5027c0",
+      "type": "TREATED_WITH",
+      "source_id": "disease:alopecia-hair-loss",
+      "source_label": "Disease",
+      "target_id": "treatment:history-to-rule-out-underlying-medical",
+      "target_label": "Treatment",
+      "document_id": "ICMR_STW_alopecia_999f7a3c",
+      "guideline_title": "Alopecia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_alopecia_999f7a3c",
+        "guideline_title": "Alopecia",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• History to rule out underlying medical"
+      },
+      "source_text": "• History to rule out underlying medical"
+    },
+    {
+      "id": "18efd9ff49515360736eb7a575d743266f951cb577a14614e007b4ed4cfbea37",
+      "type": "SUPPORTED_BY",
+      "source_id": "clinicalfinding:anaemia",
+      "source_label": "ClinicalFinding",
+      "target_id": "clinicalchunk:bda5961577e458f84ef680c2",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_alopecia_999f7a3c",
+      "guideline_title": "Alopecia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_alopecia_999f7a3c",
+        "guideline_title": "Alopecia",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "hypo/ hyperthyroidism, anemia, physical/"
+      },
+      "source_text": "hypo/ hyperthyroidism, anemia, physical/"
+    },
+    {
+      "id": "b8e0f71e8818caae2320617c1ff43e0dbfb39d7e3bde405f9d15ff63d091192b",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:bda5961577e458f84ef680c2",
+      "source_label": "ClinicalChunk",
+      "target_id": "clinicalfinding:anaemia",
+      "target_label": "ClinicalFinding",
+      "document_id": "ICMR_STW_alopecia_999f7a3c",
+      "guideline_title": "Alopecia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_alopecia_999f7a3c",
+        "guideline_title": "Alopecia",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "hypo/ hyperthyroidism, anemia, physical/"
+      },
+      "source_text": "hypo/ hyperthyroidism, anemia, physical/"
+    },
+    {
+      "id": "3528c88cad1f754d59c57556ccb28f4f15d7123ee680dae336fa1ea2d299ccbb",
+      "type": "HAS_FINDING",
+      "source_id": "disease:alopecia-hair-loss",
+      "source_label": "Disease",
+      "target_id": "clinicalfinding:anaemia",
+      "target_label": "ClinicalFinding",
+      "document_id": "ICMR_STW_alopecia_999f7a3c",
+      "guideline_title": "Alopecia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_alopecia_999f7a3c",
+        "guideline_title": "Alopecia",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "hypo/ hyperthyroidism, anemia, physical/"
+      },
+      "source_text": "hypo/ hyperthyroidism, anemia, physical/"
+    },
+    {
+      "id": "40e05ddace2173e5574159b5bc1e10792834cca798b770c5fad886d518a66fbf",
+      "type": "SUPPORTED_BY",
+      "source_id": "disease:anemia",
+      "source_label": "Disease",
+      "target_id": "clinicalchunk:bda5961577e458f84ef680c2",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_alopecia_999f7a3c",
+      "guideline_title": "Alopecia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_alopecia_999f7a3c",
+        "guideline_title": "Alopecia",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "hypo/ hyperthyroidism, anemia, physical/"
+      },
+      "source_text": "hypo/ hyperthyroidism, anemia, physical/"
+    },
+    {
+      "id": "02aa01f26a71ee99531e4c2db3f543bc094bb9dd37937a6bf5ae009725138bab",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:bda5961577e458f84ef680c2",
+      "source_label": "ClinicalChunk",
+      "target_id": "disease:anemia",
+      "target_label": "Disease",
+      "document_id": "ICMR_STW_alopecia_999f7a3c",
+      "guideline_title": "Alopecia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_alopecia_999f7a3c",
+        "guideline_title": "Alopecia",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "hypo/ hyperthyroidism, anemia, physical/"
+      },
+      "source_text": "hypo/ hyperthyroidism, anemia, physical/"
+    },
+    {
+      "id": "03df6f00fd2b8ab9f4e90ca00483cb23dfb92e5918c40e3b1da06a1c9229ff82",
+      "type": "SUPPORTED_BY",
+      "source_id": "treatment:labs-hemogram",
+      "source_label": "Treatment",
+      "target_id": "clinicalchunk:bda5961577e458f84ef680c2",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_alopecia_999f7a3c",
+      "guideline_title": "Alopecia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_alopecia_999f7a3c",
+        "guideline_title": "Alopecia",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Labs- Hemogram, and if indicated serum"
+      },
+      "source_text": "• Labs- Hemogram, and if indicated serum"
+    },
+    {
+      "id": "8f2b6fcb258152ce62307085908962d08097bb926a8c068c28661f939f53c8af",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:bda5961577e458f84ef680c2",
+      "source_label": "ClinicalChunk",
+      "target_id": "treatment:labs-hemogram",
+      "target_label": "Treatment",
+      "document_id": "ICMR_STW_alopecia_999f7a3c",
+      "guideline_title": "Alopecia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_alopecia_999f7a3c",
+        "guideline_title": "Alopecia",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Labs- Hemogram, and if indicated serum"
+      },
+      "source_text": "• Labs- Hemogram, and if indicated serum"
+    },
+    {
+      "id": "17ac95eb5e4f875b9ae30b71defab23102e2059424c2f2db2508ed7ea06f6005",
+      "type": "TREATED_WITH",
+      "source_id": "disease:alopecia-hair-loss",
+      "source_label": "Disease",
+      "target_id": "treatment:labs-hemogram",
+      "target_label": "Treatment",
+      "document_id": "ICMR_STW_alopecia_999f7a3c",
+      "guideline_title": "Alopecia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_alopecia_999f7a3c",
+        "guideline_title": "Alopecia",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Labs- Hemogram, and if indicated serum"
+      },
+      "source_text": "• Labs- Hemogram, and if indicated serum"
+    },
+    {
+      "id": "9e4fc392faf0fa70018b88487b595ef5f9265494978712065e78d9999742337a",
+      "type": "SUPPORTED_BY",
+      "source_id": "treatment:if-indicated-serum",
+      "source_label": "Treatment",
+      "target_id": "clinicalchunk:bda5961577e458f84ef680c2",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_alopecia_999f7a3c",
+      "guideline_title": "Alopecia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_alopecia_999f7a3c",
+        "guideline_title": "Alopecia",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Labs- Hemogram, and if indicated serum"
+      },
+      "source_text": "• Labs- Hemogram, and if indicated serum"
+    },
+    {
+      "id": "28980420abce64bc1ba542d697bd47b8c7561856deb93b7a8c23f35f3a0c7817",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:bda5961577e458f84ef680c2",
+      "source_label": "ClinicalChunk",
+      "target_id": "treatment:if-indicated-serum",
+      "target_label": "Treatment",
+      "document_id": "ICMR_STW_alopecia_999f7a3c",
+      "guideline_title": "Alopecia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_alopecia_999f7a3c",
+        "guideline_title": "Alopecia",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Labs- Hemogram, and if indicated serum"
+      },
+      "source_text": "• Labs- Hemogram, and if indicated serum"
+    },
+    {
+      "id": "0459468c8a41228684283d45b4ba886cedce4e0dd7ceffa5d81e3af49a0a4cea",
+      "type": "TREATED_WITH",
+      "source_id": "disease:alopecia-hair-loss",
+      "source_label": "Disease",
+      "target_id": "treatment:if-indicated-serum",
+      "target_label": "Treatment",
+      "document_id": "ICMR_STW_alopecia_999f7a3c",
+      "guideline_title": "Alopecia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_alopecia_999f7a3c",
+        "guideline_title": "Alopecia",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Labs- Hemogram, and if indicated serum"
+      },
+      "source_text": "• Labs- Hemogram, and if indicated serum"
+    },
+    {
+      "id": "17ac9a29f384195ae4c26c56bda45e5ddece23824ae5b58bd17b012dab682561",
+      "type": "SUPPORTED_BY",
+      "source_id": "treatment:reassurance-and-treatment-of-underlying",
+      "source_label": "Treatment",
+      "target_id": "clinicalchunk:bda5961577e458f84ef680c2",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_alopecia_999f7a3c",
+      "guideline_title": "Alopecia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_alopecia_999f7a3c",
+        "guideline_title": "Alopecia",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Reassurance and treatment of underlying"
+      },
+      "source_text": "• Reassurance and treatment of underlying"
+    },
+    {
+      "id": "7008f5ada979757460333803741b46d8126d3ff0aca62059fb8777ec6a2c9336",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:bda5961577e458f84ef680c2",
+      "source_label": "ClinicalChunk",
+      "target_id": "treatment:reassurance-and-treatment-of-underlying",
+      "target_label": "Treatment",
+      "document_id": "ICMR_STW_alopecia_999f7a3c",
+      "guideline_title": "Alopecia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_alopecia_999f7a3c",
+        "guideline_title": "Alopecia",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Reassurance and treatment of underlying"
+      },
+      "source_text": "• Reassurance and treatment of underlying"
+    },
+    {
+      "id": "f3fc5e6ab397e5ee971cae015e316ed16cb5df03ec2ce8864181f127fd0f0c65",
+      "type": "TREATED_WITH",
+      "source_id": "disease:alopecia-hair-loss",
+      "source_label": "Disease",
+      "target_id": "treatment:reassurance-and-treatment-of-underlying",
+      "target_label": "Treatment",
+      "document_id": "ICMR_STW_alopecia_999f7a3c",
+      "guideline_title": "Alopecia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_alopecia_999f7a3c",
+        "guideline_title": "Alopecia",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Reassurance and treatment of underlying"
+      },
+      "source_text": "• Reassurance and treatment of underlying"
+    },
+    {
+      "id": "372c2705c725fd8c94912bbda7bc42b2f7e36d867df4feaa2af0de43aaea6ab2",
+      "type": "HAS_RECOMMENDATION",
+      "source_id": "section:alopecia-hair-loss-treatment",
+      "source_label": "Section",
+      "target_id": "recommendation:90022c220c5ce862d1b33019",
+      "target_label": "Recommendation",
+      "document_id": "ICMR_STW_alopecia_999f7a3c",
+      "guideline_title": "Alopecia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_alopecia_999f7a3c",
+        "guideline_title": "Alopecia",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "disorder. If persistent, consider 1 ml of 5%"
+      },
+      "source_text": "disorder. If persistent, consider 1 ml of 5%"
+    },
+    {
+      "id": "47df01bb5e8eec014e9a3f83c8e418767f9fb7a9ca36a87685e3a48813c906ad",
+      "type": "SUPPORTED_BY",
+      "source_id": "recommendation:90022c220c5ce862d1b33019",
+      "source_label": "Recommendation",
+      "target_id": "clinicalchunk:bda5961577e458f84ef680c2",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_alopecia_999f7a3c",
+      "guideline_title": "Alopecia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_alopecia_999f7a3c",
+        "guideline_title": "Alopecia",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "disorder. If persistent, consider 1 ml of 5%"
+      },
+      "source_text": "disorder. If persistent, consider 1 ml of 5%"
+    },
+    {
+      "id": "b07cda6c61d37811f08e712b0ef88c7d992ac44cfaace3660cbf041be3d73350",
+      "type": "HAS_RECOMMENDATION",
+      "source_id": "disease:alopecia-hair-loss",
+      "source_label": "Disease",
+      "target_id": "recommendation:90022c220c5ce862d1b33019",
+      "target_label": "Recommendation",
+      "document_id": "ICMR_STW_alopecia_999f7a3c",
+      "guideline_title": "Alopecia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_alopecia_999f7a3c",
+        "guideline_title": "Alopecia",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "disorder. If persistent, consider 1 ml of 5%"
+      },
+      "source_text": "disorder. If persistent, consider 1 ml of 5%"
+    },
+    {
+      "id": "8ce66bb83bdfb6fbebada897edf8070ad37c42df880a8cdfe11dc4f4ade696b1",
+      "type": "SUPPORTED_BY",
+      "source_id": "diagnostictest:scalp-biopsy-for-histopathology",
+      "source_label": "DiagnosticTest",
+      "target_id": "clinicalchunk:bda5961577e458f84ef680c2",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_alopecia_999f7a3c",
+      "guideline_title": "Alopecia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_alopecia_999f7a3c",
+        "guideline_title": "Alopecia",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Trichoscopy, scalp biopsy for histopathology"
+      },
+      "source_text": "• Trichoscopy, scalp biopsy for histopathology"
+    },
+    {
+      "id": "f2dff20dafe01c3c824e057cd39d01c1c9638f176d446624b3f2ee1b5c4250eb",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:bda5961577e458f84ef680c2",
+      "source_label": "ClinicalChunk",
+      "target_id": "diagnostictest:scalp-biopsy-for-histopathology",
+      "target_label": "DiagnosticTest",
+      "document_id": "ICMR_STW_alopecia_999f7a3c",
+      "guideline_title": "Alopecia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_alopecia_999f7a3c",
+        "guideline_title": "Alopecia",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Trichoscopy, scalp biopsy for histopathology"
+      },
+      "source_text": "• Trichoscopy, scalp biopsy for histopathology"
+    },
+    {
+      "id": "58fba68f0a3c7437d9390dbb72d37099cc22e04fa77b41afc95fb98cfb0f43b2",
+      "type": "REQUIRES_TEST",
+      "source_id": "disease:alopecia-hair-loss",
+      "source_label": "Disease",
+      "target_id": "diagnostictest:scalp-biopsy-for-histopathology",
+      "target_label": "DiagnosticTest",
+      "document_id": "ICMR_STW_alopecia_999f7a3c",
+      "guideline_title": "Alopecia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_alopecia_999f7a3c",
+        "guideline_title": "Alopecia",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Trichoscopy, scalp biopsy for histopathology"
+      },
+      "source_text": "• Trichoscopy, scalp biopsy for histopathology"
+    },
+    {
+      "id": "95e9aba04db3e61b23c03483c399610816dab51972fe6de6c0517debb1388a77",
+      "type": "SUPPORTED_BY",
+      "source_id": "medication:azathioprine",
+      "source_label": "Medication",
+      "target_id": "clinicalchunk:10931c093f8e476634f6d604",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_alopecia_999f7a3c",
+      "guideline_title": "Alopecia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_alopecia_999f7a3c",
+        "guideline_title": "Alopecia",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Azathioprine/ Cyclosporine for halting active"
+      },
+      "source_text": "Azathioprine/ Cyclosporine for halting active"
+    },
+    {
+      "id": "3b1434cdb0a2b599e4df4194fd844338a249d3dd1afa0c9ba800f9b4917197fc",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:10931c093f8e476634f6d604",
+      "source_label": "ClinicalChunk",
+      "target_id": "medication:azathioprine",
+      "target_label": "Medication",
+      "document_id": "ICMR_STW_alopecia_999f7a3c",
+      "guideline_title": "Alopecia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_alopecia_999f7a3c",
+        "guideline_title": "Alopecia",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Azathioprine/ Cyclosporine for halting active"
+      },
+      "source_text": "Azathioprine/ Cyclosporine for halting active"
+    },
+    {
+      "id": "16cbb505de76b128e227dca4284348baa24d4bcde74f0d89f683e95c6192151d",
+      "type": "TREATED_WITH",
+      "source_id": "disease:alopecia-hair-loss",
+      "source_label": "Disease",
+      "target_id": "medication:azathioprine",
+      "target_label": "Medication",
+      "document_id": "ICMR_STW_alopecia_999f7a3c",
+      "guideline_title": "Alopecia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_alopecia_999f7a3c",
+        "guideline_title": "Alopecia",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Azathioprine/ Cyclosporine for halting active"
+      },
+      "source_text": "Azathioprine/ Cyclosporine for halting active"
+    },
+    {
+      "id": "185889d50917eee801f2772ac480c718a2f4f4e0508048c4bbf7e7ccae338760",
+      "type": "SUPPORTED_BY",
+      "source_id": "treatment:strict-laboratory-monitoring-for-any-adverse",
+      "source_label": "Treatment",
+      "target_id": "clinicalchunk:246357946a489d9a906da6dc",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_alopecia_999f7a3c",
+      "guideline_title": "Alopecia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_alopecia_999f7a3c",
+        "guideline_title": "Alopecia",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Strict laboratory monitoring for any adverse"
+      },
+      "source_text": "• Strict laboratory monitoring for any adverse"
+    },
+    {
+      "id": "57fc8a818e82cb7210a4781672ef85f5a9e63089d4f96088a4de47a40c37dffa",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:246357946a489d9a906da6dc",
+      "source_label": "ClinicalChunk",
+      "target_id": "treatment:strict-laboratory-monitoring-for-any-adverse",
+      "target_label": "Treatment",
+      "document_id": "ICMR_STW_alopecia_999f7a3c",
+      "guideline_title": "Alopecia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_alopecia_999f7a3c",
+        "guideline_title": "Alopecia",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Strict laboratory monitoring for any adverse"
+      },
+      "source_text": "• Strict laboratory monitoring for any adverse"
+    },
+    {
+      "id": "6a7c5039e68704ec14251240676582e3d98bd6cd36aa9f5338c9081ba12b2aee",
+      "type": "TREATED_WITH",
+      "source_id": "disease:alopecia-hair-loss",
+      "source_label": "Disease",
+      "target_id": "treatment:strict-laboratory-monitoring-for-any-adverse",
+      "target_label": "Treatment",
+      "document_id": "ICMR_STW_alopecia_999f7a3c",
+      "guideline_title": "Alopecia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_alopecia_999f7a3c",
+        "guideline_title": "Alopecia",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Strict laboratory monitoring for any adverse"
+      },
+      "source_text": "• Strict laboratory monitoring for any adverse"
+    },
+    {
+      "id": "d8dbc33ed5fbc5a0876dd33dfc8d6dee41fde4047841ce79d1b9bd9272f86367",
+      "type": "SUPPORTED_BY",
+      "source_id": "treatment:for-burnt-out-disease-wigs-and-camouflage",
+      "source_label": "Treatment",
+      "target_id": "clinicalchunk:246357946a489d9a906da6dc",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_alopecia_999f7a3c",
+      "guideline_title": "Alopecia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_alopecia_999f7a3c",
+        "guideline_title": "Alopecia",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• For burnt out disease- wigs and camouﬂage"
+      },
+      "source_text": "• For burnt out disease- wigs and camouﬂage"
+    },
+    {
+      "id": "85316dedcc4f954a6849e6c7f11f30dfc26541aade4d2e47e026690a9b9107c8",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:246357946a489d9a906da6dc",
+      "source_label": "ClinicalChunk",
+      "target_id": "treatment:for-burnt-out-disease-wigs-and-camouflage",
+      "target_label": "Treatment",
+      "document_id": "ICMR_STW_alopecia_999f7a3c",
+      "guideline_title": "Alopecia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_alopecia_999f7a3c",
+        "guideline_title": "Alopecia",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• For burnt out disease- wigs and camouﬂage"
+      },
+      "source_text": "• For burnt out disease- wigs and camouﬂage"
+    },
+    {
+      "id": "4af84d95ff044ad946b567a37171a5e4c96b0b60f05f583f14a9c483f2065dba",
+      "type": "TREATED_WITH",
+      "source_id": "disease:alopecia-hair-loss",
+      "source_label": "Disease",
+      "target_id": "treatment:for-burnt-out-disease-wigs-and-camouflage",
+      "target_label": "Treatment",
+      "document_id": "ICMR_STW_alopecia_999f7a3c",
+      "guideline_title": "Alopecia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_alopecia_999f7a3c",
+        "guideline_title": "Alopecia",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• For burnt out disease- wigs and camouﬂage"
+      },
+      "source_text": "• For burnt out disease- wigs and camouﬂage"
+    },
+    {
+      "id": "cd02c6b22eb57d64a3934d39aaf4d1029ca7d5227ee328f07791d7bbe954d009",
+      "type": "SUPPORTED_BY",
+      "source_id": "treatment:photoprotection",
+      "source_label": "Treatment",
+      "target_id": "clinicalchunk:246357946a489d9a906da6dc",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_alopecia_999f7a3c",
+      "guideline_title": "Alopecia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_alopecia_999f7a3c",
+        "guideline_title": "Alopecia",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Photoprotection"
+      },
+      "source_text": "• Photoprotection"
+    },
+    {
+      "id": "3f6d8313a276347dfdcdc03d5851fe669b6200ce9b6ee68ecdaecf3c5503b87f",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:246357946a489d9a906da6dc",
+      "source_label": "ClinicalChunk",
+      "target_id": "treatment:photoprotection",
+      "target_label": "Treatment",
+      "document_id": "ICMR_STW_alopecia_999f7a3c",
+      "guideline_title": "Alopecia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_alopecia_999f7a3c",
+        "guideline_title": "Alopecia",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Photoprotection"
+      },
+      "source_text": "• Photoprotection"
+    },
+    {
+      "id": "a79362136b92e957d5d28ce701935bfa96bd0b8b075003c234a83a118bd66194",
+      "type": "TREATED_WITH",
+      "source_id": "disease:alopecia-hair-loss",
+      "source_label": "Disease",
+      "target_id": "treatment:photoprotection",
+      "target_label": "Treatment",
+      "document_id": "ICMR_STW_alopecia_999f7a3c",
+      "guideline_title": "Alopecia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_alopecia_999f7a3c",
+        "guideline_title": "Alopecia",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Photoprotection"
+      },
+      "source_text": "• Photoprotection"
+    },
+    {
+      "id": "564a88bc7849b7eaf0f8b67d65c3022986fb4d2ff1673a84c2fbbc8b45c51e90",
+      "type": "SUPPORTED_BY",
+      "source_id": "treatment:topical-steroids",
+      "source_label": "Treatment",
+      "target_id": "clinicalchunk:246357946a489d9a906da6dc",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_alopecia_999f7a3c",
+      "guideline_title": "Alopecia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_alopecia_999f7a3c",
+        "guideline_title": "Alopecia",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Topical steroids"
+      },
+      "source_text": "• Topical steroids"
+    },
+    {
+      "id": "f0c0ff4ff0f521f499e2fe4f6c2aa2c3ff975f1abfc979cd61ee1c97755499a5",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:246357946a489d9a906da6dc",
+      "source_label": "ClinicalChunk",
+      "target_id": "treatment:topical-steroids",
+      "target_label": "Treatment",
+      "document_id": "ICMR_STW_alopecia_999f7a3c",
+      "guideline_title": "Alopecia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_alopecia_999f7a3c",
+        "guideline_title": "Alopecia",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Topical steroids"
+      },
+      "source_text": "• Topical steroids"
+    },
+    {
+      "id": "a9f38679fca20c0da07306b9d6705def771c95b6d5da5246f1c9d30de6fc47f3",
+      "type": "TREATED_WITH",
+      "source_id": "disease:alopecia-hair-loss",
+      "source_label": "Disease",
+      "target_id": "treatment:topical-steroids",
+      "target_label": "Treatment",
+      "document_id": "ICMR_STW_alopecia_999f7a3c",
+      "guideline_title": "Alopecia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_alopecia_999f7a3c",
+        "guideline_title": "Alopecia",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Topical steroids"
+      },
+      "source_text": "• Topical steroids"
+    },
+    {
+      "id": "5cf50deab209bf8db66dbbfeae15cddf8da970efceb0fa844057af409c29d67b",
+      "type": "SUPPORTED_BY",
+      "source_id": "referralcriteria:severe-non-responsive-refer-to-tertiary",
+      "source_label": "ReferralCriteria",
+      "target_id": "clinicalchunk:10931c093f8e476634f6d604",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_alopecia_999f7a3c",
+      "guideline_title": "Alopecia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_alopecia_999f7a3c",
+        "guideline_title": "Alopecia",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Severe non-responsive: refer to tertiary"
+      },
+      "source_text": "Severe non-responsive: refer to tertiary"
+    },
+    {
+      "id": "bcd893885bcbfe229ee4103ee4b85cd7a808e5dff0c28558b08d2e8acf7d9d4b",
+      "type": "REFER_IF",
+      "source_id": "disease:alopecia-hair-loss",
+      "source_label": "Disease",
+      "target_id": "referralcriteria:severe-non-responsive-refer-to-tertiary",
+      "target_label": "ReferralCriteria",
+      "document_id": "ICMR_STW_alopecia_999f7a3c",
+      "guideline_title": "Alopecia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_alopecia_999f7a3c",
+        "guideline_title": "Alopecia",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Severe non-responsive: refer to tertiary"
+      },
+      "source_text": "Severe non-responsive: refer to tertiary"
+    },
+    {
+      "id": "bd7e4152d3f6719ebd67c9913ddd2f854e8261acbe89f391888779287456e975",
+      "type": "SUPPORTED_BY",
+      "source_id": "referralcriteria:refer-to-tertiary-centre-for",
+      "source_label": "ReferralCriteria",
+      "target_id": "clinicalchunk:d3fe947aa9f27de2e3b607cd",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_alopecia_999f7a3c",
+      "guideline_title": "Alopecia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_alopecia_999f7a3c",
+        "guideline_title": "Alopecia",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Refer to tertiary centre for"
+      },
+      "source_text": "Refer to tertiary centre for"
+    },
+    {
+      "id": "bf454016adfd7003914dc8f0638c427ab147b9c0ca053be02b1a4955b3c4872b",
+      "type": "REFER_IF",
+      "source_id": "disease:alopecia-hair-loss",
+      "source_label": "Disease",
+      "target_id": "referralcriteria:refer-to-tertiary-centre-for",
+      "target_label": "ReferralCriteria",
+      "document_id": "ICMR_STW_alopecia_999f7a3c",
+      "guideline_title": "Alopecia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_alopecia_999f7a3c",
+        "guideline_title": "Alopecia",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Refer to tertiary centre for"
+      },
+      "source_text": "Refer to tertiary centre for"
+    },
+    {
+      "id": "b66d3ee8a442cd1ec6a8414bda60ff0ccb666ac87c5d3b8c066e2630fd764d32",
+      "type": "SUPPORTED_BY",
+      "source_id": "referralcriteria:or-margin-of-occipital-area-refer-to-tertiary-centre-to",
+      "source_label": "ReferralCriteria",
+      "target_id": "clinicalchunk:f6c9fbf193a3752b1d68b79e",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_alopecia_999f7a3c",
+      "guideline_title": "Alopecia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_alopecia_999f7a3c",
+        "guideline_title": "Alopecia",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "or margin of occipital area: refer to tertiary centre to"
+      },
+      "source_text": "or margin of occipital area: refer to tertiary centre to"
+    },
+    {
+      "id": "1252b9dcc8a8d9f48148b036bdf949bafbfb105777f730717757e48e8eb60972",
+      "type": "REFER_IF",
+      "source_id": "disease:alopecia-hair-loss",
+      "source_label": "Disease",
+      "target_id": "referralcriteria:or-margin-of-occipital-area-refer-to-tertiary-centre-to",
+      "target_label": "ReferralCriteria",
+      "document_id": "ICMR_STW_alopecia_999f7a3c",
+      "guideline_title": "Alopecia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_alopecia_999f7a3c",
+        "guideline_title": "Alopecia",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "or margin of occipital area: refer to tertiary centre to"
+      },
+      "source_text": "or margin of occipital area: refer to tertiary centre to"
+    },
+    {
+      "id": "69b0bb4e3ddd300b7acc087d8e9a2274b75adecd8739b6d95556da43c32e786b",
+      "type": "SUPPORTED_BY",
+      "source_id": "referralcriteria:counselling-and-referral-to",
+      "source_label": "ReferralCriteria",
+      "target_id": "clinicalchunk:c30d5dee2fb82d3819556fe9",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_alopecia_999f7a3c",
+      "guideline_title": "Alopecia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_alopecia_999f7a3c",
+        "guideline_title": "Alopecia",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Counselling and referral to"
+      },
+      "source_text": "Counselling and referral to"
+    },
+    {
+      "id": "c44fcf15358819fa556a629b3ac3e66e4179d2585c269d647269152a8701c7b8",
+      "type": "REFER_IF",
+      "source_id": "disease:alopecia-hair-loss",
+      "source_label": "Disease",
+      "target_id": "referralcriteria:counselling-and-referral-to",
+      "target_label": "ReferralCriteria",
+      "document_id": "ICMR_STW_alopecia_999f7a3c",
+      "guideline_title": "Alopecia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_alopecia_999f7a3c",
+        "guideline_title": "Alopecia",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Counselling and referral to"
+      },
+      "source_text": "Counselling and referral to"
+    }
+  ]
+}

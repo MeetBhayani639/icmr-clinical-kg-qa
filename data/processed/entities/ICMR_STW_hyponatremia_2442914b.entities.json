@@ -1,0 +1,1160 @@
+{
+  "document_id": "ICMR_STW_hyponatremia_2442914b",
+  "guideline_title": "Hyponatremia",
+  "source_checksum": "c301fb07e184ca35f8e89249389d94c2ec94a4114b822d2bad901fccb7cb2ab5",
+  "extraction_method": "rule_nlp_extracted",
+  "node_count": 19,
+  "relationship_count": 38,
+  "nodes": [
+    {
+      "id": "guideline:hyponatremia",
+      "label": "Guideline",
+      "name": "Hyponatremia",
+      "document_id": "ICMR_STW_hyponatremia_2442914b",
+      "guideline_title": "Hyponatremia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_hyponatremia_2442914b",
+          "guideline_title": "Hyponatremia",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Hyponatremia"
+        }
+      ],
+      "properties": {
+        "source_url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1726567243_approach_to_hyponatremia.pdf",
+        "original_filename": "ICMR_STW_hyponatremia_2442914b.pdf",
+        "specialty": "Endocrinology"
+      }
+    },
+    {
+      "id": "organization:department-of-health-research",
+      "label": "Organization",
+      "name": "Department of Health Research",
+      "document_id": "ICMR_STW_hyponatremia_2442914b",
+      "guideline_title": "Hyponatremia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_hyponatremia_2442914b",
+          "guideline_title": "Hyponatremia",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "©Department of Health Research, Ministry of Health & Family Welfare, Government of India."
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "disease:approach-to-hyponatremia",
+      "label": "Disease",
+      "name": "APPROACH TO HYPONATREMIA",
+      "document_id": "ICMR_STW_hyponatremia_2442914b",
+      "guideline_title": "Hyponatremia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_hyponatremia_2442914b",
+          "guideline_title": "Hyponatremia",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "APPROACH TO HYPONATREMIA"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "workflow:approach-to-hyponatremia",
+      "label": "Workflow",
+      "name": "APPROACH TO HYPONATREMIA",
+      "document_id": "ICMR_STW_hyponatremia_2442914b",
+      "guideline_title": "Hyponatremia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_hyponatremia_2442914b",
+          "guideline_title": "Hyponatremia",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "APPROACH TO HYPONATREMIA"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "section:approach-to-hyponatremia-dosages",
+      "label": "Section",
+      "name": "APPROACH TO HYPONATREMIA — Dosages",
+      "document_id": "ICMR_STW_hyponatremia_2442914b",
+      "guideline_title": "Hyponatremia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_hyponatremia_2442914b",
+          "guideline_title": "Hyponatremia",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "- Drugs"
+        }
+      ],
+      "properties": {
+        "section_type": "Dosages"
+      }
+    },
+    {
+      "id": "section:approach-to-hyponatremia-treatment",
+      "label": "Section",
+      "name": "APPROACH TO HYPONATREMIA — Treatment",
+      "document_id": "ICMR_STW_hyponatremia_2442914b",
+      "guideline_title": "Hyponatremia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_hyponatremia_2442914b",
+          "guideline_title": "Hyponatremia",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "TREATMENT"
+        }
+      ],
+      "properties": {
+        "section_type": "Treatment"
+      }
+    },
+    {
+      "id": "clinicalchunk:93f0fee50710480dca4b7a6f",
+      "label": "ClinicalChunk",
+      "name": "Standard Treatment Workflow (STW) APPROACH TO HYPONATREMIA ICD-10-E87.1 Renal failure - Nephrotic syndrome - Cirrhosis - Cardiac failure Renal Losses - Diuretic excess - Mineralocorticoid deficiency - Salt losing deficiency - Bicarbonaturia with renal tubal acidosis and metabolic alkalosis - Ketonuria - Osmotic diuresis - Cerebral salt wasting syndrome Extrarenal Losses - Vomiting - Diarrhea - Third spacing of fluids • Burns • Pancreatitis • Trauma UNa>20 UNa<20 Hypovolemia • Total body water • Total body sodium Euvolemia (No edema) • Total body water • Total body sodium - Glucocorticoid deficiency - Hypothyroidism - Stress - Drugs - SIADH Hypervolemia • Total body water • Total body sodium Assessment of Volume status KEEP A HIGH THRESHOLD FOR INVASIVE PROCEDURES Severe hyponatremia treatment Acute < 48 hours Emergency correction with hypertonic 3% saline 1-2 ml/kg/hr until safe Na target to",
+      "document_id": "ICMR_STW_hyponatremia_2442914b",
+      "guideline_title": "Hyponatremia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_hyponatremia_2442914b",
+          "guideline_title": "Hyponatremia",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Standard Treatment Workﬂow (STW) APPROACH TO HYPONATREMIA ICD-10-E87.1 Renal failure - Nephrotic syndrome - Cirrhosis - Cardiac failure Renal Losses - Diuretic excess - Mineralocorticoid deﬁciency - Salt losing deﬁciency - Bicarbonaturia with renal tubal acidosis and metabolic alkalosis - Ketonuria - Osmotic diuresis - Cerebral salt wasting syndrome Extrarenal Losses - Vomiting - Diarrhea - Third spacing of ﬂuids • Burns • Pancreatitis • Trauma UNa>20 UNa<20 Hypovolemia • Total body water • Tota"
+        }
+      ],
+      "properties": {
+        "text": "Standard Treatment Workﬂow (STW) APPROACH TO HYPONATREMIA ICD-10-E87.1 Renal failure - Nephrotic syndrome - Cirrhosis - Cardiac failure Renal Losses - Diuretic excess - Mineralocorticoid deﬁciency - Salt losing deﬁciency - Bicarbonaturia with renal tubal acidosis and metabolic alkalosis - Ketonuria - Osmotic diuresis - Cerebral salt wasting syndrome Extrarenal Losses - Vomiting - Diarrhea - Third spacing of ﬂuids • Burns • Pancreatitis • Trauma UNa>20 UNa<20 Hypovolemia • Total body water • Total body sodium Euvolemia (No edema) • Total body water • Total body sodium - Glucocorticoid deﬁciency - Hypothyroidism - Stress - Drugs - SIADH Hypervolemia • Total body water • Total body sodium Assessment of Volume status KEEP A HIGH THRESHOLD FOR INVASIVE PROCEDURES Severe hyponatremia treatment Acute < 48 hours Emergency correction with hypertonic 3% saline 1-2 ml/kg/hr until safe Na target to",
+        "status": "extracted"
+      }
+    },
+    {
+      "id": "clinicalchunk:fa8f6fa0b3aa2c4f5d5f1aae",
+      "label": "ClinicalChunk",
+      "name": "a total 4-6m/M, this modest increase is sufficient to alleviate severe symptoms. After that corrective guidelines chronic hyponatremia are appropriate Chronic/Unknown ( > 48 hours ) Correction with 3% saline@ 0.5-1ml/kg/hour till resolution of symptoms or until safe Na target Correction* not > 8-10 mM within first 24 hours Oral Tolvaptan 15 mg on day one and then 30-60 mg per day if serum Na remains below 135 or rise is less than 5 mmol per 24 hours. 6 -8 hourly monitoring of serum Na to be done Duration? Urgent intervention unnecessary Assess ECF volume and restrict fluid intake to 500-1000 ml/ 24 hour Likely Chronic Headache, irritability, difficulty in concentration, altered mood, depression Vomiting, seizures, obtundation, coma, respiratory distress, unstable gait/ falls Na deficit = .6x body weight (target Plasma Na-starting Na concentration) 1 litre of 3% hypertonic saline=513mM Na (1ml/k",
+      "document_id": "ICMR_STW_hyponatremia_2442914b",
+      "guideline_title": "Hyponatremia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_hyponatremia_2442914b",
+          "guideline_title": "Hyponatremia",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "a total 4-6m/M, this modest increase is suﬃcient to alleviate severe symptoms. After that corrective guidelines chronic hyponatremia are appropriate Chronic/Unknown ( > 48 hours ) Correction with 3% saline@ 0.5-1ml/kg/hour till resolution of symptoms or until safe Na target Correction* not > 8-10 mM within ﬁrst 24 hours Oral Tolvaptan 15 mg on day one and then 30-60 mg per day if serum Na remains below 135 or rise is less than 5 mmol per 24 hours. 6 -8 hourly monitoring of serum Na to be done Du"
+        }
+      ],
+      "properties": {
+        "text": "a total 4-6m/M, this modest increase is suﬃcient to alleviate severe symptoms. After that corrective guidelines chronic hyponatremia are appropriate Chronic/Unknown ( > 48 hours ) Correction with 3% saline@ 0.5-1ml/kg/hour till resolution of symptoms or until safe Na target Correction* not > 8-10 mM within ﬁrst 24 hours Oral Tolvaptan 15 mg on day one and then 30-60 mg per day if serum Na remains below 135 or rise is less than 5 mmol per 24 hours. 6 -8 hourly monitoring of serum Na to be done Duration? Urgent intervention unnecessary Assess ECF volume and restrict ﬂuid intake to 500-1000 ml/ 24 hour Likely Chronic Headache, irritability, diﬃculty in concentration, altered mood, depression Vomiting, seizures, obtundation, coma, respiratory distress, unstable gait/ falls Na deﬁcit = .6x body weight (target Plasma Na-starting Na concentration) 1 litre of 3% hypertonic saline=513mM Na (1ml/k",
+        "status": "extracted"
+      }
+    },
+    {
+      "id": "clinicalchunk:d09a42b7095c5f32237e4f41",
+      "label": "ClinicalChunk",
+      "name": "g/ hr increases serum Na by 1mM/hr) 1 litre of isotonic saline= 154 mM Na *Rapid correction of sodium is not advisable as it may lead to central pontine myelinosis Significant sequelae unlikely Assess ECF Volume status Yes Yes No No Is Hyponatremia severe? (<125 mmol/L) This STW has been prepared by national experts of India with feasibility considerations for various levels of healthcare system in the country. These broad guidelines are advisory, and are based on expert opinions and available scientific evidence. There may be variations in the management of an individual patient based on his/her specific condition, as decided by the treating physician. There will be no indemnity for direct or indirect consequences. Kindly visit the website of DHR for more information: (stw.icmr.org.in) for more information. ©Department of Health Research, Ministry of Health & Family Welfare, Government of",
+      "document_id": "ICMR_STW_hyponatremia_2442914b",
+      "guideline_title": "Hyponatremia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_hyponatremia_2442914b",
+          "guideline_title": "Hyponatremia",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "g/ hr increases serum Na by 1mM/hr) 1 litre of isotonic saline= 154 mM Na *Rapid correction of sodium is not advisable as it may lead to central pontine myelinosis Signiﬁcant sequelae unlikely Assess ECF Volume status Yes Yes No No Is Hyponatremia severe? (<125 mmol/L) This STW has been prepared by national experts of India with feasibility considerations for various levels of healthcare system in the country. These broad guidelines are advisory, and are based on expert opinions and available sc"
+        }
+      ],
+      "properties": {
+        "text": "g/ hr increases serum Na by 1mM/hr) 1 litre of isotonic saline= 154 mM Na *Rapid correction of sodium is not advisable as it may lead to central pontine myelinosis Signiﬁcant sequelae unlikely Assess ECF Volume status Yes Yes No No Is Hyponatremia severe? (<125 mmol/L) This STW has been prepared by national experts of India with feasibility considerations for various levels of healthcare system in the country. These broad guidelines are advisory, and are based on expert opinions and available scientiﬁc evidence. There may be variations in the management of an individual patient based on his/her speciﬁc condition, as decided by the treating physician. There will be no indemnity for direct or indirect consequences. Kindly visit the website of DHR for more information: (stw.icmr.org.in) for more information. ©Department of Health Research, Ministry of Health & Family Welfare, Government of",
+        "status": "extracted"
+      }
+    },
+    {
+      "id": "clinicalchunk:28287c7118c2eb664566bc47",
+      "label": "ClinicalChunk",
+      "name": "India. — ^ — ^ — ^ — ^ — ^ — ^ Department of Health Research Ministry of Health and Family Welfare, Government of India UNa>20 UNa>20 UNa<20 Intravenous hydration with isotonic normal saline in hypovolemic hyponatremia Treatment of underlying disease in hypervolemic hyponatremia ABBREVIATIONS — ^ — ^ — ^ TREATMENT SIADH: Syndrome of inappropriate antidiuretic hormone secretion UNa : Urinary sodium ECF: Extracellular fluid Na: Sodium July/ 2022",
+      "document_id": "ICMR_STW_hyponatremia_2442914b",
+      "guideline_title": "Hyponatremia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_hyponatremia_2442914b",
+          "guideline_title": "Hyponatremia",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "India. — ^ — ^ — ^ — ^ — ^ — ^ Department of Health Research Ministry of Health and Family Welfare, Government of India UNa>20 UNa>20 UNa<20 Intravenous hydration with isotonic normal saline in hypovolemic hyponatremia Treatment of underlying disease in hypervolemic hyponatremia ABBREVIATIONS — ^ — ^ — ^ TREATMENT SIADH: Syndrome of inappropriate antidiuretic hormone secretion UNa : Urinary sodium ECF: Extracellular ﬂuid Na: Sodium July/ 2022"
+        }
+      ],
+      "properties": {
+        "text": "India. — ^ — ^ — ^ — ^ — ^ — ^ Department of Health Research Ministry of Health and Family Welfare, Government of India UNa>20 UNa>20 UNa<20 Intravenous hydration with isotonic normal saline in hypovolemic hyponatremia Treatment of underlying disease in hypervolemic hyponatremia ABBREVIATIONS — ^ — ^ — ^ TREATMENT SIADH: Syndrome of inappropriate antidiuretic hormone secretion UNa : Urinary sodium ECF: Extracellular ﬂuid Na: Sodium July/ 2022",
+        "status": "extracted"
+      }
+    },
+    {
+      "id": "icd10code:e87-1",
+      "label": "ICD10Code",
+      "name": "E87.1",
+      "document_id": "ICMR_STW_hyponatremia_2442914b",
+      "guideline_title": "Hyponatremia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_hyponatremia_2442914b",
+          "guideline_title": "Hyponatremia",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "ICD-10-E87.1"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "symptom:vomiting",
+      "label": "Symptom",
+      "name": "vomiting",
+      "document_id": "ICMR_STW_hyponatremia_2442914b",
+      "guideline_title": "Hyponatremia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_hyponatremia_2442914b",
+          "guideline_title": "Hyponatremia",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Vomiting"
+        },
+        {
+          "document_id": "ICMR_STW_hyponatremia_2442914b",
+          "guideline_title": "Hyponatremia",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Vomiting, seizures, obtundation, coma,"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "symptom:diarrhoea",
+      "label": "Symptom",
+      "name": "diarrhoea",
+      "document_id": "ICMR_STW_hyponatremia_2442914b",
+      "guideline_title": "Hyponatremia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_hyponatremia_2442914b",
+          "guideline_title": "Hyponatremia",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Diarrhea"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "clinicalfinding:oedema",
+      "label": "ClinicalFinding",
+      "name": "oedema",
+      "document_id": "ICMR_STW_hyponatremia_2442914b",
+      "guideline_title": "Hyponatremia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_hyponatremia_2442914b",
+          "guideline_title": "Hyponatremia",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Euvolemia (No edema)"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "medication:siadh",
+      "label": "Medication",
+      "name": "SIADH",
+      "document_id": "ICMR_STW_hyponatremia_2442914b",
+      "guideline_title": "Hyponatremia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_hyponatremia_2442914b",
+          "guideline_title": "Hyponatremia",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "- SIADH"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "medication:total-body-water",
+      "label": "Medication",
+      "name": "Total body water",
+      "document_id": "ICMR_STW_hyponatremia_2442914b",
+      "guideline_title": "Hyponatremia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_hyponatremia_2442914b",
+          "guideline_title": "Hyponatremia",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "• Total body water"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "medication:total-body-sodium",
+      "label": "Medication",
+      "name": "Total body sodium",
+      "document_id": "ICMR_STW_hyponatremia_2442914b",
+      "guideline_title": "Hyponatremia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_hyponatremia_2442914b",
+          "guideline_title": "Hyponatremia",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "• Total body sodium"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "symptom:headache",
+      "label": "Symptom",
+      "name": "headache",
+      "document_id": "ICMR_STW_hyponatremia_2442914b",
+      "guideline_title": "Hyponatremia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_hyponatremia_2442914b",
+          "guideline_title": "Hyponatremia",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Headache, irritability, difficulty in"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "clinicalfinding:respiratory-distress",
+      "label": "ClinicalFinding",
+      "name": "respiratory distress",
+      "document_id": "ICMR_STW_hyponatremia_2442914b",
+      "guideline_title": "Hyponatremia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_hyponatremia_2442914b",
+          "guideline_title": "Hyponatremia",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "respiratory distress, unstable gait/ falls"
+        }
+      ],
+      "properties": {}
+    }
+  ],
+  "relationships": [
+    {
+      "id": "7e28b3c299d1edd6dc9702ffb793e6db953256e4d81b8e716909a38a5030456e",
+      "type": "PUBLISHED_BY",
+      "source_id": "guideline:hyponatremia",
+      "source_label": "Guideline",
+      "target_id": "organization:department-of-health-research",
+      "target_label": "Organization",
+      "document_id": "ICMR_STW_hyponatremia_2442914b",
+      "guideline_title": "Hyponatremia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_hyponatremia_2442914b",
+        "guideline_title": "Hyponatremia",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "©Department of Health Research, Ministry of Health & Family Welfare, Government of India."
+      },
+      "source_text": "©Department of Health Research, Ministry of Health & Family Welfare, Government of India."
+    },
+    {
+      "id": "f8e785d4686bed32b43f9dd63c36ec6c04d40f13892104ac91f885d959e532f8",
+      "type": "PART_OF_GUIDELINE",
+      "source_id": "workflow:approach-to-hyponatremia",
+      "source_label": "Workflow",
+      "target_id": "guideline:hyponatremia",
+      "target_label": "Guideline",
+      "document_id": "ICMR_STW_hyponatremia_2442914b",
+      "guideline_title": "Hyponatremia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_hyponatremia_2442914b",
+        "guideline_title": "Hyponatremia",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "APPROACH TO HYPONATREMIA"
+      },
+      "source_text": "APPROACH TO HYPONATREMIA"
+    },
+    {
+      "id": "747901b23ea447f3955409f33921f746ea3b6c4bbb7075742c39d5c851ee3bf5",
+      "type": "MENTIONS",
+      "source_id": "workflow:approach-to-hyponatremia",
+      "source_label": "Workflow",
+      "target_id": "disease:approach-to-hyponatremia",
+      "target_label": "Disease",
+      "document_id": "ICMR_STW_hyponatremia_2442914b",
+      "guideline_title": "Hyponatremia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_hyponatremia_2442914b",
+        "guideline_title": "Hyponatremia",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "APPROACH TO HYPONATREMIA"
+      },
+      "source_text": "APPROACH TO HYPONATREMIA"
+    },
+    {
+      "id": "3b9afee8ed8bd5eceee35a86c158c2f870aa65486df4cbe4cd7fd5636750ae33",
+      "type": "HAS_SECTION",
+      "source_id": "workflow:approach-to-hyponatremia",
+      "source_label": "Workflow",
+      "target_id": "section:approach-to-hyponatremia-dosages",
+      "target_label": "Section",
+      "document_id": "ICMR_STW_hyponatremia_2442914b",
+      "guideline_title": "Hyponatremia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_hyponatremia_2442914b",
+        "guideline_title": "Hyponatremia",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "- Drugs"
+      },
+      "source_text": "- Drugs"
+    },
+    {
+      "id": "10b51c9076f8229b22dc5e9e6e69a195db79a4615606417ec2d2868ee364bf61",
+      "type": "HAS_SECTION",
+      "source_id": "workflow:approach-to-hyponatremia",
+      "source_label": "Workflow",
+      "target_id": "section:approach-to-hyponatremia-treatment",
+      "target_label": "Section",
+      "document_id": "ICMR_STW_hyponatremia_2442914b",
+      "guideline_title": "Hyponatremia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_hyponatremia_2442914b",
+        "guideline_title": "Hyponatremia",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "TREATMENT"
+      },
+      "source_text": "TREATMENT"
+    },
+    {
+      "id": "708d24671812800456183ad9b7010a0d6d43de4eb80a2339378a617dcff020fd",
+      "type": "HAS_CHUNK",
+      "source_id": "workflow:approach-to-hyponatremia",
+      "source_label": "Workflow",
+      "target_id": "clinicalchunk:93f0fee50710480dca4b7a6f",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_hyponatremia_2442914b",
+      "guideline_title": "Hyponatremia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_hyponatremia_2442914b",
+        "guideline_title": "Hyponatremia",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Standard Treatment Workﬂow (STW) APPROACH TO HYPONATREMIA ICD-10-E87.1 Renal failure - Nephrotic syndrome - Cirrhosis - Cardiac failure Renal Losses - Diuretic excess - Mineralocorticoid deﬁciency - Salt losing deﬁciency - Bicarbonaturia with renal tubal acidosis and metabolic alkalosis - Ketonuria - Osmotic diuresis - Cerebral salt wasting syndrome Extrarenal Losses - Vomiting - Diarrhea - Third spacing of ﬂuids • Burns • Pancreatitis • Trauma UNa>20 UNa<20 Hypovolemia • Total body water • Tota"
+      },
+      "source_text": "Standard Treatment Workﬂow (STW) APPROACH TO HYPONATREMIA ICD-10-E87.1 Renal failure - Nephrotic syndrome - Cirrhosis - Cardiac failure Renal Losses - Diuretic excess - Mineralocorticoid deﬁciency - Salt losing deﬁciency - Bicarbonaturia with renal tubal acidosis and metabolic alkalosis - Ketonuria - Osmotic diuresis - Cerebral salt wasting syndrome Extrarenal Losses - Vomiting - Diarrhea - Third spacing of ﬂuids • Burns • Pancreatitis • Trauma UNa>20 UNa<20 Hypovolemia • Total body water • Tota"
+    },
+    {
+      "id": "beb7e5d5c33b156be11da84ca53564b5ebf7abaafcd6d2d9db58a0384ff5e03f",
+      "type": "HAS_CHUNK",
+      "source_id": "section:approach-to-hyponatremia-dosages",
+      "source_label": "Section",
+      "target_id": "clinicalchunk:93f0fee50710480dca4b7a6f",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_hyponatremia_2442914b",
+      "guideline_title": "Hyponatremia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_hyponatremia_2442914b",
+        "guideline_title": "Hyponatremia",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Standard Treatment Workﬂow (STW) APPROACH TO HYPONATREMIA ICD-10-E87.1 Renal failure - Nephrotic syndrome - Cirrhosis - Cardiac failure Renal Losses - Diuretic excess - Mineralocorticoid deﬁciency - Salt losing deﬁciency - Bicarbonaturia with renal tubal acidosis and metabolic alkalosis - Ketonuria - Osmotic diuresis - Cerebral salt wasting syndrome Extrarenal Losses - Vomiting - Diarrhea - Third spacing of ﬂuids • Burns • Pancreatitis • Trauma UNa>20 UNa<20 Hypovolemia • Total body water • Tota"
+      },
+      "source_text": "Standard Treatment Workﬂow (STW) APPROACH TO HYPONATREMIA ICD-10-E87.1 Renal failure - Nephrotic syndrome - Cirrhosis - Cardiac failure Renal Losses - Diuretic excess - Mineralocorticoid deﬁciency - Salt losing deﬁciency - Bicarbonaturia with renal tubal acidosis and metabolic alkalosis - Ketonuria - Osmotic diuresis - Cerebral salt wasting syndrome Extrarenal Losses - Vomiting - Diarrhea - Third spacing of ﬂuids • Burns • Pancreatitis • Trauma UNa>20 UNa<20 Hypovolemia • Total body water • Tota"
+    },
+    {
+      "id": "13bc4f3bcf0af6d81101d1323b63b61ee143b762b719e6c8d2469eb8655ac7da",
+      "type": "HAS_CHUNK",
+      "source_id": "section:approach-to-hyponatremia-dosages",
+      "source_label": "Section",
+      "target_id": "clinicalchunk:fa8f6fa0b3aa2c4f5d5f1aae",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_hyponatremia_2442914b",
+      "guideline_title": "Hyponatremia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_hyponatremia_2442914b",
+        "guideline_title": "Hyponatremia",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "a total 4-6m/M, this modest increase is suﬃcient to alleviate severe symptoms. After that corrective guidelines chronic hyponatremia are appropriate Chronic/Unknown ( > 48 hours ) Correction with 3% saline@ 0.5-1ml/kg/hour till resolution of symptoms or until safe Na target Correction* not > 8-10 mM within ﬁrst 24 hours Oral Tolvaptan 15 mg on day one and then 30-60 mg per day if serum Na remains below 135 or rise is less than 5 mmol per 24 hours. 6 -8 hourly monitoring of serum Na to be done Du"
+      },
+      "source_text": "a total 4-6m/M, this modest increase is suﬃcient to alleviate severe symptoms. After that corrective guidelines chronic hyponatremia are appropriate Chronic/Unknown ( > 48 hours ) Correction with 3% saline@ 0.5-1ml/kg/hour till resolution of symptoms or until safe Na target Correction* not > 8-10 mM within ﬁrst 24 hours Oral Tolvaptan 15 mg on day one and then 30-60 mg per day if serum Na remains below 135 or rise is less than 5 mmol per 24 hours. 6 -8 hourly monitoring of serum Na to be done Du"
+    },
+    {
+      "id": "202b9b7c05f1c8dc73abca6a778a6087f2495d93cc1989e11089a5835b43f232",
+      "type": "HAS_CHUNK",
+      "source_id": "section:approach-to-hyponatremia-dosages",
+      "source_label": "Section",
+      "target_id": "clinicalchunk:d09a42b7095c5f32237e4f41",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_hyponatremia_2442914b",
+      "guideline_title": "Hyponatremia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_hyponatremia_2442914b",
+        "guideline_title": "Hyponatremia",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "g/ hr increases serum Na by 1mM/hr) 1 litre of isotonic saline= 154 mM Na *Rapid correction of sodium is not advisable as it may lead to central pontine myelinosis Signiﬁcant sequelae unlikely Assess ECF Volume status Yes Yes No No Is Hyponatremia severe? (<125 mmol/L) This STW has been prepared by national experts of India with feasibility considerations for various levels of healthcare system in the country. These broad guidelines are advisory, and are based on expert opinions and available sc"
+      },
+      "source_text": "g/ hr increases serum Na by 1mM/hr) 1 litre of isotonic saline= 154 mM Na *Rapid correction of sodium is not advisable as it may lead to central pontine myelinosis Signiﬁcant sequelae unlikely Assess ECF Volume status Yes Yes No No Is Hyponatremia severe? (<125 mmol/L) This STW has been prepared by national experts of India with feasibility considerations for various levels of healthcare system in the country. These broad guidelines are advisory, and are based on expert opinions and available sc"
+    },
+    {
+      "id": "da8d60430ceec61f20cf1fa6a8325a7ecfc6a5abcf0ec6abcb236f2e6bbb9677",
+      "type": "HAS_CHUNK",
+      "source_id": "section:approach-to-hyponatremia-dosages",
+      "source_label": "Section",
+      "target_id": "clinicalchunk:28287c7118c2eb664566bc47",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_hyponatremia_2442914b",
+      "guideline_title": "Hyponatremia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_hyponatremia_2442914b",
+        "guideline_title": "Hyponatremia",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "India. — ^ — ^ — ^ — ^ — ^ — ^ Department of Health Research Ministry of Health and Family Welfare, Government of India UNa>20 UNa>20 UNa<20 Intravenous hydration with isotonic normal saline in hypovolemic hyponatremia Treatment of underlying disease in hypervolemic hyponatremia ABBREVIATIONS — ^ — ^ — ^ TREATMENT SIADH: Syndrome of inappropriate antidiuretic hormone secretion UNa : Urinary sodium ECF: Extracellular ﬂuid Na: Sodium July/ 2022"
+      },
+      "source_text": "India. — ^ — ^ — ^ — ^ — ^ — ^ Department of Health Research Ministry of Health and Family Welfare, Government of India UNa>20 UNa>20 UNa<20 Intravenous hydration with isotonic normal saline in hypovolemic hyponatremia Treatment of underlying disease in hypervolemic hyponatremia ABBREVIATIONS — ^ — ^ — ^ TREATMENT SIADH: Syndrome of inappropriate antidiuretic hormone secretion UNa : Urinary sodium ECF: Extracellular ﬂuid Na: Sodium July/ 2022"
+    },
+    {
+      "id": "1e1e7aa11cedcc7b729d70de908b9b021838e0d1b16e450767eb1e3a7891a279",
+      "type": "HAS_CHUNK",
+      "source_id": "section:approach-to-hyponatremia-treatment",
+      "source_label": "Section",
+      "target_id": "clinicalchunk:28287c7118c2eb664566bc47",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_hyponatremia_2442914b",
+      "guideline_title": "Hyponatremia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_hyponatremia_2442914b",
+        "guideline_title": "Hyponatremia",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "India. — ^ — ^ — ^ — ^ — ^ — ^ Department of Health Research Ministry of Health and Family Welfare, Government of India UNa>20 UNa>20 UNa<20 Intravenous hydration with isotonic normal saline in hypovolemic hyponatremia Treatment of underlying disease in hypervolemic hyponatremia ABBREVIATIONS — ^ — ^ — ^ TREATMENT SIADH: Syndrome of inappropriate antidiuretic hormone secretion UNa : Urinary sodium ECF: Extracellular ﬂuid Na: Sodium July/ 2022"
+      },
+      "source_text": "India. — ^ — ^ — ^ — ^ — ^ — ^ Department of Health Research Ministry of Health and Family Welfare, Government of India UNa>20 UNa>20 UNa<20 Intravenous hydration with isotonic normal saline in hypovolemic hyponatremia Treatment of underlying disease in hypervolemic hyponatremia ABBREVIATIONS — ^ — ^ — ^ TREATMENT SIADH: Syndrome of inappropriate antidiuretic hormone secretion UNa : Urinary sodium ECF: Extracellular ﬂuid Na: Sodium July/ 2022"
+    },
+    {
+      "id": "b018972b2aae948633a0142854b9e6ff9340c8e1c77370f8cb4f0c0937153669",
+      "type": "SUPPORTED_BY",
+      "source_id": "icd10code:e87-1",
+      "source_label": "ICD10Code",
+      "target_id": "clinicalchunk:93f0fee50710480dca4b7a6f",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_hyponatremia_2442914b",
+      "guideline_title": "Hyponatremia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_hyponatremia_2442914b",
+        "guideline_title": "Hyponatremia",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "ICD-10-E87.1"
+      },
+      "source_text": "ICD-10-E87.1"
+    },
+    {
+      "id": "0cbecc7a4739a687b97b613d9fe4a059d69daa2b305b2eff4f17aff6066761d0",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:93f0fee50710480dca4b7a6f",
+      "source_label": "ClinicalChunk",
+      "target_id": "icd10code:e87-1",
+      "target_label": "ICD10Code",
+      "document_id": "ICMR_STW_hyponatremia_2442914b",
+      "guideline_title": "Hyponatremia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_hyponatremia_2442914b",
+        "guideline_title": "Hyponatremia",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "ICD-10-E87.1"
+      },
+      "source_text": "ICD-10-E87.1"
+    },
+    {
+      "id": "87f32a0a7e8b279c504a7a69ce6944c6967d5a324e349a931a499ff0ed6efbf5",
+      "type": "MENTIONS",
+      "source_id": "disease:approach-to-hyponatremia",
+      "source_label": "Disease",
+      "target_id": "icd10code:e87-1",
+      "target_label": "ICD10Code",
+      "document_id": "ICMR_STW_hyponatremia_2442914b",
+      "guideline_title": "Hyponatremia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_hyponatremia_2442914b",
+        "guideline_title": "Hyponatremia",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "ICD-10-E87.1"
+      },
+      "source_text": "ICD-10-E87.1"
+    },
+    {
+      "id": "64e0c6585024a2a25ae96e9939e45c5a9a0f4ca8f81e614dd66c7f986b4fca5a",
+      "type": "SUPPORTED_BY",
+      "source_id": "symptom:vomiting",
+      "source_label": "Symptom",
+      "target_id": "clinicalchunk:93f0fee50710480dca4b7a6f",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_hyponatremia_2442914b",
+      "guideline_title": "Hyponatremia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_hyponatremia_2442914b",
+        "guideline_title": "Hyponatremia",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Vomiting"
+      },
+      "source_text": "Vomiting"
+    },
+    {
+      "id": "481c1a0e864c148633c39a8bf6228215c90fb208f6aef425989c4f0b16e7f8d2",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:93f0fee50710480dca4b7a6f",
+      "source_label": "ClinicalChunk",
+      "target_id": "symptom:vomiting",
+      "target_label": "Symptom",
+      "document_id": "ICMR_STW_hyponatremia_2442914b",
+      "guideline_title": "Hyponatremia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_hyponatremia_2442914b",
+        "guideline_title": "Hyponatremia",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Vomiting"
+      },
+      "source_text": "Vomiting"
+    },
+    {
+      "id": "6ff00e5ea3e65118004b7aae299344e707ca3930dfed30351bc0312a7fbddfe3",
+      "type": "HAS_SYMPTOM",
+      "source_id": "disease:approach-to-hyponatremia",
+      "source_label": "Disease",
+      "target_id": "symptom:vomiting",
+      "target_label": "Symptom",
+      "document_id": "ICMR_STW_hyponatremia_2442914b",
+      "guideline_title": "Hyponatremia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_hyponatremia_2442914b",
+        "guideline_title": "Hyponatremia",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Vomiting"
+      },
+      "source_text": "Vomiting"
+    },
+    {
+      "id": "c0b6458381ac199e17d784e9f5689ae1610038bc8a5b27ea40c29e975d0ed466",
+      "type": "SUPPORTED_BY",
+      "source_id": "symptom:diarrhoea",
+      "source_label": "Symptom",
+      "target_id": "clinicalchunk:93f0fee50710480dca4b7a6f",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_hyponatremia_2442914b",
+      "guideline_title": "Hyponatremia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_hyponatremia_2442914b",
+        "guideline_title": "Hyponatremia",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Diarrhea"
+      },
+      "source_text": "Diarrhea"
+    },
+    {
+      "id": "bce5fb6359b3740990a500fa612fff03c8980f91deebf8828cb7e527847b1e3c",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:93f0fee50710480dca4b7a6f",
+      "source_label": "ClinicalChunk",
+      "target_id": "symptom:diarrhoea",
+      "target_label": "Symptom",
+      "document_id": "ICMR_STW_hyponatremia_2442914b",
+      "guideline_title": "Hyponatremia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_hyponatremia_2442914b",
+        "guideline_title": "Hyponatremia",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Diarrhea"
+      },
+      "source_text": "Diarrhea"
+    },
+    {
+      "id": "2b4c58d6883f4b5c19c935f9e41d93db1996f596bd0a59476f169958dd8f9eab",
+      "type": "HAS_SYMPTOM",
+      "source_id": "disease:approach-to-hyponatremia",
+      "source_label": "Disease",
+      "target_id": "symptom:diarrhoea",
+      "target_label": "Symptom",
+      "document_id": "ICMR_STW_hyponatremia_2442914b",
+      "guideline_title": "Hyponatremia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_hyponatremia_2442914b",
+        "guideline_title": "Hyponatremia",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Diarrhea"
+      },
+      "source_text": "Diarrhea"
+    },
+    {
+      "id": "9cbcfd95949b2774ecef4878b8d7e67ed24116645e1c5ce31df8fd96414c0e0b",
+      "type": "SUPPORTED_BY",
+      "source_id": "clinicalfinding:oedema",
+      "source_label": "ClinicalFinding",
+      "target_id": "clinicalchunk:93f0fee50710480dca4b7a6f",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_hyponatremia_2442914b",
+      "guideline_title": "Hyponatremia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_hyponatremia_2442914b",
+        "guideline_title": "Hyponatremia",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Euvolemia (No edema)"
+      },
+      "source_text": "Euvolemia (No edema)"
+    },
+    {
+      "id": "4a27695662334570969bea97fbf7aed92968c52c16073aa61c1ad7caf6a82f59",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:93f0fee50710480dca4b7a6f",
+      "source_label": "ClinicalChunk",
+      "target_id": "clinicalfinding:oedema",
+      "target_label": "ClinicalFinding",
+      "document_id": "ICMR_STW_hyponatremia_2442914b",
+      "guideline_title": "Hyponatremia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_hyponatremia_2442914b",
+        "guideline_title": "Hyponatremia",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Euvolemia (No edema)"
+      },
+      "source_text": "Euvolemia (No edema)"
+    },
+    {
+      "id": "eb3e8dd1a5439fd3712a6967e063389183dbdc6678019ddef267a5ed38c76927",
+      "type": "HAS_FINDING",
+      "source_id": "disease:approach-to-hyponatremia",
+      "source_label": "Disease",
+      "target_id": "clinicalfinding:oedema",
+      "target_label": "ClinicalFinding",
+      "document_id": "ICMR_STW_hyponatremia_2442914b",
+      "guideline_title": "Hyponatremia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_hyponatremia_2442914b",
+        "guideline_title": "Hyponatremia",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Euvolemia (No edema)"
+      },
+      "source_text": "Euvolemia (No edema)"
+    },
+    {
+      "id": "1d0a498d7f938d0d8590c2dbaf125ea1bcadc54a74aa8e21fd713e4850d1f486",
+      "type": "SUPPORTED_BY",
+      "source_id": "medication:siadh",
+      "source_label": "Medication",
+      "target_id": "clinicalchunk:93f0fee50710480dca4b7a6f",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_hyponatremia_2442914b",
+      "guideline_title": "Hyponatremia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_hyponatremia_2442914b",
+        "guideline_title": "Hyponatremia",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "- SIADH"
+      },
+      "source_text": "- SIADH"
+    },
+    {
+      "id": "f12f76b7f167460574416af578b629dafb10918442b953a3039c3f8313807a80",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:93f0fee50710480dca4b7a6f",
+      "source_label": "ClinicalChunk",
+      "target_id": "medication:siadh",
+      "target_label": "Medication",
+      "document_id": "ICMR_STW_hyponatremia_2442914b",
+      "guideline_title": "Hyponatremia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_hyponatremia_2442914b",
+        "guideline_title": "Hyponatremia",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "- SIADH"
+      },
+      "source_text": "- SIADH"
+    },
+    {
+      "id": "4138b54037cfe01baa27f3a4f6af051813f0323f5c663112537ceee20fcba201",
+      "type": "TREATED_WITH",
+      "source_id": "disease:approach-to-hyponatremia",
+      "source_label": "Disease",
+      "target_id": "medication:siadh",
+      "target_label": "Medication",
+      "document_id": "ICMR_STW_hyponatremia_2442914b",
+      "guideline_title": "Hyponatremia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_hyponatremia_2442914b",
+        "guideline_title": "Hyponatremia",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "- SIADH"
+      },
+      "source_text": "- SIADH"
+    },
+    {
+      "id": "4462ab19b65ac37be422c82c079ff89838fbd7dd995645c3dcbaad3cf3cacbd2",
+      "type": "SUPPORTED_BY",
+      "source_id": "medication:total-body-water",
+      "source_label": "Medication",
+      "target_id": "clinicalchunk:93f0fee50710480dca4b7a6f",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_hyponatremia_2442914b",
+      "guideline_title": "Hyponatremia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_hyponatremia_2442914b",
+        "guideline_title": "Hyponatremia",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Total body water"
+      },
+      "source_text": "• Total body water"
+    },
+    {
+      "id": "4ac158e5c48f0b757bd17fabbe1409c210b9aab8b5de595284d0488be68f1cd8",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:93f0fee50710480dca4b7a6f",
+      "source_label": "ClinicalChunk",
+      "target_id": "medication:total-body-water",
+      "target_label": "Medication",
+      "document_id": "ICMR_STW_hyponatremia_2442914b",
+      "guideline_title": "Hyponatremia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_hyponatremia_2442914b",
+        "guideline_title": "Hyponatremia",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Total body water"
+      },
+      "source_text": "• Total body water"
+    },
+    {
+      "id": "8ce7d0032ae7270b5668553bdd90f62655a6d080349a1f7b2699732358da1048",
+      "type": "TREATED_WITH",
+      "source_id": "disease:approach-to-hyponatremia",
+      "source_label": "Disease",
+      "target_id": "medication:total-body-water",
+      "target_label": "Medication",
+      "document_id": "ICMR_STW_hyponatremia_2442914b",
+      "guideline_title": "Hyponatremia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_hyponatremia_2442914b",
+        "guideline_title": "Hyponatremia",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Total body water"
+      },
+      "source_text": "• Total body water"
+    },
+    {
+      "id": "e379d40fbbfeb06190490bf3a8467f4602de4342884ac0cb1b70bd24d46e8681",
+      "type": "SUPPORTED_BY",
+      "source_id": "medication:total-body-sodium",
+      "source_label": "Medication",
+      "target_id": "clinicalchunk:93f0fee50710480dca4b7a6f",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_hyponatremia_2442914b",
+      "guideline_title": "Hyponatremia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_hyponatremia_2442914b",
+        "guideline_title": "Hyponatremia",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Total body sodium"
+      },
+      "source_text": "• Total body sodium"
+    },
+    {
+      "id": "a11f35f50ec9b9a3409722ae7f8e1a1f624812af5a3cd8ba3c4f383178db7d3a",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:93f0fee50710480dca4b7a6f",
+      "source_label": "ClinicalChunk",
+      "target_id": "medication:total-body-sodium",
+      "target_label": "Medication",
+      "document_id": "ICMR_STW_hyponatremia_2442914b",
+      "guideline_title": "Hyponatremia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_hyponatremia_2442914b",
+        "guideline_title": "Hyponatremia",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Total body sodium"
+      },
+      "source_text": "• Total body sodium"
+    },
+    {
+      "id": "f92ba52bfe7b366c04ff04bc92c811a9c5aec7a2310bebffb35c4ebe2b27d430",
+      "type": "TREATED_WITH",
+      "source_id": "disease:approach-to-hyponatremia",
+      "source_label": "Disease",
+      "target_id": "medication:total-body-sodium",
+      "target_label": "Medication",
+      "document_id": "ICMR_STW_hyponatremia_2442914b",
+      "guideline_title": "Hyponatremia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_hyponatremia_2442914b",
+        "guideline_title": "Hyponatremia",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Total body sodium"
+      },
+      "source_text": "• Total body sodium"
+    },
+    {
+      "id": "b7fcec6b4f2f082f93972bdd62cefbe91b3d4342adae81fb0add4f3b8fc4dbd9",
+      "type": "SUPPORTED_BY",
+      "source_id": "symptom:headache",
+      "source_label": "Symptom",
+      "target_id": "clinicalchunk:fa8f6fa0b3aa2c4f5d5f1aae",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_hyponatremia_2442914b",
+      "guideline_title": "Hyponatremia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_hyponatremia_2442914b",
+        "guideline_title": "Hyponatremia",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Headache, irritability, difficulty in"
+      },
+      "source_text": "Headache, irritability, difficulty in"
+    },
+    {
+      "id": "e034304cb996680ae6c3057d3f0335ab53683d4991c59dca21ca4f5b4bfb3326",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:fa8f6fa0b3aa2c4f5d5f1aae",
+      "source_label": "ClinicalChunk",
+      "target_id": "symptom:headache",
+      "target_label": "Symptom",
+      "document_id": "ICMR_STW_hyponatremia_2442914b",
+      "guideline_title": "Hyponatremia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_hyponatremia_2442914b",
+        "guideline_title": "Hyponatremia",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Headache, irritability, difficulty in"
+      },
+      "source_text": "Headache, irritability, difficulty in"
+    },
+    {
+      "id": "78e6ed4d94ebbac098da44fc3bc0f54e4c752479269b8b7641b8b995b7c053bb",
+      "type": "HAS_SYMPTOM",
+      "source_id": "disease:approach-to-hyponatremia",
+      "source_label": "Disease",
+      "target_id": "symptom:headache",
+      "target_label": "Symptom",
+      "document_id": "ICMR_STW_hyponatremia_2442914b",
+      "guideline_title": "Hyponatremia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_hyponatremia_2442914b",
+        "guideline_title": "Hyponatremia",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Headache, irritability, difficulty in"
+      },
+      "source_text": "Headache, irritability, difficulty in"
+    },
+    {
+      "id": "ad4a49ebe35bdcc6b3ae5854bdedb2ee5c681b13b5526278d35d5c7a1fc515eb",
+      "type": "SUPPORTED_BY",
+      "source_id": "clinicalfinding:respiratory-distress",
+      "source_label": "ClinicalFinding",
+      "target_id": "clinicalchunk:fa8f6fa0b3aa2c4f5d5f1aae",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_hyponatremia_2442914b",
+      "guideline_title": "Hyponatremia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_hyponatremia_2442914b",
+        "guideline_title": "Hyponatremia",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "respiratory distress, unstable gait/ falls"
+      },
+      "source_text": "respiratory distress, unstable gait/ falls"
+    },
+    {
+      "id": "a23a4b183d562a7637a20baba3ba6113331d4ac33ca2e54e9e66c9edfa21d224",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:fa8f6fa0b3aa2c4f5d5f1aae",
+      "source_label": "ClinicalChunk",
+      "target_id": "clinicalfinding:respiratory-distress",
+      "target_label": "ClinicalFinding",
+      "document_id": "ICMR_STW_hyponatremia_2442914b",
+      "guideline_title": "Hyponatremia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_hyponatremia_2442914b",
+        "guideline_title": "Hyponatremia",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "respiratory distress, unstable gait/ falls"
+      },
+      "source_text": "respiratory distress, unstable gait/ falls"
+    },
+    {
+      "id": "e67e724e50b4c989ded5e1f82ea6ecb0261eb1787ab3128d0d32b9fd17582ebc",
+      "type": "HAS_FINDING",
+      "source_id": "disease:approach-to-hyponatremia",
+      "source_label": "Disease",
+      "target_id": "clinicalfinding:respiratory-distress",
+      "target_label": "ClinicalFinding",
+      "document_id": "ICMR_STW_hyponatremia_2442914b",
+      "guideline_title": "Hyponatremia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_hyponatremia_2442914b",
+        "guideline_title": "Hyponatremia",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "respiratory distress, unstable gait/ falls"
+      },
+      "source_text": "respiratory distress, unstable gait/ falls"
+    }
+  ]
+}

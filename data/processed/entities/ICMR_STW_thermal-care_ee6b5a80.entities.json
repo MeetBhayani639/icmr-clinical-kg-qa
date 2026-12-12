@@ -1,0 +1,1247 @@
+{
+  "document_id": "ICMR_STW_thermal-care_ee6b5a80",
+  "guideline_title": "Thermal Care",
+  "source_checksum": "9df8217c91474c7fa21c7a8fbb41dbf40b2efe77899d7e36ebd7e828228c1b4c",
+  "extraction_method": "rule_nlp_extracted",
+  "node_count": 22,
+  "relationship_count": 38,
+  "nodes": [
+    {
+      "id": "guideline:thermal-care",
+      "label": "Guideline",
+      "name": "Thermal Care",
+      "document_id": "ICMR_STW_thermal-care_ee6b5a80",
+      "guideline_title": "Thermal Care",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_thermal-care_ee6b5a80",
+          "guideline_title": "Thermal Care",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Thermal Care"
+        }
+      ],
+      "properties": {
+        "source_url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1726568617_thermal_care_newborn.pdf",
+        "original_filename": "ICMR_STW_thermal-care_ee6b5a80.pdf",
+        "specialty": "Neonatology"
+      }
+    },
+    {
+      "id": "organization:department-of-health-research",
+      "label": "Organization",
+      "name": "Department of Health Research",
+      "document_id": "ICMR_STW_thermal-care_ee6b5a80",
+      "guideline_title": "Thermal Care",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_thermal-care_ee6b5a80",
+          "guideline_title": "Thermal Care",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "©Department of Health Research, Ministry of Health & Family Welfare, Government of India."
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "disease:thermal-care-of-newborn",
+      "label": "Disease",
+      "name": "THERMAL CARE OF NEWBORN",
+      "document_id": "ICMR_STW_thermal-care_ee6b5a80",
+      "guideline_title": "Thermal Care",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_thermal-care_ee6b5a80",
+          "guideline_title": "Thermal Care",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "THERMAL CARE OF NEWBORN"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "workflow:thermal-care-of-newborn",
+      "label": "Workflow",
+      "name": "THERMAL CARE OF NEWBORN",
+      "document_id": "ICMR_STW_thermal-care_ee6b5a80",
+      "guideline_title": "Thermal Care",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_thermal-care_ee6b5a80",
+          "guideline_title": "Thermal Care",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "THERMAL CARE OF NEWBORN"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "clinicalchunk:4442c19dae306c2f2a935cf5",
+      "label": "ClinicalChunk",
+      "name": "Standard Treatment Workflow (STW) THERMAL CARE OF NEWBORN ICD-10-P81.8 HYPOTHERMIA IN NEWBORNS INCREASES MORTALITY. PREVENT HYPOTHERMIA - MAINTAIN WARM CHAIN NO YES YES MILD HYPOTHERMIA: 36 °C- 36.4 °C SEVERE HYPOTHERMIA: <32 °C MODERATE HYPOTHERMIA: 32 °C- 35.9 °C PREVENTION OF HYPOTHERMIA- MAINTENANCE OF WARM CHAIN HYPERTHERMIA REFERENCES DELIVERY ROOM (DR) • Radiant warmer is must in Neonatal Care Corner • Area should be air draught free • All DRs should have room thermometer • Maintain DR temperature >25 °C • Switch on radiant warmer 20-30 minutes before delivery • Radiant warmer should be in manual mode with heater output being 100% • Pre-warm two to three sterile towels by keeping them under radiant warmer for 20 minutes • Practice early skin-to-skin contact for stable neonates for 1 hour or at least till first breastfeeding • Dry newborn immediately after birth • Remove wet linen im",
+      "document_id": "ICMR_STW_thermal-care_ee6b5a80",
+      "guideline_title": "Thermal Care",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_thermal-care_ee6b5a80",
+          "guideline_title": "Thermal Care",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Standard Treatment Workﬂow (STW) THERMAL CARE OF NEWBORN ICD-10-P81.8 HYPOTHERMIA IN NEWBORNS INCREASES MORTALITY. PREVENT HYPOTHERMIA - MAINTAIN WARM CHAIN NO YES YES MILD HYPOTHERMIA: 36 °C- 36.4 °C SEVERE HYPOTHERMIA: <32 °C MODERATE HYPOTHERMIA: 32 °C- 35.9 °C PREVENTION OF HYPOTHERMIA- MAINTENANCE OF WARM CHAIN HYPERTHERMIA REFERENCES DELIVERY ROOM (DR) • Radiant warmer is must in Neonatal Care Corner • Area should be air draught free • All DRs should have room thermometer • Maintain DR tem"
+        }
+      ],
+      "properties": {
+        "text": "Standard Treatment Workﬂow (STW) THERMAL CARE OF NEWBORN ICD-10-P81.8 HYPOTHERMIA IN NEWBORNS INCREASES MORTALITY. PREVENT HYPOTHERMIA - MAINTAIN WARM CHAIN NO YES YES MILD HYPOTHERMIA: 36 °C- 36.4 °C SEVERE HYPOTHERMIA: <32 °C MODERATE HYPOTHERMIA: 32 °C- 35.9 °C PREVENTION OF HYPOTHERMIA- MAINTENANCE OF WARM CHAIN HYPERTHERMIA REFERENCES DELIVERY ROOM (DR) • Radiant warmer is must in Neonatal Care Corner • Area should be air draught free • All DRs should have room thermometer • Maintain DR temperature >25 °C • Switch on radiant warmer 20-30 minutes before delivery • Radiant warmer should be in manual mode with heater output being 100% • Pre-warm two to three sterile towels by keeping them under radiant warmer for 20 minutes • Practice early skin-to-skin contact for stable neonates for 1 hour or at least till ﬁrst breastfeeding • Dry newborn immediately after birth • Remove wet linen im",
+        "status": "extracted"
+      }
+    },
+    {
+      "id": "clinicalchunk:10d7bd8e918d990ddd9245ef",
+      "label": "ClinicalChunk",
+      "name": "mediately • Weighing and checking temperature should be done after breastfeeding • Check for possible cause of hypothermia • Assess for risk factors & clinical features of sepsis (Refer to sepsis STW) • Check room temperature 36.0-36.4 oC Mild hypothermia >37.5 oC Hyperthermia REGULARLY MONITOR TEMPERATURE AND DOCUMENT Temperature measurement for neonates is mandatory in the given settings to diagnose hypothermia July/ 2020 Continuous monitoring for all babies nursed in radiant warmer/ incubator At-risk neonates staying with mother e.g. - LBW, preterms - every 4 hourly At the time of admission Prior to and during transport Delivery room - in the first hour after delivery POSTNATAL WARDS • Cover neonate adequately • Practice rooming-in 24x7 • Avoid air draughts by closing windows, doors, and switching off fans and air conditioners • Start Kangaroo Mother Care (KMC) as early as possible for",
+      "document_id": "ICMR_STW_thermal-care_ee6b5a80",
+      "guideline_title": "Thermal Care",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_thermal-care_ee6b5a80",
+          "guideline_title": "Thermal Care",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "mediately • Weighing and checking temperature should be done after breastfeeding • Check for possible cause of hypothermia • Assess for risk factors & clinical features of sepsis (Refer to sepsis STW) • Check room temperature 36.0-36.4 ºC Mild hypothermia >37.5 ºC Hyperthermia REGULARLY MONITOR TEMPERATURE AND DOCUMENT Temperature measurement for neonates is mandatory in the given settings to diagnose hypothermia July/ 2020 Continuous monitoring for all babies nursed in radiant warmer/ incubator"
+        }
+      ],
+      "properties": {
+        "text": "mediately • Weighing and checking temperature should be done after breastfeeding • Check for possible cause of hypothermia • Assess for risk factors & clinical features of sepsis (Refer to sepsis STW) • Check room temperature 36.0-36.4 ºC Mild hypothermia >37.5 ºC Hyperthermia REGULARLY MONITOR TEMPERATURE AND DOCUMENT Temperature measurement for neonates is mandatory in the given settings to diagnose hypothermia July/ 2020 Continuous monitoring for all babies nursed in radiant warmer/ incubator At-risk neonates staying with mother e.g. - LBW, preterms - every 4 hourly At the time of admission Prior to and during transport Delivery room - in the ﬁrst hour after delivery POSTNATAL WARDS • Cover neonate adequately • Practice rooming-in 24x7 • Avoid air draughts by closing windows, doors, and switching off fans and air conditioners • Start Kangaroo Mother Care (KMC) as early as possible for",
+        "status": "extracted"
+      }
+    },
+    {
+      "id": "clinicalchunk:24ba23a405f47713615e8f14",
+      "label": "ClinicalChunk",
+      "name": "eligible neonate • Promote exclusive breastfeeding • Delay bath till after discharge • Remove wet clothes as early as possible • Educate mother regarding identification of hypothermia using touch method WARM CHAIN DURING TRANSPORT Without external heat source: • A fully wrapped neonate with cap can be transported in an adult’s arms in a closed vehicle • Neonate can be transported in skin-to-skin contact • Ensure that the neonate is in upright position and covered snuggly with the person’s clothes and a blanket With external heat source: • A thermal mattress or a transport incubator • Indigenous insulated boxes can be used in resource-limited settings • No neonate should be placed naked in a trolley or bed without an external heat source • Neonates may become hyperthermic due to high environmental temperature and/ or overclothing • Differentiate from sepsis: If both trunk & extremities ar",
+      "document_id": "ICMR_STW_thermal-care_ee6b5a80",
+      "guideline_title": "Thermal Care",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_thermal-care_ee6b5a80",
+          "guideline_title": "Thermal Care",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "eligible neonate • Promote exclusive breastfeeding • Delay bath till after discharge • Remove wet clothes as early as possible • Educate mother regarding identiﬁcation of hypothermia using touch method WARM CHAIN DURING TRANSPORT Without external heat source: • A fully wrapped neonate with cap can be transported in an adult’s arms in a closed vehicle • Neonate can be transported in skin-to-skin contact • Ensure that the neonate is in upright position and covered snuggly with the person’s clothes"
+        }
+      ],
+      "properties": {
+        "text": "eligible neonate • Promote exclusive breastfeeding • Delay bath till after discharge • Remove wet clothes as early as possible • Educate mother regarding identiﬁcation of hypothermia using touch method WARM CHAIN DURING TRANSPORT Without external heat source: • A fully wrapped neonate with cap can be transported in an adult’s arms in a closed vehicle • Neonate can be transported in skin-to-skin contact • Ensure that the neonate is in upright position and covered snuggly with the person’s clothes and a blanket With external heat source: • A thermal mattress or a transport incubator • Indigenous insulated boxes can be used in resource-limited settings • No neonate should be placed naked in a trolley or bed without an external heat source • Neonates may become hyperthermic due to high environmental temperature and/ or overclothing • Differentiate from sepsis: If both trunk & extremities ar",
+        "status": "extracted"
+      }
+    },
+    {
+      "id": "clinicalchunk:5ccee1ee312bfb13f79ea9bf",
+      "label": "ClinicalChunk",
+      "name": "e hot, an environmental cause is likely. If trunk is hot & extremities are cold, consider sepsis • If baby is hyperthermic, move to cooler environment and decrease clothing. Ensure adequate breastfeeding and check weight loss • If still hyperthermic, needs further evaluation 1. World Health Organization. Maternal Health and Safe Motherhood Programme & Meeting of Technical Working Group on Thermal Control of the Newborn (1992 :Geneva, Switzerland). (1993). Thermal control of the newborn : a practical guide. World Health Organization. https://apps.who.int/iris/handle/10665/60042 STANDARD TECHNIQUE FOR MEASUREMENT OF TEMPERATURE • Use a standard digital thermometer • Place the tip in the neonate’s axilla keeping it parallel to the neonate’s trunk • Read once the beep sound is heard This STW has been prepared by national experts of India with feasibility considerations for various levels of",
+      "document_id": "ICMR_STW_thermal-care_ee6b5a80",
+      "guideline_title": "Thermal Care",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_thermal-care_ee6b5a80",
+          "guideline_title": "Thermal Care",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "e hot, an environmental cause is likely. If trunk is hot & extremities are cold, consider sepsis • If baby is hyperthermic, move to cooler environment and decrease clothing. Ensure adequate breastfeeding and check weight loss • If still hyperthermic, needs further evaluation 1. World Health Organization. Maternal Health and Safe Motherhood Programme & Meeting of Technical Working Group on Thermal Control of the Newborn (1992 :Geneva, Switzerland). (1993). Thermal control of the newborn : a pract"
+        }
+      ],
+      "properties": {
+        "text": "e hot, an environmental cause is likely. If trunk is hot & extremities are cold, consider sepsis • If baby is hyperthermic, move to cooler environment and decrease clothing. Ensure adequate breastfeeding and check weight loss • If still hyperthermic, needs further evaluation 1. World Health Organization. Maternal Health and Safe Motherhood Programme & Meeting of Technical Working Group on Thermal Control of the Newborn (1992 :Geneva, Switzerland). (1993). Thermal control of the newborn : a practical guide. World Health Organization. https://apps.who.int/iris/handle/10665/60042 STANDARD TECHNIQUE FOR MEASUREMENT OF TEMPERATURE • Use a standard digital thermometer • Place the tip in the neonate’s axilla keeping it parallel to the neonate’s trunk • Read once the beep sound is heard This STW has been prepared by national experts of India with feasibility considerations for various levels of",
+        "status": "extracted"
+      }
+    },
+    {
+      "id": "clinicalchunk:4a45f7fb893997b607150d09",
+      "label": "ClinicalChunk",
+      "name": "healthcare system in the country. These broad guidelines are advisory, and are based on expert opinions and available scientific evidence. There may be variations in the management of an individual patient based on his/her specific condition, as decided by the treating physician. There will be no indemnity for direct or indirect consequences. Kindly visit the website of DHR for more information: (stw.icmr.org.in) for more information. ©Department of Health Research, Ministry of Health & Family Welfare, Government of India. • Ensure room temperature 25-28 °C • Provide skin-to-skin (STS) contact • Continue breastfeeding • If sick, nurse under radiant warmer • RECHECK TEMPERATURE IN 1 HOUR: • If normal, wrap properly • If still <36.5 °C then treat as moderate hypothermia • Nurse under radiant warmer in servo mode with temperature probe attached to neonate • Continue skin-to-skin contact till",
+      "document_id": "ICMR_STW_thermal-care_ee6b5a80",
+      "guideline_title": "Thermal Care",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_thermal-care_ee6b5a80",
+          "guideline_title": "Thermal Care",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "healthcare system in the country. These broad guidelines are advisory, and are based on expert opinions and available scientiﬁc evidence. There may be variations in the management of an individual patient based on his/her speciﬁc condition, as decided by the treating physician. There will be no indemnity for direct or indirect consequences. Kindly visit the website of DHR for more information: (stw.icmr.org.in) for more information. ©Department of Health Research, Ministry of Health & Family Wel"
+        }
+      ],
+      "properties": {
+        "text": "healthcare system in the country. These broad guidelines are advisory, and are based on expert opinions and available scientiﬁc evidence. There may be variations in the management of an individual patient based on his/her speciﬁc condition, as decided by the treating physician. There will be no indemnity for direct or indirect consequences. Kindly visit the website of DHR for more information: (stw.icmr.org.in) for more information. ©Department of Health Research, Ministry of Health & Family Welfare, Government of India. • Ensure room temperature 25-28 °C • Provide skin-to-skin (STS) contact • Continue breastfeeding • If sick, nurse under radiant warmer • RECHECK TEMPERATURE IN 1 HOUR: • If normal, wrap properly • If still <36.5 °C then treat as moderate hypothermia • Nurse under radiant warmer in servo mode with temperature probe attached to neonate • Continue skin-to-skin contact till",
+        "status": "extracted"
+      }
+    },
+    {
+      "id": "clinicalchunk:490af48a0274b3f22b6ad7eb",
+      "label": "ClinicalChunk",
+      "name": "warmer is available ensuring mother-neonate dyad is covered with pre-warmed linen • Start O2 if SpO2<91% • Check blood sugar, if <45 mg/dL then follow STW on Hypoglycemia • Recheck temperature every 15 minutes till it normalizes • Continue feeding if stable and abdominal examination is normal • Manage as per moderate hypothermia • Make nil per oral • Start IV fluids (refer to STW on Feeds and fluids) • Give Inj. Vitamin K • Refer to higher centre if develops shock or respiratory failure (refer to STW on Neonatal Transport) Early skin-to-skin contact Adequate clothing & rooming-in Kangaroo Mother Care Radiant warmer Is it <36.5 °C? Department of Health Research Ministry of Health and Family Welfare, Government of India 36.5 to 37.5 oC Normal 32-35.9 oC Moderate Hypothermia <32.0oC Severe Hypothermia",
+      "document_id": "ICMR_STW_thermal-care_ee6b5a80",
+      "guideline_title": "Thermal Care",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_thermal-care_ee6b5a80",
+          "guideline_title": "Thermal Care",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "warmer is available ensuring mother-neonate dyad is covered with pre-warmed linen • Start O2 if SpO2<91% • Check blood sugar, if <45 mg/dL then follow STW on Hypoglycemia • Recheck temperature every 15 minutes till it normalizes • Continue feeding if stable and abdominal examination is normal • Manage as per moderate hypothermia • Make nil per oral • Start IV ﬂuids (refer to STW on Feeds and ﬂuids) • Give Inj. Vitamin K • Refer to higher centre if develops shock or respiratory failure (refer to "
+        }
+      ],
+      "properties": {
+        "text": "warmer is available ensuring mother-neonate dyad is covered with pre-warmed linen • Start O2 if SpO2<91% • Check blood sugar, if <45 mg/dL then follow STW on Hypoglycemia • Recheck temperature every 15 minutes till it normalizes • Continue feeding if stable and abdominal examination is normal • Manage as per moderate hypothermia • Make nil per oral • Start IV ﬂuids (refer to STW on Feeds and ﬂuids) • Give Inj. Vitamin K • Refer to higher centre if develops shock or respiratory failure (refer to STW on Neonatal Transport) Early skin-to-skin contact Adequate clothing & rooming-in Kangaroo Mother Care Radiant warmer Is it <36.5 °C? Department of Health Research Ministry of Health and Family Welfare, Government of India 36.5 to 37.5 ºC Normal 32-35.9 ºC Moderate Hypothermia <32.0ºC Severe Hypothermia",
+        "status": "extracted"
+      }
+    },
+    {
+      "id": "icd10code:p81-8",
+      "label": "ICD10Code",
+      "name": "P81.8",
+      "document_id": "ICMR_STW_thermal-care_ee6b5a80",
+      "guideline_title": "Thermal Care",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_thermal-care_ee6b5a80",
+          "guideline_title": "Thermal Care",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "ICD-10-P81.8"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "treatment:breastfeeding",
+      "label": "Treatment",
+      "name": "breastfeeding",
+      "document_id": "ICMR_STW_thermal-care_ee6b5a80",
+      "guideline_title": "Thermal Care",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_thermal-care_ee6b5a80",
+          "guideline_title": "Thermal Care",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "for 1 hour or at least till first breastfeeding"
+        },
+        {
+          "document_id": "ICMR_STW_thermal-care_ee6b5a80",
+          "guideline_title": "Thermal Care",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "after breastfeeding"
+        },
+        {
+          "document_id": "ICMR_STW_thermal-care_ee6b5a80",
+          "guideline_title": "Thermal Care",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Promote exclusive breastfeeding"
+        },
+        {
+          "document_id": "ICMR_STW_thermal-care_ee6b5a80",
+          "guideline_title": "Thermal Care",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "If baby is hyperthermic, move to cooler environment and decrease clothing. Ensure adequate breastfeeding and check weight loss"
+        },
+        {
+          "document_id": "ICMR_STW_thermal-care_ee6b5a80",
+          "guideline_title": "Thermal Care",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Continue breastfeeding"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "disease:sepsis",
+      "label": "Disease",
+      "name": "sepsis",
+      "document_id": "ICMR_STW_thermal-care_ee6b5a80",
+      "guideline_title": "Thermal Care",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_thermal-care_ee6b5a80",
+          "guideline_title": "Thermal Care",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Assess for risk factors & clinical features of sepsis (Refer to sepsis STW)"
+        },
+        {
+          "document_id": "ICMR_STW_thermal-care_ee6b5a80",
+          "guideline_title": "Thermal Care",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Differentiate from sepsis: If both trunk & extremities are hot, an environmental cause is likely. If trunk is hot & extremities are cold, consider sepsis"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "symptom:weight-loss",
+      "label": "Symptom",
+      "name": "weight loss",
+      "document_id": "ICMR_STW_thermal-care_ee6b5a80",
+      "guideline_title": "Thermal Care",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_thermal-care_ee6b5a80",
+          "guideline_title": "Thermal Care",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "If baby is hyperthermic, move to cooler environment and decrease clothing. Ensure adequate breastfeeding and check weight loss"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "diagnostictest:pulse-oximetry",
+      "label": "DiagnosticTest",
+      "name": "pulse oximetry",
+      "document_id": "ICMR_STW_thermal-care_ee6b5a80",
+      "guideline_title": "Thermal Care",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_thermal-care_ee6b5a80",
+          "guideline_title": "Thermal Care",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Start O2 if SpO2<91%"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "diagnostictest:blood-glucose",
+      "label": "DiagnosticTest",
+      "name": "blood glucose",
+      "document_id": "ICMR_STW_thermal-care_ee6b5a80",
+      "guideline_title": "Thermal Care",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_thermal-care_ee6b5a80",
+          "guideline_title": "Thermal Care",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Check blood sugar, if <45 mg/dL then follow STW"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "medication:vitamin-k",
+      "label": "Medication",
+      "name": "vitamin k",
+      "document_id": "ICMR_STW_thermal-care_ee6b5a80",
+      "guideline_title": "Thermal Care",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_thermal-care_ee6b5a80",
+          "guideline_title": "Thermal Care",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Give Inj. Vitamin K"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "clinicalfinding:shock",
+      "label": "ClinicalFinding",
+      "name": "shock",
+      "document_id": "ICMR_STW_thermal-care_ee6b5a80",
+      "guideline_title": "Thermal Care",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_thermal-care_ee6b5a80",
+          "guideline_title": "Thermal Care",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "shock or respiratory failure (refer to"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "referralcriteria:assess-for-risk-factors-clinical-features-of-sepsis-refer-to-sepsis-stw",
+      "label": "ReferralCriteria",
+      "name": "Assess for risk factors & clinical features of sepsis (Refer to sepsis STW)",
+      "document_id": "ICMR_STW_thermal-care_ee6b5a80",
+      "guideline_title": "Thermal Care",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_thermal-care_ee6b5a80",
+          "guideline_title": "Thermal Care",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Assess for risk factors & clinical features of sepsis (Refer to sepsis STW)"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "referralcriteria:start-iv-fluids-refer-to-stw-on",
+      "label": "ReferralCriteria",
+      "name": "Start IV fluids (refer to STW on",
+      "document_id": "ICMR_STW_thermal-care_ee6b5a80",
+      "guideline_title": "Thermal Care",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_thermal-care_ee6b5a80",
+          "guideline_title": "Thermal Care",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Start IV fluids (refer to STW on"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "referralcriteria:refer-to-higher-centre-if-develops",
+      "label": "ReferralCriteria",
+      "name": "Refer to higher centre if develops",
+      "document_id": "ICMR_STW_thermal-care_ee6b5a80",
+      "guideline_title": "Thermal Care",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_thermal-care_ee6b5a80",
+          "guideline_title": "Thermal Care",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Refer to higher centre if develops"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "referralcriteria:shock-or-respiratory-failure-refer-to",
+      "label": "ReferralCriteria",
+      "name": "shock or respiratory failure (refer to",
+      "document_id": "ICMR_STW_thermal-care_ee6b5a80",
+      "guideline_title": "Thermal Care",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_thermal-care_ee6b5a80",
+          "guideline_title": "Thermal Care",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "shock or respiratory failure (refer to"
+        }
+      ],
+      "properties": {}
+    }
+  ],
+  "relationships": [
+    {
+      "id": "5190b4e4cc5e3725f65c91e5ee5ab6e2e73c3bb7bdf52cf4f80854717325a4cd",
+      "type": "PUBLISHED_BY",
+      "source_id": "guideline:thermal-care",
+      "source_label": "Guideline",
+      "target_id": "organization:department-of-health-research",
+      "target_label": "Organization",
+      "document_id": "ICMR_STW_thermal-care_ee6b5a80",
+      "guideline_title": "Thermal Care",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_thermal-care_ee6b5a80",
+        "guideline_title": "Thermal Care",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "©Department of Health Research, Ministry of Health & Family Welfare, Government of India."
+      },
+      "source_text": "©Department of Health Research, Ministry of Health & Family Welfare, Government of India."
+    },
+    {
+      "id": "ce55868a55f4d7d23483e4c1e2571ad20d5907d082acac8f65a73dc3f9fcc306",
+      "type": "PART_OF_GUIDELINE",
+      "source_id": "workflow:thermal-care-of-newborn",
+      "source_label": "Workflow",
+      "target_id": "guideline:thermal-care",
+      "target_label": "Guideline",
+      "document_id": "ICMR_STW_thermal-care_ee6b5a80",
+      "guideline_title": "Thermal Care",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_thermal-care_ee6b5a80",
+        "guideline_title": "Thermal Care",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "THERMAL CARE OF NEWBORN"
+      },
+      "source_text": "THERMAL CARE OF NEWBORN"
+    },
+    {
+      "id": "c17b81b089c9bc708394caadbdd7e19c63466900e7a358ae380686a5fe39b1fd",
+      "type": "MENTIONS",
+      "source_id": "workflow:thermal-care-of-newborn",
+      "source_label": "Workflow",
+      "target_id": "disease:thermal-care-of-newborn",
+      "target_label": "Disease",
+      "document_id": "ICMR_STW_thermal-care_ee6b5a80",
+      "guideline_title": "Thermal Care",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_thermal-care_ee6b5a80",
+        "guideline_title": "Thermal Care",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "THERMAL CARE OF NEWBORN"
+      },
+      "source_text": "THERMAL CARE OF NEWBORN"
+    },
+    {
+      "id": "9934d095ca0a3de99f00f92ef0ef44b0c7838e18da7ea5cee6ab26ca005bc90e",
+      "type": "HAS_CHUNK",
+      "source_id": "workflow:thermal-care-of-newborn",
+      "source_label": "Workflow",
+      "target_id": "clinicalchunk:4442c19dae306c2f2a935cf5",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_thermal-care_ee6b5a80",
+      "guideline_title": "Thermal Care",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_thermal-care_ee6b5a80",
+        "guideline_title": "Thermal Care",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Standard Treatment Workﬂow (STW) THERMAL CARE OF NEWBORN ICD-10-P81.8 HYPOTHERMIA IN NEWBORNS INCREASES MORTALITY. PREVENT HYPOTHERMIA - MAINTAIN WARM CHAIN NO YES YES MILD HYPOTHERMIA: 36 °C- 36.4 °C SEVERE HYPOTHERMIA: <32 °C MODERATE HYPOTHERMIA: 32 °C- 35.9 °C PREVENTION OF HYPOTHERMIA- MAINTENANCE OF WARM CHAIN HYPERTHERMIA REFERENCES DELIVERY ROOM (DR) • Radiant warmer is must in Neonatal Care Corner • Area should be air draught free • All DRs should have room thermometer • Maintain DR tem"
+      },
+      "source_text": "Standard Treatment Workﬂow (STW) THERMAL CARE OF NEWBORN ICD-10-P81.8 HYPOTHERMIA IN NEWBORNS INCREASES MORTALITY. PREVENT HYPOTHERMIA - MAINTAIN WARM CHAIN NO YES YES MILD HYPOTHERMIA: 36 °C- 36.4 °C SEVERE HYPOTHERMIA: <32 °C MODERATE HYPOTHERMIA: 32 °C- 35.9 °C PREVENTION OF HYPOTHERMIA- MAINTENANCE OF WARM CHAIN HYPERTHERMIA REFERENCES DELIVERY ROOM (DR) • Radiant warmer is must in Neonatal Care Corner • Area should be air draught free • All DRs should have room thermometer • Maintain DR tem"
+    },
+    {
+      "id": "f26465b4a30559d4eb6bffb9962a3a5b3abd19136fda81b7f8d540a8f380a279",
+      "type": "HAS_CHUNK",
+      "source_id": "workflow:thermal-care-of-newborn",
+      "source_label": "Workflow",
+      "target_id": "clinicalchunk:10d7bd8e918d990ddd9245ef",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_thermal-care_ee6b5a80",
+      "guideline_title": "Thermal Care",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_thermal-care_ee6b5a80",
+        "guideline_title": "Thermal Care",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "mediately • Weighing and checking temperature should be done after breastfeeding • Check for possible cause of hypothermia • Assess for risk factors & clinical features of sepsis (Refer to sepsis STW) • Check room temperature 36.0-36.4 ºC Mild hypothermia >37.5 ºC Hyperthermia REGULARLY MONITOR TEMPERATURE AND DOCUMENT Temperature measurement for neonates is mandatory in the given settings to diagnose hypothermia July/ 2020 Continuous monitoring for all babies nursed in radiant warmer/ incubator"
+      },
+      "source_text": "mediately • Weighing and checking temperature should be done after breastfeeding • Check for possible cause of hypothermia • Assess for risk factors & clinical features of sepsis (Refer to sepsis STW) • Check room temperature 36.0-36.4 ºC Mild hypothermia >37.5 ºC Hyperthermia REGULARLY MONITOR TEMPERATURE AND DOCUMENT Temperature measurement for neonates is mandatory in the given settings to diagnose hypothermia July/ 2020 Continuous monitoring for all babies nursed in radiant warmer/ incubator"
+    },
+    {
+      "id": "50191879b2eda770c4f736cc753e7d812d090ff31a109ed8a0f103e54cbb7758",
+      "type": "HAS_CHUNK",
+      "source_id": "workflow:thermal-care-of-newborn",
+      "source_label": "Workflow",
+      "target_id": "clinicalchunk:24ba23a405f47713615e8f14",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_thermal-care_ee6b5a80",
+      "guideline_title": "Thermal Care",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_thermal-care_ee6b5a80",
+        "guideline_title": "Thermal Care",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "eligible neonate • Promote exclusive breastfeeding • Delay bath till after discharge • Remove wet clothes as early as possible • Educate mother regarding identiﬁcation of hypothermia using touch method WARM CHAIN DURING TRANSPORT Without external heat source: • A fully wrapped neonate with cap can be transported in an adult’s arms in a closed vehicle • Neonate can be transported in skin-to-skin contact • Ensure that the neonate is in upright position and covered snuggly with the person’s clothes"
+      },
+      "source_text": "eligible neonate • Promote exclusive breastfeeding • Delay bath till after discharge • Remove wet clothes as early as possible • Educate mother regarding identiﬁcation of hypothermia using touch method WARM CHAIN DURING TRANSPORT Without external heat source: • A fully wrapped neonate with cap can be transported in an adult’s arms in a closed vehicle • Neonate can be transported in skin-to-skin contact • Ensure that the neonate is in upright position and covered snuggly with the person’s clothes"
+    },
+    {
+      "id": "1d02ee129247429faa8bf37643bbecd33991f7cbbc64b52e08cc06f2dc780439",
+      "type": "HAS_CHUNK",
+      "source_id": "workflow:thermal-care-of-newborn",
+      "source_label": "Workflow",
+      "target_id": "clinicalchunk:5ccee1ee312bfb13f79ea9bf",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_thermal-care_ee6b5a80",
+      "guideline_title": "Thermal Care",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_thermal-care_ee6b5a80",
+        "guideline_title": "Thermal Care",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "e hot, an environmental cause is likely. If trunk is hot & extremities are cold, consider sepsis • If baby is hyperthermic, move to cooler environment and decrease clothing. Ensure adequate breastfeeding and check weight loss • If still hyperthermic, needs further evaluation 1. World Health Organization. Maternal Health and Safe Motherhood Programme & Meeting of Technical Working Group on Thermal Control of the Newborn (1992 :Geneva, Switzerland). (1993). Thermal control of the newborn : a pract"
+      },
+      "source_text": "e hot, an environmental cause is likely. If trunk is hot & extremities are cold, consider sepsis • If baby is hyperthermic, move to cooler environment and decrease clothing. Ensure adequate breastfeeding and check weight loss • If still hyperthermic, needs further evaluation 1. World Health Organization. Maternal Health and Safe Motherhood Programme & Meeting of Technical Working Group on Thermal Control of the Newborn (1992 :Geneva, Switzerland). (1993). Thermal control of the newborn : a pract"
+    },
+    {
+      "id": "cf1182b33a281af7756302f307a24e36d7f1e0b7bb1be984b32b4ff2115877dc",
+      "type": "HAS_CHUNK",
+      "source_id": "workflow:thermal-care-of-newborn",
+      "source_label": "Workflow",
+      "target_id": "clinicalchunk:4a45f7fb893997b607150d09",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_thermal-care_ee6b5a80",
+      "guideline_title": "Thermal Care",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_thermal-care_ee6b5a80",
+        "guideline_title": "Thermal Care",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "healthcare system in the country. These broad guidelines are advisory, and are based on expert opinions and available scientiﬁc evidence. There may be variations in the management of an individual patient based on his/her speciﬁc condition, as decided by the treating physician. There will be no indemnity for direct or indirect consequences. Kindly visit the website of DHR for more information: (stw.icmr.org.in) for more information. ©Department of Health Research, Ministry of Health & Family Wel"
+      },
+      "source_text": "healthcare system in the country. These broad guidelines are advisory, and are based on expert opinions and available scientiﬁc evidence. There may be variations in the management of an individual patient based on his/her speciﬁc condition, as decided by the treating physician. There will be no indemnity for direct or indirect consequences. Kindly visit the website of DHR for more information: (stw.icmr.org.in) for more information. ©Department of Health Research, Ministry of Health & Family Wel"
+    },
+    {
+      "id": "49d5dd6c92cf6205574410578c80e05a601c2b61f3ffb988a68b8e50fdf2aa4e",
+      "type": "HAS_CHUNK",
+      "source_id": "workflow:thermal-care-of-newborn",
+      "source_label": "Workflow",
+      "target_id": "clinicalchunk:490af48a0274b3f22b6ad7eb",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_thermal-care_ee6b5a80",
+      "guideline_title": "Thermal Care",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_thermal-care_ee6b5a80",
+        "guideline_title": "Thermal Care",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "warmer is available ensuring mother-neonate dyad is covered with pre-warmed linen • Start O2 if SpO2<91% • Check blood sugar, if <45 mg/dL then follow STW on Hypoglycemia • Recheck temperature every 15 minutes till it normalizes • Continue feeding if stable and abdominal examination is normal • Manage as per moderate hypothermia • Make nil per oral • Start IV ﬂuids (refer to STW on Feeds and ﬂuids) • Give Inj. Vitamin K • Refer to higher centre if develops shock or respiratory failure (refer to "
+      },
+      "source_text": "warmer is available ensuring mother-neonate dyad is covered with pre-warmed linen • Start O2 if SpO2<91% • Check blood sugar, if <45 mg/dL then follow STW on Hypoglycemia • Recheck temperature every 15 minutes till it normalizes • Continue feeding if stable and abdominal examination is normal • Manage as per moderate hypothermia • Make nil per oral • Start IV ﬂuids (refer to STW on Feeds and ﬂuids) • Give Inj. Vitamin K • Refer to higher centre if develops shock or respiratory failure (refer to "
+    },
+    {
+      "id": "f31f3b1e96e61457df05ea6624a6c43df05ab2829df0875d4dbde0a45bf161f0",
+      "type": "SUPPORTED_BY",
+      "source_id": "icd10code:p81-8",
+      "source_label": "ICD10Code",
+      "target_id": "clinicalchunk:4442c19dae306c2f2a935cf5",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_thermal-care_ee6b5a80",
+      "guideline_title": "Thermal Care",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_thermal-care_ee6b5a80",
+        "guideline_title": "Thermal Care",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "ICD-10-P81.8"
+      },
+      "source_text": "ICD-10-P81.8"
+    },
+    {
+      "id": "b1e93f5e5e82d479d6f944b729ed9d83469f0f27a0147a74ad70dc2cb674907c",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:4442c19dae306c2f2a935cf5",
+      "source_label": "ClinicalChunk",
+      "target_id": "icd10code:p81-8",
+      "target_label": "ICD10Code",
+      "document_id": "ICMR_STW_thermal-care_ee6b5a80",
+      "guideline_title": "Thermal Care",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_thermal-care_ee6b5a80",
+        "guideline_title": "Thermal Care",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "ICD-10-P81.8"
+      },
+      "source_text": "ICD-10-P81.8"
+    },
+    {
+      "id": "ba5893c378804566374c3356a38a68c51ef839b579e2c2a3ef12ac93dc35d32c",
+      "type": "MENTIONS",
+      "source_id": "disease:thermal-care-of-newborn",
+      "source_label": "Disease",
+      "target_id": "icd10code:p81-8",
+      "target_label": "ICD10Code",
+      "document_id": "ICMR_STW_thermal-care_ee6b5a80",
+      "guideline_title": "Thermal Care",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_thermal-care_ee6b5a80",
+        "guideline_title": "Thermal Care",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "ICD-10-P81.8"
+      },
+      "source_text": "ICD-10-P81.8"
+    },
+    {
+      "id": "da4ee159a4bea3ea566bce770e85c1a857dfaddd5a5fdc089262a7a2e0ebbe03",
+      "type": "SUPPORTED_BY",
+      "source_id": "treatment:breastfeeding",
+      "source_label": "Treatment",
+      "target_id": "clinicalchunk:4442c19dae306c2f2a935cf5",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_thermal-care_ee6b5a80",
+      "guideline_title": "Thermal Care",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_thermal-care_ee6b5a80",
+        "guideline_title": "Thermal Care",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "for 1 hour or at least till first breastfeeding"
+      },
+      "source_text": "for 1 hour or at least till first breastfeeding"
+    },
+    {
+      "id": "cc6c07db90b7eade2a4a79431afb7835a756a7deb40d9a97d5a4674c4b7f82de",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:4442c19dae306c2f2a935cf5",
+      "source_label": "ClinicalChunk",
+      "target_id": "treatment:breastfeeding",
+      "target_label": "Treatment",
+      "document_id": "ICMR_STW_thermal-care_ee6b5a80",
+      "guideline_title": "Thermal Care",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_thermal-care_ee6b5a80",
+        "guideline_title": "Thermal Care",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "for 1 hour or at least till first breastfeeding"
+      },
+      "source_text": "for 1 hour or at least till first breastfeeding"
+    },
+    {
+      "id": "bc91f740e9fd36c78208f1b019fdc4590a2e4eb1e0b4cc51cab91a5614c9f397",
+      "type": "SUPPORTED_BY",
+      "source_id": "disease:sepsis",
+      "source_label": "Disease",
+      "target_id": "clinicalchunk:10d7bd8e918d990ddd9245ef",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_thermal-care_ee6b5a80",
+      "guideline_title": "Thermal Care",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_thermal-care_ee6b5a80",
+        "guideline_title": "Thermal Care",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Assess for risk factors & clinical features of sepsis (Refer to sepsis STW)"
+      },
+      "source_text": "Assess for risk factors & clinical features of sepsis (Refer to sepsis STW)"
+    },
+    {
+      "id": "f63ed90c7135b7b8120bb8285b113500aab448524b9a75b37a6f92a9c06d34a7",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:10d7bd8e918d990ddd9245ef",
+      "source_label": "ClinicalChunk",
+      "target_id": "disease:sepsis",
+      "target_label": "Disease",
+      "document_id": "ICMR_STW_thermal-care_ee6b5a80",
+      "guideline_title": "Thermal Care",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_thermal-care_ee6b5a80",
+        "guideline_title": "Thermal Care",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Assess for risk factors & clinical features of sepsis (Refer to sepsis STW)"
+      },
+      "source_text": "Assess for risk factors & clinical features of sepsis (Refer to sepsis STW)"
+    },
+    {
+      "id": "6e9776f10a8e1936351ed92daab93f6bd43e3a2b97be8cf2b65170a8fdb48c8f",
+      "type": "SUPPORTED_BY",
+      "source_id": "symptom:weight-loss",
+      "source_label": "Symptom",
+      "target_id": "clinicalchunk:5ccee1ee312bfb13f79ea9bf",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_thermal-care_ee6b5a80",
+      "guideline_title": "Thermal Care",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_thermal-care_ee6b5a80",
+        "guideline_title": "Thermal Care",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "If baby is hyperthermic, move to cooler environment and decrease clothing. Ensure adequate breastfeeding and check weight loss"
+      },
+      "source_text": "If baby is hyperthermic, move to cooler environment and decrease clothing. Ensure adequate breastfeeding and check weight loss"
+    },
+    {
+      "id": "08d56764111d706057e19383f58bb8920bee7fa2215b1f7120ae4494ff5cf2ca",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:5ccee1ee312bfb13f79ea9bf",
+      "source_label": "ClinicalChunk",
+      "target_id": "symptom:weight-loss",
+      "target_label": "Symptom",
+      "document_id": "ICMR_STW_thermal-care_ee6b5a80",
+      "guideline_title": "Thermal Care",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_thermal-care_ee6b5a80",
+        "guideline_title": "Thermal Care",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "If baby is hyperthermic, move to cooler environment and decrease clothing. Ensure adequate breastfeeding and check weight loss"
+      },
+      "source_text": "If baby is hyperthermic, move to cooler environment and decrease clothing. Ensure adequate breastfeeding and check weight loss"
+    },
+    {
+      "id": "a3558dbca2380dd672fab85cbaf8aa59541045e1f5a4a2d35bf016aebcf9339a",
+      "type": "HAS_SYMPTOM",
+      "source_id": "disease:thermal-care-of-newborn",
+      "source_label": "Disease",
+      "target_id": "symptom:weight-loss",
+      "target_label": "Symptom",
+      "document_id": "ICMR_STW_thermal-care_ee6b5a80",
+      "guideline_title": "Thermal Care",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_thermal-care_ee6b5a80",
+        "guideline_title": "Thermal Care",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "If baby is hyperthermic, move to cooler environment and decrease clothing. Ensure adequate breastfeeding and check weight loss"
+      },
+      "source_text": "If baby is hyperthermic, move to cooler environment and decrease clothing. Ensure adequate breastfeeding and check weight loss"
+    },
+    {
+      "id": "dddf0a90b9a3228db35bc6c6be59e04014b4818acdf65ffe47162320f20396a9",
+      "type": "SUPPORTED_BY",
+      "source_id": "diagnostictest:pulse-oximetry",
+      "source_label": "DiagnosticTest",
+      "target_id": "clinicalchunk:490af48a0274b3f22b6ad7eb",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_thermal-care_ee6b5a80",
+      "guideline_title": "Thermal Care",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_thermal-care_ee6b5a80",
+        "guideline_title": "Thermal Care",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Start O2 if SpO2<91%"
+      },
+      "source_text": "Start O2 if SpO2<91%"
+    },
+    {
+      "id": "aeea8a6abe2d77b41fb3407e692bf4bf9f61da23c192ba834bd1545cb6b507ad",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:490af48a0274b3f22b6ad7eb",
+      "source_label": "ClinicalChunk",
+      "target_id": "diagnostictest:pulse-oximetry",
+      "target_label": "DiagnosticTest",
+      "document_id": "ICMR_STW_thermal-care_ee6b5a80",
+      "guideline_title": "Thermal Care",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_thermal-care_ee6b5a80",
+        "guideline_title": "Thermal Care",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Start O2 if SpO2<91%"
+      },
+      "source_text": "Start O2 if SpO2<91%"
+    },
+    {
+      "id": "0e2a0f38597f28ea622aca426eb88a4bed24bde383e9ee0532f288405719be4d",
+      "type": "REQUIRES_TEST",
+      "source_id": "disease:thermal-care-of-newborn",
+      "source_label": "Disease",
+      "target_id": "diagnostictest:pulse-oximetry",
+      "target_label": "DiagnosticTest",
+      "document_id": "ICMR_STW_thermal-care_ee6b5a80",
+      "guideline_title": "Thermal Care",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_thermal-care_ee6b5a80",
+        "guideline_title": "Thermal Care",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Start O2 if SpO2<91%"
+      },
+      "source_text": "Start O2 if SpO2<91%"
+    },
+    {
+      "id": "cdf5c9e6ca45c03ced48012f8a9aa9d06a52d72758a5de4a39b83e8a4d4cbb7e",
+      "type": "SUPPORTED_BY",
+      "source_id": "diagnostictest:blood-glucose",
+      "source_label": "DiagnosticTest",
+      "target_id": "clinicalchunk:490af48a0274b3f22b6ad7eb",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_thermal-care_ee6b5a80",
+      "guideline_title": "Thermal Care",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_thermal-care_ee6b5a80",
+        "guideline_title": "Thermal Care",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Check blood sugar, if <45 mg/dL then follow STW"
+      },
+      "source_text": "Check blood sugar, if <45 mg/dL then follow STW"
+    },
+    {
+      "id": "0e66ecabe27e440bb10c22a404912edfb5d5b8065b0a1cf6401681a4a5d7533e",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:490af48a0274b3f22b6ad7eb",
+      "source_label": "ClinicalChunk",
+      "target_id": "diagnostictest:blood-glucose",
+      "target_label": "DiagnosticTest",
+      "document_id": "ICMR_STW_thermal-care_ee6b5a80",
+      "guideline_title": "Thermal Care",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_thermal-care_ee6b5a80",
+        "guideline_title": "Thermal Care",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Check blood sugar, if <45 mg/dL then follow STW"
+      },
+      "source_text": "Check blood sugar, if <45 mg/dL then follow STW"
+    },
+    {
+      "id": "e515e91f30144807f386aff4b25236846b9a61ac9154ea01072cca589b77397c",
+      "type": "REQUIRES_TEST",
+      "source_id": "disease:thermal-care-of-newborn",
+      "source_label": "Disease",
+      "target_id": "diagnostictest:blood-glucose",
+      "target_label": "DiagnosticTest",
+      "document_id": "ICMR_STW_thermal-care_ee6b5a80",
+      "guideline_title": "Thermal Care",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_thermal-care_ee6b5a80",
+        "guideline_title": "Thermal Care",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Check blood sugar, if <45 mg/dL then follow STW"
+      },
+      "source_text": "Check blood sugar, if <45 mg/dL then follow STW"
+    },
+    {
+      "id": "469e99c51b32a12d3fb04f82db9c16966dd0c60c1c93c2c26f1d97b256cfd383",
+      "type": "SUPPORTED_BY",
+      "source_id": "medication:vitamin-k",
+      "source_label": "Medication",
+      "target_id": "clinicalchunk:490af48a0274b3f22b6ad7eb",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_thermal-care_ee6b5a80",
+      "guideline_title": "Thermal Care",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_thermal-care_ee6b5a80",
+        "guideline_title": "Thermal Care",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Give Inj. Vitamin K"
+      },
+      "source_text": "Give Inj. Vitamin K"
+    },
+    {
+      "id": "9be727b6e7077d3d4deb5b489cdabfe88788ae4579a1ea035b97c6a9223277ac",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:490af48a0274b3f22b6ad7eb",
+      "source_label": "ClinicalChunk",
+      "target_id": "medication:vitamin-k",
+      "target_label": "Medication",
+      "document_id": "ICMR_STW_thermal-care_ee6b5a80",
+      "guideline_title": "Thermal Care",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_thermal-care_ee6b5a80",
+        "guideline_title": "Thermal Care",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Give Inj. Vitamin K"
+      },
+      "source_text": "Give Inj. Vitamin K"
+    },
+    {
+      "id": "5ca9e62cd001eb9cda886cc3971327519f39743e0eff27ac6281a16aa0ea20c2",
+      "type": "SUPPORTED_BY",
+      "source_id": "clinicalfinding:shock",
+      "source_label": "ClinicalFinding",
+      "target_id": "clinicalchunk:490af48a0274b3f22b6ad7eb",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_thermal-care_ee6b5a80",
+      "guideline_title": "Thermal Care",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_thermal-care_ee6b5a80",
+        "guideline_title": "Thermal Care",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "shock or respiratory failure (refer to"
+      },
+      "source_text": "shock or respiratory failure (refer to"
+    },
+    {
+      "id": "4dfe4cb23223f2b5e5923246a807932c0ce0024dc0a083feb8e7d0a58734e3dc",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:490af48a0274b3f22b6ad7eb",
+      "source_label": "ClinicalChunk",
+      "target_id": "clinicalfinding:shock",
+      "target_label": "ClinicalFinding",
+      "document_id": "ICMR_STW_thermal-care_ee6b5a80",
+      "guideline_title": "Thermal Care",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_thermal-care_ee6b5a80",
+        "guideline_title": "Thermal Care",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "shock or respiratory failure (refer to"
+      },
+      "source_text": "shock or respiratory failure (refer to"
+    },
+    {
+      "id": "21070ab13f1e4d18e40125ee2f55b869a4bf3deb8dba5cc2459a227f6bd7aeb3",
+      "type": "HAS_FINDING",
+      "source_id": "disease:thermal-care-of-newborn",
+      "source_label": "Disease",
+      "target_id": "clinicalfinding:shock",
+      "target_label": "ClinicalFinding",
+      "document_id": "ICMR_STW_thermal-care_ee6b5a80",
+      "guideline_title": "Thermal Care",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_thermal-care_ee6b5a80",
+        "guideline_title": "Thermal Care",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "shock or respiratory failure (refer to"
+      },
+      "source_text": "shock or respiratory failure (refer to"
+    },
+    {
+      "id": "946697118bf27c9d0e7f14346fdd6622655a8c16ad9c62c8a2ef10783f325b1a",
+      "type": "SUPPORTED_BY",
+      "source_id": "referralcriteria:assess-for-risk-factors-clinical-features-of-sepsis-refer-to-sepsis-stw",
+      "source_label": "ReferralCriteria",
+      "target_id": "clinicalchunk:10d7bd8e918d990ddd9245ef",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_thermal-care_ee6b5a80",
+      "guideline_title": "Thermal Care",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_thermal-care_ee6b5a80",
+        "guideline_title": "Thermal Care",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Assess for risk factors & clinical features of sepsis (Refer to sepsis STW)"
+      },
+      "source_text": "Assess for risk factors & clinical features of sepsis (Refer to sepsis STW)"
+    },
+    {
+      "id": "6d2a6baef97841a85448d6659c21b4cf3dd700dd4cbad3174d9f77888dabec10",
+      "type": "REFER_IF",
+      "source_id": "disease:thermal-care-of-newborn",
+      "source_label": "Disease",
+      "target_id": "referralcriteria:assess-for-risk-factors-clinical-features-of-sepsis-refer-to-sepsis-stw",
+      "target_label": "ReferralCriteria",
+      "document_id": "ICMR_STW_thermal-care_ee6b5a80",
+      "guideline_title": "Thermal Care",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_thermal-care_ee6b5a80",
+        "guideline_title": "Thermal Care",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Assess for risk factors & clinical features of sepsis (Refer to sepsis STW)"
+      },
+      "source_text": "Assess for risk factors & clinical features of sepsis (Refer to sepsis STW)"
+    },
+    {
+      "id": "3a9176bcd676c256eaab3cd51fe777a65474c5d66cc9821f7310472819b283a2",
+      "type": "SUPPORTED_BY",
+      "source_id": "referralcriteria:start-iv-fluids-refer-to-stw-on",
+      "source_label": "ReferralCriteria",
+      "target_id": "clinicalchunk:490af48a0274b3f22b6ad7eb",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_thermal-care_ee6b5a80",
+      "guideline_title": "Thermal Care",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_thermal-care_ee6b5a80",
+        "guideline_title": "Thermal Care",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Start IV fluids (refer to STW on"
+      },
+      "source_text": "Start IV fluids (refer to STW on"
+    },
+    {
+      "id": "4c60f55556196504a2dc438619259ea17020c721cc35768a02a8f979cbceb3a5",
+      "type": "REFER_IF",
+      "source_id": "disease:thermal-care-of-newborn",
+      "source_label": "Disease",
+      "target_id": "referralcriteria:start-iv-fluids-refer-to-stw-on",
+      "target_label": "ReferralCriteria",
+      "document_id": "ICMR_STW_thermal-care_ee6b5a80",
+      "guideline_title": "Thermal Care",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_thermal-care_ee6b5a80",
+        "guideline_title": "Thermal Care",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Start IV fluids (refer to STW on"
+      },
+      "source_text": "Start IV fluids (refer to STW on"
+    },
+    {
+      "id": "4d9706d686c16bbe663d80e4cfa0591aebb35f01f376029a530744b588cbe660",
+      "type": "SUPPORTED_BY",
+      "source_id": "referralcriteria:refer-to-higher-centre-if-develops",
+      "source_label": "ReferralCriteria",
+      "target_id": "clinicalchunk:490af48a0274b3f22b6ad7eb",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_thermal-care_ee6b5a80",
+      "guideline_title": "Thermal Care",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_thermal-care_ee6b5a80",
+        "guideline_title": "Thermal Care",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Refer to higher centre if develops"
+      },
+      "source_text": "Refer to higher centre if develops"
+    },
+    {
+      "id": "2b682123ce877622e7ebe5723192ed6e02269c4303d2fab30c75546e68422af7",
+      "type": "REFER_IF",
+      "source_id": "disease:thermal-care-of-newborn",
+      "source_label": "Disease",
+      "target_id": "referralcriteria:refer-to-higher-centre-if-develops",
+      "target_label": "ReferralCriteria",
+      "document_id": "ICMR_STW_thermal-care_ee6b5a80",
+      "guideline_title": "Thermal Care",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_thermal-care_ee6b5a80",
+        "guideline_title": "Thermal Care",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Refer to higher centre if develops"
+      },
+      "source_text": "Refer to higher centre if develops"
+    },
+    {
+      "id": "fb5de2bf2c2ec8581cf5466ee89d3ec73539f325dbda360a1bc88cfee444fee9",
+      "type": "SUPPORTED_BY",
+      "source_id": "referralcriteria:shock-or-respiratory-failure-refer-to",
+      "source_label": "ReferralCriteria",
+      "target_id": "clinicalchunk:490af48a0274b3f22b6ad7eb",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_thermal-care_ee6b5a80",
+      "guideline_title": "Thermal Care",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_thermal-care_ee6b5a80",
+        "guideline_title": "Thermal Care",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "shock or respiratory failure (refer to"
+      },
+      "source_text": "shock or respiratory failure (refer to"
+    },
+    {
+      "id": "0457ea40b7e16f7e73f8bfcc3d0f113e0a281addd8e2059175a2bfe2534313c2",
+      "type": "REFER_IF",
+      "source_id": "disease:thermal-care-of-newborn",
+      "source_label": "Disease",
+      "target_id": "referralcriteria:shock-or-respiratory-failure-refer-to",
+      "target_label": "ReferralCriteria",
+      "document_id": "ICMR_STW_thermal-care_ee6b5a80",
+      "guideline_title": "Thermal Care",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_thermal-care_ee6b5a80",
+        "guideline_title": "Thermal Care",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "shock or respiratory failure (refer to"
+      },
+      "source_text": "shock or respiratory failure (refer to"
+    }
+  ]
+}

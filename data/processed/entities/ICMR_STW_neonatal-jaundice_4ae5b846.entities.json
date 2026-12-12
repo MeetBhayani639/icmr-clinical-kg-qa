@@ -1,0 +1,1703 @@
+{
+  "document_id": "ICMR_STW_neonatal-jaundice_4ae5b846",
+  "guideline_title": "Neonatal Jaundice",
+  "source_checksum": "19aadebc9175451e411416f50a78a2c2009116208205082a12ccdd978f46ac12",
+  "extraction_method": "rule_nlp_extracted",
+  "node_count": 27,
+  "relationship_count": 54,
+  "nodes": [
+    {
+      "id": "guideline:neonatal-jaundice",
+      "label": "Guideline",
+      "name": "Neonatal Jaundice",
+      "document_id": "ICMR_STW_neonatal-jaundice_4ae5b846",
+      "guideline_title": "Neonatal Jaundice",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_neonatal-jaundice_4ae5b846",
+          "guideline_title": "Neonatal Jaundice",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Neonatal Jaundice"
+        }
+      ],
+      "properties": {
+        "source_url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1726568620_neonatal_jaundice.pdf",
+        "original_filename": "ICMR_STW_neonatal-jaundice_4ae5b846.pdf",
+        "specialty": "Neonatology"
+      }
+    },
+    {
+      "id": "organization:department-of-health-research",
+      "label": "Organization",
+      "name": "Department of Health Research",
+      "document_id": "ICMR_STW_neonatal-jaundice_4ae5b846",
+      "guideline_title": "Neonatal Jaundice",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_neonatal-jaundice_4ae5b846",
+          "guideline_title": "Neonatal Jaundice",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "©Department of Health Research, Ministry of Health & Family Welfare, Government of India."
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "disease:neonatal-jaundice-in-infants-35-weeks",
+      "label": "Disease",
+      "name": "NEONATAL JAUNDICE IN INFANTS ≥ 35 WEEKS",
+      "document_id": "ICMR_STW_neonatal-jaundice_4ae5b846",
+      "guideline_title": "Neonatal Jaundice",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_neonatal-jaundice_4ae5b846",
+          "guideline_title": "Neonatal Jaundice",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "NEONATAL JAUNDICE IN INFANTS ≥ 35 WEEKS"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "workflow:neonatal-jaundice-in-infants-35-weeks",
+      "label": "Workflow",
+      "name": "NEONATAL JAUNDICE IN INFANTS ≥ 35 WEEKS",
+      "document_id": "ICMR_STW_neonatal-jaundice_4ae5b846",
+      "guideline_title": "Neonatal Jaundice",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_neonatal-jaundice_4ae5b846",
+          "guideline_title": "Neonatal Jaundice",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "NEONATAL JAUNDICE IN INFANTS ≥ 35 WEEKS"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "specialty:pediatrics",
+      "label": "Specialty",
+      "name": "Pediatrics",
+      "document_id": "ICMR_STW_neonatal-jaundice_4ae5b846",
+      "guideline_title": "Neonatal Jaundice",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_neonatal-jaundice_4ae5b846",
+          "guideline_title": "Neonatal Jaundice",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "NEONATAL JAUNDICE IN INFANTS ≥ 35 WEEKS"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "section:neonatal-jaundice-in-infants-35-weeks-clinical-findings",
+      "label": "Section",
+      "name": "NEONATAL JAUNDICE IN INFANTS ≥ 35 WEEKS — Clinical Findings",
+      "document_id": "ICMR_STW_neonatal-jaundice_4ae5b846",
+      "guideline_title": "Neonatal Jaundice",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_neonatal-jaundice_4ae5b846",
+          "guideline_title": "Neonatal Jaundice",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "examination"
+        }
+      ],
+      "properties": {
+        "section_type": "Clinical Findings"
+      }
+    },
+    {
+      "id": "section:neonatal-jaundice-in-infants-35-weeks-management",
+      "label": "Section",
+      "name": "NEONATAL JAUNDICE IN INFANTS ≥ 35 WEEKS — Management",
+      "document_id": "ICMR_STW_neonatal-jaundice_4ae5b846",
+      "guideline_title": "Neonatal Jaundice",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_neonatal-jaundice_4ae5b846",
+          "guideline_title": "Neonatal Jaundice",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "MANAGEMENT"
+        }
+      ],
+      "properties": {
+        "section_type": "Management"
+      }
+    },
+    {
+      "id": "section:neonatal-jaundice-in-infants-35-weeks-investigations",
+      "label": "Section",
+      "name": "NEONATAL JAUNDICE IN INFANTS ≥ 35 WEEKS — Investigations",
+      "document_id": "ICMR_STW_neonatal-jaundice_4ae5b846",
+      "guideline_title": "Neonatal Jaundice",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_neonatal-jaundice_4ae5b846",
+          "guideline_title": "Neonatal Jaundice",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Investigation:"
+        }
+      ],
+      "properties": {
+        "section_type": "Investigations"
+      }
+    },
+    {
+      "id": "clinicalchunk:f67b051d4b29ee86c3aede98",
+      "label": "ClinicalChunk",
+      "name": "Standard Treatment Workflow (STW) NEONATAL JAUNDICE IN INFANTS ≥ 35 WEEKS ICD-10-P59.9 Examine the baby in bright natural/ white fluorescent light Make sure the baby is naked and no yellow/ off white background • Gestation < 38 weeks • Previous sibling requiring treatment for jaundice • Blood group incompatibility (ABO/Rh) • High prevalence of G6PD deficiency • Exclusively breast fed baby with weight loss >3% per day; or >10% cumulative • Total serum bilirubin (TSB) / Transcutaneous bilirubin (TcB) value in the high/ high-intermediate risk zone SERIOUS JAUNDICE • Visible jaundice in first 24 hrs OR • Yellow palms and soles anytime OR • Signs of acute bilirubin encephalopathy (ABE) like poor suck/feeding, lethargy, hypotonia OR • Abnormal posturing such as arching, retrocollis, opisthotonus, convulsion, fever, high pitched cry Clinical examination every 12 hrs during the initial 3 to 5 days o",
+      "document_id": "ICMR_STW_neonatal-jaundice_4ae5b846",
+      "guideline_title": "Neonatal Jaundice",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_neonatal-jaundice_4ae5b846",
+          "guideline_title": "Neonatal Jaundice",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Standard Treatment Workﬂow (STW) NEONATAL JAUNDICE IN INFANTS ≥ 35 WEEKS ICD-10-P59.9 Examine the baby in bright natural/ white ﬂuorescent light Make sure the baby is naked and no yellow/ off white background • Gestation < 38 weeks • Previous sibling requiring treatment for jaundice • Blood group incompatibility (ABO/Rh) • High prevalence of G6PD deﬁciency • Exclusively breast fed baby with weight loss >3% per day; or >10% cumulative • Total serum bilirubin (TSB) / Transcutaneous bilirubin (TcB)"
+        }
+      ],
+      "properties": {
+        "text": "Standard Treatment Workﬂow (STW) NEONATAL JAUNDICE IN INFANTS ≥ 35 WEEKS ICD-10-P59.9 Examine the baby in bright natural/ white ﬂuorescent light Make sure the baby is naked and no yellow/ off white background • Gestation < 38 weeks • Previous sibling requiring treatment for jaundice • Blood group incompatibility (ABO/Rh) • High prevalence of G6PD deﬁciency • Exclusively breast fed baby with weight loss >3% per day; or >10% cumulative • Total serum bilirubin (TSB) / Transcutaneous bilirubin (TcB) value in the high/ high-intermediate risk zone SERIOUS JAUNDICE • Visible jaundice in ﬁrst 24 hrs OR • Yellow palms and soles anytime OR • Signs of acute bilirubin encephalopathy (ABE) like poor suck/feeding, lethargy, hypotonia OR • Abnormal posturing such as arching, retrocollis, opisthotonus, convulsion, fever, high pitched cry Clinical examination every 12 hrs during the initial 3 to 5 days o",
+        "status": "extracted"
+      }
+    },
+    {
+      "id": "clinicalchunk:7af73b6113bb5316ac2160ea",
+      "label": "ClinicalChunk",
+      "name": "f life; use TcB if available Does the infant have serious jaundice? YES YES NO NO NO MANAGEMENT Start Intensive Phototherapy • Document serum bilirubin simultaneously • Prepare for exchange blood transfusion (EBT) if signs of ABE are present As per TSB, determine if baby requires phototherapy/ EBT if TSB at/more than cut-off? Stop phototherapy Continue visual assessment/TcB (if available) every 12 to 24 hrs till discharge LOOK FOR THESE RISK FACTORS Approach to neonatal jaundice VISUAL ASSESMENT APPROX SERUM BILIRUBIN KRAMER ZONES Face and neck 4 to 6 mg/dL 8 to 10 mg/dL 12 to 14 mg/dL 15 to 18 mg/dL >15 to 20 mg/dL Chest and upper abdomen Lower abdomen and thighs Legs and arms/ forearms Palms and soles ABBREVIATIONS REFERENCES · Reinforce breastfeeding at discharge · If discharged before 72 hrs; follow up at 48 to 72 hrs after discharge DISCHARGE ADVICE ASSESSMENT OF SEVERITY OF JAUNDIC",
+      "document_id": "ICMR_STW_neonatal-jaundice_4ae5b846",
+      "guideline_title": "Neonatal Jaundice",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_neonatal-jaundice_4ae5b846",
+          "guideline_title": "Neonatal Jaundice",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "f life; use TcB if available Does the infant have serious jaundice? YES YES NO NO NO MANAGEMENT Start Intensive Phototherapy • Document serum bilirubin simultaneously • Prepare for exchange blood transfusion (EBT) if signs of ABE are present As per TSB, determine if baby requires phototherapy/ EBT if TSB at/more than cut-off? Stop phototherapy Continue visual assessment/TcB (if available) every 12 to 24 hrs till discharge LOOK FOR THESE RISK FACTORS Approach to neonatal jaundice VISUAL ASSESMENT"
+        }
+      ],
+      "properties": {
+        "text": "f life; use TcB if available Does the infant have serious jaundice? YES YES NO NO NO MANAGEMENT Start Intensive Phototherapy • Document serum bilirubin simultaneously • Prepare for exchange blood transfusion (EBT) if signs of ABE are present As per TSB, determine if baby requires phototherapy/ EBT if TSB at/more than cut-off? Stop phototherapy Continue visual assessment/TcB (if available) every 12 to 24 hrs till discharge LOOK FOR THESE RISK FACTORS Approach to neonatal jaundice VISUAL ASSESMENT APPROX SERUM BILIRUBIN KRAMER ZONES Face and neck 4 to 6 mg/dL 8 to 10 mg/dL 12 to 14 mg/dL 15 to 18 mg/dL >15 to 20 mg/dL Chest and upper abdomen Lower abdomen and thighs Legs and arms/ forearms Palms and soles ABBREVIATIONS REFERENCES · Reinforce breastfeeding at discharge · If discharged before 72 hrs; follow up at 48 to 72 hrs after discharge DISCHARGE ADVICE ASSESSMENT OF SEVERITY OF JAUNDIC",
+        "status": "extracted"
+      }
+    },
+    {
+      "id": "clinicalchunk:e81e904376ec0fe568bfd21a",
+      "label": "ClinicalChunk",
+      "name": "E ASSESS IF THE BABY HAS SERIOUS JAUNDICE*? ENSURING OPTIMAL PHOTOTHERAPY · Keep the baby naked (only small nappy to cover the genitalia and eye covers) · Place the baby close to the lights · Phototherapy can be interrupted for feeding & clinical procedures · Encourage frequent breastfeeding · Monitor temperature regularly · Maintain equipment as per manufacturer’s instructions • Frequency of repeat TSB measurement depends on cause, severity, age and gestation • Hemolytic jaundice : 6 to 8 hourly during initial 24 to 48 hrs • Non-hemolytic jaundice : 12-24 hourly ENSURING OPTIMAL EXCHANGE BLOOD TRANSFUSION (EBT) · Immediate EBT is recommended if infant shows signs of ABE or if TSB is above the recommended age and risk specific cut off · Exchange volume = Twice the estimated blood volume of 80-100 mL/kg This STW has been prepared by national experts of India with feasibility considerations",
+      "document_id": "ICMR_STW_neonatal-jaundice_4ae5b846",
+      "guideline_title": "Neonatal Jaundice",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_neonatal-jaundice_4ae5b846",
+          "guideline_title": "Neonatal Jaundice",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "E ASSESS IF THE BABY HAS SERIOUS JAUNDICE*? ENSURING OPTIMAL PHOTOTHERAPY · Keep the baby naked (only small nappy to cover the genitalia and eye covers) · Place the baby close to the lights · Phototherapy can be interrupted for feeding & clinical procedures · Encourage frequent breastfeeding · Monitor temperature regularly · Maintain equipment as per manufacturer’s instructions • Frequency of repeat TSB measurement depends on cause, severity, age and gestation • Hemolytic jaundice : 6 to 8 hourl"
+        }
+      ],
+      "properties": {
+        "text": "E ASSESS IF THE BABY HAS SERIOUS JAUNDICE*? ENSURING OPTIMAL PHOTOTHERAPY · Keep the baby naked (only small nappy to cover the genitalia and eye covers) · Place the baby close to the lights · Phototherapy can be interrupted for feeding & clinical procedures · Encourage frequent breastfeeding · Monitor temperature regularly · Maintain equipment as per manufacturer’s instructions • Frequency of repeat TSB measurement depends on cause, severity, age and gestation • Hemolytic jaundice : 6 to 8 hourly during initial 24 to 48 hrs • Non-hemolytic jaundice : 12-24 hourly ENSURING OPTIMAL EXCHANGE BLOOD TRANSFUSION (EBT) · Immediate EBT is recommended if infant shows signs of ABE or if TSB is above the recommended age and risk speciﬁc cut off · Exchange volume = Twice the estimated blood volume of 80-100 mL/kg This STW has been prepared by national experts of India with feasibility considerations",
+        "status": "extracted"
+      }
+    },
+    {
+      "id": "clinicalchunk:e0b3d90f7f1587de3ce65c2b",
+      "label": "ClinicalChunk",
+      "name": "for various levels of healthcare system in the country. These broad guidelines are advisory, and are based on expert opinions and available scientific evidence. There may be variations in the management of an individual patient based on his/her specific condition, as decided by the treating physician. There will be no indemnity for direct or indirect consequences. Kindly visit the website of DHR for more information: (stw.icmr.org.in) for more information. ©Department of Health Research, Ministry of Health & Family Welfare, Government of India. July/ 2020 1 2 3 4 5 Encourage frequent breastfeeding Avoid exposure to naphthalene balls Complete evaluation of newborn is important to evaluate for risk factors and underlying causes Do pre-discharge risk assessment Sunlight should not be used for treatment of hyperbilirubinemia Do not rely on visual assessment/ TcB while the baby is under photot",
+      "document_id": "ICMR_STW_neonatal-jaundice_4ae5b846",
+      "guideline_title": "Neonatal Jaundice",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_neonatal-jaundice_4ae5b846",
+          "guideline_title": "Neonatal Jaundice",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "for various levels of healthcare system in the country. These broad guidelines are advisory, and are based on expert opinions and available scientiﬁc evidence. There may be variations in the management of an individual patient based on his/her speciﬁc condition, as decided by the treating physician. There will be no indemnity for direct or indirect consequences. Kindly visit the website of DHR for more information: (stw.icmr.org.in) for more information. ©Department of Health Research, Ministry "
+        }
+      ],
+      "properties": {
+        "text": "for various levels of healthcare system in the country. These broad guidelines are advisory, and are based on expert opinions and available scientiﬁc evidence. There may be variations in the management of an individual patient based on his/her speciﬁc condition, as decided by the treating physician. There will be no indemnity for direct or indirect consequences. Kindly visit the website of DHR for more information: (stw.icmr.org.in) for more information. ©Department of Health Research, Ministry of Health & Family Welfare, Government of India. July/ 2020 1 2 3 4 5 Encourage frequent breastfeeding Avoid exposure to naphthalene balls Complete evaluation of newborn is important to evaluate for risk factors and underlying causes Do pre-discharge risk assessment Sunlight should not be used for treatment of hyperbilirubinemia Do not rely on visual assessment/ TcB while the baby is under photot",
+        "status": "extracted"
+      }
+    },
+    {
+      "id": "clinicalchunk:976dd8014cdfdf5c902f467c",
+      "label": "ClinicalChunk",
+      "name": "herapy Do not give phenobarbitone for treatment of hyperbilirubinemia Do not stop breastfeeding SOME IMPORTANT DO’S SOME IMPORTANT DON’TS Does the infant require TSB measurement ? • Jaundice in first 24 hrs ? • Beyond 24 hrs: more than 12-14 mg/dL on visual assessment / TcB or near PT cut-off ? • Unsure about visual assessment ? Stop phototherapy TSB falls below 13-14 mg/dL or 2 mg/dL below cut-off Examine blanched skin Assess severity of jaundice ABE: Acute bilirubin encephalopathy EBT: Exchange blood transfusion TcB: Transcutaneous bilirubin DCT: Direct coombs test G6PD: Glucose-6-phosphate dehydrogenase TSB: Total serum bilirubin HYPERBILIRUBINEMIA IS A PREVENTABLE CAUSE OF BRAIN DAMAGE YES 1 2 3 4 4 4 4 5 5 5 5 Department of Health Research Ministry of Health and Family Welfare, Government of India 1. Screening, Prevention and Management of Neonatal Hyperbilirubinemia. Clinical Practi",
+      "document_id": "ICMR_STW_neonatal-jaundice_4ae5b846",
+      "guideline_title": "Neonatal Jaundice",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_neonatal-jaundice_4ae5b846",
+          "guideline_title": "Neonatal Jaundice",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "herapy Do not give phenobarbitone for treatment of hyperbilirubinemia Do not stop breastfeeding SOME IMPORTANT DO’S SOME IMPORTANT DON’TS Does the infant require TSB measurement ? • Jaundice in ﬁrst 24 hrs ? • Beyond 24 hrs: more than 12-14 mg/dL on visual assessment / TcB or near PT cut-off ? • Unsure about visual assessment ? Stop phototherapy TSB falls below 13-14 mg/dL or 2 mg/dL below cut-off Examine blanched skin Assess severity of jaundice ABE: Acute bilirubin encephalopathy EBT: Exchange"
+        }
+      ],
+      "properties": {
+        "text": "herapy Do not give phenobarbitone for treatment of hyperbilirubinemia Do not stop breastfeeding SOME IMPORTANT DO’S SOME IMPORTANT DON’TS Does the infant require TSB measurement ? • Jaundice in ﬁrst 24 hrs ? • Beyond 24 hrs: more than 12-14 mg/dL on visual assessment / TcB or near PT cut-off ? • Unsure about visual assessment ? Stop phototherapy TSB falls below 13-14 mg/dL or 2 mg/dL below cut-off Examine blanched skin Assess severity of jaundice ABE: Acute bilirubin encephalopathy EBT: Exchange blood transfusion TcB: Transcutaneous bilirubin DCT: Direct coombs test G6PD: Glucose-6-phosphate dehydrogenase TSB: Total serum bilirubin HYPERBILIRUBINEMIA IS A PREVENTABLE CAUSE OF BRAIN DAMAGE YES 1 2 3 4 4 4 4 5 5 5 5 Department of Health Research Ministry of Health and Family Welfare, Government of India 1. Screening, Prevention and Management of Neonatal Hyperbilirubinemia. Clinical Practi",
+        "status": "extracted"
+      }
+    },
+    {
+      "id": "clinicalchunk:7eb46a3ea101c81e558f4d0d",
+      "label": "ClinicalChunk",
+      "name": "ce Guidelines. National Neonatology Forum India 2020. www.nnfi.org/cpg 2.Management of hyperbilirubinemia in the newborn infant 35 or more weeks of gestation. American Academy of Pediatrics Practice Guidelines . www.cdc.gov Investigation: · Blood type and DCT (if mother is 'O' or Rh -ve · G6PD status · Peipheral smear and reticulocyte count Continue phototherapy/prepare for EBT and determine the cause",
+      "document_id": "ICMR_STW_neonatal-jaundice_4ae5b846",
+      "guideline_title": "Neonatal Jaundice",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_neonatal-jaundice_4ae5b846",
+          "guideline_title": "Neonatal Jaundice",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "ce Guidelines. National Neonatology Forum India 2020. www.nnfi.org/cpg 2.Management of hyperbilirubinemia in the newborn infant 35 or more weeks of gestation. American Academy of Pediatrics Practice Guidelines . www.cdc.gov Investigation: · Blood type and DCT (if mother is 'O' or Rh -ve · G6PD status · Peipheral smear and reticulocyte count Continue phototherapy/prepare for EBT and determine the cause"
+        }
+      ],
+      "properties": {
+        "text": "ce Guidelines. National Neonatology Forum India 2020. www.nnfi.org/cpg 2.Management of hyperbilirubinemia in the newborn infant 35 or more weeks of gestation. American Academy of Pediatrics Practice Guidelines . www.cdc.gov Investigation: · Blood type and DCT (if mother is 'O' or Rh -ve · G6PD status · Peipheral smear and reticulocyte count Continue phototherapy/prepare for EBT and determine the cause",
+        "status": "extracted"
+      }
+    },
+    {
+      "id": "icd10code:p59-9",
+      "label": "ICD10Code",
+      "name": "P59.9",
+      "document_id": "ICMR_STW_neonatal-jaundice_4ae5b846",
+      "guideline_title": "Neonatal Jaundice",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_neonatal-jaundice_4ae5b846",
+          "guideline_title": "Neonatal Jaundice",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "ICD-10-P59.9"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "clinicalfinding:jaundice",
+      "label": "ClinicalFinding",
+      "name": "jaundice",
+      "document_id": "ICMR_STW_neonatal-jaundice_4ae5b846",
+      "guideline_title": "Neonatal Jaundice",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_neonatal-jaundice_4ae5b846",
+          "guideline_title": "Neonatal Jaundice",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "jaundice"
+        },
+        {
+          "document_id": "ICMR_STW_neonatal-jaundice_4ae5b846",
+          "guideline_title": "Neonatal Jaundice",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Visible jaundice in first 24 hrs OR"
+        },
+        {
+          "document_id": "ICMR_STW_neonatal-jaundice_4ae5b846",
+          "guideline_title": "Neonatal Jaundice",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Does the infant have serious jaundice?"
+        },
+        {
+          "document_id": "ICMR_STW_neonatal-jaundice_4ae5b846",
+          "guideline_title": "Neonatal Jaundice",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "JAUNDICE*?"
+        },
+        {
+          "document_id": "ICMR_STW_neonatal-jaundice_4ae5b846",
+          "guideline_title": "Neonatal Jaundice",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Hemolytic jaundice : 6 to 8 hourly during initial 24 to 48 hrs"
+        },
+        {
+          "document_id": "ICMR_STW_neonatal-jaundice_4ae5b846",
+          "guideline_title": "Neonatal Jaundice",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Non-hemolytic jaundice : 12-24 hourly"
+        },
+        {
+          "document_id": "ICMR_STW_neonatal-jaundice_4ae5b846",
+          "guideline_title": "Neonatal Jaundice",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Jaundice in first 24 hrs ?"
+        },
+        {
+          "document_id": "ICMR_STW_neonatal-jaundice_4ae5b846",
+          "guideline_title": "Neonatal Jaundice",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Assess severity of jaundice"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "symptom:weight-loss",
+      "label": "Symptom",
+      "name": "weight loss",
+      "document_id": "ICMR_STW_neonatal-jaundice_4ae5b846",
+      "guideline_title": "Neonatal Jaundice",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_neonatal-jaundice_4ae5b846",
+          "guideline_title": "Neonatal Jaundice",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Exclusively breast fed baby with weight loss"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "symptom:seizure",
+      "label": "Symptom",
+      "name": "seizure",
+      "document_id": "ICMR_STW_neonatal-jaundice_4ae5b846",
+      "guideline_title": "Neonatal Jaundice",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_neonatal-jaundice_4ae5b846",
+          "guideline_title": "Neonatal Jaundice",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "retrocollis, opisthotonus, convulsion,"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "symptom:fever",
+      "label": "Symptom",
+      "name": "fever",
+      "document_id": "ICMR_STW_neonatal-jaundice_4ae5b846",
+      "guideline_title": "Neonatal Jaundice",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_neonatal-jaundice_4ae5b846",
+          "guideline_title": "Neonatal Jaundice",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "fever, high pitched cry"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "recommendation:462cb04ce36e79106e28ddd3",
+      "label": "Recommendation",
+      "name": "Start Intensive Phototherapy",
+      "document_id": "ICMR_STW_neonatal-jaundice_4ae5b846",
+      "guideline_title": "Neonatal Jaundice",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_neonatal-jaundice_4ae5b846",
+          "guideline_title": "Neonatal Jaundice",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Start Intensive Phototherapy"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "treatment:document-serum-bilirubin-simultaneously",
+      "label": "Treatment",
+      "name": "Document serum bilirubin simultaneously",
+      "document_id": "ICMR_STW_neonatal-jaundice_4ae5b846",
+      "guideline_title": "Neonatal Jaundice",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_neonatal-jaundice_4ae5b846",
+          "guideline_title": "Neonatal Jaundice",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "• Document serum bilirubin simultaneously"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "treatment:blood-transfusion",
+      "label": "Treatment",
+      "name": "blood transfusion",
+      "document_id": "ICMR_STW_neonatal-jaundice_4ae5b846",
+      "guideline_title": "Neonatal Jaundice",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_neonatal-jaundice_4ae5b846",
+          "guideline_title": "Neonatal Jaundice",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Prepare for exchange blood transfusion (EBT) if signs of ABE"
+        },
+        {
+          "document_id": "ICMR_STW_neonatal-jaundice_4ae5b846",
+          "guideline_title": "Neonatal Jaundice",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "EBT: Exchange blood transfusion"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "treatment:prepare-for-exchange-blood-transfusion-ebt-if-signs-of-abe",
+      "label": "Treatment",
+      "name": "Prepare for exchange blood transfusion (EBT) if signs of ABE",
+      "document_id": "ICMR_STW_neonatal-jaundice_4ae5b846",
+      "guideline_title": "Neonatal Jaundice",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_neonatal-jaundice_4ae5b846",
+          "guideline_title": "Neonatal Jaundice",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "• Prepare for exchange blood transfusion (EBT) if signs of ABE"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "treatment:breastfeeding",
+      "label": "Treatment",
+      "name": "breastfeeding",
+      "document_id": "ICMR_STW_neonatal-jaundice_4ae5b846",
+      "guideline_title": "Neonatal Jaundice",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_neonatal-jaundice_4ae5b846",
+          "guideline_title": "Neonatal Jaundice",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Reinforce breastfeeding at"
+        },
+        {
+          "document_id": "ICMR_STW_neonatal-jaundice_4ae5b846",
+          "guideline_title": "Neonatal Jaundice",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Encourage frequent breastfeeding"
+        },
+        {
+          "document_id": "ICMR_STW_neonatal-jaundice_4ae5b846",
+          "guideline_title": "Neonatal Jaundice",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Do not stop breastfeeding"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "diagnostictest:blood-type-and-dct-if-mother-is-o-or-rh-ve",
+      "label": "DiagnosticTest",
+      "name": "Blood type and DCT (if mother is 'O' or Rh -ve",
+      "document_id": "ICMR_STW_neonatal-jaundice_4ae5b846",
+      "guideline_title": "Neonatal Jaundice",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_neonatal-jaundice_4ae5b846",
+          "guideline_title": "Neonatal Jaundice",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "· Blood type and DCT (if mother is 'O' or Rh -ve"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "diagnostictest:g6pd-status",
+      "label": "DiagnosticTest",
+      "name": "G6PD status",
+      "document_id": "ICMR_STW_neonatal-jaundice_4ae5b846",
+      "guideline_title": "Neonatal Jaundice",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_neonatal-jaundice_4ae5b846",
+          "guideline_title": "Neonatal Jaundice",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "· G6PD status"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "diagnostictest:peipheral-smear-and-reticulocyte-count",
+      "label": "DiagnosticTest",
+      "name": "Peipheral smear and reticulocyte count",
+      "document_id": "ICMR_STW_neonatal-jaundice_4ae5b846",
+      "guideline_title": "Neonatal Jaundice",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_neonatal-jaundice_4ae5b846",
+          "guideline_title": "Neonatal Jaundice",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "· Peipheral smear and reticulocyte count"
+        }
+      ],
+      "properties": {}
+    }
+  ],
+  "relationships": [
+    {
+      "id": "1f69e7d6acbca67e9a939ba9c4cd045c8c34f3ef3dd3312169e9d2cfdfaf36b4",
+      "type": "PUBLISHED_BY",
+      "source_id": "guideline:neonatal-jaundice",
+      "source_label": "Guideline",
+      "target_id": "organization:department-of-health-research",
+      "target_label": "Organization",
+      "document_id": "ICMR_STW_neonatal-jaundice_4ae5b846",
+      "guideline_title": "Neonatal Jaundice",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_neonatal-jaundice_4ae5b846",
+        "guideline_title": "Neonatal Jaundice",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "©Department of Health Research, Ministry of Health & Family Welfare, Government of India."
+      },
+      "source_text": "©Department of Health Research, Ministry of Health & Family Welfare, Government of India."
+    },
+    {
+      "id": "bf041b1e7a5d60476f54d6e117654763d9033a4022c11483ac7967ca6c944b3d",
+      "type": "PART_OF_GUIDELINE",
+      "source_id": "workflow:neonatal-jaundice-in-infants-35-weeks",
+      "source_label": "Workflow",
+      "target_id": "guideline:neonatal-jaundice",
+      "target_label": "Guideline",
+      "document_id": "ICMR_STW_neonatal-jaundice_4ae5b846",
+      "guideline_title": "Neonatal Jaundice",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_neonatal-jaundice_4ae5b846",
+        "guideline_title": "Neonatal Jaundice",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "NEONATAL JAUNDICE IN INFANTS ≥ 35 WEEKS"
+      },
+      "source_text": "NEONATAL JAUNDICE IN INFANTS ≥ 35 WEEKS"
+    },
+    {
+      "id": "669a03cab7213d30dd9441e4cee32dbf45bd48585f466a68ab834e67b2b6d9dd",
+      "type": "MENTIONS",
+      "source_id": "workflow:neonatal-jaundice-in-infants-35-weeks",
+      "source_label": "Workflow",
+      "target_id": "disease:neonatal-jaundice-in-infants-35-weeks",
+      "target_label": "Disease",
+      "document_id": "ICMR_STW_neonatal-jaundice_4ae5b846",
+      "guideline_title": "Neonatal Jaundice",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_neonatal-jaundice_4ae5b846",
+        "guideline_title": "Neonatal Jaundice",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "NEONATAL JAUNDICE IN INFANTS ≥ 35 WEEKS"
+      },
+      "source_text": "NEONATAL JAUNDICE IN INFANTS ≥ 35 WEEKS"
+    },
+    {
+      "id": "07ff0e678e1b893f1f52dc1d4bd870fca0df948c0603b477392ce411ec9211fe",
+      "type": "BELONGS_TO_SPECIALTY",
+      "source_id": "workflow:neonatal-jaundice-in-infants-35-weeks",
+      "source_label": "Workflow",
+      "target_id": "specialty:pediatrics",
+      "target_label": "Specialty",
+      "document_id": "ICMR_STW_neonatal-jaundice_4ae5b846",
+      "guideline_title": "Neonatal Jaundice",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_neonatal-jaundice_4ae5b846",
+        "guideline_title": "Neonatal Jaundice",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "NEONATAL JAUNDICE IN INFANTS ≥ 35 WEEKS"
+      },
+      "source_text": "NEONATAL JAUNDICE IN INFANTS ≥ 35 WEEKS"
+    },
+    {
+      "id": "4a0d70a515310b869347a325a6aaf752d5148873c3e05f0773664d46d9b6ae29",
+      "type": "HAS_SECTION",
+      "source_id": "workflow:neonatal-jaundice-in-infants-35-weeks",
+      "source_label": "Workflow",
+      "target_id": "section:neonatal-jaundice-in-infants-35-weeks-clinical-findings",
+      "target_label": "Section",
+      "document_id": "ICMR_STW_neonatal-jaundice_4ae5b846",
+      "guideline_title": "Neonatal Jaundice",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_neonatal-jaundice_4ae5b846",
+        "guideline_title": "Neonatal Jaundice",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "examination"
+      },
+      "source_text": "examination"
+    },
+    {
+      "id": "31514df2c02c4ce3cbee8fc93558ed8bf6a5036d6136793d96806dce2a04a751",
+      "type": "HAS_SECTION",
+      "source_id": "workflow:neonatal-jaundice-in-infants-35-weeks",
+      "source_label": "Workflow",
+      "target_id": "section:neonatal-jaundice-in-infants-35-weeks-management",
+      "target_label": "Section",
+      "document_id": "ICMR_STW_neonatal-jaundice_4ae5b846",
+      "guideline_title": "Neonatal Jaundice",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_neonatal-jaundice_4ae5b846",
+        "guideline_title": "Neonatal Jaundice",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "MANAGEMENT"
+      },
+      "source_text": "MANAGEMENT"
+    },
+    {
+      "id": "34569b3c9389dd486a87df3567b4e84a82d0a068ddcc197f566c08ee1b855c17",
+      "type": "HAS_SECTION",
+      "source_id": "workflow:neonatal-jaundice-in-infants-35-weeks",
+      "source_label": "Workflow",
+      "target_id": "section:neonatal-jaundice-in-infants-35-weeks-investigations",
+      "target_label": "Section",
+      "document_id": "ICMR_STW_neonatal-jaundice_4ae5b846",
+      "guideline_title": "Neonatal Jaundice",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_neonatal-jaundice_4ae5b846",
+        "guideline_title": "Neonatal Jaundice",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Investigation:"
+      },
+      "source_text": "Investigation:"
+    },
+    {
+      "id": "c7f9c12dfd86c4fb961413d9cae50d2f8094b1515983e5c54c64e52f9f588645",
+      "type": "HAS_CHUNK",
+      "source_id": "workflow:neonatal-jaundice-in-infants-35-weeks",
+      "source_label": "Workflow",
+      "target_id": "clinicalchunk:f67b051d4b29ee86c3aede98",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_neonatal-jaundice_4ae5b846",
+      "guideline_title": "Neonatal Jaundice",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_neonatal-jaundice_4ae5b846",
+        "guideline_title": "Neonatal Jaundice",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Standard Treatment Workﬂow (STW) NEONATAL JAUNDICE IN INFANTS ≥ 35 WEEKS ICD-10-P59.9 Examine the baby in bright natural/ white ﬂuorescent light Make sure the baby is naked and no yellow/ off white background • Gestation < 38 weeks • Previous sibling requiring treatment for jaundice • Blood group incompatibility (ABO/Rh) • High prevalence of G6PD deﬁciency • Exclusively breast fed baby with weight loss >3% per day; or >10% cumulative • Total serum bilirubin (TSB) / Transcutaneous bilirubin (TcB)"
+      },
+      "source_text": "Standard Treatment Workﬂow (STW) NEONATAL JAUNDICE IN INFANTS ≥ 35 WEEKS ICD-10-P59.9 Examine the baby in bright natural/ white ﬂuorescent light Make sure the baby is naked and no yellow/ off white background • Gestation < 38 weeks • Previous sibling requiring treatment for jaundice • Blood group incompatibility (ABO/Rh) • High prevalence of G6PD deﬁciency • Exclusively breast fed baby with weight loss >3% per day; or >10% cumulative • Total serum bilirubin (TSB) / Transcutaneous bilirubin (TcB)"
+    },
+    {
+      "id": "905541de930fb759310efa1cf2d78dff3e61bb824c4caef4e049a488327ad03a",
+      "type": "HAS_CHUNK",
+      "source_id": "section:neonatal-jaundice-in-infants-35-weeks-clinical-findings",
+      "source_label": "Section",
+      "target_id": "clinicalchunk:f67b051d4b29ee86c3aede98",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_neonatal-jaundice_4ae5b846",
+      "guideline_title": "Neonatal Jaundice",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_neonatal-jaundice_4ae5b846",
+        "guideline_title": "Neonatal Jaundice",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Standard Treatment Workﬂow (STW) NEONATAL JAUNDICE IN INFANTS ≥ 35 WEEKS ICD-10-P59.9 Examine the baby in bright natural/ white ﬂuorescent light Make sure the baby is naked and no yellow/ off white background • Gestation < 38 weeks • Previous sibling requiring treatment for jaundice • Blood group incompatibility (ABO/Rh) • High prevalence of G6PD deﬁciency • Exclusively breast fed baby with weight loss >3% per day; or >10% cumulative • Total serum bilirubin (TSB) / Transcutaneous bilirubin (TcB)"
+      },
+      "source_text": "Standard Treatment Workﬂow (STW) NEONATAL JAUNDICE IN INFANTS ≥ 35 WEEKS ICD-10-P59.9 Examine the baby in bright natural/ white ﬂuorescent light Make sure the baby is naked and no yellow/ off white background • Gestation < 38 weeks • Previous sibling requiring treatment for jaundice • Blood group incompatibility (ABO/Rh) • High prevalence of G6PD deﬁciency • Exclusively breast fed baby with weight loss >3% per day; or >10% cumulative • Total serum bilirubin (TSB) / Transcutaneous bilirubin (TcB)"
+    },
+    {
+      "id": "9bcf375d4c18a80253431846443cd7d49e0667189ee0e828a0a2fa56999f82c1",
+      "type": "HAS_CHUNK",
+      "source_id": "section:neonatal-jaundice-in-infants-35-weeks-clinical-findings",
+      "source_label": "Section",
+      "target_id": "clinicalchunk:7af73b6113bb5316ac2160ea",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_neonatal-jaundice_4ae5b846",
+      "guideline_title": "Neonatal Jaundice",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_neonatal-jaundice_4ae5b846",
+        "guideline_title": "Neonatal Jaundice",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "f life; use TcB if available Does the infant have serious jaundice? YES YES NO NO NO MANAGEMENT Start Intensive Phototherapy • Document serum bilirubin simultaneously • Prepare for exchange blood transfusion (EBT) if signs of ABE are present As per TSB, determine if baby requires phototherapy/ EBT if TSB at/more than cut-off? Stop phototherapy Continue visual assessment/TcB (if available) every 12 to 24 hrs till discharge LOOK FOR THESE RISK FACTORS Approach to neonatal jaundice VISUAL ASSESMENT"
+      },
+      "source_text": "f life; use TcB if available Does the infant have serious jaundice? YES YES NO NO NO MANAGEMENT Start Intensive Phototherapy • Document serum bilirubin simultaneously • Prepare for exchange blood transfusion (EBT) if signs of ABE are present As per TSB, determine if baby requires phototherapy/ EBT if TSB at/more than cut-off? Stop phototherapy Continue visual assessment/TcB (if available) every 12 to 24 hrs till discharge LOOK FOR THESE RISK FACTORS Approach to neonatal jaundice VISUAL ASSESMENT"
+    },
+    {
+      "id": "bb90c4fa4256783b513866a1e5624611187ae998122fd986f52f46cae83f1a6c",
+      "type": "HAS_CHUNK",
+      "source_id": "section:neonatal-jaundice-in-infants-35-weeks-management",
+      "source_label": "Section",
+      "target_id": "clinicalchunk:7af73b6113bb5316ac2160ea",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_neonatal-jaundice_4ae5b846",
+      "guideline_title": "Neonatal Jaundice",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_neonatal-jaundice_4ae5b846",
+        "guideline_title": "Neonatal Jaundice",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "f life; use TcB if available Does the infant have serious jaundice? YES YES NO NO NO MANAGEMENT Start Intensive Phototherapy • Document serum bilirubin simultaneously • Prepare for exchange blood transfusion (EBT) if signs of ABE are present As per TSB, determine if baby requires phototherapy/ EBT if TSB at/more than cut-off? Stop phototherapy Continue visual assessment/TcB (if available) every 12 to 24 hrs till discharge LOOK FOR THESE RISK FACTORS Approach to neonatal jaundice VISUAL ASSESMENT"
+      },
+      "source_text": "f life; use TcB if available Does the infant have serious jaundice? YES YES NO NO NO MANAGEMENT Start Intensive Phototherapy • Document serum bilirubin simultaneously • Prepare for exchange blood transfusion (EBT) if signs of ABE are present As per TSB, determine if baby requires phototherapy/ EBT if TSB at/more than cut-off? Stop phototherapy Continue visual assessment/TcB (if available) every 12 to 24 hrs till discharge LOOK FOR THESE RISK FACTORS Approach to neonatal jaundice VISUAL ASSESMENT"
+    },
+    {
+      "id": "e2dfa8fcbe8d699c856cb282237948ce4bc1bd10188593c6deaa9144364bbb91",
+      "type": "HAS_CHUNK",
+      "source_id": "section:neonatal-jaundice-in-infants-35-weeks-management",
+      "source_label": "Section",
+      "target_id": "clinicalchunk:e81e904376ec0fe568bfd21a",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_neonatal-jaundice_4ae5b846",
+      "guideline_title": "Neonatal Jaundice",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_neonatal-jaundice_4ae5b846",
+        "guideline_title": "Neonatal Jaundice",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "E ASSESS IF THE BABY HAS SERIOUS JAUNDICE*? ENSURING OPTIMAL PHOTOTHERAPY · Keep the baby naked (only small nappy to cover the genitalia and eye covers) · Place the baby close to the lights · Phototherapy can be interrupted for feeding & clinical procedures · Encourage frequent breastfeeding · Monitor temperature regularly · Maintain equipment as per manufacturer’s instructions • Frequency of repeat TSB measurement depends on cause, severity, age and gestation • Hemolytic jaundice : 6 to 8 hourl"
+      },
+      "source_text": "E ASSESS IF THE BABY HAS SERIOUS JAUNDICE*? ENSURING OPTIMAL PHOTOTHERAPY · Keep the baby naked (only small nappy to cover the genitalia and eye covers) · Place the baby close to the lights · Phototherapy can be interrupted for feeding & clinical procedures · Encourage frequent breastfeeding · Monitor temperature regularly · Maintain equipment as per manufacturer’s instructions • Frequency of repeat TSB measurement depends on cause, severity, age and gestation • Hemolytic jaundice : 6 to 8 hourl"
+    },
+    {
+      "id": "d92943b21af41a4c04dab28fe76b305c9c65b55e8be9f1cede2954b97d8a1f3f",
+      "type": "HAS_CHUNK",
+      "source_id": "section:neonatal-jaundice-in-infants-35-weeks-management",
+      "source_label": "Section",
+      "target_id": "clinicalchunk:e0b3d90f7f1587de3ce65c2b",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_neonatal-jaundice_4ae5b846",
+      "guideline_title": "Neonatal Jaundice",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_neonatal-jaundice_4ae5b846",
+        "guideline_title": "Neonatal Jaundice",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "for various levels of healthcare system in the country. These broad guidelines are advisory, and are based on expert opinions and available scientiﬁc evidence. There may be variations in the management of an individual patient based on his/her speciﬁc condition, as decided by the treating physician. There will be no indemnity for direct or indirect consequences. Kindly visit the website of DHR for more information: (stw.icmr.org.in) for more information. ©Department of Health Research, Ministry "
+      },
+      "source_text": "for various levels of healthcare system in the country. These broad guidelines are advisory, and are based on expert opinions and available scientiﬁc evidence. There may be variations in the management of an individual patient based on his/her speciﬁc condition, as decided by the treating physician. There will be no indemnity for direct or indirect consequences. Kindly visit the website of DHR for more information: (stw.icmr.org.in) for more information. ©Department of Health Research, Ministry "
+    },
+    {
+      "id": "1cb7af15d648581e85235a923381ed25721966399ce206c0cc337c905991d983",
+      "type": "HAS_CHUNK",
+      "source_id": "section:neonatal-jaundice-in-infants-35-weeks-management",
+      "source_label": "Section",
+      "target_id": "clinicalchunk:976dd8014cdfdf5c902f467c",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_neonatal-jaundice_4ae5b846",
+      "guideline_title": "Neonatal Jaundice",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_neonatal-jaundice_4ae5b846",
+        "guideline_title": "Neonatal Jaundice",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "herapy Do not give phenobarbitone for treatment of hyperbilirubinemia Do not stop breastfeeding SOME IMPORTANT DO’S SOME IMPORTANT DON’TS Does the infant require TSB measurement ? • Jaundice in ﬁrst 24 hrs ? • Beyond 24 hrs: more than 12-14 mg/dL on visual assessment / TcB or near PT cut-off ? • Unsure about visual assessment ? Stop phototherapy TSB falls below 13-14 mg/dL or 2 mg/dL below cut-off Examine blanched skin Assess severity of jaundice ABE: Acute bilirubin encephalopathy EBT: Exchange"
+      },
+      "source_text": "herapy Do not give phenobarbitone for treatment of hyperbilirubinemia Do not stop breastfeeding SOME IMPORTANT DO’S SOME IMPORTANT DON’TS Does the infant require TSB measurement ? • Jaundice in ﬁrst 24 hrs ? • Beyond 24 hrs: more than 12-14 mg/dL on visual assessment / TcB or near PT cut-off ? • Unsure about visual assessment ? Stop phototherapy TSB falls below 13-14 mg/dL or 2 mg/dL below cut-off Examine blanched skin Assess severity of jaundice ABE: Acute bilirubin encephalopathy EBT: Exchange"
+    },
+    {
+      "id": "b24318faa294d0549f0a0e60c5f6191ca43d2c23c3f5a1fa179f88b4b180716c",
+      "type": "HAS_CHUNK",
+      "source_id": "section:neonatal-jaundice-in-infants-35-weeks-management",
+      "source_label": "Section",
+      "target_id": "clinicalchunk:7eb46a3ea101c81e558f4d0d",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_neonatal-jaundice_4ae5b846",
+      "guideline_title": "Neonatal Jaundice",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_neonatal-jaundice_4ae5b846",
+        "guideline_title": "Neonatal Jaundice",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "ce Guidelines. National Neonatology Forum India 2020. www.nnfi.org/cpg 2.Management of hyperbilirubinemia in the newborn infant 35 or more weeks of gestation. American Academy of Pediatrics Practice Guidelines . www.cdc.gov Investigation: · Blood type and DCT (if mother is 'O' or Rh -ve · G6PD status · Peipheral smear and reticulocyte count Continue phototherapy/prepare for EBT and determine the cause"
+      },
+      "source_text": "ce Guidelines. National Neonatology Forum India 2020. www.nnfi.org/cpg 2.Management of hyperbilirubinemia in the newborn infant 35 or more weeks of gestation. American Academy of Pediatrics Practice Guidelines . www.cdc.gov Investigation: · Blood type and DCT (if mother is 'O' or Rh -ve · G6PD status · Peipheral smear and reticulocyte count Continue phototherapy/prepare for EBT and determine the cause"
+    },
+    {
+      "id": "e26f652df392628a05817d3cee6ace23edb6dd284b33d00fe16fa43a3302f974",
+      "type": "HAS_CHUNK",
+      "source_id": "section:neonatal-jaundice-in-infants-35-weeks-investigations",
+      "source_label": "Section",
+      "target_id": "clinicalchunk:7eb46a3ea101c81e558f4d0d",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_neonatal-jaundice_4ae5b846",
+      "guideline_title": "Neonatal Jaundice",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_neonatal-jaundice_4ae5b846",
+        "guideline_title": "Neonatal Jaundice",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "ce Guidelines. National Neonatology Forum India 2020. www.nnfi.org/cpg 2.Management of hyperbilirubinemia in the newborn infant 35 or more weeks of gestation. American Academy of Pediatrics Practice Guidelines . www.cdc.gov Investigation: · Blood type and DCT (if mother is 'O' or Rh -ve · G6PD status · Peipheral smear and reticulocyte count Continue phototherapy/prepare for EBT and determine the cause"
+      },
+      "source_text": "ce Guidelines. National Neonatology Forum India 2020. www.nnfi.org/cpg 2.Management of hyperbilirubinemia in the newborn infant 35 or more weeks of gestation. American Academy of Pediatrics Practice Guidelines . www.cdc.gov Investigation: · Blood type and DCT (if mother is 'O' or Rh -ve · G6PD status · Peipheral smear and reticulocyte count Continue phototherapy/prepare for EBT and determine the cause"
+    },
+    {
+      "id": "e7d3871c11a145ceb748ad635a15613ff6819894f7063877b86c3ddeefde3a67",
+      "type": "SUPPORTED_BY",
+      "source_id": "icd10code:p59-9",
+      "source_label": "ICD10Code",
+      "target_id": "clinicalchunk:f67b051d4b29ee86c3aede98",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_neonatal-jaundice_4ae5b846",
+      "guideline_title": "Neonatal Jaundice",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_neonatal-jaundice_4ae5b846",
+        "guideline_title": "Neonatal Jaundice",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "ICD-10-P59.9"
+      },
+      "source_text": "ICD-10-P59.9"
+    },
+    {
+      "id": "1806e8751de8863ef01e381460a01e59987fe75673f3eac3fa61da0843908f8f",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:f67b051d4b29ee86c3aede98",
+      "source_label": "ClinicalChunk",
+      "target_id": "icd10code:p59-9",
+      "target_label": "ICD10Code",
+      "document_id": "ICMR_STW_neonatal-jaundice_4ae5b846",
+      "guideline_title": "Neonatal Jaundice",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_neonatal-jaundice_4ae5b846",
+        "guideline_title": "Neonatal Jaundice",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "ICD-10-P59.9"
+      },
+      "source_text": "ICD-10-P59.9"
+    },
+    {
+      "id": "c2bb965ca973a1cfd496d1dc8d94352f7c1b311c8c5dce1063734858bfd2ceb4",
+      "type": "MENTIONS",
+      "source_id": "disease:neonatal-jaundice-in-infants-35-weeks",
+      "source_label": "Disease",
+      "target_id": "icd10code:p59-9",
+      "target_label": "ICD10Code",
+      "document_id": "ICMR_STW_neonatal-jaundice_4ae5b846",
+      "guideline_title": "Neonatal Jaundice",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_neonatal-jaundice_4ae5b846",
+        "guideline_title": "Neonatal Jaundice",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "ICD-10-P59.9"
+      },
+      "source_text": "ICD-10-P59.9"
+    },
+    {
+      "id": "7fbb41019ba7582fa47b14786b0811bbd060a962ea9cb816c85a62b891b612e0",
+      "type": "SUPPORTED_BY",
+      "source_id": "clinicalfinding:jaundice",
+      "source_label": "ClinicalFinding",
+      "target_id": "clinicalchunk:f67b051d4b29ee86c3aede98",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_neonatal-jaundice_4ae5b846",
+      "guideline_title": "Neonatal Jaundice",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_neonatal-jaundice_4ae5b846",
+        "guideline_title": "Neonatal Jaundice",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "jaundice"
+      },
+      "source_text": "jaundice"
+    },
+    {
+      "id": "f2222ccece598f14992abd5cf4515c29726180f5cd96ad377d82ae407db2d4b6",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:f67b051d4b29ee86c3aede98",
+      "source_label": "ClinicalChunk",
+      "target_id": "clinicalfinding:jaundice",
+      "target_label": "ClinicalFinding",
+      "document_id": "ICMR_STW_neonatal-jaundice_4ae5b846",
+      "guideline_title": "Neonatal Jaundice",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_neonatal-jaundice_4ae5b846",
+        "guideline_title": "Neonatal Jaundice",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "jaundice"
+      },
+      "source_text": "jaundice"
+    },
+    {
+      "id": "9ccd59167969e6ca8eb6fcf3a32d2a6a6477a897d78a2f47609bff43133266a2",
+      "type": "HAS_FINDING",
+      "source_id": "disease:neonatal-jaundice-in-infants-35-weeks",
+      "source_label": "Disease",
+      "target_id": "clinicalfinding:jaundice",
+      "target_label": "ClinicalFinding",
+      "document_id": "ICMR_STW_neonatal-jaundice_4ae5b846",
+      "guideline_title": "Neonatal Jaundice",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_neonatal-jaundice_4ae5b846",
+        "guideline_title": "Neonatal Jaundice",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "jaundice"
+      },
+      "source_text": "jaundice"
+    },
+    {
+      "id": "ec635955fd8863f92c2bf97aad4f0b74a065cf441a9e6256e8c21ae0f4beff41",
+      "type": "SUPPORTED_BY",
+      "source_id": "symptom:weight-loss",
+      "source_label": "Symptom",
+      "target_id": "clinicalchunk:f67b051d4b29ee86c3aede98",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_neonatal-jaundice_4ae5b846",
+      "guideline_title": "Neonatal Jaundice",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_neonatal-jaundice_4ae5b846",
+        "guideline_title": "Neonatal Jaundice",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Exclusively breast fed baby with weight loss"
+      },
+      "source_text": "Exclusively breast fed baby with weight loss"
+    },
+    {
+      "id": "80c936551239448917a8be1a8741b5e31a6ac77d10003bbdd4c1c08dfeed02b2",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:f67b051d4b29ee86c3aede98",
+      "source_label": "ClinicalChunk",
+      "target_id": "symptom:weight-loss",
+      "target_label": "Symptom",
+      "document_id": "ICMR_STW_neonatal-jaundice_4ae5b846",
+      "guideline_title": "Neonatal Jaundice",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_neonatal-jaundice_4ae5b846",
+        "guideline_title": "Neonatal Jaundice",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Exclusively breast fed baby with weight loss"
+      },
+      "source_text": "Exclusively breast fed baby with weight loss"
+    },
+    {
+      "id": "26ca710719ee831aea0d035e426367dc7a8f264b74019066c242631a82fdbe14",
+      "type": "HAS_SYMPTOM",
+      "source_id": "disease:neonatal-jaundice-in-infants-35-weeks",
+      "source_label": "Disease",
+      "target_id": "symptom:weight-loss",
+      "target_label": "Symptom",
+      "document_id": "ICMR_STW_neonatal-jaundice_4ae5b846",
+      "guideline_title": "Neonatal Jaundice",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_neonatal-jaundice_4ae5b846",
+        "guideline_title": "Neonatal Jaundice",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Exclusively breast fed baby with weight loss"
+      },
+      "source_text": "Exclusively breast fed baby with weight loss"
+    },
+    {
+      "id": "d4e8a511174456055c3fdb3eb05c3c56a929c314d3865ee3cd182d58f089e2aa",
+      "type": "SUPPORTED_BY",
+      "source_id": "symptom:seizure",
+      "source_label": "Symptom",
+      "target_id": "clinicalchunk:f67b051d4b29ee86c3aede98",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_neonatal-jaundice_4ae5b846",
+      "guideline_title": "Neonatal Jaundice",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_neonatal-jaundice_4ae5b846",
+        "guideline_title": "Neonatal Jaundice",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "retrocollis, opisthotonus, convulsion,"
+      },
+      "source_text": "retrocollis, opisthotonus, convulsion,"
+    },
+    {
+      "id": "e43eac98c2d60c100f7feb92c1120ca1363d8a4ac00f0f426950a4d60ef90d01",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:f67b051d4b29ee86c3aede98",
+      "source_label": "ClinicalChunk",
+      "target_id": "symptom:seizure",
+      "target_label": "Symptom",
+      "document_id": "ICMR_STW_neonatal-jaundice_4ae5b846",
+      "guideline_title": "Neonatal Jaundice",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_neonatal-jaundice_4ae5b846",
+        "guideline_title": "Neonatal Jaundice",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "retrocollis, opisthotonus, convulsion,"
+      },
+      "source_text": "retrocollis, opisthotonus, convulsion,"
+    },
+    {
+      "id": "9f35f1f672e40f531c1e5aaf31bfba023eaf5103af777d4dbca8d4865f20a746",
+      "type": "HAS_SYMPTOM",
+      "source_id": "disease:neonatal-jaundice-in-infants-35-weeks",
+      "source_label": "Disease",
+      "target_id": "symptom:seizure",
+      "target_label": "Symptom",
+      "document_id": "ICMR_STW_neonatal-jaundice_4ae5b846",
+      "guideline_title": "Neonatal Jaundice",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_neonatal-jaundice_4ae5b846",
+        "guideline_title": "Neonatal Jaundice",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "retrocollis, opisthotonus, convulsion,"
+      },
+      "source_text": "retrocollis, opisthotonus, convulsion,"
+    },
+    {
+      "id": "7c34e8a35022c2bb474122d81f4b61c101c3cf50cfd3883bef254eecc6293170",
+      "type": "SUPPORTED_BY",
+      "source_id": "symptom:fever",
+      "source_label": "Symptom",
+      "target_id": "clinicalchunk:f67b051d4b29ee86c3aede98",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_neonatal-jaundice_4ae5b846",
+      "guideline_title": "Neonatal Jaundice",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_neonatal-jaundice_4ae5b846",
+        "guideline_title": "Neonatal Jaundice",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "fever, high pitched cry"
+      },
+      "source_text": "fever, high pitched cry"
+    },
+    {
+      "id": "9f615858440556c5c765a9b28caf517e9a1f0244ecf9eb713b690a374be1b98c",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:f67b051d4b29ee86c3aede98",
+      "source_label": "ClinicalChunk",
+      "target_id": "symptom:fever",
+      "target_label": "Symptom",
+      "document_id": "ICMR_STW_neonatal-jaundice_4ae5b846",
+      "guideline_title": "Neonatal Jaundice",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_neonatal-jaundice_4ae5b846",
+        "guideline_title": "Neonatal Jaundice",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "fever, high pitched cry"
+      },
+      "source_text": "fever, high pitched cry"
+    },
+    {
+      "id": "9f2698bbdc8adb8ca345beb0a784faa6cb2a110cd69d32cfd2a61d14d50c8713",
+      "type": "HAS_SYMPTOM",
+      "source_id": "disease:neonatal-jaundice-in-infants-35-weeks",
+      "source_label": "Disease",
+      "target_id": "symptom:fever",
+      "target_label": "Symptom",
+      "document_id": "ICMR_STW_neonatal-jaundice_4ae5b846",
+      "guideline_title": "Neonatal Jaundice",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_neonatal-jaundice_4ae5b846",
+        "guideline_title": "Neonatal Jaundice",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "fever, high pitched cry"
+      },
+      "source_text": "fever, high pitched cry"
+    },
+    {
+      "id": "3b551d2d27b6b7199e73f5ebcca73a5766310b4e4e208be57596b503839558fa",
+      "type": "HAS_RECOMMENDATION",
+      "source_id": "section:neonatal-jaundice-in-infants-35-weeks-management",
+      "source_label": "Section",
+      "target_id": "recommendation:462cb04ce36e79106e28ddd3",
+      "target_label": "Recommendation",
+      "document_id": "ICMR_STW_neonatal-jaundice_4ae5b846",
+      "guideline_title": "Neonatal Jaundice",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_neonatal-jaundice_4ae5b846",
+        "guideline_title": "Neonatal Jaundice",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Start Intensive Phototherapy"
+      },
+      "source_text": "Start Intensive Phototherapy"
+    },
+    {
+      "id": "f985d1aecb82a2ba05e26cd7b2881cdf191074b6be3ed8e99f4ef58994b2e35f",
+      "type": "SUPPORTED_BY",
+      "source_id": "recommendation:462cb04ce36e79106e28ddd3",
+      "source_label": "Recommendation",
+      "target_id": "clinicalchunk:7af73b6113bb5316ac2160ea",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_neonatal-jaundice_4ae5b846",
+      "guideline_title": "Neonatal Jaundice",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_neonatal-jaundice_4ae5b846",
+        "guideline_title": "Neonatal Jaundice",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Start Intensive Phototherapy"
+      },
+      "source_text": "Start Intensive Phototherapy"
+    },
+    {
+      "id": "b983163b46840af8e78231d3e99c7218bc812765ebf10675dd4572c1edef020b",
+      "type": "HAS_RECOMMENDATION",
+      "source_id": "disease:neonatal-jaundice-in-infants-35-weeks",
+      "source_label": "Disease",
+      "target_id": "recommendation:462cb04ce36e79106e28ddd3",
+      "target_label": "Recommendation",
+      "document_id": "ICMR_STW_neonatal-jaundice_4ae5b846",
+      "guideline_title": "Neonatal Jaundice",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_neonatal-jaundice_4ae5b846",
+        "guideline_title": "Neonatal Jaundice",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Start Intensive Phototherapy"
+      },
+      "source_text": "Start Intensive Phototherapy"
+    },
+    {
+      "id": "984f2c1ddacae6c2b1ebf41a38011c30f15419277a8bbbe0c2f30daab14fc971",
+      "type": "SUPPORTED_BY",
+      "source_id": "treatment:document-serum-bilirubin-simultaneously",
+      "source_label": "Treatment",
+      "target_id": "clinicalchunk:7af73b6113bb5316ac2160ea",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_neonatal-jaundice_4ae5b846",
+      "guideline_title": "Neonatal Jaundice",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_neonatal-jaundice_4ae5b846",
+        "guideline_title": "Neonatal Jaundice",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Document serum bilirubin simultaneously"
+      },
+      "source_text": "• Document serum bilirubin simultaneously"
+    },
+    {
+      "id": "b28ad73c4c8f21b9f75d716182db1de8b5734a7ff1f6e13446cd0db72bb127d3",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:7af73b6113bb5316ac2160ea",
+      "source_label": "ClinicalChunk",
+      "target_id": "treatment:document-serum-bilirubin-simultaneously",
+      "target_label": "Treatment",
+      "document_id": "ICMR_STW_neonatal-jaundice_4ae5b846",
+      "guideline_title": "Neonatal Jaundice",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_neonatal-jaundice_4ae5b846",
+        "guideline_title": "Neonatal Jaundice",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Document serum bilirubin simultaneously"
+      },
+      "source_text": "• Document serum bilirubin simultaneously"
+    },
+    {
+      "id": "105e5b6d25245ee98fc88276cd0d0170ffb2a4e804e2bb4cde7435ee1244dd44",
+      "type": "TREATED_WITH",
+      "source_id": "disease:neonatal-jaundice-in-infants-35-weeks",
+      "source_label": "Disease",
+      "target_id": "treatment:document-serum-bilirubin-simultaneously",
+      "target_label": "Treatment",
+      "document_id": "ICMR_STW_neonatal-jaundice_4ae5b846",
+      "guideline_title": "Neonatal Jaundice",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_neonatal-jaundice_4ae5b846",
+        "guideline_title": "Neonatal Jaundice",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Document serum bilirubin simultaneously"
+      },
+      "source_text": "• Document serum bilirubin simultaneously"
+    },
+    {
+      "id": "5e09ca8ea8937af86d55aa255b8e248351b7e7d44d7b6b67d3cd10c979198b22",
+      "type": "SUPPORTED_BY",
+      "source_id": "treatment:blood-transfusion",
+      "source_label": "Treatment",
+      "target_id": "clinicalchunk:7af73b6113bb5316ac2160ea",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_neonatal-jaundice_4ae5b846",
+      "guideline_title": "Neonatal Jaundice",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_neonatal-jaundice_4ae5b846",
+        "guideline_title": "Neonatal Jaundice",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Prepare for exchange blood transfusion (EBT) if signs of ABE"
+      },
+      "source_text": "Prepare for exchange blood transfusion (EBT) if signs of ABE"
+    },
+    {
+      "id": "0f0faee1c42538d834668a136fb5fb1f89369b08e2e7ebf9d2e9933ce19637ba",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:7af73b6113bb5316ac2160ea",
+      "source_label": "ClinicalChunk",
+      "target_id": "treatment:blood-transfusion",
+      "target_label": "Treatment",
+      "document_id": "ICMR_STW_neonatal-jaundice_4ae5b846",
+      "guideline_title": "Neonatal Jaundice",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_neonatal-jaundice_4ae5b846",
+        "guideline_title": "Neonatal Jaundice",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Prepare for exchange blood transfusion (EBT) if signs of ABE"
+      },
+      "source_text": "Prepare for exchange blood transfusion (EBT) if signs of ABE"
+    },
+    {
+      "id": "4fccd18e93428218ce9a5543bc49f701d41b20ba74f8fc0cccf2f7118e0be18a",
+      "type": "TREATED_WITH",
+      "source_id": "disease:neonatal-jaundice-in-infants-35-weeks",
+      "source_label": "Disease",
+      "target_id": "treatment:blood-transfusion",
+      "target_label": "Treatment",
+      "document_id": "ICMR_STW_neonatal-jaundice_4ae5b846",
+      "guideline_title": "Neonatal Jaundice",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_neonatal-jaundice_4ae5b846",
+        "guideline_title": "Neonatal Jaundice",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Prepare for exchange blood transfusion (EBT) if signs of ABE"
+      },
+      "source_text": "Prepare for exchange blood transfusion (EBT) if signs of ABE"
+    },
+    {
+      "id": "dfcb25d8d381b83f5fb7ea8907fa30254528887bfe35a2f0eb8f2e7e95d0ec51",
+      "type": "SUPPORTED_BY",
+      "source_id": "treatment:prepare-for-exchange-blood-transfusion-ebt-if-signs-of-abe",
+      "source_label": "Treatment",
+      "target_id": "clinicalchunk:7af73b6113bb5316ac2160ea",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_neonatal-jaundice_4ae5b846",
+      "guideline_title": "Neonatal Jaundice",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_neonatal-jaundice_4ae5b846",
+        "guideline_title": "Neonatal Jaundice",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Prepare for exchange blood transfusion (EBT) if signs of ABE"
+      },
+      "source_text": "• Prepare for exchange blood transfusion (EBT) if signs of ABE"
+    },
+    {
+      "id": "203884cb6e4f2ec130542497a14a9f0a219b8ef1960fe29775fd584811607bc7",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:7af73b6113bb5316ac2160ea",
+      "source_label": "ClinicalChunk",
+      "target_id": "treatment:prepare-for-exchange-blood-transfusion-ebt-if-signs-of-abe",
+      "target_label": "Treatment",
+      "document_id": "ICMR_STW_neonatal-jaundice_4ae5b846",
+      "guideline_title": "Neonatal Jaundice",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_neonatal-jaundice_4ae5b846",
+        "guideline_title": "Neonatal Jaundice",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Prepare for exchange blood transfusion (EBT) if signs of ABE"
+      },
+      "source_text": "• Prepare for exchange blood transfusion (EBT) if signs of ABE"
+    },
+    {
+      "id": "264d780714c494ddf982142e25739adc12d196be56b71fb4d5a7362e243fbc95",
+      "type": "TREATED_WITH",
+      "source_id": "disease:neonatal-jaundice-in-infants-35-weeks",
+      "source_label": "Disease",
+      "target_id": "treatment:prepare-for-exchange-blood-transfusion-ebt-if-signs-of-abe",
+      "target_label": "Treatment",
+      "document_id": "ICMR_STW_neonatal-jaundice_4ae5b846",
+      "guideline_title": "Neonatal Jaundice",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_neonatal-jaundice_4ae5b846",
+        "guideline_title": "Neonatal Jaundice",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Prepare for exchange blood transfusion (EBT) if signs of ABE"
+      },
+      "source_text": "• Prepare for exchange blood transfusion (EBT) if signs of ABE"
+    },
+    {
+      "id": "f14d8a40aa8964b0c9306f7d4ecf0af28d8d9833b111591840bcf625c7978498",
+      "type": "SUPPORTED_BY",
+      "source_id": "treatment:breastfeeding",
+      "source_label": "Treatment",
+      "target_id": "clinicalchunk:7af73b6113bb5316ac2160ea",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_neonatal-jaundice_4ae5b846",
+      "guideline_title": "Neonatal Jaundice",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_neonatal-jaundice_4ae5b846",
+        "guideline_title": "Neonatal Jaundice",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Reinforce breastfeeding at"
+      },
+      "source_text": "Reinforce breastfeeding at"
+    },
+    {
+      "id": "2c501d5565868b5cd24ae43686c7b6b3bbfe5aaf70865dfe74bd302536df01a0",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:7af73b6113bb5316ac2160ea",
+      "source_label": "ClinicalChunk",
+      "target_id": "treatment:breastfeeding",
+      "target_label": "Treatment",
+      "document_id": "ICMR_STW_neonatal-jaundice_4ae5b846",
+      "guideline_title": "Neonatal Jaundice",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_neonatal-jaundice_4ae5b846",
+        "guideline_title": "Neonatal Jaundice",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Reinforce breastfeeding at"
+      },
+      "source_text": "Reinforce breastfeeding at"
+    },
+    {
+      "id": "dee2ff53cce78e25849de9b8532dc034bea7adba4d00cc64bbf533f220a50319",
+      "type": "SUPPORTED_BY",
+      "source_id": "diagnostictest:blood-type-and-dct-if-mother-is-o-or-rh-ve",
+      "source_label": "DiagnosticTest",
+      "target_id": "clinicalchunk:7eb46a3ea101c81e558f4d0d",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_neonatal-jaundice_4ae5b846",
+      "guideline_title": "Neonatal Jaundice",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_neonatal-jaundice_4ae5b846",
+        "guideline_title": "Neonatal Jaundice",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "· Blood type and DCT (if mother is 'O' or Rh -ve"
+      },
+      "source_text": "· Blood type and DCT (if mother is 'O' or Rh -ve"
+    },
+    {
+      "id": "46121f6baa359d1d87504ce6995a0f843dac38a283285b20a30e13e2ce3a3ebd",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:7eb46a3ea101c81e558f4d0d",
+      "source_label": "ClinicalChunk",
+      "target_id": "diagnostictest:blood-type-and-dct-if-mother-is-o-or-rh-ve",
+      "target_label": "DiagnosticTest",
+      "document_id": "ICMR_STW_neonatal-jaundice_4ae5b846",
+      "guideline_title": "Neonatal Jaundice",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_neonatal-jaundice_4ae5b846",
+        "guideline_title": "Neonatal Jaundice",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "· Blood type and DCT (if mother is 'O' or Rh -ve"
+      },
+      "source_text": "· Blood type and DCT (if mother is 'O' or Rh -ve"
+    },
+    {
+      "id": "82b0eee2721e561001ec10b2ec66c7eeaa3532a230ee65f036acee6057efe5b8",
+      "type": "REQUIRES_TEST",
+      "source_id": "disease:neonatal-jaundice-in-infants-35-weeks",
+      "source_label": "Disease",
+      "target_id": "diagnostictest:blood-type-and-dct-if-mother-is-o-or-rh-ve",
+      "target_label": "DiagnosticTest",
+      "document_id": "ICMR_STW_neonatal-jaundice_4ae5b846",
+      "guideline_title": "Neonatal Jaundice",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_neonatal-jaundice_4ae5b846",
+        "guideline_title": "Neonatal Jaundice",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "· Blood type and DCT (if mother is 'O' or Rh -ve"
+      },
+      "source_text": "· Blood type and DCT (if mother is 'O' or Rh -ve"
+    },
+    {
+      "id": "f0185cd09938c512bc3bd7b887d5f6492242a3a2e36f996492c52658e4fec842",
+      "type": "SUPPORTED_BY",
+      "source_id": "diagnostictest:g6pd-status",
+      "source_label": "DiagnosticTest",
+      "target_id": "clinicalchunk:7eb46a3ea101c81e558f4d0d",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_neonatal-jaundice_4ae5b846",
+      "guideline_title": "Neonatal Jaundice",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_neonatal-jaundice_4ae5b846",
+        "guideline_title": "Neonatal Jaundice",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "· G6PD status"
+      },
+      "source_text": "· G6PD status"
+    },
+    {
+      "id": "56366c95adde408525cb5293b155737b78fff0e95cc37606281c7b448b3d0eb6",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:7eb46a3ea101c81e558f4d0d",
+      "source_label": "ClinicalChunk",
+      "target_id": "diagnostictest:g6pd-status",
+      "target_label": "DiagnosticTest",
+      "document_id": "ICMR_STW_neonatal-jaundice_4ae5b846",
+      "guideline_title": "Neonatal Jaundice",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_neonatal-jaundice_4ae5b846",
+        "guideline_title": "Neonatal Jaundice",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "· G6PD status"
+      },
+      "source_text": "· G6PD status"
+    },
+    {
+      "id": "4002566b15d0f650c463bdda7aef592915bea2c3b27596add05d08479f1a19e1",
+      "type": "REQUIRES_TEST",
+      "source_id": "disease:neonatal-jaundice-in-infants-35-weeks",
+      "source_label": "Disease",
+      "target_id": "diagnostictest:g6pd-status",
+      "target_label": "DiagnosticTest",
+      "document_id": "ICMR_STW_neonatal-jaundice_4ae5b846",
+      "guideline_title": "Neonatal Jaundice",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_neonatal-jaundice_4ae5b846",
+        "guideline_title": "Neonatal Jaundice",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "· G6PD status"
+      },
+      "source_text": "· G6PD status"
+    },
+    {
+      "id": "0774daacd802a45a85f34d3b9597d16a489beeeec0eee079e240ac750904f0b9",
+      "type": "SUPPORTED_BY",
+      "source_id": "diagnostictest:peipheral-smear-and-reticulocyte-count",
+      "source_label": "DiagnosticTest",
+      "target_id": "clinicalchunk:7eb46a3ea101c81e558f4d0d",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_neonatal-jaundice_4ae5b846",
+      "guideline_title": "Neonatal Jaundice",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_neonatal-jaundice_4ae5b846",
+        "guideline_title": "Neonatal Jaundice",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "· Peipheral smear and reticulocyte count"
+      },
+      "source_text": "· Peipheral smear and reticulocyte count"
+    },
+    {
+      "id": "b2bf91a664d607c895dd3e7b8f9768b5928718da15f3cb02597efab38f984fcb",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:7eb46a3ea101c81e558f4d0d",
+      "source_label": "ClinicalChunk",
+      "target_id": "diagnostictest:peipheral-smear-and-reticulocyte-count",
+      "target_label": "DiagnosticTest",
+      "document_id": "ICMR_STW_neonatal-jaundice_4ae5b846",
+      "guideline_title": "Neonatal Jaundice",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_neonatal-jaundice_4ae5b846",
+        "guideline_title": "Neonatal Jaundice",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "· Peipheral smear and reticulocyte count"
+      },
+      "source_text": "· Peipheral smear and reticulocyte count"
+    },
+    {
+      "id": "17ab3e5e75aab186d6b5bb5a64fb1362bcce8965cf68838b4d93b00b8c0dfb1b",
+      "type": "REQUIRES_TEST",
+      "source_id": "disease:neonatal-jaundice-in-infants-35-weeks",
+      "source_label": "Disease",
+      "target_id": "diagnostictest:peipheral-smear-and-reticulocyte-count",
+      "target_label": "DiagnosticTest",
+      "document_id": "ICMR_STW_neonatal-jaundice_4ae5b846",
+      "guideline_title": "Neonatal Jaundice",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_neonatal-jaundice_4ae5b846",
+        "guideline_title": "Neonatal Jaundice",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "· Peipheral smear and reticulocyte count"
+      },
+      "source_text": "· Peipheral smear and reticulocyte count"
+    }
+  ]
+}

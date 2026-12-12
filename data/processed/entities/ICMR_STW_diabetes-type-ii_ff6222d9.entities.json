@@ -1,0 +1,2830 @@
+{
+  "document_id": "ICMR_STW_diabetes-type-ii_ff6222d9",
+  "guideline_title": "Diabetes Type II",
+  "source_checksum": "bcad0bfca7c2ec3a10a9b695cec7b1f2f91881bad01d05d0ed3c94925ad820fb",
+  "extraction_method": "rule_nlp_extracted",
+  "node_count": 42,
+  "relationship_count": 93,
+  "nodes": [
+    {
+      "id": "guideline:diabetes-type-ii",
+      "label": "Guideline",
+      "name": "Diabetes Type II",
+      "document_id": "ICMR_STW_diabetes-type-ii_ff6222d9",
+      "guideline_title": "Diabetes Type II",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_diabetes-type-ii_ff6222d9",
+          "guideline_title": "Diabetes Type II",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Diabetes Type II"
+        }
+      ],
+      "properties": {
+        "source_url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1726567245_diabetes_mellitus_type_2.pdf",
+        "original_filename": "ICMR_STW_diabetes-type-ii_ff6222d9.pdf",
+        "specialty": "Endocrinology"
+      }
+    },
+    {
+      "id": "organization:department-of-health-research",
+      "label": "Organization",
+      "name": "Department of Health Research",
+      "document_id": "ICMR_STW_diabetes-type-ii_ff6222d9",
+      "guideline_title": "Diabetes Type II",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_diabetes-type-ii_ff6222d9",
+          "guideline_title": "Diabetes Type II",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "©Department of Health Research, Ministry of Health & Family Welfare, Government of India."
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "disease:diabetes-mellitus-type-2",
+      "label": "Disease",
+      "name": "DIABETES MELLITUS TYPE 2",
+      "document_id": "ICMR_STW_diabetes-type-ii_ff6222d9",
+      "guideline_title": "Diabetes Type II",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_diabetes-type-ii_ff6222d9",
+          "guideline_title": "Diabetes Type II",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "DIABETES MELLITUS TYPE 2"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "workflow:diabetes-mellitus-type-2",
+      "label": "Workflow",
+      "name": "DIABETES MELLITUS TYPE 2",
+      "document_id": "ICMR_STW_diabetes-type-ii_ff6222d9",
+      "guideline_title": "Diabetes Type II",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_diabetes-type-ii_ff6222d9",
+          "guideline_title": "Diabetes Type II",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "DIABETES MELLITUS TYPE 2"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "specialty:endocrinology",
+      "label": "Specialty",
+      "name": "Endocrinology",
+      "document_id": "ICMR_STW_diabetes-type-ii_ff6222d9",
+      "guideline_title": "Diabetes Type II",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_diabetes-type-ii_ff6222d9",
+          "guideline_title": "Diabetes Type II",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "DIABETES MELLITUS TYPE 2"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "section:diabetes-mellitus-type-2-symptoms",
+      "label": "Section",
+      "name": "DIABETES MELLITUS TYPE 2 — Symptoms",
+      "document_id": "ICMR_STW_diabetes-type-ii_ff6222d9",
+      "guideline_title": "Diabetes Type II",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_diabetes-type-ii_ff6222d9",
+          "guideline_title": "Diabetes Type II",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "symptoms"
+        },
+        {
+          "document_id": "ICMR_STW_diabetes-type-ii_ff6222d9",
+          "guideline_title": "Diabetes Type II",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "SYMPTOMS"
+        }
+      ],
+      "properties": {
+        "section_type": "Symptoms"
+      }
+    },
+    {
+      "id": "section:diabetes-mellitus-type-2-diagnosis",
+      "label": "Section",
+      "name": "DIABETES MELLITUS TYPE 2 — Diagnosis",
+      "document_id": "ICMR_STW_diabetes-type-ii_ff6222d9",
+      "guideline_title": "Diabetes Type II",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_diabetes-type-ii_ff6222d9",
+          "guideline_title": "Diabetes Type II",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "DIAGNOSIS"
+        }
+      ],
+      "properties": {
+        "section_type": "Diagnosis"
+      }
+    },
+    {
+      "id": "section:diabetes-mellitus-type-2-clinical-findings",
+      "label": "Section",
+      "name": "DIABETES MELLITUS TYPE 2 — Clinical Findings",
+      "document_id": "ICMR_STW_diabetes-type-ii_ff6222d9",
+      "guideline_title": "Diabetes Type II",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_diabetes-type-ii_ff6222d9",
+          "guideline_title": "Diabetes Type II",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "EXAMINATION:"
+        },
+        {
+          "document_id": "ICMR_STW_diabetes-type-ii_ff6222d9",
+          "guideline_title": "Diabetes Type II",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "examination"
+        }
+      ],
+      "properties": {
+        "section_type": "Clinical Findings"
+      }
+    },
+    {
+      "id": "section:diabetes-mellitus-type-2-investigations",
+      "label": "Section",
+      "name": "DIABETES MELLITUS TYPE 2 — Investigations",
+      "document_id": "ICMR_STW_diabetes-type-ii_ff6222d9",
+      "guideline_title": "Diabetes Type II",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_diabetes-type-ii_ff6222d9",
+          "guideline_title": "Diabetes Type II",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "INVESTIGATION"
+        }
+      ],
+      "properties": {
+        "section_type": "Investigations"
+      }
+    },
+    {
+      "id": "section:diabetes-mellitus-type-2-treatment",
+      "label": "Section",
+      "name": "DIABETES MELLITUS TYPE 2 — Treatment",
+      "document_id": "ICMR_STW_diabetes-type-ii_ff6222d9",
+      "guideline_title": "Diabetes Type II",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_diabetes-type-ii_ff6222d9",
+          "guideline_title": "Diabetes Type II",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "TREATMENT"
+        }
+      ],
+      "properties": {
+        "section_type": "Treatment"
+      }
+    },
+    {
+      "id": "section:diabetes-mellitus-type-2-monitoring",
+      "label": "Section",
+      "name": "DIABETES MELLITUS TYPE 2 — Monitoring",
+      "document_id": "ICMR_STW_diabetes-type-ii_ff6222d9",
+      "guideline_title": "Diabetes Type II",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_diabetes-type-ii_ff6222d9",
+          "guideline_title": "Diabetes Type II",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "MONITORING"
+        }
+      ],
+      "properties": {
+        "section_type": "Monitoring"
+      }
+    },
+    {
+      "id": "clinicalchunk:ee0df00c2bdb6e77bc2fe8df",
+      "label": "ClinicalChunk",
+      "name": "Standard Treatment Workflow (STW) DIABETES MELLITUS TYPE 2 ICD-10-E11 KEEP LOW THRESHOLD FOR DIAGNOSIS. MAKE SURE TO FOLLOW UP TO MEET TARGETS ABBREVIATIONS This STW has been prepared by national experts of India with feasibility considerations for various levels of healthcare system in the country. These broad guidelines are advisory, and are based on expert opinions and available scientific evidence. There may be variations in the management of an individual patient based on his/her specific condition, as decided by the treating physician. There will be no indemnity for direct or indirect consequences. Kindly visit the website of DHR for more information: (stw.icmr.org.in) for more information. ©Department of Health Research, Ministry of Health & Family Welfare, Government of India. Osmotic symptoms ie., polyuria, polydipsia and polyphagia May be asymptomatic Weight loss Non healing wound",
+      "document_id": "ICMR_STW_diabetes-type-ii_ff6222d9",
+      "guideline_title": "Diabetes Type II",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_diabetes-type-ii_ff6222d9",
+          "guideline_title": "Diabetes Type II",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Standard Treatment Workﬂow (STW) DIABETES MELLITUS TYPE 2 ICD-10-E11 KEEP LOW THRESHOLD FOR DIAGNOSIS. MAKE SURE TO FOLLOW UP TO MEET TARGETS ABBREVIATIONS This STW has been prepared by national experts of India with feasibility considerations for various levels of healthcare system in the country. These broad guidelines are advisory, and are based on expert opinions and available scientiﬁc evidence. There may be variations in the management of an individual patient based on his/her speciﬁc cond"
+        }
+      ],
+      "properties": {
+        "text": "Standard Treatment Workﬂow (STW) DIABETES MELLITUS TYPE 2 ICD-10-E11 KEEP LOW THRESHOLD FOR DIAGNOSIS. MAKE SURE TO FOLLOW UP TO MEET TARGETS ABBREVIATIONS This STW has been prepared by national experts of India with feasibility considerations for various levels of healthcare system in the country. These broad guidelines are advisory, and are based on expert opinions and available scientiﬁc evidence. There may be variations in the management of an individual patient based on his/her speciﬁc condition, as decided by the treating physician. There will be no indemnity for direct or indirect consequences. Kindly visit the website of DHR for more information: (stw.icmr.org.in) for more information. ©Department of Health Research, Ministry of Health & Family Welfare, Government of India. Osmotic symptoms ie., polyuria, polydipsia and polyphagia May be asymptomatic Weight loss Non healing wound",
+        "status": "extracted"
+      }
+    },
+    {
+      "id": "clinicalchunk:5208e4dafa084fe1c4a585e5",
+      "label": "ClinicalChunk",
+      "name": "s Paraesthesia Recurrent infections Blurring of vision DIAGNOSIS EXAMINATION: BMI waist circumference BP Peripheral pulses Hypertension Dyslipidaemia CAD CKD Skin, oral cavity, foot Fundus (dilated) examination ASSESS INVESTIGATION • HbA1c • Creatinine • K+ • Fasting lipid profile • Urine routine examination and spot albumin: creatinine ratio# • LFT/ ALT, AST • ECG • Others like Echo, USG abdomen as indicated #These may best be carried out after initial glycaemic control METABOLIC TARGETS • HbA1c </= 7 .0% (except elderly and those with significant comorbid conditions) where higher target may be acceptable • Pre-prandial capillary plasma glucose: 80-130 mg/dl • Post-prandial capillary plasma glucose: <180 mg/dl • BP=140/90 (130/80 in CKD) LDL: < 100 mg/dl (< 70mg/dl in CAD) TREATMENT • Dietary modification • Avoidance of tobacco and restriction/ avoidance of alcohol • Physical activity • Ph",
+      "document_id": "ICMR_STW_diabetes-type-ii_ff6222d9",
+      "guideline_title": "Diabetes Type II",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_diabetes-type-ii_ff6222d9",
+          "guideline_title": "Diabetes Type II",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "s Paraesthesia Recurrent infections Blurring of vision DIAGNOSIS EXAMINATION: BMI waist circumference BP Peripheral pulses Hypertension Dyslipidaemia CAD CKD Skin, oral cavity, foot Fundus (dilated) examination ASSESS INVESTIGATION • HbA1c • Creatinine • K+ • Fasting lipid proﬁle • Urine routine examination and spot albumin: creatinine ratio# • LFT/ ALT, AST • ECG • Others like Echo, USG abdomen as indicated #These may best be carried out after initial glycaemic control METABOLIC TARGETS • HbA1c"
+        }
+      ],
+      "properties": {
+        "text": "s Paraesthesia Recurrent infections Blurring of vision DIAGNOSIS EXAMINATION: BMI waist circumference BP Peripheral pulses Hypertension Dyslipidaemia CAD CKD Skin, oral cavity, foot Fundus (dilated) examination ASSESS INVESTIGATION • HbA1c • Creatinine • K+ • Fasting lipid proﬁle • Urine routine examination and spot albumin: creatinine ratio# • LFT/ ALT, AST • ECG • Others like Echo, USG abdomen as indicated #These may best be carried out after initial glycaemic control METABOLIC TARGETS • HbA1c </= 7 .0% (except elderly and those with signiﬁcant comorbid conditions) where higher target may be acceptable • Pre-prandial capillary plasma glucose: 80-130 mg/dl • Post-prandial capillary plasma glucose: <180 mg/dl • BP=140/90 (130/80 in CKD) LDL: < 100 mg/dl (< 70mg/dl in CAD) TREATMENT • Dietary modiﬁcation • Avoidance of tobacco and restriction/ avoidance of alcohol • Physical activity • Ph",
+        "status": "extracted"
+      }
+    },
+    {
+      "id": "clinicalchunk:d392b13491fc176206986877",
+      "label": "ClinicalChunk",
+      "name": "armacotherapy: › HbA1c < 8.5%: Monotherapy- Metformin › HbA1c 8.5-10%: Dual therapy- Metformin + SU’s/TZD/ DPPIVi/SGLT2i /AGI/GLP-1RA › HbA1c > 10%: Basal Insulin+ Metformin + another OAD / triple OAD combination OR OR OR CO-MORBIDITIES: SYMPTOMS SCREENING FOR DIABETES MELLITUS IN PREGNANCY • H/O GDM/Pre-existing diabetes • All pregnant women to be screened in 1st trimester with FPG • FPG ≥ 126 and/or HbA1c ≥ 6.5% to be considered pre-existing diabetes • FPG between 92-125 to be considered as GDM • All those women with normal screening in 1st trimester to get a 75 g-oral glucose tolerance test done at 24-28 weeks • All GDM women to be tested 6 weeks post-partum and once every 3 years • PREDIABETES: should be tested yearly IN AN APPARENTLY NORMAL ADULT • In obese or overweight (BMI ≥ 27.5 or ≥ 23 kg/m2) with any of the following risk factors • First degree relative with diabetes • History",
+      "document_id": "ICMR_STW_diabetes-type-ii_ff6222d9",
+      "guideline_title": "Diabetes Type II",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_diabetes-type-ii_ff6222d9",
+          "guideline_title": "Diabetes Type II",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "armacotherapy: › HbA1c < 8.5%: Monotherapy- Metformin › HbA1c 8.5-10%: Dual therapy- Metformin + SU’s/TZD/ DPPIVi/SGLT2i /AGI/GLP-1RA › HbA1c > 10%: Basal Insulin+ Metformin + another OAD / triple OAD combination OR OR OR CO-MORBIDITIES: SYMPTOMS SCREENING FOR DIABETES MELLITUS IN PREGNANCY • H/O GDM/Pre-existing diabetes • All pregnant women to be screened in 1st trimester with FPG • FPG ≥ 126 and/or HbA1c ≥ 6.5% to be considered pre-existing diabetes • FPG between 92-125 to be considered as GD"
+        }
+      ],
+      "properties": {
+        "text": "armacotherapy: › HbA1c < 8.5%: Monotherapy- Metformin › HbA1c 8.5-10%: Dual therapy- Metformin + SU’s/TZD/ DPPIVi/SGLT2i /AGI/GLP-1RA › HbA1c > 10%: Basal Insulin+ Metformin + another OAD / triple OAD combination OR OR OR CO-MORBIDITIES: SYMPTOMS SCREENING FOR DIABETES MELLITUS IN PREGNANCY • H/O GDM/Pre-existing diabetes • All pregnant women to be screened in 1st trimester with FPG • FPG ≥ 126 and/or HbA1c ≥ 6.5% to be considered pre-existing diabetes • FPG between 92-125 to be considered as GDM • All those women with normal screening in 1st trimester to get a 75 g-oral glucose tolerance test done at 24-28 weeks • All GDM women to be tested 6 weeks post-partum and once every 3 years • PREDIABETES: should be tested yearly IN AN APPARENTLY NORMAL ADULT • In obese or overweight (BMI ≥ 27.5 or ≥ 23 kg/m2) with any of the following risk factors • First degree relative with diabetes • History",
+        "status": "extracted"
+      }
+    },
+    {
+      "id": "clinicalchunk:d6fd6e56e4ccc55a1e503e7f",
+      "label": "ClinicalChunk",
+      "name": "of cardiovascular disease • BP (≥ 140/90 mmHg) • Dyslipidemia (TG > 250 mg/dL, HDL <40 mg/dl in male, <50 mg/dl in female • Physical inactivity • Polycystic ovary syndrome (PCOS) • Insulin resistance (acanthosis nigricans) • Adults > 30 years of age • Previous history of GDM IN AN ADULT WITH ILLNESS • In any adult/adolescent who presents with one of the following illness/complaints • Osmotic symptoms (polyuria, polydipsia, polyphagia, nocturia) • Unexplained weight loss • Unexplained depression or dementia • Acute coronary syndrome • Deep seated infections (liver abscess, lower lobe pneumonia, tuberculosis, pyelonephritis, abscesses, septic arthritis, osteomyelitis) • Recurrent infections (tinea, oral thrush, onychomycosis, cystitis-urinary tract infection, sinusitis, STI, cellulitis, carbuncle) • Non-healing ulcers (foot ulcers-infected/neuropathic) • Exogenous/iatrogenic Cushing’s syn",
+      "document_id": "ICMR_STW_diabetes-type-ii_ff6222d9",
+      "guideline_title": "Diabetes Type II",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_diabetes-type-ii_ff6222d9",
+          "guideline_title": "Diabetes Type II",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "of cardiovascular disease • BP (≥ 140/90 mmHg) • Dyslipidemia (TG > 250 mg/dL, HDL <40 mg/dl in male, <50 mg/dl in female • Physical inactivity • Polycystic ovary syndrome (PCOS) • Insulin resistance (acanthosis nigricans) • Adults > 30 years of age • Previous history of GDM IN AN ADULT WITH ILLNESS • In any adult/adolescent who presents with one of the following illness/complaints • Osmotic symptoms (polyuria, polydipsia, polyphagia, nocturia) • Unexplained weight loss • Unexplained depression "
+        }
+      ],
+      "properties": {
+        "text": "of cardiovascular disease • BP (≥ 140/90 mmHg) • Dyslipidemia (TG > 250 mg/dL, HDL <40 mg/dl in male, <50 mg/dl in female • Physical inactivity • Polycystic ovary syndrome (PCOS) • Insulin resistance (acanthosis nigricans) • Adults > 30 years of age • Previous history of GDM IN AN ADULT WITH ILLNESS • In any adult/adolescent who presents with one of the following illness/complaints • Osmotic symptoms (polyuria, polydipsia, polyphagia, nocturia) • Unexplained weight loss • Unexplained depression or dementia • Acute coronary syndrome • Deep seated infections (liver abscess, lower lobe pneumonia, tuberculosis, pyelonephritis, abscesses, septic arthritis, osteomyelitis) • Recurrent infections (tinea, oral thrush, onychomycosis, cystitis-urinary tract infection, sinusitis, STI, cellulitis, carbuncle) • Non-healing ulcers (foot ulcers-infected/neuropathic) • Exogenous/iatrogenic Cushing’s syn",
+        "status": "extracted"
+      }
+    },
+    {
+      "id": "clinicalchunk:8118d6cdf4a05c957c4d9538",
+      "label": "ClinicalChunk",
+      "name": "drome Department of Health Research Ministry of Health and Family Welfare, Government of India PREDIABETES: Impaired fasting glucose: FPG 100-125 mg/dL; Impaired glucose tolerance: 140-199 mg/dL; HbA1c 5.7-6.4% ALT: Alanine transaminase AST: Aspartate aminotransferase BMI: Body mass index BP: Blood pressure CAD: Coronary artery disease CGM: Continuous glucose monitor CKD: Chronic kidney disease DTR: Deep tendon reflex ECG: Electrocardiogram FPG: Fasting plasma glucose GDM: Gestational diabetes mellitus HDL: High-density lipoprotein LDL: Low-density lipoprotein LFT: Liver function test OAD: Oral antidiabetic drug OGTT: Oral glucose tolerance test SMBG: Self-monitoring of blood glucose TG: Triglyceride • Endocrinology: for uncontrolled hyperglycemia • Ophthalmology: at initial evaluation and every year • Nephrology: for deranged renal function • Cardiology: for CAD/HF/arrhythmia REFERRALS M",
+      "document_id": "ICMR_STW_diabetes-type-ii_ff6222d9",
+      "guideline_title": "Diabetes Type II",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_diabetes-type-ii_ff6222d9",
+          "guideline_title": "Diabetes Type II",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "drome Department of Health Research Ministry of Health and Family Welfare, Government of India PREDIABETES: Impaired fasting glucose: FPG 100-125 mg/dL; Impaired glucose tolerance: 140-199 mg/dL; HbA1c 5.7-6.4% ALT: Alanine transaminase AST: Aspartate aminotransferase BMI: Body mass index BP: Blood pressure CAD: Coronary artery disease CGM: Continuous glucose monitor CKD: Chronic kidney disease DTR: Deep tendon reﬂex ECG: Electrocardiogram FPG: Fasting plasma glucose GDM: Gestational diabetes me"
+        }
+      ],
+      "properties": {
+        "text": "drome Department of Health Research Ministry of Health and Family Welfare, Government of India PREDIABETES: Impaired fasting glucose: FPG 100-125 mg/dL; Impaired glucose tolerance: 140-199 mg/dL; HbA1c 5.7-6.4% ALT: Alanine transaminase AST: Aspartate aminotransferase BMI: Body mass index BP: Blood pressure CAD: Coronary artery disease CGM: Continuous glucose monitor CKD: Chronic kidney disease DTR: Deep tendon reﬂex ECG: Electrocardiogram FPG: Fasting plasma glucose GDM: Gestational diabetes mellitus HDL: High-density lipoprotein LDL: Low-density lipoprotein LFT: Liver function test OAD: Oral antidiabetic drug OGTT: Oral glucose tolerance test SMBG: Self-monitoring of blood glucose TG: Triglyceride • Endocrinology: for uncontrolled hyperglycemia • Ophthalmology: at initial evaluation and every year • Nephrology: for deranged renal function • Cardiology: for CAD/HF/arrhythmia REFERRALS M",
+        "status": "extracted"
+      }
+    },
+    {
+      "id": "clinicalchunk:bcb8c99e468ddf51391afb3a",
+      "label": "ClinicalChunk",
+      "name": "ONITORING • Blood glucose; FPG and 2 hours PPG once monthly more frequent as required including SMBG or CGM • HbA1c every 6-12 months ( 3 monthly if uncontrolled) • Annual monitoring : ECG, urine ACR (albumin creatinine ratio),dilated fundoscopy,foot examination Pin-prick sensation, monofilament test ,vibration, DTR FPG ≥126 mg/dl (after 8hr fasting) 2-h plasma glucose ≥200 mg/dl during OGTT HbA1C ≥ 6.5% Diabetes symptoms + random plasma glucose ≥ 200 mg/dl July/ 2022",
+      "document_id": "ICMR_STW_diabetes-type-ii_ff6222d9",
+      "guideline_title": "Diabetes Type II",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_diabetes-type-ii_ff6222d9",
+          "guideline_title": "Diabetes Type II",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "ONITORING • Blood glucose; FPG and 2 hours PPG once monthly more frequent as required including SMBG or CGM • HbA1c every 6-12 months ( 3 monthly if uncontrolled) • Annual monitoring : ECG, urine ACR (albumin creatinine ratio),dilated fundoscopy,foot examination Pin-prick sensation, monoﬁlament test ,vibration, DTR FPG ≥126 mg/dl (after 8hr fasting) 2-h plasma glucose ≥200 mg/dl during OGTT HbA1C ≥ 6.5% Diabetes symptoms + random plasma glucose ≥ 200 mg/dl July/ 2022"
+        }
+      ],
+      "properties": {
+        "text": "ONITORING • Blood glucose; FPG and 2 hours PPG once monthly more frequent as required including SMBG or CGM • HbA1c every 6-12 months ( 3 monthly if uncontrolled) • Annual monitoring : ECG, urine ACR (albumin creatinine ratio),dilated fundoscopy,foot examination Pin-prick sensation, monoﬁlament test ,vibration, DTR FPG ≥126 mg/dl (after 8hr fasting) 2-h plasma glucose ≥200 mg/dl during OGTT HbA1C ≥ 6.5% Diabetes symptoms + random plasma glucose ≥ 200 mg/dl July/ 2022",
+        "status": "extracted"
+      }
+    },
+    {
+      "id": "icd10code:e11",
+      "label": "ICD10Code",
+      "name": "E11",
+      "document_id": "ICMR_STW_diabetes-type-ii_ff6222d9",
+      "guideline_title": "Diabetes Type II",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_diabetes-type-ii_ff6222d9",
+          "guideline_title": "Diabetes Type II",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "ICD-10-E11"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "symptom:weight-loss",
+      "label": "Symptom",
+      "name": "weight loss",
+      "document_id": "ICMR_STW_diabetes-type-ii_ff6222d9",
+      "guideline_title": "Diabetes Type II",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_diabetes-type-ii_ff6222d9",
+          "guideline_title": "Diabetes Type II",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Weight loss"
+        },
+        {
+          "document_id": "ICMR_STW_diabetes-type-ii_ff6222d9",
+          "guideline_title": "Diabetes Type II",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Unexplained weight loss"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "clinicalfinding:hypertension",
+      "label": "ClinicalFinding",
+      "name": "hypertension",
+      "document_id": "ICMR_STW_diabetes-type-ii_ff6222d9",
+      "guideline_title": "Diabetes Type II",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_diabetes-type-ii_ff6222d9",
+          "guideline_title": "Diabetes Type II",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Hypertension"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "disease:hypertension",
+      "label": "Disease",
+      "name": "hypertension",
+      "document_id": "ICMR_STW_diabetes-type-ii_ff6222d9",
+      "guideline_title": "Diabetes Type II",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_diabetes-type-ii_ff6222d9",
+          "guideline_title": "Diabetes Type II",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Hypertension"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "diagnostictest:glycated-haemoglobin",
+      "label": "DiagnosticTest",
+      "name": "glycated haemoglobin",
+      "document_id": "ICMR_STW_diabetes-type-ii_ff6222d9",
+      "guideline_title": "Diabetes Type II",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_diabetes-type-ii_ff6222d9",
+          "guideline_title": "Diabetes Type II",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "HbA1c"
+        },
+        {
+          "document_id": "ICMR_STW_diabetes-type-ii_ff6222d9",
+          "guideline_title": "Diabetes Type II",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "HbA1c </= 7 .0% (except elderly and"
+        },
+        {
+          "document_id": "ICMR_STW_diabetes-type-ii_ff6222d9",
+          "guideline_title": "Diabetes Type II",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "› HbA1c < 8.5%: Monotherapy- Metformin"
+        },
+        {
+          "document_id": "ICMR_STW_diabetes-type-ii_ff6222d9",
+          "guideline_title": "Diabetes Type II",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "› HbA1c 8.5-10%: Dual therapy- Metformin"
+        },
+        {
+          "document_id": "ICMR_STW_diabetes-type-ii_ff6222d9",
+          "guideline_title": "Diabetes Type II",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "› HbA1c > 10%: Basal Insulin+ Metformin +"
+        },
+        {
+          "document_id": "ICMR_STW_diabetes-type-ii_ff6222d9",
+          "guideline_title": "Diabetes Type II",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "FPG ≥ 126 and/or HbA1c ≥ 6.5% to be considered pre-existing diabetes"
+        },
+        {
+          "document_id": "ICMR_STW_diabetes-type-ii_ff6222d9",
+          "guideline_title": "Diabetes Type II",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "glucose tolerance: 140-199 mg/dL; HbA1c 5.7-6.4%"
+        },
+        {
+          "document_id": "ICMR_STW_diabetes-type-ii_ff6222d9",
+          "guideline_title": "Diabetes Type II",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "HbA1c every 6-12 months ( 3 monthly if uncontrolled)"
+        },
+        {
+          "document_id": "ICMR_STW_diabetes-type-ii_ff6222d9",
+          "guideline_title": "Diabetes Type II",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "HbA1C ≥"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "diagnostictest:hba1c",
+      "label": "DiagnosticTest",
+      "name": "HbA1c",
+      "document_id": "ICMR_STW_diabetes-type-ii_ff6222d9",
+      "guideline_title": "Diabetes Type II",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_diabetes-type-ii_ff6222d9",
+          "guideline_title": "Diabetes Type II",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "• HbA1c"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "diagnostictest:serum-creatinine",
+      "label": "DiagnosticTest",
+      "name": "serum creatinine",
+      "document_id": "ICMR_STW_diabetes-type-ii_ff6222d9",
+      "guideline_title": "Diabetes Type II",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_diabetes-type-ii_ff6222d9",
+          "guideline_title": "Diabetes Type II",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Creatinine"
+        },
+        {
+          "document_id": "ICMR_STW_diabetes-type-ii_ff6222d9",
+          "guideline_title": "Diabetes Type II",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "and spot albumin: creatinine"
+        },
+        {
+          "document_id": "ICMR_STW_diabetes-type-ii_ff6222d9",
+          "guideline_title": "Diabetes Type II",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "creatinine ratio),dilated fundoscopy,foot examination"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "diagnostictest:creatinine",
+      "label": "DiagnosticTest",
+      "name": "Creatinine",
+      "document_id": "ICMR_STW_diabetes-type-ii_ff6222d9",
+      "guideline_title": "Diabetes Type II",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_diabetes-type-ii_ff6222d9",
+          "guideline_title": "Diabetes Type II",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "• Creatinine"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "diagnostictest:fasting-lipid-profile",
+      "label": "DiagnosticTest",
+      "name": "Fasting lipid profile",
+      "document_id": "ICMR_STW_diabetes-type-ii_ff6222d9",
+      "guideline_title": "Diabetes Type II",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_diabetes-type-ii_ff6222d9",
+          "guideline_title": "Diabetes Type II",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "• Fasting lipid proﬁle"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "diagnostictest:urinalysis",
+      "label": "DiagnosticTest",
+      "name": "urinalysis",
+      "document_id": "ICMR_STW_diabetes-type-ii_ff6222d9",
+      "guideline_title": "Diabetes Type II",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_diabetes-type-ii_ff6222d9",
+          "guideline_title": "Diabetes Type II",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Urine routine examination"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "diagnostictest:urine-routine-examination",
+      "label": "DiagnosticTest",
+      "name": "Urine routine examination",
+      "document_id": "ICMR_STW_diabetes-type-ii_ff6222d9",
+      "guideline_title": "Diabetes Type II",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_diabetes-type-ii_ff6222d9",
+          "guideline_title": "Diabetes Type II",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "• Urine routine examination"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "diagnostictest:electrocardiogram",
+      "label": "DiagnosticTest",
+      "name": "electrocardiogram",
+      "document_id": "ICMR_STW_diabetes-type-ii_ff6222d9",
+      "guideline_title": "Diabetes Type II",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_diabetes-type-ii_ff6222d9",
+          "guideline_title": "Diabetes Type II",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "ECG"
+        },
+        {
+          "document_id": "ICMR_STW_diabetes-type-ii_ff6222d9",
+          "guideline_title": "Diabetes Type II",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "ECG: Electrocardiogram"
+        },
+        {
+          "document_id": "ICMR_STW_diabetes-type-ii_ff6222d9",
+          "guideline_title": "Diabetes Type II",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Annual monitoring : ECG, urine ACR (albumin"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "diagnostictest:echocardiography",
+      "label": "DiagnosticTest",
+      "name": "echocardiography",
+      "document_id": "ICMR_STW_diabetes-type-ii_ff6222d9",
+      "guideline_title": "Diabetes Type II",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_diabetes-type-ii_ff6222d9",
+          "guideline_title": "Diabetes Type II",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Others like Echo, USG"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "treatment:dietary-modification",
+      "label": "Treatment",
+      "name": "Dietary modification",
+      "document_id": "ICMR_STW_diabetes-type-ii_ff6222d9",
+      "guideline_title": "Diabetes Type II",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_diabetes-type-ii_ff6222d9",
+          "guideline_title": "Diabetes Type II",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "• Dietary modiﬁcation"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "treatment:avoidance-of-tobacco-and-restriction",
+      "label": "Treatment",
+      "name": "Avoidance of tobacco and restriction/",
+      "document_id": "ICMR_STW_diabetes-type-ii_ff6222d9",
+      "guideline_title": "Diabetes Type II",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_diabetes-type-ii_ff6222d9",
+          "guideline_title": "Diabetes Type II",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "• Avoidance of tobacco and restriction/"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "treatment:physical-activity",
+      "label": "Treatment",
+      "name": "Physical activity",
+      "document_id": "ICMR_STW_diabetes-type-ii_ff6222d9",
+      "guideline_title": "Diabetes Type II",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_diabetes-type-ii_ff6222d9",
+          "guideline_title": "Diabetes Type II",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "• Physical activity"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "treatment:pharmacotherapy",
+      "label": "Treatment",
+      "name": "Pharmacotherapy",
+      "document_id": "ICMR_STW_diabetes-type-ii_ff6222d9",
+      "guideline_title": "Diabetes Type II",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_diabetes-type-ii_ff6222d9",
+          "guideline_title": "Diabetes Type II",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "• Pharmacotherapy:"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "medication:metformin",
+      "label": "Medication",
+      "name": "metformin",
+      "document_id": "ICMR_STW_diabetes-type-ii_ff6222d9",
+      "guideline_title": "Diabetes Type II",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_diabetes-type-ii_ff6222d9",
+          "guideline_title": "Diabetes Type II",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "› HbA1c < 8.5%: Monotherapy- Metformin"
+        },
+        {
+          "document_id": "ICMR_STW_diabetes-type-ii_ff6222d9",
+          "guideline_title": "Diabetes Type II",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "› HbA1c 8.5-10%: Dual therapy- Metformin"
+        },
+        {
+          "document_id": "ICMR_STW_diabetes-type-ii_ff6222d9",
+          "guideline_title": "Diabetes Type II",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "› HbA1c > 10%: Basal Insulin+ Metformin +"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "medication:insulin",
+      "label": "Medication",
+      "name": "insulin",
+      "document_id": "ICMR_STW_diabetes-type-ii_ff6222d9",
+      "guideline_title": "Diabetes Type II",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_diabetes-type-ii_ff6222d9",
+          "guideline_title": "Diabetes Type II",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "› HbA1c > 10%: Basal Insulin+ Metformin +"
+        },
+        {
+          "document_id": "ICMR_STW_diabetes-type-ii_ff6222d9",
+          "guideline_title": "Diabetes Type II",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Insulin resistance (acanthosis"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "disease:pneumonia",
+      "label": "Disease",
+      "name": "pneumonia",
+      "document_id": "ICMR_STW_diabetes-type-ii_ff6222d9",
+      "guideline_title": "Diabetes Type II",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_diabetes-type-ii_ff6222d9",
+          "guideline_title": "Diabetes Type II",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Deep seated infections (liver abscess, lower lobe pneumonia, tuberculosis,"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "disease:tuberculosis",
+      "label": "Disease",
+      "name": "tuberculosis",
+      "document_id": "ICMR_STW_diabetes-type-ii_ff6222d9",
+      "guideline_title": "Diabetes Type II",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_diabetes-type-ii_ff6222d9",
+          "guideline_title": "Diabetes Type II",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Deep seated infections (liver abscess, lower lobe pneumonia, tuberculosis,"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "disease:chronic-kidney-disease",
+      "label": "Disease",
+      "name": "chronic kidney disease",
+      "document_id": "ICMR_STW_diabetes-type-ii_ff6222d9",
+      "guideline_title": "Diabetes Type II",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_diabetes-type-ii_ff6222d9",
+          "guideline_title": "Diabetes Type II",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "CKD: Chronic kidney disease"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "disease:diabetes-mellitus",
+      "label": "Disease",
+      "name": "diabetes mellitus",
+      "document_id": "ICMR_STW_diabetes-type-ii_ff6222d9",
+      "guideline_title": "Diabetes Type II",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_diabetes-type-ii_ff6222d9",
+          "guideline_title": "Diabetes Type II",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "GDM: Gestational diabetes mellitus"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "diagnostictest:liver-function-test",
+      "label": "DiagnosticTest",
+      "name": "liver function test",
+      "document_id": "ICMR_STW_diabetes-type-ii_ff6222d9",
+      "guideline_title": "Diabetes Type II",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_diabetes-type-ii_ff6222d9",
+          "guideline_title": "Diabetes Type II",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "LFT: Liver function test"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "diagnostictest:blood-glucose",
+      "label": "DiagnosticTest",
+      "name": "blood glucose",
+      "document_id": "ICMR_STW_diabetes-type-ii_ff6222d9",
+      "guideline_title": "Diabetes Type II",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_diabetes-type-ii_ff6222d9",
+          "guideline_title": "Diabetes Type II",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Blood glucose; FPG and 2 hours PPG once monthly"
+        }
+      ],
+      "properties": {}
+    }
+  ],
+  "relationships": [
+    {
+      "id": "f40ab80d390c2ac6a294eb1c5fe4dfecaecee9410392c6800753b6317f1b2d67",
+      "type": "PUBLISHED_BY",
+      "source_id": "guideline:diabetes-type-ii",
+      "source_label": "Guideline",
+      "target_id": "organization:department-of-health-research",
+      "target_label": "Organization",
+      "document_id": "ICMR_STW_diabetes-type-ii_ff6222d9",
+      "guideline_title": "Diabetes Type II",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_diabetes-type-ii_ff6222d9",
+        "guideline_title": "Diabetes Type II",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "©Department of Health Research, Ministry of Health & Family Welfare, Government of India."
+      },
+      "source_text": "©Department of Health Research, Ministry of Health & Family Welfare, Government of India."
+    },
+    {
+      "id": "3c87ab86aac4ac40981901c86d17987d599a7af0aad2256746b5a814f0e80a6f",
+      "type": "PART_OF_GUIDELINE",
+      "source_id": "workflow:diabetes-mellitus-type-2",
+      "source_label": "Workflow",
+      "target_id": "guideline:diabetes-type-ii",
+      "target_label": "Guideline",
+      "document_id": "ICMR_STW_diabetes-type-ii_ff6222d9",
+      "guideline_title": "Diabetes Type II",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_diabetes-type-ii_ff6222d9",
+        "guideline_title": "Diabetes Type II",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "DIABETES MELLITUS TYPE 2"
+      },
+      "source_text": "DIABETES MELLITUS TYPE 2"
+    },
+    {
+      "id": "7e78d20673329356c22ac8a2820741791ffa897b7d8c82cede90d4fefa7b94a0",
+      "type": "MENTIONS",
+      "source_id": "workflow:diabetes-mellitus-type-2",
+      "source_label": "Workflow",
+      "target_id": "disease:diabetes-mellitus-type-2",
+      "target_label": "Disease",
+      "document_id": "ICMR_STW_diabetes-type-ii_ff6222d9",
+      "guideline_title": "Diabetes Type II",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_diabetes-type-ii_ff6222d9",
+        "guideline_title": "Diabetes Type II",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "DIABETES MELLITUS TYPE 2"
+      },
+      "source_text": "DIABETES MELLITUS TYPE 2"
+    },
+    {
+      "id": "14055d323c14fcb1ba5df31cc097c7844b14d1c0921963a5659e147706c23417",
+      "type": "BELONGS_TO_SPECIALTY",
+      "source_id": "workflow:diabetes-mellitus-type-2",
+      "source_label": "Workflow",
+      "target_id": "specialty:endocrinology",
+      "target_label": "Specialty",
+      "document_id": "ICMR_STW_diabetes-type-ii_ff6222d9",
+      "guideline_title": "Diabetes Type II",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_diabetes-type-ii_ff6222d9",
+        "guideline_title": "Diabetes Type II",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "DIABETES MELLITUS TYPE 2"
+      },
+      "source_text": "DIABETES MELLITUS TYPE 2"
+    },
+    {
+      "id": "968c014fbd99e7e68615ca09325fe9109c209cbd05eb3c1086951be898189373",
+      "type": "HAS_SECTION",
+      "source_id": "workflow:diabetes-mellitus-type-2",
+      "source_label": "Workflow",
+      "target_id": "section:diabetes-mellitus-type-2-symptoms",
+      "target_label": "Section",
+      "document_id": "ICMR_STW_diabetes-type-ii_ff6222d9",
+      "guideline_title": "Diabetes Type II",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_diabetes-type-ii_ff6222d9",
+        "guideline_title": "Diabetes Type II",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "symptoms"
+      },
+      "source_text": "symptoms"
+    },
+    {
+      "id": "cf2eae4b13dba87f4610aaae65d452d2bbf7010a84ae8c8219861ca516606340",
+      "type": "HAS_SECTION",
+      "source_id": "workflow:diabetes-mellitus-type-2",
+      "source_label": "Workflow",
+      "target_id": "section:diabetes-mellitus-type-2-diagnosis",
+      "target_label": "Section",
+      "document_id": "ICMR_STW_diabetes-type-ii_ff6222d9",
+      "guideline_title": "Diabetes Type II",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_diabetes-type-ii_ff6222d9",
+        "guideline_title": "Diabetes Type II",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "DIAGNOSIS"
+      },
+      "source_text": "DIAGNOSIS"
+    },
+    {
+      "id": "e2e8f11b30945e8917015b80c79f2f16dab0fe10b12d1f05fafcabcc1e0c0e85",
+      "type": "HAS_SECTION",
+      "source_id": "workflow:diabetes-mellitus-type-2",
+      "source_label": "Workflow",
+      "target_id": "section:diabetes-mellitus-type-2-clinical-findings",
+      "target_label": "Section",
+      "document_id": "ICMR_STW_diabetes-type-ii_ff6222d9",
+      "guideline_title": "Diabetes Type II",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_diabetes-type-ii_ff6222d9",
+        "guideline_title": "Diabetes Type II",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "EXAMINATION:"
+      },
+      "source_text": "EXAMINATION:"
+    },
+    {
+      "id": "6e0b1b4400455a87330bfde4d560b7e31e4b389f43f1e9c3958efb431048eb49",
+      "type": "HAS_SECTION",
+      "source_id": "workflow:diabetes-mellitus-type-2",
+      "source_label": "Workflow",
+      "target_id": "section:diabetes-mellitus-type-2-investigations",
+      "target_label": "Section",
+      "document_id": "ICMR_STW_diabetes-type-ii_ff6222d9",
+      "guideline_title": "Diabetes Type II",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_diabetes-type-ii_ff6222d9",
+        "guideline_title": "Diabetes Type II",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "INVESTIGATION"
+      },
+      "source_text": "INVESTIGATION"
+    },
+    {
+      "id": "0c49c7b582ab1196125fae2ed5484ccdc13e61082fc294f92ca28e6787a668cc",
+      "type": "HAS_SECTION",
+      "source_id": "workflow:diabetes-mellitus-type-2",
+      "source_label": "Workflow",
+      "target_id": "section:diabetes-mellitus-type-2-treatment",
+      "target_label": "Section",
+      "document_id": "ICMR_STW_diabetes-type-ii_ff6222d9",
+      "guideline_title": "Diabetes Type II",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_diabetes-type-ii_ff6222d9",
+        "guideline_title": "Diabetes Type II",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "TREATMENT"
+      },
+      "source_text": "TREATMENT"
+    },
+    {
+      "id": "935669f2c29ea8ed0833f21c22ba1500a63ae4c68467cdba469a99b9b2e42308",
+      "type": "HAS_SECTION",
+      "source_id": "workflow:diabetes-mellitus-type-2",
+      "source_label": "Workflow",
+      "target_id": "section:diabetes-mellitus-type-2-monitoring",
+      "target_label": "Section",
+      "document_id": "ICMR_STW_diabetes-type-ii_ff6222d9",
+      "guideline_title": "Diabetes Type II",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_diabetes-type-ii_ff6222d9",
+        "guideline_title": "Diabetes Type II",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "MONITORING"
+      },
+      "source_text": "MONITORING"
+    },
+    {
+      "id": "b4815e1368ad54a72cc4f691067f8afe474f5361e62b28ea3e2e5d3bbf69e472",
+      "type": "HAS_CHUNK",
+      "source_id": "workflow:diabetes-mellitus-type-2",
+      "source_label": "Workflow",
+      "target_id": "clinicalchunk:ee0df00c2bdb6e77bc2fe8df",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_diabetes-type-ii_ff6222d9",
+      "guideline_title": "Diabetes Type II",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_diabetes-type-ii_ff6222d9",
+        "guideline_title": "Diabetes Type II",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Standard Treatment Workﬂow (STW) DIABETES MELLITUS TYPE 2 ICD-10-E11 KEEP LOW THRESHOLD FOR DIAGNOSIS. MAKE SURE TO FOLLOW UP TO MEET TARGETS ABBREVIATIONS This STW has been prepared by national experts of India with feasibility considerations for various levels of healthcare system in the country. These broad guidelines are advisory, and are based on expert opinions and available scientiﬁc evidence. There may be variations in the management of an individual patient based on his/her speciﬁc cond"
+      },
+      "source_text": "Standard Treatment Workﬂow (STW) DIABETES MELLITUS TYPE 2 ICD-10-E11 KEEP LOW THRESHOLD FOR DIAGNOSIS. MAKE SURE TO FOLLOW UP TO MEET TARGETS ABBREVIATIONS This STW has been prepared by national experts of India with feasibility considerations for various levels of healthcare system in the country. These broad guidelines are advisory, and are based on expert opinions and available scientiﬁc evidence. There may be variations in the management of an individual patient based on his/her speciﬁc cond"
+    },
+    {
+      "id": "2f7b4630dc39c206b42fb0dfd6d8de83a9cb5f8f0b9547b93f181f137e7cf1e6",
+      "type": "HAS_CHUNK",
+      "source_id": "section:diabetes-mellitus-type-2-symptoms",
+      "source_label": "Section",
+      "target_id": "clinicalchunk:ee0df00c2bdb6e77bc2fe8df",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_diabetes-type-ii_ff6222d9",
+      "guideline_title": "Diabetes Type II",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_diabetes-type-ii_ff6222d9",
+        "guideline_title": "Diabetes Type II",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Standard Treatment Workﬂow (STW) DIABETES MELLITUS TYPE 2 ICD-10-E11 KEEP LOW THRESHOLD FOR DIAGNOSIS. MAKE SURE TO FOLLOW UP TO MEET TARGETS ABBREVIATIONS This STW has been prepared by national experts of India with feasibility considerations for various levels of healthcare system in the country. These broad guidelines are advisory, and are based on expert opinions and available scientiﬁc evidence. There may be variations in the management of an individual patient based on his/her speciﬁc cond"
+      },
+      "source_text": "Standard Treatment Workﬂow (STW) DIABETES MELLITUS TYPE 2 ICD-10-E11 KEEP LOW THRESHOLD FOR DIAGNOSIS. MAKE SURE TO FOLLOW UP TO MEET TARGETS ABBREVIATIONS This STW has been prepared by national experts of India with feasibility considerations for various levels of healthcare system in the country. These broad guidelines are advisory, and are based on expert opinions and available scientiﬁc evidence. There may be variations in the management of an individual patient based on his/her speciﬁc cond"
+    },
+    {
+      "id": "9c45ade8e9eeaea39de5c1862d2a9c318625c2536aef638e0f98917a083f3473",
+      "type": "HAS_CHUNK",
+      "source_id": "section:diabetes-mellitus-type-2-symptoms",
+      "source_label": "Section",
+      "target_id": "clinicalchunk:5208e4dafa084fe1c4a585e5",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_diabetes-type-ii_ff6222d9",
+      "guideline_title": "Diabetes Type II",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_diabetes-type-ii_ff6222d9",
+        "guideline_title": "Diabetes Type II",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "s Paraesthesia Recurrent infections Blurring of vision DIAGNOSIS EXAMINATION: BMI waist circumference BP Peripheral pulses Hypertension Dyslipidaemia CAD CKD Skin, oral cavity, foot Fundus (dilated) examination ASSESS INVESTIGATION • HbA1c • Creatinine • K+ • Fasting lipid proﬁle • Urine routine examination and spot albumin: creatinine ratio# • LFT/ ALT, AST • ECG • Others like Echo, USG abdomen as indicated #These may best be carried out after initial glycaemic control METABOLIC TARGETS • HbA1c"
+      },
+      "source_text": "s Paraesthesia Recurrent infections Blurring of vision DIAGNOSIS EXAMINATION: BMI waist circumference BP Peripheral pulses Hypertension Dyslipidaemia CAD CKD Skin, oral cavity, foot Fundus (dilated) examination ASSESS INVESTIGATION • HbA1c • Creatinine • K+ • Fasting lipid proﬁle • Urine routine examination and spot albumin: creatinine ratio# • LFT/ ALT, AST • ECG • Others like Echo, USG abdomen as indicated #These may best be carried out after initial glycaemic control METABOLIC TARGETS • HbA1c"
+    },
+    {
+      "id": "712cc6dfcb0c7ebd015a89d6c413dbaba5c00196981944ac905a9e7ff4f3edb1",
+      "type": "HAS_CHUNK",
+      "source_id": "section:diabetes-mellitus-type-2-diagnosis",
+      "source_label": "Section",
+      "target_id": "clinicalchunk:5208e4dafa084fe1c4a585e5",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_diabetes-type-ii_ff6222d9",
+      "guideline_title": "Diabetes Type II",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_diabetes-type-ii_ff6222d9",
+        "guideline_title": "Diabetes Type II",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "s Paraesthesia Recurrent infections Blurring of vision DIAGNOSIS EXAMINATION: BMI waist circumference BP Peripheral pulses Hypertension Dyslipidaemia CAD CKD Skin, oral cavity, foot Fundus (dilated) examination ASSESS INVESTIGATION • HbA1c • Creatinine • K+ • Fasting lipid proﬁle • Urine routine examination and spot albumin: creatinine ratio# • LFT/ ALT, AST • ECG • Others like Echo, USG abdomen as indicated #These may best be carried out after initial glycaemic control METABOLIC TARGETS • HbA1c"
+      },
+      "source_text": "s Paraesthesia Recurrent infections Blurring of vision DIAGNOSIS EXAMINATION: BMI waist circumference BP Peripheral pulses Hypertension Dyslipidaemia CAD CKD Skin, oral cavity, foot Fundus (dilated) examination ASSESS INVESTIGATION • HbA1c • Creatinine • K+ • Fasting lipid proﬁle • Urine routine examination and spot albumin: creatinine ratio# • LFT/ ALT, AST • ECG • Others like Echo, USG abdomen as indicated #These may best be carried out after initial glycaemic control METABOLIC TARGETS • HbA1c"
+    },
+    {
+      "id": "bce459d6d495b143f03a6c20c4e53064183085428217919b231ae7c8b80eebfa",
+      "type": "HAS_CHUNK",
+      "source_id": "section:diabetes-mellitus-type-2-clinical-findings",
+      "source_label": "Section",
+      "target_id": "clinicalchunk:5208e4dafa084fe1c4a585e5",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_diabetes-type-ii_ff6222d9",
+      "guideline_title": "Diabetes Type II",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_diabetes-type-ii_ff6222d9",
+        "guideline_title": "Diabetes Type II",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "s Paraesthesia Recurrent infections Blurring of vision DIAGNOSIS EXAMINATION: BMI waist circumference BP Peripheral pulses Hypertension Dyslipidaemia CAD CKD Skin, oral cavity, foot Fundus (dilated) examination ASSESS INVESTIGATION • HbA1c • Creatinine • K+ • Fasting lipid proﬁle • Urine routine examination and spot albumin: creatinine ratio# • LFT/ ALT, AST • ECG • Others like Echo, USG abdomen as indicated #These may best be carried out after initial glycaemic control METABOLIC TARGETS • HbA1c"
+      },
+      "source_text": "s Paraesthesia Recurrent infections Blurring of vision DIAGNOSIS EXAMINATION: BMI waist circumference BP Peripheral pulses Hypertension Dyslipidaemia CAD CKD Skin, oral cavity, foot Fundus (dilated) examination ASSESS INVESTIGATION • HbA1c • Creatinine • K+ • Fasting lipid proﬁle • Urine routine examination and spot albumin: creatinine ratio# • LFT/ ALT, AST • ECG • Others like Echo, USG abdomen as indicated #These may best be carried out after initial glycaemic control METABOLIC TARGETS • HbA1c"
+    },
+    {
+      "id": "570526fcdd9fa91eb983eb0aae3af353bf98d832844b62ca984309d05de9a46b",
+      "type": "HAS_CHUNK",
+      "source_id": "section:diabetes-mellitus-type-2-investigations",
+      "source_label": "Section",
+      "target_id": "clinicalchunk:5208e4dafa084fe1c4a585e5",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_diabetes-type-ii_ff6222d9",
+      "guideline_title": "Diabetes Type II",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_diabetes-type-ii_ff6222d9",
+        "guideline_title": "Diabetes Type II",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "s Paraesthesia Recurrent infections Blurring of vision DIAGNOSIS EXAMINATION: BMI waist circumference BP Peripheral pulses Hypertension Dyslipidaemia CAD CKD Skin, oral cavity, foot Fundus (dilated) examination ASSESS INVESTIGATION • HbA1c • Creatinine • K+ • Fasting lipid proﬁle • Urine routine examination and spot albumin: creatinine ratio# • LFT/ ALT, AST • ECG • Others like Echo, USG abdomen as indicated #These may best be carried out after initial glycaemic control METABOLIC TARGETS • HbA1c"
+      },
+      "source_text": "s Paraesthesia Recurrent infections Blurring of vision DIAGNOSIS EXAMINATION: BMI waist circumference BP Peripheral pulses Hypertension Dyslipidaemia CAD CKD Skin, oral cavity, foot Fundus (dilated) examination ASSESS INVESTIGATION • HbA1c • Creatinine • K+ • Fasting lipid proﬁle • Urine routine examination and spot albumin: creatinine ratio# • LFT/ ALT, AST • ECG • Others like Echo, USG abdomen as indicated #These may best be carried out after initial glycaemic control METABOLIC TARGETS • HbA1c"
+    },
+    {
+      "id": "cfbacb0f19000d601a054555128befa7297ddf6f5cd72720b269b248ddc96bc0",
+      "type": "HAS_CHUNK",
+      "source_id": "section:diabetes-mellitus-type-2-treatment",
+      "source_label": "Section",
+      "target_id": "clinicalchunk:5208e4dafa084fe1c4a585e5",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_diabetes-type-ii_ff6222d9",
+      "guideline_title": "Diabetes Type II",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_diabetes-type-ii_ff6222d9",
+        "guideline_title": "Diabetes Type II",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "s Paraesthesia Recurrent infections Blurring of vision DIAGNOSIS EXAMINATION: BMI waist circumference BP Peripheral pulses Hypertension Dyslipidaemia CAD CKD Skin, oral cavity, foot Fundus (dilated) examination ASSESS INVESTIGATION • HbA1c • Creatinine • K+ • Fasting lipid proﬁle • Urine routine examination and spot albumin: creatinine ratio# • LFT/ ALT, AST • ECG • Others like Echo, USG abdomen as indicated #These may best be carried out after initial glycaemic control METABOLIC TARGETS • HbA1c"
+      },
+      "source_text": "s Paraesthesia Recurrent infections Blurring of vision DIAGNOSIS EXAMINATION: BMI waist circumference BP Peripheral pulses Hypertension Dyslipidaemia CAD CKD Skin, oral cavity, foot Fundus (dilated) examination ASSESS INVESTIGATION • HbA1c • Creatinine • K+ • Fasting lipid proﬁle • Urine routine examination and spot albumin: creatinine ratio# • LFT/ ALT, AST • ECG • Others like Echo, USG abdomen as indicated #These may best be carried out after initial glycaemic control METABOLIC TARGETS • HbA1c"
+    },
+    {
+      "id": "aebea98cc24a692502598f77f24cee5697ee11a0ac8dc3eaae6c20ad77218caa",
+      "type": "HAS_CHUNK",
+      "source_id": "section:diabetes-mellitus-type-2-treatment",
+      "source_label": "Section",
+      "target_id": "clinicalchunk:d392b13491fc176206986877",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_diabetes-type-ii_ff6222d9",
+      "guideline_title": "Diabetes Type II",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_diabetes-type-ii_ff6222d9",
+        "guideline_title": "Diabetes Type II",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "armacotherapy: › HbA1c < 8.5%: Monotherapy- Metformin › HbA1c 8.5-10%: Dual therapy- Metformin + SU’s/TZD/ DPPIVi/SGLT2i /AGI/GLP-1RA › HbA1c > 10%: Basal Insulin+ Metformin + another OAD / triple OAD combination OR OR OR CO-MORBIDITIES: SYMPTOMS SCREENING FOR DIABETES MELLITUS IN PREGNANCY • H/O GDM/Pre-existing diabetes • All pregnant women to be screened in 1st trimester with FPG • FPG ≥ 126 and/or HbA1c ≥ 6.5% to be considered pre-existing diabetes • FPG between 92-125 to be considered as GD"
+      },
+      "source_text": "armacotherapy: › HbA1c < 8.5%: Monotherapy- Metformin › HbA1c 8.5-10%: Dual therapy- Metformin + SU’s/TZD/ DPPIVi/SGLT2i /AGI/GLP-1RA › HbA1c > 10%: Basal Insulin+ Metformin + another OAD / triple OAD combination OR OR OR CO-MORBIDITIES: SYMPTOMS SCREENING FOR DIABETES MELLITUS IN PREGNANCY • H/O GDM/Pre-existing diabetes • All pregnant women to be screened in 1st trimester with FPG • FPG ≥ 126 and/or HbA1c ≥ 6.5% to be considered pre-existing diabetes • FPG between 92-125 to be considered as GD"
+    },
+    {
+      "id": "92bcb0eeaf7c81db39e7ed8a3efdaf4de9beb79179c849bd6bbf8a485c904c03",
+      "type": "HAS_CHUNK",
+      "source_id": "section:diabetes-mellitus-type-2-symptoms",
+      "source_label": "Section",
+      "target_id": "clinicalchunk:d392b13491fc176206986877",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_diabetes-type-ii_ff6222d9",
+      "guideline_title": "Diabetes Type II",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_diabetes-type-ii_ff6222d9",
+        "guideline_title": "Diabetes Type II",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "armacotherapy: › HbA1c < 8.5%: Monotherapy- Metformin › HbA1c 8.5-10%: Dual therapy- Metformin + SU’s/TZD/ DPPIVi/SGLT2i /AGI/GLP-1RA › HbA1c > 10%: Basal Insulin+ Metformin + another OAD / triple OAD combination OR OR OR CO-MORBIDITIES: SYMPTOMS SCREENING FOR DIABETES MELLITUS IN PREGNANCY • H/O GDM/Pre-existing diabetes • All pregnant women to be screened in 1st trimester with FPG • FPG ≥ 126 and/or HbA1c ≥ 6.5% to be considered pre-existing diabetes • FPG between 92-125 to be considered as GD"
+      },
+      "source_text": "armacotherapy: › HbA1c < 8.5%: Monotherapy- Metformin › HbA1c 8.5-10%: Dual therapy- Metformin + SU’s/TZD/ DPPIVi/SGLT2i /AGI/GLP-1RA › HbA1c > 10%: Basal Insulin+ Metformin + another OAD / triple OAD combination OR OR OR CO-MORBIDITIES: SYMPTOMS SCREENING FOR DIABETES MELLITUS IN PREGNANCY • H/O GDM/Pre-existing diabetes • All pregnant women to be screened in 1st trimester with FPG • FPG ≥ 126 and/or HbA1c ≥ 6.5% to be considered pre-existing diabetes • FPG between 92-125 to be considered as GD"
+    },
+    {
+      "id": "b3639f5395ca8a6ab3f6f801734cf382ce4f261a4f8e60de4c54c1fe5c55e23a",
+      "type": "HAS_CHUNK",
+      "source_id": "section:diabetes-mellitus-type-2-symptoms",
+      "source_label": "Section",
+      "target_id": "clinicalchunk:d6fd6e56e4ccc55a1e503e7f",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_diabetes-type-ii_ff6222d9",
+      "guideline_title": "Diabetes Type II",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_diabetes-type-ii_ff6222d9",
+        "guideline_title": "Diabetes Type II",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "of cardiovascular disease • BP (≥ 140/90 mmHg) • Dyslipidemia (TG > 250 mg/dL, HDL <40 mg/dl in male, <50 mg/dl in female • Physical inactivity • Polycystic ovary syndrome (PCOS) • Insulin resistance (acanthosis nigricans) • Adults > 30 years of age • Previous history of GDM IN AN ADULT WITH ILLNESS • In any adult/adolescent who presents with one of the following illness/complaints • Osmotic symptoms (polyuria, polydipsia, polyphagia, nocturia) • Unexplained weight loss • Unexplained depression "
+      },
+      "source_text": "of cardiovascular disease • BP (≥ 140/90 mmHg) • Dyslipidemia (TG > 250 mg/dL, HDL <40 mg/dl in male, <50 mg/dl in female • Physical inactivity • Polycystic ovary syndrome (PCOS) • Insulin resistance (acanthosis nigricans) • Adults > 30 years of age • Previous history of GDM IN AN ADULT WITH ILLNESS • In any adult/adolescent who presents with one of the following illness/complaints • Osmotic symptoms (polyuria, polydipsia, polyphagia, nocturia) • Unexplained weight loss • Unexplained depression "
+    },
+    {
+      "id": "97e2d9d7d5b35194c01262bd4db64d68ab3d2483afbaf4985f89221fb81567c6",
+      "type": "HAS_CHUNK",
+      "source_id": "section:diabetes-mellitus-type-2-symptoms",
+      "source_label": "Section",
+      "target_id": "clinicalchunk:8118d6cdf4a05c957c4d9538",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_diabetes-type-ii_ff6222d9",
+      "guideline_title": "Diabetes Type II",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_diabetes-type-ii_ff6222d9",
+        "guideline_title": "Diabetes Type II",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "drome Department of Health Research Ministry of Health and Family Welfare, Government of India PREDIABETES: Impaired fasting glucose: FPG 100-125 mg/dL; Impaired glucose tolerance: 140-199 mg/dL; HbA1c 5.7-6.4% ALT: Alanine transaminase AST: Aspartate aminotransferase BMI: Body mass index BP: Blood pressure CAD: Coronary artery disease CGM: Continuous glucose monitor CKD: Chronic kidney disease DTR: Deep tendon reﬂex ECG: Electrocardiogram FPG: Fasting plasma glucose GDM: Gestational diabetes me"
+      },
+      "source_text": "drome Department of Health Research Ministry of Health and Family Welfare, Government of India PREDIABETES: Impaired fasting glucose: FPG 100-125 mg/dL; Impaired glucose tolerance: 140-199 mg/dL; HbA1c 5.7-6.4% ALT: Alanine transaminase AST: Aspartate aminotransferase BMI: Body mass index BP: Blood pressure CAD: Coronary artery disease CGM: Continuous glucose monitor CKD: Chronic kidney disease DTR: Deep tendon reﬂex ECG: Electrocardiogram FPG: Fasting plasma glucose GDM: Gestational diabetes me"
+    },
+    {
+      "id": "94239a490c0b4c7c57a6908e1f7996caad85c82e56eaeee66dacb866279fb207",
+      "type": "HAS_CHUNK",
+      "source_id": "section:diabetes-mellitus-type-2-symptoms",
+      "source_label": "Section",
+      "target_id": "clinicalchunk:bcb8c99e468ddf51391afb3a",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_diabetes-type-ii_ff6222d9",
+      "guideline_title": "Diabetes Type II",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_diabetes-type-ii_ff6222d9",
+        "guideline_title": "Diabetes Type II",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "ONITORING • Blood glucose; FPG and 2 hours PPG once monthly more frequent as required including SMBG or CGM • HbA1c every 6-12 months ( 3 monthly if uncontrolled) • Annual monitoring : ECG, urine ACR (albumin creatinine ratio),dilated fundoscopy,foot examination Pin-prick sensation, monoﬁlament test ,vibration, DTR FPG ≥126 mg/dl (after 8hr fasting) 2-h plasma glucose ≥200 mg/dl during OGTT HbA1C ≥ 6.5% Diabetes symptoms + random plasma glucose ≥ 200 mg/dl July/ 2022"
+      },
+      "source_text": "ONITORING • Blood glucose; FPG and 2 hours PPG once monthly more frequent as required including SMBG or CGM • HbA1c every 6-12 months ( 3 monthly if uncontrolled) • Annual monitoring : ECG, urine ACR (albumin creatinine ratio),dilated fundoscopy,foot examination Pin-prick sensation, monoﬁlament test ,vibration, DTR FPG ≥126 mg/dl (after 8hr fasting) 2-h plasma glucose ≥200 mg/dl during OGTT HbA1C ≥ 6.5% Diabetes symptoms + random plasma glucose ≥ 200 mg/dl July/ 2022"
+    },
+    {
+      "id": "5d1ddb0e8eac0c1675c1e848add338f000cb2868325794ec33913a7a82c99d0a",
+      "type": "HAS_CHUNK",
+      "source_id": "section:diabetes-mellitus-type-2-monitoring",
+      "source_label": "Section",
+      "target_id": "clinicalchunk:bcb8c99e468ddf51391afb3a",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_diabetes-type-ii_ff6222d9",
+      "guideline_title": "Diabetes Type II",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_diabetes-type-ii_ff6222d9",
+        "guideline_title": "Diabetes Type II",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "ONITORING • Blood glucose; FPG and 2 hours PPG once monthly more frequent as required including SMBG or CGM • HbA1c every 6-12 months ( 3 monthly if uncontrolled) • Annual monitoring : ECG, urine ACR (albumin creatinine ratio),dilated fundoscopy,foot examination Pin-prick sensation, monoﬁlament test ,vibration, DTR FPG ≥126 mg/dl (after 8hr fasting) 2-h plasma glucose ≥200 mg/dl during OGTT HbA1C ≥ 6.5% Diabetes symptoms + random plasma glucose ≥ 200 mg/dl July/ 2022"
+      },
+      "source_text": "ONITORING • Blood glucose; FPG and 2 hours PPG once monthly more frequent as required including SMBG or CGM • HbA1c every 6-12 months ( 3 monthly if uncontrolled) • Annual monitoring : ECG, urine ACR (albumin creatinine ratio),dilated fundoscopy,foot examination Pin-prick sensation, monoﬁlament test ,vibration, DTR FPG ≥126 mg/dl (after 8hr fasting) 2-h plasma glucose ≥200 mg/dl during OGTT HbA1C ≥ 6.5% Diabetes symptoms + random plasma glucose ≥ 200 mg/dl July/ 2022"
+    },
+    {
+      "id": "000bbf28591a131cae6e67b462116eaf4cde9699d58cee6c4766c78afcb3492b",
+      "type": "SUPPORTED_BY",
+      "source_id": "icd10code:e11",
+      "source_label": "ICD10Code",
+      "target_id": "clinicalchunk:ee0df00c2bdb6e77bc2fe8df",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_diabetes-type-ii_ff6222d9",
+      "guideline_title": "Diabetes Type II",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_diabetes-type-ii_ff6222d9",
+        "guideline_title": "Diabetes Type II",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "ICD-10-E11"
+      },
+      "source_text": "ICD-10-E11"
+    },
+    {
+      "id": "556759eeeb76db29d3d103d6b3e0b5aba874757f3e8f2db3449c841bdaa18bcb",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:ee0df00c2bdb6e77bc2fe8df",
+      "source_label": "ClinicalChunk",
+      "target_id": "icd10code:e11",
+      "target_label": "ICD10Code",
+      "document_id": "ICMR_STW_diabetes-type-ii_ff6222d9",
+      "guideline_title": "Diabetes Type II",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_diabetes-type-ii_ff6222d9",
+        "guideline_title": "Diabetes Type II",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "ICD-10-E11"
+      },
+      "source_text": "ICD-10-E11"
+    },
+    {
+      "id": "4a81bf2fcf50ccda7dc76d424f06e2a6b26cb7afb09911537b9dc902bd87723f",
+      "type": "MENTIONS",
+      "source_id": "disease:diabetes-mellitus-type-2",
+      "source_label": "Disease",
+      "target_id": "icd10code:e11",
+      "target_label": "ICD10Code",
+      "document_id": "ICMR_STW_diabetes-type-ii_ff6222d9",
+      "guideline_title": "Diabetes Type II",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_diabetes-type-ii_ff6222d9",
+        "guideline_title": "Diabetes Type II",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "ICD-10-E11"
+      },
+      "source_text": "ICD-10-E11"
+    },
+    {
+      "id": "95f9660bf4179b0c0e4ef324d72c9df92e0134139b36d486cca6b58a830c5148",
+      "type": "SUPPORTED_BY",
+      "source_id": "symptom:weight-loss",
+      "source_label": "Symptom",
+      "target_id": "clinicalchunk:ee0df00c2bdb6e77bc2fe8df",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_diabetes-type-ii_ff6222d9",
+      "guideline_title": "Diabetes Type II",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_diabetes-type-ii_ff6222d9",
+        "guideline_title": "Diabetes Type II",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Weight loss"
+      },
+      "source_text": "Weight loss"
+    },
+    {
+      "id": "d289669891cc2d1f27f91fc08b19a40723b39221e83b16b8953ed71df05566c1",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:ee0df00c2bdb6e77bc2fe8df",
+      "source_label": "ClinicalChunk",
+      "target_id": "symptom:weight-loss",
+      "target_label": "Symptom",
+      "document_id": "ICMR_STW_diabetes-type-ii_ff6222d9",
+      "guideline_title": "Diabetes Type II",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_diabetes-type-ii_ff6222d9",
+        "guideline_title": "Diabetes Type II",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Weight loss"
+      },
+      "source_text": "Weight loss"
+    },
+    {
+      "id": "8b0fd3714ec972c97d54855d6f351c8096d76f4911429b4a4dc0700057845281",
+      "type": "HAS_SYMPTOM",
+      "source_id": "disease:diabetes-mellitus-type-2",
+      "source_label": "Disease",
+      "target_id": "symptom:weight-loss",
+      "target_label": "Symptom",
+      "document_id": "ICMR_STW_diabetes-type-ii_ff6222d9",
+      "guideline_title": "Diabetes Type II",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_diabetes-type-ii_ff6222d9",
+        "guideline_title": "Diabetes Type II",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Weight loss"
+      },
+      "source_text": "Weight loss"
+    },
+    {
+      "id": "6ebe38d8250f96b62cbd1512045da2e6f6b431db0f72017dad994a6aed10e556",
+      "type": "SUPPORTED_BY",
+      "source_id": "clinicalfinding:hypertension",
+      "source_label": "ClinicalFinding",
+      "target_id": "clinicalchunk:5208e4dafa084fe1c4a585e5",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_diabetes-type-ii_ff6222d9",
+      "guideline_title": "Diabetes Type II",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_diabetes-type-ii_ff6222d9",
+        "guideline_title": "Diabetes Type II",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Hypertension"
+      },
+      "source_text": "Hypertension"
+    },
+    {
+      "id": "03a53206cffc472608df42c4814ec7c84061dab6726ac5e731b3ac4a159495ee",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:5208e4dafa084fe1c4a585e5",
+      "source_label": "ClinicalChunk",
+      "target_id": "clinicalfinding:hypertension",
+      "target_label": "ClinicalFinding",
+      "document_id": "ICMR_STW_diabetes-type-ii_ff6222d9",
+      "guideline_title": "Diabetes Type II",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_diabetes-type-ii_ff6222d9",
+        "guideline_title": "Diabetes Type II",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Hypertension"
+      },
+      "source_text": "Hypertension"
+    },
+    {
+      "id": "67106280638adb75abc189cb2f5e135ac546b57e5862f37eac85d68b360cbd0a",
+      "type": "HAS_FINDING",
+      "source_id": "disease:diabetes-mellitus-type-2",
+      "source_label": "Disease",
+      "target_id": "clinicalfinding:hypertension",
+      "target_label": "ClinicalFinding",
+      "document_id": "ICMR_STW_diabetes-type-ii_ff6222d9",
+      "guideline_title": "Diabetes Type II",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_diabetes-type-ii_ff6222d9",
+        "guideline_title": "Diabetes Type II",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Hypertension"
+      },
+      "source_text": "Hypertension"
+    },
+    {
+      "id": "fe18bdf98263343dd869c55a74152474328866258b46d1077e3defa9c0c821b6",
+      "type": "SUPPORTED_BY",
+      "source_id": "disease:hypertension",
+      "source_label": "Disease",
+      "target_id": "clinicalchunk:5208e4dafa084fe1c4a585e5",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_diabetes-type-ii_ff6222d9",
+      "guideline_title": "Diabetes Type II",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_diabetes-type-ii_ff6222d9",
+        "guideline_title": "Diabetes Type II",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Hypertension"
+      },
+      "source_text": "Hypertension"
+    },
+    {
+      "id": "7359f890ced8311d6d7533d7bfa2e6820a76c64e48ec757102b6089136c96205",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:5208e4dafa084fe1c4a585e5",
+      "source_label": "ClinicalChunk",
+      "target_id": "disease:hypertension",
+      "target_label": "Disease",
+      "document_id": "ICMR_STW_diabetes-type-ii_ff6222d9",
+      "guideline_title": "Diabetes Type II",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_diabetes-type-ii_ff6222d9",
+        "guideline_title": "Diabetes Type II",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Hypertension"
+      },
+      "source_text": "Hypertension"
+    },
+    {
+      "id": "a92bc05f1388d2ebf8e32ba80829905a62572abc9e2e0c274bd80905754af576",
+      "type": "SUPPORTED_BY",
+      "source_id": "diagnostictest:glycated-haemoglobin",
+      "source_label": "DiagnosticTest",
+      "target_id": "clinicalchunk:5208e4dafa084fe1c4a585e5",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_diabetes-type-ii_ff6222d9",
+      "guideline_title": "Diabetes Type II",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_diabetes-type-ii_ff6222d9",
+        "guideline_title": "Diabetes Type II",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "HbA1c"
+      },
+      "source_text": "HbA1c"
+    },
+    {
+      "id": "7f665294811b337cf9b34c6382ade1ea2772ba6e40c2b8864a08f6cb320f1f5e",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:5208e4dafa084fe1c4a585e5",
+      "source_label": "ClinicalChunk",
+      "target_id": "diagnostictest:glycated-haemoglobin",
+      "target_label": "DiagnosticTest",
+      "document_id": "ICMR_STW_diabetes-type-ii_ff6222d9",
+      "guideline_title": "Diabetes Type II",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_diabetes-type-ii_ff6222d9",
+        "guideline_title": "Diabetes Type II",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "HbA1c"
+      },
+      "source_text": "HbA1c"
+    },
+    {
+      "id": "5440a0e04b4abae19a020b1b7b5a571f9ec1c2ebfba999de29452017747f51bc",
+      "type": "REQUIRES_TEST",
+      "source_id": "disease:diabetes-mellitus-type-2",
+      "source_label": "Disease",
+      "target_id": "diagnostictest:glycated-haemoglobin",
+      "target_label": "DiagnosticTest",
+      "document_id": "ICMR_STW_diabetes-type-ii_ff6222d9",
+      "guideline_title": "Diabetes Type II",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_diabetes-type-ii_ff6222d9",
+        "guideline_title": "Diabetes Type II",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "HbA1c"
+      },
+      "source_text": "HbA1c"
+    },
+    {
+      "id": "65733dd2f1ceaa9844a424405975d5d88356664dce6c055424a3b22d2aad2eaa",
+      "type": "SUPPORTED_BY",
+      "source_id": "diagnostictest:hba1c",
+      "source_label": "DiagnosticTest",
+      "target_id": "clinicalchunk:5208e4dafa084fe1c4a585e5",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_diabetes-type-ii_ff6222d9",
+      "guideline_title": "Diabetes Type II",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_diabetes-type-ii_ff6222d9",
+        "guideline_title": "Diabetes Type II",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• HbA1c"
+      },
+      "source_text": "• HbA1c"
+    },
+    {
+      "id": "3ac41555aca6bec9ad7f0d6395e74e377a236c3a0df89f7f163e6e19db4711bd",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:5208e4dafa084fe1c4a585e5",
+      "source_label": "ClinicalChunk",
+      "target_id": "diagnostictest:hba1c",
+      "target_label": "DiagnosticTest",
+      "document_id": "ICMR_STW_diabetes-type-ii_ff6222d9",
+      "guideline_title": "Diabetes Type II",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_diabetes-type-ii_ff6222d9",
+        "guideline_title": "Diabetes Type II",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• HbA1c"
+      },
+      "source_text": "• HbA1c"
+    },
+    {
+      "id": "7d365d582fc6caf437c4cfaec3fa5f3485973e817f3b63bfb294e8f75276c505",
+      "type": "REQUIRES_TEST",
+      "source_id": "disease:diabetes-mellitus-type-2",
+      "source_label": "Disease",
+      "target_id": "diagnostictest:hba1c",
+      "target_label": "DiagnosticTest",
+      "document_id": "ICMR_STW_diabetes-type-ii_ff6222d9",
+      "guideline_title": "Diabetes Type II",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_diabetes-type-ii_ff6222d9",
+        "guideline_title": "Diabetes Type II",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• HbA1c"
+      },
+      "source_text": "• HbA1c"
+    },
+    {
+      "id": "1aeb2ab12e3241a95e64ca8b101220a9cffdcbdad0e08ab5568c324c66f6f7fd",
+      "type": "SUPPORTED_BY",
+      "source_id": "diagnostictest:serum-creatinine",
+      "source_label": "DiagnosticTest",
+      "target_id": "clinicalchunk:5208e4dafa084fe1c4a585e5",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_diabetes-type-ii_ff6222d9",
+      "guideline_title": "Diabetes Type II",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_diabetes-type-ii_ff6222d9",
+        "guideline_title": "Diabetes Type II",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Creatinine"
+      },
+      "source_text": "Creatinine"
+    },
+    {
+      "id": "c6988082943ac7e6a01cd6194744cc3d7bdefc05bf4353b680483d79eed15404",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:5208e4dafa084fe1c4a585e5",
+      "source_label": "ClinicalChunk",
+      "target_id": "diagnostictest:serum-creatinine",
+      "target_label": "DiagnosticTest",
+      "document_id": "ICMR_STW_diabetes-type-ii_ff6222d9",
+      "guideline_title": "Diabetes Type II",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_diabetes-type-ii_ff6222d9",
+        "guideline_title": "Diabetes Type II",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Creatinine"
+      },
+      "source_text": "Creatinine"
+    },
+    {
+      "id": "42d3ad8408b84a4e502f8fdc6cc7085c25f5fd357ba9601c8e6ae55ec8b52f3f",
+      "type": "REQUIRES_TEST",
+      "source_id": "disease:diabetes-mellitus-type-2",
+      "source_label": "Disease",
+      "target_id": "diagnostictest:serum-creatinine",
+      "target_label": "DiagnosticTest",
+      "document_id": "ICMR_STW_diabetes-type-ii_ff6222d9",
+      "guideline_title": "Diabetes Type II",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_diabetes-type-ii_ff6222d9",
+        "guideline_title": "Diabetes Type II",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Creatinine"
+      },
+      "source_text": "Creatinine"
+    },
+    {
+      "id": "a9809ce9a19cf80634235ab00e1f2f2275ba34198d760366c7b60179b40d802e",
+      "type": "SUPPORTED_BY",
+      "source_id": "diagnostictest:creatinine",
+      "source_label": "DiagnosticTest",
+      "target_id": "clinicalchunk:5208e4dafa084fe1c4a585e5",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_diabetes-type-ii_ff6222d9",
+      "guideline_title": "Diabetes Type II",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_diabetes-type-ii_ff6222d9",
+        "guideline_title": "Diabetes Type II",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Creatinine"
+      },
+      "source_text": "• Creatinine"
+    },
+    {
+      "id": "834c21f03df3437cc5b20ed1c6b54d48a36e7a8d62003a431e328cf0f8ef6daf",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:5208e4dafa084fe1c4a585e5",
+      "source_label": "ClinicalChunk",
+      "target_id": "diagnostictest:creatinine",
+      "target_label": "DiagnosticTest",
+      "document_id": "ICMR_STW_diabetes-type-ii_ff6222d9",
+      "guideline_title": "Diabetes Type II",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_diabetes-type-ii_ff6222d9",
+        "guideline_title": "Diabetes Type II",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Creatinine"
+      },
+      "source_text": "• Creatinine"
+    },
+    {
+      "id": "12b9dec4fa7321417581023a60b17eab452a68d6532e734e49ae144635a15286",
+      "type": "REQUIRES_TEST",
+      "source_id": "disease:diabetes-mellitus-type-2",
+      "source_label": "Disease",
+      "target_id": "diagnostictest:creatinine",
+      "target_label": "DiagnosticTest",
+      "document_id": "ICMR_STW_diabetes-type-ii_ff6222d9",
+      "guideline_title": "Diabetes Type II",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_diabetes-type-ii_ff6222d9",
+        "guideline_title": "Diabetes Type II",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Creatinine"
+      },
+      "source_text": "• Creatinine"
+    },
+    {
+      "id": "d05c4cc9b686a2c7eb7e0edb8950c6094e0008fd0ceda811932ddcb3aeeb8261",
+      "type": "SUPPORTED_BY",
+      "source_id": "diagnostictest:fasting-lipid-profile",
+      "source_label": "DiagnosticTest",
+      "target_id": "clinicalchunk:5208e4dafa084fe1c4a585e5",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_diabetes-type-ii_ff6222d9",
+      "guideline_title": "Diabetes Type II",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_diabetes-type-ii_ff6222d9",
+        "guideline_title": "Diabetes Type II",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Fasting lipid proﬁle"
+      },
+      "source_text": "• Fasting lipid proﬁle"
+    },
+    {
+      "id": "0b4fb2ca63fcad178a1955f1839ddab776f9c642c429c44522b0df3a2af47c77",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:5208e4dafa084fe1c4a585e5",
+      "source_label": "ClinicalChunk",
+      "target_id": "diagnostictest:fasting-lipid-profile",
+      "target_label": "DiagnosticTest",
+      "document_id": "ICMR_STW_diabetes-type-ii_ff6222d9",
+      "guideline_title": "Diabetes Type II",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_diabetes-type-ii_ff6222d9",
+        "guideline_title": "Diabetes Type II",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Fasting lipid proﬁle"
+      },
+      "source_text": "• Fasting lipid proﬁle"
+    },
+    {
+      "id": "013f842447fa8f00c60d776d36ee553b5457e57c645ee0caff76720de31e2501",
+      "type": "REQUIRES_TEST",
+      "source_id": "disease:diabetes-mellitus-type-2",
+      "source_label": "Disease",
+      "target_id": "diagnostictest:fasting-lipid-profile",
+      "target_label": "DiagnosticTest",
+      "document_id": "ICMR_STW_diabetes-type-ii_ff6222d9",
+      "guideline_title": "Diabetes Type II",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_diabetes-type-ii_ff6222d9",
+        "guideline_title": "Diabetes Type II",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Fasting lipid proﬁle"
+      },
+      "source_text": "• Fasting lipid proﬁle"
+    },
+    {
+      "id": "065924ad656dad6811803f84ad505a52b5fe4af6048b7cfdb560dbd963804515",
+      "type": "SUPPORTED_BY",
+      "source_id": "diagnostictest:urinalysis",
+      "source_label": "DiagnosticTest",
+      "target_id": "clinicalchunk:5208e4dafa084fe1c4a585e5",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_diabetes-type-ii_ff6222d9",
+      "guideline_title": "Diabetes Type II",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_diabetes-type-ii_ff6222d9",
+        "guideline_title": "Diabetes Type II",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Urine routine examination"
+      },
+      "source_text": "Urine routine examination"
+    },
+    {
+      "id": "d252dd28786d0ef21c16ab92ee0b392b76fa02405853e34129dfbc883d0205be",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:5208e4dafa084fe1c4a585e5",
+      "source_label": "ClinicalChunk",
+      "target_id": "diagnostictest:urinalysis",
+      "target_label": "DiagnosticTest",
+      "document_id": "ICMR_STW_diabetes-type-ii_ff6222d9",
+      "guideline_title": "Diabetes Type II",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_diabetes-type-ii_ff6222d9",
+        "guideline_title": "Diabetes Type II",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Urine routine examination"
+      },
+      "source_text": "Urine routine examination"
+    },
+    {
+      "id": "e9d54fbf3fd8cfc9d559b286cf6c797ee42ecfe7fcc2e448f44ec076a68322e5",
+      "type": "REQUIRES_TEST",
+      "source_id": "disease:diabetes-mellitus-type-2",
+      "source_label": "Disease",
+      "target_id": "diagnostictest:urinalysis",
+      "target_label": "DiagnosticTest",
+      "document_id": "ICMR_STW_diabetes-type-ii_ff6222d9",
+      "guideline_title": "Diabetes Type II",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_diabetes-type-ii_ff6222d9",
+        "guideline_title": "Diabetes Type II",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Urine routine examination"
+      },
+      "source_text": "Urine routine examination"
+    },
+    {
+      "id": "a7fc543598b621a5798407ff8719ee8c3f461e486437a5ff9058f5470536ad66",
+      "type": "SUPPORTED_BY",
+      "source_id": "diagnostictest:urine-routine-examination",
+      "source_label": "DiagnosticTest",
+      "target_id": "clinicalchunk:5208e4dafa084fe1c4a585e5",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_diabetes-type-ii_ff6222d9",
+      "guideline_title": "Diabetes Type II",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_diabetes-type-ii_ff6222d9",
+        "guideline_title": "Diabetes Type II",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Urine routine examination"
+      },
+      "source_text": "• Urine routine examination"
+    },
+    {
+      "id": "f1660a5382e87818c503112fa5056b8a61f313db3389be33ef6ca35986af6a49",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:5208e4dafa084fe1c4a585e5",
+      "source_label": "ClinicalChunk",
+      "target_id": "diagnostictest:urine-routine-examination",
+      "target_label": "DiagnosticTest",
+      "document_id": "ICMR_STW_diabetes-type-ii_ff6222d9",
+      "guideline_title": "Diabetes Type II",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_diabetes-type-ii_ff6222d9",
+        "guideline_title": "Diabetes Type II",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Urine routine examination"
+      },
+      "source_text": "• Urine routine examination"
+    },
+    {
+      "id": "63376eee09991d836c432c7abb964ab6907f871d562404eea831662f949cbc45",
+      "type": "REQUIRES_TEST",
+      "source_id": "disease:diabetes-mellitus-type-2",
+      "source_label": "Disease",
+      "target_id": "diagnostictest:urine-routine-examination",
+      "target_label": "DiagnosticTest",
+      "document_id": "ICMR_STW_diabetes-type-ii_ff6222d9",
+      "guideline_title": "Diabetes Type II",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_diabetes-type-ii_ff6222d9",
+        "guideline_title": "Diabetes Type II",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Urine routine examination"
+      },
+      "source_text": "• Urine routine examination"
+    },
+    {
+      "id": "8b63f027f81ac627ae6609470f7c791417214de5de5e2ec8668cba033291f843",
+      "type": "SUPPORTED_BY",
+      "source_id": "diagnostictest:electrocardiogram",
+      "source_label": "DiagnosticTest",
+      "target_id": "clinicalchunk:5208e4dafa084fe1c4a585e5",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_diabetes-type-ii_ff6222d9",
+      "guideline_title": "Diabetes Type II",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_diabetes-type-ii_ff6222d9",
+        "guideline_title": "Diabetes Type II",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "ECG"
+      },
+      "source_text": "ECG"
+    },
+    {
+      "id": "f1f102fab1aae9624b505dd5c4e5e575af55d8fc722c212337eeb5d0b393c42c",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:5208e4dafa084fe1c4a585e5",
+      "source_label": "ClinicalChunk",
+      "target_id": "diagnostictest:electrocardiogram",
+      "target_label": "DiagnosticTest",
+      "document_id": "ICMR_STW_diabetes-type-ii_ff6222d9",
+      "guideline_title": "Diabetes Type II",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_diabetes-type-ii_ff6222d9",
+        "guideline_title": "Diabetes Type II",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "ECG"
+      },
+      "source_text": "ECG"
+    },
+    {
+      "id": "c3721babfba97dcdbac9a877af67cb773aac17e768c858db5614ff77e4ea043a",
+      "type": "REQUIRES_TEST",
+      "source_id": "disease:diabetes-mellitus-type-2",
+      "source_label": "Disease",
+      "target_id": "diagnostictest:electrocardiogram",
+      "target_label": "DiagnosticTest",
+      "document_id": "ICMR_STW_diabetes-type-ii_ff6222d9",
+      "guideline_title": "Diabetes Type II",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_diabetes-type-ii_ff6222d9",
+        "guideline_title": "Diabetes Type II",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "ECG"
+      },
+      "source_text": "ECG"
+    },
+    {
+      "id": "b881d3d5966a02aa524fe8d8c1d8a7bdeda2c9ac6e787e2a85c5354da6401043",
+      "type": "SUPPORTED_BY",
+      "source_id": "diagnostictest:echocardiography",
+      "source_label": "DiagnosticTest",
+      "target_id": "clinicalchunk:5208e4dafa084fe1c4a585e5",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_diabetes-type-ii_ff6222d9",
+      "guideline_title": "Diabetes Type II",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_diabetes-type-ii_ff6222d9",
+        "guideline_title": "Diabetes Type II",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Others like Echo, USG"
+      },
+      "source_text": "Others like Echo, USG"
+    },
+    {
+      "id": "b0740d879b7f6ebc05ea178f80ef9dff22fafd1bc8e75cc93fe59115e7746f5c",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:5208e4dafa084fe1c4a585e5",
+      "source_label": "ClinicalChunk",
+      "target_id": "diagnostictest:echocardiography",
+      "target_label": "DiagnosticTest",
+      "document_id": "ICMR_STW_diabetes-type-ii_ff6222d9",
+      "guideline_title": "Diabetes Type II",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_diabetes-type-ii_ff6222d9",
+        "guideline_title": "Diabetes Type II",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Others like Echo, USG"
+      },
+      "source_text": "Others like Echo, USG"
+    },
+    {
+      "id": "37a431e6353f2731cf38c2e08c4e671c8ac04b54228e4eedf3eba634c6e7758f",
+      "type": "REQUIRES_TEST",
+      "source_id": "disease:diabetes-mellitus-type-2",
+      "source_label": "Disease",
+      "target_id": "diagnostictest:echocardiography",
+      "target_label": "DiagnosticTest",
+      "document_id": "ICMR_STW_diabetes-type-ii_ff6222d9",
+      "guideline_title": "Diabetes Type II",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_diabetes-type-ii_ff6222d9",
+        "guideline_title": "Diabetes Type II",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Others like Echo, USG"
+      },
+      "source_text": "Others like Echo, USG"
+    },
+    {
+      "id": "1320f2debf412ceaad4927cd005e3467cfb6c516c6d8919d7dbf11f0184b900d",
+      "type": "SUPPORTED_BY",
+      "source_id": "treatment:dietary-modification",
+      "source_label": "Treatment",
+      "target_id": "clinicalchunk:5208e4dafa084fe1c4a585e5",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_diabetes-type-ii_ff6222d9",
+      "guideline_title": "Diabetes Type II",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_diabetes-type-ii_ff6222d9",
+        "guideline_title": "Diabetes Type II",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Dietary modiﬁcation"
+      },
+      "source_text": "• Dietary modiﬁcation"
+    },
+    {
+      "id": "a4ac616ffb77aae38ab5753e5df7f04b20d64b8055787dbb1ff47d43ff8c7814",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:5208e4dafa084fe1c4a585e5",
+      "source_label": "ClinicalChunk",
+      "target_id": "treatment:dietary-modification",
+      "target_label": "Treatment",
+      "document_id": "ICMR_STW_diabetes-type-ii_ff6222d9",
+      "guideline_title": "Diabetes Type II",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_diabetes-type-ii_ff6222d9",
+        "guideline_title": "Diabetes Type II",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Dietary modiﬁcation"
+      },
+      "source_text": "• Dietary modiﬁcation"
+    },
+    {
+      "id": "104d17a76e13d2fe5b5e83c45ef4994f731248dbdc4608d5c6568ebadf6d9550",
+      "type": "TREATED_WITH",
+      "source_id": "disease:diabetes-mellitus-type-2",
+      "source_label": "Disease",
+      "target_id": "treatment:dietary-modification",
+      "target_label": "Treatment",
+      "document_id": "ICMR_STW_diabetes-type-ii_ff6222d9",
+      "guideline_title": "Diabetes Type II",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_diabetes-type-ii_ff6222d9",
+        "guideline_title": "Diabetes Type II",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Dietary modiﬁcation"
+      },
+      "source_text": "• Dietary modiﬁcation"
+    },
+    {
+      "id": "92f0e1389d0235192739d0c22b6e9bf60030d150fb61d859792f778526d7af99",
+      "type": "SUPPORTED_BY",
+      "source_id": "treatment:avoidance-of-tobacco-and-restriction",
+      "source_label": "Treatment",
+      "target_id": "clinicalchunk:5208e4dafa084fe1c4a585e5",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_diabetes-type-ii_ff6222d9",
+      "guideline_title": "Diabetes Type II",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_diabetes-type-ii_ff6222d9",
+        "guideline_title": "Diabetes Type II",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Avoidance of tobacco and restriction/"
+      },
+      "source_text": "• Avoidance of tobacco and restriction/"
+    },
+    {
+      "id": "02df9b265d91e0486fbfc9cabd611eea2a1107781510db813fea0c65dfffa2c6",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:5208e4dafa084fe1c4a585e5",
+      "source_label": "ClinicalChunk",
+      "target_id": "treatment:avoidance-of-tobacco-and-restriction",
+      "target_label": "Treatment",
+      "document_id": "ICMR_STW_diabetes-type-ii_ff6222d9",
+      "guideline_title": "Diabetes Type II",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_diabetes-type-ii_ff6222d9",
+        "guideline_title": "Diabetes Type II",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Avoidance of tobacco and restriction/"
+      },
+      "source_text": "• Avoidance of tobacco and restriction/"
+    },
+    {
+      "id": "29242d8a6568eeffbc44692ffca8d333f06f904367b9741fd056f82f16086523",
+      "type": "TREATED_WITH",
+      "source_id": "disease:diabetes-mellitus-type-2",
+      "source_label": "Disease",
+      "target_id": "treatment:avoidance-of-tobacco-and-restriction",
+      "target_label": "Treatment",
+      "document_id": "ICMR_STW_diabetes-type-ii_ff6222d9",
+      "guideline_title": "Diabetes Type II",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_diabetes-type-ii_ff6222d9",
+        "guideline_title": "Diabetes Type II",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Avoidance of tobacco and restriction/"
+      },
+      "source_text": "• Avoidance of tobacco and restriction/"
+    },
+    {
+      "id": "69d4c948b96cadaa3eb315a7db9d4cb076d84a8a3eb6474472e62831250b48fc",
+      "type": "SUPPORTED_BY",
+      "source_id": "treatment:physical-activity",
+      "source_label": "Treatment",
+      "target_id": "clinicalchunk:5208e4dafa084fe1c4a585e5",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_diabetes-type-ii_ff6222d9",
+      "guideline_title": "Diabetes Type II",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_diabetes-type-ii_ff6222d9",
+        "guideline_title": "Diabetes Type II",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Physical activity"
+      },
+      "source_text": "• Physical activity"
+    },
+    {
+      "id": "1ca4fc121b169bcdb057d21a4c0b7b86da5e90471fe7554c0baf6668f40baa09",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:5208e4dafa084fe1c4a585e5",
+      "source_label": "ClinicalChunk",
+      "target_id": "treatment:physical-activity",
+      "target_label": "Treatment",
+      "document_id": "ICMR_STW_diabetes-type-ii_ff6222d9",
+      "guideline_title": "Diabetes Type II",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_diabetes-type-ii_ff6222d9",
+        "guideline_title": "Diabetes Type II",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Physical activity"
+      },
+      "source_text": "• Physical activity"
+    },
+    {
+      "id": "92f64c1a640f7f2cd84ea652a4c418b9b67f1ef02f93687d901c8af142005b81",
+      "type": "TREATED_WITH",
+      "source_id": "disease:diabetes-mellitus-type-2",
+      "source_label": "Disease",
+      "target_id": "treatment:physical-activity",
+      "target_label": "Treatment",
+      "document_id": "ICMR_STW_diabetes-type-ii_ff6222d9",
+      "guideline_title": "Diabetes Type II",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_diabetes-type-ii_ff6222d9",
+        "guideline_title": "Diabetes Type II",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Physical activity"
+      },
+      "source_text": "• Physical activity"
+    },
+    {
+      "id": "61bdb5767f8e52e7107e75badd1ef3bd4a1c8d8d7ea16200cb64fffada3e011b",
+      "type": "SUPPORTED_BY",
+      "source_id": "treatment:pharmacotherapy",
+      "source_label": "Treatment",
+      "target_id": "clinicalchunk:ee0df00c2bdb6e77bc2fe8df",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_diabetes-type-ii_ff6222d9",
+      "guideline_title": "Diabetes Type II",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_diabetes-type-ii_ff6222d9",
+        "guideline_title": "Diabetes Type II",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Pharmacotherapy:"
+      },
+      "source_text": "• Pharmacotherapy:"
+    },
+    {
+      "id": "50b40242483208f841333086778495cda78ca3edf8065a6a48b04f4015135aaf",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:ee0df00c2bdb6e77bc2fe8df",
+      "source_label": "ClinicalChunk",
+      "target_id": "treatment:pharmacotherapy",
+      "target_label": "Treatment",
+      "document_id": "ICMR_STW_diabetes-type-ii_ff6222d9",
+      "guideline_title": "Diabetes Type II",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_diabetes-type-ii_ff6222d9",
+        "guideline_title": "Diabetes Type II",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Pharmacotherapy:"
+      },
+      "source_text": "• Pharmacotherapy:"
+    },
+    {
+      "id": "a940880a26979670179339e4d9b9f6fe792c6f5671226f3a6790228ff2268b7e",
+      "type": "TREATED_WITH",
+      "source_id": "disease:diabetes-mellitus-type-2",
+      "source_label": "Disease",
+      "target_id": "treatment:pharmacotherapy",
+      "target_label": "Treatment",
+      "document_id": "ICMR_STW_diabetes-type-ii_ff6222d9",
+      "guideline_title": "Diabetes Type II",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_diabetes-type-ii_ff6222d9",
+        "guideline_title": "Diabetes Type II",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Pharmacotherapy:"
+      },
+      "source_text": "• Pharmacotherapy:"
+    },
+    {
+      "id": "3f0e881291034b482910285161c184d930a9e8b0b400e08b89a16098772b8c08",
+      "type": "SUPPORTED_BY",
+      "source_id": "medication:metformin",
+      "source_label": "Medication",
+      "target_id": "clinicalchunk:d392b13491fc176206986877",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_diabetes-type-ii_ff6222d9",
+      "guideline_title": "Diabetes Type II",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_diabetes-type-ii_ff6222d9",
+        "guideline_title": "Diabetes Type II",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "› HbA1c < 8.5%: Monotherapy- Metformin"
+      },
+      "source_text": "› HbA1c < 8.5%: Monotherapy- Metformin"
+    },
+    {
+      "id": "a89ef81b4c4101ff99bb7af5b13b88f4b0f4ea089074db4dbfaa185b251b782a",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:d392b13491fc176206986877",
+      "source_label": "ClinicalChunk",
+      "target_id": "medication:metformin",
+      "target_label": "Medication",
+      "document_id": "ICMR_STW_diabetes-type-ii_ff6222d9",
+      "guideline_title": "Diabetes Type II",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_diabetes-type-ii_ff6222d9",
+        "guideline_title": "Diabetes Type II",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "› HbA1c < 8.5%: Monotherapy- Metformin"
+      },
+      "source_text": "› HbA1c < 8.5%: Monotherapy- Metformin"
+    },
+    {
+      "id": "2b5d063f8dd2550d701864c39d10c80da5f4b117c9ce8e647e3b8eb15af0d541",
+      "type": "TREATED_WITH",
+      "source_id": "disease:diabetes-mellitus-type-2",
+      "source_label": "Disease",
+      "target_id": "medication:metformin",
+      "target_label": "Medication",
+      "document_id": "ICMR_STW_diabetes-type-ii_ff6222d9",
+      "guideline_title": "Diabetes Type II",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_diabetes-type-ii_ff6222d9",
+        "guideline_title": "Diabetes Type II",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "› HbA1c < 8.5%: Monotherapy- Metformin"
+      },
+      "source_text": "› HbA1c < 8.5%: Monotherapy- Metformin"
+    },
+    {
+      "id": "8ebb7c30307daabafb11f284a0ab80cf8ac5feb5319c3beeb62fe05c6e339fe7",
+      "type": "SUPPORTED_BY",
+      "source_id": "medication:insulin",
+      "source_label": "Medication",
+      "target_id": "clinicalchunk:d392b13491fc176206986877",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_diabetes-type-ii_ff6222d9",
+      "guideline_title": "Diabetes Type II",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_diabetes-type-ii_ff6222d9",
+        "guideline_title": "Diabetes Type II",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "› HbA1c > 10%: Basal Insulin+ Metformin +"
+      },
+      "source_text": "› HbA1c > 10%: Basal Insulin+ Metformin +"
+    },
+    {
+      "id": "94a21a50820fe2b79bc8206df7b19e89b7d68ea0d7bdfe1976f33074104800e3",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:d392b13491fc176206986877",
+      "source_label": "ClinicalChunk",
+      "target_id": "medication:insulin",
+      "target_label": "Medication",
+      "document_id": "ICMR_STW_diabetes-type-ii_ff6222d9",
+      "guideline_title": "Diabetes Type II",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_diabetes-type-ii_ff6222d9",
+        "guideline_title": "Diabetes Type II",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "› HbA1c > 10%: Basal Insulin+ Metformin +"
+      },
+      "source_text": "› HbA1c > 10%: Basal Insulin+ Metformin +"
+    },
+    {
+      "id": "070795f6487df0fb39194770b82125caefb9f93539103de8699276ed6d3c04c3",
+      "type": "TREATED_WITH",
+      "source_id": "disease:diabetes-mellitus-type-2",
+      "source_label": "Disease",
+      "target_id": "medication:insulin",
+      "target_label": "Medication",
+      "document_id": "ICMR_STW_diabetes-type-ii_ff6222d9",
+      "guideline_title": "Diabetes Type II",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_diabetes-type-ii_ff6222d9",
+        "guideline_title": "Diabetes Type II",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "› HbA1c > 10%: Basal Insulin+ Metformin +"
+      },
+      "source_text": "› HbA1c > 10%: Basal Insulin+ Metformin +"
+    },
+    {
+      "id": "9dbbc8d6dbf346e2f4676f19c4a656f71ad7115c2f6d7b5b0c818a59e3dad453",
+      "type": "SUPPORTED_BY",
+      "source_id": "disease:pneumonia",
+      "source_label": "Disease",
+      "target_id": "clinicalchunk:d6fd6e56e4ccc55a1e503e7f",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_diabetes-type-ii_ff6222d9",
+      "guideline_title": "Diabetes Type II",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_diabetes-type-ii_ff6222d9",
+        "guideline_title": "Diabetes Type II",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Deep seated infections (liver abscess, lower lobe pneumonia, tuberculosis,"
+      },
+      "source_text": "Deep seated infections (liver abscess, lower lobe pneumonia, tuberculosis,"
+    },
+    {
+      "id": "4b2edb318b49121a6fe086968172fd937404ffd4747c0ee6288495c722ca2466",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:d6fd6e56e4ccc55a1e503e7f",
+      "source_label": "ClinicalChunk",
+      "target_id": "disease:pneumonia",
+      "target_label": "Disease",
+      "document_id": "ICMR_STW_diabetes-type-ii_ff6222d9",
+      "guideline_title": "Diabetes Type II",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_diabetes-type-ii_ff6222d9",
+        "guideline_title": "Diabetes Type II",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Deep seated infections (liver abscess, lower lobe pneumonia, tuberculosis,"
+      },
+      "source_text": "Deep seated infections (liver abscess, lower lobe pneumonia, tuberculosis,"
+    },
+    {
+      "id": "4585cd0a70fdfa582c8b3b42a87648ec81920e7bd7ff672df24e3fc1e89de49a",
+      "type": "SUPPORTED_BY",
+      "source_id": "disease:tuberculosis",
+      "source_label": "Disease",
+      "target_id": "clinicalchunk:d6fd6e56e4ccc55a1e503e7f",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_diabetes-type-ii_ff6222d9",
+      "guideline_title": "Diabetes Type II",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_diabetes-type-ii_ff6222d9",
+        "guideline_title": "Diabetes Type II",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Deep seated infections (liver abscess, lower lobe pneumonia, tuberculosis,"
+      },
+      "source_text": "Deep seated infections (liver abscess, lower lobe pneumonia, tuberculosis,"
+    },
+    {
+      "id": "219857898c09f567d87889c5f7324f639ca70124f970c548831ab71c13b74f04",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:d6fd6e56e4ccc55a1e503e7f",
+      "source_label": "ClinicalChunk",
+      "target_id": "disease:tuberculosis",
+      "target_label": "Disease",
+      "document_id": "ICMR_STW_diabetes-type-ii_ff6222d9",
+      "guideline_title": "Diabetes Type II",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_diabetes-type-ii_ff6222d9",
+        "guideline_title": "Diabetes Type II",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Deep seated infections (liver abscess, lower lobe pneumonia, tuberculosis,"
+      },
+      "source_text": "Deep seated infections (liver abscess, lower lobe pneumonia, tuberculosis,"
+    },
+    {
+      "id": "1907affc9b1d33cdbd11fc988707539cdf503116fb7c5111d74a86ea6a88e156",
+      "type": "SUPPORTED_BY",
+      "source_id": "disease:chronic-kidney-disease",
+      "source_label": "Disease",
+      "target_id": "clinicalchunk:8118d6cdf4a05c957c4d9538",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_diabetes-type-ii_ff6222d9",
+      "guideline_title": "Diabetes Type II",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_diabetes-type-ii_ff6222d9",
+        "guideline_title": "Diabetes Type II",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "CKD: Chronic kidney disease"
+      },
+      "source_text": "CKD: Chronic kidney disease"
+    },
+    {
+      "id": "bcf69dc5b59302959c112788627ccdbf09053ee096eb1d078083e22331391a7a",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:8118d6cdf4a05c957c4d9538",
+      "source_label": "ClinicalChunk",
+      "target_id": "disease:chronic-kidney-disease",
+      "target_label": "Disease",
+      "document_id": "ICMR_STW_diabetes-type-ii_ff6222d9",
+      "guideline_title": "Diabetes Type II",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_diabetes-type-ii_ff6222d9",
+        "guideline_title": "Diabetes Type II",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "CKD: Chronic kidney disease"
+      },
+      "source_text": "CKD: Chronic kidney disease"
+    },
+    {
+      "id": "01ba0c87e33e74ae435e448d427f6b15567c1fa97600966649023c63a85dec93",
+      "type": "SUPPORTED_BY",
+      "source_id": "disease:diabetes-mellitus",
+      "source_label": "Disease",
+      "target_id": "clinicalchunk:8118d6cdf4a05c957c4d9538",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_diabetes-type-ii_ff6222d9",
+      "guideline_title": "Diabetes Type II",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_diabetes-type-ii_ff6222d9",
+        "guideline_title": "Diabetes Type II",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "GDM: Gestational diabetes mellitus"
+      },
+      "source_text": "GDM: Gestational diabetes mellitus"
+    },
+    {
+      "id": "e363f360520904449454c6a7ee419aaeb8dede0e1484ca8ab2ecb571f7b49954",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:8118d6cdf4a05c957c4d9538",
+      "source_label": "ClinicalChunk",
+      "target_id": "disease:diabetes-mellitus",
+      "target_label": "Disease",
+      "document_id": "ICMR_STW_diabetes-type-ii_ff6222d9",
+      "guideline_title": "Diabetes Type II",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_diabetes-type-ii_ff6222d9",
+        "guideline_title": "Diabetes Type II",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "GDM: Gestational diabetes mellitus"
+      },
+      "source_text": "GDM: Gestational diabetes mellitus"
+    },
+    {
+      "id": "de6759e68179bc01644e4e446867e1bf801b793b08685e5704091ab1a1818f28",
+      "type": "SUPPORTED_BY",
+      "source_id": "diagnostictest:liver-function-test",
+      "source_label": "DiagnosticTest",
+      "target_id": "clinicalchunk:8118d6cdf4a05c957c4d9538",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_diabetes-type-ii_ff6222d9",
+      "guideline_title": "Diabetes Type II",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_diabetes-type-ii_ff6222d9",
+        "guideline_title": "Diabetes Type II",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "LFT: Liver function test"
+      },
+      "source_text": "LFT: Liver function test"
+    },
+    {
+      "id": "9e820789e35186c8fc4917d3f2b22a8239ef702d7f3179b9f6cef835d4d1d2ab",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:8118d6cdf4a05c957c4d9538",
+      "source_label": "ClinicalChunk",
+      "target_id": "diagnostictest:liver-function-test",
+      "target_label": "DiagnosticTest",
+      "document_id": "ICMR_STW_diabetes-type-ii_ff6222d9",
+      "guideline_title": "Diabetes Type II",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_diabetes-type-ii_ff6222d9",
+        "guideline_title": "Diabetes Type II",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "LFT: Liver function test"
+      },
+      "source_text": "LFT: Liver function test"
+    },
+    {
+      "id": "af5f49969ca7276c989a9670e01ccf726ced5b4712bcb060975ce329124415c9",
+      "type": "REQUIRES_TEST",
+      "source_id": "disease:diabetes-mellitus-type-2",
+      "source_label": "Disease",
+      "target_id": "diagnostictest:liver-function-test",
+      "target_label": "DiagnosticTest",
+      "document_id": "ICMR_STW_diabetes-type-ii_ff6222d9",
+      "guideline_title": "Diabetes Type II",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_diabetes-type-ii_ff6222d9",
+        "guideline_title": "Diabetes Type II",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "LFT: Liver function test"
+      },
+      "source_text": "LFT: Liver function test"
+    },
+    {
+      "id": "b88f0ef187573b59bc1f360762985cc66adc60352dff0ee2abbf8c8d1f28e781",
+      "type": "SUPPORTED_BY",
+      "source_id": "diagnostictest:blood-glucose",
+      "source_label": "DiagnosticTest",
+      "target_id": "clinicalchunk:bcb8c99e468ddf51391afb3a",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_diabetes-type-ii_ff6222d9",
+      "guideline_title": "Diabetes Type II",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_diabetes-type-ii_ff6222d9",
+        "guideline_title": "Diabetes Type II",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Blood glucose; FPG and 2 hours PPG once monthly"
+      },
+      "source_text": "Blood glucose; FPG and 2 hours PPG once monthly"
+    },
+    {
+      "id": "f1aba6eefddd7dd61be0e2d3c71ba5cda34205316c2f4f0c890ceff13b048226",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:bcb8c99e468ddf51391afb3a",
+      "source_label": "ClinicalChunk",
+      "target_id": "diagnostictest:blood-glucose",
+      "target_label": "DiagnosticTest",
+      "document_id": "ICMR_STW_diabetes-type-ii_ff6222d9",
+      "guideline_title": "Diabetes Type II",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_diabetes-type-ii_ff6222d9",
+        "guideline_title": "Diabetes Type II",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Blood glucose; FPG and 2 hours PPG once monthly"
+      },
+      "source_text": "Blood glucose; FPG and 2 hours PPG once monthly"
+    },
+    {
+      "id": "023d6f7b2819e0d57b4a072b6c5950f99087e3f133ffe887e2ecb854d5a65853",
+      "type": "REQUIRES_TEST",
+      "source_id": "disease:diabetes-mellitus-type-2",
+      "source_label": "Disease",
+      "target_id": "diagnostictest:blood-glucose",
+      "target_label": "DiagnosticTest",
+      "document_id": "ICMR_STW_diabetes-type-ii_ff6222d9",
+      "guideline_title": "Diabetes Type II",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_diabetes-type-ii_ff6222d9",
+        "guideline_title": "Diabetes Type II",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Blood glucose; FPG and 2 hours PPG once monthly"
+      },
+      "source_text": "Blood glucose; FPG and 2 hours PPG once monthly"
+    }
+  ]
+}

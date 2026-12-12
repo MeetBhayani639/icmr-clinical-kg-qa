@@ -1,0 +1,962 @@
+{
+  "document_id": "ICMR_STW_microbiological-workup-for-adult-extrapulmonary-tb_d60b5ee4",
+  "guideline_title": "Microbiological Workup for Adult Extrapulmonary TB",
+  "source_checksum": "930cd3ca80fcd218c8288a1fdf6af5a52b9c7cea00f8c9e4ffd7d2ad73e7ccb0",
+  "extraction_method": "rule_nlp_extracted",
+  "node_count": 19,
+  "relationship_count": 24,
+  "nodes": [
+    {
+      "id": "guideline:microbiological-workup-for-adult-extrapulmonary-tb",
+      "label": "Guideline",
+      "name": "Microbiological Workup for Adult Extrapulmonary TB",
+      "document_id": "ICMR_STW_microbiological-workup-for-adult-extrapulmonary-tb_d60b5ee4",
+      "guideline_title": "Microbiological Workup for Adult Extrapulmonary TB",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_microbiological-workup-for-adult-extrapulmonary-tb_d60b5ee4",
+          "guideline_title": "Microbiological Workup for Adult Extrapulmonary TB",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Microbiological Workup for Adult Extrapulmonary TB"
+        }
+      ],
+      "properties": {
+        "source_url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1725964685_1_microbiological_18032022.pdf",
+        "original_filename": "ICMR_STW_microbiological-workup-for-adult-extrapulmonary-tb_d60b5ee4.pdf",
+        "specialty": "Investigations Treatment"
+      }
+    },
+    {
+      "id": "organization:indian-council-of-medical-research",
+      "label": "Organization",
+      "name": "Indian Council of Medical Research",
+      "document_id": "ICMR_STW_microbiological-workup-for-adult-extrapulmonary-tb_d60b5ee4",
+      "guideline_title": "Microbiological Workup for Adult Extrapulmonary TB",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_microbiological-workup-for-adult-extrapulmonary-tb_d60b5ee4",
+          "guideline_title": "Microbiological Workup for Adult Extrapulmonary TB",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "© Indian Council of Medical Research and Department of Health Research, Ministry of Health & Family Welfare, Government of India."
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "organization:department-of-health-research",
+      "label": "Organization",
+      "name": "Department of Health Research",
+      "document_id": "ICMR_STW_microbiological-workup-for-adult-extrapulmonary-tb_d60b5ee4",
+      "guideline_title": "Microbiological Workup for Adult Extrapulmonary TB",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_microbiological-workup-for-adult-extrapulmonary-tb_d60b5ee4",
+          "guideline_title": "Microbiological Workup for Adult Extrapulmonary TB",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Department of Health Research"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "disease:microbiological-work-up-for-adult-extrapulmonary-tuberculosis",
+      "label": "Disease",
+      "name": "MICROBIOLOGICAL WORK-UP FOR ADULT EXTRAPULMONARY TUBERCULOSIS",
+      "document_id": "ICMR_STW_microbiological-workup-for-adult-extrapulmonary-tb_d60b5ee4",
+      "guideline_title": "Microbiological Workup for Adult Extrapulmonary TB",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_microbiological-workup-for-adult-extrapulmonary-tb_d60b5ee4",
+          "guideline_title": "Microbiological Workup for Adult Extrapulmonary TB",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "MICROBIOLOGICAL WORK-UP FOR ADULT EXTRAPULMONARY TUBERCULOSIS"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "workflow:microbiological-work-up-for-adult-extrapulmonary-tuberculosis",
+      "label": "Workflow",
+      "name": "MICROBIOLOGICAL WORK-UP FOR ADULT EXTRAPULMONARY TUBERCULOSIS",
+      "document_id": "ICMR_STW_microbiological-workup-for-adult-extrapulmonary-tb_d60b5ee4",
+      "guideline_title": "Microbiological Workup for Adult Extrapulmonary TB",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_microbiological-workup-for-adult-extrapulmonary-tb_d60b5ee4",
+          "guideline_title": "Microbiological Workup for Adult Extrapulmonary TB",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "MICROBIOLOGICAL WORK-UP FOR ADULT EXTRAPULMONARY TUBERCULOSIS"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "specialty:pulmonology",
+      "label": "Specialty",
+      "name": "Pulmonology",
+      "document_id": "ICMR_STW_microbiological-workup-for-adult-extrapulmonary-tb_d60b5ee4",
+      "guideline_title": "Microbiological Workup for Adult Extrapulmonary TB",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_microbiological-workup-for-adult-extrapulmonary-tb_d60b5ee4",
+          "guideline_title": "Microbiological Workup for Adult Extrapulmonary TB",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "MICROBIOLOGICAL WORK-UP FOR ADULT EXTRAPULMONARY TUBERCULOSIS"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "specialty:infectious-diseases",
+      "label": "Specialty",
+      "name": "Infectious Diseases",
+      "document_id": "ICMR_STW_microbiological-workup-for-adult-extrapulmonary-tb_d60b5ee4",
+      "guideline_title": "Microbiological Workup for Adult Extrapulmonary TB",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_microbiological-workup-for-adult-extrapulmonary-tb_d60b5ee4",
+          "guideline_title": "Microbiological Workup for Adult Extrapulmonary TB",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "MICROBIOLOGICAL WORK-UP FOR ADULT EXTRAPULMONARY TUBERCULOSIS"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "clinicalchunk:5b07c633e897692906685681",
+      "label": "ClinicalChunk",
+      "name": "Standard Treatment Workflow (STW) of MICROBIOLOGICAL WORK-UP FOR ADULT EXTRAPULMONARY TUBERCULOSIS • Collect Samples for Microbiological work-up in sterile containers before treatment is started. (Mention date & time of collection) • Specimens to be sent in sterile saline (NOT in formalin) • Establish linkages between peripheral centres, District centres and Tertiary centre/medical colleges/ IRL. Specify details of person to be contacted, department and contact number during referrals • Transportation at 2-8 0C • Maximum time for transportation in cold chain should be 5 days from time of collection • Quantity of sample mentioned is only for microbiological work-up. Tests like histopathology, cytology, ADA, glucose, protein, etc will require additional sample • Microbiological tests for TB (smear, molecular tests, culture) will be performed as per availability and preparedness of site • PH",
+      "document_id": "ICMR_STW_microbiological-workup-for-adult-extrapulmonary-tb_d60b5ee4",
+      "guideline_title": "Microbiological Workup for Adult Extrapulmonary TB",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_microbiological-workup-for-adult-extrapulmonary-tb_d60b5ee4",
+          "guideline_title": "Microbiological Workup for Adult Extrapulmonary TB",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Standard Treatment Workﬂow (STW) of MICROBIOLOGICAL WORK-UP FOR ADULT EXTRAPULMONARY TUBERCULOSIS • Collect Samples for Microbiological work-up in sterile containers before treatment is started. (Mention date & time of collection) • Specimens to be sent in sterile saline (NOT in formalin) • Establish linkages between peripheral centres, District centres and Tertiary centre/medical colleges/ IRL. Specify details of person to be contacted, department and contact number during referrals • Transport"
+        }
+      ],
+      "properties": {
+        "text": "Standard Treatment Workﬂow (STW) of MICROBIOLOGICAL WORK-UP FOR ADULT EXTRAPULMONARY TUBERCULOSIS • Collect Samples for Microbiological work-up in sterile containers before treatment is started. (Mention date & time of collection) • Specimens to be sent in sterile saline (NOT in formalin) • Establish linkages between peripheral centres, District centres and Tertiary centre/medical colleges/ IRL. Specify details of person to be contacted, department and contact number during referrals • Transportation at 2-8 0C • Maximum time for transportation in cold chain should be 5 days from time of collection • Quantity of sample mentioned is only for microbiological work-up. Tests like histopathology, cytology, ADA, glucose, protein, etc will require additional sample • Microbiological tests for TB (smear, molecular tests, culture) will be performed as per availability and preparedness of site • PH",
+        "status": "extracted"
+      }
+    },
+    {
+      "id": "clinicalchunk:4fe326cf46a1c4bf952a65ac",
+      "label": "ClinicalChunk",
+      "name": "C and CHC should perform smear microscopy and molecular diagnostic tests. If sample less than 500 μl, refer directly to Tertiary centre/medical colleges/IRL for culture. Residual sample in the needle and syringe used to collect the specimen can be used for smear • MGIT to be used for culture. However, if MGIT is not available, LJ medium should be used ABBREVIATIONS REFERENCES Department of Health Research Ministry of Health and Family Welfare, Government of India This STW has been prepared by national experts of India with feasibility considerations for various levels of healthcare system in the country. These broad guidelines are advisory, and are based on expert opinions and available scientific evidence. There may be variations in the management of an individual patient based on his/her specific condition, as decided by the treating physician. There will be no indemnity for direct or in",
+      "document_id": "ICMR_STW_microbiological-workup-for-adult-extrapulmonary-tb_d60b5ee4",
+      "guideline_title": "Microbiological Workup for Adult Extrapulmonary TB",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_microbiological-workup-for-adult-extrapulmonary-tb_d60b5ee4",
+          "guideline_title": "Microbiological Workup for Adult Extrapulmonary TB",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "C and CHC should perform smear microscopy and molecular diagnostic tests. If sample less than 500 µl, refer directly to Tertiary centre/medical colleges/IRL for culture. Residual sample in the needle and syringe used to collect the specimen can be used for smear • MGIT to be used for culture. However, if MGIT is not available, LJ medium should be used ABBREVIATIONS REFERENCES Department of Health Research Ministry of Health and Family Welfare, Government of India This STW has been prepared by na"
+        }
+      ],
+      "properties": {
+        "text": "C and CHC should perform smear microscopy and molecular diagnostic tests. If sample less than 500 µl, refer directly to Tertiary centre/medical colleges/IRL for culture. Residual sample in the needle and syringe used to collect the specimen can be used for smear • MGIT to be used for culture. However, if MGIT is not available, LJ medium should be used ABBREVIATIONS REFERENCES Department of Health Research Ministry of Health and Family Welfare, Government of India This STW has been prepared by national experts of India with feasibility considerations for various levels of healthcare system in the country. These broad guidelines are advisory, and are based on expert opinions and available scientiﬁc evidence. There may be variations in the management of an individual patient based on his/her speciﬁc condition, as decided by the treating physician. There will be no indemnity for direct or in",
+        "status": "extracted"
+      }
+    },
+    {
+      "id": "clinicalchunk:ada2cba93450d1fccc33e43e",
+      "label": "ClinicalChunk",
+      "name": "direct consequences. Kindly visit our web portal (stw.icmr.org.in) for more information. © Indian Council of Medical Research and Department of Health Research, Ministry of Health & Family Welfare, Government of India. March/2022 1. National TB Elimination Programme, Central TB Division. Training Modules for programme managers & Medical Officers. Ministry of Health & Family Welfare, Government of India. https://tbcindia.gov.in/index1.php?lang=1&level=1&sublinkid=5465&lid=3540 Last access on 15 March, 2022. 2. Guidelines for programmatic management of drug resistant tuberculosis in India March 2021. National TB Elimination Programme, Central TB Division, Ministry of Health & Family Welfare, Government of India accessed at https://tbcindia.gov.in/showfile.php?lid=3590 Last access on 15 March, 2022. ADA: Adenosine Deaminase AFB: Acid fast bacilli CHC: Community Health Centre • Unlabelled sampl",
+      "document_id": "ICMR_STW_microbiological-workup-for-adult-extrapulmonary-tb_d60b5ee4",
+      "guideline_title": "Microbiological Workup for Adult Extrapulmonary TB",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_microbiological-workup-for-adult-extrapulmonary-tb_d60b5ee4",
+          "guideline_title": "Microbiological Workup for Adult Extrapulmonary TB",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "direct consequences. Kindly visit our web portal (stw.icmr.org.in) for more information. © Indian Council of Medical Research and Department of Health Research, Ministry of Health & Family Welfare, Government of India. March/2022 1. National TB Elimination Programme, Central TB Division. Training Modules for programme managers & Medical Oﬃcers. Ministry of Health & Family Welfare, Government of India. https://tbcindia.gov.in/index1.php?lang=1&level=1&sublinkid=5465&lid=3540 Last access on 15 Mar"
+        }
+      ],
+      "properties": {
+        "text": "direct consequences. Kindly visit our web portal (stw.icmr.org.in) for more information. © Indian Council of Medical Research and Department of Health Research, Ministry of Health & Family Welfare, Government of India. March/2022 1. National TB Elimination Programme, Central TB Division. Training Modules for programme managers & Medical Oﬃcers. Ministry of Health & Family Welfare, Government of India. https://tbcindia.gov.in/index1.php?lang=1&level=1&sublinkid=5465&lid=3540 Last access on 15 March, 2022. 2. Guidelines for programmatic management of drug resistant tuberculosis in India March 2021. National TB Elimination Programme, Central TB Division, Ministry of Health & Family Welfare, Government of India accessed at https://tbcindia.gov.in/showﬁle.php?lid=3590 Last access on 15 March, 2022. ADA: Adenosine Deaminase AFB: Acid fast bacilli CHC: Community Health Centre • Unlabelled sampl",
+        "status": "extracted"
+      }
+    },
+    {
+      "id": "clinicalchunk:731f2a0d833308edc23a3999",
+      "label": "ClinicalChunk",
+      "name": "es (All specimens MUST be labelled & have a unique patient identifier) • Have no collection date indicated • Insufficient quantity - No specimen in container • Damaged - Specimen leaked or broken in transit • Samples greater than 3 days old at room temperature and more than 5 days in refrigeration are unreliable specimens for testing Precious samples should be transported to IRL. LOGISTICS INVOLVED IN SAMPLE COLLECTION AND TRANSPORTATION REJECTION OF SAMPLES MICROBIOLOGICAL GUIDANCE FOR COMMON TYPES OF EXTRAPULMONARY TUBERCULOSIS Diagnostic algorithm of NTEP to be followed in the Microbiology labs • Sample: Tissue, pus, synovial fluid • Sample amount: Biopsy: Specimen material 1 cm x 1 cm biopsies. Any caseous area should be sampled. Add 0.5-2 ml sterile saline to biopsy depending on its size to avoid drying of tissue specimen • Optimum fluid/pus: 2-3ml. • Swabs are sub-optimal samples Proce",
+      "document_id": "ICMR_STW_microbiological-workup-for-adult-extrapulmonary-tb_d60b5ee4",
+      "guideline_title": "Microbiological Workup for Adult Extrapulmonary TB",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_microbiological-workup-for-adult-extrapulmonary-tb_d60b5ee4",
+          "guideline_title": "Microbiological Workup for Adult Extrapulmonary TB",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "es (All specimens MUST be labelled & have a unique patient identiﬁer) • Have no collection date indicated • Insufﬁcient quantity - No specimen in container • Damaged - Specimen leaked or broken in transit • Samples greater than 3 days old at room temperature and more than 5 days in refrigeration are unreliable specimens for testing Precious samples should be transported to IRL. LOGISTICS INVOLVED IN SAMPLE COLLECTION AND TRANSPORTATION REJECTION OF SAMPLES MICROBIOLOGICAL GUIDANCE FOR COMMON TYP"
+        }
+      ],
+      "properties": {
+        "text": "es (All specimens MUST be labelled & have a unique patient identiﬁer) • Have no collection date indicated • Insufﬁcient quantity - No specimen in container • Damaged - Specimen leaked or broken in transit • Samples greater than 3 days old at room temperature and more than 5 days in refrigeration are unreliable specimens for testing Precious samples should be transported to IRL. LOGISTICS INVOLVED IN SAMPLE COLLECTION AND TRANSPORTATION REJECTION OF SAMPLES MICROBIOLOGICAL GUIDANCE FOR COMMON TYPES OF EXTRAPULMONARY TUBERCULOSIS Diagnostic algorithm of NTEP to be followed in the Microbiology labs • Sample: Tissue, pus, synovial ﬂuid • Sample amount: Biopsy: Specimen material 1 cm x 1 cm biopsies. Any caseous area should be sampled. Add 0.5-2 ml sterile saline to biopsy depending on its size to avoid drying of tissue specimen • Optimum ﬂuid/pus: 2-3ml. • Swabs are sub-optimal samples Proce",
+        "status": "extracted"
+      }
+    },
+    {
+      "id": "clinicalchunk:34c6bcb043da8ed80d242fc2",
+      "label": "ClinicalChunk",
+      "name": "ssing: • Preferably immediately. If not possible- store/transport at 2-8 0C • If sample is adequate, attempt molecular testing at that site • If biopsy is not possible or at an inaccessible site, refer patient to the next higher centre immediately where appropriate test can be done • If sample obtained at a centre is inadequate, send directly to nearest Tertiary centre/medical colleges/IRL Microbiological procedures : • AFB Smear Microscopy except in GI TB • NAAT • Culture (MGIT. If MGIT is not available LJ medium should be used) • Drug susceptibility testing, if culture is positive • Sample: Pleural fluid • Sample amount: 10-15 ml • Sample: CSF: • Sample amount: 3-5 ml • Sample: FNA/ Biopsy • Sample amount: Specimen material 1 cm x 1 cm biopsy. Add 0.5-2 ml sterile saline to biopsy depending on its size to avoid drying of tissue specimen • Optimum FNA sample: 2 ml • Sample: urine • Sampl",
+      "document_id": "ICMR_STW_microbiological-workup-for-adult-extrapulmonary-tb_d60b5ee4",
+      "guideline_title": "Microbiological Workup for Adult Extrapulmonary TB",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_microbiological-workup-for-adult-extrapulmonary-tb_d60b5ee4",
+          "guideline_title": "Microbiological Workup for Adult Extrapulmonary TB",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "ssing: • Preferably immediately. If not possible- store/transport at 2-8 0C • If sample is adequate, attempt molecular testing at that site • If biopsy is not possible or at an inaccessible site, refer patient to the next higher centre immediately where appropriate test can be done • If sample obtained at a centre is inadequate, send directly to nearest Tertiary centre/medical colleges/IRL Microbiological procedures : • AFB Smear Microscopy except in GI TB • NAAT • Culture (MGIT. If MGIT is not "
+        }
+      ],
+      "properties": {
+        "text": "ssing: • Preferably immediately. If not possible- store/transport at 2-8 0C • If sample is adequate, attempt molecular testing at that site • If biopsy is not possible or at an inaccessible site, refer patient to the next higher centre immediately where appropriate test can be done • If sample obtained at a centre is inadequate, send directly to nearest Tertiary centre/medical colleges/IRL Microbiological procedures : • AFB Smear Microscopy except in GI TB • NAAT • Culture (MGIT. If MGIT is not available LJ medium should be used) • Drug susceptibility testing, if culture is positive • Sample: Pleural ﬂuid • Sample amount: 10-15 ml • Sample: CSF: • Sample amount: 3-5 ml • Sample: FNA/ Biopsy • Sample amount: Specimen material 1 cm x 1 cm biopsy. Add 0.5-2 ml sterile saline to biopsy depending on its size to avoid drying of tissue specimen • Optimum FNA sample: 2 ml • Sample: urine • Sampl",
+        "status": "extracted"
+      }
+    },
+    {
+      "id": "clinicalchunk:9e4af8baa83581dc373cb305",
+      "label": "ClinicalChunk",
+      "name": "e amount: Entire early morning urine sample (3-5 days) • Sample: Endometrial curettage/biopsy • Sample amount: Biopsy: Specimen material 1cm x 1 cm biopsies. Any caseous area should be sampled. Add 0.5-2 ml sterile saline to biopsy depending on its size to avoid drying of tissue specimen • Sample: Tissue, pus, peritoneal fluid • Sample amount: Biopsy: Specimen material 1 cm X 1 cm biopsy (Atleast 6 biopsies for microbiological diagnosis including any caseous area). Any caseous area should be sampled. Add 0.5-2 ml sterile saline to biopsy depending on its size to avoid drying of tissue specimen • Optimum fluid/pus: 5-10ml OSTEOARTICULAR/ MUSCULOSKELETAL PLEURAL MENINGITIS LYMPHADENITIS UROGENITAL FEMALE GENITAL GASTROINTESTINAL FNA: Fine needle aspirate LJ medium: Lowenstein Jensen medium MGIT: Mycobacteria Growth Indicator tube (Liquid culture medium for mycobacteria) NAAT: Nucleic Acid Am",
+      "document_id": "ICMR_STW_microbiological-workup-for-adult-extrapulmonary-tb_d60b5ee4",
+      "guideline_title": "Microbiological Workup for Adult Extrapulmonary TB",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_microbiological-workup-for-adult-extrapulmonary-tb_d60b5ee4",
+          "guideline_title": "Microbiological Workup for Adult Extrapulmonary TB",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "e amount: Entire early morning urine sample (3-5 days) • Sample: Endometrial curettage/biopsy • Sample amount: Biopsy: Specimen material 1cm x 1 cm biopsies. Any caseous area should be sampled. Add 0.5-2 ml sterile saline to biopsy depending on its size to avoid drying of tissue specimen • Sample: Tissue, pus, peritoneal ﬂuid • Sample amount: Biopsy: Specimen material 1 cm X 1 cm biopsy (Atleast 6 biopsies for microbiological diagnosis including any caseous area). Any caseous area should be samp"
+        }
+      ],
+      "properties": {
+        "text": "e amount: Entire early morning urine sample (3-5 days) • Sample: Endometrial curettage/biopsy • Sample amount: Biopsy: Specimen material 1cm x 1 cm biopsies. Any caseous area should be sampled. Add 0.5-2 ml sterile saline to biopsy depending on its size to avoid drying of tissue specimen • Sample: Tissue, pus, peritoneal ﬂuid • Sample amount: Biopsy: Specimen material 1 cm X 1 cm biopsy (Atleast 6 biopsies for microbiological diagnosis including any caseous area). Any caseous area should be sampled. Add 0.5-2 ml sterile saline to biopsy depending on its size to avoid drying of tissue specimen • Optimum ﬂuid/pus: 5-10ml OSTEOARTICULAR/ MUSCULOSKELETAL PLEURAL MENINGITIS LYMPHADENITIS UROGENITAL FEMALE GENITAL GASTROINTESTINAL FNA: Fine needle aspirate LJ medium: Lowenstein Jensen medium MGIT: Mycobacteria Growth Indicator tube (Liquid culture medium for mycobacteria) NAAT: Nucleic Acid Am",
+        "status": "extracted"
+      }
+    },
+    {
+      "id": "clinicalchunk:3d7f368122da902a47bced84",
+      "label": "ClinicalChunk",
+      "name": "plification Tests-Xpert MTB/RIF/TrueNat PHC: Primary health Centre TB: Tuberculosis IRL: Intermediate Reference laboratory",
+      "document_id": "ICMR_STW_microbiological-workup-for-adult-extrapulmonary-tb_d60b5ee4",
+      "guideline_title": "Microbiological Workup for Adult Extrapulmonary TB",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_microbiological-workup-for-adult-extrapulmonary-tb_d60b5ee4",
+          "guideline_title": "Microbiological Workup for Adult Extrapulmonary TB",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "pliﬁcation Tests-Xpert MTB/RIF/TrueNat PHC: Primary health Centre TB: Tuberculosis IRL: Intermediate Reference laboratory"
+        }
+      ],
+      "properties": {
+        "text": "pliﬁcation Tests-Xpert MTB/RIF/TrueNat PHC: Primary health Centre TB: Tuberculosis IRL: Intermediate Reference laboratory",
+        "status": "extracted"
+      }
+    },
+    {
+      "id": "disease:tuberculosis",
+      "label": "Disease",
+      "name": "tuberculosis",
+      "document_id": "ICMR_STW_microbiological-workup-for-adult-extrapulmonary-tb_d60b5ee4",
+      "guideline_title": "Microbiological Workup for Adult Extrapulmonary TB",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_microbiological-workup-for-adult-extrapulmonary-tb_d60b5ee4",
+          "guideline_title": "Microbiological Workup for Adult Extrapulmonary TB",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Guidelines for programmatic management of drug resistant tuberculosis in India March 2021. National TB Elimination Programme, Central TB Division, Ministry of Health & Family Welfare, Government of India accessed"
+        },
+        {
+          "document_id": "ICMR_STW_microbiological-workup-for-adult-extrapulmonary-tb_d60b5ee4",
+          "guideline_title": "Microbiological Workup for Adult Extrapulmonary TB",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "TB: Tuberculosis"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "medication:adenosine",
+      "label": "Medication",
+      "name": "adenosine",
+      "document_id": "ICMR_STW_microbiological-workup-for-adult-extrapulmonary-tb_d60b5ee4",
+      "guideline_title": "Microbiological Workup for Adult Extrapulmonary TB",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_microbiological-workup-for-adult-extrapulmonary-tb_d60b5ee4",
+          "guideline_title": "Microbiological Workup for Adult Extrapulmonary TB",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "ADA: Adenosine Deaminase"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "diagnostictest:biopsy",
+      "label": "DiagnosticTest",
+      "name": "biopsy",
+      "document_id": "ICMR_STW_microbiological-workup-for-adult-extrapulmonary-tb_d60b5ee4",
+      "guideline_title": "Microbiological Workup for Adult Extrapulmonary TB",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_microbiological-workup-for-adult-extrapulmonary-tb_d60b5ee4",
+          "guideline_title": "Microbiological Workup for Adult Extrapulmonary TB",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Sample amount: Biopsy: Specimen material 1 cm x 1 cm"
+        },
+        {
+          "document_id": "ICMR_STW_microbiological-workup-for-adult-extrapulmonary-tb_d60b5ee4",
+          "guideline_title": "Microbiological Workup for Adult Extrapulmonary TB",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "sterile saline to biopsy depending on its size to avoid drying of"
+        },
+        {
+          "document_id": "ICMR_STW_microbiological-workup-for-adult-extrapulmonary-tb_d60b5ee4",
+          "guideline_title": "Microbiological Workup for Adult Extrapulmonary TB",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "If biopsy is not possible or at"
+        },
+        {
+          "document_id": "ICMR_STW_microbiological-workup-for-adult-extrapulmonary-tb_d60b5ee4",
+          "guideline_title": "Microbiological Workup for Adult Extrapulmonary TB",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Sample: FNA/ Biopsy"
+        },
+        {
+          "document_id": "ICMR_STW_microbiological-workup-for-adult-extrapulmonary-tb_d60b5ee4",
+          "guideline_title": "Microbiological Workup for Adult Extrapulmonary TB",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Sample amount: Specimen material 1 cm x 1 cm biopsy. Add"
+        },
+        {
+          "document_id": "ICMR_STW_microbiological-workup-for-adult-extrapulmonary-tb_d60b5ee4",
+          "guideline_title": "Microbiological Workup for Adult Extrapulmonary TB",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "0.5-2 ml sterile saline to biopsy depending on its size to avoid"
+        },
+        {
+          "document_id": "ICMR_STW_microbiological-workup-for-adult-extrapulmonary-tb_d60b5ee4",
+          "guideline_title": "Microbiological Workup for Adult Extrapulmonary TB",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Sample: Endometrial curettage/biopsy"
+        },
+        {
+          "document_id": "ICMR_STW_microbiological-workup-for-adult-extrapulmonary-tb_d60b5ee4",
+          "guideline_title": "Microbiological Workup for Adult Extrapulmonary TB",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Sample amount: Biopsy: Specimen material 1cm x 1 cm"
+        },
+        {
+          "document_id": "ICMR_STW_microbiological-workup-for-adult-extrapulmonary-tb_d60b5ee4",
+          "guideline_title": "Microbiological Workup for Adult Extrapulmonary TB",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "sterile saline to biopsy depending on its size to avoid drying"
+        },
+        {
+          "document_id": "ICMR_STW_microbiological-workup-for-adult-extrapulmonary-tb_d60b5ee4",
+          "guideline_title": "Microbiological Workup for Adult Extrapulmonary TB",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Sample amount: Biopsy: Specimen material 1 cm X 1 cm"
+        },
+        {
+          "document_id": "ICMR_STW_microbiological-workup-for-adult-extrapulmonary-tb_d60b5ee4",
+          "guideline_title": "Microbiological Workup for Adult Extrapulmonary TB",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "biopsy (Atleast 6 biopsies for microbiological diagnosis"
+        },
+        {
+          "document_id": "ICMR_STW_microbiological-workup-for-adult-extrapulmonary-tb_d60b5ee4",
+          "guideline_title": "Microbiological Workup for Adult Extrapulmonary TB",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "sampled. Add 0.5-2 ml sterile saline to biopsy depending on"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "disease:meningitis",
+      "label": "Disease",
+      "name": "meningitis",
+      "document_id": "ICMR_STW_microbiological-workup-for-adult-extrapulmonary-tb_d60b5ee4",
+      "guideline_title": "Microbiological Workup for Adult Extrapulmonary TB",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_microbiological-workup-for-adult-extrapulmonary-tb_d60b5ee4",
+          "guideline_title": "Microbiological Workup for Adult Extrapulmonary TB",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "MENINGITIS"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "referralcriteria:diagnostic-tests-if-sample-less-than-500-l-refer-directly-to-tertiary",
+      "label": "ReferralCriteria",
+      "name": "diagnostic tests. If sample less than 500 μl, refer directly to Tertiary",
+      "document_id": "ICMR_STW_microbiological-workup-for-adult-extrapulmonary-tb_d60b5ee4",
+      "guideline_title": "Microbiological Workup for Adult Extrapulmonary TB",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_microbiological-workup-for-adult-extrapulmonary-tb_d60b5ee4",
+          "guideline_title": "Microbiological Workup for Adult Extrapulmonary TB",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "diagnostic tests. If sample less than 500 μl, refer directly to Tertiary"
+        }
+      ],
+      "properties": {}
+    }
+  ],
+  "relationships": [
+    {
+      "id": "89299fa23c627e0693e19c81ac0ff9d700c4b35483bb2cd95ab3750e8a5ad9bf",
+      "type": "PUBLISHED_BY",
+      "source_id": "guideline:microbiological-workup-for-adult-extrapulmonary-tb",
+      "source_label": "Guideline",
+      "target_id": "organization:indian-council-of-medical-research",
+      "target_label": "Organization",
+      "document_id": "ICMR_STW_microbiological-workup-for-adult-extrapulmonary-tb_d60b5ee4",
+      "guideline_title": "Microbiological Workup for Adult Extrapulmonary TB",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_microbiological-workup-for-adult-extrapulmonary-tb_d60b5ee4",
+        "guideline_title": "Microbiological Workup for Adult Extrapulmonary TB",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "© Indian Council of Medical Research and Department of Health Research, Ministry of Health & Family Welfare, Government of India."
+      },
+      "source_text": "© Indian Council of Medical Research and Department of Health Research, Ministry of Health & Family Welfare, Government of India."
+    },
+    {
+      "id": "b24730bb13197ad11f4221c9b71f8ace6fa58d86af19446d933afbd8c4740c54",
+      "type": "PUBLISHED_BY",
+      "source_id": "guideline:microbiological-workup-for-adult-extrapulmonary-tb",
+      "source_label": "Guideline",
+      "target_id": "organization:department-of-health-research",
+      "target_label": "Organization",
+      "document_id": "ICMR_STW_microbiological-workup-for-adult-extrapulmonary-tb_d60b5ee4",
+      "guideline_title": "Microbiological Workup for Adult Extrapulmonary TB",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_microbiological-workup-for-adult-extrapulmonary-tb_d60b5ee4",
+        "guideline_title": "Microbiological Workup for Adult Extrapulmonary TB",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Department of Health Research"
+      },
+      "source_text": "Department of Health Research"
+    },
+    {
+      "id": "e55725a822b2eab5afabcf2f98277b15a308dca984217124020cd0f469ec7e83",
+      "type": "PART_OF_GUIDELINE",
+      "source_id": "workflow:microbiological-work-up-for-adult-extrapulmonary-tuberculosis",
+      "source_label": "Workflow",
+      "target_id": "guideline:microbiological-workup-for-adult-extrapulmonary-tb",
+      "target_label": "Guideline",
+      "document_id": "ICMR_STW_microbiological-workup-for-adult-extrapulmonary-tb_d60b5ee4",
+      "guideline_title": "Microbiological Workup for Adult Extrapulmonary TB",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_microbiological-workup-for-adult-extrapulmonary-tb_d60b5ee4",
+        "guideline_title": "Microbiological Workup for Adult Extrapulmonary TB",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "MICROBIOLOGICAL WORK-UP FOR ADULT EXTRAPULMONARY TUBERCULOSIS"
+      },
+      "source_text": "MICROBIOLOGICAL WORK-UP FOR ADULT EXTRAPULMONARY TUBERCULOSIS"
+    },
+    {
+      "id": "e04563f16215928a25de71fc93d2753633e58adb1048e17fb36cc218b78a2efe",
+      "type": "MENTIONS",
+      "source_id": "workflow:microbiological-work-up-for-adult-extrapulmonary-tuberculosis",
+      "source_label": "Workflow",
+      "target_id": "disease:microbiological-work-up-for-adult-extrapulmonary-tuberculosis",
+      "target_label": "Disease",
+      "document_id": "ICMR_STW_microbiological-workup-for-adult-extrapulmonary-tb_d60b5ee4",
+      "guideline_title": "Microbiological Workup for Adult Extrapulmonary TB",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_microbiological-workup-for-adult-extrapulmonary-tb_d60b5ee4",
+        "guideline_title": "Microbiological Workup for Adult Extrapulmonary TB",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "MICROBIOLOGICAL WORK-UP FOR ADULT EXTRAPULMONARY TUBERCULOSIS"
+      },
+      "source_text": "MICROBIOLOGICAL WORK-UP FOR ADULT EXTRAPULMONARY TUBERCULOSIS"
+    },
+    {
+      "id": "c3b438e40115f6b5d7da79bf6858e0037a3d281b23d5a5d86142a01f8e0c883b",
+      "type": "BELONGS_TO_SPECIALTY",
+      "source_id": "workflow:microbiological-work-up-for-adult-extrapulmonary-tuberculosis",
+      "source_label": "Workflow",
+      "target_id": "specialty:pulmonology",
+      "target_label": "Specialty",
+      "document_id": "ICMR_STW_microbiological-workup-for-adult-extrapulmonary-tb_d60b5ee4",
+      "guideline_title": "Microbiological Workup for Adult Extrapulmonary TB",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_microbiological-workup-for-adult-extrapulmonary-tb_d60b5ee4",
+        "guideline_title": "Microbiological Workup for Adult Extrapulmonary TB",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "MICROBIOLOGICAL WORK-UP FOR ADULT EXTRAPULMONARY TUBERCULOSIS"
+      },
+      "source_text": "MICROBIOLOGICAL WORK-UP FOR ADULT EXTRAPULMONARY TUBERCULOSIS"
+    },
+    {
+      "id": "85f7d9d5fe9ea738a1b0c8d7af72dc0fbce515083942cba55070dccf3ea6ac07",
+      "type": "BELONGS_TO_SPECIALTY",
+      "source_id": "workflow:microbiological-work-up-for-adult-extrapulmonary-tuberculosis",
+      "source_label": "Workflow",
+      "target_id": "specialty:infectious-diseases",
+      "target_label": "Specialty",
+      "document_id": "ICMR_STW_microbiological-workup-for-adult-extrapulmonary-tb_d60b5ee4",
+      "guideline_title": "Microbiological Workup for Adult Extrapulmonary TB",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_microbiological-workup-for-adult-extrapulmonary-tb_d60b5ee4",
+        "guideline_title": "Microbiological Workup for Adult Extrapulmonary TB",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "MICROBIOLOGICAL WORK-UP FOR ADULT EXTRAPULMONARY TUBERCULOSIS"
+      },
+      "source_text": "MICROBIOLOGICAL WORK-UP FOR ADULT EXTRAPULMONARY TUBERCULOSIS"
+    },
+    {
+      "id": "ec2ffd51e31fa05e5bf5a2099260f77235c204195a4ae661c97a75066e28376e",
+      "type": "HAS_CHUNK",
+      "source_id": "workflow:microbiological-work-up-for-adult-extrapulmonary-tuberculosis",
+      "source_label": "Workflow",
+      "target_id": "clinicalchunk:5b07c633e897692906685681",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_microbiological-workup-for-adult-extrapulmonary-tb_d60b5ee4",
+      "guideline_title": "Microbiological Workup for Adult Extrapulmonary TB",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_microbiological-workup-for-adult-extrapulmonary-tb_d60b5ee4",
+        "guideline_title": "Microbiological Workup for Adult Extrapulmonary TB",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Standard Treatment Workﬂow (STW) of MICROBIOLOGICAL WORK-UP FOR ADULT EXTRAPULMONARY TUBERCULOSIS • Collect Samples for Microbiological work-up in sterile containers before treatment is started. (Mention date & time of collection) • Specimens to be sent in sterile saline (NOT in formalin) • Establish linkages between peripheral centres, District centres and Tertiary centre/medical colleges/ IRL. Specify details of person to be contacted, department and contact number during referrals • Transport"
+      },
+      "source_text": "Standard Treatment Workﬂow (STW) of MICROBIOLOGICAL WORK-UP FOR ADULT EXTRAPULMONARY TUBERCULOSIS • Collect Samples for Microbiological work-up in sterile containers before treatment is started. (Mention date & time of collection) • Specimens to be sent in sterile saline (NOT in formalin) • Establish linkages between peripheral centres, District centres and Tertiary centre/medical colleges/ IRL. Specify details of person to be contacted, department and contact number during referrals • Transport"
+    },
+    {
+      "id": "138bd3ad78cf51dc911bf4090bfb1bedd69ff8a98861e9e475cd16bf00e38ede",
+      "type": "HAS_CHUNK",
+      "source_id": "workflow:microbiological-work-up-for-adult-extrapulmonary-tuberculosis",
+      "source_label": "Workflow",
+      "target_id": "clinicalchunk:4fe326cf46a1c4bf952a65ac",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_microbiological-workup-for-adult-extrapulmonary-tb_d60b5ee4",
+      "guideline_title": "Microbiological Workup for Adult Extrapulmonary TB",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_microbiological-workup-for-adult-extrapulmonary-tb_d60b5ee4",
+        "guideline_title": "Microbiological Workup for Adult Extrapulmonary TB",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "C and CHC should perform smear microscopy and molecular diagnostic tests. If sample less than 500 µl, refer directly to Tertiary centre/medical colleges/IRL for culture. Residual sample in the needle and syringe used to collect the specimen can be used for smear • MGIT to be used for culture. However, if MGIT is not available, LJ medium should be used ABBREVIATIONS REFERENCES Department of Health Research Ministry of Health and Family Welfare, Government of India This STW has been prepared by na"
+      },
+      "source_text": "C and CHC should perform smear microscopy and molecular diagnostic tests. If sample less than 500 µl, refer directly to Tertiary centre/medical colleges/IRL for culture. Residual sample in the needle and syringe used to collect the specimen can be used for smear • MGIT to be used for culture. However, if MGIT is not available, LJ medium should be used ABBREVIATIONS REFERENCES Department of Health Research Ministry of Health and Family Welfare, Government of India This STW has been prepared by na"
+    },
+    {
+      "id": "8d16c0daba21de567d5fada60468c3eae9a373f35326f5840c3d01dd2b85e4a3",
+      "type": "HAS_CHUNK",
+      "source_id": "workflow:microbiological-work-up-for-adult-extrapulmonary-tuberculosis",
+      "source_label": "Workflow",
+      "target_id": "clinicalchunk:ada2cba93450d1fccc33e43e",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_microbiological-workup-for-adult-extrapulmonary-tb_d60b5ee4",
+      "guideline_title": "Microbiological Workup for Adult Extrapulmonary TB",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_microbiological-workup-for-adult-extrapulmonary-tb_d60b5ee4",
+        "guideline_title": "Microbiological Workup for Adult Extrapulmonary TB",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "direct consequences. Kindly visit our web portal (stw.icmr.org.in) for more information. © Indian Council of Medical Research and Department of Health Research, Ministry of Health & Family Welfare, Government of India. March/2022 1. National TB Elimination Programme, Central TB Division. Training Modules for programme managers & Medical Oﬃcers. Ministry of Health & Family Welfare, Government of India. https://tbcindia.gov.in/index1.php?lang=1&level=1&sublinkid=5465&lid=3540 Last access on 15 Mar"
+      },
+      "source_text": "direct consequences. Kindly visit our web portal (stw.icmr.org.in) for more information. © Indian Council of Medical Research and Department of Health Research, Ministry of Health & Family Welfare, Government of India. March/2022 1. National TB Elimination Programme, Central TB Division. Training Modules for programme managers & Medical Oﬃcers. Ministry of Health & Family Welfare, Government of India. https://tbcindia.gov.in/index1.php?lang=1&level=1&sublinkid=5465&lid=3540 Last access on 15 Mar"
+    },
+    {
+      "id": "0f164d66e6f8e54e1f4ace00f304dec2ecce4f74c8573c779c268e6b67203cc4",
+      "type": "HAS_CHUNK",
+      "source_id": "workflow:microbiological-work-up-for-adult-extrapulmonary-tuberculosis",
+      "source_label": "Workflow",
+      "target_id": "clinicalchunk:731f2a0d833308edc23a3999",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_microbiological-workup-for-adult-extrapulmonary-tb_d60b5ee4",
+      "guideline_title": "Microbiological Workup for Adult Extrapulmonary TB",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_microbiological-workup-for-adult-extrapulmonary-tb_d60b5ee4",
+        "guideline_title": "Microbiological Workup for Adult Extrapulmonary TB",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "es (All specimens MUST be labelled & have a unique patient identiﬁer) • Have no collection date indicated • Insufﬁcient quantity - No specimen in container • Damaged - Specimen leaked or broken in transit • Samples greater than 3 days old at room temperature and more than 5 days in refrigeration are unreliable specimens for testing Precious samples should be transported to IRL. LOGISTICS INVOLVED IN SAMPLE COLLECTION AND TRANSPORTATION REJECTION OF SAMPLES MICROBIOLOGICAL GUIDANCE FOR COMMON TYP"
+      },
+      "source_text": "es (All specimens MUST be labelled & have a unique patient identiﬁer) • Have no collection date indicated • Insufﬁcient quantity - No specimen in container • Damaged - Specimen leaked or broken in transit • Samples greater than 3 days old at room temperature and more than 5 days in refrigeration are unreliable specimens for testing Precious samples should be transported to IRL. LOGISTICS INVOLVED IN SAMPLE COLLECTION AND TRANSPORTATION REJECTION OF SAMPLES MICROBIOLOGICAL GUIDANCE FOR COMMON TYP"
+    },
+    {
+      "id": "9d0c956b4cdd2763e960a364be848e1b86378c18c7d831a75115e0ce33358732",
+      "type": "HAS_CHUNK",
+      "source_id": "workflow:microbiological-work-up-for-adult-extrapulmonary-tuberculosis",
+      "source_label": "Workflow",
+      "target_id": "clinicalchunk:34c6bcb043da8ed80d242fc2",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_microbiological-workup-for-adult-extrapulmonary-tb_d60b5ee4",
+      "guideline_title": "Microbiological Workup for Adult Extrapulmonary TB",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_microbiological-workup-for-adult-extrapulmonary-tb_d60b5ee4",
+        "guideline_title": "Microbiological Workup for Adult Extrapulmonary TB",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "ssing: • Preferably immediately. If not possible- store/transport at 2-8 0C • If sample is adequate, attempt molecular testing at that site • If biopsy is not possible or at an inaccessible site, refer patient to the next higher centre immediately where appropriate test can be done • If sample obtained at a centre is inadequate, send directly to nearest Tertiary centre/medical colleges/IRL Microbiological procedures : • AFB Smear Microscopy except in GI TB • NAAT • Culture (MGIT. If MGIT is not "
+      },
+      "source_text": "ssing: • Preferably immediately. If not possible- store/transport at 2-8 0C • If sample is adequate, attempt molecular testing at that site • If biopsy is not possible or at an inaccessible site, refer patient to the next higher centre immediately where appropriate test can be done • If sample obtained at a centre is inadequate, send directly to nearest Tertiary centre/medical colleges/IRL Microbiological procedures : • AFB Smear Microscopy except in GI TB • NAAT • Culture (MGIT. If MGIT is not "
+    },
+    {
+      "id": "c95c90011cd0a3dc30a600848638567768b64f4c9ff99d9c7548f3de8d908638",
+      "type": "HAS_CHUNK",
+      "source_id": "workflow:microbiological-work-up-for-adult-extrapulmonary-tuberculosis",
+      "source_label": "Workflow",
+      "target_id": "clinicalchunk:9e4af8baa83581dc373cb305",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_microbiological-workup-for-adult-extrapulmonary-tb_d60b5ee4",
+      "guideline_title": "Microbiological Workup for Adult Extrapulmonary TB",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_microbiological-workup-for-adult-extrapulmonary-tb_d60b5ee4",
+        "guideline_title": "Microbiological Workup for Adult Extrapulmonary TB",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "e amount: Entire early morning urine sample (3-5 days) • Sample: Endometrial curettage/biopsy • Sample amount: Biopsy: Specimen material 1cm x 1 cm biopsies. Any caseous area should be sampled. Add 0.5-2 ml sterile saline to biopsy depending on its size to avoid drying of tissue specimen • Sample: Tissue, pus, peritoneal ﬂuid • Sample amount: Biopsy: Specimen material 1 cm X 1 cm biopsy (Atleast 6 biopsies for microbiological diagnosis including any caseous area). Any caseous area should be samp"
+      },
+      "source_text": "e amount: Entire early morning urine sample (3-5 days) • Sample: Endometrial curettage/biopsy • Sample amount: Biopsy: Specimen material 1cm x 1 cm biopsies. Any caseous area should be sampled. Add 0.5-2 ml sterile saline to biopsy depending on its size to avoid drying of tissue specimen • Sample: Tissue, pus, peritoneal ﬂuid • Sample amount: Biopsy: Specimen material 1 cm X 1 cm biopsy (Atleast 6 biopsies for microbiological diagnosis including any caseous area). Any caseous area should be samp"
+    },
+    {
+      "id": "b2fbd82ead583d78eca505fd654f31f8dd9d755d7f84e6d857a9ae282a0f6d25",
+      "type": "HAS_CHUNK",
+      "source_id": "workflow:microbiological-work-up-for-adult-extrapulmonary-tuberculosis",
+      "source_label": "Workflow",
+      "target_id": "clinicalchunk:3d7f368122da902a47bced84",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_microbiological-workup-for-adult-extrapulmonary-tb_d60b5ee4",
+      "guideline_title": "Microbiological Workup for Adult Extrapulmonary TB",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_microbiological-workup-for-adult-extrapulmonary-tb_d60b5ee4",
+        "guideline_title": "Microbiological Workup for Adult Extrapulmonary TB",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "pliﬁcation Tests-Xpert MTB/RIF/TrueNat PHC: Primary health Centre TB: Tuberculosis IRL: Intermediate Reference laboratory"
+      },
+      "source_text": "pliﬁcation Tests-Xpert MTB/RIF/TrueNat PHC: Primary health Centre TB: Tuberculosis IRL: Intermediate Reference laboratory"
+    },
+    {
+      "id": "98f6faefaac7a12969ec069e38e6efff6393519161ce98b2d622be25fe080c27",
+      "type": "SUPPORTED_BY",
+      "source_id": "disease:tuberculosis",
+      "source_label": "Disease",
+      "target_id": "clinicalchunk:ada2cba93450d1fccc33e43e",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_microbiological-workup-for-adult-extrapulmonary-tb_d60b5ee4",
+      "guideline_title": "Microbiological Workup for Adult Extrapulmonary TB",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_microbiological-workup-for-adult-extrapulmonary-tb_d60b5ee4",
+        "guideline_title": "Microbiological Workup for Adult Extrapulmonary TB",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Guidelines for programmatic management of drug resistant tuberculosis in India March 2021. National TB Elimination Programme, Central TB Division, Ministry of Health & Family Welfare, Government of India accessed"
+      },
+      "source_text": "Guidelines for programmatic management of drug resistant tuberculosis in India March 2021. National TB Elimination Programme, Central TB Division, Ministry of Health & Family Welfare, Government of India accessed"
+    },
+    {
+      "id": "e53f43edc07e3fe53d4242fa5b9cb50afb3bffb1393bed0666fbaef44baca7c2",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:ada2cba93450d1fccc33e43e",
+      "source_label": "ClinicalChunk",
+      "target_id": "disease:tuberculosis",
+      "target_label": "Disease",
+      "document_id": "ICMR_STW_microbiological-workup-for-adult-extrapulmonary-tb_d60b5ee4",
+      "guideline_title": "Microbiological Workup for Adult Extrapulmonary TB",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_microbiological-workup-for-adult-extrapulmonary-tb_d60b5ee4",
+        "guideline_title": "Microbiological Workup for Adult Extrapulmonary TB",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Guidelines for programmatic management of drug resistant tuberculosis in India March 2021. National TB Elimination Programme, Central TB Division, Ministry of Health & Family Welfare, Government of India accessed"
+      },
+      "source_text": "Guidelines for programmatic management of drug resistant tuberculosis in India March 2021. National TB Elimination Programme, Central TB Division, Ministry of Health & Family Welfare, Government of India accessed"
+    },
+    {
+      "id": "6dd2510994b0164f07a5ea8adfb05c07da26ed84eb0f80910e376312c8ccf1d4",
+      "type": "SUPPORTED_BY",
+      "source_id": "medication:adenosine",
+      "source_label": "Medication",
+      "target_id": "clinicalchunk:ada2cba93450d1fccc33e43e",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_microbiological-workup-for-adult-extrapulmonary-tb_d60b5ee4",
+      "guideline_title": "Microbiological Workup for Adult Extrapulmonary TB",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_microbiological-workup-for-adult-extrapulmonary-tb_d60b5ee4",
+        "guideline_title": "Microbiological Workup for Adult Extrapulmonary TB",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "ADA: Adenosine Deaminase"
+      },
+      "source_text": "ADA: Adenosine Deaminase"
+    },
+    {
+      "id": "4c54bc3fabe48aae15d30fe1e64fbb958feabd6b9b72aaee0ba32bae38c17e16",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:ada2cba93450d1fccc33e43e",
+      "source_label": "ClinicalChunk",
+      "target_id": "medication:adenosine",
+      "target_label": "Medication",
+      "document_id": "ICMR_STW_microbiological-workup-for-adult-extrapulmonary-tb_d60b5ee4",
+      "guideline_title": "Microbiological Workup for Adult Extrapulmonary TB",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_microbiological-workup-for-adult-extrapulmonary-tb_d60b5ee4",
+        "guideline_title": "Microbiological Workup for Adult Extrapulmonary TB",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "ADA: Adenosine Deaminase"
+      },
+      "source_text": "ADA: Adenosine Deaminase"
+    },
+    {
+      "id": "68782cafe8d39e01ecdf0394b47432209979a28c3572066efb619c95f5fbf190",
+      "type": "SUPPORTED_BY",
+      "source_id": "diagnostictest:biopsy",
+      "source_label": "DiagnosticTest",
+      "target_id": "clinicalchunk:731f2a0d833308edc23a3999",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_microbiological-workup-for-adult-extrapulmonary-tb_d60b5ee4",
+      "guideline_title": "Microbiological Workup for Adult Extrapulmonary TB",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_microbiological-workup-for-adult-extrapulmonary-tb_d60b5ee4",
+        "guideline_title": "Microbiological Workup for Adult Extrapulmonary TB",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Sample amount: Biopsy: Specimen material 1 cm x 1 cm"
+      },
+      "source_text": "Sample amount: Biopsy: Specimen material 1 cm x 1 cm"
+    },
+    {
+      "id": "1a1f57eb98a9a170e9c7f944e8a0a380444500dbafb05ef99636409899aaf025",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:731f2a0d833308edc23a3999",
+      "source_label": "ClinicalChunk",
+      "target_id": "diagnostictest:biopsy",
+      "target_label": "DiagnosticTest",
+      "document_id": "ICMR_STW_microbiological-workup-for-adult-extrapulmonary-tb_d60b5ee4",
+      "guideline_title": "Microbiological Workup for Adult Extrapulmonary TB",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_microbiological-workup-for-adult-extrapulmonary-tb_d60b5ee4",
+        "guideline_title": "Microbiological Workup for Adult Extrapulmonary TB",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Sample amount: Biopsy: Specimen material 1 cm x 1 cm"
+      },
+      "source_text": "Sample amount: Biopsy: Specimen material 1 cm x 1 cm"
+    },
+    {
+      "id": "248a6e2a824a7ec5245b177778bb6135cea4305ffa03ab453b0eab05348a8b60",
+      "type": "REQUIRES_TEST",
+      "source_id": "disease:microbiological-work-up-for-adult-extrapulmonary-tuberculosis",
+      "source_label": "Disease",
+      "target_id": "diagnostictest:biopsy",
+      "target_label": "DiagnosticTest",
+      "document_id": "ICMR_STW_microbiological-workup-for-adult-extrapulmonary-tb_d60b5ee4",
+      "guideline_title": "Microbiological Workup for Adult Extrapulmonary TB",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_microbiological-workup-for-adult-extrapulmonary-tb_d60b5ee4",
+        "guideline_title": "Microbiological Workup for Adult Extrapulmonary TB",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Sample amount: Biopsy: Specimen material 1 cm x 1 cm"
+      },
+      "source_text": "Sample amount: Biopsy: Specimen material 1 cm x 1 cm"
+    },
+    {
+      "id": "1eb486067650fb6da8425e6c962855dcc95b354afff8e6ee8a7d0834722e50d1",
+      "type": "SUPPORTED_BY",
+      "source_id": "disease:meningitis",
+      "source_label": "Disease",
+      "target_id": "clinicalchunk:9e4af8baa83581dc373cb305",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_microbiological-workup-for-adult-extrapulmonary-tb_d60b5ee4",
+      "guideline_title": "Microbiological Workup for Adult Extrapulmonary TB",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_microbiological-workup-for-adult-extrapulmonary-tb_d60b5ee4",
+        "guideline_title": "Microbiological Workup for Adult Extrapulmonary TB",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "MENINGITIS"
+      },
+      "source_text": "MENINGITIS"
+    },
+    {
+      "id": "7cc5acdb76f915b6d50bb81f85515b025302e52ced7c1701a9f7e6702e8167f4",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:9e4af8baa83581dc373cb305",
+      "source_label": "ClinicalChunk",
+      "target_id": "disease:meningitis",
+      "target_label": "Disease",
+      "document_id": "ICMR_STW_microbiological-workup-for-adult-extrapulmonary-tb_d60b5ee4",
+      "guideline_title": "Microbiological Workup for Adult Extrapulmonary TB",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_microbiological-workup-for-adult-extrapulmonary-tb_d60b5ee4",
+        "guideline_title": "Microbiological Workup for Adult Extrapulmonary TB",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "MENINGITIS"
+      },
+      "source_text": "MENINGITIS"
+    },
+    {
+      "id": "351fa3039125591d529ca2d67feeb2767fdd95af3a353f42fbd8aef3fe4a97d7",
+      "type": "SUPPORTED_BY",
+      "source_id": "referralcriteria:diagnostic-tests-if-sample-less-than-500-l-refer-directly-to-tertiary",
+      "source_label": "ReferralCriteria",
+      "target_id": "clinicalchunk:4fe326cf46a1c4bf952a65ac",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_microbiological-workup-for-adult-extrapulmonary-tb_d60b5ee4",
+      "guideline_title": "Microbiological Workup for Adult Extrapulmonary TB",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_microbiological-workup-for-adult-extrapulmonary-tb_d60b5ee4",
+        "guideline_title": "Microbiological Workup for Adult Extrapulmonary TB",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "diagnostic tests. If sample less than 500 μl, refer directly to Tertiary"
+      },
+      "source_text": "diagnostic tests. If sample less than 500 μl, refer directly to Tertiary"
+    },
+    {
+      "id": "066e68e4dae0eac672fd3e9ed540fe9b8fc25b3f34829525734c979521e514d3",
+      "type": "REFER_IF",
+      "source_id": "disease:microbiological-work-up-for-adult-extrapulmonary-tuberculosis",
+      "source_label": "Disease",
+      "target_id": "referralcriteria:diagnostic-tests-if-sample-less-than-500-l-refer-directly-to-tertiary",
+      "target_label": "ReferralCriteria",
+      "document_id": "ICMR_STW_microbiological-workup-for-adult-extrapulmonary-tb_d60b5ee4",
+      "guideline_title": "Microbiological Workup for Adult Extrapulmonary TB",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_microbiological-workup-for-adult-extrapulmonary-tb_d60b5ee4",
+        "guideline_title": "Microbiological Workup for Adult Extrapulmonary TB",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "diagnostic tests. If sample less than 500 μl, refer directly to Tertiary"
+      },
+      "source_text": "diagnostic tests. If sample less than 500 μl, refer directly to Tertiary"
+    }
+  ]
+}

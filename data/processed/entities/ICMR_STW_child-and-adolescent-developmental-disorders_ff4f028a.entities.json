@@ -1,0 +1,2559 @@
+{
+  "document_id": "ICMR_STW_child-and-adolescent-developmental-disorders_ff4f028a",
+  "guideline_title": "Child and Adolescent Developmental Disorders",
+  "source_checksum": "3f263631ba2fbcd20cc4a9929507ed999503120191863da6c65825ed2b45a18a",
+  "extraction_method": "rule_nlp_extracted",
+  "node_count": 42,
+  "relationship_count": 84,
+  "nodes": [
+    {
+      "id": "guideline:child-and-adolescent-developmental-disorders",
+      "label": "Guideline",
+      "name": "Child and Adolescent Developmental Disorders",
+      "document_id": "ICMR_STW_child-and-adolescent-developmental-disorders_ff4f028a",
+      "guideline_title": "Child and Adolescent Developmental Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_child-and-adolescent-developmental-disorders_ff4f028a",
+          "guideline_title": "Child and Adolescent Developmental Disorders",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Child and Adolescent Developmental Disorders"
+        }
+      ],
+      "properties": {
+        "source_url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1725952333_psychiatry_developmental_problems.pdf",
+        "original_filename": "ICMR_STW_child-and-adolescent-developmental-disorders_ff4f028a.pdf",
+        "specialty": "Psychiatry"
+      }
+    },
+    {
+      "id": "organization:indian-council-of-medical-research",
+      "label": "Organization",
+      "name": "Indian Council of Medical Research",
+      "document_id": "ICMR_STW_child-and-adolescent-developmental-disorders_ff4f028a",
+      "guideline_title": "Child and Adolescent Developmental Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_child-and-adolescent-developmental-disorders_ff4f028a",
+          "guideline_title": "Child and Adolescent Developmental Disorders",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "© Indian Council of Medical Research and Department of Health Research, Ministry of Health & Family Welfare, Government of India."
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "organization:department-of-health-research",
+      "label": "Organization",
+      "name": "Department of Health Research",
+      "document_id": "ICMR_STW_child-and-adolescent-developmental-disorders_ff4f028a",
+      "guideline_title": "Child and Adolescent Developmental Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_child-and-adolescent-developmental-disorders_ff4f028a",
+          "guideline_title": "Child and Adolescent Developmental Disorders",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "© Indian Council of Medical Research and Department of Health Research, Ministry of Health & Family Welfare, Government of India."
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "disease:children-with-developmental-problems",
+      "label": "Disease",
+      "name": "CHILDREN WITH DEVELOPMENTAL PROBLEMS",
+      "document_id": "ICMR_STW_child-and-adolescent-developmental-disorders_ff4f028a",
+      "guideline_title": "Child and Adolescent Developmental Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_child-and-adolescent-developmental-disorders_ff4f028a",
+          "guideline_title": "Child and Adolescent Developmental Disorders",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "CHILDREN WITH DEVELOPMENTAL PROBLEMS"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "workflow:children-with-developmental-problems",
+      "label": "Workflow",
+      "name": "CHILDREN WITH DEVELOPMENTAL PROBLEMS",
+      "document_id": "ICMR_STW_child-and-adolescent-developmental-disorders_ff4f028a",
+      "guideline_title": "Child and Adolescent Developmental Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_child-and-adolescent-developmental-disorders_ff4f028a",
+          "guideline_title": "Child and Adolescent Developmental Disorders",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "CHILDREN WITH DEVELOPMENTAL PROBLEMS"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "specialty:pediatrics",
+      "label": "Specialty",
+      "name": "Pediatrics",
+      "document_id": "ICMR_STW_child-and-adolescent-developmental-disorders_ff4f028a",
+      "guideline_title": "Child and Adolescent Developmental Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_child-and-adolescent-developmental-disorders_ff4f028a",
+          "guideline_title": "Child and Adolescent Developmental Disorders",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "CHILDREN WITH DEVELOPMENTAL PROBLEMS"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "section:children-with-developmental-problems-management",
+      "label": "Section",
+      "name": "CHILDREN WITH DEVELOPMENTAL PROBLEMS — Management",
+      "document_id": "ICMR_STW_child-and-adolescent-developmental-disorders_ff4f028a",
+      "guideline_title": "Child and Adolescent Developmental Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_child-and-adolescent-developmental-disorders_ff4f028a",
+          "guideline_title": "Child and Adolescent Developmental Disorders",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "MANAGEMENT"
+        }
+      ],
+      "properties": {
+        "section_type": "Management"
+      }
+    },
+    {
+      "id": "section:children-with-developmental-problems-referral-criteria",
+      "label": "Section",
+      "name": "CHILDREN WITH DEVELOPMENTAL PROBLEMS — Referral Criteria",
+      "document_id": "ICMR_STW_child-and-adolescent-developmental-disorders_ff4f028a",
+      "guideline_title": "Child and Adolescent Developmental Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_child-and-adolescent-developmental-disorders_ff4f028a",
+          "guideline_title": "Child and Adolescent Developmental Disorders",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "REFERRAL"
+        }
+      ],
+      "properties": {
+        "section_type": "Referral Criteria"
+      }
+    },
+    {
+      "id": "section:children-with-developmental-problems-clinical-presentation",
+      "label": "Section",
+      "name": "CHILDREN WITH DEVELOPMENTAL PROBLEMS — Clinical Presentation",
+      "document_id": "ICMR_STW_child-and-adolescent-developmental-disorders_ff4f028a",
+      "guideline_title": "Child and Adolescent Developmental Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_child-and-adolescent-developmental-disorders_ff4f028a",
+          "guideline_title": "Child and Adolescent Developmental Disorders",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "PRESENTATION"
+        }
+      ],
+      "properties": {
+        "section_type": "Clinical Presentation"
+      }
+    },
+    {
+      "id": "section:children-with-developmental-problems-clinical-findings",
+      "label": "Section",
+      "name": "CHILDREN WITH DEVELOPMENTAL PROBLEMS — Clinical Findings",
+      "document_id": "ICMR_STW_child-and-adolescent-developmental-disorders_ff4f028a",
+      "guideline_title": "Child and Adolescent Developmental Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_child-and-adolescent-developmental-disorders_ff4f028a",
+          "guideline_title": "Child and Adolescent Developmental Disorders",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "PHYSICAL EXAMINATION:"
+        }
+      ],
+      "properties": {
+        "section_type": "Clinical Findings"
+      }
+    },
+    {
+      "id": "section:children-with-developmental-problems-diagnosis",
+      "label": "Section",
+      "name": "CHILDREN WITH DEVELOPMENTAL PROBLEMS — Diagnosis",
+      "document_id": "ICMR_STW_child-and-adolescent-developmental-disorders_ff4f028a",
+      "guideline_title": "Child and Adolescent Developmental Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_child-and-adolescent-developmental-disorders_ff4f028a",
+          "guideline_title": "Child and Adolescent Developmental Disorders",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "DIAGNOSIS"
+        }
+      ],
+      "properties": {
+        "section_type": "Diagnosis"
+      }
+    },
+    {
+      "id": "clinicalchunk:a5e04b280db50e3ba65355f4",
+      "label": "ClinicalChunk",
+      "name": "Standard Treatment Workflow (STW) for the Management of CHILDREN WITH DEVELOPMENTAL PROBLEMS ICD10-F70-89 SECONDARY CARE (DISTRICT HOSPITAL) TERTIARY CARE (MEDICAL COLLEGE / REGIONAL REFERRAL CENTRE) ASSESSMENT DETAILED DEVELOPMENTAL ASSESSMENT: • Assess if child is lagging behind in developmental attainments compared to same-age children • Ask mother to estimate the mental age of child • Ascertain if delay is global (all milestones) or restricted to one area (motor or speech) SOCIAL WELFARE / LIAISON MEASURES • IQ testing and certification for social welfare benefits • Help parents to link with other agencies/ services that deal with such children such as CBR programs or parent associations • Psychological testing for ID, SLD and diagnosis of ASD • Basic management of ASD – home-based parent-mediated training in social, communicative, and self-help skills • Appropriate management of behavi",
+      "document_id": "ICMR_STW_child-and-adolescent-developmental-disorders_ff4f028a",
+      "guideline_title": "Child and Adolescent Developmental Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_child-and-adolescent-developmental-disorders_ff4f028a",
+          "guideline_title": "Child and Adolescent Developmental Disorders",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Standard Treatment Workﬂow (STW) for the Management of CHILDREN WITH DEVELOPMENTAL PROBLEMS ICD10-F70-89 SECONDARY CARE (DISTRICT HOSPITAL) TERTIARY CARE (MEDICAL COLLEGE / REGIONAL REFERRAL CENTRE) ASSESSMENT DETAILED DEVELOPMENTAL ASSESSMENT: • Assess if child is lagging behind in developmental attainments compared to same-age children • Ask mother to estimate the mental age of child • Ascertain if delay is global (all milestones) or restricted to one area (motor or speech) SOCIAL WELFARE / LI"
+        }
+      ],
+      "properties": {
+        "text": "Standard Treatment Workﬂow (STW) for the Management of CHILDREN WITH DEVELOPMENTAL PROBLEMS ICD10-F70-89 SECONDARY CARE (DISTRICT HOSPITAL) TERTIARY CARE (MEDICAL COLLEGE / REGIONAL REFERRAL CENTRE) ASSESSMENT DETAILED DEVELOPMENTAL ASSESSMENT: • Assess if child is lagging behind in developmental attainments compared to same-age children • Ask mother to estimate the mental age of child • Ascertain if delay is global (all milestones) or restricted to one area (motor or speech) SOCIAL WELFARE / LIAISON MEASURES • IQ testing and certiﬁcation for social welfare beneﬁts • Help parents to link with other agencies/ services that deal with such children such as CBR programs or parent associations • Psychological testing for ID, SLD and diagnosis of ASD • Basic management of ASD – home-based parent-mediated training in social, communicative, and self-help skills • Appropriate management of behavi",
+        "status": "extracted"
+      }
+    },
+    {
+      "id": "clinicalchunk:49f44255052ea1ca2c2c48d3",
+      "label": "ClinicalChunk",
+      "name": "or problems with medication / psychosocial or behavioral intervention (see relevant STW’s) • Help parents access relevant services such as District Early intervention centres (DEIC’s), parent organizations, and benefits • Evaluate and manage children with severe IDD, ASD, multiple disabilities, and those with severe comorbid disorders such as ADHD, aggression, bipolar disorder, and psychotic disorders through multi-disciplinary approach • Investigate for the cause – review tests already done; imaging, genetic tests, metabolic tests (as per requirement) ;arrange for genetic counselling • Manage treatable disorders (like hypothyroidism and inherited metabolic disorders) • Manage comorbid physical health problems (like epilepsy, visual /hearing impairment, locomotor/ orthopaedic problems) • Assessment and management for SLD – psychoeducation of the child and parents, liaison with school, tea",
+      "document_id": "ICMR_STW_child-and-adolescent-developmental-disorders_ff4f028a",
+      "guideline_title": "Child and Adolescent Developmental Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_child-and-adolescent-developmental-disorders_ff4f028a",
+          "guideline_title": "Child and Adolescent Developmental Disorders",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "or problems with medication / psychosocial or behavioral intervention (see relevant STW’s) • Help parents access relevant services such as District Early intervention centres (DEIC’s), parent organizations, and beneﬁts • Evaluate and manage children with severe IDD, ASD, multiple disabilities, and those with severe comorbid disorders such as ADHD, aggression, bipolar disorder, and psychotic disorders through multi-disciplinary approach • Investigate for the cause – review tests already done; ima"
+        }
+      ],
+      "properties": {
+        "text": "or problems with medication / psychosocial or behavioral intervention (see relevant STW’s) • Help parents access relevant services such as District Early intervention centres (DEIC’s), parent organizations, and beneﬁts • Evaluate and manage children with severe IDD, ASD, multiple disabilities, and those with severe comorbid disorders such as ADHD, aggression, bipolar disorder, and psychotic disorders through multi-disciplinary approach • Investigate for the cause – review tests already done; imaging, genetic tests, metabolic tests (as per requirement) ;arrange for genetic counselling • Manage treatable disorders (like hypothyroidism and inherited metabolic disorders) • Manage comorbid physical health problems (like epilepsy, visual /hearing impairment, locomotor/ orthopaedic problems) • Assessment and management for SLD – psychoeducation of the child and parents, liaison with school, tea",
+        "status": "extracted"
+      }
+    },
+    {
+      "id": "clinicalchunk:4315a17ce488cf77ba522f6c",
+      "label": "ClinicalChunk",
+      "name": "ching basic remediation techniques to parents, helping parents access relevant organizations, issue of exemption certificates, and decisions about further schooling such as open schooling • World Health Organization. mhGAP intervention Guide–Version 2.0 for mental, neurological and substance user disorders in non-specialized health settings. Geneva: WHO. 2016. • Szymanski L, King BH. Practice parameters for the assessment and treatment of children, adolescents, and adults with mental retardation and comorbid mental disorders. Journal of the American Academy of Child & Adolescent Psychiatry. 1999 Dec 1;38(12):5S-31S. • Girimaji SC.(2008) Clinical Practice Guidelines for the Diagnosis and Management of Children With Mental Retardation. Retrieved from www.indianjpsychiatry.org/cpg/cpg2008/CPG-CAP_05.pdf MANAGEMENT PSYCHO-EDUCATION OF PARENTS • Normal – reassure parents • Mild delay (“at risk",
+      "document_id": "ICMR_STW_child-and-adolescent-developmental-disorders_ff4f028a",
+      "guideline_title": "Child and Adolescent Developmental Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_child-and-adolescent-developmental-disorders_ff4f028a",
+          "guideline_title": "Child and Adolescent Developmental Disorders",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "ching basic remediation techniques to parents, helping parents access relevant organizations, issue of exemption certiﬁcates, and decisions about further schooling such as open schooling • World Health Organization. mhGAP intervention Guide–Version 2.0 for mental, neurological and substance user disorders in non-specialized health settings. Geneva: WHO. 2016. • Szymanski L, King BH. Practice parameters for the assessment and treatment of children, adolescents, and adults with mental retardation "
+        }
+      ],
+      "properties": {
+        "text": "ching basic remediation techniques to parents, helping parents access relevant organizations, issue of exemption certiﬁcates, and decisions about further schooling such as open schooling • World Health Organization. mhGAP intervention Guide–Version 2.0 for mental, neurological and substance user disorders in non-specialized health settings. Geneva: WHO. 2016. • Szymanski L, King BH. Practice parameters for the assessment and treatment of children, adolescents, and adults with mental retardation and comorbid mental disorders. Journal of the American Academy of Child & Adolescent Psychiatry. 1999 Dec 1;38(12):5S-31S. • Girimaji SC.(2008) Clinical Practice Guidelines for the Diagnosis and Management of Children With Mental Retardation. Retrieved from www.indianjpsychiatry.org/cpg/cpg2008/CPG-CAP_05.pdf MANAGEMENT PSYCHO-EDUCATION OF PARENTS • Normal – reassure parents • Mild delay (“at risk",
+        "status": "extracted"
+      }
+    },
+    {
+      "id": "clinicalchunk:d00f59089bf58537d7a281b1",
+      "label": "ClinicalChunk",
+      "name": "”) – early intervention and follow-up • Explain causation due to some damage to brain before, during or after birth • No medication can improve intelligence Teaching and training to improve skills and gaining independence • Systematic, persistent and repetitive training as per the child’s ability • Treatment of associated problems (vitamin or mineral deficiency or epilepsy, ADHD, vision/ hearing issues,) – refer to appropriate STW • Avoid overprotection, overindulgence and understimulation EARLY INTERVENTION / SENSORY-MOTOR STIMULATION FOR YOUNG CHILDREN – UNDER 3 YEARS • Create opportunities for the child to learn with interset and attention •Engaging and spending time with child in activities • Offer appreciation • Engage the child to use eyes and ears (different types of sounds and sights), touch (eg., tickling, stroking, gentle massaging), movements (gentle movement of limbs, gentle b",
+      "document_id": "ICMR_STW_child-and-adolescent-developmental-disorders_ff4f028a",
+      "guideline_title": "Child and Adolescent Developmental Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_child-and-adolescent-developmental-disorders_ff4f028a",
+          "guideline_title": "Child and Adolescent Developmental Disorders",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "”) – early intervention and follow-up • Explain causation due to some damage to brain before, during or after birth • No medication can improve intelligence Teaching and training to improve skills and gaining independence • Systematic, persistent and repetitive training as per the child’s ability • Treatment of associated problems (vitamin or mineral deﬁciency or epilepsy, ADHD, vision/ hearing issues,) – refer to appropriate STW • Avoid overprotection, overindulgence and understimulation EARLY "
+        }
+      ],
+      "properties": {
+        "text": "”) – early intervention and follow-up • Explain causation due to some damage to brain before, during or after birth • No medication can improve intelligence Teaching and training to improve skills and gaining independence • Systematic, persistent and repetitive training as per the child’s ability • Treatment of associated problems (vitamin or mineral deﬁciency or epilepsy, ADHD, vision/ hearing issues,) – refer to appropriate STW • Avoid overprotection, overindulgence and understimulation EARLY INTERVENTION / SENSORY-MOTOR STIMULATION FOR YOUNG CHILDREN – UNDER 3 YEARS • Create opportunities for the child to learn with interset and attention •Engaging and spending time with child in activities • Offer appreciation • Engage the child to use eyes and ears (different types of sounds and sights), touch (eg., tickling, stroking, gentle massaging), movements (gentle movement of limbs, gentle b",
+        "status": "extracted"
+      }
+    },
+    {
+      "id": "clinicalchunk:48cf0fde6029522c3f55d780",
+      "label": "ClinicalChunk",
+      "name": "ouncing, range of movement exercises) and improving hand functions (taking, holding, giving, pushing, pulling) • Use play materials–rattles, paper balls, rubber balls, clay, soft dough, water play, soap bubbles, vegetables. • Parallel vocalization to improve utterances (making the same sound as the child immediately). • Improve conceptual skills by classifying, arranging, sorting, and recognizing and naming activities (for eg., vegetable sorting, grain sorting, arranging vessels by their size and shape) HOME-BASED PARENT MEDIATED SKILLS TRAINING • Develop and maintain regular, stimulating daily routines • Teach parent to teach child : simple imitation, pointing, pretend-play; self-help skills (eating, toilet training, bathing, dressing), doing simple household chores (washing utensils, helping in cleaning house), social skills – skills of interaction, simple academic skills, simple vocat",
+      "document_id": "ICMR_STW_child-and-adolescent-developmental-disorders_ff4f028a",
+      "guideline_title": "Child and Adolescent Developmental Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_child-and-adolescent-developmental-disorders_ff4f028a",
+          "guideline_title": "Child and Adolescent Developmental Disorders",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "ouncing, range of movement exercises) and improving hand functions (taking, holding, giving, pushing, pulling) • Use play materials–rattles, paper balls, rubber balls, clay, soft dough, water play, soap bubbles, vegetables. • Parallel vocalization to improve utterances (making the same sound as the child immediately). • Improve conceptual skills by classifying, arranging, sorting, and recognizing and naming activities (for eg., vegetable sorting, grain sorting, arranging vessels by their size an"
+        }
+      ],
+      "properties": {
+        "text": "ouncing, range of movement exercises) and improving hand functions (taking, holding, giving, pushing, pulling) • Use play materials–rattles, paper balls, rubber balls, clay, soft dough, water play, soap bubbles, vegetables. • Parallel vocalization to improve utterances (making the same sound as the child immediately). • Improve conceptual skills by classifying, arranging, sorting, and recognizing and naming activities (for eg., vegetable sorting, grain sorting, arranging vessels by their size and shape) HOME-BASED PARENT MEDIATED SKILLS TRAINING • Develop and maintain regular, stimulating daily routines • Teach parent to teach child : simple imitation, pointing, pretend-play; self-help skills (eating, toilet training, bathing, dressing), doing simple household chores (washing utensils, helping in cleaning house), social skills – skills of interaction, simple academic skills, simple vocat",
+        "status": "extracted"
+      }
+    },
+    {
+      "id": "clinicalchunk:804770b08c006035947d3cd8",
+      "label": "ClinicalChunk",
+      "name": "ional skills, helping in kitchen under supervision, self-protection • Find current level of adaptive abilities of the child and choose a target skill • Tell and show how to do things (modelling), make the tasks simpler, break activities in simple steps and teach one step at a time, notice and praise even minor efforts and improvements (rewarding or reinforcing), using hand-on-hand techniques (keeping your hand on the child’s hand and making them do the activity) EDUCATION AND TRAINING • Liaise with schools and ensure child attends school that is most appropriate • Assist in enrolment to special school • Consider training in vocational skills (informal and formal) for older adolescents REASONS FOR REFERRAL • Severe or multiple developmental problems • History of regression ( loss of acquired skills) • Definite family history of developmental problems (h/o similar problem in the sibling) CL",
+      "document_id": "ICMR_STW_child-and-adolescent-developmental-disorders_ff4f028a",
+      "guideline_title": "Child and Adolescent Developmental Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_child-and-adolescent-developmental-disorders_ff4f028a",
+          "guideline_title": "Child and Adolescent Developmental Disorders",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "ional skills, helping in kitchen under supervision, self-protection • Find current level of adaptive abilities of the child and choose a target skill • Tell and show how to do things (modelling), make the tasks simpler, break activities in simple steps and teach one step at a time, notice and praise even minor efforts and improvements (rewarding or reinforcing), using hand-on-hand techniques (keeping your hand on the child’s hand and making them do the activity) EDUCATION AND TRAINING • Liaise w"
+        }
+      ],
+      "properties": {
+        "text": "ional skills, helping in kitchen under supervision, self-protection • Find current level of adaptive abilities of the child and choose a target skill • Tell and show how to do things (modelling), make the tasks simpler, break activities in simple steps and teach one step at a time, notice and praise even minor efforts and improvements (rewarding or reinforcing), using hand-on-hand techniques (keeping your hand on the child’s hand and making them do the activity) EDUCATION AND TRAINING • Liaise with schools and ensure child attends school that is most appropriate • Assist in enrolment to special school • Consider training in vocational skills (informal and formal) for older adolescents REASONS FOR REFERRAL • Severe or multiple developmental problems • History of regression ( loss of acquired skills) • Deﬁnite family history of developmental problems (h/o similar problem in the sibling) CL",
+        "status": "extracted"
+      }
+    },
+    {
+      "id": "clinicalchunk:c534920e81772c3dec0e83c9",
+      "label": "ClinicalChunk",
+      "name": "INICAL PRESENTATION PHYSICAL EXAMINATION: • Height and weight, • Head circumference, • Vision and hearing • Any noticeable physical anomalies (club-foot) or unusual facial appearance • Motor abnormalities (stiffness / spasticity or weakness of limbs, unsteady gait) • Any other problems (heart murmurs, organomegaly) BEHAVIOURAL PROBLEMS: • Hyperactive • Impulsive behaviors • Sleeping and feeding problems • Aggression EMOTIONAL PROBLEMS: • Excessive crying • Irritability • Shyness and fears OTHERS: • Family situation • Parents’ awareness of the child’s problems • Quality of attention and care being given to the child, • Past consultations and treatment educational history REFERENCES Slow in development / delayed milestones of development Less intelligent compared to other children Poor speech, self-care, learning and memory Intellectual disability (mental retardation)* - global development",
+      "document_id": "ICMR_STW_child-and-adolescent-developmental-disorders_ff4f028a",
+      "guideline_title": "Child and Adolescent Developmental Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_child-and-adolescent-developmental-disorders_ff4f028a",
+          "guideline_title": "Child and Adolescent Developmental Disorders",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "INICAL PRESENTATION PHYSICAL EXAMINATION: • Height and weight, • Head circumference, • Vision and hearing • Any noticeable physical anomalies (club-foot) or unusual facial appearance • Motor abnormalities (stiffness / spasticity or weakness of limbs, unsteady gait) • Any other problems (heart murmurs, organomegaly) BEHAVIOURAL PROBLEMS: • Hyperactive • Impulsive behaviors • Sleeping and feeding problems • Aggression EMOTIONAL PROBLEMS: • Excessive crying • Irritability • Shyness and fears OTHERS"
+        }
+      ],
+      "properties": {
+        "text": "INICAL PRESENTATION PHYSICAL EXAMINATION: • Height and weight, • Head circumference, • Vision and hearing • Any noticeable physical anomalies (club-foot) or unusual facial appearance • Motor abnormalities (stiffness / spasticity or weakness of limbs, unsteady gait) • Any other problems (heart murmurs, organomegaly) BEHAVIOURAL PROBLEMS: • Hyperactive • Impulsive behaviors • Sleeping and feeding problems • Aggression EMOTIONAL PROBLEMS: • Excessive crying • Irritability • Shyness and fears OTHERS: • Family situation • Parents’ awareness of the child’s problems • Quality of attention and care being given to the child, • Past consultations and treatment educational history REFERENCES Slow in development / delayed milestones of development Less intelligent compared to other children Poor speech, self-care, learning and memory Intellectual disability (mental retardation)* - global development",
+        "status": "extracted"
+      }
+    },
+    {
+      "id": "clinicalchunk:e336c8f4f1d63901b23d8f39",
+      "label": "ClinicalChunk",
+      "name": "al delay + impairment compared to peers in intellectual functioning and adaptive skills Specific speech delay – Only lagging in speech with normal intelligence, hearing and non-verbal communication Autism Spectrum Disorder (ASD) marked impairment in verbal and non-verbal social interactions (being solitary or “in his own world”, poor response to name call and poor eye-to-eye contact) and stereotyped behaviors *in children under 5 years, avoid diagnosis of ID, name it as global developmental delay and start intervention Specific Learning Disorder (SLD)- Average intelligence with poor academic skills (reading, writing, spelling and maths inspite of adequate schooling) DIAGNOSIS • Co-occuring severe behavioral or emotional problems • Suspected case of ASD • Suspected SLD • Genetic counselling • Speech therapy or physiotherapy KEEP A HIGH THRESHOLD FOR INVASIVE PROCEDURES TThis STW has been pr",
+      "document_id": "ICMR_STW_child-and-adolescent-developmental-disorders_ff4f028a",
+      "guideline_title": "Child and Adolescent Developmental Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_child-and-adolescent-developmental-disorders_ff4f028a",
+          "guideline_title": "Child and Adolescent Developmental Disorders",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "al delay + impairment compared to peers in intellectual functioning and adaptive skills Speciﬁc speech delay – Only lagging in speech with normal intelligence, hearing and non-verbal communication Autism Spectrum Disorder (ASD) marked impairment in verbal and non-verbal social interactions (being solitary or “in his own world”, poor response to name call and poor eye-to-eye contact) and stereotyped behaviors *in children under 5 years, avoid diagnosis of ID, name it as global developmental delay"
+        }
+      ],
+      "properties": {
+        "text": "al delay + impairment compared to peers in intellectual functioning and adaptive skills Speciﬁc speech delay – Only lagging in speech with normal intelligence, hearing and non-verbal communication Autism Spectrum Disorder (ASD) marked impairment in verbal and non-verbal social interactions (being solitary or “in his own world”, poor response to name call and poor eye-to-eye contact) and stereotyped behaviors *in children under 5 years, avoid diagnosis of ID, name it as global developmental delay and start intervention Speciﬁc Learning Disorder (SLD)- Average intelligence with poor academic skills (reading, writing, spelling and maths inspite of adequate schooling) DIAGNOSIS • Co-occuring severe behavioral or emotional problems • Suspected case of ASD • Suspected SLD • Genetic counselling • Speech therapy or physiotherapy KEEP A HIGH THRESHOLD FOR INVASIVE PROCEDURES TThis STW has been pr",
+        "status": "extracted"
+      }
+    },
+    {
+      "id": "clinicalchunk:339781829d5716291b5c471e",
+      "label": "ClinicalChunk",
+      "name": "epared by national experts of India with feasibility considerations for various levels of healthcare system in the country. These broad guidelines are advisory, and are based on expert opinions and available scientific evidence. There may be variations in the management of an individual patient based on his/her specific condition, as decided by the treating physician. There will be no indemnity for direct or indirect consequences. Kindly visit our web portal (stw.icmr.org.in) for more information. © Indian Council of Medical Research and Department of Health Research, Ministry of Health & Family Welfare, Government of India. Department of Health Research Ministry of Health and Family Welfare, Government of India October/ 2019 stw.icmr.org.in",
+      "document_id": "ICMR_STW_child-and-adolescent-developmental-disorders_ff4f028a",
+      "guideline_title": "Child and Adolescent Developmental Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_child-and-adolescent-developmental-disorders_ff4f028a",
+          "guideline_title": "Child and Adolescent Developmental Disorders",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "epared by national experts of India with feasibility considerations for various levels of healthcare system in the country. These broad guidelines are advisory, and are based on expert opinions and available scientiﬁc evidence. There may be variations in the management of an individual patient based on his/her speciﬁc condition, as decided by the treating physician. There will be no indemnity for direct or indirect consequences. Kindly visit our web portal (stw.icmr.org.in) for more information."
+        }
+      ],
+      "properties": {
+        "text": "epared by national experts of India with feasibility considerations for various levels of healthcare system in the country. These broad guidelines are advisory, and are based on expert opinions and available scientiﬁc evidence. There may be variations in the management of an individual patient based on his/her speciﬁc condition, as decided by the treating physician. There will be no indemnity for direct or indirect consequences. Kindly visit our web portal (stw.icmr.org.in) for more information. © Indian Council of Medical Research and Department of Health Research, Ministry of Health & Family Welfare, Government of India. Department of Health Research Ministry of Health and Family Welfare, Government of India October/ 2019 stw.icmr.org.in",
+        "status": "extracted"
+      }
+    },
+    {
+      "id": "icd10code:f70",
+      "label": "ICD10Code",
+      "name": "F70",
+      "document_id": "ICMR_STW_child-and-adolescent-developmental-disorders_ff4f028a",
+      "guideline_title": "Child and Adolescent Developmental Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_child-and-adolescent-developmental-disorders_ff4f028a",
+          "guideline_title": "Child and Adolescent Developmental Disorders",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "ICD10-F70-89"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "disease:epilepsy",
+      "label": "Disease",
+      "name": "epilepsy",
+      "document_id": "ICMR_STW_child-and-adolescent-developmental-disorders_ff4f028a",
+      "guideline_title": "Child and Adolescent Developmental Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_child-and-adolescent-developmental-disorders_ff4f028a",
+          "guideline_title": "Child and Adolescent Developmental Disorders",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Manage comorbid physical health problems (like epilepsy, visual /hearing impairment, locomotor/ orthopaedic problems)"
+        },
+        {
+          "document_id": "ICMR_STW_child-and-adolescent-developmental-disorders_ff4f028a",
+          "guideline_title": "Child and Adolescent Developmental Disorders",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "epilepsy, ADHD, vision/ hearing"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "referralcriteria:severe-or-multiple-developmental",
+      "label": "ReferralCriteria",
+      "name": "Severe or multiple developmental",
+      "document_id": "ICMR_STW_child-and-adolescent-developmental-disorders_ff4f028a",
+      "guideline_title": "Child and Adolescent Developmental Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_child-and-adolescent-developmental-disorders_ff4f028a",
+          "guideline_title": "Child and Adolescent Developmental Disorders",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "• Severe or multiple developmental"
+        },
+        {
+          "document_id": "ICMR_STW_child-and-adolescent-developmental-disorders_ff4f028a",
+          "guideline_title": "Child and Adolescent Developmental Disorders",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Severe or multiple developmental"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "referralcriteria:history-of-regression-loss-of",
+      "label": "ReferralCriteria",
+      "name": "History of regression ( loss of",
+      "document_id": "ICMR_STW_child-and-adolescent-developmental-disorders_ff4f028a",
+      "guideline_title": "Child and Adolescent Developmental Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_child-and-adolescent-developmental-disorders_ff4f028a",
+          "guideline_title": "Child and Adolescent Developmental Disorders",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "• History of regression ( loss of"
+        },
+        {
+          "document_id": "ICMR_STW_child-and-adolescent-developmental-disorders_ff4f028a",
+          "guideline_title": "Child and Adolescent Developmental Disorders",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "History of regression ( loss of"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "referralcriteria:definite-family-history-of",
+      "label": "ReferralCriteria",
+      "name": "Definite family history of",
+      "document_id": "ICMR_STW_child-and-adolescent-developmental-disorders_ff4f028a",
+      "guideline_title": "Child and Adolescent Developmental Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_child-and-adolescent-developmental-disorders_ff4f028a",
+          "guideline_title": "Child and Adolescent Developmental Disorders",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "• Deﬁnite family history of"
+        },
+        {
+          "document_id": "ICMR_STW_child-and-adolescent-developmental-disorders_ff4f028a",
+          "guideline_title": "Child and Adolescent Developmental Disorders",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Definite family history of"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "clinicalfinding:height-and-weight",
+      "label": "ClinicalFinding",
+      "name": "Height and weight",
+      "document_id": "ICMR_STW_child-and-adolescent-developmental-disorders_ff4f028a",
+      "guideline_title": "Child and Adolescent Developmental Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_child-and-adolescent-developmental-disorders_ff4f028a",
+          "guideline_title": "Child and Adolescent Developmental Disorders",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "• Height and weight,"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "clinicalfinding:head-circumference",
+      "label": "ClinicalFinding",
+      "name": "Head circumference",
+      "document_id": "ICMR_STW_child-and-adolescent-developmental-disorders_ff4f028a",
+      "guideline_title": "Child and Adolescent Developmental Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_child-and-adolescent-developmental-disorders_ff4f028a",
+          "guideline_title": "Child and Adolescent Developmental Disorders",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "• Head circumference,"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "clinicalfinding:vision-and-hearing",
+      "label": "ClinicalFinding",
+      "name": "Vision and hearing",
+      "document_id": "ICMR_STW_child-and-adolescent-developmental-disorders_ff4f028a",
+      "guideline_title": "Child and Adolescent Developmental Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_child-and-adolescent-developmental-disorders_ff4f028a",
+          "guideline_title": "Child and Adolescent Developmental Disorders",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "• Vision and hearing"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "clinicalfinding:any-noticeable-physical-anomalies",
+      "label": "ClinicalFinding",
+      "name": "Any noticeable physical anomalies",
+      "document_id": "ICMR_STW_child-and-adolescent-developmental-disorders_ff4f028a",
+      "guideline_title": "Child and Adolescent Developmental Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_child-and-adolescent-developmental-disorders_ff4f028a",
+          "guideline_title": "Child and Adolescent Developmental Disorders",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "• Any noticeable physical anomalies"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "clinicalfinding:motor-abnormalities-stiffness-spasticity",
+      "label": "ClinicalFinding",
+      "name": "Motor abnormalities (stiffness / spasticity",
+      "document_id": "ICMR_STW_child-and-adolescent-developmental-disorders_ff4f028a",
+      "guideline_title": "Child and Adolescent Developmental Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_child-and-adolescent-developmental-disorders_ff4f028a",
+          "guideline_title": "Child and Adolescent Developmental Disorders",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "• Motor abnormalities (stiffness / spasticity"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "symptom:weakness",
+      "label": "Symptom",
+      "name": "weakness",
+      "document_id": "ICMR_STW_child-and-adolescent-developmental-disorders_ff4f028a",
+      "guideline_title": "Child and Adolescent Developmental Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_child-and-adolescent-developmental-disorders_ff4f028a",
+          "guideline_title": "Child and Adolescent Developmental Disorders",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "or weakness of limbs, unsteady gait)"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "clinicalfinding:any-other-problems-heart-murmurs",
+      "label": "ClinicalFinding",
+      "name": "Any other problems (heart murmurs",
+      "document_id": "ICMR_STW_child-and-adolescent-developmental-disorders_ff4f028a",
+      "guideline_title": "Child and Adolescent Developmental Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_child-and-adolescent-developmental-disorders_ff4f028a",
+          "guideline_title": "Child and Adolescent Developmental Disorders",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "• Any other problems (heart murmurs,"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "diagnostictest:co-occuring-severe-behavioral-or",
+      "label": "DiagnosticTest",
+      "name": "Co-occuring severe behavioral or",
+      "document_id": "ICMR_STW_child-and-adolescent-developmental-disorders_ff4f028a",
+      "guideline_title": "Child and Adolescent Developmental Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_child-and-adolescent-developmental-disorders_ff4f028a",
+          "guideline_title": "Child and Adolescent Developmental Disorders",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "• Co-occuring severe behavioral or"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "diagnostictest:suspected-case-of-asd",
+      "label": "DiagnosticTest",
+      "name": "Suspected case of ASD",
+      "document_id": "ICMR_STW_child-and-adolescent-developmental-disorders_ff4f028a",
+      "guideline_title": "Child and Adolescent Developmental Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_child-and-adolescent-developmental-disorders_ff4f028a",
+          "guideline_title": "Child and Adolescent Developmental Disorders",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "• Suspected case of ASD"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "diagnostictest:suspected-sld",
+      "label": "DiagnosticTest",
+      "name": "Suspected SLD",
+      "document_id": "ICMR_STW_child-and-adolescent-developmental-disorders_ff4f028a",
+      "guideline_title": "Child and Adolescent Developmental Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_child-and-adolescent-developmental-disorders_ff4f028a",
+          "guideline_title": "Child and Adolescent Developmental Disorders",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "• Suspected SLD"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "diagnostictest:genetic-counselling",
+      "label": "DiagnosticTest",
+      "name": "Genetic counselling",
+      "document_id": "ICMR_STW_child-and-adolescent-developmental-disorders_ff4f028a",
+      "guideline_title": "Child and Adolescent Developmental Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_child-and-adolescent-developmental-disorders_ff4f028a",
+          "guideline_title": "Child and Adolescent Developmental Disorders",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "• Genetic counselling"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "treatment:physiotherapy",
+      "label": "Treatment",
+      "name": "physiotherapy",
+      "document_id": "ICMR_STW_child-and-adolescent-developmental-disorders_ff4f028a",
+      "guideline_title": "Child and Adolescent Developmental Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_child-and-adolescent-developmental-disorders_ff4f028a",
+          "guideline_title": "Child and Adolescent Developmental Disorders",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Speech therapy or physiotherapy"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "diagnostictest:speech-therapy-or-physiotherapy",
+      "label": "DiagnosticTest",
+      "name": "Speech therapy or physiotherapy",
+      "document_id": "ICMR_STW_child-and-adolescent-developmental-disorders_ff4f028a",
+      "guideline_title": "Child and Adolescent Developmental Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_child-and-adolescent-developmental-disorders_ff4f028a",
+          "guideline_title": "Child and Adolescent Developmental Disorders",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "• Speech therapy or physiotherapy"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "referralcriteria:issues-refer-to-appropriate-stw",
+      "label": "ReferralCriteria",
+      "name": "issues,) – refer to appropriate STW",
+      "document_id": "ICMR_STW_child-and-adolescent-developmental-disorders_ff4f028a",
+      "guideline_title": "Child and Adolescent Developmental Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_child-and-adolescent-developmental-disorders_ff4f028a",
+          "guideline_title": "Child and Adolescent Developmental Disorders",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "issues,) – refer to appropriate STW"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "referralcriteria:acquired-skills",
+      "label": "ReferralCriteria",
+      "name": "acquired skills)",
+      "document_id": "ICMR_STW_child-and-adolescent-developmental-disorders_ff4f028a",
+      "guideline_title": "Child and Adolescent Developmental Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_child-and-adolescent-developmental-disorders_ff4f028a",
+          "guideline_title": "Child and Adolescent Developmental Disorders",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "acquired skills)"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "referralcriteria:developmental-problems-h-o-similar",
+      "label": "ReferralCriteria",
+      "name": "developmental problems (h/o similar",
+      "document_id": "ICMR_STW_child-and-adolescent-developmental-disorders_ff4f028a",
+      "guideline_title": "Child and Adolescent Developmental Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_child-and-adolescent-developmental-disorders_ff4f028a",
+          "guideline_title": "Child and Adolescent Developmental Disorders",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "developmental problems (h/o similar"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "referralcriteria:problem-in-the-sibling",
+      "label": "ReferralCriteria",
+      "name": "problem in the sibling)",
+      "document_id": "ICMR_STW_child-and-adolescent-developmental-disorders_ff4f028a",
+      "guideline_title": "Child and Adolescent Developmental Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_child-and-adolescent-developmental-disorders_ff4f028a",
+          "guideline_title": "Child and Adolescent Developmental Disorders",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "problem in the sibling)"
+        }
+      ],
+      "properties": {}
+    }
+  ],
+  "relationships": [
+    {
+      "id": "3c12ea68366da3a21f73ed1508995515744faf509eaaa85316ca97f00c799661",
+      "type": "PUBLISHED_BY",
+      "source_id": "guideline:child-and-adolescent-developmental-disorders",
+      "source_label": "Guideline",
+      "target_id": "organization:indian-council-of-medical-research",
+      "target_label": "Organization",
+      "document_id": "ICMR_STW_child-and-adolescent-developmental-disorders_ff4f028a",
+      "guideline_title": "Child and Adolescent Developmental Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_child-and-adolescent-developmental-disorders_ff4f028a",
+        "guideline_title": "Child and Adolescent Developmental Disorders",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "© Indian Council of Medical Research and Department of Health Research, Ministry of Health & Family Welfare, Government of India."
+      },
+      "source_text": "© Indian Council of Medical Research and Department of Health Research, Ministry of Health & Family Welfare, Government of India."
+    },
+    {
+      "id": "17189215ea413988746e38a89f33350ef413f1a23ce59a1c41889a22198aa992",
+      "type": "PUBLISHED_BY",
+      "source_id": "guideline:child-and-adolescent-developmental-disorders",
+      "source_label": "Guideline",
+      "target_id": "organization:department-of-health-research",
+      "target_label": "Organization",
+      "document_id": "ICMR_STW_child-and-adolescent-developmental-disorders_ff4f028a",
+      "guideline_title": "Child and Adolescent Developmental Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_child-and-adolescent-developmental-disorders_ff4f028a",
+        "guideline_title": "Child and Adolescent Developmental Disorders",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "© Indian Council of Medical Research and Department of Health Research, Ministry of Health & Family Welfare, Government of India."
+      },
+      "source_text": "© Indian Council of Medical Research and Department of Health Research, Ministry of Health & Family Welfare, Government of India."
+    },
+    {
+      "id": "936b0cecced1eaa25ee90606114df90efead6e8af4b5ef363b04d17cee64e8bc",
+      "type": "PART_OF_GUIDELINE",
+      "source_id": "workflow:children-with-developmental-problems",
+      "source_label": "Workflow",
+      "target_id": "guideline:child-and-adolescent-developmental-disorders",
+      "target_label": "Guideline",
+      "document_id": "ICMR_STW_child-and-adolescent-developmental-disorders_ff4f028a",
+      "guideline_title": "Child and Adolescent Developmental Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_child-and-adolescent-developmental-disorders_ff4f028a",
+        "guideline_title": "Child and Adolescent Developmental Disorders",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "CHILDREN WITH DEVELOPMENTAL PROBLEMS"
+      },
+      "source_text": "CHILDREN WITH DEVELOPMENTAL PROBLEMS"
+    },
+    {
+      "id": "f651c395b40d760a61fe51b0ce9418c2a8c3c2e870b63e0ee2301ddaa7b025e4",
+      "type": "MENTIONS",
+      "source_id": "workflow:children-with-developmental-problems",
+      "source_label": "Workflow",
+      "target_id": "disease:children-with-developmental-problems",
+      "target_label": "Disease",
+      "document_id": "ICMR_STW_child-and-adolescent-developmental-disorders_ff4f028a",
+      "guideline_title": "Child and Adolescent Developmental Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_child-and-adolescent-developmental-disorders_ff4f028a",
+        "guideline_title": "Child and Adolescent Developmental Disorders",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "CHILDREN WITH DEVELOPMENTAL PROBLEMS"
+      },
+      "source_text": "CHILDREN WITH DEVELOPMENTAL PROBLEMS"
+    },
+    {
+      "id": "4c12e37b4df273e41d15ffffc2c8d792bdf81e6dd24efce965d773609c866948",
+      "type": "BELONGS_TO_SPECIALTY",
+      "source_id": "workflow:children-with-developmental-problems",
+      "source_label": "Workflow",
+      "target_id": "specialty:pediatrics",
+      "target_label": "Specialty",
+      "document_id": "ICMR_STW_child-and-adolescent-developmental-disorders_ff4f028a",
+      "guideline_title": "Child and Adolescent Developmental Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_child-and-adolescent-developmental-disorders_ff4f028a",
+        "guideline_title": "Child and Adolescent Developmental Disorders",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "CHILDREN WITH DEVELOPMENTAL PROBLEMS"
+      },
+      "source_text": "CHILDREN WITH DEVELOPMENTAL PROBLEMS"
+    },
+    {
+      "id": "b74b2d122dd080e8e04d86eb3062a8e6b3a960b4ce6b39f21ab433536550add1",
+      "type": "HAS_SECTION",
+      "source_id": "workflow:children-with-developmental-problems",
+      "source_label": "Workflow",
+      "target_id": "section:children-with-developmental-problems-management",
+      "target_label": "Section",
+      "document_id": "ICMR_STW_child-and-adolescent-developmental-disorders_ff4f028a",
+      "guideline_title": "Child and Adolescent Developmental Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_child-and-adolescent-developmental-disorders_ff4f028a",
+        "guideline_title": "Child and Adolescent Developmental Disorders",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "MANAGEMENT"
+      },
+      "source_text": "MANAGEMENT"
+    },
+    {
+      "id": "a15b95d2071320493e7e5ad7898ad2fb016caffae1a4c1534011ff1abae00c5c",
+      "type": "HAS_SECTION",
+      "source_id": "workflow:children-with-developmental-problems",
+      "source_label": "Workflow",
+      "target_id": "section:children-with-developmental-problems-referral-criteria",
+      "target_label": "Section",
+      "document_id": "ICMR_STW_child-and-adolescent-developmental-disorders_ff4f028a",
+      "guideline_title": "Child and Adolescent Developmental Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_child-and-adolescent-developmental-disorders_ff4f028a",
+        "guideline_title": "Child and Adolescent Developmental Disorders",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "REFERRAL"
+      },
+      "source_text": "REFERRAL"
+    },
+    {
+      "id": "feba0cea15252b134855eea38275a67c7570318f4e8ee31083a25d4ebf32440d",
+      "type": "HAS_SECTION",
+      "source_id": "workflow:children-with-developmental-problems",
+      "source_label": "Workflow",
+      "target_id": "section:children-with-developmental-problems-clinical-presentation",
+      "target_label": "Section",
+      "document_id": "ICMR_STW_child-and-adolescent-developmental-disorders_ff4f028a",
+      "guideline_title": "Child and Adolescent Developmental Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_child-and-adolescent-developmental-disorders_ff4f028a",
+        "guideline_title": "Child and Adolescent Developmental Disorders",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "PRESENTATION"
+      },
+      "source_text": "PRESENTATION"
+    },
+    {
+      "id": "d3f3b1af327b2c829259659f998686a9754ecc395a5258600ce387a8fa7aeb91",
+      "type": "HAS_SECTION",
+      "source_id": "workflow:children-with-developmental-problems",
+      "source_label": "Workflow",
+      "target_id": "section:children-with-developmental-problems-clinical-findings",
+      "target_label": "Section",
+      "document_id": "ICMR_STW_child-and-adolescent-developmental-disorders_ff4f028a",
+      "guideline_title": "Child and Adolescent Developmental Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_child-and-adolescent-developmental-disorders_ff4f028a",
+        "guideline_title": "Child and Adolescent Developmental Disorders",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "PHYSICAL EXAMINATION:"
+      },
+      "source_text": "PHYSICAL EXAMINATION:"
+    },
+    {
+      "id": "7d6777a323762f0a4a7bffb4d797d7e6084a5cdd2a9576deef2e38ff1ee40702",
+      "type": "HAS_SECTION",
+      "source_id": "workflow:children-with-developmental-problems",
+      "source_label": "Workflow",
+      "target_id": "section:children-with-developmental-problems-diagnosis",
+      "target_label": "Section",
+      "document_id": "ICMR_STW_child-and-adolescent-developmental-disorders_ff4f028a",
+      "guideline_title": "Child and Adolescent Developmental Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_child-and-adolescent-developmental-disorders_ff4f028a",
+        "guideline_title": "Child and Adolescent Developmental Disorders",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "DIAGNOSIS"
+      },
+      "source_text": "DIAGNOSIS"
+    },
+    {
+      "id": "d0691fbf04a646dd779ce86468e709c835eddd98679c237050d157d59759b5e3",
+      "type": "HAS_CHUNK",
+      "source_id": "workflow:children-with-developmental-problems",
+      "source_label": "Workflow",
+      "target_id": "clinicalchunk:a5e04b280db50e3ba65355f4",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_child-and-adolescent-developmental-disorders_ff4f028a",
+      "guideline_title": "Child and Adolescent Developmental Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_child-and-adolescent-developmental-disorders_ff4f028a",
+        "guideline_title": "Child and Adolescent Developmental Disorders",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Standard Treatment Workﬂow (STW) for the Management of CHILDREN WITH DEVELOPMENTAL PROBLEMS ICD10-F70-89 SECONDARY CARE (DISTRICT HOSPITAL) TERTIARY CARE (MEDICAL COLLEGE / REGIONAL REFERRAL CENTRE) ASSESSMENT DETAILED DEVELOPMENTAL ASSESSMENT: • Assess if child is lagging behind in developmental attainments compared to same-age children • Ask mother to estimate the mental age of child • Ascertain if delay is global (all milestones) or restricted to one area (motor or speech) SOCIAL WELFARE / LI"
+      },
+      "source_text": "Standard Treatment Workﬂow (STW) for the Management of CHILDREN WITH DEVELOPMENTAL PROBLEMS ICD10-F70-89 SECONDARY CARE (DISTRICT HOSPITAL) TERTIARY CARE (MEDICAL COLLEGE / REGIONAL REFERRAL CENTRE) ASSESSMENT DETAILED DEVELOPMENTAL ASSESSMENT: • Assess if child is lagging behind in developmental attainments compared to same-age children • Ask mother to estimate the mental age of child • Ascertain if delay is global (all milestones) or restricted to one area (motor or speech) SOCIAL WELFARE / LI"
+    },
+    {
+      "id": "c6c3e802f46930f3dfe1faad69de28af34d8e210fe30319e0ed2a2dc92f97ee0",
+      "type": "HAS_CHUNK",
+      "source_id": "workflow:children-with-developmental-problems",
+      "source_label": "Workflow",
+      "target_id": "clinicalchunk:49f44255052ea1ca2c2c48d3",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_child-and-adolescent-developmental-disorders_ff4f028a",
+      "guideline_title": "Child and Adolescent Developmental Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_child-and-adolescent-developmental-disorders_ff4f028a",
+        "guideline_title": "Child and Adolescent Developmental Disorders",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "or problems with medication / psychosocial or behavioral intervention (see relevant STW’s) • Help parents access relevant services such as District Early intervention centres (DEIC’s), parent organizations, and beneﬁts • Evaluate and manage children with severe IDD, ASD, multiple disabilities, and those with severe comorbid disorders such as ADHD, aggression, bipolar disorder, and psychotic disorders through multi-disciplinary approach • Investigate for the cause – review tests already done; ima"
+      },
+      "source_text": "or problems with medication / psychosocial or behavioral intervention (see relevant STW’s) • Help parents access relevant services such as District Early intervention centres (DEIC’s), parent organizations, and beneﬁts • Evaluate and manage children with severe IDD, ASD, multiple disabilities, and those with severe comorbid disorders such as ADHD, aggression, bipolar disorder, and psychotic disorders through multi-disciplinary approach • Investigate for the cause – review tests already done; ima"
+    },
+    {
+      "id": "1f789c44ded844401d7bfb265c16cb1df85e8e91cfb06d07def1c52af2c42902",
+      "type": "HAS_CHUNK",
+      "source_id": "workflow:children-with-developmental-problems",
+      "source_label": "Workflow",
+      "target_id": "clinicalchunk:4315a17ce488cf77ba522f6c",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_child-and-adolescent-developmental-disorders_ff4f028a",
+      "guideline_title": "Child and Adolescent Developmental Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_child-and-adolescent-developmental-disorders_ff4f028a",
+        "guideline_title": "Child and Adolescent Developmental Disorders",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "ching basic remediation techniques to parents, helping parents access relevant organizations, issue of exemption certiﬁcates, and decisions about further schooling such as open schooling • World Health Organization. mhGAP intervention Guide–Version 2.0 for mental, neurological and substance user disorders in non-specialized health settings. Geneva: WHO. 2016. • Szymanski L, King BH. Practice parameters for the assessment and treatment of children, adolescents, and adults with mental retardation "
+      },
+      "source_text": "ching basic remediation techniques to parents, helping parents access relevant organizations, issue of exemption certiﬁcates, and decisions about further schooling such as open schooling • World Health Organization. mhGAP intervention Guide–Version 2.0 for mental, neurological and substance user disorders in non-specialized health settings. Geneva: WHO. 2016. • Szymanski L, King BH. Practice parameters for the assessment and treatment of children, adolescents, and adults with mental retardation "
+    },
+    {
+      "id": "6f527b1e80e28ba97367ccaea05175c58723ab4099e1ab2d40814f3e3b3d8af1",
+      "type": "HAS_CHUNK",
+      "source_id": "section:children-with-developmental-problems-management",
+      "source_label": "Section",
+      "target_id": "clinicalchunk:4315a17ce488cf77ba522f6c",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_child-and-adolescent-developmental-disorders_ff4f028a",
+      "guideline_title": "Child and Adolescent Developmental Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_child-and-adolescent-developmental-disorders_ff4f028a",
+        "guideline_title": "Child and Adolescent Developmental Disorders",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "ching basic remediation techniques to parents, helping parents access relevant organizations, issue of exemption certiﬁcates, and decisions about further schooling such as open schooling • World Health Organization. mhGAP intervention Guide–Version 2.0 for mental, neurological and substance user disorders in non-specialized health settings. Geneva: WHO. 2016. • Szymanski L, King BH. Practice parameters for the assessment and treatment of children, adolescents, and adults with mental retardation "
+      },
+      "source_text": "ching basic remediation techniques to parents, helping parents access relevant organizations, issue of exemption certiﬁcates, and decisions about further schooling such as open schooling • World Health Organization. mhGAP intervention Guide–Version 2.0 for mental, neurological and substance user disorders in non-specialized health settings. Geneva: WHO. 2016. • Szymanski L, King BH. Practice parameters for the assessment and treatment of children, adolescents, and adults with mental retardation "
+    },
+    {
+      "id": "c2107b0fa0df081111a364969f34d747248a838dd428abf57bc7d692db879356",
+      "type": "HAS_CHUNK",
+      "source_id": "section:children-with-developmental-problems-management",
+      "source_label": "Section",
+      "target_id": "clinicalchunk:d00f59089bf58537d7a281b1",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_child-and-adolescent-developmental-disorders_ff4f028a",
+      "guideline_title": "Child and Adolescent Developmental Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_child-and-adolescent-developmental-disorders_ff4f028a",
+        "guideline_title": "Child and Adolescent Developmental Disorders",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "”) – early intervention and follow-up • Explain causation due to some damage to brain before, during or after birth • No medication can improve intelligence Teaching and training to improve skills and gaining independence • Systematic, persistent and repetitive training as per the child’s ability • Treatment of associated problems (vitamin or mineral deﬁciency or epilepsy, ADHD, vision/ hearing issues,) – refer to appropriate STW • Avoid overprotection, overindulgence and understimulation EARLY "
+      },
+      "source_text": "”) – early intervention and follow-up • Explain causation due to some damage to brain before, during or after birth • No medication can improve intelligence Teaching and training to improve skills and gaining independence • Systematic, persistent and repetitive training as per the child’s ability • Treatment of associated problems (vitamin or mineral deﬁciency or epilepsy, ADHD, vision/ hearing issues,) – refer to appropriate STW • Avoid overprotection, overindulgence and understimulation EARLY "
+    },
+    {
+      "id": "7cc9fa9cf3a0ed6ccb842eb34fa837edeaf20de01e3c2c389dba6cb835f5afb7",
+      "type": "HAS_CHUNK",
+      "source_id": "section:children-with-developmental-problems-management",
+      "source_label": "Section",
+      "target_id": "clinicalchunk:48cf0fde6029522c3f55d780",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_child-and-adolescent-developmental-disorders_ff4f028a",
+      "guideline_title": "Child and Adolescent Developmental Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_child-and-adolescent-developmental-disorders_ff4f028a",
+        "guideline_title": "Child and Adolescent Developmental Disorders",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "ouncing, range of movement exercises) and improving hand functions (taking, holding, giving, pushing, pulling) • Use play materials–rattles, paper balls, rubber balls, clay, soft dough, water play, soap bubbles, vegetables. • Parallel vocalization to improve utterances (making the same sound as the child immediately). • Improve conceptual skills by classifying, arranging, sorting, and recognizing and naming activities (for eg., vegetable sorting, grain sorting, arranging vessels by their size an"
+      },
+      "source_text": "ouncing, range of movement exercises) and improving hand functions (taking, holding, giving, pushing, pulling) • Use play materials–rattles, paper balls, rubber balls, clay, soft dough, water play, soap bubbles, vegetables. • Parallel vocalization to improve utterances (making the same sound as the child immediately). • Improve conceptual skills by classifying, arranging, sorting, and recognizing and naming activities (for eg., vegetable sorting, grain sorting, arranging vessels by their size an"
+    },
+    {
+      "id": "6236e50db4161fb3b2ac6435461fa3d57657dcefe4f5fc27be9a8d763c41af20",
+      "type": "HAS_CHUNK",
+      "source_id": "section:children-with-developmental-problems-management",
+      "source_label": "Section",
+      "target_id": "clinicalchunk:804770b08c006035947d3cd8",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_child-and-adolescent-developmental-disorders_ff4f028a",
+      "guideline_title": "Child and Adolescent Developmental Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_child-and-adolescent-developmental-disorders_ff4f028a",
+        "guideline_title": "Child and Adolescent Developmental Disorders",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "ional skills, helping in kitchen under supervision, self-protection • Find current level of adaptive abilities of the child and choose a target skill • Tell and show how to do things (modelling), make the tasks simpler, break activities in simple steps and teach one step at a time, notice and praise even minor efforts and improvements (rewarding or reinforcing), using hand-on-hand techniques (keeping your hand on the child’s hand and making them do the activity) EDUCATION AND TRAINING • Liaise w"
+      },
+      "source_text": "ional skills, helping in kitchen under supervision, self-protection • Find current level of adaptive abilities of the child and choose a target skill • Tell and show how to do things (modelling), make the tasks simpler, break activities in simple steps and teach one step at a time, notice and praise even minor efforts and improvements (rewarding or reinforcing), using hand-on-hand techniques (keeping your hand on the child’s hand and making them do the activity) EDUCATION AND TRAINING • Liaise w"
+    },
+    {
+      "id": "908c010c93922e652023412530c78942895833314c1b8f92180a9ab79914fd36",
+      "type": "HAS_CHUNK",
+      "source_id": "section:children-with-developmental-problems-referral-criteria",
+      "source_label": "Section",
+      "target_id": "clinicalchunk:804770b08c006035947d3cd8",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_child-and-adolescent-developmental-disorders_ff4f028a",
+      "guideline_title": "Child and Adolescent Developmental Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_child-and-adolescent-developmental-disorders_ff4f028a",
+        "guideline_title": "Child and Adolescent Developmental Disorders",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "ional skills, helping in kitchen under supervision, self-protection • Find current level of adaptive abilities of the child and choose a target skill • Tell and show how to do things (modelling), make the tasks simpler, break activities in simple steps and teach one step at a time, notice and praise even minor efforts and improvements (rewarding or reinforcing), using hand-on-hand techniques (keeping your hand on the child’s hand and making them do the activity) EDUCATION AND TRAINING • Liaise w"
+      },
+      "source_text": "ional skills, helping in kitchen under supervision, self-protection • Find current level of adaptive abilities of the child and choose a target skill • Tell and show how to do things (modelling), make the tasks simpler, break activities in simple steps and teach one step at a time, notice and praise even minor efforts and improvements (rewarding or reinforcing), using hand-on-hand techniques (keeping your hand on the child’s hand and making them do the activity) EDUCATION AND TRAINING • Liaise w"
+    },
+    {
+      "id": "600f27f1cffa18af1a2775a6ddd4914171095c5444184e432b9bdcc11c834ad1",
+      "type": "HAS_CHUNK",
+      "source_id": "section:children-with-developmental-problems-referral-criteria",
+      "source_label": "Section",
+      "target_id": "clinicalchunk:c534920e81772c3dec0e83c9",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_child-and-adolescent-developmental-disorders_ff4f028a",
+      "guideline_title": "Child and Adolescent Developmental Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_child-and-adolescent-developmental-disorders_ff4f028a",
+        "guideline_title": "Child and Adolescent Developmental Disorders",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "INICAL PRESENTATION PHYSICAL EXAMINATION: • Height and weight, • Head circumference, • Vision and hearing • Any noticeable physical anomalies (club-foot) or unusual facial appearance • Motor abnormalities (stiffness / spasticity or weakness of limbs, unsteady gait) • Any other problems (heart murmurs, organomegaly) BEHAVIOURAL PROBLEMS: • Hyperactive • Impulsive behaviors • Sleeping and feeding problems • Aggression EMOTIONAL PROBLEMS: • Excessive crying • Irritability • Shyness and fears OTHERS"
+      },
+      "source_text": "INICAL PRESENTATION PHYSICAL EXAMINATION: • Height and weight, • Head circumference, • Vision and hearing • Any noticeable physical anomalies (club-foot) or unusual facial appearance • Motor abnormalities (stiffness / spasticity or weakness of limbs, unsteady gait) • Any other problems (heart murmurs, organomegaly) BEHAVIOURAL PROBLEMS: • Hyperactive • Impulsive behaviors • Sleeping and feeding problems • Aggression EMOTIONAL PROBLEMS: • Excessive crying • Irritability • Shyness and fears OTHERS"
+    },
+    {
+      "id": "07bc275a569e3732dc9e21bd54ca4f7e56db7c8d7ad3683a66de7dac2bd6482a",
+      "type": "HAS_CHUNK",
+      "source_id": "section:children-with-developmental-problems-clinical-presentation",
+      "source_label": "Section",
+      "target_id": "clinicalchunk:c534920e81772c3dec0e83c9",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_child-and-adolescent-developmental-disorders_ff4f028a",
+      "guideline_title": "Child and Adolescent Developmental Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_child-and-adolescent-developmental-disorders_ff4f028a",
+        "guideline_title": "Child and Adolescent Developmental Disorders",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "INICAL PRESENTATION PHYSICAL EXAMINATION: • Height and weight, • Head circumference, • Vision and hearing • Any noticeable physical anomalies (club-foot) or unusual facial appearance • Motor abnormalities (stiffness / spasticity or weakness of limbs, unsteady gait) • Any other problems (heart murmurs, organomegaly) BEHAVIOURAL PROBLEMS: • Hyperactive • Impulsive behaviors • Sleeping and feeding problems • Aggression EMOTIONAL PROBLEMS: • Excessive crying • Irritability • Shyness and fears OTHERS"
+      },
+      "source_text": "INICAL PRESENTATION PHYSICAL EXAMINATION: • Height and weight, • Head circumference, • Vision and hearing • Any noticeable physical anomalies (club-foot) or unusual facial appearance • Motor abnormalities (stiffness / spasticity or weakness of limbs, unsteady gait) • Any other problems (heart murmurs, organomegaly) BEHAVIOURAL PROBLEMS: • Hyperactive • Impulsive behaviors • Sleeping and feeding problems • Aggression EMOTIONAL PROBLEMS: • Excessive crying • Irritability • Shyness and fears OTHERS"
+    },
+    {
+      "id": "6ae55861354e0466e6b8b765a7bad815262722ced569721716d5496456705342",
+      "type": "HAS_CHUNK",
+      "source_id": "section:children-with-developmental-problems-clinical-findings",
+      "source_label": "Section",
+      "target_id": "clinicalchunk:c534920e81772c3dec0e83c9",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_child-and-adolescent-developmental-disorders_ff4f028a",
+      "guideline_title": "Child and Adolescent Developmental Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_child-and-adolescent-developmental-disorders_ff4f028a",
+        "guideline_title": "Child and Adolescent Developmental Disorders",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "INICAL PRESENTATION PHYSICAL EXAMINATION: • Height and weight, • Head circumference, • Vision and hearing • Any noticeable physical anomalies (club-foot) or unusual facial appearance • Motor abnormalities (stiffness / spasticity or weakness of limbs, unsteady gait) • Any other problems (heart murmurs, organomegaly) BEHAVIOURAL PROBLEMS: • Hyperactive • Impulsive behaviors • Sleeping and feeding problems • Aggression EMOTIONAL PROBLEMS: • Excessive crying • Irritability • Shyness and fears OTHERS"
+      },
+      "source_text": "INICAL PRESENTATION PHYSICAL EXAMINATION: • Height and weight, • Head circumference, • Vision and hearing • Any noticeable physical anomalies (club-foot) or unusual facial appearance • Motor abnormalities (stiffness / spasticity or weakness of limbs, unsteady gait) • Any other problems (heart murmurs, organomegaly) BEHAVIOURAL PROBLEMS: • Hyperactive • Impulsive behaviors • Sleeping and feeding problems • Aggression EMOTIONAL PROBLEMS: • Excessive crying • Irritability • Shyness and fears OTHERS"
+    },
+    {
+      "id": "eb612d31ec404bf83853d54b90de686a5f19b0c2fd7f6ddfaab953036a1aa196",
+      "type": "HAS_CHUNK",
+      "source_id": "section:children-with-developmental-problems-clinical-findings",
+      "source_label": "Section",
+      "target_id": "clinicalchunk:e336c8f4f1d63901b23d8f39",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_child-and-adolescent-developmental-disorders_ff4f028a",
+      "guideline_title": "Child and Adolescent Developmental Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_child-and-adolescent-developmental-disorders_ff4f028a",
+        "guideline_title": "Child and Adolescent Developmental Disorders",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "al delay + impairment compared to peers in intellectual functioning and adaptive skills Speciﬁc speech delay – Only lagging in speech with normal intelligence, hearing and non-verbal communication Autism Spectrum Disorder (ASD) marked impairment in verbal and non-verbal social interactions (being solitary or “in his own world”, poor response to name call and poor eye-to-eye contact) and stereotyped behaviors *in children under 5 years, avoid diagnosis of ID, name it as global developmental delay"
+      },
+      "source_text": "al delay + impairment compared to peers in intellectual functioning and adaptive skills Speciﬁc speech delay – Only lagging in speech with normal intelligence, hearing and non-verbal communication Autism Spectrum Disorder (ASD) marked impairment in verbal and non-verbal social interactions (being solitary or “in his own world”, poor response to name call and poor eye-to-eye contact) and stereotyped behaviors *in children under 5 years, avoid diagnosis of ID, name it as global developmental delay"
+    },
+    {
+      "id": "d09f512dd9d2e7b47169e328ebf242ae191828ee9ba5cbba4695149da4dc3b96",
+      "type": "HAS_CHUNK",
+      "source_id": "section:children-with-developmental-problems-diagnosis",
+      "source_label": "Section",
+      "target_id": "clinicalchunk:e336c8f4f1d63901b23d8f39",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_child-and-adolescent-developmental-disorders_ff4f028a",
+      "guideline_title": "Child and Adolescent Developmental Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_child-and-adolescent-developmental-disorders_ff4f028a",
+        "guideline_title": "Child and Adolescent Developmental Disorders",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "al delay + impairment compared to peers in intellectual functioning and adaptive skills Speciﬁc speech delay – Only lagging in speech with normal intelligence, hearing and non-verbal communication Autism Spectrum Disorder (ASD) marked impairment in verbal and non-verbal social interactions (being solitary or “in his own world”, poor response to name call and poor eye-to-eye contact) and stereotyped behaviors *in children under 5 years, avoid diagnosis of ID, name it as global developmental delay"
+      },
+      "source_text": "al delay + impairment compared to peers in intellectual functioning and adaptive skills Speciﬁc speech delay – Only lagging in speech with normal intelligence, hearing and non-verbal communication Autism Spectrum Disorder (ASD) marked impairment in verbal and non-verbal social interactions (being solitary or “in his own world”, poor response to name call and poor eye-to-eye contact) and stereotyped behaviors *in children under 5 years, avoid diagnosis of ID, name it as global developmental delay"
+    },
+    {
+      "id": "992284ed0a23ffd6c42aa381cf8e2aa935f80766550738eabb7962516e2b8231",
+      "type": "HAS_CHUNK",
+      "source_id": "section:children-with-developmental-problems-diagnosis",
+      "source_label": "Section",
+      "target_id": "clinicalchunk:339781829d5716291b5c471e",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_child-and-adolescent-developmental-disorders_ff4f028a",
+      "guideline_title": "Child and Adolescent Developmental Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_child-and-adolescent-developmental-disorders_ff4f028a",
+        "guideline_title": "Child and Adolescent Developmental Disorders",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "epared by national experts of India with feasibility considerations for various levels of healthcare system in the country. These broad guidelines are advisory, and are based on expert opinions and available scientiﬁc evidence. There may be variations in the management of an individual patient based on his/her speciﬁc condition, as decided by the treating physician. There will be no indemnity for direct or indirect consequences. Kindly visit our web portal (stw.icmr.org.in) for more information."
+      },
+      "source_text": "epared by national experts of India with feasibility considerations for various levels of healthcare system in the country. These broad guidelines are advisory, and are based on expert opinions and available scientiﬁc evidence. There may be variations in the management of an individual patient based on his/her speciﬁc condition, as decided by the treating physician. There will be no indemnity for direct or indirect consequences. Kindly visit our web portal (stw.icmr.org.in) for more information."
+    },
+    {
+      "id": "0a1d3f23ec472faaf437b999a07b514836b645fc61f121fdb091605fd1940f26",
+      "type": "SUPPORTED_BY",
+      "source_id": "icd10code:f70",
+      "source_label": "ICD10Code",
+      "target_id": "clinicalchunk:a5e04b280db50e3ba65355f4",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_child-and-adolescent-developmental-disorders_ff4f028a",
+      "guideline_title": "Child and Adolescent Developmental Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_child-and-adolescent-developmental-disorders_ff4f028a",
+        "guideline_title": "Child and Adolescent Developmental Disorders",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "ICD10-F70-89"
+      },
+      "source_text": "ICD10-F70-89"
+    },
+    {
+      "id": "3e366f8225e8f82a9a3b63f2d6bc8976d97d777f16ca7eeda7f260a4cc894ff1",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:a5e04b280db50e3ba65355f4",
+      "source_label": "ClinicalChunk",
+      "target_id": "icd10code:f70",
+      "target_label": "ICD10Code",
+      "document_id": "ICMR_STW_child-and-adolescent-developmental-disorders_ff4f028a",
+      "guideline_title": "Child and Adolescent Developmental Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_child-and-adolescent-developmental-disorders_ff4f028a",
+        "guideline_title": "Child and Adolescent Developmental Disorders",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "ICD10-F70-89"
+      },
+      "source_text": "ICD10-F70-89"
+    },
+    {
+      "id": "9ca1275e2700d8d87483ccd127349f0443eadf8b81d9a2bc6b99fc8752baeb52",
+      "type": "MENTIONS",
+      "source_id": "disease:children-with-developmental-problems",
+      "source_label": "Disease",
+      "target_id": "icd10code:f70",
+      "target_label": "ICD10Code",
+      "document_id": "ICMR_STW_child-and-adolescent-developmental-disorders_ff4f028a",
+      "guideline_title": "Child and Adolescent Developmental Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_child-and-adolescent-developmental-disorders_ff4f028a",
+        "guideline_title": "Child and Adolescent Developmental Disorders",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "ICD10-F70-89"
+      },
+      "source_text": "ICD10-F70-89"
+    },
+    {
+      "id": "19baa559a2de044f67948b6c40d8ac2d18bdc292a86957b06257a517e978491b",
+      "type": "SUPPORTED_BY",
+      "source_id": "disease:epilepsy",
+      "source_label": "Disease",
+      "target_id": "clinicalchunk:49f44255052ea1ca2c2c48d3",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_child-and-adolescent-developmental-disorders_ff4f028a",
+      "guideline_title": "Child and Adolescent Developmental Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_child-and-adolescent-developmental-disorders_ff4f028a",
+        "guideline_title": "Child and Adolescent Developmental Disorders",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Manage comorbid physical health problems (like epilepsy, visual /hearing impairment, locomotor/ orthopaedic problems)"
+      },
+      "source_text": "Manage comorbid physical health problems (like epilepsy, visual /hearing impairment, locomotor/ orthopaedic problems)"
+    },
+    {
+      "id": "db6ef70975abc37732f6b16ed2e482e5b67b27644099ff2118e853b1efafefa2",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:49f44255052ea1ca2c2c48d3",
+      "source_label": "ClinicalChunk",
+      "target_id": "disease:epilepsy",
+      "target_label": "Disease",
+      "document_id": "ICMR_STW_child-and-adolescent-developmental-disorders_ff4f028a",
+      "guideline_title": "Child and Adolescent Developmental Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_child-and-adolescent-developmental-disorders_ff4f028a",
+        "guideline_title": "Child and Adolescent Developmental Disorders",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Manage comorbid physical health problems (like epilepsy, visual /hearing impairment, locomotor/ orthopaedic problems)"
+      },
+      "source_text": "Manage comorbid physical health problems (like epilepsy, visual /hearing impairment, locomotor/ orthopaedic problems)"
+    },
+    {
+      "id": "d52c15bfe179a13f67f06328011e266b18449aa529b90aa036e2979084bfd4d2",
+      "type": "SUPPORTED_BY",
+      "source_id": "referralcriteria:severe-or-multiple-developmental",
+      "source_label": "ReferralCriteria",
+      "target_id": "clinicalchunk:804770b08c006035947d3cd8",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_child-and-adolescent-developmental-disorders_ff4f028a",
+      "guideline_title": "Child and Adolescent Developmental Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_child-and-adolescent-developmental-disorders_ff4f028a",
+        "guideline_title": "Child and Adolescent Developmental Disorders",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Severe or multiple developmental"
+      },
+      "source_text": "• Severe or multiple developmental"
+    },
+    {
+      "id": "5b7cbadc209e4b205daf3fcf05bfded3bb2872dd113a454f3731acc63f19bace",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:804770b08c006035947d3cd8",
+      "source_label": "ClinicalChunk",
+      "target_id": "referralcriteria:severe-or-multiple-developmental",
+      "target_label": "ReferralCriteria",
+      "document_id": "ICMR_STW_child-and-adolescent-developmental-disorders_ff4f028a",
+      "guideline_title": "Child and Adolescent Developmental Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_child-and-adolescent-developmental-disorders_ff4f028a",
+        "guideline_title": "Child and Adolescent Developmental Disorders",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Severe or multiple developmental"
+      },
+      "source_text": "• Severe or multiple developmental"
+    },
+    {
+      "id": "b156889694db0466d261664df2dad098b3dc380f283ac2a7a8ef8bbca9c87cbb",
+      "type": "REFER_IF",
+      "source_id": "disease:children-with-developmental-problems",
+      "source_label": "Disease",
+      "target_id": "referralcriteria:severe-or-multiple-developmental",
+      "target_label": "ReferralCriteria",
+      "document_id": "ICMR_STW_child-and-adolescent-developmental-disorders_ff4f028a",
+      "guideline_title": "Child and Adolescent Developmental Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_child-and-adolescent-developmental-disorders_ff4f028a",
+        "guideline_title": "Child and Adolescent Developmental Disorders",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Severe or multiple developmental"
+      },
+      "source_text": "• Severe or multiple developmental"
+    },
+    {
+      "id": "f78001c31701bd00d4da4d33d8cd40fc3ff72c3215b1b0b79905223f404bd884",
+      "type": "SUPPORTED_BY",
+      "source_id": "referralcriteria:history-of-regression-loss-of",
+      "source_label": "ReferralCriteria",
+      "target_id": "clinicalchunk:804770b08c006035947d3cd8",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_child-and-adolescent-developmental-disorders_ff4f028a",
+      "guideline_title": "Child and Adolescent Developmental Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_child-and-adolescent-developmental-disorders_ff4f028a",
+        "guideline_title": "Child and Adolescent Developmental Disorders",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• History of regression ( loss of"
+      },
+      "source_text": "• History of regression ( loss of"
+    },
+    {
+      "id": "21a9dcfbeea9d4005fc29b12a47cc14f701599b6d1b21bc9a7ffa1c5fe087f7a",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:804770b08c006035947d3cd8",
+      "source_label": "ClinicalChunk",
+      "target_id": "referralcriteria:history-of-regression-loss-of",
+      "target_label": "ReferralCriteria",
+      "document_id": "ICMR_STW_child-and-adolescent-developmental-disorders_ff4f028a",
+      "guideline_title": "Child and Adolescent Developmental Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_child-and-adolescent-developmental-disorders_ff4f028a",
+        "guideline_title": "Child and Adolescent Developmental Disorders",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• History of regression ( loss of"
+      },
+      "source_text": "• History of regression ( loss of"
+    },
+    {
+      "id": "41995976990296240a7e8a1747a447a28fc6dd73aca3146696dc3743b6537d72",
+      "type": "REFER_IF",
+      "source_id": "disease:children-with-developmental-problems",
+      "source_label": "Disease",
+      "target_id": "referralcriteria:history-of-regression-loss-of",
+      "target_label": "ReferralCriteria",
+      "document_id": "ICMR_STW_child-and-adolescent-developmental-disorders_ff4f028a",
+      "guideline_title": "Child and Adolescent Developmental Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_child-and-adolescent-developmental-disorders_ff4f028a",
+        "guideline_title": "Child and Adolescent Developmental Disorders",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• History of regression ( loss of"
+      },
+      "source_text": "• History of regression ( loss of"
+    },
+    {
+      "id": "7c0d51f70d29ddaf79475a40cbd57f26c4a9e7207904ceffadc52a26ee234055",
+      "type": "SUPPORTED_BY",
+      "source_id": "referralcriteria:definite-family-history-of",
+      "source_label": "ReferralCriteria",
+      "target_id": "clinicalchunk:804770b08c006035947d3cd8",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_child-and-adolescent-developmental-disorders_ff4f028a",
+      "guideline_title": "Child and Adolescent Developmental Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_child-and-adolescent-developmental-disorders_ff4f028a",
+        "guideline_title": "Child and Adolescent Developmental Disorders",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Deﬁnite family history of"
+      },
+      "source_text": "• Deﬁnite family history of"
+    },
+    {
+      "id": "83392cdc9ea02d8ca0b042d00ed44ad3e5cf557e4ad7df67d9d68b361d11a9f5",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:804770b08c006035947d3cd8",
+      "source_label": "ClinicalChunk",
+      "target_id": "referralcriteria:definite-family-history-of",
+      "target_label": "ReferralCriteria",
+      "document_id": "ICMR_STW_child-and-adolescent-developmental-disorders_ff4f028a",
+      "guideline_title": "Child and Adolescent Developmental Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_child-and-adolescent-developmental-disorders_ff4f028a",
+        "guideline_title": "Child and Adolescent Developmental Disorders",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Deﬁnite family history of"
+      },
+      "source_text": "• Deﬁnite family history of"
+    },
+    {
+      "id": "75375bdfb5ed162744e56c83ebf80d2b42f12676e1b966be955d7bd7cfb8eded",
+      "type": "REFER_IF",
+      "source_id": "disease:children-with-developmental-problems",
+      "source_label": "Disease",
+      "target_id": "referralcriteria:definite-family-history-of",
+      "target_label": "ReferralCriteria",
+      "document_id": "ICMR_STW_child-and-adolescent-developmental-disorders_ff4f028a",
+      "guideline_title": "Child and Adolescent Developmental Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_child-and-adolescent-developmental-disorders_ff4f028a",
+        "guideline_title": "Child and Adolescent Developmental Disorders",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Deﬁnite family history of"
+      },
+      "source_text": "• Deﬁnite family history of"
+    },
+    {
+      "id": "134f2064252a8ad9c65c6562dd208d515bb5eee424adc9025f6ecff3e4f8d9ee",
+      "type": "SUPPORTED_BY",
+      "source_id": "clinicalfinding:height-and-weight",
+      "source_label": "ClinicalFinding",
+      "target_id": "clinicalchunk:c534920e81772c3dec0e83c9",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_child-and-adolescent-developmental-disorders_ff4f028a",
+      "guideline_title": "Child and Adolescent Developmental Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_child-and-adolescent-developmental-disorders_ff4f028a",
+        "guideline_title": "Child and Adolescent Developmental Disorders",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Height and weight,"
+      },
+      "source_text": "• Height and weight,"
+    },
+    {
+      "id": "eee36172d3486876cdcbf131bd8cbac1a40496fc61b01e9397d60b5af639fd8b",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:c534920e81772c3dec0e83c9",
+      "source_label": "ClinicalChunk",
+      "target_id": "clinicalfinding:height-and-weight",
+      "target_label": "ClinicalFinding",
+      "document_id": "ICMR_STW_child-and-adolescent-developmental-disorders_ff4f028a",
+      "guideline_title": "Child and Adolescent Developmental Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_child-and-adolescent-developmental-disorders_ff4f028a",
+        "guideline_title": "Child and Adolescent Developmental Disorders",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Height and weight,"
+      },
+      "source_text": "• Height and weight,"
+    },
+    {
+      "id": "832bb9a232c5cd5499fe6a83fd5cb125b022172e6ecb3af399c37d267d7f16df",
+      "type": "HAS_FINDING",
+      "source_id": "disease:children-with-developmental-problems",
+      "source_label": "Disease",
+      "target_id": "clinicalfinding:height-and-weight",
+      "target_label": "ClinicalFinding",
+      "document_id": "ICMR_STW_child-and-adolescent-developmental-disorders_ff4f028a",
+      "guideline_title": "Child and Adolescent Developmental Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_child-and-adolescent-developmental-disorders_ff4f028a",
+        "guideline_title": "Child and Adolescent Developmental Disorders",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Height and weight,"
+      },
+      "source_text": "• Height and weight,"
+    },
+    {
+      "id": "b248aa83bf3177eb4f59256702acdde225c27719b52c5fa8f92645f52724b6a2",
+      "type": "SUPPORTED_BY",
+      "source_id": "clinicalfinding:head-circumference",
+      "source_label": "ClinicalFinding",
+      "target_id": "clinicalchunk:c534920e81772c3dec0e83c9",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_child-and-adolescent-developmental-disorders_ff4f028a",
+      "guideline_title": "Child and Adolescent Developmental Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_child-and-adolescent-developmental-disorders_ff4f028a",
+        "guideline_title": "Child and Adolescent Developmental Disorders",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Head circumference,"
+      },
+      "source_text": "• Head circumference,"
+    },
+    {
+      "id": "844a3c4265cd000c0aa5ecbe1592076fbd66dd6882217b2f0691838035dae5a6",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:c534920e81772c3dec0e83c9",
+      "source_label": "ClinicalChunk",
+      "target_id": "clinicalfinding:head-circumference",
+      "target_label": "ClinicalFinding",
+      "document_id": "ICMR_STW_child-and-adolescent-developmental-disorders_ff4f028a",
+      "guideline_title": "Child and Adolescent Developmental Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_child-and-adolescent-developmental-disorders_ff4f028a",
+        "guideline_title": "Child and Adolescent Developmental Disorders",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Head circumference,"
+      },
+      "source_text": "• Head circumference,"
+    },
+    {
+      "id": "e0a13574754b17b6313d2944b81bbe9a5d6cb7b211f5fb25bb257047cbaeece8",
+      "type": "HAS_FINDING",
+      "source_id": "disease:children-with-developmental-problems",
+      "source_label": "Disease",
+      "target_id": "clinicalfinding:head-circumference",
+      "target_label": "ClinicalFinding",
+      "document_id": "ICMR_STW_child-and-adolescent-developmental-disorders_ff4f028a",
+      "guideline_title": "Child and Adolescent Developmental Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_child-and-adolescent-developmental-disorders_ff4f028a",
+        "guideline_title": "Child and Adolescent Developmental Disorders",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Head circumference,"
+      },
+      "source_text": "• Head circumference,"
+    },
+    {
+      "id": "c8370d5ba5c494fed723f4781f7776fd957318c59601fb8f812032dd857e5197",
+      "type": "SUPPORTED_BY",
+      "source_id": "clinicalfinding:vision-and-hearing",
+      "source_label": "ClinicalFinding",
+      "target_id": "clinicalchunk:c534920e81772c3dec0e83c9",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_child-and-adolescent-developmental-disorders_ff4f028a",
+      "guideline_title": "Child and Adolescent Developmental Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_child-and-adolescent-developmental-disorders_ff4f028a",
+        "guideline_title": "Child and Adolescent Developmental Disorders",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Vision and hearing"
+      },
+      "source_text": "• Vision and hearing"
+    },
+    {
+      "id": "cf78a6f067f1a75cbdfb42d09f46bae905a42d5c0b9864434f21404cd46ed84e",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:c534920e81772c3dec0e83c9",
+      "source_label": "ClinicalChunk",
+      "target_id": "clinicalfinding:vision-and-hearing",
+      "target_label": "ClinicalFinding",
+      "document_id": "ICMR_STW_child-and-adolescent-developmental-disorders_ff4f028a",
+      "guideline_title": "Child and Adolescent Developmental Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_child-and-adolescent-developmental-disorders_ff4f028a",
+        "guideline_title": "Child and Adolescent Developmental Disorders",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Vision and hearing"
+      },
+      "source_text": "• Vision and hearing"
+    },
+    {
+      "id": "8424e71781b9b5412dbb864ab92c3b4858e10d68d39b4cee6790b4e934c7f0f4",
+      "type": "HAS_FINDING",
+      "source_id": "disease:children-with-developmental-problems",
+      "source_label": "Disease",
+      "target_id": "clinicalfinding:vision-and-hearing",
+      "target_label": "ClinicalFinding",
+      "document_id": "ICMR_STW_child-and-adolescent-developmental-disorders_ff4f028a",
+      "guideline_title": "Child and Adolescent Developmental Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_child-and-adolescent-developmental-disorders_ff4f028a",
+        "guideline_title": "Child and Adolescent Developmental Disorders",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Vision and hearing"
+      },
+      "source_text": "• Vision and hearing"
+    },
+    {
+      "id": "caa1bae0d191e1ce40ffa8bf1597dc18086c64456e39c0ee234cae60af8a02e9",
+      "type": "SUPPORTED_BY",
+      "source_id": "clinicalfinding:any-noticeable-physical-anomalies",
+      "source_label": "ClinicalFinding",
+      "target_id": "clinicalchunk:c534920e81772c3dec0e83c9",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_child-and-adolescent-developmental-disorders_ff4f028a",
+      "guideline_title": "Child and Adolescent Developmental Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_child-and-adolescent-developmental-disorders_ff4f028a",
+        "guideline_title": "Child and Adolescent Developmental Disorders",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Any noticeable physical anomalies"
+      },
+      "source_text": "• Any noticeable physical anomalies"
+    },
+    {
+      "id": "00633b687009b3e62f7c012c7333113da10044d6b00fb940742ad7ec8065d876",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:c534920e81772c3dec0e83c9",
+      "source_label": "ClinicalChunk",
+      "target_id": "clinicalfinding:any-noticeable-physical-anomalies",
+      "target_label": "ClinicalFinding",
+      "document_id": "ICMR_STW_child-and-adolescent-developmental-disorders_ff4f028a",
+      "guideline_title": "Child and Adolescent Developmental Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_child-and-adolescent-developmental-disorders_ff4f028a",
+        "guideline_title": "Child and Adolescent Developmental Disorders",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Any noticeable physical anomalies"
+      },
+      "source_text": "• Any noticeable physical anomalies"
+    },
+    {
+      "id": "e3331c881c05f8020431eb10d26d61becc08ceef324c90e94124cb958f7073a1",
+      "type": "HAS_FINDING",
+      "source_id": "disease:children-with-developmental-problems",
+      "source_label": "Disease",
+      "target_id": "clinicalfinding:any-noticeable-physical-anomalies",
+      "target_label": "ClinicalFinding",
+      "document_id": "ICMR_STW_child-and-adolescent-developmental-disorders_ff4f028a",
+      "guideline_title": "Child and Adolescent Developmental Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_child-and-adolescent-developmental-disorders_ff4f028a",
+        "guideline_title": "Child and Adolescent Developmental Disorders",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Any noticeable physical anomalies"
+      },
+      "source_text": "• Any noticeable physical anomalies"
+    },
+    {
+      "id": "b9de370563ac57a97378908a91caa886b08d4e235f652656229ee7cbf0947e4a",
+      "type": "SUPPORTED_BY",
+      "source_id": "clinicalfinding:motor-abnormalities-stiffness-spasticity",
+      "source_label": "ClinicalFinding",
+      "target_id": "clinicalchunk:c534920e81772c3dec0e83c9",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_child-and-adolescent-developmental-disorders_ff4f028a",
+      "guideline_title": "Child and Adolescent Developmental Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_child-and-adolescent-developmental-disorders_ff4f028a",
+        "guideline_title": "Child and Adolescent Developmental Disorders",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Motor abnormalities (stiffness / spasticity"
+      },
+      "source_text": "• Motor abnormalities (stiffness / spasticity"
+    },
+    {
+      "id": "a8509e8df91aa3fd2cf322a802db5a78b20d6a64e88fad2e3d0cc3d734439e11",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:c534920e81772c3dec0e83c9",
+      "source_label": "ClinicalChunk",
+      "target_id": "clinicalfinding:motor-abnormalities-stiffness-spasticity",
+      "target_label": "ClinicalFinding",
+      "document_id": "ICMR_STW_child-and-adolescent-developmental-disorders_ff4f028a",
+      "guideline_title": "Child and Adolescent Developmental Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_child-and-adolescent-developmental-disorders_ff4f028a",
+        "guideline_title": "Child and Adolescent Developmental Disorders",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Motor abnormalities (stiffness / spasticity"
+      },
+      "source_text": "• Motor abnormalities (stiffness / spasticity"
+    },
+    {
+      "id": "ee0e3fd7beca85122886a1c320c6395e6a00f418ac0b62a20d796c49aa6dccf6",
+      "type": "HAS_FINDING",
+      "source_id": "disease:children-with-developmental-problems",
+      "source_label": "Disease",
+      "target_id": "clinicalfinding:motor-abnormalities-stiffness-spasticity",
+      "target_label": "ClinicalFinding",
+      "document_id": "ICMR_STW_child-and-adolescent-developmental-disorders_ff4f028a",
+      "guideline_title": "Child and Adolescent Developmental Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_child-and-adolescent-developmental-disorders_ff4f028a",
+        "guideline_title": "Child and Adolescent Developmental Disorders",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Motor abnormalities (stiffness / spasticity"
+      },
+      "source_text": "• Motor abnormalities (stiffness / spasticity"
+    },
+    {
+      "id": "fb46c3c608928b1a84ccda9e63a80ca19ad052fe9b68f7343c751c68f1c7b0ed",
+      "type": "SUPPORTED_BY",
+      "source_id": "symptom:weakness",
+      "source_label": "Symptom",
+      "target_id": "clinicalchunk:c534920e81772c3dec0e83c9",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_child-and-adolescent-developmental-disorders_ff4f028a",
+      "guideline_title": "Child and Adolescent Developmental Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_child-and-adolescent-developmental-disorders_ff4f028a",
+        "guideline_title": "Child and Adolescent Developmental Disorders",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "or weakness of limbs, unsteady gait)"
+      },
+      "source_text": "or weakness of limbs, unsteady gait)"
+    },
+    {
+      "id": "0ba37262a8b2c7544609a8b9fbe9923e47a7d7e5f04923a35d097f1adc121359",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:c534920e81772c3dec0e83c9",
+      "source_label": "ClinicalChunk",
+      "target_id": "symptom:weakness",
+      "target_label": "Symptom",
+      "document_id": "ICMR_STW_child-and-adolescent-developmental-disorders_ff4f028a",
+      "guideline_title": "Child and Adolescent Developmental Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_child-and-adolescent-developmental-disorders_ff4f028a",
+        "guideline_title": "Child and Adolescent Developmental Disorders",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "or weakness of limbs, unsteady gait)"
+      },
+      "source_text": "or weakness of limbs, unsteady gait)"
+    },
+    {
+      "id": "9975326e3e0c4f936b659ce14cd1fc49bc8595f1fdd72691a61fc875658db6fa",
+      "type": "HAS_SYMPTOM",
+      "source_id": "disease:children-with-developmental-problems",
+      "source_label": "Disease",
+      "target_id": "symptom:weakness",
+      "target_label": "Symptom",
+      "document_id": "ICMR_STW_child-and-adolescent-developmental-disorders_ff4f028a",
+      "guideline_title": "Child and Adolescent Developmental Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_child-and-adolescent-developmental-disorders_ff4f028a",
+        "guideline_title": "Child and Adolescent Developmental Disorders",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "or weakness of limbs, unsteady gait)"
+      },
+      "source_text": "or weakness of limbs, unsteady gait)"
+    },
+    {
+      "id": "1e6cf3ce42d8f04a8565ddc1f75069ff5b287e288749874d4d944af6ee680eee",
+      "type": "SUPPORTED_BY",
+      "source_id": "clinicalfinding:any-other-problems-heart-murmurs",
+      "source_label": "ClinicalFinding",
+      "target_id": "clinicalchunk:c534920e81772c3dec0e83c9",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_child-and-adolescent-developmental-disorders_ff4f028a",
+      "guideline_title": "Child and Adolescent Developmental Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_child-and-adolescent-developmental-disorders_ff4f028a",
+        "guideline_title": "Child and Adolescent Developmental Disorders",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Any other problems (heart murmurs,"
+      },
+      "source_text": "• Any other problems (heart murmurs,"
+    },
+    {
+      "id": "e22f026d8c711e540da0e3310daf8246423ba928c2d0deb0635cea993503b272",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:c534920e81772c3dec0e83c9",
+      "source_label": "ClinicalChunk",
+      "target_id": "clinicalfinding:any-other-problems-heart-murmurs",
+      "target_label": "ClinicalFinding",
+      "document_id": "ICMR_STW_child-and-adolescent-developmental-disorders_ff4f028a",
+      "guideline_title": "Child and Adolescent Developmental Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_child-and-adolescent-developmental-disorders_ff4f028a",
+        "guideline_title": "Child and Adolescent Developmental Disorders",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Any other problems (heart murmurs,"
+      },
+      "source_text": "• Any other problems (heart murmurs,"
+    },
+    {
+      "id": "821fa2065ce613faaff06c32c15a1a9eb0ac101e1f48d3704d9e8f56317f679c",
+      "type": "HAS_FINDING",
+      "source_id": "disease:children-with-developmental-problems",
+      "source_label": "Disease",
+      "target_id": "clinicalfinding:any-other-problems-heart-murmurs",
+      "target_label": "ClinicalFinding",
+      "document_id": "ICMR_STW_child-and-adolescent-developmental-disorders_ff4f028a",
+      "guideline_title": "Child and Adolescent Developmental Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_child-and-adolescent-developmental-disorders_ff4f028a",
+        "guideline_title": "Child and Adolescent Developmental Disorders",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Any other problems (heart murmurs,"
+      },
+      "source_text": "• Any other problems (heart murmurs,"
+    },
+    {
+      "id": "26fb3e152b84998363aa23d2e295d9a9e0cabc790165399457f76b1062764bee",
+      "type": "SUPPORTED_BY",
+      "source_id": "diagnostictest:co-occuring-severe-behavioral-or",
+      "source_label": "DiagnosticTest",
+      "target_id": "clinicalchunk:e336c8f4f1d63901b23d8f39",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_child-and-adolescent-developmental-disorders_ff4f028a",
+      "guideline_title": "Child and Adolescent Developmental Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_child-and-adolescent-developmental-disorders_ff4f028a",
+        "guideline_title": "Child and Adolescent Developmental Disorders",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Co-occuring severe behavioral or"
+      },
+      "source_text": "• Co-occuring severe behavioral or"
+    },
+    {
+      "id": "d664b6bdbea9dbb54dd00d7afd7fc22f6ce08d87a8ea68e32dde60b16584bfea",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:e336c8f4f1d63901b23d8f39",
+      "source_label": "ClinicalChunk",
+      "target_id": "diagnostictest:co-occuring-severe-behavioral-or",
+      "target_label": "DiagnosticTest",
+      "document_id": "ICMR_STW_child-and-adolescent-developmental-disorders_ff4f028a",
+      "guideline_title": "Child and Adolescent Developmental Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_child-and-adolescent-developmental-disorders_ff4f028a",
+        "guideline_title": "Child and Adolescent Developmental Disorders",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Co-occuring severe behavioral or"
+      },
+      "source_text": "• Co-occuring severe behavioral or"
+    },
+    {
+      "id": "81cb35e5574754fb6094c01c11754683f031d8a759b4490c0206a3605499a4c0",
+      "type": "DIAGNOSED_BY",
+      "source_id": "disease:children-with-developmental-problems",
+      "source_label": "Disease",
+      "target_id": "diagnostictest:co-occuring-severe-behavioral-or",
+      "target_label": "DiagnosticTest",
+      "document_id": "ICMR_STW_child-and-adolescent-developmental-disorders_ff4f028a",
+      "guideline_title": "Child and Adolescent Developmental Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_child-and-adolescent-developmental-disorders_ff4f028a",
+        "guideline_title": "Child and Adolescent Developmental Disorders",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Co-occuring severe behavioral or"
+      },
+      "source_text": "• Co-occuring severe behavioral or"
+    },
+    {
+      "id": "31b5e6d61dd2423f55e5d4e153bc5dc575be8a4d2a5a4c1dd9f5c93e3cb74f40",
+      "type": "SUPPORTED_BY",
+      "source_id": "diagnostictest:suspected-case-of-asd",
+      "source_label": "DiagnosticTest",
+      "target_id": "clinicalchunk:e336c8f4f1d63901b23d8f39",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_child-and-adolescent-developmental-disorders_ff4f028a",
+      "guideline_title": "Child and Adolescent Developmental Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_child-and-adolescent-developmental-disorders_ff4f028a",
+        "guideline_title": "Child and Adolescent Developmental Disorders",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Suspected case of ASD"
+      },
+      "source_text": "• Suspected case of ASD"
+    },
+    {
+      "id": "3ed621635d93200268676942e7cdedf362bbf0f0b1d826ce9166d102337a12b5",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:e336c8f4f1d63901b23d8f39",
+      "source_label": "ClinicalChunk",
+      "target_id": "diagnostictest:suspected-case-of-asd",
+      "target_label": "DiagnosticTest",
+      "document_id": "ICMR_STW_child-and-adolescent-developmental-disorders_ff4f028a",
+      "guideline_title": "Child and Adolescent Developmental Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_child-and-adolescent-developmental-disorders_ff4f028a",
+        "guideline_title": "Child and Adolescent Developmental Disorders",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Suspected case of ASD"
+      },
+      "source_text": "• Suspected case of ASD"
+    },
+    {
+      "id": "9da43b0a250393fe5ebd5d73aa396eaa34025b96e145231973651dbf58c25c88",
+      "type": "DIAGNOSED_BY",
+      "source_id": "disease:children-with-developmental-problems",
+      "source_label": "Disease",
+      "target_id": "diagnostictest:suspected-case-of-asd",
+      "target_label": "DiagnosticTest",
+      "document_id": "ICMR_STW_child-and-adolescent-developmental-disorders_ff4f028a",
+      "guideline_title": "Child and Adolescent Developmental Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_child-and-adolescent-developmental-disorders_ff4f028a",
+        "guideline_title": "Child and Adolescent Developmental Disorders",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Suspected case of ASD"
+      },
+      "source_text": "• Suspected case of ASD"
+    },
+    {
+      "id": "67461cdd8e1f908439b4716112f4126e65fa19667b4ca02206caefcdae973823",
+      "type": "SUPPORTED_BY",
+      "source_id": "diagnostictest:suspected-sld",
+      "source_label": "DiagnosticTest",
+      "target_id": "clinicalchunk:e336c8f4f1d63901b23d8f39",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_child-and-adolescent-developmental-disorders_ff4f028a",
+      "guideline_title": "Child and Adolescent Developmental Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_child-and-adolescent-developmental-disorders_ff4f028a",
+        "guideline_title": "Child and Adolescent Developmental Disorders",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Suspected SLD"
+      },
+      "source_text": "• Suspected SLD"
+    },
+    {
+      "id": "ec5cf76390ae75e19660b2ab0dc2351ec1e47c059451a86f89fcfa48d4ac96bc",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:e336c8f4f1d63901b23d8f39",
+      "source_label": "ClinicalChunk",
+      "target_id": "diagnostictest:suspected-sld",
+      "target_label": "DiagnosticTest",
+      "document_id": "ICMR_STW_child-and-adolescent-developmental-disorders_ff4f028a",
+      "guideline_title": "Child and Adolescent Developmental Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_child-and-adolescent-developmental-disorders_ff4f028a",
+        "guideline_title": "Child and Adolescent Developmental Disorders",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Suspected SLD"
+      },
+      "source_text": "• Suspected SLD"
+    },
+    {
+      "id": "8739f430795b60a93e2d57efa28761403af86cd5313a55508aa83a33980216c0",
+      "type": "DIAGNOSED_BY",
+      "source_id": "disease:children-with-developmental-problems",
+      "source_label": "Disease",
+      "target_id": "diagnostictest:suspected-sld",
+      "target_label": "DiagnosticTest",
+      "document_id": "ICMR_STW_child-and-adolescent-developmental-disorders_ff4f028a",
+      "guideline_title": "Child and Adolescent Developmental Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_child-and-adolescent-developmental-disorders_ff4f028a",
+        "guideline_title": "Child and Adolescent Developmental Disorders",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Suspected SLD"
+      },
+      "source_text": "• Suspected SLD"
+    },
+    {
+      "id": "10d1d414e425031882287a4dccdf9201be7a88fb17485ee9fe0c0efbcef18ed8",
+      "type": "SUPPORTED_BY",
+      "source_id": "diagnostictest:genetic-counselling",
+      "source_label": "DiagnosticTest",
+      "target_id": "clinicalchunk:e336c8f4f1d63901b23d8f39",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_child-and-adolescent-developmental-disorders_ff4f028a",
+      "guideline_title": "Child and Adolescent Developmental Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_child-and-adolescent-developmental-disorders_ff4f028a",
+        "guideline_title": "Child and Adolescent Developmental Disorders",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Genetic counselling"
+      },
+      "source_text": "• Genetic counselling"
+    },
+    {
+      "id": "1b75f13c4296759082aee9570308190027471179c0bee4bdcb1d5daef3d80cda",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:e336c8f4f1d63901b23d8f39",
+      "source_label": "ClinicalChunk",
+      "target_id": "diagnostictest:genetic-counselling",
+      "target_label": "DiagnosticTest",
+      "document_id": "ICMR_STW_child-and-adolescent-developmental-disorders_ff4f028a",
+      "guideline_title": "Child and Adolescent Developmental Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_child-and-adolescent-developmental-disorders_ff4f028a",
+        "guideline_title": "Child and Adolescent Developmental Disorders",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Genetic counselling"
+      },
+      "source_text": "• Genetic counselling"
+    },
+    {
+      "id": "2bb5b97e9935628e67197edc9d796369b9d2b307bd67617305387a5e9acc0ceb",
+      "type": "DIAGNOSED_BY",
+      "source_id": "disease:children-with-developmental-problems",
+      "source_label": "Disease",
+      "target_id": "diagnostictest:genetic-counselling",
+      "target_label": "DiagnosticTest",
+      "document_id": "ICMR_STW_child-and-adolescent-developmental-disorders_ff4f028a",
+      "guideline_title": "Child and Adolescent Developmental Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_child-and-adolescent-developmental-disorders_ff4f028a",
+        "guideline_title": "Child and Adolescent Developmental Disorders",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Genetic counselling"
+      },
+      "source_text": "• Genetic counselling"
+    },
+    {
+      "id": "a52456cbfaab0844b0a3427d594b6dab84f4636b60ecc1639030cb0794d54c25",
+      "type": "SUPPORTED_BY",
+      "source_id": "treatment:physiotherapy",
+      "source_label": "Treatment",
+      "target_id": "clinicalchunk:e336c8f4f1d63901b23d8f39",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_child-and-adolescent-developmental-disorders_ff4f028a",
+      "guideline_title": "Child and Adolescent Developmental Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_child-and-adolescent-developmental-disorders_ff4f028a",
+        "guideline_title": "Child and Adolescent Developmental Disorders",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Speech therapy or physiotherapy"
+      },
+      "source_text": "Speech therapy or physiotherapy"
+    },
+    {
+      "id": "a1104ca5053d07bce801ce4e7bc42b8b5d3fa059c10379e85b14920fdbc8c2d1",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:e336c8f4f1d63901b23d8f39",
+      "source_label": "ClinicalChunk",
+      "target_id": "treatment:physiotherapy",
+      "target_label": "Treatment",
+      "document_id": "ICMR_STW_child-and-adolescent-developmental-disorders_ff4f028a",
+      "guideline_title": "Child and Adolescent Developmental Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_child-and-adolescent-developmental-disorders_ff4f028a",
+        "guideline_title": "Child and Adolescent Developmental Disorders",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Speech therapy or physiotherapy"
+      },
+      "source_text": "Speech therapy or physiotherapy"
+    },
+    {
+      "id": "007ffd18a173351ae31e610059dfd1ffeccf5c1696b319fd7e71a3f14a621904",
+      "type": "SUPPORTED_BY",
+      "source_id": "diagnostictest:speech-therapy-or-physiotherapy",
+      "source_label": "DiagnosticTest",
+      "target_id": "clinicalchunk:e336c8f4f1d63901b23d8f39",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_child-and-adolescent-developmental-disorders_ff4f028a",
+      "guideline_title": "Child and Adolescent Developmental Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_child-and-adolescent-developmental-disorders_ff4f028a",
+        "guideline_title": "Child and Adolescent Developmental Disorders",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Speech therapy or physiotherapy"
+      },
+      "source_text": "• Speech therapy or physiotherapy"
+    },
+    {
+      "id": "07fd6e08ef6a9c27790dbd5211d8a8fbf9d30b6676fa2c8533c01aa893ad1603",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:e336c8f4f1d63901b23d8f39",
+      "source_label": "ClinicalChunk",
+      "target_id": "diagnostictest:speech-therapy-or-physiotherapy",
+      "target_label": "DiagnosticTest",
+      "document_id": "ICMR_STW_child-and-adolescent-developmental-disorders_ff4f028a",
+      "guideline_title": "Child and Adolescent Developmental Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_child-and-adolescent-developmental-disorders_ff4f028a",
+        "guideline_title": "Child and Adolescent Developmental Disorders",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Speech therapy or physiotherapy"
+      },
+      "source_text": "• Speech therapy or physiotherapy"
+    },
+    {
+      "id": "b9231ab7eb03af82af836703d1f51c3c39d3dba92430a260e476855618b22993",
+      "type": "DIAGNOSED_BY",
+      "source_id": "disease:children-with-developmental-problems",
+      "source_label": "Disease",
+      "target_id": "diagnostictest:speech-therapy-or-physiotherapy",
+      "target_label": "DiagnosticTest",
+      "document_id": "ICMR_STW_child-and-adolescent-developmental-disorders_ff4f028a",
+      "guideline_title": "Child and Adolescent Developmental Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_child-and-adolescent-developmental-disorders_ff4f028a",
+        "guideline_title": "Child and Adolescent Developmental Disorders",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Speech therapy or physiotherapy"
+      },
+      "source_text": "• Speech therapy or physiotherapy"
+    },
+    {
+      "id": "bd3d451bc8efcf2b5e53d21ef8d6d0d0bd5a940e8b4d77d241ce4248b938de3f",
+      "type": "SUPPORTED_BY",
+      "source_id": "referralcriteria:issues-refer-to-appropriate-stw",
+      "source_label": "ReferralCriteria",
+      "target_id": "clinicalchunk:d00f59089bf58537d7a281b1",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_child-and-adolescent-developmental-disorders_ff4f028a",
+      "guideline_title": "Child and Adolescent Developmental Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_child-and-adolescent-developmental-disorders_ff4f028a",
+        "guideline_title": "Child and Adolescent Developmental Disorders",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "issues,) – refer to appropriate STW"
+      },
+      "source_text": "issues,) – refer to appropriate STW"
+    },
+    {
+      "id": "d8da764e9c45cc4c438940d2661b9e8a3850a88f6a1fc719f7a2f409cc55074d",
+      "type": "REFER_IF",
+      "source_id": "disease:children-with-developmental-problems",
+      "source_label": "Disease",
+      "target_id": "referralcriteria:issues-refer-to-appropriate-stw",
+      "target_label": "ReferralCriteria",
+      "document_id": "ICMR_STW_child-and-adolescent-developmental-disorders_ff4f028a",
+      "guideline_title": "Child and Adolescent Developmental Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_child-and-adolescent-developmental-disorders_ff4f028a",
+        "guideline_title": "Child and Adolescent Developmental Disorders",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "issues,) – refer to appropriate STW"
+      },
+      "source_text": "issues,) – refer to appropriate STW"
+    },
+    {
+      "id": "25df1b31bceefe733184b962feacec341acaaa76af58221fd8137dea3090be1c",
+      "type": "SUPPORTED_BY",
+      "source_id": "referralcriteria:acquired-skills",
+      "source_label": "ReferralCriteria",
+      "target_id": "clinicalchunk:804770b08c006035947d3cd8",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_child-and-adolescent-developmental-disorders_ff4f028a",
+      "guideline_title": "Child and Adolescent Developmental Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_child-and-adolescent-developmental-disorders_ff4f028a",
+        "guideline_title": "Child and Adolescent Developmental Disorders",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "acquired skills)"
+      },
+      "source_text": "acquired skills)"
+    },
+    {
+      "id": "06d3e7691b694466493e3ae73001a10c31085e19b54b7654081f9e1c6266a6c9",
+      "type": "REFER_IF",
+      "source_id": "disease:children-with-developmental-problems",
+      "source_label": "Disease",
+      "target_id": "referralcriteria:acquired-skills",
+      "target_label": "ReferralCriteria",
+      "document_id": "ICMR_STW_child-and-adolescent-developmental-disorders_ff4f028a",
+      "guideline_title": "Child and Adolescent Developmental Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_child-and-adolescent-developmental-disorders_ff4f028a",
+        "guideline_title": "Child and Adolescent Developmental Disorders",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "acquired skills)"
+      },
+      "source_text": "acquired skills)"
+    },
+    {
+      "id": "337bbeba0d66317bd1b87303a7b1aba10616efe6a58f28b7233c8f6c13baca1f",
+      "type": "SUPPORTED_BY",
+      "source_id": "referralcriteria:developmental-problems-h-o-similar",
+      "source_label": "ReferralCriteria",
+      "target_id": "clinicalchunk:804770b08c006035947d3cd8",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_child-and-adolescent-developmental-disorders_ff4f028a",
+      "guideline_title": "Child and Adolescent Developmental Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_child-and-adolescent-developmental-disorders_ff4f028a",
+        "guideline_title": "Child and Adolescent Developmental Disorders",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "developmental problems (h/o similar"
+      },
+      "source_text": "developmental problems (h/o similar"
+    },
+    {
+      "id": "1b692661b0e5d91c66fda1310f6bf2cf785918aec6d7c280c35d2efafd1d9865",
+      "type": "REFER_IF",
+      "source_id": "disease:children-with-developmental-problems",
+      "source_label": "Disease",
+      "target_id": "referralcriteria:developmental-problems-h-o-similar",
+      "target_label": "ReferralCriteria",
+      "document_id": "ICMR_STW_child-and-adolescent-developmental-disorders_ff4f028a",
+      "guideline_title": "Child and Adolescent Developmental Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_child-and-adolescent-developmental-disorders_ff4f028a",
+        "guideline_title": "Child and Adolescent Developmental Disorders",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "developmental problems (h/o similar"
+      },
+      "source_text": "developmental problems (h/o similar"
+    },
+    {
+      "id": "9a29af168bc161ce406c1fd1d67920f83c24e5cb744c310d6188c1bc5d12995f",
+      "type": "SUPPORTED_BY",
+      "source_id": "referralcriteria:problem-in-the-sibling",
+      "source_label": "ReferralCriteria",
+      "target_id": "clinicalchunk:804770b08c006035947d3cd8",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_child-and-adolescent-developmental-disorders_ff4f028a",
+      "guideline_title": "Child and Adolescent Developmental Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_child-and-adolescent-developmental-disorders_ff4f028a",
+        "guideline_title": "Child and Adolescent Developmental Disorders",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "problem in the sibling)"
+      },
+      "source_text": "problem in the sibling)"
+    },
+    {
+      "id": "f0342f32b54bb0aeae2582f66e62c2b48b497bc650c42c61fac62115585e8ba7",
+      "type": "REFER_IF",
+      "source_id": "disease:children-with-developmental-problems",
+      "source_label": "Disease",
+      "target_id": "referralcriteria:problem-in-the-sibling",
+      "target_label": "ReferralCriteria",
+      "document_id": "ICMR_STW_child-and-adolescent-developmental-disorders_ff4f028a",
+      "guideline_title": "Child and Adolescent Developmental Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_child-and-adolescent-developmental-disorders_ff4f028a",
+        "guideline_title": "Child and Adolescent Developmental Disorders",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "problem in the sibling)"
+      },
+      "source_text": "problem in the sibling)"
+    }
+  ]
+}

@@ -1,0 +1,2906 @@
+{
+  "document_id": "ICMR_STW_stemi_a3022e08",
+  "guideline_title": "STEMI",
+  "source_checksum": "98c6bed931ac43c6721026d26517b608e33079ed817c36e6dfc6920462c5f17f",
+  "extraction_method": "rule_nlp_extracted",
+  "node_count": 45,
+  "relationship_count": 93,
+  "nodes": [
+    {
+      "id": "guideline:stemi",
+      "label": "Guideline",
+      "name": "STEMI",
+      "document_id": "ICMR_STW_stemi_a3022e08",
+      "guideline_title": "STEMI",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_stemi_a3022e08",
+          "guideline_title": "STEMI",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "STEMI"
+        }
+      ],
+      "properties": {
+        "source_url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1768823342_cardiology_1-5.pdf",
+        "original_filename": "ICMR_STW_stemi_a3022e08.pdf",
+        "specialty": "Cardiology"
+      }
+    },
+    {
+      "id": "organization:indian-council-of-medical-research",
+      "label": "Organization",
+      "name": "Indian Council of Medical Research",
+      "document_id": "ICMR_STW_stemi_a3022e08",
+      "guideline_title": "STEMI",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_stemi_a3022e08",
+          "guideline_title": "STEMI",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "© Indian Council of Medical Research and Department of Health Research, Ministry of Health & Family Welfare, Government of India."
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "organization:department-of-health-research",
+      "label": "Organization",
+      "name": "Department of Health Research",
+      "document_id": "ICMR_STW_stemi_a3022e08",
+      "guideline_title": "STEMI",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_stemi_a3022e08",
+          "guideline_title": "STEMI",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Department of Health Research"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "disease:st-elevation-myocardial-infarction-stemi",
+      "label": "Disease",
+      "name": "ST ELEVATION MYOCARDIAL INFARCTION (STEMI)",
+      "document_id": "ICMR_STW_stemi_a3022e08",
+      "guideline_title": "STEMI",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_stemi_a3022e08",
+          "guideline_title": "STEMI",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "ST ELEVATION MYOCARDIAL INFARCTION (STEMI)"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "workflow:st-elevation-myocardial-infarction-stemi",
+      "label": "Workflow",
+      "name": "ST ELEVATION MYOCARDIAL INFARCTION (STEMI)",
+      "document_id": "ICMR_STW_stemi_a3022e08",
+      "guideline_title": "STEMI",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_stemi_a3022e08",
+          "guideline_title": "STEMI",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "ST ELEVATION MYOCARDIAL INFARCTION (STEMI)"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "specialty:cardiology",
+      "label": "Specialty",
+      "name": "Cardiology",
+      "document_id": "ICMR_STW_stemi_a3022e08",
+      "guideline_title": "STEMI",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_stemi_a3022e08",
+          "guideline_title": "STEMI",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "ST ELEVATION MYOCARDIAL INFARCTION (STEMI)"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "section:st-elevation-myocardial-infarction-stemi-management",
+      "label": "Section",
+      "name": "ST ELEVATION MYOCARDIAL INFARCTION (STEMI) — Management",
+      "document_id": "ICMR_STW_stemi_a3022e08",
+      "guideline_title": "STEMI",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_stemi_a3022e08",
+          "guideline_title": "STEMI",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "GENERAL MEASURES"
+        }
+      ],
+      "properties": {
+        "section_type": "Management"
+      }
+    },
+    {
+      "id": "clinicalchunk:5c381c9eaa94a5e8285d4fc6",
+      "label": "ClinicalChunk",
+      "name": "GENERAL MEASURES 1. Admit in ICU equipped with continuous ECG monitoring & defibrillation 2. Routine bio-chemistry and serial cardiac enzymes (troponin) 3. Pain relief by opioid 4. O2 if saturation less than 90% 5. Aspirin 325 mg, Clopidogrel 300 mg and Atorvastatin 80 mg/Rosuvastatin 20-40mg 6. Echocardiography, particularly for mechanical complication PCI INCAPABLE CENTRE A. Tranfer to PCI capable hospital if PCI can be performed within 120 min DURING PROCEDURE 1. Use unfractionated heparin 2. No routine thrombosuction 3. Tackle culprit artery only unless shock 4. DES to be preferred POST PROCEDURE 1. Continue dual antiplatelets for at least 1 year PCI CAPABLE HOSPITAL 1. Proceed for PCI 2. Radial route preferred 3. Preferably within 90 minutes PATIENT WITH STEMI WITHIN 12 HOURS PATIENT WITH STEMI IN 12-24 HOURS PATIENT WITH STEMI AFTER 24 HOURS Transfer to PCI capable hospital immediat",
+      "document_id": "ICMR_STW_stemi_a3022e08",
+      "guideline_title": "STEMI",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_stemi_a3022e08",
+          "guideline_title": "STEMI",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "GENERAL MEASURES 1. Admit in ICU equipped with continuous ECG monitoring & deﬁbrillation 2. Routine bio-chemistry and serial cardiac enzymes (troponin) 3. Pain relief by opioid 4. O2 if saturation less than 90% 5. Aspirin 325 mg, Clopidogrel 300 mg and Atorvastatin 80 mg/Rosuvastatin 20-40mg 6. Echocardiography, particularly for mechanical complication PCI INCAPABLE CENTRE A. Tranfer to PCI capable hospital if PCI can be performed within 120 min DURING PROCEDURE 1. Use unfractionated heparin 2. "
+        }
+      ],
+      "properties": {
+        "text": "GENERAL MEASURES 1. Admit in ICU equipped with continuous ECG monitoring & deﬁbrillation 2. Routine bio-chemistry and serial cardiac enzymes (troponin) 3. Pain relief by opioid 4. O2 if saturation less than 90% 5. Aspirin 325 mg, Clopidogrel 300 mg and Atorvastatin 80 mg/Rosuvastatin 20-40mg 6. Echocardiography, particularly for mechanical complication PCI INCAPABLE CENTRE A. Tranfer to PCI capable hospital if PCI can be performed within 120 min DURING PROCEDURE 1. Use unfractionated heparin 2. No routine thrombosuction 3. Tackle culprit artery only unless shock 4. DES to be preferred POST PROCEDURE 1. Continue dual antiplatelets for at least 1 year PCI CAPABLE HOSPITAL 1. Proceed for PCI 2. Radial route preferred 3. Preferably within 90 minutes PATIENT WITH STEMI WITHIN 12 HOURS PATIENT WITH STEMI IN 12-24 HOURS PATIENT WITH STEMI AFTER 24 HOURS Transfer to PCI capable hospital immediat",
+        "status": "extracted"
+      }
+    },
+    {
+      "id": "clinicalchunk:a2feb9ca43ffe273accfe43d",
+      "label": "ClinicalChunk",
+      "name": "ely Angiography with a view to PCI only if any of following/ Contra indications of angiography: If ongoing pain, thrombolysis and transfer immediately Recurrent anginal pain not controlled by medical therapy Cardiogenic shock Acute LVF Mecahnical complication Dynamic ST-T changes Life threatening ventricular arrhythmias MISSION: LIFELINE Previous intra- cerebral hemorrhage or stroke of unknown etiology Ischemic stroke in last 6 months CNS neoplasm or AV malformation Recent (within 1 month) major trauma/ surgey/ head injury Recent (within 1 month) major GI bleed Known bleeding tendency (except menstrual bleed) Aortic dissection Severe uncontrolled hypertension Standard Treatment Workflow (STW) ST ELEVATION MYOCARDIAL INFARCTION (STEMI) ICD-11-BA41.0 Anti-platelets 1. Aspirin: Loading dose 325 mg followed by 75 mg OD 2. Clopidogrel: Loading dose 300 mg followed 75 mg OD 3. Prasugrel: Loadin",
+      "document_id": "ICMR_STW_stemi_a3022e08",
+      "guideline_title": "STEMI",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_stemi_a3022e08",
+          "guideline_title": "STEMI",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "ely Angiography with a view to PCI only if any of following/ Contra indications of angiography: If ongoing pain, thrombolysis and transfer immediately Recurrent anginal pain not controlled by medical therapy Cardiogenic shock Acute LVF Mecahnical complication Dynamic ST-T changes Life threatening ventricular arrhythmias MISSION: LIFELINE Previous intra- cerebral hemorrhage or stroke of unknown etiology Ischemic stroke in last 6 months CNS neoplasm or AV malformation Recent (within 1 month) major"
+        }
+      ],
+      "properties": {
+        "text": "ely Angiography with a view to PCI only if any of following/ Contra indications of angiography: If ongoing pain, thrombolysis and transfer immediately Recurrent anginal pain not controlled by medical therapy Cardiogenic shock Acute LVF Mecahnical complication Dynamic ST-T changes Life threatening ventricular arrhythmias MISSION: LIFELINE Previous intra- cerebral hemorrhage or stroke of unknown etiology Ischemic stroke in last 6 months CNS neoplasm or AV malformation Recent (within 1 month) major trauma/ surgey/ head injury Recent (within 1 month) major GI bleed Known bleeding tendency (except menstrual bleed) Aortic dissection Severe uncontrolled hypertension Standard Treatment Workﬂow (STW) ST ELEVATION MYOCARDIAL INFARCTION (STEMI) ICD-11-BA41.0 Anti-platelets 1. Aspirin: Loading dose 325 mg followed by 75 mg OD 2. Clopidogrel: Loading dose 300 mg followed 75 mg OD 3. Prasugrel: Loadin",
+        "status": "extracted"
+      }
+    },
+    {
+      "id": "clinicalchunk:6b15069ef66452d3e7c9cfa1",
+      "label": "ClinicalChunk",
+      "name": "g dose 60 mg followed by 10 mg OD 4. Ticagralor: Loading dose 180 mg followed by 90 mg BD Anti-ischemic: Metoprolol: Short acting: 25-100 mg BD Long acting: 25 -100 mg OD Nitrates: Isosorbide mono-nitare 20 to 60 mg in 2 divided dose Nitroglycerine sustained release 2.6 to 6.5 mg BD Nitroglycerine IV 5-25 mcg/ min infusion Lipid lowering agents: High dose Atorvastatin 80 mg OD Rosuvastatin 20-40mg OD Non-statin lipid modifying agents Ace-inhibitor Ramipril 2.5 -10 mg OD Enalapril 2.5 -10mg BD Oxygen: If oxygen saturation below 90% Morphine: Titrated in a dose of 2-4 mg IV every 15 minutes Beta-blocker: Oral beta-blocker if LVEF is less than 40% Anti thrombotics: 1. Unfractionated heparin: Bolus of 60 U/Kg (maximum 5000 U) followed by 12 U/Kg hourly infusion to maintain APTT at 50-70 sec 2. Enoxaparin: 1 mg/Kg SC 12 hrly Thrombolyic Therapy: Tenecteplase 35 mg IV bolus if 60-70 Kg 40 mg I",
+      "document_id": "ICMR_STW_stemi_a3022e08",
+      "guideline_title": "STEMI",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_stemi_a3022e08",
+          "guideline_title": "STEMI",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "g dose 60 mg followed by 10 mg OD 4. Ticagralor: Loading dose 180 mg followed by 90 mg BD Anti-ischemic: Metoprolol: Short acting: 25-100 mg BD Long acting: 25 -100 mg OD Nitrates: Isosorbide mono-nitare 20 to 60 mg in 2 divided dose Nitroglycerine sustained release 2.6 to 6.5 mg BD Nitroglycerine IV 5-25 mcg/ min infusion Lipid lowering agents: High dose Atorvastatin 80 mg OD Rosuvastatin 20-40mg OD Non-statin lipid modifying agents Ace-inhibitor Ramipril 2.5 -10 mg OD Enalapril 2.5 -10mg BD Ox"
+        }
+      ],
+      "properties": {
+        "text": "g dose 60 mg followed by 10 mg OD 4. Ticagralor: Loading dose 180 mg followed by 90 mg BD Anti-ischemic: Metoprolol: Short acting: 25-100 mg BD Long acting: 25 -100 mg OD Nitrates: Isosorbide mono-nitare 20 to 60 mg in 2 divided dose Nitroglycerine sustained release 2.6 to 6.5 mg BD Nitroglycerine IV 5-25 mcg/ min infusion Lipid lowering agents: High dose Atorvastatin 80 mg OD Rosuvastatin 20-40mg OD Non-statin lipid modifying agents Ace-inhibitor Ramipril 2.5 -10 mg OD Enalapril 2.5 -10mg BD Oxygen: If oxygen saturation below 90% Morphine: Titrated in a dose of 2-4 mg IV every 15 minutes Beta-blocker: Oral beta-blocker if LVEF is less than 40% Anti thrombotics: 1. Unfractionated heparin: Bolus of 60 U/Kg (maximum 5000 U) followed by 12 U/Kg hourly infusion to maintain APTT at 50-70 sec 2. Enoxaparin: 1 mg/Kg SC 12 hrly Thrombolyic Therapy: Tenecteplase 35 mg IV bolus if 60-70 Kg 40 mg I",
+        "status": "extracted"
+      }
+    },
+    {
+      "id": "clinicalchunk:bc8ba158ff5f2f3e6bb2e6d7",
+      "label": "ClinicalChunk",
+      "name": "V bolus if 70-80 Kg 45 mg IV bolus if more than 80 Kg Reteplase 10 mg IV bolus, repeat after 30 min Alteplase 15 mg IV bolus followed by 0.75 mg/Kg over 30 min upto 50 Kg weight, then 0.5 mg/Kg over 60 min up to 35 mg Streptokinase 1.5 million units IV over 60 min DRUGS & DOSAGE ABSOLUTE CONTRA-INDICATIONS TO THROMBOLYIC THERAPY: Primary-PCI capable centre EMS or non primary-PCI capable centre PCI possible <120 mins? Yes No Yes No Primary PCI Rescue PCI Preferably <60 mins Preferably 3-24 hours Preferabl y within 30 mins Preferably <90mins (<60 mins) in early presenters Immediate transfer to PCI centre Immediately Immediate transfer to PCI centre Successful fibrinolysis Immediate fibrinolysis STEMI DIAGNOSIS* Coronary angiography *The time point the diagnosis is confirmed with patient history & ECG ideally within 10mins from the First Medical Contract (FMC). All delays are related to FMC. A",
+      "document_id": "ICMR_STW_stemi_a3022e08",
+      "guideline_title": "STEMI",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_stemi_a3022e08",
+          "guideline_title": "STEMI",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "V bolus if 70-80 Kg 45 mg IV bolus if more than 80 Kg Reteplase 10 mg IV bolus, repeat after 30 min Alteplase 15 mg IV bolus followed by 0.75 mg/Kg over 30 min upto 50 Kg weight, then 0.5 mg/Kg over 60 min up to 35 mg Streptokinase 1.5 million units IV over 60 min DRUGS & DOSAGE ABSOLUTE CONTRA-INDICATIONS TO THROMBOLYIC THERAPY: Primary-PCI capable centre EMS or non primary-PCI capable centre PCI possible <120 mins? Yes No Yes No Primary PCI Rescue PCI Preferably <60 mins Preferably 3-24 hours "
+        }
+      ],
+      "properties": {
+        "text": "V bolus if 70-80 Kg 45 mg IV bolus if more than 80 Kg Reteplase 10 mg IV bolus, repeat after 30 min Alteplase 15 mg IV bolus followed by 0.75 mg/Kg over 30 min upto 50 Kg weight, then 0.5 mg/Kg over 60 min up to 35 mg Streptokinase 1.5 million units IV over 60 min DRUGS & DOSAGE ABSOLUTE CONTRA-INDICATIONS TO THROMBOLYIC THERAPY: Primary-PCI capable centre EMS or non primary-PCI capable centre PCI possible <120 mins? Yes No Yes No Primary PCI Rescue PCI Preferably <60 mins Preferably 3-24 hours Preferabl y within 30 mins Preferably <90mins (<60 mins) in early presenters Immediate transfer to PCI centre Immediately Immediate transfer to PCI centre Successful ﬁbrinolysis Immediate ﬁbrinolysis STEMI DIAGNOSIS* Coronary angiography *The time point the diagnosis is conﬁrmed with patient history & ECG ideally within 10mins from the First Medical Contract (FMC). All delays are related to FMC. A",
+        "status": "extracted"
+      }
+    },
+    {
+      "id": "clinicalchunk:6dd7004dce88a3157cdcfdb1",
+      "label": "ClinicalChunk",
+      "name": "CUTE CORONARY SYNDROME: 1. Angina at rest or lasting more than 20 minutes 2. Recent worsening of stable angina (crescendo) to CCS class III 3. New onset effort angina of less than 1 month in CCS class II/ III 4. Post infarction angina ECG: If ST Elevation: Follow ST Elevation MI (STEMI) protocol If no ST Elavation: UA/NSTEMI CONSIDER ANGINA IF • Diffuse retrosternal pain, heaviness or constriction • Radiation to arms or neck or back • Associated with sweating • Easily reproduced with post-meal exertion • Consider atypical presentation: Exertional fatigue or breathlessness or profuse sweating or epigastric discomfort/ syncope More likelihood if known patient of CAD/ multiple risk factors Variable location or characteristic Long lasting (hours to days) or short lasting (less than a minute) Restricted to areas above jaw or below epigatrium Localized to a point Precipitated by movement of ne",
+      "document_id": "ICMR_STW_stemi_a3022e08",
+      "guideline_title": "STEMI",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_stemi_a3022e08",
+          "guideline_title": "STEMI",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "CUTE CORONARY SYNDROME: 1. Angina at rest or lasting more than 20 minutes 2. Recent worsening of stable angina (crescendo) to CCS class III 3. New onset effort angina of less than 1 month in CCS class II/ III 4. Post infarction angina ECG: If ST Elevation: Follow ST Elevation MI (STEMI) protocol If no ST Elavation: UA/NSTEMI CONSIDER ANGINA IF • Diffuse retrosternal pain, heaviness or constriction • Radiation to arms or neck or back • Associated with sweating • Easily reproduced with post-meal e"
+        }
+      ],
+      "properties": {
+        "text": "CUTE CORONARY SYNDROME: 1. Angina at rest or lasting more than 20 minutes 2. Recent worsening of stable angina (crescendo) to CCS class III 3. New onset effort angina of less than 1 month in CCS class II/ III 4. Post infarction angina ECG: If ST Elevation: Follow ST Elevation MI (STEMI) protocol If no ST Elavation: UA/NSTEMI CONSIDER ANGINA IF • Diffuse retrosternal pain, heaviness or constriction • Radiation to arms or neck or back • Associated with sweating • Easily reproduced with post-meal exertion • Consider atypical presentation: Exertional fatigue or breathlessness or profuse sweating or epigastric discomfort/ syncope More likelihood if known patient of CAD/ multiple risk factors Variable location or characteristic Long lasting (hours to days) or short lasting (less than a minute) Restricted to areas above jaw or below epigatrium Localized to a point Precipitated by movement of ne",
+        "status": "extracted"
+      }
+    },
+    {
+      "id": "clinicalchunk:4ed8f9449ccb04f75e9efcb0",
+      "label": "ClinicalChunk",
+      "name": "ck or arms or respiration ANGINA UNLIKELY IF: Pricking or piercing or stabbing type of pain ECG REVEALS ST ELEVATION MI Refer to primary angioplasty/ thrombolysis capable hospital Pleuritis/ Pneumonitis/ embolism/ pneumothorax Pericardial rub Neuralgia or herpes Respiratory evaluation Unequal or absent peripheral pulses Dissection of Aorta LOOK FOR OTHER CAUSES OF CHEST PAIN (ONGOING OR WITHIN 12 HRS) POST THROMBOLYSIS 1. ECG to be done at 60-90 min after starting thrombolysis to assess whether thrombolysis is successful ( >50% ST settlement with pain relief) or not 2. If successful, transfer patient for PCI within 3-24 hours 3. If thrombolysis failed, transfer patient immediately for PCI capable hospital 4. Enoxaparin (preferred over unfractionated heparin) to be continued till PCI OR discharge THROMBOLYSE 1. Within 12 hours of symptom onset, if no contra-indication 2. Preferably with fi",
+      "document_id": "ICMR_STW_stemi_a3022e08",
+      "guideline_title": "STEMI",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_stemi_a3022e08",
+          "guideline_title": "STEMI",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "ck or arms or respiration ANGINA UNLIKELY IF: Pricking or piercing or stabbing type of pain ECG REVEALS ST ELEVATION MI Refer to primary angioplasty/ thrombolysis capable hospital Pleuritis/ Pneumonitis/ embolism/ pneumothorax Pericardial rub Neuralgia or herpes Respiratory evaluation Unequal or absent peripheral pulses Dissection of Aorta LOOK FOR OTHER CAUSES OF CHEST PAIN (ONGOING OR WITHIN 12 HRS) POST THROMBOLYSIS 1. ECG to be done at 60-90 min after starting thrombolysis to assess whether "
+        }
+      ],
+      "properties": {
+        "text": "ck or arms or respiration ANGINA UNLIKELY IF: Pricking or piercing or stabbing type of pain ECG REVEALS ST ELEVATION MI Refer to primary angioplasty/ thrombolysis capable hospital Pleuritis/ Pneumonitis/ embolism/ pneumothorax Pericardial rub Neuralgia or herpes Respiratory evaluation Unequal or absent peripheral pulses Dissection of Aorta LOOK FOR OTHER CAUSES OF CHEST PAIN (ONGOING OR WITHIN 12 HRS) POST THROMBOLYSIS 1. ECG to be done at 60-90 min after starting thrombolysis to assess whether thrombolysis is successful ( >50% ST settlement with pain relief) or not 2. If successful, transfer patient for PCI within 3-24 hours 3. If thrombolysis failed, transfer patient immediately for PCI capable hospital 4. Enoxaparin (preferred over unfractionated heparin) to be continued till PCI OR discharge THROMBOLYSE 1. Within 12 hours of symptom onset, if no contra-indication 2. Preferably with ﬁ",
+        "status": "extracted"
+      }
+    },
+    {
+      "id": "clinicalchunk:327214a9a2d316bd5cd0e495",
+      "label": "ClinicalChunk",
+      "name": "brin specific agent Tenecteplase/ TPA/ Reteplase or Streptokinase, if fibrin-specific are unavailable 3. Therapy to be started within 10 min preferably B. If Transfer to PCI incapable hospital not feasible Department of Health Research Ministry of Health and Family Welfare, Government of India January/ 2026 This STW has been prepared by national experts of India with feasibility considerations for various levels of healthcare system in the country. These broad guidelines are advisory, and are based on expert opinions and available scientific evidence. There may be variations in the management of an individual patient based on his/her specific condition, as decided by the treating physician. There will be no indemnity for direct or indirect consequences. Kindly visit our web portal (stw.icmr.org.in) for more information. © Indian Council of Medical Research and Department of Health Research, M",
+      "document_id": "ICMR_STW_stemi_a3022e08",
+      "guideline_title": "STEMI",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_stemi_a3022e08",
+          "guideline_title": "STEMI",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "brin speciﬁc agent Tenecteplase/ TPA/ Reteplase or Streptokinase, if ﬁbrin-speciﬁc are unavailable 3. Therapy to be started within 10 min preferably B. If Transfer to PCI incapable hospital not feasible Department of Health Research Ministry of Health and Family Welfare, Government of India January/ 2026 This STW has been prepared by national experts of India with feasibility considerations for various levels of healthcare system in the country. These broad guidelines are advisory, and are based"
+        }
+      ],
+      "properties": {
+        "text": "brin speciﬁc agent Tenecteplase/ TPA/ Reteplase or Streptokinase, if ﬁbrin-speciﬁc are unavailable 3. Therapy to be started within 10 min preferably B. If Transfer to PCI incapable hospital not feasible Department of Health Research Ministry of Health and Family Welfare, Government of India January/ 2026 This STW has been prepared by national experts of India with feasibility considerations for various levels of healthcare system in the country. These broad guidelines are advisory, and are based on expert opinions and available scientiﬁc evidence. There may be variations in the management of an individual patient based on his/her speciﬁc condition, as decided by the treating physician. There will be no indemnity for direct or indirect consequences. Kindly visit our web portal (stw.icmr.org.in) for more information. © Indian Council of Medical Research and Department of Health Research, M",
+        "status": "extracted"
+      }
+    },
+    {
+      "id": "clinicalchunk:8bbc7839dadb4e5ffdc85d27",
+      "label": "ClinicalChunk",
+      "name": "inistry of Health & Family Welfare, Government of India. 1. 1. Byrne RA et al. 2023ESC guidelines for the management of acute coronary syndrome. European Heart J (2024) 44, 3720-3826 2. 2. Rao SV et al. 2025 ACC/AHA/ACEP/NAEMSP/SCAI guidelines for the management of acute coronary syndrome. J Am Coll Cardiol(2025) 85, 2135-2237 REFERENCES",
+      "document_id": "ICMR_STW_stemi_a3022e08",
+      "guideline_title": "STEMI",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_stemi_a3022e08",
+          "guideline_title": "STEMI",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "inistry of Health & Family Welfare, Government of India. 1. 1. Byrne RA et al. 2023ESC guidelines for the management of acute coronary syndrome. European Heart J (2024) 44, 3720-3826 2. 2. Rao SV et al. 2025 ACC/AHA/ACEP/NAEMSP/SCAI guidelines for the management of acute coronary syndrome. J Am Coll Cardiol(2025) 85, 2135-2237 REFERENCES"
+        }
+      ],
+      "properties": {
+        "text": "inistry of Health & Family Welfare, Government of India. 1. 1. Byrne RA et al. 2023ESC guidelines for the management of acute coronary syndrome. European Heart J (2024) 44, 3720-3826 2. 2. Rao SV et al. 2025 ACC/AHA/ACEP/NAEMSP/SCAI guidelines for the management of acute coronary syndrome. J Am Coll Cardiol(2025) 85, 2135-2237 REFERENCES",
+        "status": "extracted"
+      }
+    },
+    {
+      "id": "diagnostictest:electrocardiogram",
+      "label": "DiagnosticTest",
+      "name": "electrocardiogram",
+      "document_id": "ICMR_STW_stemi_a3022e08",
+      "guideline_title": "STEMI",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_stemi_a3022e08",
+          "guideline_title": "STEMI",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Admit in ICU equipped with continuous ECG monitoring & defibrillation"
+        },
+        {
+          "document_id": "ICMR_STW_stemi_a3022e08",
+          "guideline_title": "STEMI",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "ECG ideally within 10mins from"
+        },
+        {
+          "document_id": "ICMR_STW_stemi_a3022e08",
+          "guideline_title": "STEMI",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "ECG: If ST Elevation: Follow ST Elevation MI (STEMI) protocol"
+        },
+        {
+          "document_id": "ICMR_STW_stemi_a3022e08",
+          "guideline_title": "STEMI",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "ECG to be done at 60-90 min after starting thrombolysis to assess whether thrombolysis"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "treatment:admit-in-icu-equipped-with-continuous-ecg-monitoring-defibrillation",
+      "label": "Treatment",
+      "name": "Admit in ICU equipped with continuous ECG monitoring & defibrillation",
+      "document_id": "ICMR_STW_stemi_a3022e08",
+      "guideline_title": "STEMI",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_stemi_a3022e08",
+          "guideline_title": "STEMI",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "1. Admit in ICU equipped with continuous ECG monitoring & deﬁbrillation"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "diagnostictest:troponin",
+      "label": "DiagnosticTest",
+      "name": "troponin",
+      "document_id": "ICMR_STW_stemi_a3022e08",
+      "guideline_title": "STEMI",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_stemi_a3022e08",
+          "guideline_title": "STEMI",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Routine bio-chemistry and serial cardiac enzymes (troponin)"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "treatment:routine-bio-chemistry-and-serial-cardiac-enzymes-troponin",
+      "label": "Treatment",
+      "name": "Routine bio-chemistry and serial cardiac enzymes (troponin)",
+      "document_id": "ICMR_STW_stemi_a3022e08",
+      "guideline_title": "STEMI",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_stemi_a3022e08",
+          "guideline_title": "STEMI",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "2. Routine bio-chemistry and serial cardiac  enzymes (troponin)"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "treatment:pain-relief-by-opioid",
+      "label": "Treatment",
+      "name": "Pain relief by opioid",
+      "document_id": "ICMR_STW_stemi_a3022e08",
+      "guideline_title": "STEMI",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_stemi_a3022e08",
+          "guideline_title": "STEMI",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "3. Pain relief by opioid"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "treatment:o2-if-saturation-less-than-90",
+      "label": "Treatment",
+      "name": "O2 if saturation less than 90%",
+      "document_id": "ICMR_STW_stemi_a3022e08",
+      "guideline_title": "STEMI",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_stemi_a3022e08",
+          "guideline_title": "STEMI",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "4. O2 if saturation less than 90%"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "medication:aspirin",
+      "label": "Medication",
+      "name": "aspirin",
+      "document_id": "ICMR_STW_stemi_a3022e08",
+      "guideline_title": "STEMI",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_stemi_a3022e08",
+          "guideline_title": "STEMI",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Aspirin 325 mg, Clopidogrel 300 mg and Atorvastatin 80 mg/Rosuvastatin 20-40mg"
+        },
+        {
+          "document_id": "ICMR_STW_stemi_a3022e08",
+          "guideline_title": "STEMI",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Aspirin: Loading dose 325 mg followed by 75 mg OD"
+        }
+      ],
+      "properties": {
+        "dosage_mentions": [
+          "325 mg",
+          "300 mg",
+          "80 mg",
+          "40mg",
+          "75 mg OD"
+        ]
+      }
+    },
+    {
+      "id": "medication:clopidogrel",
+      "label": "Medication",
+      "name": "clopidogrel",
+      "document_id": "ICMR_STW_stemi_a3022e08",
+      "guideline_title": "STEMI",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_stemi_a3022e08",
+          "guideline_title": "STEMI",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Aspirin 325 mg, Clopidogrel 300 mg and Atorvastatin 80 mg/Rosuvastatin 20-40mg"
+        },
+        {
+          "document_id": "ICMR_STW_stemi_a3022e08",
+          "guideline_title": "STEMI",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Clopidogrel: Loading dose 300 mg followed 75 mg OD"
+        }
+      ],
+      "properties": {
+        "dosage_mentions": [
+          "325 mg",
+          "300 mg",
+          "80 mg",
+          "40mg",
+          "75 mg OD"
+        ]
+      }
+    },
+    {
+      "id": "medication:atorvastatin",
+      "label": "Medication",
+      "name": "atorvastatin",
+      "document_id": "ICMR_STW_stemi_a3022e08",
+      "guideline_title": "STEMI",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_stemi_a3022e08",
+          "guideline_title": "STEMI",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Aspirin 325 mg, Clopidogrel 300 mg and Atorvastatin 80 mg/Rosuvastatin 20-40mg"
+        },
+        {
+          "document_id": "ICMR_STW_stemi_a3022e08",
+          "guideline_title": "STEMI",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "High dose Atorvastatin 80 mg OD"
+        }
+      ],
+      "properties": {
+        "dosage_mentions": [
+          "325 mg",
+          "300 mg",
+          "80 mg",
+          "40mg",
+          "80 mg OD"
+        ]
+      }
+    },
+    {
+      "id": "medication:rosuvastatin",
+      "label": "Medication",
+      "name": "rosuvastatin",
+      "document_id": "ICMR_STW_stemi_a3022e08",
+      "guideline_title": "STEMI",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_stemi_a3022e08",
+          "guideline_title": "STEMI",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Aspirin 325 mg, Clopidogrel 300 mg and Atorvastatin 80 mg/Rosuvastatin 20-40mg"
+        },
+        {
+          "document_id": "ICMR_STW_stemi_a3022e08",
+          "guideline_title": "STEMI",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Rosuvastatin 20-40mg OD"
+        }
+      ],
+      "properties": {
+        "dosage_mentions": [
+          "325 mg",
+          "300 mg",
+          "80 mg",
+          "40mg",
+          "40mg OD"
+        ]
+      }
+    },
+    {
+      "id": "diagnostictest:echocardiography",
+      "label": "DiagnosticTest",
+      "name": "echocardiography",
+      "document_id": "ICMR_STW_stemi_a3022e08",
+      "guideline_title": "STEMI",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_stemi_a3022e08",
+          "guideline_title": "STEMI",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Echocardiography, particularly for mechanical complication"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "treatment:echocardiography",
+      "label": "Treatment",
+      "name": "Echocardiography",
+      "document_id": "ICMR_STW_stemi_a3022e08",
+      "guideline_title": "STEMI",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_stemi_a3022e08",
+          "guideline_title": "STEMI",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "6. Echocardiography, particularly for mechanical complication"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "treatment:particularly-for-mechanical-complication",
+      "label": "Treatment",
+      "name": "particularly for mechanical complication",
+      "document_id": "ICMR_STW_stemi_a3022e08",
+      "guideline_title": "STEMI",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_stemi_a3022e08",
+          "guideline_title": "STEMI",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "6. Echocardiography, particularly for mechanical complication"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "medication:heparin",
+      "label": "Medication",
+      "name": "heparin",
+      "document_id": "ICMR_STW_stemi_a3022e08",
+      "guideline_title": "STEMI",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_stemi_a3022e08",
+          "guideline_title": "STEMI",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Use unfractionated heparin"
+        },
+        {
+          "document_id": "ICMR_STW_stemi_a3022e08",
+          "guideline_title": "STEMI",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Unfractionated heparin: Bolus"
+        },
+        {
+          "document_id": "ICMR_STW_stemi_a3022e08",
+          "guideline_title": "STEMI",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Enoxaparin (preferred over unfractionated heparin) to be continued till PCI OR discharge"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "clinicalfinding:shock",
+      "label": "ClinicalFinding",
+      "name": "shock",
+      "document_id": "ICMR_STW_stemi_a3022e08",
+      "guideline_title": "STEMI",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_stemi_a3022e08",
+          "guideline_title": "STEMI",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Tackle culprit artery only unless shock"
+        },
+        {
+          "document_id": "ICMR_STW_stemi_a3022e08",
+          "guideline_title": "STEMI",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Cardiogenic shock"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "treatment:thrombolysis",
+      "label": "Treatment",
+      "name": "thrombolysis",
+      "document_id": "ICMR_STW_stemi_a3022e08",
+      "guideline_title": "STEMI",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_stemi_a3022e08",
+          "guideline_title": "STEMI",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "If ongoing pain, thrombolysis and transfer immediately"
+        },
+        {
+          "document_id": "ICMR_STW_stemi_a3022e08",
+          "guideline_title": "STEMI",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "thrombolysis capable hospital"
+        },
+        {
+          "document_id": "ICMR_STW_stemi_a3022e08",
+          "guideline_title": "STEMI",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "ECG to be done at 60-90 min after starting thrombolysis to assess whether thrombolysis"
+        },
+        {
+          "document_id": "ICMR_STW_stemi_a3022e08",
+          "guideline_title": "STEMI",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "If thrombolysis failed, transfer patient immediately for PCI capable hospital"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "disease:stroke",
+      "label": "Disease",
+      "name": "stroke",
+      "document_id": "ICMR_STW_stemi_a3022e08",
+      "guideline_title": "STEMI",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_stemi_a3022e08",
+          "guideline_title": "STEMI",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "hemorrhage or stroke of"
+        },
+        {
+          "document_id": "ICMR_STW_stemi_a3022e08",
+          "guideline_title": "STEMI",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Ischemic stroke"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "symptom:bleeding",
+      "label": "Symptom",
+      "name": "bleeding",
+      "document_id": "ICMR_STW_stemi_a3022e08",
+      "guideline_title": "STEMI",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_stemi_a3022e08",
+          "guideline_title": "STEMI",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Known bleeding"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "clinicalfinding:hypertension",
+      "label": "ClinicalFinding",
+      "name": "hypertension",
+      "document_id": "ICMR_STW_stemi_a3022e08",
+      "guideline_title": "STEMI",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_stemi_a3022e08",
+          "guideline_title": "STEMI",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "hypertension"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "disease:hypertension",
+      "label": "Disease",
+      "name": "hypertension",
+      "document_id": "ICMR_STW_stemi_a3022e08",
+      "guideline_title": "STEMI",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_stemi_a3022e08",
+          "guideline_title": "STEMI",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "hypertension"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "medication:metoprolol",
+      "label": "Medication",
+      "name": "metoprolol",
+      "document_id": "ICMR_STW_stemi_a3022e08",
+      "guideline_title": "STEMI",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_stemi_a3022e08",
+          "guideline_title": "STEMI",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Metoprolol:"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "medication:ramipril",
+      "label": "Medication",
+      "name": "ramipril",
+      "document_id": "ICMR_STW_stemi_a3022e08",
+      "guideline_title": "STEMI",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_stemi_a3022e08",
+          "guideline_title": "STEMI",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Ramipril 2.5 -10 mg OD"
+        }
+      ],
+      "properties": {
+        "dosage_mentions": [
+          "10 mg OD"
+        ]
+      }
+    },
+    {
+      "id": "medication:enalapril",
+      "label": "Medication",
+      "name": "enalapril",
+      "document_id": "ICMR_STW_stemi_a3022e08",
+      "guideline_title": "STEMI",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_stemi_a3022e08",
+          "guideline_title": "STEMI",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Enalapril 2.5 -10mg BD"
+        }
+      ],
+      "properties": {
+        "dosage_mentions": [
+          "10mg BD"
+        ]
+      }
+    },
+    {
+      "id": "medication:morphine",
+      "label": "Medication",
+      "name": "morphine",
+      "document_id": "ICMR_STW_stemi_a3022e08",
+      "guideline_title": "STEMI",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_stemi_a3022e08",
+          "guideline_title": "STEMI",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Morphine:"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "medication:enoxaparin",
+      "label": "Medication",
+      "name": "enoxaparin",
+      "document_id": "ICMR_STW_stemi_a3022e08",
+      "guideline_title": "STEMI",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_stemi_a3022e08",
+          "guideline_title": "STEMI",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Enoxaparin: 1 mg/Kg SC 12 hrly"
+        },
+        {
+          "document_id": "ICMR_STW_stemi_a3022e08",
+          "guideline_title": "STEMI",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Enoxaparin (preferred over unfractionated heparin) to be continued till PCI OR discharge"
+        }
+      ],
+      "properties": {
+        "dosage_mentions": [
+          "1 mg/Kg"
+        ]
+      }
+    },
+    {
+      "id": "disease:stable-angina",
+      "label": "Disease",
+      "name": "stable angina",
+      "document_id": "ICMR_STW_stemi_a3022e08",
+      "guideline_title": "STEMI",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_stemi_a3022e08",
+          "guideline_title": "STEMI",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Recent worsening of stable angina (crescendo) to CCS"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "symptom:shortness-of-breath",
+      "label": "Symptom",
+      "name": "shortness of breath",
+      "document_id": "ICMR_STW_stemi_a3022e08",
+      "guideline_title": "STEMI",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_stemi_a3022e08",
+          "guideline_title": "STEMI",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "fatigue or breathlessness or profuse"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "symptom:fatigue",
+      "label": "Symptom",
+      "name": "fatigue",
+      "document_id": "ICMR_STW_stemi_a3022e08",
+      "guideline_title": "STEMI",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_stemi_a3022e08",
+          "guideline_title": "STEMI",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "fatigue or breathlessness or profuse"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "symptom:syncope",
+      "label": "Symptom",
+      "name": "syncope",
+      "document_id": "ICMR_STW_stemi_a3022e08",
+      "guideline_title": "STEMI",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_stemi_a3022e08",
+          "guideline_title": "STEMI",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "syncope"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "referralcriteria:refer-to-primary-angioplasty",
+      "label": "ReferralCriteria",
+      "name": "Refer to primary angioplasty/",
+      "document_id": "ICMR_STW_stemi_a3022e08",
+      "guideline_title": "STEMI",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_stemi_a3022e08",
+          "guideline_title": "STEMI",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Refer to primary angioplasty/"
+        }
+      ],
+      "properties": {}
+    }
+  ],
+  "relationships": [
+    {
+      "id": "d2dc35e0cdebefbf79c887b23eb032f5da0b2523bad7dfc8d6fd5770d0bddee0",
+      "type": "PUBLISHED_BY",
+      "source_id": "guideline:stemi",
+      "source_label": "Guideline",
+      "target_id": "organization:indian-council-of-medical-research",
+      "target_label": "Organization",
+      "document_id": "ICMR_STW_stemi_a3022e08",
+      "guideline_title": "STEMI",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_stemi_a3022e08",
+        "guideline_title": "STEMI",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "© Indian Council of Medical Research and Department of Health Research, Ministry of Health & Family Welfare, Government of India."
+      },
+      "source_text": "© Indian Council of Medical Research and Department of Health Research, Ministry of Health & Family Welfare, Government of India."
+    },
+    {
+      "id": "2381d1cd2e7e4e05eb02c3d7fbc0a33465db581de266fa6a40ef3d675a78a646",
+      "type": "PUBLISHED_BY",
+      "source_id": "guideline:stemi",
+      "source_label": "Guideline",
+      "target_id": "organization:department-of-health-research",
+      "target_label": "Organization",
+      "document_id": "ICMR_STW_stemi_a3022e08",
+      "guideline_title": "STEMI",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_stemi_a3022e08",
+        "guideline_title": "STEMI",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Department of Health Research"
+      },
+      "source_text": "Department of Health Research"
+    },
+    {
+      "id": "f005a87b9de08064d33b1603051e390654e26811e2deea25e96d0d98c8354794",
+      "type": "PART_OF_GUIDELINE",
+      "source_id": "workflow:st-elevation-myocardial-infarction-stemi",
+      "source_label": "Workflow",
+      "target_id": "guideline:stemi",
+      "target_label": "Guideline",
+      "document_id": "ICMR_STW_stemi_a3022e08",
+      "guideline_title": "STEMI",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_stemi_a3022e08",
+        "guideline_title": "STEMI",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "ST ELEVATION MYOCARDIAL INFARCTION (STEMI)"
+      },
+      "source_text": "ST ELEVATION MYOCARDIAL INFARCTION (STEMI)"
+    },
+    {
+      "id": "af62eb3a8a528053b0b2fa69295041aba9431d77ae03fec89a65260c26f1def5",
+      "type": "MENTIONS",
+      "source_id": "workflow:st-elevation-myocardial-infarction-stemi",
+      "source_label": "Workflow",
+      "target_id": "disease:st-elevation-myocardial-infarction-stemi",
+      "target_label": "Disease",
+      "document_id": "ICMR_STW_stemi_a3022e08",
+      "guideline_title": "STEMI",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_stemi_a3022e08",
+        "guideline_title": "STEMI",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "ST ELEVATION MYOCARDIAL INFARCTION (STEMI)"
+      },
+      "source_text": "ST ELEVATION MYOCARDIAL INFARCTION (STEMI)"
+    },
+    {
+      "id": "e84289d5feaa4f664e02e9f1405dad19a35ec1f03af81f48dd570f930096514f",
+      "type": "BELONGS_TO_SPECIALTY",
+      "source_id": "workflow:st-elevation-myocardial-infarction-stemi",
+      "source_label": "Workflow",
+      "target_id": "specialty:cardiology",
+      "target_label": "Specialty",
+      "document_id": "ICMR_STW_stemi_a3022e08",
+      "guideline_title": "STEMI",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_stemi_a3022e08",
+        "guideline_title": "STEMI",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "ST ELEVATION MYOCARDIAL INFARCTION (STEMI)"
+      },
+      "source_text": "ST ELEVATION MYOCARDIAL INFARCTION (STEMI)"
+    },
+    {
+      "id": "1ee6424130d74d602c0ef7303adcac26f31dd226185128a34bdd1c8bc8dccda0",
+      "type": "HAS_SECTION",
+      "source_id": "workflow:st-elevation-myocardial-infarction-stemi",
+      "source_label": "Workflow",
+      "target_id": "section:st-elevation-myocardial-infarction-stemi-management",
+      "target_label": "Section",
+      "document_id": "ICMR_STW_stemi_a3022e08",
+      "guideline_title": "STEMI",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_stemi_a3022e08",
+        "guideline_title": "STEMI",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "GENERAL MEASURES"
+      },
+      "source_text": "GENERAL MEASURES"
+    },
+    {
+      "id": "7357893bb12008ca7288c0076514d55a265a8f6416c5c5da6c0b0370a4f3c2e6",
+      "type": "HAS_CHUNK",
+      "source_id": "section:st-elevation-myocardial-infarction-stemi-management",
+      "source_label": "Section",
+      "target_id": "clinicalchunk:5c381c9eaa94a5e8285d4fc6",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_stemi_a3022e08",
+      "guideline_title": "STEMI",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_stemi_a3022e08",
+        "guideline_title": "STEMI",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "GENERAL MEASURES 1. Admit in ICU equipped with continuous ECG monitoring & deﬁbrillation 2. Routine bio-chemistry and serial cardiac enzymes (troponin) 3. Pain relief by opioid 4. O2 if saturation less than 90% 5. Aspirin 325 mg, Clopidogrel 300 mg and Atorvastatin 80 mg/Rosuvastatin 20-40mg 6. Echocardiography, particularly for mechanical complication PCI INCAPABLE CENTRE A. Tranfer to PCI capable hospital if PCI can be performed within 120 min DURING PROCEDURE 1. Use unfractionated heparin 2. "
+      },
+      "source_text": "GENERAL MEASURES 1. Admit in ICU equipped with continuous ECG monitoring & deﬁbrillation 2. Routine bio-chemistry and serial cardiac enzymes (troponin) 3. Pain relief by opioid 4. O2 if saturation less than 90% 5. Aspirin 325 mg, Clopidogrel 300 mg and Atorvastatin 80 mg/Rosuvastatin 20-40mg 6. Echocardiography, particularly for mechanical complication PCI INCAPABLE CENTRE A. Tranfer to PCI capable hospital if PCI can be performed within 120 min DURING PROCEDURE 1. Use unfractionated heparin 2. "
+    },
+    {
+      "id": "0d5d291858530ed6898243fa26e1e870151e3e2fba2c1f456233ee75dd08193c",
+      "type": "HAS_CHUNK",
+      "source_id": "section:st-elevation-myocardial-infarction-stemi-management",
+      "source_label": "Section",
+      "target_id": "clinicalchunk:a2feb9ca43ffe273accfe43d",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_stemi_a3022e08",
+      "guideline_title": "STEMI",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_stemi_a3022e08",
+        "guideline_title": "STEMI",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "ely Angiography with a view to PCI only if any of following/ Contra indications of angiography: If ongoing pain, thrombolysis and transfer immediately Recurrent anginal pain not controlled by medical therapy Cardiogenic shock Acute LVF Mecahnical complication Dynamic ST-T changes Life threatening ventricular arrhythmias MISSION: LIFELINE Previous intra- cerebral hemorrhage or stroke of unknown etiology Ischemic stroke in last 6 months CNS neoplasm or AV malformation Recent (within 1 month) major"
+      },
+      "source_text": "ely Angiography with a view to PCI only if any of following/ Contra indications of angiography: If ongoing pain, thrombolysis and transfer immediately Recurrent anginal pain not controlled by medical therapy Cardiogenic shock Acute LVF Mecahnical complication Dynamic ST-T changes Life threatening ventricular arrhythmias MISSION: LIFELINE Previous intra- cerebral hemorrhage or stroke of unknown etiology Ischemic stroke in last 6 months CNS neoplasm or AV malformation Recent (within 1 month) major"
+    },
+    {
+      "id": "913f9afa9f0129318469dc1cc9d1c32c6fe1f70a5c25f4df3e09719efdb22def",
+      "type": "HAS_CHUNK",
+      "source_id": "section:st-elevation-myocardial-infarction-stemi-management",
+      "source_label": "Section",
+      "target_id": "clinicalchunk:6b15069ef66452d3e7c9cfa1",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_stemi_a3022e08",
+      "guideline_title": "STEMI",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_stemi_a3022e08",
+        "guideline_title": "STEMI",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "g dose 60 mg followed by 10 mg OD 4. Ticagralor: Loading dose 180 mg followed by 90 mg BD Anti-ischemic: Metoprolol: Short acting: 25-100 mg BD Long acting: 25 -100 mg OD Nitrates: Isosorbide mono-nitare 20 to 60 mg in 2 divided dose Nitroglycerine sustained release 2.6 to 6.5 mg BD Nitroglycerine IV 5-25 mcg/ min infusion Lipid lowering agents: High dose Atorvastatin 80 mg OD Rosuvastatin 20-40mg OD Non-statin lipid modifying agents Ace-inhibitor Ramipril 2.5 -10 mg OD Enalapril 2.5 -10mg BD Ox"
+      },
+      "source_text": "g dose 60 mg followed by 10 mg OD 4. Ticagralor: Loading dose 180 mg followed by 90 mg BD Anti-ischemic: Metoprolol: Short acting: 25-100 mg BD Long acting: 25 -100 mg OD Nitrates: Isosorbide mono-nitare 20 to 60 mg in 2 divided dose Nitroglycerine sustained release 2.6 to 6.5 mg BD Nitroglycerine IV 5-25 mcg/ min infusion Lipid lowering agents: High dose Atorvastatin 80 mg OD Rosuvastatin 20-40mg OD Non-statin lipid modifying agents Ace-inhibitor Ramipril 2.5 -10 mg OD Enalapril 2.5 -10mg BD Ox"
+    },
+    {
+      "id": "3df9df7985a5992f99f516600189a48dd2dd55a95065381fb60c8fe7a2919e59",
+      "type": "HAS_CHUNK",
+      "source_id": "section:st-elevation-myocardial-infarction-stemi-management",
+      "source_label": "Section",
+      "target_id": "clinicalchunk:bc8ba158ff5f2f3e6bb2e6d7",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_stemi_a3022e08",
+      "guideline_title": "STEMI",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_stemi_a3022e08",
+        "guideline_title": "STEMI",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "V bolus if 70-80 Kg 45 mg IV bolus if more than 80 Kg Reteplase 10 mg IV bolus, repeat after 30 min Alteplase 15 mg IV bolus followed by 0.75 mg/Kg over 30 min upto 50 Kg weight, then 0.5 mg/Kg over 60 min up to 35 mg Streptokinase 1.5 million units IV over 60 min DRUGS & DOSAGE ABSOLUTE CONTRA-INDICATIONS TO THROMBOLYIC THERAPY: Primary-PCI capable centre EMS or non primary-PCI capable centre PCI possible <120 mins? Yes No Yes No Primary PCI Rescue PCI Preferably <60 mins Preferably 3-24 hours "
+      },
+      "source_text": "V bolus if 70-80 Kg 45 mg IV bolus if more than 80 Kg Reteplase 10 mg IV bolus, repeat after 30 min Alteplase 15 mg IV bolus followed by 0.75 mg/Kg over 30 min upto 50 Kg weight, then 0.5 mg/Kg over 60 min up to 35 mg Streptokinase 1.5 million units IV over 60 min DRUGS & DOSAGE ABSOLUTE CONTRA-INDICATIONS TO THROMBOLYIC THERAPY: Primary-PCI capable centre EMS or non primary-PCI capable centre PCI possible <120 mins? Yes No Yes No Primary PCI Rescue PCI Preferably <60 mins Preferably 3-24 hours "
+    },
+    {
+      "id": "3adac060786e9d2af35854b4a2bf7aed7ffd02f3e3b14c3ddf5ceac5100f440b",
+      "type": "HAS_CHUNK",
+      "source_id": "section:st-elevation-myocardial-infarction-stemi-management",
+      "source_label": "Section",
+      "target_id": "clinicalchunk:6dd7004dce88a3157cdcfdb1",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_stemi_a3022e08",
+      "guideline_title": "STEMI",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_stemi_a3022e08",
+        "guideline_title": "STEMI",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "CUTE CORONARY SYNDROME: 1. Angina at rest or lasting more than 20 minutes 2. Recent worsening of stable angina (crescendo) to CCS class III 3. New onset effort angina of less than 1 month in CCS class II/ III 4. Post infarction angina ECG: If ST Elevation: Follow ST Elevation MI (STEMI) protocol If no ST Elavation: UA/NSTEMI CONSIDER ANGINA IF • Diffuse retrosternal pain, heaviness or constriction • Radiation to arms or neck or back • Associated with sweating • Easily reproduced with post-meal e"
+      },
+      "source_text": "CUTE CORONARY SYNDROME: 1. Angina at rest or lasting more than 20 minutes 2. Recent worsening of stable angina (crescendo) to CCS class III 3. New onset effort angina of less than 1 month in CCS class II/ III 4. Post infarction angina ECG: If ST Elevation: Follow ST Elevation MI (STEMI) protocol If no ST Elavation: UA/NSTEMI CONSIDER ANGINA IF • Diffuse retrosternal pain, heaviness or constriction • Radiation to arms or neck or back • Associated with sweating • Easily reproduced with post-meal e"
+    },
+    {
+      "id": "f542e740c5c6f0be339f69dd65f409f8b0dfdd79051e0a5bcd28ba822cf06be5",
+      "type": "HAS_CHUNK",
+      "source_id": "section:st-elevation-myocardial-infarction-stemi-management",
+      "source_label": "Section",
+      "target_id": "clinicalchunk:4ed8f9449ccb04f75e9efcb0",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_stemi_a3022e08",
+      "guideline_title": "STEMI",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_stemi_a3022e08",
+        "guideline_title": "STEMI",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "ck or arms or respiration ANGINA UNLIKELY IF: Pricking or piercing or stabbing type of pain ECG REVEALS ST ELEVATION MI Refer to primary angioplasty/ thrombolysis capable hospital Pleuritis/ Pneumonitis/ embolism/ pneumothorax Pericardial rub Neuralgia or herpes Respiratory evaluation Unequal or absent peripheral pulses Dissection of Aorta LOOK FOR OTHER CAUSES OF CHEST PAIN (ONGOING OR WITHIN 12 HRS) POST THROMBOLYSIS 1. ECG to be done at 60-90 min after starting thrombolysis to assess whether "
+      },
+      "source_text": "ck or arms or respiration ANGINA UNLIKELY IF: Pricking or piercing or stabbing type of pain ECG REVEALS ST ELEVATION MI Refer to primary angioplasty/ thrombolysis capable hospital Pleuritis/ Pneumonitis/ embolism/ pneumothorax Pericardial rub Neuralgia or herpes Respiratory evaluation Unequal or absent peripheral pulses Dissection of Aorta LOOK FOR OTHER CAUSES OF CHEST PAIN (ONGOING OR WITHIN 12 HRS) POST THROMBOLYSIS 1. ECG to be done at 60-90 min after starting thrombolysis to assess whether "
+    },
+    {
+      "id": "0abb8faca9c12fb0bc5f6ca63bd06c2efb6b28ef95817464fe122f4a36051703",
+      "type": "HAS_CHUNK",
+      "source_id": "section:st-elevation-myocardial-infarction-stemi-management",
+      "source_label": "Section",
+      "target_id": "clinicalchunk:327214a9a2d316bd5cd0e495",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_stemi_a3022e08",
+      "guideline_title": "STEMI",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_stemi_a3022e08",
+        "guideline_title": "STEMI",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "brin speciﬁc agent Tenecteplase/ TPA/ Reteplase or Streptokinase, if ﬁbrin-speciﬁc are unavailable 3. Therapy to be started within 10 min preferably B. If Transfer to PCI incapable hospital not feasible Department of Health Research Ministry of Health and Family Welfare, Government of India January/ 2026 This STW has been prepared by national experts of India with feasibility considerations for various levels of healthcare system in the country. These broad guidelines are advisory, and are based"
+      },
+      "source_text": "brin speciﬁc agent Tenecteplase/ TPA/ Reteplase or Streptokinase, if ﬁbrin-speciﬁc are unavailable 3. Therapy to be started within 10 min preferably B. If Transfer to PCI incapable hospital not feasible Department of Health Research Ministry of Health and Family Welfare, Government of India January/ 2026 This STW has been prepared by national experts of India with feasibility considerations for various levels of healthcare system in the country. These broad guidelines are advisory, and are based"
+    },
+    {
+      "id": "28054906e97632aa40aa30dd3e013bd65a2c616a5a5fd0c66c11913f64af230d",
+      "type": "HAS_CHUNK",
+      "source_id": "section:st-elevation-myocardial-infarction-stemi-management",
+      "source_label": "Section",
+      "target_id": "clinicalchunk:8bbc7839dadb4e5ffdc85d27",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_stemi_a3022e08",
+      "guideline_title": "STEMI",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_stemi_a3022e08",
+        "guideline_title": "STEMI",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "inistry of Health & Family Welfare, Government of India. 1. 1. Byrne RA et al. 2023ESC guidelines for the management of acute coronary syndrome. European Heart J (2024) 44, 3720-3826 2. 2. Rao SV et al. 2025 ACC/AHA/ACEP/NAEMSP/SCAI guidelines for the management of acute coronary syndrome. J Am Coll Cardiol(2025) 85, 2135-2237 REFERENCES"
+      },
+      "source_text": "inistry of Health & Family Welfare, Government of India. 1. 1. Byrne RA et al. 2023ESC guidelines for the management of acute coronary syndrome. European Heart J (2024) 44, 3720-3826 2. 2. Rao SV et al. 2025 ACC/AHA/ACEP/NAEMSP/SCAI guidelines for the management of acute coronary syndrome. J Am Coll Cardiol(2025) 85, 2135-2237 REFERENCES"
+    },
+    {
+      "id": "13222733ecaa529c1267e257d92270ae390372cec714b36d309fd565bdf7b246",
+      "type": "SUPPORTED_BY",
+      "source_id": "diagnostictest:electrocardiogram",
+      "source_label": "DiagnosticTest",
+      "target_id": "clinicalchunk:5c381c9eaa94a5e8285d4fc6",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_stemi_a3022e08",
+      "guideline_title": "STEMI",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_stemi_a3022e08",
+        "guideline_title": "STEMI",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Admit in ICU equipped with continuous ECG monitoring & defibrillation"
+      },
+      "source_text": "Admit in ICU equipped with continuous ECG monitoring & defibrillation"
+    },
+    {
+      "id": "9519d3f6783e25d170ee111b0f96e18b179ffbefab80b879711f3d20074f60eb",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:5c381c9eaa94a5e8285d4fc6",
+      "source_label": "ClinicalChunk",
+      "target_id": "diagnostictest:electrocardiogram",
+      "target_label": "DiagnosticTest",
+      "document_id": "ICMR_STW_stemi_a3022e08",
+      "guideline_title": "STEMI",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_stemi_a3022e08",
+        "guideline_title": "STEMI",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Admit in ICU equipped with continuous ECG monitoring & defibrillation"
+      },
+      "source_text": "Admit in ICU equipped with continuous ECG monitoring & defibrillation"
+    },
+    {
+      "id": "17970857e5e7ba06602136533be79512ac8549fc5574f39bcf2a1c8fd8cb602e",
+      "type": "REQUIRES_TEST",
+      "source_id": "disease:st-elevation-myocardial-infarction-stemi",
+      "source_label": "Disease",
+      "target_id": "diagnostictest:electrocardiogram",
+      "target_label": "DiagnosticTest",
+      "document_id": "ICMR_STW_stemi_a3022e08",
+      "guideline_title": "STEMI",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_stemi_a3022e08",
+        "guideline_title": "STEMI",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Admit in ICU equipped with continuous ECG monitoring & defibrillation"
+      },
+      "source_text": "Admit in ICU equipped with continuous ECG monitoring & defibrillation"
+    },
+    {
+      "id": "4ba45318ec0213d91a3620ad324c80e024e2bceb1d124361fce0a254c30ae945",
+      "type": "SUPPORTED_BY",
+      "source_id": "treatment:admit-in-icu-equipped-with-continuous-ecg-monitoring-defibrillation",
+      "source_label": "Treatment",
+      "target_id": "clinicalchunk:5c381c9eaa94a5e8285d4fc6",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_stemi_a3022e08",
+      "guideline_title": "STEMI",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_stemi_a3022e08",
+        "guideline_title": "STEMI",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "1. Admit in ICU equipped with continuous ECG monitoring & deﬁbrillation"
+      },
+      "source_text": "1. Admit in ICU equipped with continuous ECG monitoring & deﬁbrillation"
+    },
+    {
+      "id": "ddd6ad9b6899d1f08c296b9062108baec9aec8978fc931458bf526b9f6c922a9",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:5c381c9eaa94a5e8285d4fc6",
+      "source_label": "ClinicalChunk",
+      "target_id": "treatment:admit-in-icu-equipped-with-continuous-ecg-monitoring-defibrillation",
+      "target_label": "Treatment",
+      "document_id": "ICMR_STW_stemi_a3022e08",
+      "guideline_title": "STEMI",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_stemi_a3022e08",
+        "guideline_title": "STEMI",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "1. Admit in ICU equipped with continuous ECG monitoring & deﬁbrillation"
+      },
+      "source_text": "1. Admit in ICU equipped with continuous ECG monitoring & deﬁbrillation"
+    },
+    {
+      "id": "7c50705ae3d6de94dc4dcd21fc8c3ae233a7d8a108167bb490ec604051cea534",
+      "type": "TREATED_WITH",
+      "source_id": "disease:st-elevation-myocardial-infarction-stemi",
+      "source_label": "Disease",
+      "target_id": "treatment:admit-in-icu-equipped-with-continuous-ecg-monitoring-defibrillation",
+      "target_label": "Treatment",
+      "document_id": "ICMR_STW_stemi_a3022e08",
+      "guideline_title": "STEMI",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_stemi_a3022e08",
+        "guideline_title": "STEMI",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "1. Admit in ICU equipped with continuous ECG monitoring & deﬁbrillation"
+      },
+      "source_text": "1. Admit in ICU equipped with continuous ECG monitoring & deﬁbrillation"
+    },
+    {
+      "id": "cbef941514a6d973825a19e93d3ba789a8bda8a45584a4944aa1d7b8a7e84e9a",
+      "type": "SUPPORTED_BY",
+      "source_id": "diagnostictest:troponin",
+      "source_label": "DiagnosticTest",
+      "target_id": "clinicalchunk:5c381c9eaa94a5e8285d4fc6",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_stemi_a3022e08",
+      "guideline_title": "STEMI",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_stemi_a3022e08",
+        "guideline_title": "STEMI",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Routine bio-chemistry and serial cardiac enzymes (troponin)"
+      },
+      "source_text": "Routine bio-chemistry and serial cardiac enzymes (troponin)"
+    },
+    {
+      "id": "1d57788e27242f62a8a26deec6ac36eb521b6908e2721ce9f17dc0584259a667",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:5c381c9eaa94a5e8285d4fc6",
+      "source_label": "ClinicalChunk",
+      "target_id": "diagnostictest:troponin",
+      "target_label": "DiagnosticTest",
+      "document_id": "ICMR_STW_stemi_a3022e08",
+      "guideline_title": "STEMI",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_stemi_a3022e08",
+        "guideline_title": "STEMI",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Routine bio-chemistry and serial cardiac enzymes (troponin)"
+      },
+      "source_text": "Routine bio-chemistry and serial cardiac enzymes (troponin)"
+    },
+    {
+      "id": "820d4c996ba482544bfd438577b29da89dadcd39c009cea94aebf235bf948a58",
+      "type": "REQUIRES_TEST",
+      "source_id": "disease:st-elevation-myocardial-infarction-stemi",
+      "source_label": "Disease",
+      "target_id": "diagnostictest:troponin",
+      "target_label": "DiagnosticTest",
+      "document_id": "ICMR_STW_stemi_a3022e08",
+      "guideline_title": "STEMI",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_stemi_a3022e08",
+        "guideline_title": "STEMI",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Routine bio-chemistry and serial cardiac enzymes (troponin)"
+      },
+      "source_text": "Routine bio-chemistry and serial cardiac enzymes (troponin)"
+    },
+    {
+      "id": "39b4afb21bd3674399df91044696092acbc71f3de24d6a64a7050931364a5f7e",
+      "type": "SUPPORTED_BY",
+      "source_id": "treatment:routine-bio-chemistry-and-serial-cardiac-enzymes-troponin",
+      "source_label": "Treatment",
+      "target_id": "clinicalchunk:5c381c9eaa94a5e8285d4fc6",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_stemi_a3022e08",
+      "guideline_title": "STEMI",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_stemi_a3022e08",
+        "guideline_title": "STEMI",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "2. Routine bio-chemistry and serial cardiac  enzymes (troponin)"
+      },
+      "source_text": "2. Routine bio-chemistry and serial cardiac  enzymes (troponin)"
+    },
+    {
+      "id": "bc2110bf9d434d0f887b546cc41dffc2cf613600c348746025911d22ca2d433c",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:5c381c9eaa94a5e8285d4fc6",
+      "source_label": "ClinicalChunk",
+      "target_id": "treatment:routine-bio-chemistry-and-serial-cardiac-enzymes-troponin",
+      "target_label": "Treatment",
+      "document_id": "ICMR_STW_stemi_a3022e08",
+      "guideline_title": "STEMI",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_stemi_a3022e08",
+        "guideline_title": "STEMI",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "2. Routine bio-chemistry and serial cardiac  enzymes (troponin)"
+      },
+      "source_text": "2. Routine bio-chemistry and serial cardiac  enzymes (troponin)"
+    },
+    {
+      "id": "adcd205377b530104dd4c101e0fe345f3f147fe6d7f9d166397b0819521a6ca5",
+      "type": "TREATED_WITH",
+      "source_id": "disease:st-elevation-myocardial-infarction-stemi",
+      "source_label": "Disease",
+      "target_id": "treatment:routine-bio-chemistry-and-serial-cardiac-enzymes-troponin",
+      "target_label": "Treatment",
+      "document_id": "ICMR_STW_stemi_a3022e08",
+      "guideline_title": "STEMI",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_stemi_a3022e08",
+        "guideline_title": "STEMI",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "2. Routine bio-chemistry and serial cardiac  enzymes (troponin)"
+      },
+      "source_text": "2. Routine bio-chemistry and serial cardiac  enzymes (troponin)"
+    },
+    {
+      "id": "65aded575dafa671f3b950099f1c89f1d2b739330004e95de3488a081aad1b67",
+      "type": "SUPPORTED_BY",
+      "source_id": "treatment:pain-relief-by-opioid",
+      "source_label": "Treatment",
+      "target_id": "clinicalchunk:5c381c9eaa94a5e8285d4fc6",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_stemi_a3022e08",
+      "guideline_title": "STEMI",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_stemi_a3022e08",
+        "guideline_title": "STEMI",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "3. Pain relief by opioid"
+      },
+      "source_text": "3. Pain relief by opioid"
+    },
+    {
+      "id": "4ab4a92ec4b9697f47838b44ebf5b71a4feb71e05f026df49c85c44b332bdade",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:5c381c9eaa94a5e8285d4fc6",
+      "source_label": "ClinicalChunk",
+      "target_id": "treatment:pain-relief-by-opioid",
+      "target_label": "Treatment",
+      "document_id": "ICMR_STW_stemi_a3022e08",
+      "guideline_title": "STEMI",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_stemi_a3022e08",
+        "guideline_title": "STEMI",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "3. Pain relief by opioid"
+      },
+      "source_text": "3. Pain relief by opioid"
+    },
+    {
+      "id": "a6a1a0d29a858e8dacc6a60f938c0dea775bd66f860507d3468d2da8e322b427",
+      "type": "TREATED_WITH",
+      "source_id": "disease:st-elevation-myocardial-infarction-stemi",
+      "source_label": "Disease",
+      "target_id": "treatment:pain-relief-by-opioid",
+      "target_label": "Treatment",
+      "document_id": "ICMR_STW_stemi_a3022e08",
+      "guideline_title": "STEMI",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_stemi_a3022e08",
+        "guideline_title": "STEMI",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "3. Pain relief by opioid"
+      },
+      "source_text": "3. Pain relief by opioid"
+    },
+    {
+      "id": "87d0128879f7c542a40ac0a851e13d4eb057faae62e8f2cd0797d68791ef0aeb",
+      "type": "SUPPORTED_BY",
+      "source_id": "treatment:o2-if-saturation-less-than-90",
+      "source_label": "Treatment",
+      "target_id": "clinicalchunk:5c381c9eaa94a5e8285d4fc6",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_stemi_a3022e08",
+      "guideline_title": "STEMI",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_stemi_a3022e08",
+        "guideline_title": "STEMI",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "4. O2 if saturation less than 90%"
+      },
+      "source_text": "4. O2 if saturation less than 90%"
+    },
+    {
+      "id": "f37a135c3bd1a2fadd357a45fa48a4c8d5d87f7ed74f9fd768816a6268be5ff8",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:5c381c9eaa94a5e8285d4fc6",
+      "source_label": "ClinicalChunk",
+      "target_id": "treatment:o2-if-saturation-less-than-90",
+      "target_label": "Treatment",
+      "document_id": "ICMR_STW_stemi_a3022e08",
+      "guideline_title": "STEMI",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_stemi_a3022e08",
+        "guideline_title": "STEMI",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "4. O2 if saturation less than 90%"
+      },
+      "source_text": "4. O2 if saturation less than 90%"
+    },
+    {
+      "id": "984a9471a85507f484421b306cf0c86fd8daff89d249f2aa2358eae6175c3670",
+      "type": "TREATED_WITH",
+      "source_id": "disease:st-elevation-myocardial-infarction-stemi",
+      "source_label": "Disease",
+      "target_id": "treatment:o2-if-saturation-less-than-90",
+      "target_label": "Treatment",
+      "document_id": "ICMR_STW_stemi_a3022e08",
+      "guideline_title": "STEMI",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_stemi_a3022e08",
+        "guideline_title": "STEMI",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "4. O2 if saturation less than 90%"
+      },
+      "source_text": "4. O2 if saturation less than 90%"
+    },
+    {
+      "id": "ab84718cf38f66203bd440a4f9280e5cb2eaf45f1892f01b65cba10caba18f17",
+      "type": "SUPPORTED_BY",
+      "source_id": "medication:aspirin",
+      "source_label": "Medication",
+      "target_id": "clinicalchunk:5c381c9eaa94a5e8285d4fc6",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_stemi_a3022e08",
+      "guideline_title": "STEMI",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_stemi_a3022e08",
+        "guideline_title": "STEMI",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Aspirin 325 mg, Clopidogrel 300 mg and Atorvastatin 80 mg/Rosuvastatin 20-40mg"
+      },
+      "source_text": "Aspirin 325 mg, Clopidogrel 300 mg and Atorvastatin 80 mg/Rosuvastatin 20-40mg"
+    },
+    {
+      "id": "ce81ab1eba3d5d0e1e03741c74e10728eb053f6ab1c238e43ed4c0d89ee58921",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:5c381c9eaa94a5e8285d4fc6",
+      "source_label": "ClinicalChunk",
+      "target_id": "medication:aspirin",
+      "target_label": "Medication",
+      "document_id": "ICMR_STW_stemi_a3022e08",
+      "guideline_title": "STEMI",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_stemi_a3022e08",
+        "guideline_title": "STEMI",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Aspirin 325 mg, Clopidogrel 300 mg and Atorvastatin 80 mg/Rosuvastatin 20-40mg"
+      },
+      "source_text": "Aspirin 325 mg, Clopidogrel 300 mg and Atorvastatin 80 mg/Rosuvastatin 20-40mg"
+    },
+    {
+      "id": "b55146749d4bfb66667f07dec28bf3c0d0cc4a7b109e1c2e7532d4703c9ad6c2",
+      "type": "TREATED_WITH",
+      "source_id": "disease:st-elevation-myocardial-infarction-stemi",
+      "source_label": "Disease",
+      "target_id": "medication:aspirin",
+      "target_label": "Medication",
+      "document_id": "ICMR_STW_stemi_a3022e08",
+      "guideline_title": "STEMI",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_stemi_a3022e08",
+        "guideline_title": "STEMI",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Aspirin 325 mg, Clopidogrel 300 mg and Atorvastatin 80 mg/Rosuvastatin 20-40mg"
+      },
+      "source_text": "Aspirin 325 mg, Clopidogrel 300 mg and Atorvastatin 80 mg/Rosuvastatin 20-40mg"
+    },
+    {
+      "id": "eb8156cdff70c5f891ad8e00f995b013467c2c7f5ecca5ffc7792816d7f22ef3",
+      "type": "SUPPORTED_BY",
+      "source_id": "medication:clopidogrel",
+      "source_label": "Medication",
+      "target_id": "clinicalchunk:5c381c9eaa94a5e8285d4fc6",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_stemi_a3022e08",
+      "guideline_title": "STEMI",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_stemi_a3022e08",
+        "guideline_title": "STEMI",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Aspirin 325 mg, Clopidogrel 300 mg and Atorvastatin 80 mg/Rosuvastatin 20-40mg"
+      },
+      "source_text": "Aspirin 325 mg, Clopidogrel 300 mg and Atorvastatin 80 mg/Rosuvastatin 20-40mg"
+    },
+    {
+      "id": "630c5fcbe7cebee9f2ac54e8e5ff8f2f06f289830b10a6b125c949e27add8cc8",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:5c381c9eaa94a5e8285d4fc6",
+      "source_label": "ClinicalChunk",
+      "target_id": "medication:clopidogrel",
+      "target_label": "Medication",
+      "document_id": "ICMR_STW_stemi_a3022e08",
+      "guideline_title": "STEMI",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_stemi_a3022e08",
+        "guideline_title": "STEMI",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Aspirin 325 mg, Clopidogrel 300 mg and Atorvastatin 80 mg/Rosuvastatin 20-40mg"
+      },
+      "source_text": "Aspirin 325 mg, Clopidogrel 300 mg and Atorvastatin 80 mg/Rosuvastatin 20-40mg"
+    },
+    {
+      "id": "2715333679c67f1992e1d9e211e7e5de8d37ad76367f18b865083c9e261bd4af",
+      "type": "TREATED_WITH",
+      "source_id": "disease:st-elevation-myocardial-infarction-stemi",
+      "source_label": "Disease",
+      "target_id": "medication:clopidogrel",
+      "target_label": "Medication",
+      "document_id": "ICMR_STW_stemi_a3022e08",
+      "guideline_title": "STEMI",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_stemi_a3022e08",
+        "guideline_title": "STEMI",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Aspirin 325 mg, Clopidogrel 300 mg and Atorvastatin 80 mg/Rosuvastatin 20-40mg"
+      },
+      "source_text": "Aspirin 325 mg, Clopidogrel 300 mg and Atorvastatin 80 mg/Rosuvastatin 20-40mg"
+    },
+    {
+      "id": "7787ca781550af8fd75d7cb576e5243105ffa60b481ad944d2887c1e8aee3f44",
+      "type": "SUPPORTED_BY",
+      "source_id": "medication:atorvastatin",
+      "source_label": "Medication",
+      "target_id": "clinicalchunk:5c381c9eaa94a5e8285d4fc6",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_stemi_a3022e08",
+      "guideline_title": "STEMI",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_stemi_a3022e08",
+        "guideline_title": "STEMI",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Aspirin 325 mg, Clopidogrel 300 mg and Atorvastatin 80 mg/Rosuvastatin 20-40mg"
+      },
+      "source_text": "Aspirin 325 mg, Clopidogrel 300 mg and Atorvastatin 80 mg/Rosuvastatin 20-40mg"
+    },
+    {
+      "id": "20a52d29ae4fa60d8cee4622cf87330e108fd81a9762001c7e98a9e93138982e",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:5c381c9eaa94a5e8285d4fc6",
+      "source_label": "ClinicalChunk",
+      "target_id": "medication:atorvastatin",
+      "target_label": "Medication",
+      "document_id": "ICMR_STW_stemi_a3022e08",
+      "guideline_title": "STEMI",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_stemi_a3022e08",
+        "guideline_title": "STEMI",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Aspirin 325 mg, Clopidogrel 300 mg and Atorvastatin 80 mg/Rosuvastatin 20-40mg"
+      },
+      "source_text": "Aspirin 325 mg, Clopidogrel 300 mg and Atorvastatin 80 mg/Rosuvastatin 20-40mg"
+    },
+    {
+      "id": "e26c79f93ce25094456f01e2b330259ddb59673fa2a7d8819ac2b5413f0760fc",
+      "type": "TREATED_WITH",
+      "source_id": "disease:st-elevation-myocardial-infarction-stemi",
+      "source_label": "Disease",
+      "target_id": "medication:atorvastatin",
+      "target_label": "Medication",
+      "document_id": "ICMR_STW_stemi_a3022e08",
+      "guideline_title": "STEMI",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_stemi_a3022e08",
+        "guideline_title": "STEMI",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Aspirin 325 mg, Clopidogrel 300 mg and Atorvastatin 80 mg/Rosuvastatin 20-40mg"
+      },
+      "source_text": "Aspirin 325 mg, Clopidogrel 300 mg and Atorvastatin 80 mg/Rosuvastatin 20-40mg"
+    },
+    {
+      "id": "b432212ac1b708f7ca28612a41fca0cf4d2db60f6cf4cfa3dce1a3e360a30c44",
+      "type": "SUPPORTED_BY",
+      "source_id": "medication:rosuvastatin",
+      "source_label": "Medication",
+      "target_id": "clinicalchunk:5c381c9eaa94a5e8285d4fc6",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_stemi_a3022e08",
+      "guideline_title": "STEMI",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_stemi_a3022e08",
+        "guideline_title": "STEMI",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Aspirin 325 mg, Clopidogrel 300 mg and Atorvastatin 80 mg/Rosuvastatin 20-40mg"
+      },
+      "source_text": "Aspirin 325 mg, Clopidogrel 300 mg and Atorvastatin 80 mg/Rosuvastatin 20-40mg"
+    },
+    {
+      "id": "8b55b06e91c96dfb418ded8c26f0f29bdcdaac4d0f75d0e5169f0f8c904fe2de",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:5c381c9eaa94a5e8285d4fc6",
+      "source_label": "ClinicalChunk",
+      "target_id": "medication:rosuvastatin",
+      "target_label": "Medication",
+      "document_id": "ICMR_STW_stemi_a3022e08",
+      "guideline_title": "STEMI",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_stemi_a3022e08",
+        "guideline_title": "STEMI",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Aspirin 325 mg, Clopidogrel 300 mg and Atorvastatin 80 mg/Rosuvastatin 20-40mg"
+      },
+      "source_text": "Aspirin 325 mg, Clopidogrel 300 mg and Atorvastatin 80 mg/Rosuvastatin 20-40mg"
+    },
+    {
+      "id": "17fb6422a6cccc01292214aed84f8eb07a08da85bde01e5cce17ba361786e39a",
+      "type": "TREATED_WITH",
+      "source_id": "disease:st-elevation-myocardial-infarction-stemi",
+      "source_label": "Disease",
+      "target_id": "medication:rosuvastatin",
+      "target_label": "Medication",
+      "document_id": "ICMR_STW_stemi_a3022e08",
+      "guideline_title": "STEMI",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_stemi_a3022e08",
+        "guideline_title": "STEMI",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Aspirin 325 mg, Clopidogrel 300 mg and Atorvastatin 80 mg/Rosuvastatin 20-40mg"
+      },
+      "source_text": "Aspirin 325 mg, Clopidogrel 300 mg and Atorvastatin 80 mg/Rosuvastatin 20-40mg"
+    },
+    {
+      "id": "bbc4a182425768ce5ab712912cf4a0782dff55293b69e4fdfbab9db139274fa1",
+      "type": "SUPPORTED_BY",
+      "source_id": "diagnostictest:echocardiography",
+      "source_label": "DiagnosticTest",
+      "target_id": "clinicalchunk:5c381c9eaa94a5e8285d4fc6",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_stemi_a3022e08",
+      "guideline_title": "STEMI",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_stemi_a3022e08",
+        "guideline_title": "STEMI",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Echocardiography, particularly for mechanical complication"
+      },
+      "source_text": "Echocardiography, particularly for mechanical complication"
+    },
+    {
+      "id": "5b5b0cf646d37ec8442091defe59e702784975f10693d1c2e33d2df5171a3026",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:5c381c9eaa94a5e8285d4fc6",
+      "source_label": "ClinicalChunk",
+      "target_id": "diagnostictest:echocardiography",
+      "target_label": "DiagnosticTest",
+      "document_id": "ICMR_STW_stemi_a3022e08",
+      "guideline_title": "STEMI",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_stemi_a3022e08",
+        "guideline_title": "STEMI",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Echocardiography, particularly for mechanical complication"
+      },
+      "source_text": "Echocardiography, particularly for mechanical complication"
+    },
+    {
+      "id": "ea7a8806fcf3d530cdde995e76adab8e39cd9123c4a8f3b2bf7cbada7c941fe8",
+      "type": "REQUIRES_TEST",
+      "source_id": "disease:st-elevation-myocardial-infarction-stemi",
+      "source_label": "Disease",
+      "target_id": "diagnostictest:echocardiography",
+      "target_label": "DiagnosticTest",
+      "document_id": "ICMR_STW_stemi_a3022e08",
+      "guideline_title": "STEMI",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_stemi_a3022e08",
+        "guideline_title": "STEMI",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Echocardiography, particularly for mechanical complication"
+      },
+      "source_text": "Echocardiography, particularly for mechanical complication"
+    },
+    {
+      "id": "074b5784be55cb956c9a91134fc9d2eb7fd4cd0bafa4ae35555982d6288d358f",
+      "type": "SUPPORTED_BY",
+      "source_id": "treatment:echocardiography",
+      "source_label": "Treatment",
+      "target_id": "clinicalchunk:5c381c9eaa94a5e8285d4fc6",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_stemi_a3022e08",
+      "guideline_title": "STEMI",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_stemi_a3022e08",
+        "guideline_title": "STEMI",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "6. Echocardiography, particularly for mechanical complication"
+      },
+      "source_text": "6. Echocardiography, particularly for mechanical complication"
+    },
+    {
+      "id": "3330ea96b59876fff6300f450d4836a6949e072a71cfc537df501419a36f3206",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:5c381c9eaa94a5e8285d4fc6",
+      "source_label": "ClinicalChunk",
+      "target_id": "treatment:echocardiography",
+      "target_label": "Treatment",
+      "document_id": "ICMR_STW_stemi_a3022e08",
+      "guideline_title": "STEMI",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_stemi_a3022e08",
+        "guideline_title": "STEMI",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "6. Echocardiography, particularly for mechanical complication"
+      },
+      "source_text": "6. Echocardiography, particularly for mechanical complication"
+    },
+    {
+      "id": "f1b5659199f7381d3c5e93ca6332d3a2cd255b5b1f86115db47bb0ca7c9bec3f",
+      "type": "TREATED_WITH",
+      "source_id": "disease:st-elevation-myocardial-infarction-stemi",
+      "source_label": "Disease",
+      "target_id": "treatment:echocardiography",
+      "target_label": "Treatment",
+      "document_id": "ICMR_STW_stemi_a3022e08",
+      "guideline_title": "STEMI",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_stemi_a3022e08",
+        "guideline_title": "STEMI",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "6. Echocardiography, particularly for mechanical complication"
+      },
+      "source_text": "6. Echocardiography, particularly for mechanical complication"
+    },
+    {
+      "id": "fdd1f8a1bffb1767d04700c39db67384427c63ed1afeda62fe2c21351f7f1211",
+      "type": "SUPPORTED_BY",
+      "source_id": "treatment:particularly-for-mechanical-complication",
+      "source_label": "Treatment",
+      "target_id": "clinicalchunk:5c381c9eaa94a5e8285d4fc6",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_stemi_a3022e08",
+      "guideline_title": "STEMI",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_stemi_a3022e08",
+        "guideline_title": "STEMI",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "6. Echocardiography, particularly for mechanical complication"
+      },
+      "source_text": "6. Echocardiography, particularly for mechanical complication"
+    },
+    {
+      "id": "73c40a030f6cb0dda80dfb70b9071d826398a1f4cc1eaf770704d3baebc65baf",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:5c381c9eaa94a5e8285d4fc6",
+      "source_label": "ClinicalChunk",
+      "target_id": "treatment:particularly-for-mechanical-complication",
+      "target_label": "Treatment",
+      "document_id": "ICMR_STW_stemi_a3022e08",
+      "guideline_title": "STEMI",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_stemi_a3022e08",
+        "guideline_title": "STEMI",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "6. Echocardiography, particularly for mechanical complication"
+      },
+      "source_text": "6. Echocardiography, particularly for mechanical complication"
+    },
+    {
+      "id": "61ad3614aa97c46843322bd32a520049e8d7b44e11dbf4fe59f4132096c4ee3b",
+      "type": "TREATED_WITH",
+      "source_id": "disease:st-elevation-myocardial-infarction-stemi",
+      "source_label": "Disease",
+      "target_id": "treatment:particularly-for-mechanical-complication",
+      "target_label": "Treatment",
+      "document_id": "ICMR_STW_stemi_a3022e08",
+      "guideline_title": "STEMI",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_stemi_a3022e08",
+        "guideline_title": "STEMI",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "6. Echocardiography, particularly for mechanical complication"
+      },
+      "source_text": "6. Echocardiography, particularly for mechanical complication"
+    },
+    {
+      "id": "e8ff8c20a423a76cd42d4a9dddf9e24ab85655946bba72d9df59f111307788a3",
+      "type": "SUPPORTED_BY",
+      "source_id": "medication:heparin",
+      "source_label": "Medication",
+      "target_id": "clinicalchunk:5c381c9eaa94a5e8285d4fc6",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_stemi_a3022e08",
+      "guideline_title": "STEMI",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_stemi_a3022e08",
+        "guideline_title": "STEMI",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Use unfractionated heparin"
+      },
+      "source_text": "Use unfractionated heparin"
+    },
+    {
+      "id": "b91c4cafcb31ad5434656113987f9dda37d44b69a3b46d7be00fd6c6cd82045b",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:5c381c9eaa94a5e8285d4fc6",
+      "source_label": "ClinicalChunk",
+      "target_id": "medication:heparin",
+      "target_label": "Medication",
+      "document_id": "ICMR_STW_stemi_a3022e08",
+      "guideline_title": "STEMI",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_stemi_a3022e08",
+        "guideline_title": "STEMI",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Use unfractionated heparin"
+      },
+      "source_text": "Use unfractionated heparin"
+    },
+    {
+      "id": "82b4433ed1cfc5ca526edfde635d5c640dce6e422bf42b5877243d4f318b180b",
+      "type": "SUPPORTED_BY",
+      "source_id": "clinicalfinding:shock",
+      "source_label": "ClinicalFinding",
+      "target_id": "clinicalchunk:5c381c9eaa94a5e8285d4fc6",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_stemi_a3022e08",
+      "guideline_title": "STEMI",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_stemi_a3022e08",
+        "guideline_title": "STEMI",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Tackle culprit artery only unless shock"
+      },
+      "source_text": "Tackle culprit artery only unless shock"
+    },
+    {
+      "id": "a48717d047e9741216077fc9533e0a690265e5f693b5f522a634c277f8a4bb07",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:5c381c9eaa94a5e8285d4fc6",
+      "source_label": "ClinicalChunk",
+      "target_id": "clinicalfinding:shock",
+      "target_label": "ClinicalFinding",
+      "document_id": "ICMR_STW_stemi_a3022e08",
+      "guideline_title": "STEMI",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_stemi_a3022e08",
+        "guideline_title": "STEMI",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Tackle culprit artery only unless shock"
+      },
+      "source_text": "Tackle culprit artery only unless shock"
+    },
+    {
+      "id": "a92fb1af37c932324d3e4725155740d604b7a3b6f14da5a660b253523a37cc7b",
+      "type": "HAS_FINDING",
+      "source_id": "disease:st-elevation-myocardial-infarction-stemi",
+      "source_label": "Disease",
+      "target_id": "clinicalfinding:shock",
+      "target_label": "ClinicalFinding",
+      "document_id": "ICMR_STW_stemi_a3022e08",
+      "guideline_title": "STEMI",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_stemi_a3022e08",
+        "guideline_title": "STEMI",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Tackle culprit artery only unless shock"
+      },
+      "source_text": "Tackle culprit artery only unless shock"
+    },
+    {
+      "id": "df6b396c5d960389fbefdea35f36aa8efb054f1cd99ae41046ea796a0cc8fd06",
+      "type": "SUPPORTED_BY",
+      "source_id": "treatment:thrombolysis",
+      "source_label": "Treatment",
+      "target_id": "clinicalchunk:a2feb9ca43ffe273accfe43d",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_stemi_a3022e08",
+      "guideline_title": "STEMI",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_stemi_a3022e08",
+        "guideline_title": "STEMI",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "If ongoing pain, thrombolysis and transfer immediately"
+      },
+      "source_text": "If ongoing pain, thrombolysis and transfer immediately"
+    },
+    {
+      "id": "9f215bc894c71f4f80cef2d1463d8aa2b629a499b621171c7a5241495d5fd5c3",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:a2feb9ca43ffe273accfe43d",
+      "source_label": "ClinicalChunk",
+      "target_id": "treatment:thrombolysis",
+      "target_label": "Treatment",
+      "document_id": "ICMR_STW_stemi_a3022e08",
+      "guideline_title": "STEMI",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_stemi_a3022e08",
+        "guideline_title": "STEMI",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "If ongoing pain, thrombolysis and transfer immediately"
+      },
+      "source_text": "If ongoing pain, thrombolysis and transfer immediately"
+    },
+    {
+      "id": "1737fc1f62b3ca4b7720a9c1ebb200901eb18324e3c5e4cce9e1abdd705dc564",
+      "type": "SUPPORTED_BY",
+      "source_id": "disease:stroke",
+      "source_label": "Disease",
+      "target_id": "clinicalchunk:a2feb9ca43ffe273accfe43d",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_stemi_a3022e08",
+      "guideline_title": "STEMI",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_stemi_a3022e08",
+        "guideline_title": "STEMI",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "hemorrhage or stroke of"
+      },
+      "source_text": "hemorrhage or stroke of"
+    },
+    {
+      "id": "5dd171097c6a7fe0198aae6e9d9390ee93f0fc3b14e0809c476fecb2ae762647",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:a2feb9ca43ffe273accfe43d",
+      "source_label": "ClinicalChunk",
+      "target_id": "disease:stroke",
+      "target_label": "Disease",
+      "document_id": "ICMR_STW_stemi_a3022e08",
+      "guideline_title": "STEMI",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_stemi_a3022e08",
+        "guideline_title": "STEMI",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "hemorrhage or stroke of"
+      },
+      "source_text": "hemorrhage or stroke of"
+    },
+    {
+      "id": "da85d0ce3092afc6f26df8d580ddb92ee229dcb5ef03fce921b38bd59e3f5add",
+      "type": "SUPPORTED_BY",
+      "source_id": "symptom:bleeding",
+      "source_label": "Symptom",
+      "target_id": "clinicalchunk:a2feb9ca43ffe273accfe43d",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_stemi_a3022e08",
+      "guideline_title": "STEMI",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_stemi_a3022e08",
+        "guideline_title": "STEMI",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Known bleeding"
+      },
+      "source_text": "Known bleeding"
+    },
+    {
+      "id": "9110f9b5099fca520cdb1bb641433b19a9c8dbae12f97ff72209495f79874d02",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:a2feb9ca43ffe273accfe43d",
+      "source_label": "ClinicalChunk",
+      "target_id": "symptom:bleeding",
+      "target_label": "Symptom",
+      "document_id": "ICMR_STW_stemi_a3022e08",
+      "guideline_title": "STEMI",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_stemi_a3022e08",
+        "guideline_title": "STEMI",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Known bleeding"
+      },
+      "source_text": "Known bleeding"
+    },
+    {
+      "id": "41957323c8779a743fdb5f19689fcaf42b2b4b4584aea25bf59561f9ca2de709",
+      "type": "HAS_SYMPTOM",
+      "source_id": "disease:st-elevation-myocardial-infarction-stemi",
+      "source_label": "Disease",
+      "target_id": "symptom:bleeding",
+      "target_label": "Symptom",
+      "document_id": "ICMR_STW_stemi_a3022e08",
+      "guideline_title": "STEMI",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_stemi_a3022e08",
+        "guideline_title": "STEMI",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Known bleeding"
+      },
+      "source_text": "Known bleeding"
+    },
+    {
+      "id": "787446db2605ce67a91aa5359185dd9b6c6a480e4d086ffc393103a7e86e5767",
+      "type": "SUPPORTED_BY",
+      "source_id": "clinicalfinding:hypertension",
+      "source_label": "ClinicalFinding",
+      "target_id": "clinicalchunk:a2feb9ca43ffe273accfe43d",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_stemi_a3022e08",
+      "guideline_title": "STEMI",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_stemi_a3022e08",
+        "guideline_title": "STEMI",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "hypertension"
+      },
+      "source_text": "hypertension"
+    },
+    {
+      "id": "fec34c779b2708f6652773a50c6814f6699eccae8bdfc90fb225485a4586f3b2",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:a2feb9ca43ffe273accfe43d",
+      "source_label": "ClinicalChunk",
+      "target_id": "clinicalfinding:hypertension",
+      "target_label": "ClinicalFinding",
+      "document_id": "ICMR_STW_stemi_a3022e08",
+      "guideline_title": "STEMI",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_stemi_a3022e08",
+        "guideline_title": "STEMI",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "hypertension"
+      },
+      "source_text": "hypertension"
+    },
+    {
+      "id": "5f28b9448bfc4bc2025ce72c5b7c1ea496405f43d0218a3269eeaa878edc2543",
+      "type": "HAS_FINDING",
+      "source_id": "disease:st-elevation-myocardial-infarction-stemi",
+      "source_label": "Disease",
+      "target_id": "clinicalfinding:hypertension",
+      "target_label": "ClinicalFinding",
+      "document_id": "ICMR_STW_stemi_a3022e08",
+      "guideline_title": "STEMI",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_stemi_a3022e08",
+        "guideline_title": "STEMI",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "hypertension"
+      },
+      "source_text": "hypertension"
+    },
+    {
+      "id": "ab7648aebc73c20929b7d5da4a4c5966a1012338eaeeef755bd105f197d6313d",
+      "type": "SUPPORTED_BY",
+      "source_id": "disease:hypertension",
+      "source_label": "Disease",
+      "target_id": "clinicalchunk:a2feb9ca43ffe273accfe43d",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_stemi_a3022e08",
+      "guideline_title": "STEMI",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_stemi_a3022e08",
+        "guideline_title": "STEMI",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "hypertension"
+      },
+      "source_text": "hypertension"
+    },
+    {
+      "id": "89e7522159a587edb307cdc802e6fe15ba018e998cf1537205ccb3b01257de01",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:a2feb9ca43ffe273accfe43d",
+      "source_label": "ClinicalChunk",
+      "target_id": "disease:hypertension",
+      "target_label": "Disease",
+      "document_id": "ICMR_STW_stemi_a3022e08",
+      "guideline_title": "STEMI",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_stemi_a3022e08",
+        "guideline_title": "STEMI",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "hypertension"
+      },
+      "source_text": "hypertension"
+    },
+    {
+      "id": "188d54732b09c6876bddd877f6799891f9cda3a9b6bc09c88e2aa2adf2707873",
+      "type": "SUPPORTED_BY",
+      "source_id": "medication:metoprolol",
+      "source_label": "Medication",
+      "target_id": "clinicalchunk:6b15069ef66452d3e7c9cfa1",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_stemi_a3022e08",
+      "guideline_title": "STEMI",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_stemi_a3022e08",
+        "guideline_title": "STEMI",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Metoprolol:"
+      },
+      "source_text": "Metoprolol:"
+    },
+    {
+      "id": "f4022aa4a9677a1cef7d5514c50b27105a823ffaa803ff26088bc164c2edec67",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:6b15069ef66452d3e7c9cfa1",
+      "source_label": "ClinicalChunk",
+      "target_id": "medication:metoprolol",
+      "target_label": "Medication",
+      "document_id": "ICMR_STW_stemi_a3022e08",
+      "guideline_title": "STEMI",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_stemi_a3022e08",
+        "guideline_title": "STEMI",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Metoprolol:"
+      },
+      "source_text": "Metoprolol:"
+    },
+    {
+      "id": "2ecbf2d485016e7cf337133decdcbb12409a60b5a2913e00fe0972216aa4895e",
+      "type": "SUPPORTED_BY",
+      "source_id": "medication:ramipril",
+      "source_label": "Medication",
+      "target_id": "clinicalchunk:6b15069ef66452d3e7c9cfa1",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_stemi_a3022e08",
+      "guideline_title": "STEMI",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_stemi_a3022e08",
+        "guideline_title": "STEMI",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Ramipril 2.5 -10 mg OD"
+      },
+      "source_text": "Ramipril 2.5 -10 mg OD"
+    },
+    {
+      "id": "20ca3c6dc0daf99c3695cc347eabd36adefe9ab8b8daf0ae98d270520074d6d2",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:6b15069ef66452d3e7c9cfa1",
+      "source_label": "ClinicalChunk",
+      "target_id": "medication:ramipril",
+      "target_label": "Medication",
+      "document_id": "ICMR_STW_stemi_a3022e08",
+      "guideline_title": "STEMI",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_stemi_a3022e08",
+        "guideline_title": "STEMI",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Ramipril 2.5 -10 mg OD"
+      },
+      "source_text": "Ramipril 2.5 -10 mg OD"
+    },
+    {
+      "id": "a4e0f74e709ba2beb147391f04daebd43b99d903021876c1184b75b87a2baa05",
+      "type": "SUPPORTED_BY",
+      "source_id": "medication:enalapril",
+      "source_label": "Medication",
+      "target_id": "clinicalchunk:6b15069ef66452d3e7c9cfa1",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_stemi_a3022e08",
+      "guideline_title": "STEMI",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_stemi_a3022e08",
+        "guideline_title": "STEMI",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Enalapril 2.5 -10mg BD"
+      },
+      "source_text": "Enalapril 2.5 -10mg BD"
+    },
+    {
+      "id": "6078e9f10fd5924deda2ed959a0c9ee9bb2067e8cfbf2e0535442acff4c81e3b",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:6b15069ef66452d3e7c9cfa1",
+      "source_label": "ClinicalChunk",
+      "target_id": "medication:enalapril",
+      "target_label": "Medication",
+      "document_id": "ICMR_STW_stemi_a3022e08",
+      "guideline_title": "STEMI",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_stemi_a3022e08",
+        "guideline_title": "STEMI",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Enalapril 2.5 -10mg BD"
+      },
+      "source_text": "Enalapril 2.5 -10mg BD"
+    },
+    {
+      "id": "449019ee9fe8819f36115ee65e1e939ff93bec97b6983df2057dd97946751ff2",
+      "type": "SUPPORTED_BY",
+      "source_id": "medication:morphine",
+      "source_label": "Medication",
+      "target_id": "clinicalchunk:6b15069ef66452d3e7c9cfa1",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_stemi_a3022e08",
+      "guideline_title": "STEMI",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_stemi_a3022e08",
+        "guideline_title": "STEMI",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Morphine:"
+      },
+      "source_text": "Morphine:"
+    },
+    {
+      "id": "00b85205729cd0cde45e93dfe17eb6888c6a6c29ee7e33c7ab5f3051aa192418",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:6b15069ef66452d3e7c9cfa1",
+      "source_label": "ClinicalChunk",
+      "target_id": "medication:morphine",
+      "target_label": "Medication",
+      "document_id": "ICMR_STW_stemi_a3022e08",
+      "guideline_title": "STEMI",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_stemi_a3022e08",
+        "guideline_title": "STEMI",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Morphine:"
+      },
+      "source_text": "Morphine:"
+    },
+    {
+      "id": "790705f30f76cc164b7bb484dcf66cb87b007e057401dfa8c57803e385351686",
+      "type": "SUPPORTED_BY",
+      "source_id": "medication:enoxaparin",
+      "source_label": "Medication",
+      "target_id": "clinicalchunk:6b15069ef66452d3e7c9cfa1",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_stemi_a3022e08",
+      "guideline_title": "STEMI",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_stemi_a3022e08",
+        "guideline_title": "STEMI",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Enoxaparin: 1 mg/Kg SC 12 hrly"
+      },
+      "source_text": "Enoxaparin: 1 mg/Kg SC 12 hrly"
+    },
+    {
+      "id": "4beb48606a24b62aaa027096a928622f019c935c6e28431dc78ddfc70e51abdf",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:6b15069ef66452d3e7c9cfa1",
+      "source_label": "ClinicalChunk",
+      "target_id": "medication:enoxaparin",
+      "target_label": "Medication",
+      "document_id": "ICMR_STW_stemi_a3022e08",
+      "guideline_title": "STEMI",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_stemi_a3022e08",
+        "guideline_title": "STEMI",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Enoxaparin: 1 mg/Kg SC 12 hrly"
+      },
+      "source_text": "Enoxaparin: 1 mg/Kg SC 12 hrly"
+    },
+    {
+      "id": "6b7b2ed52438f2f01fc3f652238dc48ec8e4ebee3a5b43ba9e8cbdfc89baad0f",
+      "type": "SUPPORTED_BY",
+      "source_id": "disease:stable-angina",
+      "source_label": "Disease",
+      "target_id": "clinicalchunk:6dd7004dce88a3157cdcfdb1",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_stemi_a3022e08",
+      "guideline_title": "STEMI",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_stemi_a3022e08",
+        "guideline_title": "STEMI",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Recent worsening of stable angina (crescendo) to CCS"
+      },
+      "source_text": "Recent worsening of stable angina (crescendo) to CCS"
+    },
+    {
+      "id": "fa816c3176b5970a355a9dfa5600b26f924d9abcd49c1a52f2f1272f2f93da45",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:6dd7004dce88a3157cdcfdb1",
+      "source_label": "ClinicalChunk",
+      "target_id": "disease:stable-angina",
+      "target_label": "Disease",
+      "document_id": "ICMR_STW_stemi_a3022e08",
+      "guideline_title": "STEMI",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_stemi_a3022e08",
+        "guideline_title": "STEMI",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Recent worsening of stable angina (crescendo) to CCS"
+      },
+      "source_text": "Recent worsening of stable angina (crescendo) to CCS"
+    },
+    {
+      "id": "943543a95bae9116debb64631607d57bff6d6f20bd69ae7321a97edf3a8e95d8",
+      "type": "SUPPORTED_BY",
+      "source_id": "symptom:shortness-of-breath",
+      "source_label": "Symptom",
+      "target_id": "clinicalchunk:6dd7004dce88a3157cdcfdb1",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_stemi_a3022e08",
+      "guideline_title": "STEMI",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_stemi_a3022e08",
+        "guideline_title": "STEMI",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "fatigue or breathlessness or profuse"
+      },
+      "source_text": "fatigue or breathlessness or profuse"
+    },
+    {
+      "id": "d6cb4244b8d4adc0d482d26a9d5b15f54e58871f63417e279db9c215992fdbc5",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:6dd7004dce88a3157cdcfdb1",
+      "source_label": "ClinicalChunk",
+      "target_id": "symptom:shortness-of-breath",
+      "target_label": "Symptom",
+      "document_id": "ICMR_STW_stemi_a3022e08",
+      "guideline_title": "STEMI",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_stemi_a3022e08",
+        "guideline_title": "STEMI",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "fatigue or breathlessness or profuse"
+      },
+      "source_text": "fatigue or breathlessness or profuse"
+    },
+    {
+      "id": "107a9c8ce4130cce1f32b6d0e0a5854c87ed1100aa6927d342d6312809f0e234",
+      "type": "HAS_SYMPTOM",
+      "source_id": "disease:st-elevation-myocardial-infarction-stemi",
+      "source_label": "Disease",
+      "target_id": "symptom:shortness-of-breath",
+      "target_label": "Symptom",
+      "document_id": "ICMR_STW_stemi_a3022e08",
+      "guideline_title": "STEMI",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_stemi_a3022e08",
+        "guideline_title": "STEMI",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "fatigue or breathlessness or profuse"
+      },
+      "source_text": "fatigue or breathlessness or profuse"
+    },
+    {
+      "id": "5c54b83d826e815921557afb1ddbb21b6bf17d9474a2d72a519bf733f12b181a",
+      "type": "SUPPORTED_BY",
+      "source_id": "symptom:fatigue",
+      "source_label": "Symptom",
+      "target_id": "clinicalchunk:6dd7004dce88a3157cdcfdb1",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_stemi_a3022e08",
+      "guideline_title": "STEMI",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_stemi_a3022e08",
+        "guideline_title": "STEMI",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "fatigue or breathlessness or profuse"
+      },
+      "source_text": "fatigue or breathlessness or profuse"
+    },
+    {
+      "id": "8bd42aab7338f7df4451538880f2bdde74876aed13dfabfcda7a08d0e17ef440",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:6dd7004dce88a3157cdcfdb1",
+      "source_label": "ClinicalChunk",
+      "target_id": "symptom:fatigue",
+      "target_label": "Symptom",
+      "document_id": "ICMR_STW_stemi_a3022e08",
+      "guideline_title": "STEMI",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_stemi_a3022e08",
+        "guideline_title": "STEMI",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "fatigue or breathlessness or profuse"
+      },
+      "source_text": "fatigue or breathlessness or profuse"
+    },
+    {
+      "id": "b5e23e48908b9aaca0963d7b443c5a474ed865cdcbff344fcc5bfcd8c8714ff6",
+      "type": "HAS_SYMPTOM",
+      "source_id": "disease:st-elevation-myocardial-infarction-stemi",
+      "source_label": "Disease",
+      "target_id": "symptom:fatigue",
+      "target_label": "Symptom",
+      "document_id": "ICMR_STW_stemi_a3022e08",
+      "guideline_title": "STEMI",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_stemi_a3022e08",
+        "guideline_title": "STEMI",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "fatigue or breathlessness or profuse"
+      },
+      "source_text": "fatigue or breathlessness or profuse"
+    },
+    {
+      "id": "324aa431f7ff08f6bcf185ecc52628f894293e76c4031d835f6a924bb76e1da9",
+      "type": "SUPPORTED_BY",
+      "source_id": "symptom:syncope",
+      "source_label": "Symptom",
+      "target_id": "clinicalchunk:6dd7004dce88a3157cdcfdb1",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_stemi_a3022e08",
+      "guideline_title": "STEMI",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_stemi_a3022e08",
+        "guideline_title": "STEMI",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "syncope"
+      },
+      "source_text": "syncope"
+    },
+    {
+      "id": "ead250c64e561c5715a254d1420ae1fc4bacba79f9a00ac1d579adaf0c2a9aa1",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:6dd7004dce88a3157cdcfdb1",
+      "source_label": "ClinicalChunk",
+      "target_id": "symptom:syncope",
+      "target_label": "Symptom",
+      "document_id": "ICMR_STW_stemi_a3022e08",
+      "guideline_title": "STEMI",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_stemi_a3022e08",
+        "guideline_title": "STEMI",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "syncope"
+      },
+      "source_text": "syncope"
+    },
+    {
+      "id": "fbf661a81212df5b9f998994e78e7e3e684f3eb252239628b4dc1d6d8fba1d61",
+      "type": "HAS_SYMPTOM",
+      "source_id": "disease:st-elevation-myocardial-infarction-stemi",
+      "source_label": "Disease",
+      "target_id": "symptom:syncope",
+      "target_label": "Symptom",
+      "document_id": "ICMR_STW_stemi_a3022e08",
+      "guideline_title": "STEMI",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_stemi_a3022e08",
+        "guideline_title": "STEMI",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "syncope"
+      },
+      "source_text": "syncope"
+    },
+    {
+      "id": "b0185ca45851d25ca9e05711ebec3b725b98fe8631356b03f44c6432f2c6e828",
+      "type": "SUPPORTED_BY",
+      "source_id": "referralcriteria:refer-to-primary-angioplasty",
+      "source_label": "ReferralCriteria",
+      "target_id": "clinicalchunk:4ed8f9449ccb04f75e9efcb0",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_stemi_a3022e08",
+      "guideline_title": "STEMI",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_stemi_a3022e08",
+        "guideline_title": "STEMI",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Refer to primary angioplasty/"
+      },
+      "source_text": "Refer to primary angioplasty/"
+    },
+    {
+      "id": "250b43909b48cc35639a4df95c6744d88cf60bb32bcc9c8e2a30513e1d673df3",
+      "type": "REFER_IF",
+      "source_id": "disease:st-elevation-myocardial-infarction-stemi",
+      "source_label": "Disease",
+      "target_id": "referralcriteria:refer-to-primary-angioplasty",
+      "target_label": "ReferralCriteria",
+      "document_id": "ICMR_STW_stemi_a3022e08",
+      "guideline_title": "STEMI",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_stemi_a3022e08",
+        "guideline_title": "STEMI",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Refer to primary angioplasty/"
+      },
+      "source_text": "Refer to primary angioplasty/"
+    }
+  ]
+}

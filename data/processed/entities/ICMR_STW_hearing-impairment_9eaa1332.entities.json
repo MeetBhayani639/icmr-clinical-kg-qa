@@ -1,0 +1,2732 @@
+{
+  "document_id": "ICMR_STW_hearing-impairment_9eaa1332",
+  "guideline_title": "Hearing Impairment",
+  "source_checksum": "839fb5c856c31c1a59d4412c7ead67c932b280b8a3e74e0b0be90c2a38e64208",
+  "extraction_method": "rule_nlp_extracted",
+  "node_count": 40,
+  "relationship_count": 92,
+  "nodes": [
+    {
+      "id": "guideline:hearing-impairment",
+      "label": "Guideline",
+      "name": "Hearing Impairment",
+      "document_id": "ICMR_STW_hearing-impairment_9eaa1332",
+      "guideline_title": "Hearing Impairment",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_hearing-impairment_9eaa1332",
+          "guideline_title": "Hearing Impairment",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Hearing Impairment"
+        }
+      ],
+      "properties": {
+        "source_url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1725952350_ent_hearing_impairment.pdf",
+        "original_filename": "ICMR_STW_hearing-impairment_9eaa1332.pdf",
+        "specialty": "ENT"
+      }
+    },
+    {
+      "id": "organization:indian-council-of-medical-research",
+      "label": "Organization",
+      "name": "Indian Council of Medical Research",
+      "document_id": "ICMR_STW_hearing-impairment_9eaa1332",
+      "guideline_title": "Hearing Impairment",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_hearing-impairment_9eaa1332",
+          "guideline_title": "Hearing Impairment",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "• Indian Council of Medical Research. Audiological evaluation protocols. Task force project on prevalence and etiology of hearing impairment, New Delhi. 2015"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "organization:department-of-health-research",
+      "label": "Organization",
+      "name": "Department of Health Research",
+      "document_id": "ICMR_STW_hearing-impairment_9eaa1332",
+      "guideline_title": "Hearing Impairment",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_hearing-impairment_9eaa1332",
+          "guideline_title": "Hearing Impairment",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Department of Health Research"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "disease:for-the",
+      "label": "Disease",
+      "name": "for the",
+      "document_id": "ICMR_STW_hearing-impairment_9eaa1332",
+      "guideline_title": "Hearing Impairment",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_hearing-impairment_9eaa1332",
+          "guideline_title": "Hearing Impairment",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "for the"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "workflow:for-the",
+      "label": "Workflow",
+      "name": "for the",
+      "document_id": "ICMR_STW_hearing-impairment_9eaa1332",
+      "guideline_title": "Hearing Impairment",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_hearing-impairment_9eaa1332",
+          "guideline_title": "Hearing Impairment",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "for the"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "section:for-the-management",
+      "label": "Section",
+      "name": "for the — Management",
+      "document_id": "ICMR_STW_hearing-impairment_9eaa1332",
+      "guideline_title": "Hearing Impairment",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_hearing-impairment_9eaa1332",
+          "guideline_title": "Hearing Impairment",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "MANAGEMENT"
+        }
+      ],
+      "properties": {
+        "section_type": "Management"
+      }
+    },
+    {
+      "id": "section:for-the-referral-criteria",
+      "label": "Section",
+      "name": "for the — Referral Criteria",
+      "document_id": "ICMR_STW_hearing-impairment_9eaa1332",
+      "guideline_title": "Hearing Impairment",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_hearing-impairment_9eaa1332",
+          "guideline_title": "Hearing Impairment",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "• Referral if initial evaluation is suggestive of HL"
+        }
+      ],
+      "properties": {
+        "section_type": "Referral Criteria"
+      }
+    },
+    {
+      "id": "section:for-the-tertiary-care",
+      "label": "Section",
+      "name": "for the — Tertiary Care",
+      "document_id": "ICMR_STW_hearing-impairment_9eaa1332",
+      "guideline_title": "Hearing Impairment",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_hearing-impairment_9eaa1332",
+          "guideline_title": "Hearing Impairment",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "TERTIARY LEVEL"
+        }
+      ],
+      "properties": {
+        "section_type": "Tertiary Care"
+      }
+    },
+    {
+      "id": "section:for-the-red-flags",
+      "label": "Section",
+      "name": "for the — Red Flags",
+      "document_id": "ICMR_STW_hearing-impairment_9eaa1332",
+      "guideline_title": "Hearing Impairment",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_hearing-impairment_9eaa1332",
+          "guideline_title": "Hearing Impairment",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "RED FLAGS POINTING FOR URGENT HEARING EVALUATION"
+        }
+      ],
+      "properties": {
+        "section_type": "Red Flags"
+      }
+    },
+    {
+      "id": "clinicalchunk:169929538865bd21dafa19d8",
+      "label": "ClinicalChunk",
+      "name": "Standard Treatment Workflow (STW) for the Management of HEARING IMPAIRMENT IN PEDIATRIC AGE GROUP (0 - 12 YEARS) ICD 10 H90.5 KEEP A HIGH THRESHOLD FOR INVASIVE PROCEDURES REFERENCES • Indian Council of Medical Research. Audiological evaluation protocols. Task force project on prevalence and etiology of hearing impairment, New Delhi. 2015 • Ramesh A, Jagdish C, Suman Rao PN et al. Low cost calibrated mechanical noisemaker for hearing screening in resource constrained settings. Indian Journal of Medical Research. 2012, 135: 170 - 176. • Rathna.B.Shetty. Manual for training parents of hearing impaired children (Kannada : Kivudu makkalige kalisuva vidhana). Parents association of deaf children. Mysore. • Chapal Mkhasnabis, Karen Heinicke Motsch (eds.) Towards community based inclusive development. World Health Organisation: 2010. • Margaret Lavina Fernandes. Guidelines to establish a communi",
+      "document_id": "ICMR_STW_hearing-impairment_9eaa1332",
+      "guideline_title": "Hearing Impairment",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_hearing-impairment_9eaa1332",
+          "guideline_title": "Hearing Impairment",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Standard Treatment Workﬂow (STW) for the Management of HEARING IMPAIRMENT IN PEDIATRIC AGE GROUP (0 - 12 YEARS) ICD 10 H90.5 KEEP A HIGH THRESHOLD FOR INVASIVE PROCEDURES REFERENCES • Indian Council of Medical Research. Audiological evaluation protocols. Task force project on prevalence and etiology of hearing impairment, New Delhi. 2015 • Ramesh A, Jagdish C, Suman Rao PN et al. Low cost calibrated mechanical noisemaker for hearing screening in resource constrained settings. Indian Journal of M"
+        }
+      ],
+      "properties": {
+        "text": "Standard Treatment Workﬂow (STW) for the Management of HEARING IMPAIRMENT IN PEDIATRIC AGE GROUP (0 - 12 YEARS) ICD 10 H90.5 KEEP A HIGH THRESHOLD FOR INVASIVE PROCEDURES REFERENCES • Indian Council of Medical Research. Audiological evaluation protocols. Task force project on prevalence and etiology of hearing impairment, New Delhi. 2015 • Ramesh A, Jagdish C, Suman Rao PN et al. Low cost calibrated mechanical noisemaker for hearing screening in resource constrained settings. Indian Journal of Medical Research. 2012, 135: 170 - 176. • Rathna.B.Shetty. Manual for training parents of hearing impaired children (Kannada : Kivudu makkalige kalisuva vidhana). Parents association of deaf children. Mysore. • Chapal Mkhasnabis, Karen Heinicke Motsch (eds.) Towards community based inclusive development. World Health Organisation: 2010. • Margaret Lavina Fernandes. Guidelines to establish a communi",
+        "status": "extracted"
+      }
+    },
+    {
+      "id": "clinicalchunk:31bcb14fde45351df1f6a5c4",
+      "label": "ClinicalChunk",
+      "name": "ty based rehabilitation program for hearing impaired children in medically underserved areas. St. John’s Medical Journal, 2018 (1), 5 : 14 - 27 • ADIP Guidelines : http://disabilityaffairs.gov.in/content/page/adip-scheme.php FA : Friedreich Ataxia NF : NeuroFibromatosis OME : Otitis Media with Effusion ADIP : Assistance to disabled persons for purchase/ fitting of aids and appliances ABBREVIATIONS UNIVERSAL HEARING SCREENING FOR CONGENITAL DEAFNESS • Community based hearing screening: i. May be co-ordinated with immunization schedule ii. By primary health care workers. iii. Using calibrated noisemakers/ toys • All children who fail preliminary screen to undergo detailed evaluation at health care facility. WHEN TO SUSPECT IN CHILDREN 1. Parental concern about delayed speech, language, and developmental delay (refer to red flags) 2. Family history of Hearing Loss (HL). 3. Exposure to ototoxic",
+      "document_id": "ICMR_STW_hearing-impairment_9eaa1332",
+      "guideline_title": "Hearing Impairment",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_hearing-impairment_9eaa1332",
+          "guideline_title": "Hearing Impairment",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "ty based rehabilitation program for hearing impaired children in medically underserved areas. St. John’s Medical Journal, 2018 (1), 5 : 14 - 27 • ADIP Guidelines : http://disabilityaﬀairs.gov.in/content/page/adip-scheme.php FA : Friedreich Ataxia NF : NeuroFibromatosis OME : Otitis Media with Effusion ADIP : Assistance to disabled persons for purchase/ ﬁtting of aids and appliances ABBREVIATIONS UNIVERSAL HEARING SCREENING FOR CONGENITAL DEAFNESS • Community based hearing screening: i. May be co"
+        }
+      ],
+      "properties": {
+        "text": "ty based rehabilitation program for hearing impaired children in medically underserved areas. St. John’s Medical Journal, 2018 (1), 5 : 14 - 27 • ADIP Guidelines : http://disabilityaﬀairs.gov.in/content/page/adip-scheme.php FA : Friedreich Ataxia NF : NeuroFibromatosis OME : Otitis Media with Effusion ADIP : Assistance to disabled persons for purchase/ ﬁtting of aids and appliances ABBREVIATIONS UNIVERSAL HEARING SCREENING FOR CONGENITAL DEAFNESS • Community based hearing screening: i. May be co-ordinated with immunization schedule ii. By primary health care workers. iii. Using calibrated noisemakers/ toys • All children who fail preliminary screen to undergo detailed evaluation at health care facility. WHEN TO SUSPECT IN CHILDREN 1. Parental concern about delayed speech, language, and developmental delay (refer to red ﬂags) 2. Family history of Hearing Loss (HL). 3. Exposure to ototoxic",
+        "status": "extracted"
+      }
+    },
+    {
+      "id": "clinicalchunk:6b61f798944b5cf22d831611",
+      "label": "ClinicalChunk",
+      "name": "drugs/ hyperbilirubinemia requiring exchange transfusion/ Neonatal ICU stay for > 3days. 4. In-utero infections (CMV/ rubella/ syphilis/ herpes/ toxoplasmosis) 5. Syndromes (NF) Or neurodegenerative disorders (Hunter syndrome, FA) associated with HL. 6. Post-natal infection known to cause HL (Meningitis) 7. Head Trauma 8. Recurrent/ persistent (>/=3 months) middle ear disease 9. Chemo/ Radiotherapy to head and neck MANAGEMENT DIVISION OF RESPONSIBILITIES GUIDING PRINCIPLES PHC LEVEL • Suspect HL • Initial evaluation • Referral if initial evaluation is suggestive of HL • Follow up of rehabilitated/ treated patients with HL • Prevention of HL DH LEVEL 1. Audiometric evaluation by Audiologist/ Otolaryngologist 2. Hearing aid dispensing (mould fitting and HA programming) 3. Rehabilitation by speech therapist 4. Appropriate surgery for CHL 5. Training programme for parents of hearing impaired",
+      "document_id": "ICMR_STW_hearing-impairment_9eaa1332",
+      "guideline_title": "Hearing Impairment",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_hearing-impairment_9eaa1332",
+          "guideline_title": "Hearing Impairment",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "drugs/ hyperbilirubinemia requiring exchange transfusion/ Neonatal ICU stay for > 3days. 4. In-utero infections (CMV/ rubella/ syphilis/ herpes/ toxoplasmosis) 5. Syndromes (NF) Or neurodegenerative disorders (Hunter syndrome, FA) associated with HL. 6. Post-natal infection known to cause HL (Meningitis) 7. Head Trauma 8. Recurrent/ persistent (>/=3 months) middle ear disease 9. Chemo/ Radiotherapy to head and neck MANAGEMENT DIVISION OF RESPONSIBILITIES GUIDING PRINCIPLES PHC LEVEL • Suspect HL"
+        }
+      ],
+      "properties": {
+        "text": "drugs/ hyperbilirubinemia requiring exchange transfusion/ Neonatal ICU stay for > 3days. 4. In-utero infections (CMV/ rubella/ syphilis/ herpes/ toxoplasmosis) 5. Syndromes (NF) Or neurodegenerative disorders (Hunter syndrome, FA) associated with HL. 6. Post-natal infection known to cause HL (Meningitis) 7. Head Trauma 8. Recurrent/ persistent (>/=3 months) middle ear disease 9. Chemo/ Radiotherapy to head and neck MANAGEMENT DIVISION OF RESPONSIBILITIES GUIDING PRINCIPLES PHC LEVEL • Suspect HL • Initial evaluation • Referral if initial evaluation is suggestive of HL • Follow up of rehabilitated/ treated patients with HL • Prevention of HL DH LEVEL 1. Audiometric evaluation by Audiologist/ Otolaryngologist 2. Hearing aid dispensing (mould ﬁtting and HA programming) 3. Rehabilitation by speech therapist 4. Appropriate surgery for CHL 5. Training programme for parents of hearing impaired",
+        "status": "extracted"
+      }
+    },
+    {
+      "id": "clinicalchunk:3a9afc68674d8f7c18ee05e7",
+      "label": "ClinicalChunk",
+      "name": "children to enhance pre-school language development TERTIARY LEVEL • Surgical intervention options : Cochlear implant / BAHA (as per ADIP guidelines) • Interdisciplinary team based interventions in children with multiple disabilities. QUALITY ASSESSMENT PARAMETERS • Short term: Quality of amplification using electroacoustic objective measures and culturally appropriate subjective questionnaire tools • Long term (Desirable) : Use CBR matrix based measurement for ensuring holistic rehabilitation FOLLOW UP SERVICES 1. Home visits by Health Worker/ASHA to ensure utilization of assistive devices and support parents to enhance language development. 2. School visits to educate teachers and normally hearing children to include their peers with hearing disability in the school environment 3. Home/ school visit by social worker for evaluation of social/ educational/ livelihood/ justice and empower",
+      "document_id": "ICMR_STW_hearing-impairment_9eaa1332",
+      "guideline_title": "Hearing Impairment",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_hearing-impairment_9eaa1332",
+          "guideline_title": "Hearing Impairment",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "children to enhance pre-school language development TERTIARY LEVEL • Surgical intervention options : Cochlear implant / BAHA (as per ADIP guidelines) • Interdisciplinary team based interventions in children with multiple disabilities. QUALITY ASSESSMENT PARAMETERS • Short term: Quality of ampliﬁcation using electroacoustic objective measures and culturally appropriate subjective questionnaire tools • Long term (Desirable) : Use CBR matrix based measurement for ensuring holistic rehabilitation FO"
+        }
+      ],
+      "properties": {
+        "text": "children to enhance pre-school language development TERTIARY LEVEL • Surgical intervention options : Cochlear implant / BAHA (as per ADIP guidelines) • Interdisciplinary team based interventions in children with multiple disabilities. QUALITY ASSESSMENT PARAMETERS • Short term: Quality of ampliﬁcation using electroacoustic objective measures and culturally appropriate subjective questionnaire tools • Long term (Desirable) : Use CBR matrix based measurement for ensuring holistic rehabilitation FOLLOW UP SERVICES 1. Home visits by Health Worker/ASHA to ensure utilization of assistive devices and support parents to enhance language development. 2. School visits to educate teachers and normally hearing children to include their peers with hearing disability in the school environment 3. Home/ school visit by social worker for evaluation of social/ educational/ livelihood/ justice and empower",
+        "status": "extracted"
+      }
+    },
+    {
+      "id": "clinicalchunk:4aeb486f8a37f501480adaa3",
+      "label": "ClinicalChunk",
+      "name": "ment domains of the child EVALUATION ESSENTIAL 1. Clinical examination to look for ear canal deformities, tympanic membrane and middle ear status by otoscopy/ otoendoscopy. 2. Age appropriate audiological/ behavioral observation tests in a soundproof room by audiologist/ ENT specialist. 3. Tympanic membrane mobility test/ tympanometry. RED FLAGS POINTING FOR URGENT HEARING EVALUATION - 6months- no head turning to the side of calling - 1yr- no babbling/ speech like sound production - 1.5yrs- not saying mama/papa/dada or other names - 2yrs-not pointing to pictures/ body parts when named or speaking less than 10 words - 3 yrs- does not understand action words or not asking for things by names or not speaking small sentences. - At any age- has regressed or lost previously acquired speech/ language milestones BAHA : Bone Anchored Hearing Aid CBR : Community Based Rehabilitation CMV : Cyto Meg",
+      "document_id": "ICMR_STW_hearing-impairment_9eaa1332",
+      "guideline_title": "Hearing Impairment",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_hearing-impairment_9eaa1332",
+          "guideline_title": "Hearing Impairment",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "ment domains of the child EVALUATION ESSENTIAL 1. Clinical examination to look for ear canal deformities, tympanic membrane and middle ear status by otoscopy/ otoendoscopy. 2. Age appropriate audiological/ behavioral observation tests in a soundproof room by audiologist/ ENT specialist. 3. Tympanic membrane mobility test/ tympanometry. RED FLAGS POINTING FOR URGENT HEARING EVALUATION - 6months- no head turning to the side of calling - 1yr- no babbling/ speech like sound production - 1.5yrs- not "
+        }
+      ],
+      "properties": {
+        "text": "ment domains of the child EVALUATION ESSENTIAL 1. Clinical examination to look for ear canal deformities, tympanic membrane and middle ear status by otoscopy/ otoendoscopy. 2. Age appropriate audiological/ behavioral observation tests in a soundproof room by audiologist/ ENT specialist. 3. Tympanic membrane mobility test/ tympanometry. RED FLAGS POINTING FOR URGENT HEARING EVALUATION - 6months- no head turning to the side of calling - 1yr- no babbling/ speech like sound production - 1.5yrs- not saying mama/papa/dada or other names - 2yrs-not pointing to pictures/ body parts when named or speaking less than 10 words - 3 yrs- does not understand action words or not asking for things by names or not speaking small sentences. - At any age- has regressed or lost previously acquired speech/ language milestones BAHA : Bone Anchored Hearing Aid CBR : Community Based Rehabilitation CMV : Cyto Meg",
+        "status": "extracted"
+      }
+    },
+    {
+      "id": "clinicalchunk:a4d6cf4af8de6b21b57aadd0",
+      "label": "ClinicalChunk",
+      "name": "alo Virus COMMON CAUSES OF HL 1. Impacted wax 2. Middle ear fluid assciated with adenoid hypertrophy/ cold climate 3. Tympanic membrane perforation 4. Sensorineural Hearing loss (SNHL) due to various causes as indicated earlier Middle ear fluid (OME) may be associated with adenotonsillar disease which needs to be treated. Initially medical treatment and surgery to be considered for OME persisting for more than 3months/ earlier in the presence of speech and language delay CONDUCTIVE HL Wax removal under direct vision by ENT specialist relieves hearing impairement For non-surgical condidates/ delayed surgical management, amplification by hearing aid to be reinforced in bilateral CHL. Appropriate surgery is to be planned for tympanic membrane perforation Appropriate amplification, preferential seating in classroom Screening for developmental delay by pediatrician/ psychologist Periodic evaluati",
+      "document_id": "ICMR_STW_hearing-impairment_9eaa1332",
+      "guideline_title": "Hearing Impairment",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_hearing-impairment_9eaa1332",
+          "guideline_title": "Hearing Impairment",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "alo Virus COMMON CAUSES OF HL 1. Impacted wax 2. Middle ear ﬂuid assciated with adenoid hypertrophy/ cold climate 3. Tympanic membrane perforation 4. Sensorineural Hearing loss (SNHL) due to various causes as indicated earlier Middle ear ﬂuid (OME) may be associated with adenotonsillar disease which needs to be treated. Initially medical treatment and surgery to be considered for OME persisting for more than 3months/ earlier in the presence of speech and language delay CONDUCTIVE HL Wax removal "
+        }
+      ],
+      "properties": {
+        "text": "alo Virus COMMON CAUSES OF HL 1. Impacted wax 2. Middle ear ﬂuid assciated with adenoid hypertrophy/ cold climate 3. Tympanic membrane perforation 4. Sensorineural Hearing loss (SNHL) due to various causes as indicated earlier Middle ear ﬂuid (OME) may be associated with adenotonsillar disease which needs to be treated. Initially medical treatment and surgery to be considered for OME persisting for more than 3months/ earlier in the presence of speech and language delay CONDUCTIVE HL Wax removal under direct vision by ENT specialist relieves hearing impairement For non-surgical condidates/ delayed surgical management, ampliﬁcation by hearing aid to be reinforced in bilateral CHL. Appropriate surgery is to be planned for tympanic membrane perforation Appropriate ampliﬁcation, preferential seating in classroom Screening for developmental delay by pediatrician/ psychologist Periodic evaluati",
+        "status": "extracted"
+      }
+    },
+    {
+      "id": "clinicalchunk:45351c398cbbeeb583d8be06",
+      "label": "ClinicalChunk",
+      "name": "on for hearing aid users for mould fitting and amplification settings SNHL Disabling hearing impairment (31 or more dB HL in better ear) may affect language development and learning outcomes and hence needs urgent intervention Department of Health Research Ministry of Health and Family Welfare, Government of India October/ 2019 Department of Health Research Ministry of Health and Family Welfare, Government of India October/ 2019 This STW has been prepared by national experts of India with feasibility considerations for various levels of healthcare system in the country. These broad guidelines are advisory, and are based on expert opinions and available scientific evidence. There may be variations in the management of an individual patient based on his/her specific condition, as decided by the treating physician. There will be no indemnity for direct or indirect consequences. Kindly visit our",
+      "document_id": "ICMR_STW_hearing-impairment_9eaa1332",
+      "guideline_title": "Hearing Impairment",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_hearing-impairment_9eaa1332",
+          "guideline_title": "Hearing Impairment",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "on for hearing aid users for mould ﬁtting and ampliﬁcation settings SNHL Disabling hearing impairment (31 or more dB HL in better ear) may affect language development and learning outcomes and hence needs urgent intervention Department of Health Research Ministry of Health and Family Welfare, Government of India October/ 2019 Department of Health Research Ministry of Health and Family Welfare, Government of India October/ 2019 This STW has been prepared by national experts of India with feasibil"
+        }
+      ],
+      "properties": {
+        "text": "on for hearing aid users for mould ﬁtting and ampliﬁcation settings SNHL Disabling hearing impairment (31 or more dB HL in better ear) may affect language development and learning outcomes and hence needs urgent intervention Department of Health Research Ministry of Health and Family Welfare, Government of India October/ 2019 Department of Health Research Ministry of Health and Family Welfare, Government of India October/ 2019 This STW has been prepared by national experts of India with feasibility considerations for various levels of healthcare system in the country. These broad guidelines are advisory, and are based on expert opinions and available scientiﬁc evidence. There may be variations in the management of an individual patient based on his/her speciﬁc condition, as decided by the treating physician. There will be no indemnity for direct or indirect consequences. Kindly visit our",
+        "status": "extracted"
+      }
+    },
+    {
+      "id": "clinicalchunk:10ea7bd28983f47da8430659",
+      "label": "ClinicalChunk",
+      "name": "web portal (stw.icmr.org.in) for more information. © Indian Council of Medical Research and Department of Health Research, Ministry of Health & Family Welfare, Government of India.",
+      "document_id": "ICMR_STW_hearing-impairment_9eaa1332",
+      "guideline_title": "Hearing Impairment",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_hearing-impairment_9eaa1332",
+          "guideline_title": "Hearing Impairment",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "web portal (stw.icmr.org.in) for more information. © Indian Council of Medical Research and Department of Health Research, Ministry of Health & Family Welfare, Government of India."
+        }
+      ],
+      "properties": {
+        "text": "web portal (stw.icmr.org.in) for more information. © Indian Council of Medical Research and Department of Health Research, Ministry of Health & Family Welfare, Government of India.",
+        "status": "extracted"
+      }
+    },
+    {
+      "id": "icd10code:h90-5",
+      "label": "ICD10Code",
+      "name": "H90.5",
+      "document_id": "ICMR_STW_hearing-impairment_9eaa1332",
+      "guideline_title": "Hearing Impairment",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_hearing-impairment_9eaa1332",
+          "guideline_title": "Hearing Impairment",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "ICD 10 H90.5"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "disease:meningitis",
+      "label": "Disease",
+      "name": "meningitis",
+      "document_id": "ICMR_STW_hearing-impairment_9eaa1332",
+      "guideline_title": "Hearing Impairment",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_hearing-impairment_9eaa1332",
+          "guideline_title": "Hearing Impairment",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Post-natal infection known to cause HL (Meningitis)"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "referralcriteria:follow-up-of-rehabilitated-treated-patients-with-hl",
+      "label": "ReferralCriteria",
+      "name": "Follow up of rehabilitated/ treated patients with HL",
+      "document_id": "ICMR_STW_hearing-impairment_9eaa1332",
+      "guideline_title": "Hearing Impairment",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_hearing-impairment_9eaa1332",
+          "guideline_title": "Hearing Impairment",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "• Follow up of rehabilitated/ treated patients with HL"
+        },
+        {
+          "document_id": "ICMR_STW_hearing-impairment_9eaa1332",
+          "guideline_title": "Hearing Impairment",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Follow up of rehabilitated/ treated patients with HL"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "referralcriteria:prevention-of-hl",
+      "label": "ReferralCriteria",
+      "name": "Prevention of HL",
+      "document_id": "ICMR_STW_hearing-impairment_9eaa1332",
+      "guideline_title": "Hearing Impairment",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_hearing-impairment_9eaa1332",
+          "guideline_title": "Hearing Impairment",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "• Prevention of HL"
+        },
+        {
+          "document_id": "ICMR_STW_hearing-impairment_9eaa1332",
+          "guideline_title": "Hearing Impairment",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Prevention of HL"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "referralcriteria:audiometric-evaluation-by-audiologist-otolaryngologist",
+      "label": "ReferralCriteria",
+      "name": "Audiometric evaluation by Audiologist/ Otolaryngologist",
+      "document_id": "ICMR_STW_hearing-impairment_9eaa1332",
+      "guideline_title": "Hearing Impairment",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_hearing-impairment_9eaa1332",
+          "guideline_title": "Hearing Impairment",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "1. Audiometric evaluation by Audiologist/ Otolaryngologist"
+        },
+        {
+          "document_id": "ICMR_STW_hearing-impairment_9eaa1332",
+          "guideline_title": "Hearing Impairment",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Audiometric evaluation by Audiologist/ Otolaryngologist"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "referralcriteria:hearing-aid-dispensing-mould-fitting-and-ha-programming",
+      "label": "ReferralCriteria",
+      "name": "Hearing aid dispensing (mould fitting and HA programming)",
+      "document_id": "ICMR_STW_hearing-impairment_9eaa1332",
+      "guideline_title": "Hearing Impairment",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_hearing-impairment_9eaa1332",
+          "guideline_title": "Hearing Impairment",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "2. Hearing aid dispensing (mould ﬁtting and HA programming)"
+        },
+        {
+          "document_id": "ICMR_STW_hearing-impairment_9eaa1332",
+          "guideline_title": "Hearing Impairment",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Hearing aid dispensing (mould fitting and HA programming)"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "referralcriteria:rehabilitation-by-speech-therapist",
+      "label": "ReferralCriteria",
+      "name": "Rehabilitation by speech therapist",
+      "document_id": "ICMR_STW_hearing-impairment_9eaa1332",
+      "guideline_title": "Hearing Impairment",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_hearing-impairment_9eaa1332",
+          "guideline_title": "Hearing Impairment",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "3. Rehabilitation by speech therapist"
+        },
+        {
+          "document_id": "ICMR_STW_hearing-impairment_9eaa1332",
+          "guideline_title": "Hearing Impairment",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Rehabilitation by speech therapist"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "referralcriteria:appropriate-surgery-for-chl",
+      "label": "ReferralCriteria",
+      "name": "Appropriate surgery for CHL",
+      "document_id": "ICMR_STW_hearing-impairment_9eaa1332",
+      "guideline_title": "Hearing Impairment",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_hearing-impairment_9eaa1332",
+          "guideline_title": "Hearing Impairment",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "4. Appropriate surgery for CHL"
+        },
+        {
+          "document_id": "ICMR_STW_hearing-impairment_9eaa1332",
+          "guideline_title": "Hearing Impairment",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Appropriate surgery for CHL"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "referralcriteria:training-programme-for-parents-of-hearing-impaired-children",
+      "label": "ReferralCriteria",
+      "name": "Training programme for parents of hearing impaired children",
+      "document_id": "ICMR_STW_hearing-impairment_9eaa1332",
+      "guideline_title": "Hearing Impairment",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_hearing-impairment_9eaa1332",
+          "guideline_title": "Hearing Impairment",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "5. Training programme for parents of hearing impaired children"
+        },
+        {
+          "document_id": "ICMR_STW_hearing-impairment_9eaa1332",
+          "guideline_title": "Hearing Impairment",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Training programme for parents of hearing impaired children"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "treatment:surgical-intervention",
+      "label": "Treatment",
+      "name": "surgical intervention",
+      "document_id": "ICMR_STW_hearing-impairment_9eaa1332",
+      "guideline_title": "Hearing Impairment",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_hearing-impairment_9eaa1332",
+          "guideline_title": "Hearing Impairment",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Surgical intervention options : Cochlear implant / BAHA (as per ADIP"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "recommendation:90d9fcde0bc6f3da11ca3e49",
+      "label": "Recommendation",
+      "name": "Surgical intervention options : Cochlear implant / BAHA (as per ADIP",
+      "document_id": "ICMR_STW_hearing-impairment_9eaa1332",
+      "guideline_title": "Hearing Impairment",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_hearing-impairment_9eaa1332",
+          "guideline_title": "Hearing Impairment",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "•  Surgical intervention options : Cochlear implant / BAHA (as per ADIP"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "recommendation:f5342eec9657d5d77bd4f444",
+      "label": "Recommendation",
+      "name": "Interdisciplinary team based interventions in children with multiple",
+      "document_id": "ICMR_STW_hearing-impairment_9eaa1332",
+      "guideline_title": "Hearing Impairment",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_hearing-impairment_9eaa1332",
+          "guideline_title": "Hearing Impairment",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "•  Interdisciplinary team based interventions in children with multiple"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "redflag:6months-no-head-turning-to-the-side-of-calling",
+      "label": "RedFlag",
+      "name": "6months- no head turning to the side of calling",
+      "document_id": "ICMR_STW_hearing-impairment_9eaa1332",
+      "guideline_title": "Hearing Impairment",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_hearing-impairment_9eaa1332",
+          "guideline_title": "Hearing Impairment",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "- 6months- no head turning to the side of calling"
+        },
+        {
+          "document_id": "ICMR_STW_hearing-impairment_9eaa1332",
+          "guideline_title": "Hearing Impairment",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "6months- no head turning to the side of calling"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "redflag:1yr-no-babbling-speech-like-sound-production",
+      "label": "RedFlag",
+      "name": "1yr- no babbling/ speech like sound production",
+      "document_id": "ICMR_STW_hearing-impairment_9eaa1332",
+      "guideline_title": "Hearing Impairment",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_hearing-impairment_9eaa1332",
+          "guideline_title": "Hearing Impairment",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "- 1yr- no babbling/ speech like sound production"
+        },
+        {
+          "document_id": "ICMR_STW_hearing-impairment_9eaa1332",
+          "guideline_title": "Hearing Impairment",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "1yr- no babbling/ speech like sound production"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "redflag:1-5yrs-not-saying-mama-papa-dada-or-other-names",
+      "label": "RedFlag",
+      "name": "1.5yrs- not saying mama/papa/dada or other names",
+      "document_id": "ICMR_STW_hearing-impairment_9eaa1332",
+      "guideline_title": "Hearing Impairment",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_hearing-impairment_9eaa1332",
+          "guideline_title": "Hearing Impairment",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "- 1.5yrs- not saying mama/papa/dada or other names"
+        },
+        {
+          "document_id": "ICMR_STW_hearing-impairment_9eaa1332",
+          "guideline_title": "Hearing Impairment",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "1.5yrs- not saying mama/papa/dada or other names"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "redflag:2yrs-not-pointing-to-pictures-body-parts-when-named-or-speaking-less-than-10-words",
+      "label": "RedFlag",
+      "name": "2yrs-not pointing to pictures/ body parts when named or speaking less than 10 words",
+      "document_id": "ICMR_STW_hearing-impairment_9eaa1332",
+      "guideline_title": "Hearing Impairment",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_hearing-impairment_9eaa1332",
+          "guideline_title": "Hearing Impairment",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "- 2yrs-not pointing to pictures/ body parts when named or speaking less than 10 words"
+        },
+        {
+          "document_id": "ICMR_STW_hearing-impairment_9eaa1332",
+          "guideline_title": "Hearing Impairment",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "2yrs-not pointing to pictures/ body parts when named or speaking less than 10 words"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "redflag:at-any-age-has-regressed-or-lost-previously-acquired-speech-language-milestones",
+      "label": "RedFlag",
+      "name": "At any age- has regressed or lost previously acquired speech/ language milestones",
+      "document_id": "ICMR_STW_hearing-impairment_9eaa1332",
+      "guideline_title": "Hearing Impairment",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_hearing-impairment_9eaa1332",
+          "guideline_title": "Hearing Impairment",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "- At any age- has regressed or lost previously acquired speech/ language milestones"
+        },
+        {
+          "document_id": "ICMR_STW_hearing-impairment_9eaa1332",
+          "guideline_title": "Hearing Impairment",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "At any age- has regressed or lost previously acquired speech/ language milestones"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "redflag:3-yrs-does-not-understand-action-words-or-not-asking-for-things-by-names-or-not-speaking-small-sentences",
+      "label": "RedFlag",
+      "name": "3 yrs- does not understand action words or not asking for things by names or not speaking small sentences.",
+      "document_id": "ICMR_STW_hearing-impairment_9eaa1332",
+      "guideline_title": "Hearing Impairment",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_hearing-impairment_9eaa1332",
+          "guideline_title": "Hearing Impairment",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "3 yrs- does not understand action words or not asking for things by names or not speaking small sentences."
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "redflag:baha-bone-anchored-hearing-aid",
+      "label": "RedFlag",
+      "name": "BAHA : Bone Anchored Hearing Aid",
+      "document_id": "ICMR_STW_hearing-impairment_9eaa1332",
+      "guideline_title": "Hearing Impairment",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_hearing-impairment_9eaa1332",
+          "guideline_title": "Hearing Impairment",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "BAHA : Bone Anchored Hearing Aid"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "redflag:cbr-community-based-rehabilitation",
+      "label": "RedFlag",
+      "name": "CBR : Community Based Rehabilitation",
+      "document_id": "ICMR_STW_hearing-impairment_9eaa1332",
+      "guideline_title": "Hearing Impairment",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_hearing-impairment_9eaa1332",
+          "guideline_title": "Hearing Impairment",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "CBR : Community Based Rehabilitation"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "redflag:cmv-cyto-megalo-virus",
+      "label": "RedFlag",
+      "name": "CMV : Cyto Megalo Virus",
+      "document_id": "ICMR_STW_hearing-impairment_9eaa1332",
+      "guideline_title": "Hearing Impairment",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_hearing-impairment_9eaa1332",
+          "guideline_title": "Hearing Impairment",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "CMV : Cyto Megalo Virus"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "referralcriteria:developmental-delay-refer-to-red-flags",
+      "label": "ReferralCriteria",
+      "name": "developmental delay (refer to red flags)",
+      "document_id": "ICMR_STW_hearing-impairment_9eaa1332",
+      "guideline_title": "Hearing Impairment",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_hearing-impairment_9eaa1332",
+          "guideline_title": "Hearing Impairment",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "developmental delay (refer to red flags)"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "referralcriteria:to-enhance-pre-school-language-development",
+      "label": "ReferralCriteria",
+      "name": "to enhance pre-school language development",
+      "document_id": "ICMR_STW_hearing-impairment_9eaa1332",
+      "guideline_title": "Hearing Impairment",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_hearing-impairment_9eaa1332",
+          "guideline_title": "Hearing Impairment",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "to enhance pre-school language development"
+        }
+      ],
+      "properties": {}
+    }
+  ],
+  "relationships": [
+    {
+      "id": "fd112924a3316c6ab8338304e7f0e1b6cbe42d2a1ca8389005477028196d818f",
+      "type": "PUBLISHED_BY",
+      "source_id": "guideline:hearing-impairment",
+      "source_label": "Guideline",
+      "target_id": "organization:indian-council-of-medical-research",
+      "target_label": "Organization",
+      "document_id": "ICMR_STW_hearing-impairment_9eaa1332",
+      "guideline_title": "Hearing Impairment",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_hearing-impairment_9eaa1332",
+        "guideline_title": "Hearing Impairment",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Indian Council of Medical Research. Audiological evaluation protocols. Task force project on prevalence and etiology of hearing impairment, New Delhi. 2015"
+      },
+      "source_text": "• Indian Council of Medical Research. Audiological evaluation protocols. Task force project on prevalence and etiology of hearing impairment, New Delhi. 2015"
+    },
+    {
+      "id": "f3c0a31565f7f6f3c356b74aef40264bd3309269b72a012a6fd7d3586c5ec4ed",
+      "type": "PUBLISHED_BY",
+      "source_id": "guideline:hearing-impairment",
+      "source_label": "Guideline",
+      "target_id": "organization:department-of-health-research",
+      "target_label": "Organization",
+      "document_id": "ICMR_STW_hearing-impairment_9eaa1332",
+      "guideline_title": "Hearing Impairment",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_hearing-impairment_9eaa1332",
+        "guideline_title": "Hearing Impairment",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Department of Health Research"
+      },
+      "source_text": "Department of Health Research"
+    },
+    {
+      "id": "35df11efc93b4e4403533be3b603f498aa8f5150a6a3343c7322441aab7e7bc7",
+      "type": "PART_OF_GUIDELINE",
+      "source_id": "workflow:for-the",
+      "source_label": "Workflow",
+      "target_id": "guideline:hearing-impairment",
+      "target_label": "Guideline",
+      "document_id": "ICMR_STW_hearing-impairment_9eaa1332",
+      "guideline_title": "Hearing Impairment",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_hearing-impairment_9eaa1332",
+        "guideline_title": "Hearing Impairment",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "for the"
+      },
+      "source_text": "for the"
+    },
+    {
+      "id": "0f54305e8d1315ff3ef695e4acb681d73a7f4a5d222e27d9bed5a972573621fd",
+      "type": "MENTIONS",
+      "source_id": "workflow:for-the",
+      "source_label": "Workflow",
+      "target_id": "disease:for-the",
+      "target_label": "Disease",
+      "document_id": "ICMR_STW_hearing-impairment_9eaa1332",
+      "guideline_title": "Hearing Impairment",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_hearing-impairment_9eaa1332",
+        "guideline_title": "Hearing Impairment",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "for the"
+      },
+      "source_text": "for the"
+    },
+    {
+      "id": "98a2e876f08873a10ca80f1ede8eac3ba18f0ebf4bac75b5d589dba614d21e60",
+      "type": "HAS_SECTION",
+      "source_id": "workflow:for-the",
+      "source_label": "Workflow",
+      "target_id": "section:for-the-management",
+      "target_label": "Section",
+      "document_id": "ICMR_STW_hearing-impairment_9eaa1332",
+      "guideline_title": "Hearing Impairment",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_hearing-impairment_9eaa1332",
+        "guideline_title": "Hearing Impairment",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "MANAGEMENT"
+      },
+      "source_text": "MANAGEMENT"
+    },
+    {
+      "id": "1953c752512bea579c0409dff5374e581051540523e35188d83e64e59a605176",
+      "type": "HAS_SECTION",
+      "source_id": "workflow:for-the",
+      "source_label": "Workflow",
+      "target_id": "section:for-the-referral-criteria",
+      "target_label": "Section",
+      "document_id": "ICMR_STW_hearing-impairment_9eaa1332",
+      "guideline_title": "Hearing Impairment",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_hearing-impairment_9eaa1332",
+        "guideline_title": "Hearing Impairment",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Referral if initial evaluation is suggestive of HL"
+      },
+      "source_text": "• Referral if initial evaluation is suggestive of HL"
+    },
+    {
+      "id": "bed0c7549d3696e6d6906bf5eb019735bfa46555051468e1b6808428ac6471b9",
+      "type": "HAS_SECTION",
+      "source_id": "workflow:for-the",
+      "source_label": "Workflow",
+      "target_id": "section:for-the-tertiary-care",
+      "target_label": "Section",
+      "document_id": "ICMR_STW_hearing-impairment_9eaa1332",
+      "guideline_title": "Hearing Impairment",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_hearing-impairment_9eaa1332",
+        "guideline_title": "Hearing Impairment",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "TERTIARY LEVEL"
+      },
+      "source_text": "TERTIARY LEVEL"
+    },
+    {
+      "id": "838ece0a710a1d7ec152b3067a6dc08478f310c7d00acb11f0a9dd7b14dfdaf2",
+      "type": "HAS_SECTION",
+      "source_id": "workflow:for-the",
+      "source_label": "Workflow",
+      "target_id": "section:for-the-red-flags",
+      "target_label": "Section",
+      "document_id": "ICMR_STW_hearing-impairment_9eaa1332",
+      "guideline_title": "Hearing Impairment",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_hearing-impairment_9eaa1332",
+        "guideline_title": "Hearing Impairment",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "RED FLAGS POINTING FOR URGENT HEARING EVALUATION"
+      },
+      "source_text": "RED FLAGS POINTING FOR URGENT HEARING EVALUATION"
+    },
+    {
+      "id": "cd9c086ffd40cc672dcf18db1c6010b08ff8673d2a9c01c853b44e683be4716e",
+      "type": "HAS_CHUNK",
+      "source_id": "workflow:for-the",
+      "source_label": "Workflow",
+      "target_id": "clinicalchunk:169929538865bd21dafa19d8",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_hearing-impairment_9eaa1332",
+      "guideline_title": "Hearing Impairment",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_hearing-impairment_9eaa1332",
+        "guideline_title": "Hearing Impairment",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Standard Treatment Workﬂow (STW) for the Management of HEARING IMPAIRMENT IN PEDIATRIC AGE GROUP (0 - 12 YEARS) ICD 10 H90.5 KEEP A HIGH THRESHOLD FOR INVASIVE PROCEDURES REFERENCES • Indian Council of Medical Research. Audiological evaluation protocols. Task force project on prevalence and etiology of hearing impairment, New Delhi. 2015 • Ramesh A, Jagdish C, Suman Rao PN et al. Low cost calibrated mechanical noisemaker for hearing screening in resource constrained settings. Indian Journal of M"
+      },
+      "source_text": "Standard Treatment Workﬂow (STW) for the Management of HEARING IMPAIRMENT IN PEDIATRIC AGE GROUP (0 - 12 YEARS) ICD 10 H90.5 KEEP A HIGH THRESHOLD FOR INVASIVE PROCEDURES REFERENCES • Indian Council of Medical Research. Audiological evaluation protocols. Task force project on prevalence and etiology of hearing impairment, New Delhi. 2015 • Ramesh A, Jagdish C, Suman Rao PN et al. Low cost calibrated mechanical noisemaker for hearing screening in resource constrained settings. Indian Journal of M"
+    },
+    {
+      "id": "5ec6d9fa67495bffdc1e8c3dec9b60d24cfb5dfa2e1c842c712e4dcace777198",
+      "type": "HAS_CHUNK",
+      "source_id": "workflow:for-the",
+      "source_label": "Workflow",
+      "target_id": "clinicalchunk:31bcb14fde45351df1f6a5c4",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_hearing-impairment_9eaa1332",
+      "guideline_title": "Hearing Impairment",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_hearing-impairment_9eaa1332",
+        "guideline_title": "Hearing Impairment",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "ty based rehabilitation program for hearing impaired children in medically underserved areas. St. John’s Medical Journal, 2018 (1), 5 : 14 - 27 • ADIP Guidelines : http://disabilityaﬀairs.gov.in/content/page/adip-scheme.php FA : Friedreich Ataxia NF : NeuroFibromatosis OME : Otitis Media with Effusion ADIP : Assistance to disabled persons for purchase/ ﬁtting of aids and appliances ABBREVIATIONS UNIVERSAL HEARING SCREENING FOR CONGENITAL DEAFNESS • Community based hearing screening: i. May be co"
+      },
+      "source_text": "ty based rehabilitation program for hearing impaired children in medically underserved areas. St. John’s Medical Journal, 2018 (1), 5 : 14 - 27 • ADIP Guidelines : http://disabilityaﬀairs.gov.in/content/page/adip-scheme.php FA : Friedreich Ataxia NF : NeuroFibromatosis OME : Otitis Media with Effusion ADIP : Assistance to disabled persons for purchase/ ﬁtting of aids and appliances ABBREVIATIONS UNIVERSAL HEARING SCREENING FOR CONGENITAL DEAFNESS • Community based hearing screening: i. May be co"
+    },
+    {
+      "id": "d7bc92112ffb1b4d57781a2601657f4183b4daf8f8f1f1bcc2ccbd1633fbc655",
+      "type": "HAS_CHUNK",
+      "source_id": "workflow:for-the",
+      "source_label": "Workflow",
+      "target_id": "clinicalchunk:6b61f798944b5cf22d831611",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_hearing-impairment_9eaa1332",
+      "guideline_title": "Hearing Impairment",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_hearing-impairment_9eaa1332",
+        "guideline_title": "Hearing Impairment",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "drugs/ hyperbilirubinemia requiring exchange transfusion/ Neonatal ICU stay for > 3days. 4. In-utero infections (CMV/ rubella/ syphilis/ herpes/ toxoplasmosis) 5. Syndromes (NF) Or neurodegenerative disorders (Hunter syndrome, FA) associated with HL. 6. Post-natal infection known to cause HL (Meningitis) 7. Head Trauma 8. Recurrent/ persistent (>/=3 months) middle ear disease 9. Chemo/ Radiotherapy to head and neck MANAGEMENT DIVISION OF RESPONSIBILITIES GUIDING PRINCIPLES PHC LEVEL • Suspect HL"
+      },
+      "source_text": "drugs/ hyperbilirubinemia requiring exchange transfusion/ Neonatal ICU stay for > 3days. 4. In-utero infections (CMV/ rubella/ syphilis/ herpes/ toxoplasmosis) 5. Syndromes (NF) Or neurodegenerative disorders (Hunter syndrome, FA) associated with HL. 6. Post-natal infection known to cause HL (Meningitis) 7. Head Trauma 8. Recurrent/ persistent (>/=3 months) middle ear disease 9. Chemo/ Radiotherapy to head and neck MANAGEMENT DIVISION OF RESPONSIBILITIES GUIDING PRINCIPLES PHC LEVEL • Suspect HL"
+    },
+    {
+      "id": "bc261fe8ba66465c59bef7de29223eb912cb77358066a48c4ebacf2a3461073b",
+      "type": "HAS_CHUNK",
+      "source_id": "section:for-the-management",
+      "source_label": "Section",
+      "target_id": "clinicalchunk:6b61f798944b5cf22d831611",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_hearing-impairment_9eaa1332",
+      "guideline_title": "Hearing Impairment",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_hearing-impairment_9eaa1332",
+        "guideline_title": "Hearing Impairment",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "drugs/ hyperbilirubinemia requiring exchange transfusion/ Neonatal ICU stay for > 3days. 4. In-utero infections (CMV/ rubella/ syphilis/ herpes/ toxoplasmosis) 5. Syndromes (NF) Or neurodegenerative disorders (Hunter syndrome, FA) associated with HL. 6. Post-natal infection known to cause HL (Meningitis) 7. Head Trauma 8. Recurrent/ persistent (>/=3 months) middle ear disease 9. Chemo/ Radiotherapy to head and neck MANAGEMENT DIVISION OF RESPONSIBILITIES GUIDING PRINCIPLES PHC LEVEL • Suspect HL"
+      },
+      "source_text": "drugs/ hyperbilirubinemia requiring exchange transfusion/ Neonatal ICU stay for > 3days. 4. In-utero infections (CMV/ rubella/ syphilis/ herpes/ toxoplasmosis) 5. Syndromes (NF) Or neurodegenerative disorders (Hunter syndrome, FA) associated with HL. 6. Post-natal infection known to cause HL (Meningitis) 7. Head Trauma 8. Recurrent/ persistent (>/=3 months) middle ear disease 9. Chemo/ Radiotherapy to head and neck MANAGEMENT DIVISION OF RESPONSIBILITIES GUIDING PRINCIPLES PHC LEVEL • Suspect HL"
+    },
+    {
+      "id": "5b399bbc97bc21c6224a4699557aa1048b36772c3cb5028fa005aff47f3a66a3",
+      "type": "HAS_CHUNK",
+      "source_id": "section:for-the-referral-criteria",
+      "source_label": "Section",
+      "target_id": "clinicalchunk:6b61f798944b5cf22d831611",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_hearing-impairment_9eaa1332",
+      "guideline_title": "Hearing Impairment",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_hearing-impairment_9eaa1332",
+        "guideline_title": "Hearing Impairment",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "drugs/ hyperbilirubinemia requiring exchange transfusion/ Neonatal ICU stay for > 3days. 4. In-utero infections (CMV/ rubella/ syphilis/ herpes/ toxoplasmosis) 5. Syndromes (NF) Or neurodegenerative disorders (Hunter syndrome, FA) associated with HL. 6. Post-natal infection known to cause HL (Meningitis) 7. Head Trauma 8. Recurrent/ persistent (>/=3 months) middle ear disease 9. Chemo/ Radiotherapy to head and neck MANAGEMENT DIVISION OF RESPONSIBILITIES GUIDING PRINCIPLES PHC LEVEL • Suspect HL"
+      },
+      "source_text": "drugs/ hyperbilirubinemia requiring exchange transfusion/ Neonatal ICU stay for > 3days. 4. In-utero infections (CMV/ rubella/ syphilis/ herpes/ toxoplasmosis) 5. Syndromes (NF) Or neurodegenerative disorders (Hunter syndrome, FA) associated with HL. 6. Post-natal infection known to cause HL (Meningitis) 7. Head Trauma 8. Recurrent/ persistent (>/=3 months) middle ear disease 9. Chemo/ Radiotherapy to head and neck MANAGEMENT DIVISION OF RESPONSIBILITIES GUIDING PRINCIPLES PHC LEVEL • Suspect HL"
+    },
+    {
+      "id": "6c2baa8d62a15009291cf4372fb2fcfba0250427cf7a74aac1d33d765471a5f5",
+      "type": "HAS_CHUNK",
+      "source_id": "section:for-the-referral-criteria",
+      "source_label": "Section",
+      "target_id": "clinicalchunk:3a9afc68674d8f7c18ee05e7",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_hearing-impairment_9eaa1332",
+      "guideline_title": "Hearing Impairment",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_hearing-impairment_9eaa1332",
+        "guideline_title": "Hearing Impairment",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "children to enhance pre-school language development TERTIARY LEVEL • Surgical intervention options : Cochlear implant / BAHA (as per ADIP guidelines) • Interdisciplinary team based interventions in children with multiple disabilities. QUALITY ASSESSMENT PARAMETERS • Short term: Quality of ampliﬁcation using electroacoustic objective measures and culturally appropriate subjective questionnaire tools • Long term (Desirable) : Use CBR matrix based measurement for ensuring holistic rehabilitation FO"
+      },
+      "source_text": "children to enhance pre-school language development TERTIARY LEVEL • Surgical intervention options : Cochlear implant / BAHA (as per ADIP guidelines) • Interdisciplinary team based interventions in children with multiple disabilities. QUALITY ASSESSMENT PARAMETERS • Short term: Quality of ampliﬁcation using electroacoustic objective measures and culturally appropriate subjective questionnaire tools • Long term (Desirable) : Use CBR matrix based measurement for ensuring holistic rehabilitation FO"
+    },
+    {
+      "id": "44716f6ce257b6c7efd7873e52c7662e425b7ffd93da71a64d159b0e5171a0a0",
+      "type": "HAS_CHUNK",
+      "source_id": "section:for-the-tertiary-care",
+      "source_label": "Section",
+      "target_id": "clinicalchunk:3a9afc68674d8f7c18ee05e7",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_hearing-impairment_9eaa1332",
+      "guideline_title": "Hearing Impairment",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_hearing-impairment_9eaa1332",
+        "guideline_title": "Hearing Impairment",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "children to enhance pre-school language development TERTIARY LEVEL • Surgical intervention options : Cochlear implant / BAHA (as per ADIP guidelines) • Interdisciplinary team based interventions in children with multiple disabilities. QUALITY ASSESSMENT PARAMETERS • Short term: Quality of ampliﬁcation using electroacoustic objective measures and culturally appropriate subjective questionnaire tools • Long term (Desirable) : Use CBR matrix based measurement for ensuring holistic rehabilitation FO"
+      },
+      "source_text": "children to enhance pre-school language development TERTIARY LEVEL • Surgical intervention options : Cochlear implant / BAHA (as per ADIP guidelines) • Interdisciplinary team based interventions in children with multiple disabilities. QUALITY ASSESSMENT PARAMETERS • Short term: Quality of ampliﬁcation using electroacoustic objective measures and culturally appropriate subjective questionnaire tools • Long term (Desirable) : Use CBR matrix based measurement for ensuring holistic rehabilitation FO"
+    },
+    {
+      "id": "f23cc01ba31aa1878a98adc1036acff5c12bf89f9a3b3b419beb45643098717e",
+      "type": "HAS_CHUNK",
+      "source_id": "section:for-the-tertiary-care",
+      "source_label": "Section",
+      "target_id": "clinicalchunk:4aeb486f8a37f501480adaa3",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_hearing-impairment_9eaa1332",
+      "guideline_title": "Hearing Impairment",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_hearing-impairment_9eaa1332",
+        "guideline_title": "Hearing Impairment",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "ment domains of the child EVALUATION ESSENTIAL 1. Clinical examination to look for ear canal deformities, tympanic membrane and middle ear status by otoscopy/ otoendoscopy. 2. Age appropriate audiological/ behavioral observation tests in a soundproof room by audiologist/ ENT specialist. 3. Tympanic membrane mobility test/ tympanometry. RED FLAGS POINTING FOR URGENT HEARING EVALUATION - 6months- no head turning to the side of calling - 1yr- no babbling/ speech like sound production - 1.5yrs- not "
+      },
+      "source_text": "ment domains of the child EVALUATION ESSENTIAL 1. Clinical examination to look for ear canal deformities, tympanic membrane and middle ear status by otoscopy/ otoendoscopy. 2. Age appropriate audiological/ behavioral observation tests in a soundproof room by audiologist/ ENT specialist. 3. Tympanic membrane mobility test/ tympanometry. RED FLAGS POINTING FOR URGENT HEARING EVALUATION - 6months- no head turning to the side of calling - 1yr- no babbling/ speech like sound production - 1.5yrs- not "
+    },
+    {
+      "id": "7167d4a762e106e39919cc4f7f6254d62569b9a572564aacd8051ad24b1f06e8",
+      "type": "HAS_CHUNK",
+      "source_id": "section:for-the-red-flags",
+      "source_label": "Section",
+      "target_id": "clinicalchunk:4aeb486f8a37f501480adaa3",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_hearing-impairment_9eaa1332",
+      "guideline_title": "Hearing Impairment",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_hearing-impairment_9eaa1332",
+        "guideline_title": "Hearing Impairment",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "ment domains of the child EVALUATION ESSENTIAL 1. Clinical examination to look for ear canal deformities, tympanic membrane and middle ear status by otoscopy/ otoendoscopy. 2. Age appropriate audiological/ behavioral observation tests in a soundproof room by audiologist/ ENT specialist. 3. Tympanic membrane mobility test/ tympanometry. RED FLAGS POINTING FOR URGENT HEARING EVALUATION - 6months- no head turning to the side of calling - 1yr- no babbling/ speech like sound production - 1.5yrs- not "
+      },
+      "source_text": "ment domains of the child EVALUATION ESSENTIAL 1. Clinical examination to look for ear canal deformities, tympanic membrane and middle ear status by otoscopy/ otoendoscopy. 2. Age appropriate audiological/ behavioral observation tests in a soundproof room by audiologist/ ENT specialist. 3. Tympanic membrane mobility test/ tympanometry. RED FLAGS POINTING FOR URGENT HEARING EVALUATION - 6months- no head turning to the side of calling - 1yr- no babbling/ speech like sound production - 1.5yrs- not "
+    },
+    {
+      "id": "a35ea3042627a055e4ad7fd5e3ae7abe5b0cd2d6510478d28e4773d4ee16039d",
+      "type": "HAS_CHUNK",
+      "source_id": "section:for-the-red-flags",
+      "source_label": "Section",
+      "target_id": "clinicalchunk:a4d6cf4af8de6b21b57aadd0",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_hearing-impairment_9eaa1332",
+      "guideline_title": "Hearing Impairment",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_hearing-impairment_9eaa1332",
+        "guideline_title": "Hearing Impairment",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "alo Virus COMMON CAUSES OF HL 1. Impacted wax 2. Middle ear ﬂuid assciated with adenoid hypertrophy/ cold climate 3. Tympanic membrane perforation 4. Sensorineural Hearing loss (SNHL) due to various causes as indicated earlier Middle ear ﬂuid (OME) may be associated with adenotonsillar disease which needs to be treated. Initially medical treatment and surgery to be considered for OME persisting for more than 3months/ earlier in the presence of speech and language delay CONDUCTIVE HL Wax removal "
+      },
+      "source_text": "alo Virus COMMON CAUSES OF HL 1. Impacted wax 2. Middle ear ﬂuid assciated with adenoid hypertrophy/ cold climate 3. Tympanic membrane perforation 4. Sensorineural Hearing loss (SNHL) due to various causes as indicated earlier Middle ear ﬂuid (OME) may be associated with adenotonsillar disease which needs to be treated. Initially medical treatment and surgery to be considered for OME persisting for more than 3months/ earlier in the presence of speech and language delay CONDUCTIVE HL Wax removal "
+    },
+    {
+      "id": "c842a1a81ff864043b579c31fa8a9f14678ee88b9b24afe054bd7acdd2a5dccc",
+      "type": "HAS_CHUNK",
+      "source_id": "section:for-the-red-flags",
+      "source_label": "Section",
+      "target_id": "clinicalchunk:45351c398cbbeeb583d8be06",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_hearing-impairment_9eaa1332",
+      "guideline_title": "Hearing Impairment",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_hearing-impairment_9eaa1332",
+        "guideline_title": "Hearing Impairment",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "on for hearing aid users for mould ﬁtting and ampliﬁcation settings SNHL Disabling hearing impairment (31 or more dB HL in better ear) may affect language development and learning outcomes and hence needs urgent intervention Department of Health Research Ministry of Health and Family Welfare, Government of India October/ 2019 Department of Health Research Ministry of Health and Family Welfare, Government of India October/ 2019 This STW has been prepared by national experts of India with feasibil"
+      },
+      "source_text": "on for hearing aid users for mould ﬁtting and ampliﬁcation settings SNHL Disabling hearing impairment (31 or more dB HL in better ear) may affect language development and learning outcomes and hence needs urgent intervention Department of Health Research Ministry of Health and Family Welfare, Government of India October/ 2019 Department of Health Research Ministry of Health and Family Welfare, Government of India October/ 2019 This STW has been prepared by national experts of India with feasibil"
+    },
+    {
+      "id": "69f6d2186fd252d29dc26d82defff2b980069707c4adc9efc6e2a06b72e2ccbe",
+      "type": "HAS_CHUNK",
+      "source_id": "section:for-the-red-flags",
+      "source_label": "Section",
+      "target_id": "clinicalchunk:10ea7bd28983f47da8430659",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_hearing-impairment_9eaa1332",
+      "guideline_title": "Hearing Impairment",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_hearing-impairment_9eaa1332",
+        "guideline_title": "Hearing Impairment",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "web portal (stw.icmr.org.in) for more information. © Indian Council of Medical Research and Department of Health Research, Ministry of Health & Family Welfare, Government of India."
+      },
+      "source_text": "web portal (stw.icmr.org.in) for more information. © Indian Council of Medical Research and Department of Health Research, Ministry of Health & Family Welfare, Government of India."
+    },
+    {
+      "id": "b6a18becd2f352c165e7f97578f18ebcf8ac9d57eb6e8ef24a564002dca6b1f4",
+      "type": "SUPPORTED_BY",
+      "source_id": "icd10code:h90-5",
+      "source_label": "ICD10Code",
+      "target_id": "clinicalchunk:169929538865bd21dafa19d8",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_hearing-impairment_9eaa1332",
+      "guideline_title": "Hearing Impairment",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_hearing-impairment_9eaa1332",
+        "guideline_title": "Hearing Impairment",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "ICD 10 H90.5"
+      },
+      "source_text": "ICD 10 H90.5"
+    },
+    {
+      "id": "86205a63a2417fc071ca92b49fc8c720ce49f6a8c59b1cffe9243b088a0ef4db",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:169929538865bd21dafa19d8",
+      "source_label": "ClinicalChunk",
+      "target_id": "icd10code:h90-5",
+      "target_label": "ICD10Code",
+      "document_id": "ICMR_STW_hearing-impairment_9eaa1332",
+      "guideline_title": "Hearing Impairment",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_hearing-impairment_9eaa1332",
+        "guideline_title": "Hearing Impairment",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "ICD 10 H90.5"
+      },
+      "source_text": "ICD 10 H90.5"
+    },
+    {
+      "id": "7839637d687dfc2d4878126f43d526ee1f8bc4f720100c955db02c263cf9cc6b",
+      "type": "MENTIONS",
+      "source_id": "disease:for-the",
+      "source_label": "Disease",
+      "target_id": "icd10code:h90-5",
+      "target_label": "ICD10Code",
+      "document_id": "ICMR_STW_hearing-impairment_9eaa1332",
+      "guideline_title": "Hearing Impairment",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_hearing-impairment_9eaa1332",
+        "guideline_title": "Hearing Impairment",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "ICD 10 H90.5"
+      },
+      "source_text": "ICD 10 H90.5"
+    },
+    {
+      "id": "878d9195973803cd125ed7dda407b0c52b9cfee52b2879b845d951c319a30377",
+      "type": "SUPPORTED_BY",
+      "source_id": "disease:meningitis",
+      "source_label": "Disease",
+      "target_id": "clinicalchunk:6b61f798944b5cf22d831611",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_hearing-impairment_9eaa1332",
+      "guideline_title": "Hearing Impairment",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_hearing-impairment_9eaa1332",
+        "guideline_title": "Hearing Impairment",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Post-natal infection known to cause HL (Meningitis)"
+      },
+      "source_text": "Post-natal infection known to cause HL (Meningitis)"
+    },
+    {
+      "id": "4dc807c566bc96ef42db7892021e2573127dafc957ae4e87d52b1ed35a8b8c05",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:6b61f798944b5cf22d831611",
+      "source_label": "ClinicalChunk",
+      "target_id": "disease:meningitis",
+      "target_label": "Disease",
+      "document_id": "ICMR_STW_hearing-impairment_9eaa1332",
+      "guideline_title": "Hearing Impairment",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_hearing-impairment_9eaa1332",
+        "guideline_title": "Hearing Impairment",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Post-natal infection known to cause HL (Meningitis)"
+      },
+      "source_text": "Post-natal infection known to cause HL (Meningitis)"
+    },
+    {
+      "id": "95e904829573bb0d50c4da33aaf570ebc59c4f1d7ce413d3e0120f48496c2985",
+      "type": "SUPPORTED_BY",
+      "source_id": "referralcriteria:follow-up-of-rehabilitated-treated-patients-with-hl",
+      "source_label": "ReferralCriteria",
+      "target_id": "clinicalchunk:6b61f798944b5cf22d831611",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_hearing-impairment_9eaa1332",
+      "guideline_title": "Hearing Impairment",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_hearing-impairment_9eaa1332",
+        "guideline_title": "Hearing Impairment",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Follow up of rehabilitated/ treated patients with HL"
+      },
+      "source_text": "• Follow up of rehabilitated/ treated patients with HL"
+    },
+    {
+      "id": "0a622a6f79e20b7096462693ef4759cdeabef53428874a0f1c32ba9aa0abe604",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:6b61f798944b5cf22d831611",
+      "source_label": "ClinicalChunk",
+      "target_id": "referralcriteria:follow-up-of-rehabilitated-treated-patients-with-hl",
+      "target_label": "ReferralCriteria",
+      "document_id": "ICMR_STW_hearing-impairment_9eaa1332",
+      "guideline_title": "Hearing Impairment",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_hearing-impairment_9eaa1332",
+        "guideline_title": "Hearing Impairment",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Follow up of rehabilitated/ treated patients with HL"
+      },
+      "source_text": "• Follow up of rehabilitated/ treated patients with HL"
+    },
+    {
+      "id": "6e5598cb3455c0dcb012dc1e83834824ed9c44546bf5ab5f97a943643f070887",
+      "type": "REFER_IF",
+      "source_id": "disease:for-the",
+      "source_label": "Disease",
+      "target_id": "referralcriteria:follow-up-of-rehabilitated-treated-patients-with-hl",
+      "target_label": "ReferralCriteria",
+      "document_id": "ICMR_STW_hearing-impairment_9eaa1332",
+      "guideline_title": "Hearing Impairment",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_hearing-impairment_9eaa1332",
+        "guideline_title": "Hearing Impairment",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Follow up of rehabilitated/ treated patients with HL"
+      },
+      "source_text": "• Follow up of rehabilitated/ treated patients with HL"
+    },
+    {
+      "id": "28a4d75c4bd986bffd64a6c0c2ee85a4526caf84d81fad7ef5078ed179f9459d",
+      "type": "SUPPORTED_BY",
+      "source_id": "referralcriteria:prevention-of-hl",
+      "source_label": "ReferralCriteria",
+      "target_id": "clinicalchunk:6b61f798944b5cf22d831611",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_hearing-impairment_9eaa1332",
+      "guideline_title": "Hearing Impairment",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_hearing-impairment_9eaa1332",
+        "guideline_title": "Hearing Impairment",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Prevention of HL"
+      },
+      "source_text": "• Prevention of HL"
+    },
+    {
+      "id": "bcbf7836e5ec14499e5bf9e76ef840f22c98637020e602dc61938ecbfca53c37",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:6b61f798944b5cf22d831611",
+      "source_label": "ClinicalChunk",
+      "target_id": "referralcriteria:prevention-of-hl",
+      "target_label": "ReferralCriteria",
+      "document_id": "ICMR_STW_hearing-impairment_9eaa1332",
+      "guideline_title": "Hearing Impairment",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_hearing-impairment_9eaa1332",
+        "guideline_title": "Hearing Impairment",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Prevention of HL"
+      },
+      "source_text": "• Prevention of HL"
+    },
+    {
+      "id": "53646708cbf779fbc43f603b3c240f98107e19c303a2aa8bdb2c1088abe72ef6",
+      "type": "REFER_IF",
+      "source_id": "disease:for-the",
+      "source_label": "Disease",
+      "target_id": "referralcriteria:prevention-of-hl",
+      "target_label": "ReferralCriteria",
+      "document_id": "ICMR_STW_hearing-impairment_9eaa1332",
+      "guideline_title": "Hearing Impairment",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_hearing-impairment_9eaa1332",
+        "guideline_title": "Hearing Impairment",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Prevention of HL"
+      },
+      "source_text": "• Prevention of HL"
+    },
+    {
+      "id": "6f078923201990ca33ed380ab932f8adef152e4cff309b6860ffa691380063ed",
+      "type": "SUPPORTED_BY",
+      "source_id": "referralcriteria:audiometric-evaluation-by-audiologist-otolaryngologist",
+      "source_label": "ReferralCriteria",
+      "target_id": "clinicalchunk:6b61f798944b5cf22d831611",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_hearing-impairment_9eaa1332",
+      "guideline_title": "Hearing Impairment",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_hearing-impairment_9eaa1332",
+        "guideline_title": "Hearing Impairment",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "1. Audiometric evaluation by Audiologist/ Otolaryngologist"
+      },
+      "source_text": "1. Audiometric evaluation by Audiologist/ Otolaryngologist"
+    },
+    {
+      "id": "2193505d911137ea3cfe06e6e66e2ba132c23e8a60e2414319783b663f5ded39",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:6b61f798944b5cf22d831611",
+      "source_label": "ClinicalChunk",
+      "target_id": "referralcriteria:audiometric-evaluation-by-audiologist-otolaryngologist",
+      "target_label": "ReferralCriteria",
+      "document_id": "ICMR_STW_hearing-impairment_9eaa1332",
+      "guideline_title": "Hearing Impairment",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_hearing-impairment_9eaa1332",
+        "guideline_title": "Hearing Impairment",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "1. Audiometric evaluation by Audiologist/ Otolaryngologist"
+      },
+      "source_text": "1. Audiometric evaluation by Audiologist/ Otolaryngologist"
+    },
+    {
+      "id": "e2ffc3f37454e48c511d899bd6616c2f4f78a8bc846dd51f04d9c33beaca127d",
+      "type": "REFER_IF",
+      "source_id": "disease:for-the",
+      "source_label": "Disease",
+      "target_id": "referralcriteria:audiometric-evaluation-by-audiologist-otolaryngologist",
+      "target_label": "ReferralCriteria",
+      "document_id": "ICMR_STW_hearing-impairment_9eaa1332",
+      "guideline_title": "Hearing Impairment",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_hearing-impairment_9eaa1332",
+        "guideline_title": "Hearing Impairment",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "1. Audiometric evaluation by Audiologist/ Otolaryngologist"
+      },
+      "source_text": "1. Audiometric evaluation by Audiologist/ Otolaryngologist"
+    },
+    {
+      "id": "713057ea394617ebe9d1f92540ff714692ed37f647739e33e885b27da003f745",
+      "type": "SUPPORTED_BY",
+      "source_id": "referralcriteria:hearing-aid-dispensing-mould-fitting-and-ha-programming",
+      "source_label": "ReferralCriteria",
+      "target_id": "clinicalchunk:6b61f798944b5cf22d831611",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_hearing-impairment_9eaa1332",
+      "guideline_title": "Hearing Impairment",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_hearing-impairment_9eaa1332",
+        "guideline_title": "Hearing Impairment",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "2. Hearing aid dispensing (mould ﬁtting and HA programming)"
+      },
+      "source_text": "2. Hearing aid dispensing (mould ﬁtting and HA programming)"
+    },
+    {
+      "id": "d0380baaeb093647f8e8e5ee4e97aed9050e3f9bde48f8ce4148919560f0a9d9",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:6b61f798944b5cf22d831611",
+      "source_label": "ClinicalChunk",
+      "target_id": "referralcriteria:hearing-aid-dispensing-mould-fitting-and-ha-programming",
+      "target_label": "ReferralCriteria",
+      "document_id": "ICMR_STW_hearing-impairment_9eaa1332",
+      "guideline_title": "Hearing Impairment",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_hearing-impairment_9eaa1332",
+        "guideline_title": "Hearing Impairment",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "2. Hearing aid dispensing (mould ﬁtting and HA programming)"
+      },
+      "source_text": "2. Hearing aid dispensing (mould ﬁtting and HA programming)"
+    },
+    {
+      "id": "4a162e9068e12e9dc5e53e775e96defe6fef7dd78e72695a7500594e1e6a8b3d",
+      "type": "REFER_IF",
+      "source_id": "disease:for-the",
+      "source_label": "Disease",
+      "target_id": "referralcriteria:hearing-aid-dispensing-mould-fitting-and-ha-programming",
+      "target_label": "ReferralCriteria",
+      "document_id": "ICMR_STW_hearing-impairment_9eaa1332",
+      "guideline_title": "Hearing Impairment",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_hearing-impairment_9eaa1332",
+        "guideline_title": "Hearing Impairment",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "2. Hearing aid dispensing (mould ﬁtting and HA programming)"
+      },
+      "source_text": "2. Hearing aid dispensing (mould ﬁtting and HA programming)"
+    },
+    {
+      "id": "01fdbd7fff9a96b097d7fec40f782ee58bdc6045c702d0250f97a2e7988ea7f8",
+      "type": "SUPPORTED_BY",
+      "source_id": "referralcriteria:rehabilitation-by-speech-therapist",
+      "source_label": "ReferralCriteria",
+      "target_id": "clinicalchunk:6b61f798944b5cf22d831611",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_hearing-impairment_9eaa1332",
+      "guideline_title": "Hearing Impairment",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_hearing-impairment_9eaa1332",
+        "guideline_title": "Hearing Impairment",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "3. Rehabilitation by speech therapist"
+      },
+      "source_text": "3. Rehabilitation by speech therapist"
+    },
+    {
+      "id": "07a34bb9ce025b3f3977b3a786dd6882c96f1a7bf422f99144181dc5f7b68dc7",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:6b61f798944b5cf22d831611",
+      "source_label": "ClinicalChunk",
+      "target_id": "referralcriteria:rehabilitation-by-speech-therapist",
+      "target_label": "ReferralCriteria",
+      "document_id": "ICMR_STW_hearing-impairment_9eaa1332",
+      "guideline_title": "Hearing Impairment",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_hearing-impairment_9eaa1332",
+        "guideline_title": "Hearing Impairment",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "3. Rehabilitation by speech therapist"
+      },
+      "source_text": "3. Rehabilitation by speech therapist"
+    },
+    {
+      "id": "5430d59977ca6d1e8f3fc6cca3221d90f88df6550ac0071856797de94e7574bf",
+      "type": "REFER_IF",
+      "source_id": "disease:for-the",
+      "source_label": "Disease",
+      "target_id": "referralcriteria:rehabilitation-by-speech-therapist",
+      "target_label": "ReferralCriteria",
+      "document_id": "ICMR_STW_hearing-impairment_9eaa1332",
+      "guideline_title": "Hearing Impairment",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_hearing-impairment_9eaa1332",
+        "guideline_title": "Hearing Impairment",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "3. Rehabilitation by speech therapist"
+      },
+      "source_text": "3. Rehabilitation by speech therapist"
+    },
+    {
+      "id": "77ab08867a934b0b03c614705db44b461e5e240ca52fd4a588bae7c3dc37150d",
+      "type": "SUPPORTED_BY",
+      "source_id": "referralcriteria:appropriate-surgery-for-chl",
+      "source_label": "ReferralCriteria",
+      "target_id": "clinicalchunk:6b61f798944b5cf22d831611",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_hearing-impairment_9eaa1332",
+      "guideline_title": "Hearing Impairment",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_hearing-impairment_9eaa1332",
+        "guideline_title": "Hearing Impairment",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "4. Appropriate surgery for CHL"
+      },
+      "source_text": "4. Appropriate surgery for CHL"
+    },
+    {
+      "id": "fd16aa311eb162140b9a59d32761f257b9d4f01ce15055896d22f341f993453c",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:6b61f798944b5cf22d831611",
+      "source_label": "ClinicalChunk",
+      "target_id": "referralcriteria:appropriate-surgery-for-chl",
+      "target_label": "ReferralCriteria",
+      "document_id": "ICMR_STW_hearing-impairment_9eaa1332",
+      "guideline_title": "Hearing Impairment",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_hearing-impairment_9eaa1332",
+        "guideline_title": "Hearing Impairment",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "4. Appropriate surgery for CHL"
+      },
+      "source_text": "4. Appropriate surgery for CHL"
+    },
+    {
+      "id": "e25bca2e5fe05fe29c31e76435bc30f2cc02dcea563de12aedf779c4b2559aaa",
+      "type": "REFER_IF",
+      "source_id": "disease:for-the",
+      "source_label": "Disease",
+      "target_id": "referralcriteria:appropriate-surgery-for-chl",
+      "target_label": "ReferralCriteria",
+      "document_id": "ICMR_STW_hearing-impairment_9eaa1332",
+      "guideline_title": "Hearing Impairment",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_hearing-impairment_9eaa1332",
+        "guideline_title": "Hearing Impairment",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "4. Appropriate surgery for CHL"
+      },
+      "source_text": "4. Appropriate surgery for CHL"
+    },
+    {
+      "id": "f4c0f7f4446cb4e40db9c38c2c56b38ca323c64828c81dc057dffe4ca6089c29",
+      "type": "SUPPORTED_BY",
+      "source_id": "referralcriteria:training-programme-for-parents-of-hearing-impaired-children",
+      "source_label": "ReferralCriteria",
+      "target_id": "clinicalchunk:169929538865bd21dafa19d8",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_hearing-impairment_9eaa1332",
+      "guideline_title": "Hearing Impairment",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_hearing-impairment_9eaa1332",
+        "guideline_title": "Hearing Impairment",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "5. Training programme for parents of hearing impaired children"
+      },
+      "source_text": "5. Training programme for parents of hearing impaired children"
+    },
+    {
+      "id": "216ef959481562df39eae79740b8f50b7fb964fef38594b911cc900548fb0469",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:169929538865bd21dafa19d8",
+      "source_label": "ClinicalChunk",
+      "target_id": "referralcriteria:training-programme-for-parents-of-hearing-impaired-children",
+      "target_label": "ReferralCriteria",
+      "document_id": "ICMR_STW_hearing-impairment_9eaa1332",
+      "guideline_title": "Hearing Impairment",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_hearing-impairment_9eaa1332",
+        "guideline_title": "Hearing Impairment",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "5. Training programme for parents of hearing impaired children"
+      },
+      "source_text": "5. Training programme for parents of hearing impaired children"
+    },
+    {
+      "id": "22dff2a57ad931e5b5170020fcfb63046ca890fa29396b41c6efe132378747dd",
+      "type": "REFER_IF",
+      "source_id": "disease:for-the",
+      "source_label": "Disease",
+      "target_id": "referralcriteria:training-programme-for-parents-of-hearing-impaired-children",
+      "target_label": "ReferralCriteria",
+      "document_id": "ICMR_STW_hearing-impairment_9eaa1332",
+      "guideline_title": "Hearing Impairment",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_hearing-impairment_9eaa1332",
+        "guideline_title": "Hearing Impairment",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "5. Training programme for parents of hearing impaired children"
+      },
+      "source_text": "5. Training programme for parents of hearing impaired children"
+    },
+    {
+      "id": "bbbc01e1d4522606a3feeb67b4f1bb80787514149fd0664308861eeb44094d41",
+      "type": "SUPPORTED_BY",
+      "source_id": "treatment:surgical-intervention",
+      "source_label": "Treatment",
+      "target_id": "clinicalchunk:3a9afc68674d8f7c18ee05e7",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_hearing-impairment_9eaa1332",
+      "guideline_title": "Hearing Impairment",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_hearing-impairment_9eaa1332",
+        "guideline_title": "Hearing Impairment",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Surgical intervention options : Cochlear implant / BAHA (as per ADIP"
+      },
+      "source_text": "Surgical intervention options : Cochlear implant / BAHA (as per ADIP"
+    },
+    {
+      "id": "b66d54f0444ccd6651beeb87d433f650fc140bf947db816c64c44517ae78b391",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:3a9afc68674d8f7c18ee05e7",
+      "source_label": "ClinicalChunk",
+      "target_id": "treatment:surgical-intervention",
+      "target_label": "Treatment",
+      "document_id": "ICMR_STW_hearing-impairment_9eaa1332",
+      "guideline_title": "Hearing Impairment",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_hearing-impairment_9eaa1332",
+        "guideline_title": "Hearing Impairment",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Surgical intervention options : Cochlear implant / BAHA (as per ADIP"
+      },
+      "source_text": "Surgical intervention options : Cochlear implant / BAHA (as per ADIP"
+    },
+    {
+      "id": "9690e14a14bb165aaa6fd8524ae4f9f36d367490ab7a81df5249ce96ff177c01",
+      "type": "TREATED_WITH",
+      "source_id": "disease:for-the",
+      "source_label": "Disease",
+      "target_id": "treatment:surgical-intervention",
+      "target_label": "Treatment",
+      "document_id": "ICMR_STW_hearing-impairment_9eaa1332",
+      "guideline_title": "Hearing Impairment",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_hearing-impairment_9eaa1332",
+        "guideline_title": "Hearing Impairment",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Surgical intervention options : Cochlear implant / BAHA (as per ADIP"
+      },
+      "source_text": "Surgical intervention options : Cochlear implant / BAHA (as per ADIP"
+    },
+    {
+      "id": "b824d060c3347a3a3367d1a6c1c4f4fdfd1c4557a2b246bcc5966106e1e9dd05",
+      "type": "HAS_RECOMMENDATION",
+      "source_id": "section:for-the-tertiary-care",
+      "source_label": "Section",
+      "target_id": "recommendation:90d9fcde0bc6f3da11ca3e49",
+      "target_label": "Recommendation",
+      "document_id": "ICMR_STW_hearing-impairment_9eaa1332",
+      "guideline_title": "Hearing Impairment",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_hearing-impairment_9eaa1332",
+        "guideline_title": "Hearing Impairment",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "•  Surgical intervention options : Cochlear implant / BAHA (as per ADIP"
+      },
+      "source_text": "•  Surgical intervention options : Cochlear implant / BAHA (as per ADIP"
+    },
+    {
+      "id": "bfbed7bac3b974c5f4a36777e505567d6ce2c83cfa24c278a0c8ec243db29618",
+      "type": "SUPPORTED_BY",
+      "source_id": "recommendation:90d9fcde0bc6f3da11ca3e49",
+      "source_label": "Recommendation",
+      "target_id": "clinicalchunk:3a9afc68674d8f7c18ee05e7",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_hearing-impairment_9eaa1332",
+      "guideline_title": "Hearing Impairment",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_hearing-impairment_9eaa1332",
+        "guideline_title": "Hearing Impairment",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "•  Surgical intervention options : Cochlear implant / BAHA (as per ADIP"
+      },
+      "source_text": "•  Surgical intervention options : Cochlear implant / BAHA (as per ADIP"
+    },
+    {
+      "id": "0f982cbd16f72a17b5bc6b3c23b98e042011809a2c9fb6db49ca6b16b2ba13cc",
+      "type": "HAS_RECOMMENDATION",
+      "source_id": "disease:for-the",
+      "source_label": "Disease",
+      "target_id": "recommendation:90d9fcde0bc6f3da11ca3e49",
+      "target_label": "Recommendation",
+      "document_id": "ICMR_STW_hearing-impairment_9eaa1332",
+      "guideline_title": "Hearing Impairment",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_hearing-impairment_9eaa1332",
+        "guideline_title": "Hearing Impairment",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "•  Surgical intervention options : Cochlear implant / BAHA (as per ADIP"
+      },
+      "source_text": "•  Surgical intervention options : Cochlear implant / BAHA (as per ADIP"
+    },
+    {
+      "id": "553548135157df9b98534a12e79ed2f69dddcf22de5a4497f62b9ea5e53f0415",
+      "type": "HAS_RECOMMENDATION",
+      "source_id": "section:for-the-tertiary-care",
+      "source_label": "Section",
+      "target_id": "recommendation:f5342eec9657d5d77bd4f444",
+      "target_label": "Recommendation",
+      "document_id": "ICMR_STW_hearing-impairment_9eaa1332",
+      "guideline_title": "Hearing Impairment",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_hearing-impairment_9eaa1332",
+        "guideline_title": "Hearing Impairment",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "•  Interdisciplinary team based interventions in children with multiple"
+      },
+      "source_text": "•  Interdisciplinary team based interventions in children with multiple"
+    },
+    {
+      "id": "1b536e2cebf29f876036d2596f9f235cdeaade42dd6870d5f88794ca087a71d4",
+      "type": "SUPPORTED_BY",
+      "source_id": "recommendation:f5342eec9657d5d77bd4f444",
+      "source_label": "Recommendation",
+      "target_id": "clinicalchunk:3a9afc68674d8f7c18ee05e7",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_hearing-impairment_9eaa1332",
+      "guideline_title": "Hearing Impairment",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_hearing-impairment_9eaa1332",
+        "guideline_title": "Hearing Impairment",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "•  Interdisciplinary team based interventions in children with multiple"
+      },
+      "source_text": "•  Interdisciplinary team based interventions in children with multiple"
+    },
+    {
+      "id": "bb52a9e7a690336684eec7adcccbd5b759e6082c7e0b5ade9d20697227058f87",
+      "type": "HAS_RECOMMENDATION",
+      "source_id": "disease:for-the",
+      "source_label": "Disease",
+      "target_id": "recommendation:f5342eec9657d5d77bd4f444",
+      "target_label": "Recommendation",
+      "document_id": "ICMR_STW_hearing-impairment_9eaa1332",
+      "guideline_title": "Hearing Impairment",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_hearing-impairment_9eaa1332",
+        "guideline_title": "Hearing Impairment",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "•  Interdisciplinary team based interventions in children with multiple"
+      },
+      "source_text": "•  Interdisciplinary team based interventions in children with multiple"
+    },
+    {
+      "id": "53ade3bdf33220c3c0652984502edc9211c6cae8713650b2d24b1a98266da1f9",
+      "type": "SUPPORTED_BY",
+      "source_id": "redflag:6months-no-head-turning-to-the-side-of-calling",
+      "source_label": "RedFlag",
+      "target_id": "clinicalchunk:4aeb486f8a37f501480adaa3",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_hearing-impairment_9eaa1332",
+      "guideline_title": "Hearing Impairment",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_hearing-impairment_9eaa1332",
+        "guideline_title": "Hearing Impairment",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "- 6months- no head turning to the side of calling"
+      },
+      "source_text": "- 6months- no head turning to the side of calling"
+    },
+    {
+      "id": "affcc71643f9bb410984a7b070fe1cf5c0f90132a6918bc0120f791007a0a3bd",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:4aeb486f8a37f501480adaa3",
+      "source_label": "ClinicalChunk",
+      "target_id": "redflag:6months-no-head-turning-to-the-side-of-calling",
+      "target_label": "RedFlag",
+      "document_id": "ICMR_STW_hearing-impairment_9eaa1332",
+      "guideline_title": "Hearing Impairment",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_hearing-impairment_9eaa1332",
+        "guideline_title": "Hearing Impairment",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "- 6months- no head turning to the side of calling"
+      },
+      "source_text": "- 6months- no head turning to the side of calling"
+    },
+    {
+      "id": "30b4cd8b3c2682d9a6d5e11b968a9eb6c42dad6c1552beef5fc008a554a18299",
+      "type": "HAS_RED_FLAG",
+      "source_id": "disease:for-the",
+      "source_label": "Disease",
+      "target_id": "redflag:6months-no-head-turning-to-the-side-of-calling",
+      "target_label": "RedFlag",
+      "document_id": "ICMR_STW_hearing-impairment_9eaa1332",
+      "guideline_title": "Hearing Impairment",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_hearing-impairment_9eaa1332",
+        "guideline_title": "Hearing Impairment",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "- 6months- no head turning to the side of calling"
+      },
+      "source_text": "- 6months- no head turning to the side of calling"
+    },
+    {
+      "id": "f7aada122cc1f0761efe347beb5c66f21607b55ed530fe89026b921447b33c0c",
+      "type": "SUPPORTED_BY",
+      "source_id": "redflag:1yr-no-babbling-speech-like-sound-production",
+      "source_label": "RedFlag",
+      "target_id": "clinicalchunk:4aeb486f8a37f501480adaa3",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_hearing-impairment_9eaa1332",
+      "guideline_title": "Hearing Impairment",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_hearing-impairment_9eaa1332",
+        "guideline_title": "Hearing Impairment",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "- 1yr- no babbling/ speech like sound production"
+      },
+      "source_text": "- 1yr- no babbling/ speech like sound production"
+    },
+    {
+      "id": "bca8437c7c1d92dfffe82ac0153d0e3ddd1223526c0bc99d4f4c8a40a9b67223",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:4aeb486f8a37f501480adaa3",
+      "source_label": "ClinicalChunk",
+      "target_id": "redflag:1yr-no-babbling-speech-like-sound-production",
+      "target_label": "RedFlag",
+      "document_id": "ICMR_STW_hearing-impairment_9eaa1332",
+      "guideline_title": "Hearing Impairment",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_hearing-impairment_9eaa1332",
+        "guideline_title": "Hearing Impairment",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "- 1yr- no babbling/ speech like sound production"
+      },
+      "source_text": "- 1yr- no babbling/ speech like sound production"
+    },
+    {
+      "id": "2fd7eb853e4a740483ca16c50d1d03a0783c276b823fb11f60ce8d87284ced38",
+      "type": "HAS_RED_FLAG",
+      "source_id": "disease:for-the",
+      "source_label": "Disease",
+      "target_id": "redflag:1yr-no-babbling-speech-like-sound-production",
+      "target_label": "RedFlag",
+      "document_id": "ICMR_STW_hearing-impairment_9eaa1332",
+      "guideline_title": "Hearing Impairment",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_hearing-impairment_9eaa1332",
+        "guideline_title": "Hearing Impairment",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "- 1yr- no babbling/ speech like sound production"
+      },
+      "source_text": "- 1yr- no babbling/ speech like sound production"
+    },
+    {
+      "id": "9a346bfece3cf03e8929e4e518a6dc43e43a8ad60e99d4f26f4200609dbf00e5",
+      "type": "SUPPORTED_BY",
+      "source_id": "redflag:1-5yrs-not-saying-mama-papa-dada-or-other-names",
+      "source_label": "RedFlag",
+      "target_id": "clinicalchunk:4aeb486f8a37f501480adaa3",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_hearing-impairment_9eaa1332",
+      "guideline_title": "Hearing Impairment",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_hearing-impairment_9eaa1332",
+        "guideline_title": "Hearing Impairment",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "- 1.5yrs- not saying mama/papa/dada or other names"
+      },
+      "source_text": "- 1.5yrs- not saying mama/papa/dada or other names"
+    },
+    {
+      "id": "86b23438b218cfcda4d9ea6a0ffd8f37a5bc17620ad83422a964d18e82b13833",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:4aeb486f8a37f501480adaa3",
+      "source_label": "ClinicalChunk",
+      "target_id": "redflag:1-5yrs-not-saying-mama-papa-dada-or-other-names",
+      "target_label": "RedFlag",
+      "document_id": "ICMR_STW_hearing-impairment_9eaa1332",
+      "guideline_title": "Hearing Impairment",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_hearing-impairment_9eaa1332",
+        "guideline_title": "Hearing Impairment",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "- 1.5yrs- not saying mama/papa/dada or other names"
+      },
+      "source_text": "- 1.5yrs- not saying mama/papa/dada or other names"
+    },
+    {
+      "id": "b061e321b1adc731c426e5c2eab35650752c483c4133bae50428a8ffd4327978",
+      "type": "HAS_RED_FLAG",
+      "source_id": "disease:for-the",
+      "source_label": "Disease",
+      "target_id": "redflag:1-5yrs-not-saying-mama-papa-dada-or-other-names",
+      "target_label": "RedFlag",
+      "document_id": "ICMR_STW_hearing-impairment_9eaa1332",
+      "guideline_title": "Hearing Impairment",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_hearing-impairment_9eaa1332",
+        "guideline_title": "Hearing Impairment",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "- 1.5yrs- not saying mama/papa/dada or other names"
+      },
+      "source_text": "- 1.5yrs- not saying mama/papa/dada or other names"
+    },
+    {
+      "id": "0caf3c1752f1353b78e37e3f46074790ce8048e325db599a07dcabb8da413576",
+      "type": "SUPPORTED_BY",
+      "source_id": "redflag:2yrs-not-pointing-to-pictures-body-parts-when-named-or-speaking-less-than-10-words",
+      "source_label": "RedFlag",
+      "target_id": "clinicalchunk:4aeb486f8a37f501480adaa3",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_hearing-impairment_9eaa1332",
+      "guideline_title": "Hearing Impairment",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_hearing-impairment_9eaa1332",
+        "guideline_title": "Hearing Impairment",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "- 2yrs-not pointing to pictures/ body parts when named or speaking less than 10 words"
+      },
+      "source_text": "- 2yrs-not pointing to pictures/ body parts when named or speaking less than 10 words"
+    },
+    {
+      "id": "889bc84ff0458d80d1bde23588369d3e6accf990d7fced54af24f3553615ddbf",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:4aeb486f8a37f501480adaa3",
+      "source_label": "ClinicalChunk",
+      "target_id": "redflag:2yrs-not-pointing-to-pictures-body-parts-when-named-or-speaking-less-than-10-words",
+      "target_label": "RedFlag",
+      "document_id": "ICMR_STW_hearing-impairment_9eaa1332",
+      "guideline_title": "Hearing Impairment",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_hearing-impairment_9eaa1332",
+        "guideline_title": "Hearing Impairment",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "- 2yrs-not pointing to pictures/ body parts when named or speaking less than 10 words"
+      },
+      "source_text": "- 2yrs-not pointing to pictures/ body parts when named or speaking less than 10 words"
+    },
+    {
+      "id": "223999a5ce229f703d2199712ec522c3f6d92a00fcb03ab309d1a4ef4325abef",
+      "type": "HAS_RED_FLAG",
+      "source_id": "disease:for-the",
+      "source_label": "Disease",
+      "target_id": "redflag:2yrs-not-pointing-to-pictures-body-parts-when-named-or-speaking-less-than-10-words",
+      "target_label": "RedFlag",
+      "document_id": "ICMR_STW_hearing-impairment_9eaa1332",
+      "guideline_title": "Hearing Impairment",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_hearing-impairment_9eaa1332",
+        "guideline_title": "Hearing Impairment",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "- 2yrs-not pointing to pictures/ body parts when named or speaking less than 10 words"
+      },
+      "source_text": "- 2yrs-not pointing to pictures/ body parts when named or speaking less than 10 words"
+    },
+    {
+      "id": "a3e71da5460a3b2e6fe4bb593eab5d7f3e51c40f160610086b1b3ad5ecf6b907",
+      "type": "SUPPORTED_BY",
+      "source_id": "redflag:at-any-age-has-regressed-or-lost-previously-acquired-speech-language-milestones",
+      "source_label": "RedFlag",
+      "target_id": "clinicalchunk:4aeb486f8a37f501480adaa3",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_hearing-impairment_9eaa1332",
+      "guideline_title": "Hearing Impairment",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_hearing-impairment_9eaa1332",
+        "guideline_title": "Hearing Impairment",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "- At any age- has regressed or lost previously acquired speech/ language milestones"
+      },
+      "source_text": "- At any age- has regressed or lost previously acquired speech/ language milestones"
+    },
+    {
+      "id": "19026e8c4d8473ce2fc814f920f3d947b2708b8b2f3af6c2211cb5a74305ddb5",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:4aeb486f8a37f501480adaa3",
+      "source_label": "ClinicalChunk",
+      "target_id": "redflag:at-any-age-has-regressed-or-lost-previously-acquired-speech-language-milestones",
+      "target_label": "RedFlag",
+      "document_id": "ICMR_STW_hearing-impairment_9eaa1332",
+      "guideline_title": "Hearing Impairment",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_hearing-impairment_9eaa1332",
+        "guideline_title": "Hearing Impairment",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "- At any age- has regressed or lost previously acquired speech/ language milestones"
+      },
+      "source_text": "- At any age- has regressed or lost previously acquired speech/ language milestones"
+    },
+    {
+      "id": "3a8e5e7fef5af157412069f3c5ad2b6a575640af31c6f20bf8db1d17b581576c",
+      "type": "HAS_RED_FLAG",
+      "source_id": "disease:for-the",
+      "source_label": "Disease",
+      "target_id": "redflag:at-any-age-has-regressed-or-lost-previously-acquired-speech-language-milestones",
+      "target_label": "RedFlag",
+      "document_id": "ICMR_STW_hearing-impairment_9eaa1332",
+      "guideline_title": "Hearing Impairment",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_hearing-impairment_9eaa1332",
+        "guideline_title": "Hearing Impairment",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "- At any age- has regressed or lost previously acquired speech/ language milestones"
+      },
+      "source_text": "- At any age- has regressed or lost previously acquired speech/ language milestones"
+    },
+    {
+      "id": "b106a3b717f4976dc7176c9a6c36e87af81f212924e7ecb0a841e43562a6e9dc",
+      "type": "SUPPORTED_BY",
+      "source_id": "redflag:3-yrs-does-not-understand-action-words-or-not-asking-for-things-by-names-or-not-speaking-small-sentences",
+      "source_label": "RedFlag",
+      "target_id": "clinicalchunk:4aeb486f8a37f501480adaa3",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_hearing-impairment_9eaa1332",
+      "guideline_title": "Hearing Impairment",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_hearing-impairment_9eaa1332",
+        "guideline_title": "Hearing Impairment",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "3 yrs- does not understand action words or not asking for things by names or not speaking small sentences."
+      },
+      "source_text": "3 yrs- does not understand action words or not asking for things by names or not speaking small sentences."
+    },
+    {
+      "id": "c4e0994e3c476ee8b14826db1c99f1c45cc9ae01aa6cbbfa379b8c258f90fc04",
+      "type": "HAS_RED_FLAG",
+      "source_id": "disease:for-the",
+      "source_label": "Disease",
+      "target_id": "redflag:3-yrs-does-not-understand-action-words-or-not-asking-for-things-by-names-or-not-speaking-small-sentences",
+      "target_label": "RedFlag",
+      "document_id": "ICMR_STW_hearing-impairment_9eaa1332",
+      "guideline_title": "Hearing Impairment",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_hearing-impairment_9eaa1332",
+        "guideline_title": "Hearing Impairment",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "3 yrs- does not understand action words or not asking for things by names or not speaking small sentences."
+      },
+      "source_text": "3 yrs- does not understand action words or not asking for things by names or not speaking small sentences."
+    },
+    {
+      "id": "8b1ee92c4b6a68ff8d771e61fe26922fe901c7d20c44c25522e45686d012a788",
+      "type": "SUPPORTED_BY",
+      "source_id": "redflag:baha-bone-anchored-hearing-aid",
+      "source_label": "RedFlag",
+      "target_id": "clinicalchunk:4aeb486f8a37f501480adaa3",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_hearing-impairment_9eaa1332",
+      "guideline_title": "Hearing Impairment",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_hearing-impairment_9eaa1332",
+        "guideline_title": "Hearing Impairment",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "BAHA : Bone Anchored Hearing Aid"
+      },
+      "source_text": "BAHA : Bone Anchored Hearing Aid"
+    },
+    {
+      "id": "be60f4f5deb4a88a8aa9c0f5def71566d7290a9f2ea2cbe943efa7e0f573bd94",
+      "type": "HAS_RED_FLAG",
+      "source_id": "disease:for-the",
+      "source_label": "Disease",
+      "target_id": "redflag:baha-bone-anchored-hearing-aid",
+      "target_label": "RedFlag",
+      "document_id": "ICMR_STW_hearing-impairment_9eaa1332",
+      "guideline_title": "Hearing Impairment",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_hearing-impairment_9eaa1332",
+        "guideline_title": "Hearing Impairment",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "BAHA : Bone Anchored Hearing Aid"
+      },
+      "source_text": "BAHA : Bone Anchored Hearing Aid"
+    },
+    {
+      "id": "696ffb6a5d7e2158a1e84cc54dbdb5a649acd5886789fd0e9512cbe50a28f63f",
+      "type": "SUPPORTED_BY",
+      "source_id": "redflag:cbr-community-based-rehabilitation",
+      "source_label": "RedFlag",
+      "target_id": "clinicalchunk:4aeb486f8a37f501480adaa3",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_hearing-impairment_9eaa1332",
+      "guideline_title": "Hearing Impairment",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_hearing-impairment_9eaa1332",
+        "guideline_title": "Hearing Impairment",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "CBR : Community Based Rehabilitation"
+      },
+      "source_text": "CBR : Community Based Rehabilitation"
+    },
+    {
+      "id": "03467058cbb215a3841c70eb01c627397db21712c86304a30e5945ec9979893f",
+      "type": "HAS_RED_FLAG",
+      "source_id": "disease:for-the",
+      "source_label": "Disease",
+      "target_id": "redflag:cbr-community-based-rehabilitation",
+      "target_label": "RedFlag",
+      "document_id": "ICMR_STW_hearing-impairment_9eaa1332",
+      "guideline_title": "Hearing Impairment",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_hearing-impairment_9eaa1332",
+        "guideline_title": "Hearing Impairment",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "CBR : Community Based Rehabilitation"
+      },
+      "source_text": "CBR : Community Based Rehabilitation"
+    },
+    {
+      "id": "dacfaaa949c0f33324f3b66d4a26e4a00e1a5ac5645d079f051cc53b3da7d295",
+      "type": "SUPPORTED_BY",
+      "source_id": "redflag:cmv-cyto-megalo-virus",
+      "source_label": "RedFlag",
+      "target_id": "clinicalchunk:169929538865bd21dafa19d8",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_hearing-impairment_9eaa1332",
+      "guideline_title": "Hearing Impairment",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_hearing-impairment_9eaa1332",
+        "guideline_title": "Hearing Impairment",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "CMV : Cyto Megalo Virus"
+      },
+      "source_text": "CMV : Cyto Megalo Virus"
+    },
+    {
+      "id": "9abc8d17f88d8a53d97c9f6586546c9e66352d42d92331a84e0012c0c1029f6a",
+      "type": "HAS_RED_FLAG",
+      "source_id": "disease:for-the",
+      "source_label": "Disease",
+      "target_id": "redflag:cmv-cyto-megalo-virus",
+      "target_label": "RedFlag",
+      "document_id": "ICMR_STW_hearing-impairment_9eaa1332",
+      "guideline_title": "Hearing Impairment",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_hearing-impairment_9eaa1332",
+        "guideline_title": "Hearing Impairment",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "CMV : Cyto Megalo Virus"
+      },
+      "source_text": "CMV : Cyto Megalo Virus"
+    },
+    {
+      "id": "c434cc5427ba710612aff4fa28eb7d91f6f1c1e5c4c5b6fb52a959554641ea3c",
+      "type": "SUPPORTED_BY",
+      "source_id": "referralcriteria:developmental-delay-refer-to-red-flags",
+      "source_label": "ReferralCriteria",
+      "target_id": "clinicalchunk:31bcb14fde45351df1f6a5c4",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_hearing-impairment_9eaa1332",
+      "guideline_title": "Hearing Impairment",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_hearing-impairment_9eaa1332",
+        "guideline_title": "Hearing Impairment",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "developmental delay (refer to red flags)"
+      },
+      "source_text": "developmental delay (refer to red flags)"
+    },
+    {
+      "id": "97e20ebdade304ab7afbc50e6ca8f9c4ab4061f1b61d66a577e0bb084d32a237",
+      "type": "REFER_IF",
+      "source_id": "disease:for-the",
+      "source_label": "Disease",
+      "target_id": "referralcriteria:developmental-delay-refer-to-red-flags",
+      "target_label": "ReferralCriteria",
+      "document_id": "ICMR_STW_hearing-impairment_9eaa1332",
+      "guideline_title": "Hearing Impairment",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_hearing-impairment_9eaa1332",
+        "guideline_title": "Hearing Impairment",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "developmental delay (refer to red flags)"
+      },
+      "source_text": "developmental delay (refer to red flags)"
+    },
+    {
+      "id": "a3ae9719290b6ee4764e7ddb63f0c74c7902949f27177026fe6ba0f9dcd3680f",
+      "type": "SUPPORTED_BY",
+      "source_id": "referralcriteria:audiometric-evaluation-by-audiologist-otolaryngologist",
+      "source_label": "ReferralCriteria",
+      "target_id": "clinicalchunk:6b61f798944b5cf22d831611",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_hearing-impairment_9eaa1332",
+      "guideline_title": "Hearing Impairment",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_hearing-impairment_9eaa1332",
+        "guideline_title": "Hearing Impairment",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Audiometric evaluation by Audiologist/ Otolaryngologist"
+      },
+      "source_text": "Audiometric evaluation by Audiologist/ Otolaryngologist"
+    },
+    {
+      "id": "bdd6ff6ead9f030516a2967ad4247536557b027ad97d148b4823a3fa590389d9",
+      "type": "REFER_IF",
+      "source_id": "disease:for-the",
+      "source_label": "Disease",
+      "target_id": "referralcriteria:audiometric-evaluation-by-audiologist-otolaryngologist",
+      "target_label": "ReferralCriteria",
+      "document_id": "ICMR_STW_hearing-impairment_9eaa1332",
+      "guideline_title": "Hearing Impairment",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_hearing-impairment_9eaa1332",
+        "guideline_title": "Hearing Impairment",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Audiometric evaluation by Audiologist/ Otolaryngologist"
+      },
+      "source_text": "Audiometric evaluation by Audiologist/ Otolaryngologist"
+    },
+    {
+      "id": "a6897d705bf46cdc7a0dfe565a549df8354f4669dfd50bc8e529e7db63b08cf1",
+      "type": "SUPPORTED_BY",
+      "source_id": "referralcriteria:hearing-aid-dispensing-mould-fitting-and-ha-programming",
+      "source_label": "ReferralCriteria",
+      "target_id": "clinicalchunk:6b61f798944b5cf22d831611",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_hearing-impairment_9eaa1332",
+      "guideline_title": "Hearing Impairment",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_hearing-impairment_9eaa1332",
+        "guideline_title": "Hearing Impairment",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Hearing aid dispensing (mould fitting and HA programming)"
+      },
+      "source_text": "Hearing aid dispensing (mould fitting and HA programming)"
+    },
+    {
+      "id": "f3d30f67e1ed1e4825f0ddb76f52fed9729aa2ceb1f99b4202a0531f31d18c6b",
+      "type": "REFER_IF",
+      "source_id": "disease:for-the",
+      "source_label": "Disease",
+      "target_id": "referralcriteria:hearing-aid-dispensing-mould-fitting-and-ha-programming",
+      "target_label": "ReferralCriteria",
+      "document_id": "ICMR_STW_hearing-impairment_9eaa1332",
+      "guideline_title": "Hearing Impairment",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_hearing-impairment_9eaa1332",
+        "guideline_title": "Hearing Impairment",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Hearing aid dispensing (mould fitting and HA programming)"
+      },
+      "source_text": "Hearing aid dispensing (mould fitting and HA programming)"
+    },
+    {
+      "id": "a92371c506a7731ef97211f8a2e7d2a9bf469d704ea2c0340fda0baab29d5cb9",
+      "type": "SUPPORTED_BY",
+      "source_id": "referralcriteria:rehabilitation-by-speech-therapist",
+      "source_label": "ReferralCriteria",
+      "target_id": "clinicalchunk:6b61f798944b5cf22d831611",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_hearing-impairment_9eaa1332",
+      "guideline_title": "Hearing Impairment",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_hearing-impairment_9eaa1332",
+        "guideline_title": "Hearing Impairment",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Rehabilitation by speech therapist"
+      },
+      "source_text": "Rehabilitation by speech therapist"
+    },
+    {
+      "id": "0674be23e1b52931da0ccc27171829cf3bfc022c4c137dabb63e77a7d9090068",
+      "type": "REFER_IF",
+      "source_id": "disease:for-the",
+      "source_label": "Disease",
+      "target_id": "referralcriteria:rehabilitation-by-speech-therapist",
+      "target_label": "ReferralCriteria",
+      "document_id": "ICMR_STW_hearing-impairment_9eaa1332",
+      "guideline_title": "Hearing Impairment",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_hearing-impairment_9eaa1332",
+        "guideline_title": "Hearing Impairment",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Rehabilitation by speech therapist"
+      },
+      "source_text": "Rehabilitation by speech therapist"
+    },
+    {
+      "id": "a24424bb2c92940df9c7266f309138fa4ceee316399f1416c2a696d0846dc9ae",
+      "type": "SUPPORTED_BY",
+      "source_id": "referralcriteria:appropriate-surgery-for-chl",
+      "source_label": "ReferralCriteria",
+      "target_id": "clinicalchunk:6b61f798944b5cf22d831611",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_hearing-impairment_9eaa1332",
+      "guideline_title": "Hearing Impairment",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_hearing-impairment_9eaa1332",
+        "guideline_title": "Hearing Impairment",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Appropriate surgery for CHL"
+      },
+      "source_text": "Appropriate surgery for CHL"
+    },
+    {
+      "id": "7077bcd84dafa62fcfd6ba2e53bba2dbabaa9957b582337d1f90bc5760ac003c",
+      "type": "REFER_IF",
+      "source_id": "disease:for-the",
+      "source_label": "Disease",
+      "target_id": "referralcriteria:appropriate-surgery-for-chl",
+      "target_label": "ReferralCriteria",
+      "document_id": "ICMR_STW_hearing-impairment_9eaa1332",
+      "guideline_title": "Hearing Impairment",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_hearing-impairment_9eaa1332",
+        "guideline_title": "Hearing Impairment",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Appropriate surgery for CHL"
+      },
+      "source_text": "Appropriate surgery for CHL"
+    },
+    {
+      "id": "4ba927937a9c3fd76c73fad97130e18ceb76ce8ade6e73da5dec946823df7c8a",
+      "type": "SUPPORTED_BY",
+      "source_id": "referralcriteria:training-programme-for-parents-of-hearing-impaired-children",
+      "source_label": "ReferralCriteria",
+      "target_id": "clinicalchunk:169929538865bd21dafa19d8",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_hearing-impairment_9eaa1332",
+      "guideline_title": "Hearing Impairment",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_hearing-impairment_9eaa1332",
+        "guideline_title": "Hearing Impairment",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Training programme for parents of hearing impaired children"
+      },
+      "source_text": "Training programme for parents of hearing impaired children"
+    },
+    {
+      "id": "16db92a3cc15ec33726acdd488c798fb601a24a0877e83d717feaae10ed2a9c8",
+      "type": "REFER_IF",
+      "source_id": "disease:for-the",
+      "source_label": "Disease",
+      "target_id": "referralcriteria:training-programme-for-parents-of-hearing-impaired-children",
+      "target_label": "ReferralCriteria",
+      "document_id": "ICMR_STW_hearing-impairment_9eaa1332",
+      "guideline_title": "Hearing Impairment",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_hearing-impairment_9eaa1332",
+        "guideline_title": "Hearing Impairment",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Training programme for parents of hearing impaired children"
+      },
+      "source_text": "Training programme for parents of hearing impaired children"
+    },
+    {
+      "id": "17b2ee3a85f11ca5e6bbcb4cca70997fb0264350d014add62eea11f1fb76d2cf",
+      "type": "SUPPORTED_BY",
+      "source_id": "referralcriteria:to-enhance-pre-school-language-development",
+      "source_label": "ReferralCriteria",
+      "target_id": "clinicalchunk:3a9afc68674d8f7c18ee05e7",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_hearing-impairment_9eaa1332",
+      "guideline_title": "Hearing Impairment",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_hearing-impairment_9eaa1332",
+        "guideline_title": "Hearing Impairment",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "to enhance pre-school language development"
+      },
+      "source_text": "to enhance pre-school language development"
+    },
+    {
+      "id": "6fa997505daa3e09c74dddcf60e8e7dc6a213bba6be7b92dfab17331db299d24",
+      "type": "REFER_IF",
+      "source_id": "disease:for-the",
+      "source_label": "Disease",
+      "target_id": "referralcriteria:to-enhance-pre-school-language-development",
+      "target_label": "ReferralCriteria",
+      "document_id": "ICMR_STW_hearing-impairment_9eaa1332",
+      "guideline_title": "Hearing Impairment",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_hearing-impairment_9eaa1332",
+        "guideline_title": "Hearing Impairment",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "to enhance pre-school language development"
+      },
+      "source_text": "to enhance pre-school language development"
+    }
+  ]
+}

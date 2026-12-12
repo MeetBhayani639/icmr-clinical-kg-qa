@@ -1,0 +1,4151 @@
+{
+  "document_id": "ICMR_STW_severe-pneumonia_671a9a29",
+  "guideline_title": "Severe pneumonia",
+  "source_checksum": "71902c9b3a61d97e4192d062cb46d5b27003331855679de41b212720eaf2574f",
+  "extraction_method": "rule_nlp_extracted",
+  "node_count": 66,
+  "relationship_count": 133,
+  "nodes": [
+    {
+      "id": "guideline:severe-pneumonia",
+      "label": "Guideline",
+      "name": "Severe pneumonia",
+      "document_id": "ICMR_STW_severe-pneumonia_671a9a29",
+      "guideline_title": "Severe pneumonia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_severe-pneumonia_671a9a29",
+          "guideline_title": "Severe pneumonia",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Severe pneumonia"
+        }
+      ],
+      "properties": {
+        "source_url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1725952336_paediatrics_severe_pneumonia.pdf",
+        "original_filename": "ICMR_STW_severe-pneumonia_671a9a29.pdf",
+        "specialty": "Paediatrics"
+      }
+    },
+    {
+      "id": "organization:indian-council-of-medical-research",
+      "label": "Organization",
+      "name": "Indian Council of Medical Research",
+      "document_id": "ICMR_STW_severe-pneumonia_671a9a29",
+      "guideline_title": "Severe pneumonia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_severe-pneumonia_671a9a29",
+          "guideline_title": "Severe pneumonia",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "© Indian Council of Medical Research and Department of Health Research, Ministry of Health & Family Welfare, Government of India."
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "organization:department-of-health-research",
+      "label": "Organization",
+      "name": "Department of Health Research",
+      "document_id": "ICMR_STW_severe-pneumonia_671a9a29",
+      "guideline_title": "Severe pneumonia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_severe-pneumonia_671a9a29",
+          "guideline_title": "Severe pneumonia",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Department of Health Research"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "disease:severe-pneumonia-in-children",
+      "label": "Disease",
+      "name": "SEVERE PNEUMONIA IN CHILDREN",
+      "document_id": "ICMR_STW_severe-pneumonia_671a9a29",
+      "guideline_title": "Severe pneumonia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_severe-pneumonia_671a9a29",
+          "guideline_title": "Severe pneumonia",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "SEVERE PNEUMONIA IN CHILDREN"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "workflow:severe-pneumonia-in-children",
+      "label": "Workflow",
+      "name": "SEVERE PNEUMONIA IN CHILDREN",
+      "document_id": "ICMR_STW_severe-pneumonia_671a9a29",
+      "guideline_title": "Severe pneumonia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_severe-pneumonia_671a9a29",
+          "guideline_title": "Severe pneumonia",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "SEVERE PNEUMONIA IN CHILDREN"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "specialty:pediatrics",
+      "label": "Specialty",
+      "name": "Pediatrics",
+      "document_id": "ICMR_STW_severe-pneumonia_671a9a29",
+      "guideline_title": "Severe pneumonia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_severe-pneumonia_671a9a29",
+          "guideline_title": "Severe pneumonia",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "SEVERE PNEUMONIA IN CHILDREN"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "section:severe-pneumonia-in-children-symptoms",
+      "label": "Section",
+      "name": "SEVERE PNEUMONIA IN CHILDREN — Symptoms",
+      "document_id": "ICMR_STW_severe-pneumonia_671a9a29",
+      "guideline_title": "Severe pneumonia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_severe-pneumonia_671a9a29",
+          "guideline_title": "Severe pneumonia",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "SYMPTOMS"
+        }
+      ],
+      "properties": {
+        "section_type": "Symptoms"
+      }
+    },
+    {
+      "id": "section:severe-pneumonia-in-children-red-flags",
+      "label": "Section",
+      "name": "SEVERE PNEUMONIA IN CHILDREN — Red Flags",
+      "document_id": "ICMR_STW_severe-pneumonia_671a9a29",
+      "guideline_title": "Severe pneumonia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_severe-pneumonia_671a9a29",
+          "guideline_title": "Severe pneumonia",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Red ﬂag signs positive"
+        },
+        {
+          "document_id": "ICMR_STW_severe-pneumonia_671a9a29",
+          "guideline_title": "Severe pneumonia",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "RED FLAG SIGNS"
+        }
+      ],
+      "properties": {
+        "section_type": "Red Flags"
+      }
+    },
+    {
+      "id": "section:severe-pneumonia-in-children-diagnosis",
+      "label": "Section",
+      "name": "SEVERE PNEUMONIA IN CHILDREN — Diagnosis",
+      "document_id": "ICMR_STW_severe-pneumonia_671a9a29",
+      "guideline_title": "Severe pneumonia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_severe-pneumonia_671a9a29",
+          "guideline_title": "Severe pneumonia",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "DIAGNOSTIC ALGORITHM"
+        }
+      ],
+      "properties": {
+        "section_type": "Diagnosis"
+      }
+    },
+    {
+      "id": "section:severe-pneumonia-in-children-treatment",
+      "label": "Section",
+      "name": "SEVERE PNEUMONIA IN CHILDREN — Treatment",
+      "document_id": "ICMR_STW_severe-pneumonia_671a9a29",
+      "guideline_title": "Severe pneumonia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_severe-pneumonia_671a9a29",
+          "guideline_title": "Severe pneumonia",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "TREATMENT"
+        }
+      ],
+      "properties": {
+        "section_type": "Treatment"
+      }
+    },
+    {
+      "id": "section:severe-pneumonia-in-children-investigations",
+      "label": "Section",
+      "name": "SEVERE PNEUMONIA IN CHILDREN — Investigations",
+      "document_id": "ICMR_STW_severe-pneumonia_671a9a29",
+      "guideline_title": "Severe pneumonia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_severe-pneumonia_671a9a29",
+          "guideline_title": "Severe pneumonia",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "INVESTIGATIONS"
+        }
+      ],
+      "properties": {
+        "section_type": "Investigations"
+      }
+    },
+    {
+      "id": "section:severe-pneumonia-in-children-referral-criteria",
+      "label": "Section",
+      "name": "SEVERE PNEUMONIA IN CHILDREN — Referral Criteria",
+      "document_id": "ICMR_STW_severe-pneumonia_671a9a29",
+      "guideline_title": "Severe pneumonia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_severe-pneumonia_671a9a29",
+          "guideline_title": "Severe pneumonia",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "WHEN TO REFER TO"
+        }
+      ],
+      "properties": {
+        "section_type": "Referral Criteria"
+      }
+    },
+    {
+      "id": "section:severe-pneumonia-in-children-clinical-presentation",
+      "label": "Section",
+      "name": "SEVERE PNEUMONIA IN CHILDREN — Clinical Presentation",
+      "document_id": "ICMR_STW_severe-pneumonia_671a9a29",
+      "guideline_title": "Severe pneumonia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_severe-pneumonia_671a9a29",
+          "guideline_title": "Severe pneumonia",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "WHEN TO SUSPECT"
+        }
+      ],
+      "properties": {
+        "section_type": "Clinical Presentation"
+      }
+    },
+    {
+      "id": "clinicalchunk:4e63528a7ff7dfd430f8bd0e",
+      "label": "ClinicalChunk",
+      "name": "Standard Treatment Workflow (STW) for the Management of SEVERE PNEUMONIA IN CHILDREN ICD10-J18.9 PRESENTING SYMPTOMS /WHEN TO SUSPECT? ADDITIONAL INFORMATION CHECK FOR HISTORY OF Cough, cold, with or without fever, difficulty in breathing (that includes fast breathing and chest indrawing) of less than 2 weeks duration. GENERAL DANGER SIGNS Not able to drink, persistent vomiting, convulsions, lethargic or unconscious, stridor in a calm child or severe malnutrition. SUSPICION OF FOREIGN BODY ASPIRATION Sudden onset choking and breathlessness. Similar illness in past, if yes, history of improvement with nebulized medications to consider asthma. Influenza like illness in family over past 2 weeks: to consider treatment for influenza. Asthma/allergy in family. Immunization (age appropriate specifically vaccination included in national schedule and Pneumococcus, Influenza). EXAMINATION FOR FOLLOWING S",
+      "document_id": "ICMR_STW_severe-pneumonia_671a9a29",
+      "guideline_title": "Severe pneumonia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_severe-pneumonia_671a9a29",
+          "guideline_title": "Severe pneumonia",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Standard Treatment Workﬂow (STW) for the Management of SEVERE PNEUMONIA IN CHILDREN ICD10-J18.9 PRESENTING SYMPTOMS /WHEN TO SUSPECT? ADDITIONAL INFORMATION CHECK FOR HISTORY OF Cough, cold, with or without fever, diﬃculty in breathing (that includes fast breathing and chest indrawing) of less than 2 weeks duration. GENERAL DANGER SIGNS Not able to drink, persistent vomiting, convulsions, lethargic or unconscious, stridor in a calm child or severe malnutrition. SUSPICION OF FOREIGN BODY ASPIRATI"
+        }
+      ],
+      "properties": {
+        "text": "Standard Treatment Workﬂow (STW) for the Management of SEVERE PNEUMONIA IN CHILDREN ICD10-J18.9 PRESENTING SYMPTOMS /WHEN TO SUSPECT? ADDITIONAL INFORMATION CHECK FOR HISTORY OF Cough, cold, with or without fever, diﬃculty in breathing (that includes fast breathing and chest indrawing) of less than 2 weeks duration. GENERAL DANGER SIGNS Not able to drink, persistent vomiting, convulsions, lethargic or unconscious, stridor in a calm child or severe malnutrition. SUSPICION OF FOREIGN BODY ASPIRATION Sudden onset choking and breathlessness. Similar illness in past, if yes, history of improvement with nebulized medications to consider asthma. Inﬂuenza like illness in family over past 2 weeks: to consider treatment for inﬂuenza. Asthma/allergy in family. Immunization (age appropriate speciﬁcally vaccination included in national schedule and Pneumococcus, Inﬂuenza). EXAMINATION FOR FOLLOWING S",
+        "status": "extracted"
+      }
+    },
+    {
+      "id": "clinicalchunk:e2f37cec8f7141debf237dcb",
+      "label": "ClinicalChunk",
+      "name": "IGNS VITAL SIGNS Respiratory rates, heart rate, temperature, capillary refill time, pulse oximetry. Cough and cold, no breathing difficulty. Home care advice. Fast breathing (2-12 months >50; 1-5 years>40; >5 years >20 ) and/or chest indrawing oxygen saturation>92%. Ambulatory treatment with oral Amoxicillin and follow up. Discharge when child is switched to oral medications, accepting oral for 24 to 48 hours Fast breathing (2-12months>50; 1-5 years>40 ;>5 years >20 ) and/or chest indrawing with any of the general danger signs (not able to drink, persistent vomiting, convulsions, lethargic or unconscious, stridor in a calm child or severe malnutrition). Red flag signs positive Admit or refer to facility with following: Appropriate: ventilation facility, ICU, round the clock monitoring If plan to refer: Give first dose of antibiotics, arrange transport and inform to the referral centre. NUTRIT",
+      "document_id": "ICMR_STW_severe-pneumonia_671a9a29",
+      "guideline_title": "Severe pneumonia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_severe-pneumonia_671a9a29",
+          "guideline_title": "Severe pneumonia",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "IGNS VITAL SIGNS Respiratory rates, heart rate, temperature, capillary reﬁll time, pulse oximetry. Cough and cold, no breathing diﬃculty. Home care advice. Fast breathing (2-12 months >50; 1-5 years>40; >5 years >20 ) and/or chest indrawing oxygen saturation>92%. Ambulatory treatment with oral Amoxicillin and follow up. Discharge when child is switched to oral medications, accepting oral for 24 to 48 hours Fast breathing (2-12months>50; 1-5 years>40 ;>5 years >20 ) and/or chest indrawing with an"
+        }
+      ],
+      "properties": {
+        "text": "IGNS VITAL SIGNS Respiratory rates, heart rate, temperature, capillary reﬁll time, pulse oximetry. Cough and cold, no breathing diﬃculty. Home care advice. Fast breathing (2-12 months >50; 1-5 years>40; >5 years >20 ) and/or chest indrawing oxygen saturation>92%. Ambulatory treatment with oral Amoxicillin and follow up. Discharge when child is switched to oral medications, accepting oral for 24 to 48 hours Fast breathing (2-12months>50; 1-5 years>40 ;>5 years >20 ) and/or chest indrawing with any of the general danger signs (not able to drink, persistent vomiting, convulsions, lethargic or unconscious, stridor in a calm child or severe malnutrition). Red ﬂag signs positive Admit or refer to facility with following: Appropriate: ventilation facility, ICU, round the clock monitoring If plan to refer: Give ﬁrst dose of antibiotics, arrange transport and inform to the referral centre. NUTRIT",
+        "status": "extracted"
+      }
+    },
+    {
+      "id": "clinicalchunk:4b46b730425c7f9d7f69158b",
+      "label": "ClinicalChunk",
+      "name": "IONAL STATUS Specifically for defining Severe Acute Malnutrition (SAM). AUSCULTATION OF CHEST Breath sounds, crepitation, rhonchi. Chest indrawing, state of alertness, cyanosis, clubbing, stridor, grunting. DIAGNOSTIC ALGORITHM Child age 2–59 months with cough and/or difficult breathing. RED FLAG SIGNS Irregular or gasping respiration, cold extremities, altered sensorium, cyanosis. NO PNEUMONIA PNEUMONIA SEVERE PNEUMONIA No red flag signs Admit or refer to a facility with following: oxygen by mask or hood, pulse oxymeter, IV fluids, oxygen, clinical supervision, X ray film (desirable). TREATMENT OXYGEN INHALATION: by mask (1-2 L/min) or hood (4-6 L/Minute) to maintain oxygen saturation> 95%. IV ANTIBIOTICS: • For children 2-59 months: Ampicillin 100-200mg/kg in four divided doses + Gentamicin 5-7.5 mg/kg as single dose daily. • For children >5 years: Ampicillin/Amoxicillin, add macrolide (Azyth",
+      "document_id": "ICMR_STW_severe-pneumonia_671a9a29",
+      "guideline_title": "Severe pneumonia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_severe-pneumonia_671a9a29",
+          "guideline_title": "Severe pneumonia",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "IONAL STATUS Speciﬁcally for deﬁning Severe Acute Malnutrition (SAM). AUSCULTATION OF CHEST Breath sounds, crepitation, rhonchi. Chest indrawing, state of alertness, cyanosis, clubbing, stridor, grunting. DIAGNOSTIC ALGORITHM Child age 2–59 months with cough and/or diﬃcult breathing. RED FLAG SIGNS Irregular or gasping respiration, cold extremities, altered sensorium, cyanosis. NO PNEUMONIA PNEUMONIA SEVERE PNEUMONIA No red ﬂag signs Admit or refer to a facility with following: oxygen by mask or"
+        }
+      ],
+      "properties": {
+        "text": "IONAL STATUS Speciﬁcally for deﬁning Severe Acute Malnutrition (SAM). AUSCULTATION OF CHEST Breath sounds, crepitation, rhonchi. Chest indrawing, state of alertness, cyanosis, clubbing, stridor, grunting. DIAGNOSTIC ALGORITHM Child age 2–59 months with cough and/or diﬃcult breathing. RED FLAG SIGNS Irregular or gasping respiration, cold extremities, altered sensorium, cyanosis. NO PNEUMONIA PNEUMONIA SEVERE PNEUMONIA No red ﬂag signs Admit or refer to a facility with following: oxygen by mask or hood, pulse oxymeter, IV ﬂuids, oxygen, clinical supervision, X ray ﬁlm (desirable). TREATMENT OXYGEN INHALATION: by mask (1-2 L/min) or hood (4-6 L/Minute) to maintain oxygen saturation> 95%. IV ANTIBIOTICS: • For children 2-59 months: Ampicillin 100-200mg/kg in four divided doses + Gentamicin 5-7.5 mg/kg as single dose daily. • For children >5 years: Ampicillin/Amoxicillin, add macrolide (Azyth",
+        "status": "extracted"
+      }
+    },
+    {
+      "id": "clinicalchunk:cc7c43fcca99c021674d6f91",
+      "label": "ClinicalChunk",
+      "name": "romycin/Erythromycin) if atypical pneumonia is suspected. • If suspected Staphylococcal pneumonia in any age (Pneumatocele on CXR, post measles, infected scabies or pyoderma) add Cloxacillin/ Amoxiclavulanic acid. SUPPORTIVE CARE: Paracetamol for fever, IV fluid, bronchodilators (inhaled) as needed. WHEN AND WHAT TO SWITCH TO ORAL AND DURATION: • Child is afebrile, RR has returned to below age specific cutoffs, no chest indrawing and accepting orally: switch to oral Amoxicillin to complete a total of 5-7 days duration (include duration of IV also in it). • If getting Doxacillin/Amoxyclav: continue oral Cloxacillin or Amoxclav for 2 weeks. • Start feeding as soon as possible when child shows improvement. IF ASSOCIATED SAM: follow treatment guidelines for SAM. INVESTIGATIONS ESSENTIAL: Hemogram, random blood sugar, CRP, chest X-ray. DESIRABLE: Blood culture, pleural tap, serum electrolytes,",
+      "document_id": "ICMR_STW_severe-pneumonia_671a9a29",
+      "guideline_title": "Severe pneumonia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_severe-pneumonia_671a9a29",
+          "guideline_title": "Severe pneumonia",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "romycin/Erythromycin) if atypical pneumonia is suspected. • If suspected Staphylococcal pneumonia in any age (Pneumatocele on CXR, post measles, infected scabies or pyoderma) add Cloxacillin/ Amoxiclavulanic acid. SUPPORTIVE CARE: Paracetamol for fever, IV ﬂuid, bronchodilators (inhaled) as needed. WHEN AND WHAT TO SWITCH TO ORAL AND DURATION: • Child is afebrile, RR has returned to below age speciﬁc cutoffs, no chest indrawing and accepting orally: switch to oral Amoxicillin to complete a total"
+        }
+      ],
+      "properties": {
+        "text": "romycin/Erythromycin) if atypical pneumonia is suspected. • If suspected Staphylococcal pneumonia in any age (Pneumatocele on CXR, post measles, infected scabies or pyoderma) add Cloxacillin/ Amoxiclavulanic acid. SUPPORTIVE CARE: Paracetamol for fever, IV ﬂuid, bronchodilators (inhaled) as needed. WHEN AND WHAT TO SWITCH TO ORAL AND DURATION: • Child is afebrile, RR has returned to below age speciﬁc cutoffs, no chest indrawing and accepting orally: switch to oral Amoxicillin to complete a total of 5-7 days duration (include duration of IV also in it). • If getting Doxacillin/Amoxyclav: continue oral Cloxacillin or Amoxclav for 2 weeks. • Start feeding as soon as possible when child shows improvement. IF ASSOCIATED SAM: follow treatment guidelines for SAM. INVESTIGATIONS ESSENTIAL: Hemogram, random blood sugar, CRP, chest X-ray. DESIRABLE: Blood culture, pleural tap, serum electrolytes,",
+        "status": "extracted"
+      }
+    },
+    {
+      "id": "clinicalchunk:0e6ea29b1f9664e20f4bf45c",
+      "label": "ClinicalChunk",
+      "name": "renal and liver function tests. OPTIONAL: ABG, lung ultrasound, PCT, tracheal aspirate (gram stain with culture), bronchoscopy/BAL, microbiology culture, investigations for atypical organisms, PCR for viral etiology. COMPLICATIONS AND THEIR TREATMENT NON RESPONDERS: persistence of symptoms and/or signs 48-72 hours after initiation of appropriate treatment-change antimicrobials. PLEURAL EFFUSION: diagnostic aspiration. EMPYEMA: drainage with ICD. LUNG ABSCESS: change antibiotics for longer duration (4-6 weeks). PNEUMOTHORAX: Intercostal drainage. RESPIRATORY FAILURE: consider ventilation. INFECTION IN OTHER SITES: identify and treat appropriately. First and second line antibiotics for severe pneumonia: WHEN TO REFER TO HIGHER CENTERS? Facilities (as described above) for treatment or complications (if develops) are not available, suspecting chronic respiratory problems. WHEN TO SUSPECT INF",
+      "document_id": "ICMR_STW_severe-pneumonia_671a9a29",
+      "guideline_title": "Severe pneumonia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_severe-pneumonia_671a9a29",
+          "guideline_title": "Severe pneumonia",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "renal and liver function tests. OPTIONAL: ABG, lung ultrasound, PCT, tracheal aspirate (gram stain with culture), bronchoscopy/BAL, microbiology culture, investigations for atypical organisms, PCR for viral etiology. COMPLICATIONS AND THEIR TREATMENT NON RESPONDERS: persistence of symptoms and/or signs 48-72 hours after initiation of appropriate treatment-change antimicrobials. PLEURAL EFFUSION: diagnostic aspiration. EMPYEMA: drainage with ICD. LUNG ABSCESS: change antibiotics for longer durati"
+        }
+      ],
+      "properties": {
+        "text": "renal and liver function tests. OPTIONAL: ABG, lung ultrasound, PCT, tracheal aspirate (gram stain with culture), bronchoscopy/BAL, microbiology culture, investigations for atypical organisms, PCR for viral etiology. COMPLICATIONS AND THEIR TREATMENT NON RESPONDERS: persistence of symptoms and/or signs 48-72 hours after initiation of appropriate treatment-change antimicrobials. PLEURAL EFFUSION: diagnostic aspiration. EMPYEMA: drainage with ICD. LUNG ABSCESS: change antibiotics for longer duration (4-6 weeks). PNEUMOTHORAX: Intercostal drainage. RESPIRATORY FAILURE: consider ventilation. INFECTION IN OTHER SITES: identify and treat appropriately. First and second line antibiotics for severe pneumonia: WHEN TO REFER TO HIGHER CENTERS? Facilities (as described above) for treatment or complications (if develops) are not available, suspecting chronic respiratory problems. WHEN TO SUSPECT INF",
+        "status": "extracted"
+      }
+    },
+    {
+      "id": "clinicalchunk:919c35a8bd6f1bad348e2c47",
+      "label": "ClinicalChunk",
+      "name": "ECTION WITH H1N1 VIRUS? Child with cold, cough, fever with similar illness in any family members, consider H1N1 infection. Start Oseltamivir (as per national guideline). WHEN TO SUSPECT ACUTE BRONCHIOLITIS? A child below 2 years of age fulfilling case definition of first episode of severe pneumonia with predominant finding of wheezing on auscultation. WHEN TO SUSPECT ASTHMA? A child of age >3 years with history of recurrent cough, cold, wheezing with or without fever with good response to bronchodilator and personal or family history of asthma. WHEN TO SUSPECT CHRONIC RESPIRATORY PROBLEM? Child has any of the following: severe malnutrition, clubbing, feeding difficulty, family history of sibling death due to pneumonia, multi site infections (diarrhea, ear discharge oral thrush). ADDITIONAL INFORMATION FIRST LINE Ampicillin ALTERNATE FIRST LINE First gen Cephalosporins SECOND LINE Amoxiclav Cef",
+      "document_id": "ICMR_STW_severe-pneumonia_671a9a29",
+      "guideline_title": "Severe pneumonia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_severe-pneumonia_671a9a29",
+          "guideline_title": "Severe pneumonia",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "ECTION WITH H1N1 VIRUS? Child with cold, cough, fever with similar illness in any family members, consider H1N1 infection. Start Oseltamivir (as per national guideline). WHEN TO SUSPECT ACUTE BRONCHIOLITIS? A child below 2 years of age fulﬁlling case deﬁnition of ﬁrst episode of severe pneumonia with predominant ﬁnding of wheezing on auscultation. WHEN TO SUSPECT ASTHMA? A child of age >3 years with history of recurrent cough, cold, wheezing with or without fever with good response to bronchodil"
+        }
+      ],
+      "properties": {
+        "text": "ECTION WITH H1N1 VIRUS? Child with cold, cough, fever with similar illness in any family members, consider H1N1 infection. Start Oseltamivir (as per national guideline). WHEN TO SUSPECT ACUTE BRONCHIOLITIS? A child below 2 years of age fulﬁlling case deﬁnition of ﬁrst episode of severe pneumonia with predominant ﬁnding of wheezing on auscultation. WHEN TO SUSPECT ASTHMA? A child of age >3 years with history of recurrent cough, cold, wheezing with or without fever with good response to bronchodilator and personal or family history of asthma. WHEN TO SUSPECT CHRONIC RESPIRATORY PROBLEM? Child has any of the following: severe malnutrition, clubbing, feeding diﬃculty, family history of sibling death due to pneumonia, multi site infections (diarrhea, ear discharge oral thrush). ADDITIONAL INFORMATION FIRST LINE Ampicillin ALTERNATE FIRST LINE First gen Cephalosporins SECOND LINE Amoxiclav Cef",
+        "status": "extracted"
+      }
+    },
+    {
+      "id": "clinicalchunk:246e773e48f03c585d05de6e",
+      "label": "ClinicalChunk",
+      "name": "uroxime Cefotaxime/Ceftrioxone REFERENCES 1. Integrated Management of Childhood Illness (IMCI) (revised). Geneva, World Health Organization/The United Nation Children’s Fund (UNICEF), 2014 (http://www.who.int/maternal_child_adolescent/documents/IMCI_chartbooklet/en/). 2. Revised WHO classification and treatment of childhood pneumonia at health facilities. http://apps.who.int/iris/bitstream/handle/10665/137319/9789241507813_eng.pdf;jsessionid=8BF6F1C94BD7BA81B8F464D4CBA40249?sequence=1 3. Bradley JS, Byington CL, Shah SS, et al. Executive summary: the management of community-acquired pneumonia in infants and children older than 3 months of age: clinical practice guidelines by the Pediatric Infectious Diseases Society and the Infectious Diseases Society of America. Clin Infect Dis 2011;53:617-30. 4. Lodha R, Kabra SK, Pandey RM. Antibiotics for community-acquired pneumonia in children. Coch",
+      "document_id": "ICMR_STW_severe-pneumonia_671a9a29",
+      "guideline_title": "Severe pneumonia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_severe-pneumonia_671a9a29",
+          "guideline_title": "Severe pneumonia",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "uroxime Cefotaxime/Ceftrioxone REFERENCES 1. Integrated Management of Childhood Illness (IMCI) (revised). Geneva, World Health Organization/The United Nation Children’s Fund (UNICEF), 2014 (http://www.who.int/maternal_child_adolescent/documents/IMCI_chartbooklet/en/). 2. Revised WHO classiﬁcation and treatment of childhood pneumonia at health facilities. http://apps.who.int/iris/bitstream/handle/10665/137319/9789241507813_eng.pdf;jsessionid=8BF6F1C94BD7BA81B8F464D4CBA40249?sequence=1 3. Bradley "
+        }
+      ],
+      "properties": {
+        "text": "uroxime Cefotaxime/Ceftrioxone REFERENCES 1. Integrated Management of Childhood Illness (IMCI) (revised). Geneva, World Health Organization/The United Nation Children’s Fund (UNICEF), 2014 (http://www.who.int/maternal_child_adolescent/documents/IMCI_chartbooklet/en/). 2. Revised WHO classiﬁcation and treatment of childhood pneumonia at health facilities. http://apps.who.int/iris/bitstream/handle/10665/137319/9789241507813_eng.pdf;jsessionid=8BF6F1C94BD7BA81B8F464D4CBA40249?sequence=1 3. Bradley JS, Byington CL, Shah SS, et al. Executive summary: the management of community-acquired pneumonia in infants and children older than 3 months of age: clinical practice guidelines by the Pediatric Infectious Diseases Society and the Infectious Diseases Society of America. Clin Infect Dis 2011;53:617-30. 4. Lodha R, Kabra SK, Pandey RM. Antibiotics for community-acquired pneumonia in children. Coch",
+        "status": "extracted"
+      }
+    },
+    {
+      "id": "clinicalchunk:98a2c117bfea3d97d6e0a393",
+      "label": "ClinicalChunk",
+      "name": "rane Database Syst Rev. 2013 Jun 4;(6):CD004874 KEEP A HIGH THRESHOLD FOR INVASIVE PROCEDURES +- Department of Health Research Ministry of Health and Family Welfare, Government of India October/ 2019 This STW has been prepared by national experts of India with feasibility considerations for various levels of healthcare system in the country. These broad guidelines are advisory, and are based on expert opinions and available scientific evidence. There may be variations in the management of an individual patient based on his/her specific condition, as decided by the treating physician. There will be no indemnity for direct or indirect consequences. Kindly visit our web portal (stw.icmr.org.in) for more information. © Indian Council of Medical Research and Department of Health Research, Ministry of Health & Family Welfare, Government of India. stw.icmr.org.in",
+      "document_id": "ICMR_STW_severe-pneumonia_671a9a29",
+      "guideline_title": "Severe pneumonia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_severe-pneumonia_671a9a29",
+          "guideline_title": "Severe pneumonia",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "rane Database Syst Rev. 2013 Jun 4;(6):CD004874 KEEP A HIGH THRESHOLD FOR INVASIVE PROCEDURES +- Department of Health Research Ministry of Health and Family Welfare, Government of India October/ 2019 This STW has been prepared by national experts of India with feasibility considerations for various levels of healthcare system in the country. These broad guidelines are advisory, and are based on expert opinions and available scientiﬁc evidence. There may be variations in the management of an indi"
+        }
+      ],
+      "properties": {
+        "text": "rane Database Syst Rev. 2013 Jun 4;(6):CD004874 KEEP A HIGH THRESHOLD FOR INVASIVE PROCEDURES +- Department of Health Research Ministry of Health and Family Welfare, Government of India October/ 2019 This STW has been prepared by national experts of India with feasibility considerations for various levels of healthcare system in the country. These broad guidelines are advisory, and are based on expert opinions and available scientiﬁc evidence. There may be variations in the management of an individual patient based on his/her speciﬁc condition, as decided by the treating physician. There will be no indemnity for direct or indirect consequences. Kindly visit our web portal (stw.icmr.org.in) for more information. © Indian Council of Medical Research and Department of Health Research, Ministry of Health & Family Welfare, Government of India. stw.icmr.org.in",
+        "status": "extracted"
+      }
+    },
+    {
+      "id": "icd10code:j18-9",
+      "label": "ICD10Code",
+      "name": "J18.9",
+      "document_id": "ICMR_STW_severe-pneumonia_671a9a29",
+      "guideline_title": "Severe pneumonia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_severe-pneumonia_671a9a29",
+          "guideline_title": "Severe pneumonia",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "ICD10-J18.9"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "symptom:cough",
+      "label": "Symptom",
+      "name": "cough",
+      "document_id": "ICMR_STW_severe-pneumonia_671a9a29",
+      "guideline_title": "Severe pneumonia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_severe-pneumonia_671a9a29",
+          "guideline_title": "Severe pneumonia",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Cough, cold, with or without"
+        },
+        {
+          "document_id": "ICMR_STW_severe-pneumonia_671a9a29",
+          "guideline_title": "Severe pneumonia",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Cough and cold,"
+        },
+        {
+          "document_id": "ICMR_STW_severe-pneumonia_671a9a29",
+          "guideline_title": "Severe pneumonia",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "with cough and/or"
+        },
+        {
+          "document_id": "ICMR_STW_severe-pneumonia_671a9a29",
+          "guideline_title": "Severe pneumonia",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Child with cold, cough,"
+        },
+        {
+          "document_id": "ICMR_STW_severe-pneumonia_671a9a29",
+          "guideline_title": "Severe pneumonia",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "cough, cold, wheezing"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "symptom:fever",
+      "label": "Symptom",
+      "name": "fever",
+      "document_id": "ICMR_STW_severe-pneumonia_671a9a29",
+      "guideline_title": "Severe pneumonia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_severe-pneumonia_671a9a29",
+          "guideline_title": "Severe pneumonia",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "fever, difficulty in breathing"
+        },
+        {
+          "document_id": "ICMR_STW_severe-pneumonia_671a9a29",
+          "guideline_title": "Severe pneumonia",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "SUPPORTIVE CARE: Paracetamol for fever, IV fluid, bronchodilators"
+        },
+        {
+          "document_id": "ICMR_STW_severe-pneumonia_671a9a29",
+          "guideline_title": "Severe pneumonia",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "fever with similar illness"
+        },
+        {
+          "document_id": "ICMR_STW_severe-pneumonia_671a9a29",
+          "guideline_title": "Severe pneumonia",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "with or without fever with"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "symptom:vomiting",
+      "label": "Symptom",
+      "name": "vomiting",
+      "document_id": "ICMR_STW_severe-pneumonia_671a9a29",
+      "guideline_title": "Severe pneumonia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_severe-pneumonia_671a9a29",
+          "guideline_title": "Severe pneumonia",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "vomiting, convulsions, lethargic"
+        },
+        {
+          "document_id": "ICMR_STW_severe-pneumonia_671a9a29",
+          "guideline_title": "Severe pneumonia",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "vomiting, convulsions, lethargic or unconscious,"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "symptom:shortness-of-breath",
+      "label": "Symptom",
+      "name": "shortness of breath",
+      "document_id": "ICMR_STW_severe-pneumonia_671a9a29",
+      "guideline_title": "Severe pneumonia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_severe-pneumonia_671a9a29",
+          "guideline_title": "Severe pneumonia",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "breathlessness."
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "disease:asthma",
+      "label": "Disease",
+      "name": "asthma",
+      "document_id": "ICMR_STW_severe-pneumonia_671a9a29",
+      "guideline_title": "Severe pneumonia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_severe-pneumonia_671a9a29",
+          "guideline_title": "Severe pneumonia",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "consider asthma."
+        },
+        {
+          "document_id": "ICMR_STW_severe-pneumonia_671a9a29",
+          "guideline_title": "Severe pneumonia",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Asthma/allergy in family."
+        },
+        {
+          "document_id": "ICMR_STW_severe-pneumonia_671a9a29",
+          "guideline_title": "Severe pneumonia",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "ASTHMA?"
+        },
+        {
+          "document_id": "ICMR_STW_severe-pneumonia_671a9a29",
+          "guideline_title": "Severe pneumonia",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "of asthma."
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "diagnostictest:pulse-oximetry",
+      "label": "DiagnosticTest",
+      "name": "pulse oximetry",
+      "document_id": "ICMR_STW_severe-pneumonia_671a9a29",
+      "guideline_title": "Severe pneumonia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_severe-pneumonia_671a9a29",
+          "guideline_title": "Severe pneumonia",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "refill time, pulse oximetry."
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "medication:amoxicillin",
+      "label": "Medication",
+      "name": "amoxicillin",
+      "document_id": "ICMR_STW_severe-pneumonia_671a9a29",
+      "guideline_title": "Severe pneumonia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_severe-pneumonia_671a9a29",
+          "guideline_title": "Severe pneumonia",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "with oral Amoxicillin"
+        },
+        {
+          "document_id": "ICMR_STW_severe-pneumonia_671a9a29",
+          "guideline_title": "Severe pneumonia",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "For children >5 years: Ampicillin/Amoxicillin, add macrolide"
+        },
+        {
+          "document_id": "ICMR_STW_severe-pneumonia_671a9a29",
+          "guideline_title": "Severe pneumonia",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "indrawing and accepting orally: switch to oral Amoxicillin to complete a"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "clinicalfinding:cyanosis",
+      "label": "ClinicalFinding",
+      "name": "cyanosis",
+      "document_id": "ICMR_STW_severe-pneumonia_671a9a29",
+      "guideline_title": "Severe pneumonia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_severe-pneumonia_671a9a29",
+          "guideline_title": "Severe pneumonia",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "alertness, cyanosis, clubbing,"
+        },
+        {
+          "document_id": "ICMR_STW_severe-pneumonia_671a9a29",
+          "guideline_title": "Severe pneumonia",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "sensorium, cyanosis."
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "disease:pneumonia",
+      "label": "Disease",
+      "name": "pneumonia",
+      "document_id": "ICMR_STW_severe-pneumonia_671a9a29",
+      "guideline_title": "Severe pneumonia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_severe-pneumonia_671a9a29",
+          "guideline_title": "Severe pneumonia",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "PNEUMONIA"
+        },
+        {
+          "document_id": "ICMR_STW_severe-pneumonia_671a9a29",
+          "guideline_title": "Severe pneumonia",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "(Azythromycin/Erythromycin) if atypical pneumonia is suspected."
+        },
+        {
+          "document_id": "ICMR_STW_severe-pneumonia_671a9a29",
+          "guideline_title": "Severe pneumonia",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "If suspected Staphylococcal pneumonia in any age (Pneumatocele on"
+        },
+        {
+          "document_id": "ICMR_STW_severe-pneumonia_671a9a29",
+          "guideline_title": "Severe pneumonia",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "pneumonia:"
+        },
+        {
+          "document_id": "ICMR_STW_severe-pneumonia_671a9a29",
+          "guideline_title": "Severe pneumonia",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "of severe pneumonia"
+        },
+        {
+          "document_id": "ICMR_STW_severe-pneumonia_671a9a29",
+          "guideline_title": "Severe pneumonia",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "to pneumonia, multi site"
+        },
+        {
+          "document_id": "ICMR_STW_severe-pneumonia_671a9a29",
+          "guideline_title": "Severe pneumonia",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Revised WHO classification and treatment of childhood pneumonia at health facilities."
+        },
+        {
+          "document_id": "ICMR_STW_severe-pneumonia_671a9a29",
+          "guideline_title": "Severe pneumonia",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Bradley JS, Byington CL, Shah SS, et al. Executive summary: the management of community-acquired pneumonia in infants and children older than 3 months of age: clinical practice guidelines by the Pediatric"
+        },
+        {
+          "document_id": "ICMR_STW_severe-pneumonia_671a9a29",
+          "guideline_title": "Severe pneumonia",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Lodha R, Kabra SK, Pandey RM. Antibiotics for community-acquired pneumonia in children. Cochrane Database Syst Rev. 2013 Jun 4;(6):CD004874"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "recommendation:203cee895c85d36b11c224da",
+      "label": "Recommendation",
+      "name": "maintain oxygen saturation> 95%.",
+      "document_id": "ICMR_STW_severe-pneumonia_671a9a29",
+      "guideline_title": "Severe pneumonia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_severe-pneumonia_671a9a29",
+          "guideline_title": "Severe pneumonia",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "maintain oxygen saturation> 95%."
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "medication:ampicillin",
+      "label": "Medication",
+      "name": "ampicillin",
+      "document_id": "ICMR_STW_severe-pneumonia_671a9a29",
+      "guideline_title": "Severe pneumonia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_severe-pneumonia_671a9a29",
+          "guideline_title": "Severe pneumonia",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "For children 2-59 months: Ampicillin 100-200mg/kg in four divided doses"
+        },
+        {
+          "document_id": "ICMR_STW_severe-pneumonia_671a9a29",
+          "guideline_title": "Severe pneumonia",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "For children >5 years: Ampicillin/Amoxicillin, add macrolide"
+        },
+        {
+          "document_id": "ICMR_STW_severe-pneumonia_671a9a29",
+          "guideline_title": "Severe pneumonia",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Ampicillin"
+        }
+      ],
+      "properties": {
+        "dosage_mentions": [
+          "200mg/kg"
+        ]
+      }
+    },
+    {
+      "id": "medication:gentamicin",
+      "label": "Medication",
+      "name": "gentamicin",
+      "document_id": "ICMR_STW_severe-pneumonia_671a9a29",
+      "guideline_title": "Severe pneumonia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_severe-pneumonia_671a9a29",
+          "guideline_title": "Severe pneumonia",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "+ Gentamicin 5-7.5 mg/kg as single dose daily."
+        }
+      ],
+      "properties": {
+        "dosage_mentions": [
+          "7.5 mg/kg"
+        ]
+      }
+    },
+    {
+      "id": "medication:paracetamol",
+      "label": "Medication",
+      "name": "paracetamol",
+      "document_id": "ICMR_STW_severe-pneumonia_671a9a29",
+      "guideline_title": "Severe pneumonia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_severe-pneumonia_671a9a29",
+          "guideline_title": "Severe pneumonia",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "SUPPORTIVE CARE: Paracetamol for fever, IV fluid, bronchodilators"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "treatment:supportive-care",
+      "label": "Treatment",
+      "name": "supportive care",
+      "document_id": "ICMR_STW_severe-pneumonia_671a9a29",
+      "guideline_title": "Severe pneumonia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_severe-pneumonia_671a9a29",
+          "guideline_title": "Severe pneumonia",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "SUPPORTIVE CARE: Paracetamol for fever, IV fluid, bronchodilators"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "diagnostictest:blood-glucose",
+      "label": "DiagnosticTest",
+      "name": "blood glucose",
+      "document_id": "ICMR_STW_severe-pneumonia_671a9a29",
+      "guideline_title": "Severe pneumonia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_severe-pneumonia_671a9a29",
+          "guideline_title": "Severe pneumonia",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "blood sugar, CRP,"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "diagnostictest:chest-x-ray",
+      "label": "DiagnosticTest",
+      "name": "chest x-ray",
+      "document_id": "ICMR_STW_severe-pneumonia_671a9a29",
+      "guideline_title": "Severe pneumonia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_severe-pneumonia_671a9a29",
+          "guideline_title": "Severe pneumonia",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "chest X-ray."
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "diagnostictest:serum-electrolytes",
+      "label": "DiagnosticTest",
+      "name": "serum electrolytes",
+      "document_id": "ICMR_STW_severe-pneumonia_671a9a29",
+      "guideline_title": "Severe pneumonia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_severe-pneumonia_671a9a29",
+          "guideline_title": "Severe pneumonia",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "serum electrolytes,"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "diagnostictest:ultrasonography",
+      "label": "DiagnosticTest",
+      "name": "ultrasonography",
+      "document_id": "ICMR_STW_severe-pneumonia_671a9a29",
+      "guideline_title": "Severe pneumonia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_severe-pneumonia_671a9a29",
+          "guideline_title": "Severe pneumonia",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "ultrasound, PCT,"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "recommendation:be62666bc086dcc09919d02c",
+      "label": "Recommendation",
+      "name": "RESPIRATORY FAILURE: consider",
+      "document_id": "ICMR_STW_severe-pneumonia_671a9a29",
+      "guideline_title": "Severe pneumonia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_severe-pneumonia_671a9a29",
+          "guideline_title": "Severe pneumonia",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "RESPIRATORY FAILURE: consider"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "medication:oseltamivir",
+      "label": "Medication",
+      "name": "oseltamivir",
+      "document_id": "ICMR_STW_severe-pneumonia_671a9a29",
+      "guideline_title": "Severe pneumonia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_severe-pneumonia_671a9a29",
+          "guideline_title": "Severe pneumonia",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Start Oseltamivir (as per"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "symptom:diarrhoea",
+      "label": "Symptom",
+      "name": "diarrhoea",
+      "document_id": "ICMR_STW_severe-pneumonia_671a9a29",
+      "guideline_title": "Severe pneumonia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_severe-pneumonia_671a9a29",
+          "guideline_title": "Severe pneumonia",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "infections (diarrhea, ear"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "medication:cefuroxime",
+      "label": "Medication",
+      "name": "cefuroxime",
+      "document_id": "ICMR_STW_severe-pneumonia_671a9a29",
+      "guideline_title": "Severe pneumonia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_severe-pneumonia_671a9a29",
+          "guideline_title": "Severe pneumonia",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Amoxiclav Cefuroxime"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "medication:cefotaxime",
+      "label": "Medication",
+      "name": "cefotaxime",
+      "document_id": "ICMR_STW_severe-pneumonia_671a9a29",
+      "guideline_title": "Severe pneumonia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_severe-pneumonia_671a9a29",
+          "guideline_title": "Severe pneumonia",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Cefotaxime/Ceftrioxone"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "redflag:admit-or-refer-to-facility-with-following",
+      "label": "RedFlag",
+      "name": "Admit or refer to facility with following:",
+      "document_id": "ICMR_STW_severe-pneumonia_671a9a29",
+      "guideline_title": "Severe pneumonia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_severe-pneumonia_671a9a29",
+          "guideline_title": "Severe pneumonia",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Admit or refer to facility with following:"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "redflag:appropriate-ventilation-facility-icu-round",
+      "label": "RedFlag",
+      "name": "Appropriate: ventilation facility, ICU, round",
+      "document_id": "ICMR_STW_severe-pneumonia_671a9a29",
+      "guideline_title": "Severe pneumonia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_severe-pneumonia_671a9a29",
+          "guideline_title": "Severe pneumonia",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Appropriate: ventilation facility, ICU, round"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "redflag:the-clock-monitoring",
+      "label": "RedFlag",
+      "name": "the clock monitoring",
+      "document_id": "ICMR_STW_severe-pneumonia_671a9a29",
+      "guideline_title": "Severe pneumonia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_severe-pneumonia_671a9a29",
+          "guideline_title": "Severe pneumonia",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "the clock monitoring"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "redflag:if-plan-to-refer-give-first-dose-of",
+      "label": "RedFlag",
+      "name": "If plan to refer: Give first dose of",
+      "document_id": "ICMR_STW_severe-pneumonia_671a9a29",
+      "guideline_title": "Severe pneumonia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_severe-pneumonia_671a9a29",
+          "guideline_title": "Severe pneumonia",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "If plan to refer: Give first dose of"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "redflag:antibiotics-arrange-transport-and-inform",
+      "label": "RedFlag",
+      "name": "antibiotics, arrange transport and inform",
+      "document_id": "ICMR_STW_severe-pneumonia_671a9a29",
+      "guideline_title": "Severe pneumonia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_severe-pneumonia_671a9a29",
+          "guideline_title": "Severe pneumonia",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "antibiotics, arrange transport and inform"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "redflag:to-the-referral-centre",
+      "label": "RedFlag",
+      "name": "to the referral centre.",
+      "document_id": "ICMR_STW_severe-pneumonia_671a9a29",
+      "guideline_title": "Severe pneumonia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_severe-pneumonia_671a9a29",
+          "guideline_title": "Severe pneumonia",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "to the referral centre."
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "redflag:specifically-for-defining",
+      "label": "RedFlag",
+      "name": "Specifically for defining",
+      "document_id": "ICMR_STW_severe-pneumonia_671a9a29",
+      "guideline_title": "Severe pneumonia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_severe-pneumonia_671a9a29",
+          "guideline_title": "Severe pneumonia",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Specifically for defining"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "redflag:severe-acute-malnutrition",
+      "label": "RedFlag",
+      "name": "Severe Acute Malnutrition",
+      "document_id": "ICMR_STW_severe-pneumonia_671a9a29",
+      "guideline_title": "Severe pneumonia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_severe-pneumonia_671a9a29",
+          "guideline_title": "Severe pneumonia",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Severe Acute Malnutrition"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "redflag:irregular-or-gasping-respiration",
+      "label": "RedFlag",
+      "name": "Irregular or gasping respiration,",
+      "document_id": "ICMR_STW_severe-pneumonia_671a9a29",
+      "guideline_title": "Severe pneumonia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_severe-pneumonia_671a9a29",
+          "guideline_title": "Severe pneumonia",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Irregular or gasping respiration,"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "redflag:cold-extremities-altered",
+      "label": "RedFlag",
+      "name": "cold extremities, altered",
+      "document_id": "ICMR_STW_severe-pneumonia_671a9a29",
+      "guideline_title": "Severe pneumonia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_severe-pneumonia_671a9a29",
+          "guideline_title": "Severe pneumonia",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "cold extremities, altered"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "redflag:sensorium-cyanosis",
+      "label": "RedFlag",
+      "name": "sensorium, cyanosis.",
+      "document_id": "ICMR_STW_severe-pneumonia_671a9a29",
+      "guideline_title": "Severe pneumonia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_severe-pneumonia_671a9a29",
+          "guideline_title": "Severe pneumonia",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "sensorium, cyanosis."
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "redflag:no-red-flag-signs",
+      "label": "RedFlag",
+      "name": "No red flag signs",
+      "document_id": "ICMR_STW_severe-pneumonia_671a9a29",
+      "guideline_title": "Severe pneumonia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_severe-pneumonia_671a9a29",
+          "guideline_title": "Severe pneumonia",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "No red flag signs"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "referralcriteria:admit-or-refer-to-facility-with-following",
+      "label": "ReferralCriteria",
+      "name": "Admit or refer to facility with following:",
+      "document_id": "ICMR_STW_severe-pneumonia_671a9a29",
+      "guideline_title": "Severe pneumonia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_severe-pneumonia_671a9a29",
+          "guideline_title": "Severe pneumonia",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Admit or refer to facility with following:"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "referralcriteria:admit-or-refer-to-a-facility-with",
+      "label": "ReferralCriteria",
+      "name": "Admit or refer to a facility with",
+      "document_id": "ICMR_STW_severe-pneumonia_671a9a29",
+      "guideline_title": "Severe pneumonia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_severe-pneumonia_671a9a29",
+          "guideline_title": "Severe pneumonia",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Admit or refer to a facility with"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "referralcriteria:higher-centers",
+      "label": "ReferralCriteria",
+      "name": "HIGHER CENTERS?",
+      "document_id": "ICMR_STW_severe-pneumonia_671a9a29",
+      "guideline_title": "Severe pneumonia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_severe-pneumonia_671a9a29",
+          "guideline_title": "Severe pneumonia",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "HIGHER CENTERS?"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "referralcriteria:facilities-as-described",
+      "label": "ReferralCriteria",
+      "name": "Facilities (as described",
+      "document_id": "ICMR_STW_severe-pneumonia_671a9a29",
+      "guideline_title": "Severe pneumonia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_severe-pneumonia_671a9a29",
+          "guideline_title": "Severe pneumonia",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Facilities (as described"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "referralcriteria:above-for-treatment-or",
+      "label": "ReferralCriteria",
+      "name": "above) for treatment or",
+      "document_id": "ICMR_STW_severe-pneumonia_671a9a29",
+      "guideline_title": "Severe pneumonia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_severe-pneumonia_671a9a29",
+          "guideline_title": "Severe pneumonia",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "above) for treatment or"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "referralcriteria:complications-if",
+      "label": "ReferralCriteria",
+      "name": "complications (if",
+      "document_id": "ICMR_STW_severe-pneumonia_671a9a29",
+      "guideline_title": "Severe pneumonia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_severe-pneumonia_671a9a29",
+          "guideline_title": "Severe pneumonia",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "complications (if"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "referralcriteria:develops-are-not",
+      "label": "ReferralCriteria",
+      "name": "develops) are not",
+      "document_id": "ICMR_STW_severe-pneumonia_671a9a29",
+      "guideline_title": "Severe pneumonia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_severe-pneumonia_671a9a29",
+          "guideline_title": "Severe pneumonia",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "develops) are not"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "referralcriteria:available-suspecting",
+      "label": "ReferralCriteria",
+      "name": "available, suspecting",
+      "document_id": "ICMR_STW_severe-pneumonia_671a9a29",
+      "guideline_title": "Severe pneumonia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_severe-pneumonia_671a9a29",
+          "guideline_title": "Severe pneumonia",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "available, suspecting"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "referralcriteria:chronic-respiratory",
+      "label": "ReferralCriteria",
+      "name": "chronic respiratory",
+      "document_id": "ICMR_STW_severe-pneumonia_671a9a29",
+      "guideline_title": "Severe pneumonia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_severe-pneumonia_671a9a29",
+          "guideline_title": "Severe pneumonia",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "chronic respiratory"
+        }
+      ],
+      "properties": {}
+    }
+  ],
+  "relationships": [
+    {
+      "id": "3758fe60557b8051ccf0a697fae5965735dfa3d14394e62a7c68083243b0b9b9",
+      "type": "PUBLISHED_BY",
+      "source_id": "guideline:severe-pneumonia",
+      "source_label": "Guideline",
+      "target_id": "organization:indian-council-of-medical-research",
+      "target_label": "Organization",
+      "document_id": "ICMR_STW_severe-pneumonia_671a9a29",
+      "guideline_title": "Severe pneumonia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_severe-pneumonia_671a9a29",
+        "guideline_title": "Severe pneumonia",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "© Indian Council of Medical Research and Department of Health Research, Ministry of Health & Family Welfare, Government of India."
+      },
+      "source_text": "© Indian Council of Medical Research and Department of Health Research, Ministry of Health & Family Welfare, Government of India."
+    },
+    {
+      "id": "e1a155abf257a0785204507669259e3f45dcd76218cd588db87cc07b97e1ff4e",
+      "type": "PUBLISHED_BY",
+      "source_id": "guideline:severe-pneumonia",
+      "source_label": "Guideline",
+      "target_id": "organization:department-of-health-research",
+      "target_label": "Organization",
+      "document_id": "ICMR_STW_severe-pneumonia_671a9a29",
+      "guideline_title": "Severe pneumonia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_severe-pneumonia_671a9a29",
+        "guideline_title": "Severe pneumonia",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Department of Health Research"
+      },
+      "source_text": "Department of Health Research"
+    },
+    {
+      "id": "1f1a5428e9b4f70c9325eca6e05420e03c26504e769ef7d534071a0a82ff75ab",
+      "type": "PART_OF_GUIDELINE",
+      "source_id": "workflow:severe-pneumonia-in-children",
+      "source_label": "Workflow",
+      "target_id": "guideline:severe-pneumonia",
+      "target_label": "Guideline",
+      "document_id": "ICMR_STW_severe-pneumonia_671a9a29",
+      "guideline_title": "Severe pneumonia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_severe-pneumonia_671a9a29",
+        "guideline_title": "Severe pneumonia",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "SEVERE PNEUMONIA IN CHILDREN"
+      },
+      "source_text": "SEVERE PNEUMONIA IN CHILDREN"
+    },
+    {
+      "id": "59893a16d44329e8d828c40dbef2ad90bffa92c93ab628b17adb87082c4965fe",
+      "type": "MENTIONS",
+      "source_id": "workflow:severe-pneumonia-in-children",
+      "source_label": "Workflow",
+      "target_id": "disease:severe-pneumonia-in-children",
+      "target_label": "Disease",
+      "document_id": "ICMR_STW_severe-pneumonia_671a9a29",
+      "guideline_title": "Severe pneumonia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_severe-pneumonia_671a9a29",
+        "guideline_title": "Severe pneumonia",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "SEVERE PNEUMONIA IN CHILDREN"
+      },
+      "source_text": "SEVERE PNEUMONIA IN CHILDREN"
+    },
+    {
+      "id": "90154d75c131d98054fcdfbdb8949a1ae6697c567256908a6c3f423abcbb1bf4",
+      "type": "BELONGS_TO_SPECIALTY",
+      "source_id": "workflow:severe-pneumonia-in-children",
+      "source_label": "Workflow",
+      "target_id": "specialty:pediatrics",
+      "target_label": "Specialty",
+      "document_id": "ICMR_STW_severe-pneumonia_671a9a29",
+      "guideline_title": "Severe pneumonia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_severe-pneumonia_671a9a29",
+        "guideline_title": "Severe pneumonia",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "SEVERE PNEUMONIA IN CHILDREN"
+      },
+      "source_text": "SEVERE PNEUMONIA IN CHILDREN"
+    },
+    {
+      "id": "3f371d46497c30214e2612e25850148b7e8484bd247bb3604d93bdc1cc034859",
+      "type": "HAS_SECTION",
+      "source_id": "workflow:severe-pneumonia-in-children",
+      "source_label": "Workflow",
+      "target_id": "section:severe-pneumonia-in-children-symptoms",
+      "target_label": "Section",
+      "document_id": "ICMR_STW_severe-pneumonia_671a9a29",
+      "guideline_title": "Severe pneumonia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_severe-pneumonia_671a9a29",
+        "guideline_title": "Severe pneumonia",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "SYMPTOMS"
+      },
+      "source_text": "SYMPTOMS"
+    },
+    {
+      "id": "edfb05bbcc0d64c8dbf4489eb7c2cfcde0553aed078bd8fbcc98d6b4f18d8722",
+      "type": "HAS_SECTION",
+      "source_id": "workflow:severe-pneumonia-in-children",
+      "source_label": "Workflow",
+      "target_id": "section:severe-pneumonia-in-children-red-flags",
+      "target_label": "Section",
+      "document_id": "ICMR_STW_severe-pneumonia_671a9a29",
+      "guideline_title": "Severe pneumonia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_severe-pneumonia_671a9a29",
+        "guideline_title": "Severe pneumonia",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Red ﬂag signs positive"
+      },
+      "source_text": "Red ﬂag signs positive"
+    },
+    {
+      "id": "ed6381c13dba6df112fd11203280d82124b8c3e7c7c84461ea2e769401ae983d",
+      "type": "HAS_SECTION",
+      "source_id": "workflow:severe-pneumonia-in-children",
+      "source_label": "Workflow",
+      "target_id": "section:severe-pneumonia-in-children-diagnosis",
+      "target_label": "Section",
+      "document_id": "ICMR_STW_severe-pneumonia_671a9a29",
+      "guideline_title": "Severe pneumonia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_severe-pneumonia_671a9a29",
+        "guideline_title": "Severe pneumonia",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "DIAGNOSTIC ALGORITHM"
+      },
+      "source_text": "DIAGNOSTIC ALGORITHM"
+    },
+    {
+      "id": "4cc6ab89cfcff5b6b54f8bdb2e971736a656492976d3fe54f7c20cd830e20df9",
+      "type": "HAS_SECTION",
+      "source_id": "workflow:severe-pneumonia-in-children",
+      "source_label": "Workflow",
+      "target_id": "section:severe-pneumonia-in-children-red-flags",
+      "target_label": "Section",
+      "document_id": "ICMR_STW_severe-pneumonia_671a9a29",
+      "guideline_title": "Severe pneumonia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_severe-pneumonia_671a9a29",
+        "guideline_title": "Severe pneumonia",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "RED FLAG SIGNS"
+      },
+      "source_text": "RED FLAG SIGNS"
+    },
+    {
+      "id": "fc1148535e0c921e1170d3ab66ee0369f0c797185efcf4f781a3bb2bffaac625",
+      "type": "HAS_SECTION",
+      "source_id": "workflow:severe-pneumonia-in-children",
+      "source_label": "Workflow",
+      "target_id": "section:severe-pneumonia-in-children-treatment",
+      "target_label": "Section",
+      "document_id": "ICMR_STW_severe-pneumonia_671a9a29",
+      "guideline_title": "Severe pneumonia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_severe-pneumonia_671a9a29",
+        "guideline_title": "Severe pneumonia",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "TREATMENT"
+      },
+      "source_text": "TREATMENT"
+    },
+    {
+      "id": "4439f5f492a4013d98f8575abe1f0beccac4b4fa9b4d00ca1a48075c7ea42d55",
+      "type": "HAS_SECTION",
+      "source_id": "workflow:severe-pneumonia-in-children",
+      "source_label": "Workflow",
+      "target_id": "section:severe-pneumonia-in-children-investigations",
+      "target_label": "Section",
+      "document_id": "ICMR_STW_severe-pneumonia_671a9a29",
+      "guideline_title": "Severe pneumonia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_severe-pneumonia_671a9a29",
+        "guideline_title": "Severe pneumonia",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "INVESTIGATIONS"
+      },
+      "source_text": "INVESTIGATIONS"
+    },
+    {
+      "id": "57b81d9ecfc329620dad9887932de5fdcf9ff4244a10ebad661bb26e21e5e9b7",
+      "type": "HAS_SECTION",
+      "source_id": "workflow:severe-pneumonia-in-children",
+      "source_label": "Workflow",
+      "target_id": "section:severe-pneumonia-in-children-referral-criteria",
+      "target_label": "Section",
+      "document_id": "ICMR_STW_severe-pneumonia_671a9a29",
+      "guideline_title": "Severe pneumonia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_severe-pneumonia_671a9a29",
+        "guideline_title": "Severe pneumonia",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "WHEN TO REFER TO"
+      },
+      "source_text": "WHEN TO REFER TO"
+    },
+    {
+      "id": "e8816e1491eba9ca01379b1b41e89adb9ae0bd2fe32020154e5c90000d466e61",
+      "type": "HAS_SECTION",
+      "source_id": "workflow:severe-pneumonia-in-children",
+      "source_label": "Workflow",
+      "target_id": "section:severe-pneumonia-in-children-clinical-presentation",
+      "target_label": "Section",
+      "document_id": "ICMR_STW_severe-pneumonia_671a9a29",
+      "guideline_title": "Severe pneumonia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_severe-pneumonia_671a9a29",
+        "guideline_title": "Severe pneumonia",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "WHEN TO SUSPECT"
+      },
+      "source_text": "WHEN TO SUSPECT"
+    },
+    {
+      "id": "fbf4e770fc37911f5c353514b91139d5aafb3a928e05a10654b558753629b99d",
+      "type": "HAS_CHUNK",
+      "source_id": "workflow:severe-pneumonia-in-children",
+      "source_label": "Workflow",
+      "target_id": "clinicalchunk:4e63528a7ff7dfd430f8bd0e",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_severe-pneumonia_671a9a29",
+      "guideline_title": "Severe pneumonia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_severe-pneumonia_671a9a29",
+        "guideline_title": "Severe pneumonia",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Standard Treatment Workﬂow (STW) for the Management of SEVERE PNEUMONIA IN CHILDREN ICD10-J18.9 PRESENTING SYMPTOMS /WHEN TO SUSPECT? ADDITIONAL INFORMATION CHECK FOR HISTORY OF Cough, cold, with or without fever, diﬃculty in breathing (that includes fast breathing and chest indrawing) of less than 2 weeks duration. GENERAL DANGER SIGNS Not able to drink, persistent vomiting, convulsions, lethargic or unconscious, stridor in a calm child or severe malnutrition. SUSPICION OF FOREIGN BODY ASPIRATI"
+      },
+      "source_text": "Standard Treatment Workﬂow (STW) for the Management of SEVERE PNEUMONIA IN CHILDREN ICD10-J18.9 PRESENTING SYMPTOMS /WHEN TO SUSPECT? ADDITIONAL INFORMATION CHECK FOR HISTORY OF Cough, cold, with or without fever, diﬃculty in breathing (that includes fast breathing and chest indrawing) of less than 2 weeks duration. GENERAL DANGER SIGNS Not able to drink, persistent vomiting, convulsions, lethargic or unconscious, stridor in a calm child or severe malnutrition. SUSPICION OF FOREIGN BODY ASPIRATI"
+    },
+    {
+      "id": "bb091fe0f74f1e37edeffb7614baadfd509452bdd611ac8503477e177af9a862",
+      "type": "HAS_CHUNK",
+      "source_id": "section:severe-pneumonia-in-children-symptoms",
+      "source_label": "Section",
+      "target_id": "clinicalchunk:4e63528a7ff7dfd430f8bd0e",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_severe-pneumonia_671a9a29",
+      "guideline_title": "Severe pneumonia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_severe-pneumonia_671a9a29",
+        "guideline_title": "Severe pneumonia",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Standard Treatment Workﬂow (STW) for the Management of SEVERE PNEUMONIA IN CHILDREN ICD10-J18.9 PRESENTING SYMPTOMS /WHEN TO SUSPECT? ADDITIONAL INFORMATION CHECK FOR HISTORY OF Cough, cold, with or without fever, diﬃculty in breathing (that includes fast breathing and chest indrawing) of less than 2 weeks duration. GENERAL DANGER SIGNS Not able to drink, persistent vomiting, convulsions, lethargic or unconscious, stridor in a calm child or severe malnutrition. SUSPICION OF FOREIGN BODY ASPIRATI"
+      },
+      "source_text": "Standard Treatment Workﬂow (STW) for the Management of SEVERE PNEUMONIA IN CHILDREN ICD10-J18.9 PRESENTING SYMPTOMS /WHEN TO SUSPECT? ADDITIONAL INFORMATION CHECK FOR HISTORY OF Cough, cold, with or without fever, diﬃculty in breathing (that includes fast breathing and chest indrawing) of less than 2 weeks duration. GENERAL DANGER SIGNS Not able to drink, persistent vomiting, convulsions, lethargic or unconscious, stridor in a calm child or severe malnutrition. SUSPICION OF FOREIGN BODY ASPIRATI"
+    },
+    {
+      "id": "9949b40d8094f3739b62455bb004b5cf0f210c320d12eb02fcf8c4049c632a94",
+      "type": "HAS_CHUNK",
+      "source_id": "section:severe-pneumonia-in-children-symptoms",
+      "source_label": "Section",
+      "target_id": "clinicalchunk:e2f37cec8f7141debf237dcb",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_severe-pneumonia_671a9a29",
+      "guideline_title": "Severe pneumonia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_severe-pneumonia_671a9a29",
+        "guideline_title": "Severe pneumonia",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "IGNS VITAL SIGNS Respiratory rates, heart rate, temperature, capillary reﬁll time, pulse oximetry. Cough and cold, no breathing diﬃculty. Home care advice. Fast breathing (2-12 months >50; 1-5 years>40; >5 years >20 ) and/or chest indrawing oxygen saturation>92%. Ambulatory treatment with oral Amoxicillin and follow up. Discharge when child is switched to oral medications, accepting oral for 24 to 48 hours Fast breathing (2-12months>50; 1-5 years>40 ;>5 years >20 ) and/or chest indrawing with an"
+      },
+      "source_text": "IGNS VITAL SIGNS Respiratory rates, heart rate, temperature, capillary reﬁll time, pulse oximetry. Cough and cold, no breathing diﬃculty. Home care advice. Fast breathing (2-12 months >50; 1-5 years>40; >5 years >20 ) and/or chest indrawing oxygen saturation>92%. Ambulatory treatment with oral Amoxicillin and follow up. Discharge when child is switched to oral medications, accepting oral for 24 to 48 hours Fast breathing (2-12months>50; 1-5 years>40 ;>5 years >20 ) and/or chest indrawing with an"
+    },
+    {
+      "id": "a0221332791c4d901be776f78f4e5b24572d458bbac6cca368271cb24ed46fb2",
+      "type": "HAS_CHUNK",
+      "source_id": "section:severe-pneumonia-in-children-red-flags",
+      "source_label": "Section",
+      "target_id": "clinicalchunk:e2f37cec8f7141debf237dcb",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_severe-pneumonia_671a9a29",
+      "guideline_title": "Severe pneumonia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_severe-pneumonia_671a9a29",
+        "guideline_title": "Severe pneumonia",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "IGNS VITAL SIGNS Respiratory rates, heart rate, temperature, capillary reﬁll time, pulse oximetry. Cough and cold, no breathing diﬃculty. Home care advice. Fast breathing (2-12 months >50; 1-5 years>40; >5 years >20 ) and/or chest indrawing oxygen saturation>92%. Ambulatory treatment with oral Amoxicillin and follow up. Discharge when child is switched to oral medications, accepting oral for 24 to 48 hours Fast breathing (2-12months>50; 1-5 years>40 ;>5 years >20 ) and/or chest indrawing with an"
+      },
+      "source_text": "IGNS VITAL SIGNS Respiratory rates, heart rate, temperature, capillary reﬁll time, pulse oximetry. Cough and cold, no breathing diﬃculty. Home care advice. Fast breathing (2-12 months >50; 1-5 years>40; >5 years >20 ) and/or chest indrawing oxygen saturation>92%. Ambulatory treatment with oral Amoxicillin and follow up. Discharge when child is switched to oral medications, accepting oral for 24 to 48 hours Fast breathing (2-12months>50; 1-5 years>40 ;>5 years >20 ) and/or chest indrawing with an"
+    },
+    {
+      "id": "722ba9882ecd774f0d26d8d00cdd55e0d4140ef060abe70702231807bef64951",
+      "type": "HAS_CHUNK",
+      "source_id": "section:severe-pneumonia-in-children-red-flags",
+      "source_label": "Section",
+      "target_id": "clinicalchunk:4b46b730425c7f9d7f69158b",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_severe-pneumonia_671a9a29",
+      "guideline_title": "Severe pneumonia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_severe-pneumonia_671a9a29",
+        "guideline_title": "Severe pneumonia",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "IONAL STATUS Speciﬁcally for deﬁning Severe Acute Malnutrition (SAM). AUSCULTATION OF CHEST Breath sounds, crepitation, rhonchi. Chest indrawing, state of alertness, cyanosis, clubbing, stridor, grunting. DIAGNOSTIC ALGORITHM Child age 2–59 months with cough and/or diﬃcult breathing. RED FLAG SIGNS Irregular or gasping respiration, cold extremities, altered sensorium, cyanosis. NO PNEUMONIA PNEUMONIA SEVERE PNEUMONIA No red ﬂag signs Admit or refer to a facility with following: oxygen by mask or"
+      },
+      "source_text": "IONAL STATUS Speciﬁcally for deﬁning Severe Acute Malnutrition (SAM). AUSCULTATION OF CHEST Breath sounds, crepitation, rhonchi. Chest indrawing, state of alertness, cyanosis, clubbing, stridor, grunting. DIAGNOSTIC ALGORITHM Child age 2–59 months with cough and/or diﬃcult breathing. RED FLAG SIGNS Irregular or gasping respiration, cold extremities, altered sensorium, cyanosis. NO PNEUMONIA PNEUMONIA SEVERE PNEUMONIA No red ﬂag signs Admit or refer to a facility with following: oxygen by mask or"
+    },
+    {
+      "id": "d4cf1c707ba3dc95007661037e0db952c8efd3d2e93d504c0430336e07fb7c83",
+      "type": "HAS_CHUNK",
+      "source_id": "section:severe-pneumonia-in-children-diagnosis",
+      "source_label": "Section",
+      "target_id": "clinicalchunk:4b46b730425c7f9d7f69158b",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_severe-pneumonia_671a9a29",
+      "guideline_title": "Severe pneumonia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_severe-pneumonia_671a9a29",
+        "guideline_title": "Severe pneumonia",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "IONAL STATUS Speciﬁcally for deﬁning Severe Acute Malnutrition (SAM). AUSCULTATION OF CHEST Breath sounds, crepitation, rhonchi. Chest indrawing, state of alertness, cyanosis, clubbing, stridor, grunting. DIAGNOSTIC ALGORITHM Child age 2–59 months with cough and/or diﬃcult breathing. RED FLAG SIGNS Irregular or gasping respiration, cold extremities, altered sensorium, cyanosis. NO PNEUMONIA PNEUMONIA SEVERE PNEUMONIA No red ﬂag signs Admit or refer to a facility with following: oxygen by mask or"
+      },
+      "source_text": "IONAL STATUS Speciﬁcally for deﬁning Severe Acute Malnutrition (SAM). AUSCULTATION OF CHEST Breath sounds, crepitation, rhonchi. Chest indrawing, state of alertness, cyanosis, clubbing, stridor, grunting. DIAGNOSTIC ALGORITHM Child age 2–59 months with cough and/or diﬃcult breathing. RED FLAG SIGNS Irregular or gasping respiration, cold extremities, altered sensorium, cyanosis. NO PNEUMONIA PNEUMONIA SEVERE PNEUMONIA No red ﬂag signs Admit or refer to a facility with following: oxygen by mask or"
+    },
+    {
+      "id": "7d262fff30c0aa6853a6e3fe76e48cf32c20130067dd20c5bb87ad48e6bd0116",
+      "type": "HAS_CHUNK",
+      "source_id": "section:severe-pneumonia-in-children-treatment",
+      "source_label": "Section",
+      "target_id": "clinicalchunk:4b46b730425c7f9d7f69158b",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_severe-pneumonia_671a9a29",
+      "guideline_title": "Severe pneumonia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_severe-pneumonia_671a9a29",
+        "guideline_title": "Severe pneumonia",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "IONAL STATUS Speciﬁcally for deﬁning Severe Acute Malnutrition (SAM). AUSCULTATION OF CHEST Breath sounds, crepitation, rhonchi. Chest indrawing, state of alertness, cyanosis, clubbing, stridor, grunting. DIAGNOSTIC ALGORITHM Child age 2–59 months with cough and/or diﬃcult breathing. RED FLAG SIGNS Irregular or gasping respiration, cold extremities, altered sensorium, cyanosis. NO PNEUMONIA PNEUMONIA SEVERE PNEUMONIA No red ﬂag signs Admit or refer to a facility with following: oxygen by mask or"
+      },
+      "source_text": "IONAL STATUS Speciﬁcally for deﬁning Severe Acute Malnutrition (SAM). AUSCULTATION OF CHEST Breath sounds, crepitation, rhonchi. Chest indrawing, state of alertness, cyanosis, clubbing, stridor, grunting. DIAGNOSTIC ALGORITHM Child age 2–59 months with cough and/or diﬃcult breathing. RED FLAG SIGNS Irregular or gasping respiration, cold extremities, altered sensorium, cyanosis. NO PNEUMONIA PNEUMONIA SEVERE PNEUMONIA No red ﬂag signs Admit or refer to a facility with following: oxygen by mask or"
+    },
+    {
+      "id": "a4138bbb290733df2d3de0eea84e02cd4bd1d63c02174cae67d5826a67ceb0ff",
+      "type": "HAS_CHUNK",
+      "source_id": "section:severe-pneumonia-in-children-treatment",
+      "source_label": "Section",
+      "target_id": "clinicalchunk:cc7c43fcca99c021674d6f91",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_severe-pneumonia_671a9a29",
+      "guideline_title": "Severe pneumonia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_severe-pneumonia_671a9a29",
+        "guideline_title": "Severe pneumonia",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "romycin/Erythromycin) if atypical pneumonia is suspected. • If suspected Staphylococcal pneumonia in any age (Pneumatocele on CXR, post measles, infected scabies or pyoderma) add Cloxacillin/ Amoxiclavulanic acid. SUPPORTIVE CARE: Paracetamol for fever, IV ﬂuid, bronchodilators (inhaled) as needed. WHEN AND WHAT TO SWITCH TO ORAL AND DURATION: • Child is afebrile, RR has returned to below age speciﬁc cutoffs, no chest indrawing and accepting orally: switch to oral Amoxicillin to complete a total"
+      },
+      "source_text": "romycin/Erythromycin) if atypical pneumonia is suspected. • If suspected Staphylococcal pneumonia in any age (Pneumatocele on CXR, post measles, infected scabies or pyoderma) add Cloxacillin/ Amoxiclavulanic acid. SUPPORTIVE CARE: Paracetamol for fever, IV ﬂuid, bronchodilators (inhaled) as needed. WHEN AND WHAT TO SWITCH TO ORAL AND DURATION: • Child is afebrile, RR has returned to below age speciﬁc cutoffs, no chest indrawing and accepting orally: switch to oral Amoxicillin to complete a total"
+    },
+    {
+      "id": "baf5f5d538d09429d2db5462a744333a7e0c6b74995cb30c8438f8717b111578",
+      "type": "HAS_CHUNK",
+      "source_id": "section:severe-pneumonia-in-children-investigations",
+      "source_label": "Section",
+      "target_id": "clinicalchunk:cc7c43fcca99c021674d6f91",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_severe-pneumonia_671a9a29",
+      "guideline_title": "Severe pneumonia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_severe-pneumonia_671a9a29",
+        "guideline_title": "Severe pneumonia",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "romycin/Erythromycin) if atypical pneumonia is suspected. • If suspected Staphylococcal pneumonia in any age (Pneumatocele on CXR, post measles, infected scabies or pyoderma) add Cloxacillin/ Amoxiclavulanic acid. SUPPORTIVE CARE: Paracetamol for fever, IV ﬂuid, bronchodilators (inhaled) as needed. WHEN AND WHAT TO SWITCH TO ORAL AND DURATION: • Child is afebrile, RR has returned to below age speciﬁc cutoffs, no chest indrawing and accepting orally: switch to oral Amoxicillin to complete a total"
+      },
+      "source_text": "romycin/Erythromycin) if atypical pneumonia is suspected. • If suspected Staphylococcal pneumonia in any age (Pneumatocele on CXR, post measles, infected scabies or pyoderma) add Cloxacillin/ Amoxiclavulanic acid. SUPPORTIVE CARE: Paracetamol for fever, IV ﬂuid, bronchodilators (inhaled) as needed. WHEN AND WHAT TO SWITCH TO ORAL AND DURATION: • Child is afebrile, RR has returned to below age speciﬁc cutoffs, no chest indrawing and accepting orally: switch to oral Amoxicillin to complete a total"
+    },
+    {
+      "id": "eced5ac13495ae77ad699baec03ff9035ef4edd78157b009bc57ce076158b4d5",
+      "type": "HAS_CHUNK",
+      "source_id": "section:severe-pneumonia-in-children-investigations",
+      "source_label": "Section",
+      "target_id": "clinicalchunk:0e6ea29b1f9664e20f4bf45c",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_severe-pneumonia_671a9a29",
+      "guideline_title": "Severe pneumonia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_severe-pneumonia_671a9a29",
+        "guideline_title": "Severe pneumonia",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "renal and liver function tests. OPTIONAL: ABG, lung ultrasound, PCT, tracheal aspirate (gram stain with culture), bronchoscopy/BAL, microbiology culture, investigations for atypical organisms, PCR for viral etiology. COMPLICATIONS AND THEIR TREATMENT NON RESPONDERS: persistence of symptoms and/or signs 48-72 hours after initiation of appropriate treatment-change antimicrobials. PLEURAL EFFUSION: diagnostic aspiration. EMPYEMA: drainage with ICD. LUNG ABSCESS: change antibiotics for longer durati"
+      },
+      "source_text": "renal and liver function tests. OPTIONAL: ABG, lung ultrasound, PCT, tracheal aspirate (gram stain with culture), bronchoscopy/BAL, microbiology culture, investigations for atypical organisms, PCR for viral etiology. COMPLICATIONS AND THEIR TREATMENT NON RESPONDERS: persistence of symptoms and/or signs 48-72 hours after initiation of appropriate treatment-change antimicrobials. PLEURAL EFFUSION: diagnostic aspiration. EMPYEMA: drainage with ICD. LUNG ABSCESS: change antibiotics for longer durati"
+    },
+    {
+      "id": "1a330057ffa9cb2fbe0fcd3fae6a20368dc8b444c14ed86bb2078e9a9f7aa56e",
+      "type": "HAS_CHUNK",
+      "source_id": "section:severe-pneumonia-in-children-treatment",
+      "source_label": "Section",
+      "target_id": "clinicalchunk:0e6ea29b1f9664e20f4bf45c",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_severe-pneumonia_671a9a29",
+      "guideline_title": "Severe pneumonia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_severe-pneumonia_671a9a29",
+        "guideline_title": "Severe pneumonia",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "renal and liver function tests. OPTIONAL: ABG, lung ultrasound, PCT, tracheal aspirate (gram stain with culture), bronchoscopy/BAL, microbiology culture, investigations for atypical organisms, PCR for viral etiology. COMPLICATIONS AND THEIR TREATMENT NON RESPONDERS: persistence of symptoms and/or signs 48-72 hours after initiation of appropriate treatment-change antimicrobials. PLEURAL EFFUSION: diagnostic aspiration. EMPYEMA: drainage with ICD. LUNG ABSCESS: change antibiotics for longer durati"
+      },
+      "source_text": "renal and liver function tests. OPTIONAL: ABG, lung ultrasound, PCT, tracheal aspirate (gram stain with culture), bronchoscopy/BAL, microbiology culture, investigations for atypical organisms, PCR for viral etiology. COMPLICATIONS AND THEIR TREATMENT NON RESPONDERS: persistence of symptoms and/or signs 48-72 hours after initiation of appropriate treatment-change antimicrobials. PLEURAL EFFUSION: diagnostic aspiration. EMPYEMA: drainage with ICD. LUNG ABSCESS: change antibiotics for longer durati"
+    },
+    {
+      "id": "cee6e299da0a883e172c809f50ea3fc21a48ccb3379edb096167dd926c418539",
+      "type": "HAS_CHUNK",
+      "source_id": "section:severe-pneumonia-in-children-referral-criteria",
+      "source_label": "Section",
+      "target_id": "clinicalchunk:0e6ea29b1f9664e20f4bf45c",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_severe-pneumonia_671a9a29",
+      "guideline_title": "Severe pneumonia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_severe-pneumonia_671a9a29",
+        "guideline_title": "Severe pneumonia",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "renal and liver function tests. OPTIONAL: ABG, lung ultrasound, PCT, tracheal aspirate (gram stain with culture), bronchoscopy/BAL, microbiology culture, investigations for atypical organisms, PCR for viral etiology. COMPLICATIONS AND THEIR TREATMENT NON RESPONDERS: persistence of symptoms and/or signs 48-72 hours after initiation of appropriate treatment-change antimicrobials. PLEURAL EFFUSION: diagnostic aspiration. EMPYEMA: drainage with ICD. LUNG ABSCESS: change antibiotics for longer durati"
+      },
+      "source_text": "renal and liver function tests. OPTIONAL: ABG, lung ultrasound, PCT, tracheal aspirate (gram stain with culture), bronchoscopy/BAL, microbiology culture, investigations for atypical organisms, PCR for viral etiology. COMPLICATIONS AND THEIR TREATMENT NON RESPONDERS: persistence of symptoms and/or signs 48-72 hours after initiation of appropriate treatment-change antimicrobials. PLEURAL EFFUSION: diagnostic aspiration. EMPYEMA: drainage with ICD. LUNG ABSCESS: change antibiotics for longer durati"
+    },
+    {
+      "id": "9c7062655a55d90c2f7e19de63f312931086da155c8313f0ffa31c1e5d88bf95",
+      "type": "HAS_CHUNK",
+      "source_id": "section:severe-pneumonia-in-children-referral-criteria",
+      "source_label": "Section",
+      "target_id": "clinicalchunk:919c35a8bd6f1bad348e2c47",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_severe-pneumonia_671a9a29",
+      "guideline_title": "Severe pneumonia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_severe-pneumonia_671a9a29",
+        "guideline_title": "Severe pneumonia",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "ECTION WITH H1N1 VIRUS? Child with cold, cough, fever with similar illness in any family members, consider H1N1 infection. Start Oseltamivir (as per national guideline). WHEN TO SUSPECT ACUTE BRONCHIOLITIS? A child below 2 years of age fulﬁlling case deﬁnition of ﬁrst episode of severe pneumonia with predominant ﬁnding of wheezing on auscultation. WHEN TO SUSPECT ASTHMA? A child of age >3 years with history of recurrent cough, cold, wheezing with or without fever with good response to bronchodil"
+      },
+      "source_text": "ECTION WITH H1N1 VIRUS? Child with cold, cough, fever with similar illness in any family members, consider H1N1 infection. Start Oseltamivir (as per national guideline). WHEN TO SUSPECT ACUTE BRONCHIOLITIS? A child below 2 years of age fulﬁlling case deﬁnition of ﬁrst episode of severe pneumonia with predominant ﬁnding of wheezing on auscultation. WHEN TO SUSPECT ASTHMA? A child of age >3 years with history of recurrent cough, cold, wheezing with or without fever with good response to bronchodil"
+    },
+    {
+      "id": "8c08cf70b76ec0f18fe13028658db01e6bbfa28e2f2b264e41392a72ec052c89",
+      "type": "HAS_CHUNK",
+      "source_id": "section:severe-pneumonia-in-children-clinical-presentation",
+      "source_label": "Section",
+      "target_id": "clinicalchunk:919c35a8bd6f1bad348e2c47",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_severe-pneumonia_671a9a29",
+      "guideline_title": "Severe pneumonia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_severe-pneumonia_671a9a29",
+        "guideline_title": "Severe pneumonia",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "ECTION WITH H1N1 VIRUS? Child with cold, cough, fever with similar illness in any family members, consider H1N1 infection. Start Oseltamivir (as per national guideline). WHEN TO SUSPECT ACUTE BRONCHIOLITIS? A child below 2 years of age fulﬁlling case deﬁnition of ﬁrst episode of severe pneumonia with predominant ﬁnding of wheezing on auscultation. WHEN TO SUSPECT ASTHMA? A child of age >3 years with history of recurrent cough, cold, wheezing with or without fever with good response to bronchodil"
+      },
+      "source_text": "ECTION WITH H1N1 VIRUS? Child with cold, cough, fever with similar illness in any family members, consider H1N1 infection. Start Oseltamivir (as per national guideline). WHEN TO SUSPECT ACUTE BRONCHIOLITIS? A child below 2 years of age fulﬁlling case deﬁnition of ﬁrst episode of severe pneumonia with predominant ﬁnding of wheezing on auscultation. WHEN TO SUSPECT ASTHMA? A child of age >3 years with history of recurrent cough, cold, wheezing with or without fever with good response to bronchodil"
+    },
+    {
+      "id": "17ff0fb2ca0b4f024c38225daff3fcf5b50b85bec482e5b438bb74495d768184",
+      "type": "HAS_CHUNK",
+      "source_id": "section:severe-pneumonia-in-children-clinical-presentation",
+      "source_label": "Section",
+      "target_id": "clinicalchunk:246e773e48f03c585d05de6e",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_severe-pneumonia_671a9a29",
+      "guideline_title": "Severe pneumonia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_severe-pneumonia_671a9a29",
+        "guideline_title": "Severe pneumonia",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "uroxime Cefotaxime/Ceftrioxone REFERENCES 1. Integrated Management of Childhood Illness (IMCI) (revised). Geneva, World Health Organization/The United Nation Children’s Fund (UNICEF), 2014 (http://www.who.int/maternal_child_adolescent/documents/IMCI_chartbooklet/en/). 2. Revised WHO classiﬁcation and treatment of childhood pneumonia at health facilities. http://apps.who.int/iris/bitstream/handle/10665/137319/9789241507813_eng.pdf;jsessionid=8BF6F1C94BD7BA81B8F464D4CBA40249?sequence=1 3. Bradley "
+      },
+      "source_text": "uroxime Cefotaxime/Ceftrioxone REFERENCES 1. Integrated Management of Childhood Illness (IMCI) (revised). Geneva, World Health Organization/The United Nation Children’s Fund (UNICEF), 2014 (http://www.who.int/maternal_child_adolescent/documents/IMCI_chartbooklet/en/). 2. Revised WHO classiﬁcation and treatment of childhood pneumonia at health facilities. http://apps.who.int/iris/bitstream/handle/10665/137319/9789241507813_eng.pdf;jsessionid=8BF6F1C94BD7BA81B8F464D4CBA40249?sequence=1 3. Bradley "
+    },
+    {
+      "id": "ce3471c52d9eeddf3901d625f8e2f8ebcb7843a381f13345a1885c3cfb0eb943",
+      "type": "HAS_CHUNK",
+      "source_id": "section:severe-pneumonia-in-children-clinical-presentation",
+      "source_label": "Section",
+      "target_id": "clinicalchunk:98a2c117bfea3d97d6e0a393",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_severe-pneumonia_671a9a29",
+      "guideline_title": "Severe pneumonia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_severe-pneumonia_671a9a29",
+        "guideline_title": "Severe pneumonia",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "rane Database Syst Rev. 2013 Jun 4;(6):CD004874 KEEP A HIGH THRESHOLD FOR INVASIVE PROCEDURES +- Department of Health Research Ministry of Health and Family Welfare, Government of India October/ 2019 This STW has been prepared by national experts of India with feasibility considerations for various levels of healthcare system in the country. These broad guidelines are advisory, and are based on expert opinions and available scientiﬁc evidence. There may be variations in the management of an indi"
+      },
+      "source_text": "rane Database Syst Rev. 2013 Jun 4;(6):CD004874 KEEP A HIGH THRESHOLD FOR INVASIVE PROCEDURES +- Department of Health Research Ministry of Health and Family Welfare, Government of India October/ 2019 This STW has been prepared by national experts of India with feasibility considerations for various levels of healthcare system in the country. These broad guidelines are advisory, and are based on expert opinions and available scientiﬁc evidence. There may be variations in the management of an indi"
+    },
+    {
+      "id": "1463bb6b7b6b76b3e488ea34b268461b7f51f0bade899b65831c5cf760cfed62",
+      "type": "SUPPORTED_BY",
+      "source_id": "icd10code:j18-9",
+      "source_label": "ICD10Code",
+      "target_id": "clinicalchunk:4e63528a7ff7dfd430f8bd0e",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_severe-pneumonia_671a9a29",
+      "guideline_title": "Severe pneumonia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_severe-pneumonia_671a9a29",
+        "guideline_title": "Severe pneumonia",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "ICD10-J18.9"
+      },
+      "source_text": "ICD10-J18.9"
+    },
+    {
+      "id": "bad673d13ac66aaf8c1f9ff88c398a590d71f7a9c4e1f75de87bc2a13da3a309",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:4e63528a7ff7dfd430f8bd0e",
+      "source_label": "ClinicalChunk",
+      "target_id": "icd10code:j18-9",
+      "target_label": "ICD10Code",
+      "document_id": "ICMR_STW_severe-pneumonia_671a9a29",
+      "guideline_title": "Severe pneumonia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_severe-pneumonia_671a9a29",
+        "guideline_title": "Severe pneumonia",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "ICD10-J18.9"
+      },
+      "source_text": "ICD10-J18.9"
+    },
+    {
+      "id": "91baeeb8660d7a1b1a60f4e2d56aeac7ade9bb875d677ed44b3199369cf1f77b",
+      "type": "MENTIONS",
+      "source_id": "disease:severe-pneumonia-in-children",
+      "source_label": "Disease",
+      "target_id": "icd10code:j18-9",
+      "target_label": "ICD10Code",
+      "document_id": "ICMR_STW_severe-pneumonia_671a9a29",
+      "guideline_title": "Severe pneumonia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_severe-pneumonia_671a9a29",
+        "guideline_title": "Severe pneumonia",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "ICD10-J18.9"
+      },
+      "source_text": "ICD10-J18.9"
+    },
+    {
+      "id": "089ad1f7e73a201712eeb84d8a5a69e4c930d0c44508666423bb7ced7010f817",
+      "type": "SUPPORTED_BY",
+      "source_id": "symptom:cough",
+      "source_label": "Symptom",
+      "target_id": "clinicalchunk:4e63528a7ff7dfd430f8bd0e",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_severe-pneumonia_671a9a29",
+      "guideline_title": "Severe pneumonia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_severe-pneumonia_671a9a29",
+        "guideline_title": "Severe pneumonia",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Cough, cold, with or without"
+      },
+      "source_text": "Cough, cold, with or without"
+    },
+    {
+      "id": "8b785a62c86c6b3cac3b90fb2b0b8468c3f41ce6af1c67bd8ac7b1536b384308",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:4e63528a7ff7dfd430f8bd0e",
+      "source_label": "ClinicalChunk",
+      "target_id": "symptom:cough",
+      "target_label": "Symptom",
+      "document_id": "ICMR_STW_severe-pneumonia_671a9a29",
+      "guideline_title": "Severe pneumonia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_severe-pneumonia_671a9a29",
+        "guideline_title": "Severe pneumonia",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Cough, cold, with or without"
+      },
+      "source_text": "Cough, cold, with or without"
+    },
+    {
+      "id": "0c5db607bbb2ed11b5f6753c3ab0bf4b1628bbecb00a352187a9277a65bcd278",
+      "type": "HAS_SYMPTOM",
+      "source_id": "disease:severe-pneumonia-in-children",
+      "source_label": "Disease",
+      "target_id": "symptom:cough",
+      "target_label": "Symptom",
+      "document_id": "ICMR_STW_severe-pneumonia_671a9a29",
+      "guideline_title": "Severe pneumonia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_severe-pneumonia_671a9a29",
+        "guideline_title": "Severe pneumonia",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Cough, cold, with or without"
+      },
+      "source_text": "Cough, cold, with or without"
+    },
+    {
+      "id": "ea277c42489caf31f52609f7ee1ef858cd9f13881c5a4f0d316595835be4cfee",
+      "type": "SUPPORTED_BY",
+      "source_id": "symptom:fever",
+      "source_label": "Symptom",
+      "target_id": "clinicalchunk:4e63528a7ff7dfd430f8bd0e",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_severe-pneumonia_671a9a29",
+      "guideline_title": "Severe pneumonia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_severe-pneumonia_671a9a29",
+        "guideline_title": "Severe pneumonia",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "fever, difficulty in breathing"
+      },
+      "source_text": "fever, difficulty in breathing"
+    },
+    {
+      "id": "39dbcc6b4b1598b4ee406d04a7f5e9eb21abb468a8874ff1d7d73b5eb30adbd2",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:4e63528a7ff7dfd430f8bd0e",
+      "source_label": "ClinicalChunk",
+      "target_id": "symptom:fever",
+      "target_label": "Symptom",
+      "document_id": "ICMR_STW_severe-pneumonia_671a9a29",
+      "guideline_title": "Severe pneumonia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_severe-pneumonia_671a9a29",
+        "guideline_title": "Severe pneumonia",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "fever, difficulty in breathing"
+      },
+      "source_text": "fever, difficulty in breathing"
+    },
+    {
+      "id": "ca4445e0597751ecb5f6f737ff32c1050054677db718a0e4755b315663b4fc1b",
+      "type": "HAS_SYMPTOM",
+      "source_id": "disease:severe-pneumonia-in-children",
+      "source_label": "Disease",
+      "target_id": "symptom:fever",
+      "target_label": "Symptom",
+      "document_id": "ICMR_STW_severe-pneumonia_671a9a29",
+      "guideline_title": "Severe pneumonia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_severe-pneumonia_671a9a29",
+        "guideline_title": "Severe pneumonia",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "fever, difficulty in breathing"
+      },
+      "source_text": "fever, difficulty in breathing"
+    },
+    {
+      "id": "c8ff3eb6eb3539b86b718ef26f39a82ad14e06408b64e6a76a8059095a8d6c5a",
+      "type": "SUPPORTED_BY",
+      "source_id": "symptom:vomiting",
+      "source_label": "Symptom",
+      "target_id": "clinicalchunk:4e63528a7ff7dfd430f8bd0e",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_severe-pneumonia_671a9a29",
+      "guideline_title": "Severe pneumonia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_severe-pneumonia_671a9a29",
+        "guideline_title": "Severe pneumonia",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "vomiting, convulsions, lethargic"
+      },
+      "source_text": "vomiting, convulsions, lethargic"
+    },
+    {
+      "id": "853bbc22f1056cfbb62df8c61a0eaaa3584153b59bf7a026498253ac1d855105",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:4e63528a7ff7dfd430f8bd0e",
+      "source_label": "ClinicalChunk",
+      "target_id": "symptom:vomiting",
+      "target_label": "Symptom",
+      "document_id": "ICMR_STW_severe-pneumonia_671a9a29",
+      "guideline_title": "Severe pneumonia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_severe-pneumonia_671a9a29",
+        "guideline_title": "Severe pneumonia",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "vomiting, convulsions, lethargic"
+      },
+      "source_text": "vomiting, convulsions, lethargic"
+    },
+    {
+      "id": "9ac13b703d8af7a21df8d616ca179b0533f6fe020df86ce25fc86b73dc0e3a41",
+      "type": "HAS_SYMPTOM",
+      "source_id": "disease:severe-pneumonia-in-children",
+      "source_label": "Disease",
+      "target_id": "symptom:vomiting",
+      "target_label": "Symptom",
+      "document_id": "ICMR_STW_severe-pneumonia_671a9a29",
+      "guideline_title": "Severe pneumonia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_severe-pneumonia_671a9a29",
+        "guideline_title": "Severe pneumonia",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "vomiting, convulsions, lethargic"
+      },
+      "source_text": "vomiting, convulsions, lethargic"
+    },
+    {
+      "id": "9c66a560531a86d96bfb4788faf7705a5c61357e68e2e80cc195c6fd4feb4086",
+      "type": "SUPPORTED_BY",
+      "source_id": "symptom:shortness-of-breath",
+      "source_label": "Symptom",
+      "target_id": "clinicalchunk:4e63528a7ff7dfd430f8bd0e",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_severe-pneumonia_671a9a29",
+      "guideline_title": "Severe pneumonia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_severe-pneumonia_671a9a29",
+        "guideline_title": "Severe pneumonia",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "breathlessness."
+      },
+      "source_text": "breathlessness."
+    },
+    {
+      "id": "5f3196bfa2593e8e53e371828e9ea10fac7a3ee2e9056596b4865d4eb240c171",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:4e63528a7ff7dfd430f8bd0e",
+      "source_label": "ClinicalChunk",
+      "target_id": "symptom:shortness-of-breath",
+      "target_label": "Symptom",
+      "document_id": "ICMR_STW_severe-pneumonia_671a9a29",
+      "guideline_title": "Severe pneumonia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_severe-pneumonia_671a9a29",
+        "guideline_title": "Severe pneumonia",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "breathlessness."
+      },
+      "source_text": "breathlessness."
+    },
+    {
+      "id": "8fbff40d3c71d3a38e4fe778dce2640ff55c8753a1deb3e00a9d6825d987644a",
+      "type": "HAS_SYMPTOM",
+      "source_id": "disease:severe-pneumonia-in-children",
+      "source_label": "Disease",
+      "target_id": "symptom:shortness-of-breath",
+      "target_label": "Symptom",
+      "document_id": "ICMR_STW_severe-pneumonia_671a9a29",
+      "guideline_title": "Severe pneumonia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_severe-pneumonia_671a9a29",
+        "guideline_title": "Severe pneumonia",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "breathlessness."
+      },
+      "source_text": "breathlessness."
+    },
+    {
+      "id": "56cb5494ad41698f2740cc399e37ee0a216ee51370a58e8b84100b3cbdba7392",
+      "type": "SUPPORTED_BY",
+      "source_id": "disease:asthma",
+      "source_label": "Disease",
+      "target_id": "clinicalchunk:4e63528a7ff7dfd430f8bd0e",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_severe-pneumonia_671a9a29",
+      "guideline_title": "Severe pneumonia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_severe-pneumonia_671a9a29",
+        "guideline_title": "Severe pneumonia",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "consider asthma."
+      },
+      "source_text": "consider asthma."
+    },
+    {
+      "id": "b927ca7f1af1e0462bb6e1427717e1043fad530181cf65d173c80e12801b96d8",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:4e63528a7ff7dfd430f8bd0e",
+      "source_label": "ClinicalChunk",
+      "target_id": "disease:asthma",
+      "target_label": "Disease",
+      "document_id": "ICMR_STW_severe-pneumonia_671a9a29",
+      "guideline_title": "Severe pneumonia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_severe-pneumonia_671a9a29",
+        "guideline_title": "Severe pneumonia",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "consider asthma."
+      },
+      "source_text": "consider asthma."
+    },
+    {
+      "id": "8a7077625a0482d705fc69c0d3e1d26ea47925dac0b398122c663cbe03b30ad7",
+      "type": "SUPPORTED_BY",
+      "source_id": "diagnostictest:pulse-oximetry",
+      "source_label": "DiagnosticTest",
+      "target_id": "clinicalchunk:e2f37cec8f7141debf237dcb",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_severe-pneumonia_671a9a29",
+      "guideline_title": "Severe pneumonia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_severe-pneumonia_671a9a29",
+        "guideline_title": "Severe pneumonia",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "refill time, pulse oximetry."
+      },
+      "source_text": "refill time, pulse oximetry."
+    },
+    {
+      "id": "ed57b6fb07558a784fcf2ab324ea537dd29ea22cf2572039095dd25948c04e1a",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:e2f37cec8f7141debf237dcb",
+      "source_label": "ClinicalChunk",
+      "target_id": "diagnostictest:pulse-oximetry",
+      "target_label": "DiagnosticTest",
+      "document_id": "ICMR_STW_severe-pneumonia_671a9a29",
+      "guideline_title": "Severe pneumonia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_severe-pneumonia_671a9a29",
+        "guideline_title": "Severe pneumonia",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "refill time, pulse oximetry."
+      },
+      "source_text": "refill time, pulse oximetry."
+    },
+    {
+      "id": "bdc9e764a11a6087084cf7d5ef1ff25f7f46e5ddcba1a434c34ad145edded19f",
+      "type": "REQUIRES_TEST",
+      "source_id": "disease:severe-pneumonia-in-children",
+      "source_label": "Disease",
+      "target_id": "diagnostictest:pulse-oximetry",
+      "target_label": "DiagnosticTest",
+      "document_id": "ICMR_STW_severe-pneumonia_671a9a29",
+      "guideline_title": "Severe pneumonia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_severe-pneumonia_671a9a29",
+        "guideline_title": "Severe pneumonia",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "refill time, pulse oximetry."
+      },
+      "source_text": "refill time, pulse oximetry."
+    },
+    {
+      "id": "d0b55968dd426b6f1ea2ae6b01b13a66e2e1c506848ad2db5f7eff25923d8fa3",
+      "type": "SUPPORTED_BY",
+      "source_id": "medication:amoxicillin",
+      "source_label": "Medication",
+      "target_id": "clinicalchunk:e2f37cec8f7141debf237dcb",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_severe-pneumonia_671a9a29",
+      "guideline_title": "Severe pneumonia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_severe-pneumonia_671a9a29",
+        "guideline_title": "Severe pneumonia",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "with oral Amoxicillin"
+      },
+      "source_text": "with oral Amoxicillin"
+    },
+    {
+      "id": "f3802f112da1c4578bdb527d973e4c9f92a42b440e7fa8404a47218a2582b9df",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:e2f37cec8f7141debf237dcb",
+      "source_label": "ClinicalChunk",
+      "target_id": "medication:amoxicillin",
+      "target_label": "Medication",
+      "document_id": "ICMR_STW_severe-pneumonia_671a9a29",
+      "guideline_title": "Severe pneumonia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_severe-pneumonia_671a9a29",
+        "guideline_title": "Severe pneumonia",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "with oral Amoxicillin"
+      },
+      "source_text": "with oral Amoxicillin"
+    },
+    {
+      "id": "01bf48ba09f05e9a9bceb9d6f17dc0d5de427f551141f76e6e1a98f44df2ee91",
+      "type": "SUPPORTED_BY",
+      "source_id": "clinicalfinding:cyanosis",
+      "source_label": "ClinicalFinding",
+      "target_id": "clinicalchunk:4b46b730425c7f9d7f69158b",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_severe-pneumonia_671a9a29",
+      "guideline_title": "Severe pneumonia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_severe-pneumonia_671a9a29",
+        "guideline_title": "Severe pneumonia",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "alertness, cyanosis, clubbing,"
+      },
+      "source_text": "alertness, cyanosis, clubbing,"
+    },
+    {
+      "id": "0696a0fea4aaf5b3b24b7bd57bcfdb2cddd3bbd6202d2844e74325f545970a4d",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:4b46b730425c7f9d7f69158b",
+      "source_label": "ClinicalChunk",
+      "target_id": "clinicalfinding:cyanosis",
+      "target_label": "ClinicalFinding",
+      "document_id": "ICMR_STW_severe-pneumonia_671a9a29",
+      "guideline_title": "Severe pneumonia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_severe-pneumonia_671a9a29",
+        "guideline_title": "Severe pneumonia",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "alertness, cyanosis, clubbing,"
+      },
+      "source_text": "alertness, cyanosis, clubbing,"
+    },
+    {
+      "id": "15aedc85d997898ff7fdca08fe0b71c009b4c8b9e2ab4072c4747e1e9d144ba4",
+      "type": "HAS_FINDING",
+      "source_id": "disease:severe-pneumonia-in-children",
+      "source_label": "Disease",
+      "target_id": "clinicalfinding:cyanosis",
+      "target_label": "ClinicalFinding",
+      "document_id": "ICMR_STW_severe-pneumonia_671a9a29",
+      "guideline_title": "Severe pneumonia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_severe-pneumonia_671a9a29",
+        "guideline_title": "Severe pneumonia",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "alertness, cyanosis, clubbing,"
+      },
+      "source_text": "alertness, cyanosis, clubbing,"
+    },
+    {
+      "id": "38d49ffdfe3ba504989b3c5c522f97baf64fed75942ebf1bcdd33617d7043f96",
+      "type": "SUPPORTED_BY",
+      "source_id": "disease:pneumonia",
+      "source_label": "Disease",
+      "target_id": "clinicalchunk:4e63528a7ff7dfd430f8bd0e",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_severe-pneumonia_671a9a29",
+      "guideline_title": "Severe pneumonia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_severe-pneumonia_671a9a29",
+        "guideline_title": "Severe pneumonia",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "PNEUMONIA"
+      },
+      "source_text": "PNEUMONIA"
+    },
+    {
+      "id": "0d1f42d1e2a3e27387c16aa1283d5a31665863330e655ccec9b41282dabd060f",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:4e63528a7ff7dfd430f8bd0e",
+      "source_label": "ClinicalChunk",
+      "target_id": "disease:pneumonia",
+      "target_label": "Disease",
+      "document_id": "ICMR_STW_severe-pneumonia_671a9a29",
+      "guideline_title": "Severe pneumonia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_severe-pneumonia_671a9a29",
+        "guideline_title": "Severe pneumonia",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "PNEUMONIA"
+      },
+      "source_text": "PNEUMONIA"
+    },
+    {
+      "id": "71a493c29c90de6373401a4fa5484f63e8bbd3f5e5b41dcdbc1d571962025ae2",
+      "type": "HAS_RECOMMENDATION",
+      "source_id": "section:severe-pneumonia-in-children-treatment",
+      "source_label": "Section",
+      "target_id": "recommendation:203cee895c85d36b11c224da",
+      "target_label": "Recommendation",
+      "document_id": "ICMR_STW_severe-pneumonia_671a9a29",
+      "guideline_title": "Severe pneumonia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_severe-pneumonia_671a9a29",
+        "guideline_title": "Severe pneumonia",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "maintain oxygen saturation> 95%."
+      },
+      "source_text": "maintain oxygen saturation> 95%."
+    },
+    {
+      "id": "c6f9483ac960c6db54bacbf96e744789aef14658b204c7937e280b23129b5163",
+      "type": "SUPPORTED_BY",
+      "source_id": "recommendation:203cee895c85d36b11c224da",
+      "source_label": "Recommendation",
+      "target_id": "clinicalchunk:4b46b730425c7f9d7f69158b",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_severe-pneumonia_671a9a29",
+      "guideline_title": "Severe pneumonia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_severe-pneumonia_671a9a29",
+        "guideline_title": "Severe pneumonia",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "maintain oxygen saturation> 95%."
+      },
+      "source_text": "maintain oxygen saturation> 95%."
+    },
+    {
+      "id": "3d210155c00047b8d3ed90ade84bb2c5b1b7fecbbc384f5c7b83c56650897de8",
+      "type": "HAS_RECOMMENDATION",
+      "source_id": "disease:severe-pneumonia-in-children",
+      "source_label": "Disease",
+      "target_id": "recommendation:203cee895c85d36b11c224da",
+      "target_label": "Recommendation",
+      "document_id": "ICMR_STW_severe-pneumonia_671a9a29",
+      "guideline_title": "Severe pneumonia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_severe-pneumonia_671a9a29",
+        "guideline_title": "Severe pneumonia",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "maintain oxygen saturation> 95%."
+      },
+      "source_text": "maintain oxygen saturation> 95%."
+    },
+    {
+      "id": "35c4f01dc56ad0d3238c784e3b34637b8e722954c5384a230f24ffd4c6e54a5a",
+      "type": "SUPPORTED_BY",
+      "source_id": "medication:ampicillin",
+      "source_label": "Medication",
+      "target_id": "clinicalchunk:4b46b730425c7f9d7f69158b",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_severe-pneumonia_671a9a29",
+      "guideline_title": "Severe pneumonia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_severe-pneumonia_671a9a29",
+        "guideline_title": "Severe pneumonia",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "For children 2-59 months: Ampicillin 100-200mg/kg in four divided doses"
+      },
+      "source_text": "For children 2-59 months: Ampicillin 100-200mg/kg in four divided doses"
+    },
+    {
+      "id": "ed41c7eb75d4f6c0601f031e5063e2bde4af4e6b1712496f34817e2c1bd60777",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:4b46b730425c7f9d7f69158b",
+      "source_label": "ClinicalChunk",
+      "target_id": "medication:ampicillin",
+      "target_label": "Medication",
+      "document_id": "ICMR_STW_severe-pneumonia_671a9a29",
+      "guideline_title": "Severe pneumonia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_severe-pneumonia_671a9a29",
+        "guideline_title": "Severe pneumonia",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "For children 2-59 months: Ampicillin 100-200mg/kg in four divided doses"
+      },
+      "source_text": "For children 2-59 months: Ampicillin 100-200mg/kg in four divided doses"
+    },
+    {
+      "id": "c689fcdf4fd48b0f91508eb0bc7dedab25d976c42819c32ec631e519da340827",
+      "type": "SUPPORTED_BY",
+      "source_id": "medication:gentamicin",
+      "source_label": "Medication",
+      "target_id": "clinicalchunk:4b46b730425c7f9d7f69158b",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_severe-pneumonia_671a9a29",
+      "guideline_title": "Severe pneumonia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_severe-pneumonia_671a9a29",
+        "guideline_title": "Severe pneumonia",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "+ Gentamicin 5-7.5 mg/kg as single dose daily."
+      },
+      "source_text": "+ Gentamicin 5-7.5 mg/kg as single dose daily."
+    },
+    {
+      "id": "8b6e9854f6c165b0d9aa066ecc97632746ed7c3552ae3f35b824b70adb3e7b0e",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:4b46b730425c7f9d7f69158b",
+      "source_label": "ClinicalChunk",
+      "target_id": "medication:gentamicin",
+      "target_label": "Medication",
+      "document_id": "ICMR_STW_severe-pneumonia_671a9a29",
+      "guideline_title": "Severe pneumonia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_severe-pneumonia_671a9a29",
+        "guideline_title": "Severe pneumonia",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "+ Gentamicin 5-7.5 mg/kg as single dose daily."
+      },
+      "source_text": "+ Gentamicin 5-7.5 mg/kg as single dose daily."
+    },
+    {
+      "id": "87c0574774699234abdf27e39e260fe68528e393e30819edd192fac1c07510d5",
+      "type": "SUPPORTED_BY",
+      "source_id": "medication:paracetamol",
+      "source_label": "Medication",
+      "target_id": "clinicalchunk:cc7c43fcca99c021674d6f91",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_severe-pneumonia_671a9a29",
+      "guideline_title": "Severe pneumonia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_severe-pneumonia_671a9a29",
+        "guideline_title": "Severe pneumonia",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "SUPPORTIVE CARE: Paracetamol for fever, IV fluid, bronchodilators"
+      },
+      "source_text": "SUPPORTIVE CARE: Paracetamol for fever, IV fluid, bronchodilators"
+    },
+    {
+      "id": "7c648828059fbc90b6cb4d8125bff71ee1777608139ccd7d8ef44c6ce75e16a8",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:cc7c43fcca99c021674d6f91",
+      "source_label": "ClinicalChunk",
+      "target_id": "medication:paracetamol",
+      "target_label": "Medication",
+      "document_id": "ICMR_STW_severe-pneumonia_671a9a29",
+      "guideline_title": "Severe pneumonia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_severe-pneumonia_671a9a29",
+        "guideline_title": "Severe pneumonia",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "SUPPORTIVE CARE: Paracetamol for fever, IV fluid, bronchodilators"
+      },
+      "source_text": "SUPPORTIVE CARE: Paracetamol for fever, IV fluid, bronchodilators"
+    },
+    {
+      "id": "37174a2c8f54e8c56fe50814278fe41437fb73b7aff86301d5e4827ce405acd4",
+      "type": "SUPPORTED_BY",
+      "source_id": "treatment:supportive-care",
+      "source_label": "Treatment",
+      "target_id": "clinicalchunk:cc7c43fcca99c021674d6f91",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_severe-pneumonia_671a9a29",
+      "guideline_title": "Severe pneumonia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_severe-pneumonia_671a9a29",
+        "guideline_title": "Severe pneumonia",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "SUPPORTIVE CARE: Paracetamol for fever, IV fluid, bronchodilators"
+      },
+      "source_text": "SUPPORTIVE CARE: Paracetamol for fever, IV fluid, bronchodilators"
+    },
+    {
+      "id": "323e3bb41b99deea291d79d733dc48da70b3cef7feb819611ba462875db2e3ea",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:cc7c43fcca99c021674d6f91",
+      "source_label": "ClinicalChunk",
+      "target_id": "treatment:supportive-care",
+      "target_label": "Treatment",
+      "document_id": "ICMR_STW_severe-pneumonia_671a9a29",
+      "guideline_title": "Severe pneumonia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_severe-pneumonia_671a9a29",
+        "guideline_title": "Severe pneumonia",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "SUPPORTIVE CARE: Paracetamol for fever, IV fluid, bronchodilators"
+      },
+      "source_text": "SUPPORTIVE CARE: Paracetamol for fever, IV fluid, bronchodilators"
+    },
+    {
+      "id": "8d743791047f1555ac1d3ee1d50dea82e94ee41ecbaf0f25a298fb358202e200",
+      "type": "SUPPORTED_BY",
+      "source_id": "diagnostictest:blood-glucose",
+      "source_label": "DiagnosticTest",
+      "target_id": "clinicalchunk:cc7c43fcca99c021674d6f91",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_severe-pneumonia_671a9a29",
+      "guideline_title": "Severe pneumonia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_severe-pneumonia_671a9a29",
+        "guideline_title": "Severe pneumonia",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "blood sugar, CRP,"
+      },
+      "source_text": "blood sugar, CRP,"
+    },
+    {
+      "id": "89b003f8b42cdb397fdaf87fecd4dca6f3b64525e47fdb9bcccedfb05a3d92b2",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:cc7c43fcca99c021674d6f91",
+      "source_label": "ClinicalChunk",
+      "target_id": "diagnostictest:blood-glucose",
+      "target_label": "DiagnosticTest",
+      "document_id": "ICMR_STW_severe-pneumonia_671a9a29",
+      "guideline_title": "Severe pneumonia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_severe-pneumonia_671a9a29",
+        "guideline_title": "Severe pneumonia",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "blood sugar, CRP,"
+      },
+      "source_text": "blood sugar, CRP,"
+    },
+    {
+      "id": "5c6f34c4dcf575d71a747c693f53dcc959c1675b973d739584d87534573028c1",
+      "type": "REQUIRES_TEST",
+      "source_id": "disease:severe-pneumonia-in-children",
+      "source_label": "Disease",
+      "target_id": "diagnostictest:blood-glucose",
+      "target_label": "DiagnosticTest",
+      "document_id": "ICMR_STW_severe-pneumonia_671a9a29",
+      "guideline_title": "Severe pneumonia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_severe-pneumonia_671a9a29",
+        "guideline_title": "Severe pneumonia",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "blood sugar, CRP,"
+      },
+      "source_text": "blood sugar, CRP,"
+    },
+    {
+      "id": "cac0c5809e3cb85e6ff2d2353a2b6bfac2fddb1cbfd918973a087eccf18a3dac",
+      "type": "SUPPORTED_BY",
+      "source_id": "diagnostictest:chest-x-ray",
+      "source_label": "DiagnosticTest",
+      "target_id": "clinicalchunk:cc7c43fcca99c021674d6f91",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_severe-pneumonia_671a9a29",
+      "guideline_title": "Severe pneumonia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_severe-pneumonia_671a9a29",
+        "guideline_title": "Severe pneumonia",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "chest X-ray."
+      },
+      "source_text": "chest X-ray."
+    },
+    {
+      "id": "d5b5e422b632224afb1d047c321078c23be8b686af9569137713dd504a81c7c9",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:cc7c43fcca99c021674d6f91",
+      "source_label": "ClinicalChunk",
+      "target_id": "diagnostictest:chest-x-ray",
+      "target_label": "DiagnosticTest",
+      "document_id": "ICMR_STW_severe-pneumonia_671a9a29",
+      "guideline_title": "Severe pneumonia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_severe-pneumonia_671a9a29",
+        "guideline_title": "Severe pneumonia",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "chest X-ray."
+      },
+      "source_text": "chest X-ray."
+    },
+    {
+      "id": "971da77cd0fe9cd9eff5a9dbfbf81feb0dc1ae9e3dc5cfd76bb3f039d8dbcf8c",
+      "type": "REQUIRES_TEST",
+      "source_id": "disease:severe-pneumonia-in-children",
+      "source_label": "Disease",
+      "target_id": "diagnostictest:chest-x-ray",
+      "target_label": "DiagnosticTest",
+      "document_id": "ICMR_STW_severe-pneumonia_671a9a29",
+      "guideline_title": "Severe pneumonia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_severe-pneumonia_671a9a29",
+        "guideline_title": "Severe pneumonia",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "chest X-ray."
+      },
+      "source_text": "chest X-ray."
+    },
+    {
+      "id": "afdae64df4c11c4e998d7dac2adcecb3ae1be52734147943223a6e4083be7270",
+      "type": "SUPPORTED_BY",
+      "source_id": "diagnostictest:serum-electrolytes",
+      "source_label": "DiagnosticTest",
+      "target_id": "clinicalchunk:cc7c43fcca99c021674d6f91",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_severe-pneumonia_671a9a29",
+      "guideline_title": "Severe pneumonia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_severe-pneumonia_671a9a29",
+        "guideline_title": "Severe pneumonia",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "serum electrolytes,"
+      },
+      "source_text": "serum electrolytes,"
+    },
+    {
+      "id": "0cd5cbf3cfd057e47989ec2c04986312563668a906619941c85e1493523977aa",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:cc7c43fcca99c021674d6f91",
+      "source_label": "ClinicalChunk",
+      "target_id": "diagnostictest:serum-electrolytes",
+      "target_label": "DiagnosticTest",
+      "document_id": "ICMR_STW_severe-pneumonia_671a9a29",
+      "guideline_title": "Severe pneumonia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_severe-pneumonia_671a9a29",
+        "guideline_title": "Severe pneumonia",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "serum electrolytes,"
+      },
+      "source_text": "serum electrolytes,"
+    },
+    {
+      "id": "fc522db0993d0dde04d888af16d9b45b636d955797200105d470a06d8abd28c2",
+      "type": "REQUIRES_TEST",
+      "source_id": "disease:severe-pneumonia-in-children",
+      "source_label": "Disease",
+      "target_id": "diagnostictest:serum-electrolytes",
+      "target_label": "DiagnosticTest",
+      "document_id": "ICMR_STW_severe-pneumonia_671a9a29",
+      "guideline_title": "Severe pneumonia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_severe-pneumonia_671a9a29",
+        "guideline_title": "Severe pneumonia",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "serum electrolytes,"
+      },
+      "source_text": "serum electrolytes,"
+    },
+    {
+      "id": "524099e1bdb5d6ce3d7f81aff391eeb29b36332c5aa8278148e5e60a20d69d21",
+      "type": "SUPPORTED_BY",
+      "source_id": "diagnostictest:ultrasonography",
+      "source_label": "DiagnosticTest",
+      "target_id": "clinicalchunk:0e6ea29b1f9664e20f4bf45c",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_severe-pneumonia_671a9a29",
+      "guideline_title": "Severe pneumonia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_severe-pneumonia_671a9a29",
+        "guideline_title": "Severe pneumonia",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "ultrasound, PCT,"
+      },
+      "source_text": "ultrasound, PCT,"
+    },
+    {
+      "id": "60813c6643cf52e4f4bd42229ff18b3d97cbabdc3ed1a5a1c581c916b35c51b5",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:0e6ea29b1f9664e20f4bf45c",
+      "source_label": "ClinicalChunk",
+      "target_id": "diagnostictest:ultrasonography",
+      "target_label": "DiagnosticTest",
+      "document_id": "ICMR_STW_severe-pneumonia_671a9a29",
+      "guideline_title": "Severe pneumonia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_severe-pneumonia_671a9a29",
+        "guideline_title": "Severe pneumonia",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "ultrasound, PCT,"
+      },
+      "source_text": "ultrasound, PCT,"
+    },
+    {
+      "id": "c130d9b29df5be95679ce363e1ac5f29269e7eba3773de2b19f1390c6496341b",
+      "type": "REQUIRES_TEST",
+      "source_id": "disease:severe-pneumonia-in-children",
+      "source_label": "Disease",
+      "target_id": "diagnostictest:ultrasonography",
+      "target_label": "DiagnosticTest",
+      "document_id": "ICMR_STW_severe-pneumonia_671a9a29",
+      "guideline_title": "Severe pneumonia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_severe-pneumonia_671a9a29",
+        "guideline_title": "Severe pneumonia",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "ultrasound, PCT,"
+      },
+      "source_text": "ultrasound, PCT,"
+    },
+    {
+      "id": "40fb17ab18de2c023be572d70b2978f2d45de41d346082b0327bf1263f8776b3",
+      "type": "HAS_RECOMMENDATION",
+      "source_id": "section:severe-pneumonia-in-children-treatment",
+      "source_label": "Section",
+      "target_id": "recommendation:be62666bc086dcc09919d02c",
+      "target_label": "Recommendation",
+      "document_id": "ICMR_STW_severe-pneumonia_671a9a29",
+      "guideline_title": "Severe pneumonia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_severe-pneumonia_671a9a29",
+        "guideline_title": "Severe pneumonia",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "RESPIRATORY FAILURE: consider"
+      },
+      "source_text": "RESPIRATORY FAILURE: consider"
+    },
+    {
+      "id": "5f1b9f2bf6638166080e90d502cdc6f9c5282d04d950d15eca280c842a66ba3c",
+      "type": "SUPPORTED_BY",
+      "source_id": "recommendation:be62666bc086dcc09919d02c",
+      "source_label": "Recommendation",
+      "target_id": "clinicalchunk:0e6ea29b1f9664e20f4bf45c",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_severe-pneumonia_671a9a29",
+      "guideline_title": "Severe pneumonia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_severe-pneumonia_671a9a29",
+        "guideline_title": "Severe pneumonia",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "RESPIRATORY FAILURE: consider"
+      },
+      "source_text": "RESPIRATORY FAILURE: consider"
+    },
+    {
+      "id": "2f46dffe3aa66a22ca9e7f3321dcb8fa7a08d7de066baa95e56d18e314a55cc8",
+      "type": "HAS_RECOMMENDATION",
+      "source_id": "disease:severe-pneumonia-in-children",
+      "source_label": "Disease",
+      "target_id": "recommendation:be62666bc086dcc09919d02c",
+      "target_label": "Recommendation",
+      "document_id": "ICMR_STW_severe-pneumonia_671a9a29",
+      "guideline_title": "Severe pneumonia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_severe-pneumonia_671a9a29",
+        "guideline_title": "Severe pneumonia",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "RESPIRATORY FAILURE: consider"
+      },
+      "source_text": "RESPIRATORY FAILURE: consider"
+    },
+    {
+      "id": "fe7b80747239ff97378f4c883a9ccbff2525175ba53df103e720865aae2f5c11",
+      "type": "SUPPORTED_BY",
+      "source_id": "medication:oseltamivir",
+      "source_label": "Medication",
+      "target_id": "clinicalchunk:919c35a8bd6f1bad348e2c47",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_severe-pneumonia_671a9a29",
+      "guideline_title": "Severe pneumonia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_severe-pneumonia_671a9a29",
+        "guideline_title": "Severe pneumonia",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Start Oseltamivir (as per"
+      },
+      "source_text": "Start Oseltamivir (as per"
+    },
+    {
+      "id": "d9bdebf103c391b2c5049de66e5a1260bb9a3d7399952b01a378aa639fcc08b8",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:919c35a8bd6f1bad348e2c47",
+      "source_label": "ClinicalChunk",
+      "target_id": "medication:oseltamivir",
+      "target_label": "Medication",
+      "document_id": "ICMR_STW_severe-pneumonia_671a9a29",
+      "guideline_title": "Severe pneumonia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_severe-pneumonia_671a9a29",
+        "guideline_title": "Severe pneumonia",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Start Oseltamivir (as per"
+      },
+      "source_text": "Start Oseltamivir (as per"
+    },
+    {
+      "id": "5f5c86b59ff333837b240c2bfbf0629b3be1aa40bd5f77b13bbe612b638703f3",
+      "type": "SUPPORTED_BY",
+      "source_id": "symptom:diarrhoea",
+      "source_label": "Symptom",
+      "target_id": "clinicalchunk:919c35a8bd6f1bad348e2c47",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_severe-pneumonia_671a9a29",
+      "guideline_title": "Severe pneumonia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_severe-pneumonia_671a9a29",
+        "guideline_title": "Severe pneumonia",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "infections (diarrhea, ear"
+      },
+      "source_text": "infections (diarrhea, ear"
+    },
+    {
+      "id": "2cfa424291e440f0e7e85c98b75ad8babc58d3f7d36cdfaeb1df16e60eceaa88",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:919c35a8bd6f1bad348e2c47",
+      "source_label": "ClinicalChunk",
+      "target_id": "symptom:diarrhoea",
+      "target_label": "Symptom",
+      "document_id": "ICMR_STW_severe-pneumonia_671a9a29",
+      "guideline_title": "Severe pneumonia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_severe-pneumonia_671a9a29",
+        "guideline_title": "Severe pneumonia",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "infections (diarrhea, ear"
+      },
+      "source_text": "infections (diarrhea, ear"
+    },
+    {
+      "id": "7faff0b46f2f6e439b86360387968f6ac6cf43378a5c89e93c53ebdc4f5caed8",
+      "type": "HAS_SYMPTOM",
+      "source_id": "disease:severe-pneumonia-in-children",
+      "source_label": "Disease",
+      "target_id": "symptom:diarrhoea",
+      "target_label": "Symptom",
+      "document_id": "ICMR_STW_severe-pneumonia_671a9a29",
+      "guideline_title": "Severe pneumonia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_severe-pneumonia_671a9a29",
+        "guideline_title": "Severe pneumonia",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "infections (diarrhea, ear"
+      },
+      "source_text": "infections (diarrhea, ear"
+    },
+    {
+      "id": "dc6d603c4b680ad12743ad5e7b17a03c63841989cc31917c881370904ecf64f2",
+      "type": "SUPPORTED_BY",
+      "source_id": "medication:cefuroxime",
+      "source_label": "Medication",
+      "target_id": "clinicalchunk:4e63528a7ff7dfd430f8bd0e",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_severe-pneumonia_671a9a29",
+      "guideline_title": "Severe pneumonia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_severe-pneumonia_671a9a29",
+        "guideline_title": "Severe pneumonia",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Amoxiclav Cefuroxime"
+      },
+      "source_text": "Amoxiclav Cefuroxime"
+    },
+    {
+      "id": "96015f6ce92a09a647190145545af930249c5641d252628e4af9c2e10257e1b6",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:4e63528a7ff7dfd430f8bd0e",
+      "source_label": "ClinicalChunk",
+      "target_id": "medication:cefuroxime",
+      "target_label": "Medication",
+      "document_id": "ICMR_STW_severe-pneumonia_671a9a29",
+      "guideline_title": "Severe pneumonia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_severe-pneumonia_671a9a29",
+        "guideline_title": "Severe pneumonia",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Amoxiclav Cefuroxime"
+      },
+      "source_text": "Amoxiclav Cefuroxime"
+    },
+    {
+      "id": "b9f020bbaab474e5f9ed5f7e6cca7011a64fa3e2c134a7b2ab3228a2787f0460",
+      "type": "SUPPORTED_BY",
+      "source_id": "medication:cefotaxime",
+      "source_label": "Medication",
+      "target_id": "clinicalchunk:246e773e48f03c585d05de6e",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_severe-pneumonia_671a9a29",
+      "guideline_title": "Severe pneumonia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_severe-pneumonia_671a9a29",
+        "guideline_title": "Severe pneumonia",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Cefotaxime/Ceftrioxone"
+      },
+      "source_text": "Cefotaxime/Ceftrioxone"
+    },
+    {
+      "id": "9e997c7f6b1eaacf008a38af7f921e96fa6e57940f45b631c1a6131ce00a310c",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:246e773e48f03c585d05de6e",
+      "source_label": "ClinicalChunk",
+      "target_id": "medication:cefotaxime",
+      "target_label": "Medication",
+      "document_id": "ICMR_STW_severe-pneumonia_671a9a29",
+      "guideline_title": "Severe pneumonia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_severe-pneumonia_671a9a29",
+        "guideline_title": "Severe pneumonia",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Cefotaxime/Ceftrioxone"
+      },
+      "source_text": "Cefotaxime/Ceftrioxone"
+    },
+    {
+      "id": "6de4537c7f180a75c26f2017d68a64c91f8a619988efe8b8c3d6667d0168bdb1",
+      "type": "SUPPORTED_BY",
+      "source_id": "redflag:admit-or-refer-to-facility-with-following",
+      "source_label": "RedFlag",
+      "target_id": "clinicalchunk:e2f37cec8f7141debf237dcb",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_severe-pneumonia_671a9a29",
+      "guideline_title": "Severe pneumonia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_severe-pneumonia_671a9a29",
+        "guideline_title": "Severe pneumonia",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Admit or refer to facility with following:"
+      },
+      "source_text": "Admit or refer to facility with following:"
+    },
+    {
+      "id": "5e3ee12345064737fc21b0d4b2bfa404655ee6ad1bf6288d9d7c433766a6a07e",
+      "type": "HAS_RED_FLAG",
+      "source_id": "disease:severe-pneumonia-in-children",
+      "source_label": "Disease",
+      "target_id": "redflag:admit-or-refer-to-facility-with-following",
+      "target_label": "RedFlag",
+      "document_id": "ICMR_STW_severe-pneumonia_671a9a29",
+      "guideline_title": "Severe pneumonia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_severe-pneumonia_671a9a29",
+        "guideline_title": "Severe pneumonia",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Admit or refer to facility with following:"
+      },
+      "source_text": "Admit or refer to facility with following:"
+    },
+    {
+      "id": "6ef1d260b69c67812b51808e34034dd7317bc2209deb0523e320a2d885bf8478",
+      "type": "SUPPORTED_BY",
+      "source_id": "redflag:appropriate-ventilation-facility-icu-round",
+      "source_label": "RedFlag",
+      "target_id": "clinicalchunk:e2f37cec8f7141debf237dcb",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_severe-pneumonia_671a9a29",
+      "guideline_title": "Severe pneumonia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_severe-pneumonia_671a9a29",
+        "guideline_title": "Severe pneumonia",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Appropriate: ventilation facility, ICU, round"
+      },
+      "source_text": "Appropriate: ventilation facility, ICU, round"
+    },
+    {
+      "id": "8335820686595abc18396865254fec9938965207cde87f706fcbba3d9f35a31c",
+      "type": "HAS_RED_FLAG",
+      "source_id": "disease:severe-pneumonia-in-children",
+      "source_label": "Disease",
+      "target_id": "redflag:appropriate-ventilation-facility-icu-round",
+      "target_label": "RedFlag",
+      "document_id": "ICMR_STW_severe-pneumonia_671a9a29",
+      "guideline_title": "Severe pneumonia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_severe-pneumonia_671a9a29",
+        "guideline_title": "Severe pneumonia",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Appropriate: ventilation facility, ICU, round"
+      },
+      "source_text": "Appropriate: ventilation facility, ICU, round"
+    },
+    {
+      "id": "6bbdde9f72fef67836a4b1c641d3cf455d73f6cfd03d994fefd0a9007ade0259",
+      "type": "SUPPORTED_BY",
+      "source_id": "redflag:the-clock-monitoring",
+      "source_label": "RedFlag",
+      "target_id": "clinicalchunk:e2f37cec8f7141debf237dcb",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_severe-pneumonia_671a9a29",
+      "guideline_title": "Severe pneumonia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_severe-pneumonia_671a9a29",
+        "guideline_title": "Severe pneumonia",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "the clock monitoring"
+      },
+      "source_text": "the clock monitoring"
+    },
+    {
+      "id": "2a3639f0529b0cc73d2b55d45e6fe955f95c098ed3992152afe770cf4c9fe258",
+      "type": "HAS_RED_FLAG",
+      "source_id": "disease:severe-pneumonia-in-children",
+      "source_label": "Disease",
+      "target_id": "redflag:the-clock-monitoring",
+      "target_label": "RedFlag",
+      "document_id": "ICMR_STW_severe-pneumonia_671a9a29",
+      "guideline_title": "Severe pneumonia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_severe-pneumonia_671a9a29",
+        "guideline_title": "Severe pneumonia",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "the clock monitoring"
+      },
+      "source_text": "the clock monitoring"
+    },
+    {
+      "id": "44b6b86d297a5212940202b49c582406496b0d9a8f9be9167fcd3a8ea5477689",
+      "type": "SUPPORTED_BY",
+      "source_id": "redflag:if-plan-to-refer-give-first-dose-of",
+      "source_label": "RedFlag",
+      "target_id": "clinicalchunk:e2f37cec8f7141debf237dcb",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_severe-pneumonia_671a9a29",
+      "guideline_title": "Severe pneumonia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_severe-pneumonia_671a9a29",
+        "guideline_title": "Severe pneumonia",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "If plan to refer: Give first dose of"
+      },
+      "source_text": "If plan to refer: Give first dose of"
+    },
+    {
+      "id": "c6b9af260ad953ccc5faeb109c3b938ff53d74fdce059e47c03164aa7fb4f097",
+      "type": "HAS_RED_FLAG",
+      "source_id": "disease:severe-pneumonia-in-children",
+      "source_label": "Disease",
+      "target_id": "redflag:if-plan-to-refer-give-first-dose-of",
+      "target_label": "RedFlag",
+      "document_id": "ICMR_STW_severe-pneumonia_671a9a29",
+      "guideline_title": "Severe pneumonia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_severe-pneumonia_671a9a29",
+        "guideline_title": "Severe pneumonia",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "If plan to refer: Give first dose of"
+      },
+      "source_text": "If plan to refer: Give first dose of"
+    },
+    {
+      "id": "d1dceabcbee4c97323061528d9132c7bd5bb33ebe9e15642576b362ff137de2d",
+      "type": "SUPPORTED_BY",
+      "source_id": "redflag:antibiotics-arrange-transport-and-inform",
+      "source_label": "RedFlag",
+      "target_id": "clinicalchunk:e2f37cec8f7141debf237dcb",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_severe-pneumonia_671a9a29",
+      "guideline_title": "Severe pneumonia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_severe-pneumonia_671a9a29",
+        "guideline_title": "Severe pneumonia",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "antibiotics, arrange transport and inform"
+      },
+      "source_text": "antibiotics, arrange transport and inform"
+    },
+    {
+      "id": "c4ce03274b98767f748eff104667a5e7e62d6eb2ca6a1f9a6c75489622311a39",
+      "type": "HAS_RED_FLAG",
+      "source_id": "disease:severe-pneumonia-in-children",
+      "source_label": "Disease",
+      "target_id": "redflag:antibiotics-arrange-transport-and-inform",
+      "target_label": "RedFlag",
+      "document_id": "ICMR_STW_severe-pneumonia_671a9a29",
+      "guideline_title": "Severe pneumonia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_severe-pneumonia_671a9a29",
+        "guideline_title": "Severe pneumonia",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "antibiotics, arrange transport and inform"
+      },
+      "source_text": "antibiotics, arrange transport and inform"
+    },
+    {
+      "id": "34d3813dc9a4197dd41b5a2301b1c085fa9da0d2309a062ef571eabdb78d05c0",
+      "type": "SUPPORTED_BY",
+      "source_id": "redflag:to-the-referral-centre",
+      "source_label": "RedFlag",
+      "target_id": "clinicalchunk:e2f37cec8f7141debf237dcb",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_severe-pneumonia_671a9a29",
+      "guideline_title": "Severe pneumonia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_severe-pneumonia_671a9a29",
+        "guideline_title": "Severe pneumonia",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "to the referral centre."
+      },
+      "source_text": "to the referral centre."
+    },
+    {
+      "id": "4c1ac4125d6f9f9de0899a06a74fb6aa1494d391272b1e3c435784f07e602c2a",
+      "type": "HAS_RED_FLAG",
+      "source_id": "disease:severe-pneumonia-in-children",
+      "source_label": "Disease",
+      "target_id": "redflag:to-the-referral-centre",
+      "target_label": "RedFlag",
+      "document_id": "ICMR_STW_severe-pneumonia_671a9a29",
+      "guideline_title": "Severe pneumonia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_severe-pneumonia_671a9a29",
+        "guideline_title": "Severe pneumonia",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "to the referral centre."
+      },
+      "source_text": "to the referral centre."
+    },
+    {
+      "id": "a35a6bd8027357c47904f82c13c2c8173710e19a68a76a45324082831f3a2ba8",
+      "type": "SUPPORTED_BY",
+      "source_id": "redflag:specifically-for-defining",
+      "source_label": "RedFlag",
+      "target_id": "clinicalchunk:4b46b730425c7f9d7f69158b",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_severe-pneumonia_671a9a29",
+      "guideline_title": "Severe pneumonia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_severe-pneumonia_671a9a29",
+        "guideline_title": "Severe pneumonia",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Specifically for defining"
+      },
+      "source_text": "Specifically for defining"
+    },
+    {
+      "id": "350ce4d4c49e7f58b6a5f3580468be34936fc0062f47f74024d065cb31f18aa2",
+      "type": "HAS_RED_FLAG",
+      "source_id": "disease:severe-pneumonia-in-children",
+      "source_label": "Disease",
+      "target_id": "redflag:specifically-for-defining",
+      "target_label": "RedFlag",
+      "document_id": "ICMR_STW_severe-pneumonia_671a9a29",
+      "guideline_title": "Severe pneumonia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_severe-pneumonia_671a9a29",
+        "guideline_title": "Severe pneumonia",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Specifically for defining"
+      },
+      "source_text": "Specifically for defining"
+    },
+    {
+      "id": "9495baf4344de808386e550cec7adfc6894096fe49a5d8ccb9c45846e513f0b0",
+      "type": "SUPPORTED_BY",
+      "source_id": "redflag:severe-acute-malnutrition",
+      "source_label": "RedFlag",
+      "target_id": "clinicalchunk:4b46b730425c7f9d7f69158b",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_severe-pneumonia_671a9a29",
+      "guideline_title": "Severe pneumonia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_severe-pneumonia_671a9a29",
+        "guideline_title": "Severe pneumonia",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Severe Acute Malnutrition"
+      },
+      "source_text": "Severe Acute Malnutrition"
+    },
+    {
+      "id": "6c79bb2388644d9e86c666eccbc133b2c6a8fc7fe6e93f3794991e5d2ae05503",
+      "type": "HAS_RED_FLAG",
+      "source_id": "disease:severe-pneumonia-in-children",
+      "source_label": "Disease",
+      "target_id": "redflag:severe-acute-malnutrition",
+      "target_label": "RedFlag",
+      "document_id": "ICMR_STW_severe-pneumonia_671a9a29",
+      "guideline_title": "Severe pneumonia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_severe-pneumonia_671a9a29",
+        "guideline_title": "Severe pneumonia",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Severe Acute Malnutrition"
+      },
+      "source_text": "Severe Acute Malnutrition"
+    },
+    {
+      "id": "96641efb1f1a3d11b79d94ddbbf0224b71c78013213a10348469c35bb1b8928a",
+      "type": "SUPPORTED_BY",
+      "source_id": "redflag:irregular-or-gasping-respiration",
+      "source_label": "RedFlag",
+      "target_id": "clinicalchunk:4b46b730425c7f9d7f69158b",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_severe-pneumonia_671a9a29",
+      "guideline_title": "Severe pneumonia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_severe-pneumonia_671a9a29",
+        "guideline_title": "Severe pneumonia",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Irregular or gasping respiration,"
+      },
+      "source_text": "Irregular or gasping respiration,"
+    },
+    {
+      "id": "938f786a1c214a1ce6091ede334ae7ff3564b977d68707222303afbcffde1ebd",
+      "type": "HAS_RED_FLAG",
+      "source_id": "disease:severe-pneumonia-in-children",
+      "source_label": "Disease",
+      "target_id": "redflag:irregular-or-gasping-respiration",
+      "target_label": "RedFlag",
+      "document_id": "ICMR_STW_severe-pneumonia_671a9a29",
+      "guideline_title": "Severe pneumonia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_severe-pneumonia_671a9a29",
+        "guideline_title": "Severe pneumonia",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Irregular or gasping respiration,"
+      },
+      "source_text": "Irregular or gasping respiration,"
+    },
+    {
+      "id": "b2ecd956981ec49a747e776748bfe750ceb3b5e5884d6dbd4643b53bfabb5a87",
+      "type": "SUPPORTED_BY",
+      "source_id": "redflag:cold-extremities-altered",
+      "source_label": "RedFlag",
+      "target_id": "clinicalchunk:4b46b730425c7f9d7f69158b",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_severe-pneumonia_671a9a29",
+      "guideline_title": "Severe pneumonia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_severe-pneumonia_671a9a29",
+        "guideline_title": "Severe pneumonia",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "cold extremities, altered"
+      },
+      "source_text": "cold extremities, altered"
+    },
+    {
+      "id": "6de5f6e7de1bbaa8161cf7f209dbe8e4359fe447e9604b3ade8409a85400d5ad",
+      "type": "HAS_RED_FLAG",
+      "source_id": "disease:severe-pneumonia-in-children",
+      "source_label": "Disease",
+      "target_id": "redflag:cold-extremities-altered",
+      "target_label": "RedFlag",
+      "document_id": "ICMR_STW_severe-pneumonia_671a9a29",
+      "guideline_title": "Severe pneumonia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_severe-pneumonia_671a9a29",
+        "guideline_title": "Severe pneumonia",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "cold extremities, altered"
+      },
+      "source_text": "cold extremities, altered"
+    },
+    {
+      "id": "65c692b5554f5effded9fb82853e1434c19efbdb6074876d8d232a72095dbec5",
+      "type": "SUPPORTED_BY",
+      "source_id": "redflag:sensorium-cyanosis",
+      "source_label": "RedFlag",
+      "target_id": "clinicalchunk:4b46b730425c7f9d7f69158b",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_severe-pneumonia_671a9a29",
+      "guideline_title": "Severe pneumonia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_severe-pneumonia_671a9a29",
+        "guideline_title": "Severe pneumonia",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "sensorium, cyanosis."
+      },
+      "source_text": "sensorium, cyanosis."
+    },
+    {
+      "id": "a115e83c69718ec411ca9a660a5f18d65b384771e203f4bf9e2b162210454830",
+      "type": "HAS_RED_FLAG",
+      "source_id": "disease:severe-pneumonia-in-children",
+      "source_label": "Disease",
+      "target_id": "redflag:sensorium-cyanosis",
+      "target_label": "RedFlag",
+      "document_id": "ICMR_STW_severe-pneumonia_671a9a29",
+      "guideline_title": "Severe pneumonia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_severe-pneumonia_671a9a29",
+        "guideline_title": "Severe pneumonia",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "sensorium, cyanosis."
+      },
+      "source_text": "sensorium, cyanosis."
+    },
+    {
+      "id": "910d2c2188b54c633b6ac7b2fc6eaece9e788573c193192e8e0658c23e62efed",
+      "type": "SUPPORTED_BY",
+      "source_id": "redflag:no-red-flag-signs",
+      "source_label": "RedFlag",
+      "target_id": "clinicalchunk:4b46b730425c7f9d7f69158b",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_severe-pneumonia_671a9a29",
+      "guideline_title": "Severe pneumonia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_severe-pneumonia_671a9a29",
+        "guideline_title": "Severe pneumonia",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "No red flag signs"
+      },
+      "source_text": "No red flag signs"
+    },
+    {
+      "id": "d2eed5adb6ae5ebeadeae7dcc1f93ceef73309c270595d86960448af0ebab67b",
+      "type": "HAS_RED_FLAG",
+      "source_id": "disease:severe-pneumonia-in-children",
+      "source_label": "Disease",
+      "target_id": "redflag:no-red-flag-signs",
+      "target_label": "RedFlag",
+      "document_id": "ICMR_STW_severe-pneumonia_671a9a29",
+      "guideline_title": "Severe pneumonia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_severe-pneumonia_671a9a29",
+        "guideline_title": "Severe pneumonia",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "No red flag signs"
+      },
+      "source_text": "No red flag signs"
+    },
+    {
+      "id": "d35cc9f092c042b132cb4f8ad7d661673327662f0970d96f3b74563dfac3b928",
+      "type": "SUPPORTED_BY",
+      "source_id": "referralcriteria:admit-or-refer-to-facility-with-following",
+      "source_label": "ReferralCriteria",
+      "target_id": "clinicalchunk:e2f37cec8f7141debf237dcb",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_severe-pneumonia_671a9a29",
+      "guideline_title": "Severe pneumonia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_severe-pneumonia_671a9a29",
+        "guideline_title": "Severe pneumonia",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Admit or refer to facility with following:"
+      },
+      "source_text": "Admit or refer to facility with following:"
+    },
+    {
+      "id": "44cffcab546b1ef58c883c68072585e5d0db670efea14e15cb5deef5e4522a60",
+      "type": "REFER_IF",
+      "source_id": "disease:severe-pneumonia-in-children",
+      "source_label": "Disease",
+      "target_id": "referralcriteria:admit-or-refer-to-facility-with-following",
+      "target_label": "ReferralCriteria",
+      "document_id": "ICMR_STW_severe-pneumonia_671a9a29",
+      "guideline_title": "Severe pneumonia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_severe-pneumonia_671a9a29",
+        "guideline_title": "Severe pneumonia",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Admit or refer to facility with following:"
+      },
+      "source_text": "Admit or refer to facility with following:"
+    },
+    {
+      "id": "95db8d849a61f778c55a5769d3d6e5e3a8f6d86381eb6a681dbf1329e27947a7",
+      "type": "SUPPORTED_BY",
+      "source_id": "referralcriteria:admit-or-refer-to-a-facility-with",
+      "source_label": "ReferralCriteria",
+      "target_id": "clinicalchunk:4b46b730425c7f9d7f69158b",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_severe-pneumonia_671a9a29",
+      "guideline_title": "Severe pneumonia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_severe-pneumonia_671a9a29",
+        "guideline_title": "Severe pneumonia",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Admit or refer to a facility with"
+      },
+      "source_text": "Admit or refer to a facility with"
+    },
+    {
+      "id": "458b829762a3d662a54ea99b068aa6b853d5f8668dea608801c8a3c938bc6a89",
+      "type": "REFER_IF",
+      "source_id": "disease:severe-pneumonia-in-children",
+      "source_label": "Disease",
+      "target_id": "referralcriteria:admit-or-refer-to-a-facility-with",
+      "target_label": "ReferralCriteria",
+      "document_id": "ICMR_STW_severe-pneumonia_671a9a29",
+      "guideline_title": "Severe pneumonia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_severe-pneumonia_671a9a29",
+        "guideline_title": "Severe pneumonia",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Admit or refer to a facility with"
+      },
+      "source_text": "Admit or refer to a facility with"
+    },
+    {
+      "id": "e4cfe576c8f92a37da7fe29f30030c29f255beeccebdf651b01c62b7c8c9b38e",
+      "type": "SUPPORTED_BY",
+      "source_id": "referralcriteria:higher-centers",
+      "source_label": "ReferralCriteria",
+      "target_id": "clinicalchunk:0e6ea29b1f9664e20f4bf45c",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_severe-pneumonia_671a9a29",
+      "guideline_title": "Severe pneumonia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_severe-pneumonia_671a9a29",
+        "guideline_title": "Severe pneumonia",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "HIGHER CENTERS?"
+      },
+      "source_text": "HIGHER CENTERS?"
+    },
+    {
+      "id": "a254030e748fa84ec20c42aefcf7b22d034f688782b974781bf3c627841ca6ff",
+      "type": "REFER_IF",
+      "source_id": "disease:severe-pneumonia-in-children",
+      "source_label": "Disease",
+      "target_id": "referralcriteria:higher-centers",
+      "target_label": "ReferralCriteria",
+      "document_id": "ICMR_STW_severe-pneumonia_671a9a29",
+      "guideline_title": "Severe pneumonia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_severe-pneumonia_671a9a29",
+        "guideline_title": "Severe pneumonia",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "HIGHER CENTERS?"
+      },
+      "source_text": "HIGHER CENTERS?"
+    },
+    {
+      "id": "48d6992054df6ed11d7beb75cb647a6c2ae61262ef21c296c9dfcff6584906ec",
+      "type": "SUPPORTED_BY",
+      "source_id": "referralcriteria:facilities-as-described",
+      "source_label": "ReferralCriteria",
+      "target_id": "clinicalchunk:0e6ea29b1f9664e20f4bf45c",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_severe-pneumonia_671a9a29",
+      "guideline_title": "Severe pneumonia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_severe-pneumonia_671a9a29",
+        "guideline_title": "Severe pneumonia",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Facilities (as described"
+      },
+      "source_text": "Facilities (as described"
+    },
+    {
+      "id": "9bac2681056464986f1d16adb7e3e7c1cc06cea8a3099ad18c3e1ae3300d409b",
+      "type": "REFER_IF",
+      "source_id": "disease:severe-pneumonia-in-children",
+      "source_label": "Disease",
+      "target_id": "referralcriteria:facilities-as-described",
+      "target_label": "ReferralCriteria",
+      "document_id": "ICMR_STW_severe-pneumonia_671a9a29",
+      "guideline_title": "Severe pneumonia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_severe-pneumonia_671a9a29",
+        "guideline_title": "Severe pneumonia",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Facilities (as described"
+      },
+      "source_text": "Facilities (as described"
+    },
+    {
+      "id": "4e927fed12551d51aea56cbe3bbbae32701a5f052fea5d11af15c5309b44e380",
+      "type": "SUPPORTED_BY",
+      "source_id": "referralcriteria:above-for-treatment-or",
+      "source_label": "ReferralCriteria",
+      "target_id": "clinicalchunk:0e6ea29b1f9664e20f4bf45c",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_severe-pneumonia_671a9a29",
+      "guideline_title": "Severe pneumonia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_severe-pneumonia_671a9a29",
+        "guideline_title": "Severe pneumonia",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "above) for treatment or"
+      },
+      "source_text": "above) for treatment or"
+    },
+    {
+      "id": "8aad28b55bcb79b9103857392f34f29ead06d22fd41b73dad78ebbce51fe7ada",
+      "type": "REFER_IF",
+      "source_id": "disease:severe-pneumonia-in-children",
+      "source_label": "Disease",
+      "target_id": "referralcriteria:above-for-treatment-or",
+      "target_label": "ReferralCriteria",
+      "document_id": "ICMR_STW_severe-pneumonia_671a9a29",
+      "guideline_title": "Severe pneumonia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_severe-pneumonia_671a9a29",
+        "guideline_title": "Severe pneumonia",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "above) for treatment or"
+      },
+      "source_text": "above) for treatment or"
+    },
+    {
+      "id": "f6afbfbec6e0d09edf161020f4c08ee3940588d2bacdb8c7056cc4205ccf9c85",
+      "type": "SUPPORTED_BY",
+      "source_id": "referralcriteria:complications-if",
+      "source_label": "ReferralCriteria",
+      "target_id": "clinicalchunk:0e6ea29b1f9664e20f4bf45c",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_severe-pneumonia_671a9a29",
+      "guideline_title": "Severe pneumonia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_severe-pneumonia_671a9a29",
+        "guideline_title": "Severe pneumonia",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "complications (if"
+      },
+      "source_text": "complications (if"
+    },
+    {
+      "id": "2f7094075330c5e9833ced5d9c98bdd2f2cb5d7972ba0c0e44d1968a70c6ec35",
+      "type": "REFER_IF",
+      "source_id": "disease:severe-pneumonia-in-children",
+      "source_label": "Disease",
+      "target_id": "referralcriteria:complications-if",
+      "target_label": "ReferralCriteria",
+      "document_id": "ICMR_STW_severe-pneumonia_671a9a29",
+      "guideline_title": "Severe pneumonia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_severe-pneumonia_671a9a29",
+        "guideline_title": "Severe pneumonia",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "complications (if"
+      },
+      "source_text": "complications (if"
+    },
+    {
+      "id": "d27f6140a09d55cb24a15f5532c4899150ecafc8cd2a620b0236f995d4cf2ae7",
+      "type": "SUPPORTED_BY",
+      "source_id": "referralcriteria:develops-are-not",
+      "source_label": "ReferralCriteria",
+      "target_id": "clinicalchunk:0e6ea29b1f9664e20f4bf45c",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_severe-pneumonia_671a9a29",
+      "guideline_title": "Severe pneumonia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_severe-pneumonia_671a9a29",
+        "guideline_title": "Severe pneumonia",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "develops) are not"
+      },
+      "source_text": "develops) are not"
+    },
+    {
+      "id": "96992a79160d204d0d55ab978a8a0f10adb0751f5fe7b941296e2132217517bb",
+      "type": "REFER_IF",
+      "source_id": "disease:severe-pneumonia-in-children",
+      "source_label": "Disease",
+      "target_id": "referralcriteria:develops-are-not",
+      "target_label": "ReferralCriteria",
+      "document_id": "ICMR_STW_severe-pneumonia_671a9a29",
+      "guideline_title": "Severe pneumonia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_severe-pneumonia_671a9a29",
+        "guideline_title": "Severe pneumonia",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "develops) are not"
+      },
+      "source_text": "develops) are not"
+    },
+    {
+      "id": "2dea94262d4ba84ccc011188580cbb803a1aad4b4639f0645c723ba2635b8615",
+      "type": "SUPPORTED_BY",
+      "source_id": "referralcriteria:available-suspecting",
+      "source_label": "ReferralCriteria",
+      "target_id": "clinicalchunk:0e6ea29b1f9664e20f4bf45c",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_severe-pneumonia_671a9a29",
+      "guideline_title": "Severe pneumonia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_severe-pneumonia_671a9a29",
+        "guideline_title": "Severe pneumonia",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "available, suspecting"
+      },
+      "source_text": "available, suspecting"
+    },
+    {
+      "id": "8a867b19f2083d2084762b3e45b98e7ea5b7ef4fc97b3cdfb51c03e6fe91e38b",
+      "type": "REFER_IF",
+      "source_id": "disease:severe-pneumonia-in-children",
+      "source_label": "Disease",
+      "target_id": "referralcriteria:available-suspecting",
+      "target_label": "ReferralCriteria",
+      "document_id": "ICMR_STW_severe-pneumonia_671a9a29",
+      "guideline_title": "Severe pneumonia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_severe-pneumonia_671a9a29",
+        "guideline_title": "Severe pneumonia",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "available, suspecting"
+      },
+      "source_text": "available, suspecting"
+    },
+    {
+      "id": "7679f60e3d4b781a24736c871c6d9a965247ac0ffcd4691df1a1da7ef3a26106",
+      "type": "SUPPORTED_BY",
+      "source_id": "referralcriteria:chronic-respiratory",
+      "source_label": "ReferralCriteria",
+      "target_id": "clinicalchunk:0e6ea29b1f9664e20f4bf45c",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_severe-pneumonia_671a9a29",
+      "guideline_title": "Severe pneumonia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_severe-pneumonia_671a9a29",
+        "guideline_title": "Severe pneumonia",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "chronic respiratory"
+      },
+      "source_text": "chronic respiratory"
+    },
+    {
+      "id": "58f222387894d6ba848ab68cb55ba6e37ff4f8724a35061046cfe3e31a6a56a1",
+      "type": "REFER_IF",
+      "source_id": "disease:severe-pneumonia-in-children",
+      "source_label": "Disease",
+      "target_id": "referralcriteria:chronic-respiratory",
+      "target_label": "ReferralCriteria",
+      "document_id": "ICMR_STW_severe-pneumonia_671a9a29",
+      "guideline_title": "Severe pneumonia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_severe-pneumonia_671a9a29",
+        "guideline_title": "Severe pneumonia",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "chronic respiratory"
+      },
+      "source_text": "chronic respiratory"
+    }
+  ]
+}

@@ -1,0 +1,1431 @@
+{
+  "document_id": "ICMR_STW_acute-scrotum_6e0cb369",
+  "guideline_title": "Acute Scrotum",
+  "source_checksum": "5f6f646e0a8275272eb0f02df62e70e73b95cc4326f4a91a66b11a5f0f5b0121",
+  "extraction_method": "rule_nlp_extracted",
+  "node_count": 24,
+  "relationship_count": 45,
+  "nodes": [
+    {
+      "id": "guideline:acute-scrotum",
+      "label": "Guideline",
+      "name": "Acute Scrotum",
+      "document_id": "ICMR_STW_acute-scrotum_6e0cb369",
+      "guideline_title": "Acute Scrotum",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_acute-scrotum_6e0cb369",
+          "guideline_title": "Acute Scrotum",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Acute Scrotum"
+        }
+      ],
+      "properties": {
+        "source_url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1726569369_acute_scrotum_in_children.pdf",
+        "original_filename": "ICMR_STW_acute-scrotum_6e0cb369.pdf",
+        "specialty": "Paediatric Surgery"
+      }
+    },
+    {
+      "id": "organization:department-of-health-research",
+      "label": "Organization",
+      "name": "Department of Health Research",
+      "document_id": "ICMR_STW_acute-scrotum_6e0cb369",
+      "guideline_title": "Acute Scrotum",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_acute-scrotum_6e0cb369",
+          "guideline_title": "Acute Scrotum",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "©Department of Health Research, Ministry of Health & Family Welfare, Government of India."
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "disease:acute-scrotum-in-children",
+      "label": "Disease",
+      "name": "ACUTE SCROTUM IN CHILDREN",
+      "document_id": "ICMR_STW_acute-scrotum_6e0cb369",
+      "guideline_title": "Acute Scrotum",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_acute-scrotum_6e0cb369",
+          "guideline_title": "Acute Scrotum",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "ACUTE SCROTUM IN CHILDREN"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "workflow:acute-scrotum-in-children",
+      "label": "Workflow",
+      "name": "ACUTE SCROTUM IN CHILDREN",
+      "document_id": "ICMR_STW_acute-scrotum_6e0cb369",
+      "guideline_title": "Acute Scrotum",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_acute-scrotum_6e0cb369",
+          "guideline_title": "Acute Scrotum",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "ACUTE SCROTUM IN CHILDREN"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "specialty:pediatrics",
+      "label": "Specialty",
+      "name": "Pediatrics",
+      "document_id": "ICMR_STW_acute-scrotum_6e0cb369",
+      "guideline_title": "Acute Scrotum",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_acute-scrotum_6e0cb369",
+          "guideline_title": "Acute Scrotum",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "ACUTE SCROTUM IN CHILDREN"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "section:acute-scrotum-in-children-symptoms",
+      "label": "Section",
+      "name": "ACUTE SCROTUM IN CHILDREN — Symptoms",
+      "document_id": "ICMR_STW_acute-scrotum_6e0cb369",
+      "guideline_title": "Acute Scrotum",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_acute-scrotum_6e0cb369",
+          "guideline_title": "Acute Scrotum",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "symptoms"
+        }
+      ],
+      "properties": {
+        "section_type": "Symptoms"
+      }
+    },
+    {
+      "id": "section:acute-scrotum-in-children-investigations",
+      "label": "Section",
+      "name": "ACUTE SCROTUM IN CHILDREN — Investigations",
+      "document_id": "ICMR_STW_acute-scrotum_6e0cb369",
+      "guideline_title": "Acute Scrotum",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_acute-scrotum_6e0cb369",
+          "guideline_title": "Acute Scrotum",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "INVESTIGATIONS"
+        }
+      ],
+      "properties": {
+        "section_type": "Investigations"
+      }
+    },
+    {
+      "id": "section:acute-scrotum-in-children-treatment",
+      "label": "Section",
+      "name": "ACUTE SCROTUM IN CHILDREN — Treatment",
+      "document_id": "ICMR_STW_acute-scrotum_6e0cb369",
+      "guideline_title": "Acute Scrotum",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_acute-scrotum_6e0cb369",
+          "guideline_title": "Acute Scrotum",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "TREATMENT"
+        },
+        {
+          "document_id": "ICMR_STW_acute-scrotum_6e0cb369",
+          "guideline_title": "Acute Scrotum",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "treatment"
+        }
+      ],
+      "properties": {
+        "section_type": "Treatment"
+      }
+    },
+    {
+      "id": "clinicalchunk:a7a073685938d6226ecf2d12",
+      "label": "ClinicalChunk",
+      "name": "Standard Treatment Workflow (STW) ACUTE SCROTUM IN CHILDREN ICD-10-N50.8 KEEP A HIGH THRESHOLD FOR INVASIVE PROCEDURES REFERENCES DEFINITION Acute painful swelling of the scrotum or its contents. Accompanied by local signs and general symptoms DIFFERENTIAL DIAGNOSIS OF ACUTE SCROTUM PATHOLOGY FREQUENCY AGE AT REPRESENTATION Extravaginal torsion of testis Intravaginal torsion of testis Testicular appendage torsion Uncommon Uncommon Uncommon Uncommon Common Very Common Rare Rare Rare Epididymitis/ Epididymo-orchitis Mumps orchitis Idiopathic scrotal edema Fat necrosis of scrotum Perinatal period Anytime, peak at 13-16 yrs Anytime, peak at 11 yrs 0-6 months Only after puberty 5-15 yrs 0-5 yrs 1. Cavusoglu YH, et al. Acute scrotum - etiology and management. Ind J Pediatr 2005;72:201. 2. McAndrew HF et al. The incidence and investigation of acute scrotal problems in children. Pediatr Surg Int",
+      "document_id": "ICMR_STW_acute-scrotum_6e0cb369",
+      "guideline_title": "Acute Scrotum",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_acute-scrotum_6e0cb369",
+          "guideline_title": "Acute Scrotum",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Standard Treatment Workﬂow (STW) ACUTE SCROTUM IN CHILDREN ICD-10-N50.8 KEEP A HIGH THRESHOLD FOR INVASIVE PROCEDURES REFERENCES DEFINITION Acute painful swelling of the scrotum or its contents. Accompanied by local signs and general symptoms DIFFERENTIAL DIAGNOSIS OF ACUTE SCROTUM PATHOLOGY FREQUENCY AGE AT REPRESENTATION Extravaginal torsion of testis Intravaginal torsion of testis Testicular appendage torsion Uncommon Uncommon Uncommon Uncommon Common Very Common Rare Rare Rare Epididymitis/ "
+        }
+      ],
+      "properties": {
+        "text": "Standard Treatment Workﬂow (STW) ACUTE SCROTUM IN CHILDREN ICD-10-N50.8 KEEP A HIGH THRESHOLD FOR INVASIVE PROCEDURES REFERENCES DEFINITION Acute painful swelling of the scrotum or its contents. Accompanied by local signs and general symptoms DIFFERENTIAL DIAGNOSIS OF ACUTE SCROTUM PATHOLOGY FREQUENCY AGE AT REPRESENTATION Extravaginal torsion of testis Intravaginal torsion of testis Testicular appendage torsion Uncommon Uncommon Uncommon Uncommon Common Very Common Rare Rare Rare Epididymitis/ Epididymo-orchitis Mumps orchitis Idiopathic scrotal edema Fat necrosis of scrotum Perinatal period Anytime, peak at 13-16 yrs Anytime, peak at 11 yrs 0-6 months Only after puberty 5-15 yrs 0-5 yrs 1. Cavusoglu YH, et al. Acute scrotum - etiology and management. Ind J Pediatr 2005;72:201. 2. McAndrew HF et al. The incidence and investigation of acute scrotal problems in children. Pediatr Surg Int",
+        "status": "extracted"
+      }
+    },
+    {
+      "id": "clinicalchunk:74f8acb3cc49dd13d127c2a8",
+      "label": "ClinicalChunk",
+      "name": "2002;18:435. 3. Tekgul S, Dogan HS, Hoebeke P et al. EAU guidelines on Pediatric Urol. 2016;3.4:19-21. 4-10 yrs Henoch Schonlein Purpura Testicular Trauma Anytime, common in 5-15 yrs DIFFERENTIATING CLINICAL FEATURES Acute scrotum TORSION TESTIS • Sudden onset of pain in testis, lower abdomen or groin • Associated with nausea and vomiting • Local palpation – Very painful • Hemiscrotum - Red and edematous , bluish discoloration (Infarction of testis) • Transverse lie of testis • Absent cremastric reflex TORSION OF TESTICULAR APPENDAGE • Sudden onset pain but of less severe degree. • A bluish black spot (blue-dot) seen at the upper pole of the testis through the skin • Palpation of the testis less painful EPIDIDYMITIS/EPIDIDYMO-ORCHITIS • Inflammatory condition of the scrotum • Epididymis alone is usually affected before puberty (0-6 months) • Epididymo-orchitis is more common after puberty",
+      "document_id": "ICMR_STW_acute-scrotum_6e0cb369",
+      "guideline_title": "Acute Scrotum",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_acute-scrotum_6e0cb369",
+          "guideline_title": "Acute Scrotum",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "2002;18:435. 3. Tekgul S, Dogan HS, Hoebeke P et al. EAU guidelines on Pediatric Urol. 2016;3.4:19-21. 4-10 yrs Henoch Schonlein Purpura Testicular Trauma Anytime, common in 5-15 yrs DIFFERENTIATING CLINICAL FEATURES Acute scrotum TORSION TESTIS • Sudden onset of pain in testis, lower abdomen or groin • Associated with nausea and vomiting • Local palpation – Very painful • Hemiscrotum - Red and edematous , bluish discoloration (Infarction of testis) • Transverse lie of testis • Absent cremastric"
+        }
+      ],
+      "properties": {
+        "text": "2002;18:435. 3. Tekgul S, Dogan HS, Hoebeke P et al. EAU guidelines on Pediatric Urol. 2016;3.4:19-21. 4-10 yrs Henoch Schonlein Purpura Testicular Trauma Anytime, common in 5-15 yrs DIFFERENTIATING CLINICAL FEATURES Acute scrotum TORSION TESTIS • Sudden onset of pain in testis, lower abdomen or groin • Associated with nausea and vomiting • Local palpation – Very painful • Hemiscrotum - Red and edematous , bluish discoloration (Infarction of testis) • Transverse lie of testis • Absent cremastric reﬂex TORSION OF TESTICULAR APPENDAGE • Sudden onset pain but of less severe degree. • A bluish black spot (blue-dot) seen at the upper pole of the testis through the skin • Palpation of the testis less painful EPIDIDYMITIS/EPIDIDYMO-ORCHITIS • Inﬂammatory condition of the scrotum • Epididymis alone is usually affected before puberty (0-6 months) • Epididymo-orchitis is more common after puberty",
+        "status": "extracted"
+      }
+    },
+    {
+      "id": "clinicalchunk:5c63e9fc6ff93c0a9635efd6",
+      "label": "ClinicalChunk",
+      "name": "• History suggestive of -Urinary tract abnormalities or urethral instrumentation • Infecting organism - Usually Escherichia coli MUMPS ORCHITIS • Affects post- pubertal testis IDIOPATHIC SCROTAL EDEMA • Confused with torsion of testis or its appendages • Edema of scrotum with spread to or from inguinal region, penis, or perineum • Cause of edema - may be bacterial cellulitis or a topical allergy FAT NECROSIS • Sudden appearance of tender bilateral lumps in scrotal skin • Affected boys are often obese • History of swimming in cold water HENOCH SCHONLEIN PURPURA • Present with signs of acute scrotal swelling • Before or after other systemic signs and symptoms • Most commonly bilateral and rarely painful INVESTIGATIONS TREATMENT TESTICULAR TORSION • Immediate scrotal exploration in golden window of 4-8 hours if investigative facilities not available • Clinical exploration if bell clapper de",
+      "document_id": "ICMR_STW_acute-scrotum_6e0cb369",
+      "guideline_title": "Acute Scrotum",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_acute-scrotum_6e0cb369",
+          "guideline_title": "Acute Scrotum",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "• History suggestive of -Urinary tract abnormalities or urethral instrumentation • Infecting organism - Usually Escherichia coli MUMPS ORCHITIS • Affects post- pubertal testis IDIOPATHIC SCROTAL EDEMA • Confused with torsion of testis or its appendages • Edema of scrotum with spread to or from inguinal region, penis, or perineum • Cause of edema - may be bacterial cellulitis or a topical allergy FAT NECROSIS • Sudden appearance of tender bilateral lumps in scrotal skin • Affected boys are often "
+        }
+      ],
+      "properties": {
+        "text": "• History suggestive of -Urinary tract abnormalities or urethral instrumentation • Infecting organism - Usually Escherichia coli MUMPS ORCHITIS • Affects post- pubertal testis IDIOPATHIC SCROTAL EDEMA • Confused with torsion of testis or its appendages • Edema of scrotum with spread to or from inguinal region, penis, or perineum • Cause of edema - may be bacterial cellulitis or a topical allergy FAT NECROSIS • Sudden appearance of tender bilateral lumps in scrotal skin • Affected boys are often obese • History of swimming in cold water HENOCH SCHONLEIN PURPURA • Present with signs of acute scrotal swelling • Before or after other systemic signs and symptoms • Most commonly bilateral and rarely painful INVESTIGATIONS TREATMENT TESTICULAR TORSION • Immediate scrotal exploration in golden window of 4-8 hours if investigative facilities not available • Clinical exploration if bell clapper de",
+        "status": "extracted"
+      }
+    },
+    {
+      "id": "clinicalchunk:4f9ba6f4b27c35b243a9e5b4",
+      "label": "ClinicalChunk",
+      "name": "formity seen • Contralateral orchiopexy if bell clapper anomaly on affected side • Orchidectomy preferable in older children if other testis is normal • Refer if no surgical facility available • testicular prosthesis at a later date TORSION OF TESTICULAR APPENDAGE • Restricted activity • Warm compression • Anti inflammatory drugs • If not differentiable from torsion testis- Exploration and excision of necrotic appendage IDIOPATHIC SCROTAL EDEMA • Anti-histaminics • Topical corticosteroids HENOCH-SCHONLEIN PURPURA • Supportive treatment • Rarely systemic corticosteroids TESTICULAR INJURY • Mostly supportive • Surgery if large hematoma/ tunica albuginea rupture on USG PAINFUL SCROTAL SWELLING - DECISION TREE ONSET FOCAL TENDERNESS, BLUE DOT SIGN INVOLVING PERINEAL/ INGUINAL REGION YES YES NO NO TESTICULAR APPENDAGE TORSION TESTICULAR TORSION IDIOPATHIC SCROTAL EDEMA EPIDIDYMITIS This STW ha",
+      "document_id": "ICMR_STW_acute-scrotum_6e0cb369",
+      "guideline_title": "Acute Scrotum",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_acute-scrotum_6e0cb369",
+          "guideline_title": "Acute Scrotum",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "formity seen • Contralateral orchiopexy if bell clapper anomaly on affected side • Orchidectomy preferable in older children if other testis is normal • Refer if no surgical facility available • testicular prosthesis at a later date TORSION OF TESTICULAR APPENDAGE • Restricted activity • Warm compression • Anti inﬂammatory drugs • If not differentiable from torsion testis- Exploration and excision of necrotic appendage IDIOPATHIC SCROTAL EDEMA • Anti-histaminics • Topical corticosteroids HENOCH-"
+        }
+      ],
+      "properties": {
+        "text": "formity seen • Contralateral orchiopexy if bell clapper anomaly on affected side • Orchidectomy preferable in older children if other testis is normal • Refer if no surgical facility available • testicular prosthesis at a later date TORSION OF TESTICULAR APPENDAGE • Restricted activity • Warm compression • Anti inﬂammatory drugs • If not differentiable from torsion testis- Exploration and excision of necrotic appendage IDIOPATHIC SCROTAL EDEMA • Anti-histaminics • Topical corticosteroids HENOCH-SCHONLEIN PURPURA • Supportive treatment • Rarely systemic corticosteroids TESTICULAR INJURY • Mostly supportive • Surgery if large hematoma/ tunica albuginea rupture on USG PAINFUL SCROTAL SWELLING - DECISION TREE ONSET FOCAL TENDERNESS, BLUE DOT SIGN INVOLVING PERINEAL/ INGUINAL REGION YES YES NO NO TESTICULAR APPENDAGE TORSION TESTICULAR TORSION IDIOPATHIC SCROTAL EDEMA EPIDIDYMITIS This STW ha",
+        "status": "extracted"
+      }
+    },
+    {
+      "id": "clinicalchunk:958dde2fc55e6ddda44b943d",
+      "label": "ClinicalChunk",
+      "name": "s been prepared by national experts of India with feasibility considerations for various levels of healthcare system in the country. These broad guidelines are advisory, and are based on expert opinions and available scientific evidence. There may be variations in the management of an individual patient based on his/her specific condition, as decided by the treating physician. There will be no indemnity for direct or indirect consequences. Kindly visit the website of DHR for more information: (stw.icmr.org.in) for more information. ©Department of Health Research, Ministry of Health & Family Welfare, Government of India. SUDDEN INSIDIOUS TESTICULAR TORSION IS MOST IMPORTANT CONDITION TO RULE OUT • Unequivocal cases • No investigations- Immediate scrotal exploration • Equivocal cases • Doppler study of scrotum • Radionuclide testicular scan TORSION OF TESTICULAR APPENDAGE • Mandatory- USG sc",
+      "document_id": "ICMR_STW_acute-scrotum_6e0cb369",
+      "guideline_title": "Acute Scrotum",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_acute-scrotum_6e0cb369",
+          "guideline_title": "Acute Scrotum",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "s been prepared by national experts of India with feasibility considerations for various levels of healthcare system in the country. These broad guidelines are advisory, and are based on expert opinions and available scientiﬁc evidence. There may be variations in the management of an individual patient based on his/her speciﬁc condition, as decided by the treating physician. There will be no indemnity for direct or indirect consequences. Kindly visit the website of DHR for more information: (stw"
+        }
+      ],
+      "properties": {
+        "text": "s been prepared by national experts of India with feasibility considerations for various levels of healthcare system in the country. These broad guidelines are advisory, and are based on expert opinions and available scientiﬁc evidence. There may be variations in the management of an individual patient based on his/her speciﬁc condition, as decided by the treating physician. There will be no indemnity for direct or indirect consequences. Kindly visit the website of DHR for more information: (stw.icmr.org.in) for more information. ©Department of Health Research, Ministry of Health & Family Welfare, Government of India. SUDDEN INSIDIOUS TESTICULAR TORSION IS MOST IMPORTANT CONDITION TO RULE OUT • Unequivocal cases • No investigations- Immediate scrotal exploration • Equivocal cases • Doppler study of scrotum • Radionuclide testicular scan TORSION OF TESTICULAR APPENDAGE • Mandatory- USG sc",
+        "status": "extracted"
+      }
+    },
+    {
+      "id": "clinicalchunk:f1e1ef57b6d312f3fa5d1084",
+      "label": "ClinicalChunk",
+      "name": "rotum and Doppler scrotum • Desirable-Urine analysis EPIDIDYMO-ORCHITIS • Mandatory- Urine analysis • Desirable - Ultrasonography of scrotum TESTICULAR TRAUMA • Mandatory: USG scrotum July/ 2022 Department of Health Research Ministry of Health and Family Welfare, Government of India",
+      "document_id": "ICMR_STW_acute-scrotum_6e0cb369",
+      "guideline_title": "Acute Scrotum",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_acute-scrotum_6e0cb369",
+          "guideline_title": "Acute Scrotum",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "rotum and Doppler scrotum • Desirable-Urine analysis EPIDIDYMO-ORCHITIS • Mandatory- Urine analysis • Desirable - Ultrasonography of scrotum TESTICULAR TRAUMA • Mandatory: USG scrotum July/ 2022 Department of Health Research Ministry of Health and Family Welfare, Government of India"
+        }
+      ],
+      "properties": {
+        "text": "rotum and Doppler scrotum • Desirable-Urine analysis EPIDIDYMO-ORCHITIS • Mandatory- Urine analysis • Desirable - Ultrasonography of scrotum TESTICULAR TRAUMA • Mandatory: USG scrotum July/ 2022 Department of Health Research Ministry of Health and Family Welfare, Government of India",
+        "status": "extracted"
+      }
+    },
+    {
+      "id": "icd10code:n50-8",
+      "label": "ICD10Code",
+      "name": "N50.8",
+      "document_id": "ICMR_STW_acute-scrotum_6e0cb369",
+      "guideline_title": "Acute Scrotum",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_acute-scrotum_6e0cb369",
+          "guideline_title": "Acute Scrotum",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "ICD-10-N50.8"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "symptom:swelling",
+      "label": "Symptom",
+      "name": "swelling",
+      "document_id": "ICMR_STW_acute-scrotum_6e0cb369",
+      "guideline_title": "Acute Scrotum",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_acute-scrotum_6e0cb369",
+          "guideline_title": "Acute Scrotum",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "swelling of the"
+        },
+        {
+          "document_id": "ICMR_STW_acute-scrotum_6e0cb369",
+          "guideline_title": "Acute Scrotum",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "swelling"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "clinicalfinding:oedema",
+      "label": "ClinicalFinding",
+      "name": "oedema",
+      "document_id": "ICMR_STW_acute-scrotum_6e0cb369",
+      "guideline_title": "Acute Scrotum",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_acute-scrotum_6e0cb369",
+          "guideline_title": "Acute Scrotum",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Idiopathic scrotal edema"
+        },
+        {
+          "document_id": "ICMR_STW_acute-scrotum_6e0cb369",
+          "guideline_title": "Acute Scrotum",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Edema of scrotum with spread to or"
+        },
+        {
+          "document_id": "ICMR_STW_acute-scrotum_6e0cb369",
+          "guideline_title": "Acute Scrotum",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Cause of edema - may be bacterial"
+        },
+        {
+          "document_id": "ICMR_STW_acute-scrotum_6e0cb369",
+          "guideline_title": "Acute Scrotum",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "EDEMA"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "symptom:vomiting",
+      "label": "Symptom",
+      "name": "vomiting",
+      "document_id": "ICMR_STW_acute-scrotum_6e0cb369",
+      "guideline_title": "Acute Scrotum",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_acute-scrotum_6e0cb369",
+          "guideline_title": "Acute Scrotum",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Associated with nausea and vomiting"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "symptom:nausea",
+      "label": "Symptom",
+      "name": "nausea",
+      "document_id": "ICMR_STW_acute-scrotum_6e0cb369",
+      "guideline_title": "Acute Scrotum",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_acute-scrotum_6e0cb369",
+          "guideline_title": "Acute Scrotum",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Associated with nausea and vomiting"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "treatment:rarely-systemic",
+      "label": "Treatment",
+      "name": "Rarely systemic",
+      "document_id": "ICMR_STW_acute-scrotum_6e0cb369",
+      "guideline_title": "Acute Scrotum",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_acute-scrotum_6e0cb369",
+          "guideline_title": "Acute Scrotum",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "• Rarely systemic"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "treatment:mostly",
+      "label": "Treatment",
+      "name": "Mostly",
+      "document_id": "ICMR_STW_acute-scrotum_6e0cb369",
+      "guideline_title": "Acute Scrotum",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_acute-scrotum_6e0cb369",
+          "guideline_title": "Acute Scrotum",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "• Mostly"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "treatment:surgery-if-large",
+      "label": "Treatment",
+      "name": "Surgery if large",
+      "document_id": "ICMR_STW_acute-scrotum_6e0cb369",
+      "guideline_title": "Acute Scrotum",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_acute-scrotum_6e0cb369",
+          "guideline_title": "Acute Scrotum",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "• Surgery if large"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "diagnostictest:ultrasonography",
+      "label": "DiagnosticTest",
+      "name": "ultrasonography",
+      "document_id": "ICMR_STW_acute-scrotum_6e0cb369",
+      "guideline_title": "Acute Scrotum",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_acute-scrotum_6e0cb369",
+          "guideline_title": "Acute Scrotum",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Ultrasonography of"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "referralcriteria:refer-if-no-surgical-facility-available",
+      "label": "ReferralCriteria",
+      "name": "Refer if no surgical facility available",
+      "document_id": "ICMR_STW_acute-scrotum_6e0cb369",
+      "guideline_title": "Acute Scrotum",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_acute-scrotum_6e0cb369",
+          "guideline_title": "Acute Scrotum",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Refer if no surgical facility available"
+        }
+      ],
+      "properties": {}
+    }
+  ],
+  "relationships": [
+    {
+      "id": "b4522d6d37ad6f2edc4821ad3cd33772304b0ee86682cb558e18cbb998ad99e9",
+      "type": "PUBLISHED_BY",
+      "source_id": "guideline:acute-scrotum",
+      "source_label": "Guideline",
+      "target_id": "organization:department-of-health-research",
+      "target_label": "Organization",
+      "document_id": "ICMR_STW_acute-scrotum_6e0cb369",
+      "guideline_title": "Acute Scrotum",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_acute-scrotum_6e0cb369",
+        "guideline_title": "Acute Scrotum",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "©Department of Health Research, Ministry of Health & Family Welfare, Government of India."
+      },
+      "source_text": "©Department of Health Research, Ministry of Health & Family Welfare, Government of India."
+    },
+    {
+      "id": "c99d8d6c3f1af18771ca343bf0a11323ef4df35736ec9cd6594ee26e94c7fe0b",
+      "type": "PART_OF_GUIDELINE",
+      "source_id": "workflow:acute-scrotum-in-children",
+      "source_label": "Workflow",
+      "target_id": "guideline:acute-scrotum",
+      "target_label": "Guideline",
+      "document_id": "ICMR_STW_acute-scrotum_6e0cb369",
+      "guideline_title": "Acute Scrotum",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_acute-scrotum_6e0cb369",
+        "guideline_title": "Acute Scrotum",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "ACUTE SCROTUM IN CHILDREN"
+      },
+      "source_text": "ACUTE SCROTUM IN CHILDREN"
+    },
+    {
+      "id": "5925e421566cd451a858381ad1fe8f839c4947232efb1c21d42bebf24af0b411",
+      "type": "MENTIONS",
+      "source_id": "workflow:acute-scrotum-in-children",
+      "source_label": "Workflow",
+      "target_id": "disease:acute-scrotum-in-children",
+      "target_label": "Disease",
+      "document_id": "ICMR_STW_acute-scrotum_6e0cb369",
+      "guideline_title": "Acute Scrotum",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_acute-scrotum_6e0cb369",
+        "guideline_title": "Acute Scrotum",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "ACUTE SCROTUM IN CHILDREN"
+      },
+      "source_text": "ACUTE SCROTUM IN CHILDREN"
+    },
+    {
+      "id": "78f8db20880078b5d7c2a7f9ebd4f5df9f0bc33c8f43cd6c336ed48bd6ee6517",
+      "type": "BELONGS_TO_SPECIALTY",
+      "source_id": "workflow:acute-scrotum-in-children",
+      "source_label": "Workflow",
+      "target_id": "specialty:pediatrics",
+      "target_label": "Specialty",
+      "document_id": "ICMR_STW_acute-scrotum_6e0cb369",
+      "guideline_title": "Acute Scrotum",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_acute-scrotum_6e0cb369",
+        "guideline_title": "Acute Scrotum",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "ACUTE SCROTUM IN CHILDREN"
+      },
+      "source_text": "ACUTE SCROTUM IN CHILDREN"
+    },
+    {
+      "id": "c01f184aecb78e41a53bac7c94debad8d8df21cdd91ef46c9d48a2fc0484174a",
+      "type": "HAS_SECTION",
+      "source_id": "workflow:acute-scrotum-in-children",
+      "source_label": "Workflow",
+      "target_id": "section:acute-scrotum-in-children-symptoms",
+      "target_label": "Section",
+      "document_id": "ICMR_STW_acute-scrotum_6e0cb369",
+      "guideline_title": "Acute Scrotum",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_acute-scrotum_6e0cb369",
+        "guideline_title": "Acute Scrotum",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "symptoms"
+      },
+      "source_text": "symptoms"
+    },
+    {
+      "id": "5328ec1d8bd90cef0d4ad59c5c88271eeafd46f52160b639b280a573d1acf87a",
+      "type": "HAS_SECTION",
+      "source_id": "workflow:acute-scrotum-in-children",
+      "source_label": "Workflow",
+      "target_id": "section:acute-scrotum-in-children-investigations",
+      "target_label": "Section",
+      "document_id": "ICMR_STW_acute-scrotum_6e0cb369",
+      "guideline_title": "Acute Scrotum",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_acute-scrotum_6e0cb369",
+        "guideline_title": "Acute Scrotum",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "INVESTIGATIONS"
+      },
+      "source_text": "INVESTIGATIONS"
+    },
+    {
+      "id": "862321637d9e7896a786effe07740e709b254fe259bceaaba9b8c762de9dae35",
+      "type": "HAS_SECTION",
+      "source_id": "workflow:acute-scrotum-in-children",
+      "source_label": "Workflow",
+      "target_id": "section:acute-scrotum-in-children-treatment",
+      "target_label": "Section",
+      "document_id": "ICMR_STW_acute-scrotum_6e0cb369",
+      "guideline_title": "Acute Scrotum",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_acute-scrotum_6e0cb369",
+        "guideline_title": "Acute Scrotum",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "TREATMENT"
+      },
+      "source_text": "TREATMENT"
+    },
+    {
+      "id": "015e596ba09754b890bb078256c692f8f7dbbe3440aa4e9649c479df795372b9",
+      "type": "HAS_CHUNK",
+      "source_id": "workflow:acute-scrotum-in-children",
+      "source_label": "Workflow",
+      "target_id": "clinicalchunk:a7a073685938d6226ecf2d12",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_acute-scrotum_6e0cb369",
+      "guideline_title": "Acute Scrotum",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_acute-scrotum_6e0cb369",
+        "guideline_title": "Acute Scrotum",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Standard Treatment Workﬂow (STW) ACUTE SCROTUM IN CHILDREN ICD-10-N50.8 KEEP A HIGH THRESHOLD FOR INVASIVE PROCEDURES REFERENCES DEFINITION Acute painful swelling of the scrotum or its contents. Accompanied by local signs and general symptoms DIFFERENTIAL DIAGNOSIS OF ACUTE SCROTUM PATHOLOGY FREQUENCY AGE AT REPRESENTATION Extravaginal torsion of testis Intravaginal torsion of testis Testicular appendage torsion Uncommon Uncommon Uncommon Uncommon Common Very Common Rare Rare Rare Epididymitis/ "
+      },
+      "source_text": "Standard Treatment Workﬂow (STW) ACUTE SCROTUM IN CHILDREN ICD-10-N50.8 KEEP A HIGH THRESHOLD FOR INVASIVE PROCEDURES REFERENCES DEFINITION Acute painful swelling of the scrotum or its contents. Accompanied by local signs and general symptoms DIFFERENTIAL DIAGNOSIS OF ACUTE SCROTUM PATHOLOGY FREQUENCY AGE AT REPRESENTATION Extravaginal torsion of testis Intravaginal torsion of testis Testicular appendage torsion Uncommon Uncommon Uncommon Uncommon Common Very Common Rare Rare Rare Epididymitis/ "
+    },
+    {
+      "id": "913d1615f66624ee97f8b0b078a8f573828e337643e678cfab189d47947c5c3e",
+      "type": "HAS_CHUNK",
+      "source_id": "section:acute-scrotum-in-children-symptoms",
+      "source_label": "Section",
+      "target_id": "clinicalchunk:a7a073685938d6226ecf2d12",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_acute-scrotum_6e0cb369",
+      "guideline_title": "Acute Scrotum",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_acute-scrotum_6e0cb369",
+        "guideline_title": "Acute Scrotum",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Standard Treatment Workﬂow (STW) ACUTE SCROTUM IN CHILDREN ICD-10-N50.8 KEEP A HIGH THRESHOLD FOR INVASIVE PROCEDURES REFERENCES DEFINITION Acute painful swelling of the scrotum or its contents. Accompanied by local signs and general symptoms DIFFERENTIAL DIAGNOSIS OF ACUTE SCROTUM PATHOLOGY FREQUENCY AGE AT REPRESENTATION Extravaginal torsion of testis Intravaginal torsion of testis Testicular appendage torsion Uncommon Uncommon Uncommon Uncommon Common Very Common Rare Rare Rare Epididymitis/ "
+      },
+      "source_text": "Standard Treatment Workﬂow (STW) ACUTE SCROTUM IN CHILDREN ICD-10-N50.8 KEEP A HIGH THRESHOLD FOR INVASIVE PROCEDURES REFERENCES DEFINITION Acute painful swelling of the scrotum or its contents. Accompanied by local signs and general symptoms DIFFERENTIAL DIAGNOSIS OF ACUTE SCROTUM PATHOLOGY FREQUENCY AGE AT REPRESENTATION Extravaginal torsion of testis Intravaginal torsion of testis Testicular appendage torsion Uncommon Uncommon Uncommon Uncommon Common Very Common Rare Rare Rare Epididymitis/ "
+    },
+    {
+      "id": "77b5c8a41dfe55f86f8977d33e69c8cef6c7aa20a3c5d400c09d19b8eca942bf",
+      "type": "HAS_CHUNK",
+      "source_id": "section:acute-scrotum-in-children-symptoms",
+      "source_label": "Section",
+      "target_id": "clinicalchunk:74f8acb3cc49dd13d127c2a8",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_acute-scrotum_6e0cb369",
+      "guideline_title": "Acute Scrotum",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_acute-scrotum_6e0cb369",
+        "guideline_title": "Acute Scrotum",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "2002;18:435. 3. Tekgul S, Dogan HS, Hoebeke P et al. EAU guidelines on Pediatric Urol. 2016;3.4:19-21. 4-10 yrs Henoch Schonlein Purpura Testicular Trauma Anytime, common in 5-15 yrs DIFFERENTIATING CLINICAL FEATURES Acute scrotum TORSION TESTIS • Sudden onset of pain in testis, lower abdomen or groin • Associated with nausea and vomiting • Local palpation – Very painful • Hemiscrotum - Red and edematous , bluish discoloration (Infarction of testis) • Transverse lie of testis • Absent cremastric"
+      },
+      "source_text": "2002;18:435. 3. Tekgul S, Dogan HS, Hoebeke P et al. EAU guidelines on Pediatric Urol. 2016;3.4:19-21. 4-10 yrs Henoch Schonlein Purpura Testicular Trauma Anytime, common in 5-15 yrs DIFFERENTIATING CLINICAL FEATURES Acute scrotum TORSION TESTIS • Sudden onset of pain in testis, lower abdomen or groin • Associated with nausea and vomiting • Local palpation – Very painful • Hemiscrotum - Red and edematous , bluish discoloration (Infarction of testis) • Transverse lie of testis • Absent cremastric"
+    },
+    {
+      "id": "94c134ad5b0973a98954ddff86d1ca237ab7c1bbe7e856932613e059dfc668f2",
+      "type": "HAS_CHUNK",
+      "source_id": "section:acute-scrotum-in-children-symptoms",
+      "source_label": "Section",
+      "target_id": "clinicalchunk:5c63e9fc6ff93c0a9635efd6",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_acute-scrotum_6e0cb369",
+      "guideline_title": "Acute Scrotum",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_acute-scrotum_6e0cb369",
+        "guideline_title": "Acute Scrotum",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• History suggestive of -Urinary tract abnormalities or urethral instrumentation • Infecting organism - Usually Escherichia coli MUMPS ORCHITIS • Affects post- pubertal testis IDIOPATHIC SCROTAL EDEMA • Confused with torsion of testis or its appendages • Edema of scrotum with spread to or from inguinal region, penis, or perineum • Cause of edema - may be bacterial cellulitis or a topical allergy FAT NECROSIS • Sudden appearance of tender bilateral lumps in scrotal skin • Affected boys are often "
+      },
+      "source_text": "• History suggestive of -Urinary tract abnormalities or urethral instrumentation • Infecting organism - Usually Escherichia coli MUMPS ORCHITIS • Affects post- pubertal testis IDIOPATHIC SCROTAL EDEMA • Confused with torsion of testis or its appendages • Edema of scrotum with spread to or from inguinal region, penis, or perineum • Cause of edema - may be bacterial cellulitis or a topical allergy FAT NECROSIS • Sudden appearance of tender bilateral lumps in scrotal skin • Affected boys are often "
+    },
+    {
+      "id": "a9ec30b30c77f4a916437163e4814c121982e5f64e85377ba083e00db32bcfec",
+      "type": "HAS_CHUNK",
+      "source_id": "section:acute-scrotum-in-children-investigations",
+      "source_label": "Section",
+      "target_id": "clinicalchunk:5c63e9fc6ff93c0a9635efd6",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_acute-scrotum_6e0cb369",
+      "guideline_title": "Acute Scrotum",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_acute-scrotum_6e0cb369",
+        "guideline_title": "Acute Scrotum",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• History suggestive of -Urinary tract abnormalities or urethral instrumentation • Infecting organism - Usually Escherichia coli MUMPS ORCHITIS • Affects post- pubertal testis IDIOPATHIC SCROTAL EDEMA • Confused with torsion of testis or its appendages • Edema of scrotum with spread to or from inguinal region, penis, or perineum • Cause of edema - may be bacterial cellulitis or a topical allergy FAT NECROSIS • Sudden appearance of tender bilateral lumps in scrotal skin • Affected boys are often "
+      },
+      "source_text": "• History suggestive of -Urinary tract abnormalities or urethral instrumentation • Infecting organism - Usually Escherichia coli MUMPS ORCHITIS • Affects post- pubertal testis IDIOPATHIC SCROTAL EDEMA • Confused with torsion of testis or its appendages • Edema of scrotum with spread to or from inguinal region, penis, or perineum • Cause of edema - may be bacterial cellulitis or a topical allergy FAT NECROSIS • Sudden appearance of tender bilateral lumps in scrotal skin • Affected boys are often "
+    },
+    {
+      "id": "fbb29fcfaa5f8f44562583876e0b1695fdeb8e6f9a6669bdf39c4f7968aa7fdd",
+      "type": "HAS_CHUNK",
+      "source_id": "section:acute-scrotum-in-children-treatment",
+      "source_label": "Section",
+      "target_id": "clinicalchunk:5c63e9fc6ff93c0a9635efd6",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_acute-scrotum_6e0cb369",
+      "guideline_title": "Acute Scrotum",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_acute-scrotum_6e0cb369",
+        "guideline_title": "Acute Scrotum",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• History suggestive of -Urinary tract abnormalities or urethral instrumentation • Infecting organism - Usually Escherichia coli MUMPS ORCHITIS • Affects post- pubertal testis IDIOPATHIC SCROTAL EDEMA • Confused with torsion of testis or its appendages • Edema of scrotum with spread to or from inguinal region, penis, or perineum • Cause of edema - may be bacterial cellulitis or a topical allergy FAT NECROSIS • Sudden appearance of tender bilateral lumps in scrotal skin • Affected boys are often "
+      },
+      "source_text": "• History suggestive of -Urinary tract abnormalities or urethral instrumentation • Infecting organism - Usually Escherichia coli MUMPS ORCHITIS • Affects post- pubertal testis IDIOPATHIC SCROTAL EDEMA • Confused with torsion of testis or its appendages • Edema of scrotum with spread to or from inguinal region, penis, or perineum • Cause of edema - may be bacterial cellulitis or a topical allergy FAT NECROSIS • Sudden appearance of tender bilateral lumps in scrotal skin • Affected boys are often "
+    },
+    {
+      "id": "db201c91e1d2c125995302a6d92b51928c1054b825a978fceb11117289bcfd28",
+      "type": "HAS_CHUNK",
+      "source_id": "section:acute-scrotum-in-children-treatment",
+      "source_label": "Section",
+      "target_id": "clinicalchunk:4f9ba6f4b27c35b243a9e5b4",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_acute-scrotum_6e0cb369",
+      "guideline_title": "Acute Scrotum",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_acute-scrotum_6e0cb369",
+        "guideline_title": "Acute Scrotum",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "formity seen • Contralateral orchiopexy if bell clapper anomaly on affected side • Orchidectomy preferable in older children if other testis is normal • Refer if no surgical facility available • testicular prosthesis at a later date TORSION OF TESTICULAR APPENDAGE • Restricted activity • Warm compression • Anti inﬂammatory drugs • If not differentiable from torsion testis- Exploration and excision of necrotic appendage IDIOPATHIC SCROTAL EDEMA • Anti-histaminics • Topical corticosteroids HENOCH-"
+      },
+      "source_text": "formity seen • Contralateral orchiopexy if bell clapper anomaly on affected side • Orchidectomy preferable in older children if other testis is normal • Refer if no surgical facility available • testicular prosthesis at a later date TORSION OF TESTICULAR APPENDAGE • Restricted activity • Warm compression • Anti inﬂammatory drugs • If not differentiable from torsion testis- Exploration and excision of necrotic appendage IDIOPATHIC SCROTAL EDEMA • Anti-histaminics • Topical corticosteroids HENOCH-"
+    },
+    {
+      "id": "4e341a25b4732071f3edc68cfe5c8046ead2757b8ea7a3f52c33a43c2c8a6383",
+      "type": "HAS_CHUNK",
+      "source_id": "section:acute-scrotum-in-children-treatment",
+      "source_label": "Section",
+      "target_id": "clinicalchunk:958dde2fc55e6ddda44b943d",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_acute-scrotum_6e0cb369",
+      "guideline_title": "Acute Scrotum",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_acute-scrotum_6e0cb369",
+        "guideline_title": "Acute Scrotum",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "s been prepared by national experts of India with feasibility considerations for various levels of healthcare system in the country. These broad guidelines are advisory, and are based on expert opinions and available scientiﬁc evidence. There may be variations in the management of an individual patient based on his/her speciﬁc condition, as decided by the treating physician. There will be no indemnity for direct or indirect consequences. Kindly visit the website of DHR for more information: (stw"
+      },
+      "source_text": "s been prepared by national experts of India with feasibility considerations for various levels of healthcare system in the country. These broad guidelines are advisory, and are based on expert opinions and available scientiﬁc evidence. There may be variations in the management of an individual patient based on his/her speciﬁc condition, as decided by the treating physician. There will be no indemnity for direct or indirect consequences. Kindly visit the website of DHR for more information: (stw"
+    },
+    {
+      "id": "4215beea4cba30a1d52f3d6d95cd324a1668ca12251e4d6232e872d479cde214",
+      "type": "HAS_CHUNK",
+      "source_id": "section:acute-scrotum-in-children-treatment",
+      "source_label": "Section",
+      "target_id": "clinicalchunk:f1e1ef57b6d312f3fa5d1084",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_acute-scrotum_6e0cb369",
+      "guideline_title": "Acute Scrotum",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_acute-scrotum_6e0cb369",
+        "guideline_title": "Acute Scrotum",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "rotum and Doppler scrotum • Desirable-Urine analysis EPIDIDYMO-ORCHITIS • Mandatory- Urine analysis • Desirable - Ultrasonography of scrotum TESTICULAR TRAUMA • Mandatory: USG scrotum July/ 2022 Department of Health Research Ministry of Health and Family Welfare, Government of India"
+      },
+      "source_text": "rotum and Doppler scrotum • Desirable-Urine analysis EPIDIDYMO-ORCHITIS • Mandatory- Urine analysis • Desirable - Ultrasonography of scrotum TESTICULAR TRAUMA • Mandatory: USG scrotum July/ 2022 Department of Health Research Ministry of Health and Family Welfare, Government of India"
+    },
+    {
+      "id": "39d201bdad6f3e8fc4aa06adbe1d853fb3ebb5fdda692b86b97d2c7439f94a41",
+      "type": "SUPPORTED_BY",
+      "source_id": "icd10code:n50-8",
+      "source_label": "ICD10Code",
+      "target_id": "clinicalchunk:a7a073685938d6226ecf2d12",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_acute-scrotum_6e0cb369",
+      "guideline_title": "Acute Scrotum",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_acute-scrotum_6e0cb369",
+        "guideline_title": "Acute Scrotum",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "ICD-10-N50.8"
+      },
+      "source_text": "ICD-10-N50.8"
+    },
+    {
+      "id": "f357d4c8dc0ce7325e163762cb8a3ba326b1bea325e5495332567b8666b51350",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:a7a073685938d6226ecf2d12",
+      "source_label": "ClinicalChunk",
+      "target_id": "icd10code:n50-8",
+      "target_label": "ICD10Code",
+      "document_id": "ICMR_STW_acute-scrotum_6e0cb369",
+      "guideline_title": "Acute Scrotum",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_acute-scrotum_6e0cb369",
+        "guideline_title": "Acute Scrotum",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "ICD-10-N50.8"
+      },
+      "source_text": "ICD-10-N50.8"
+    },
+    {
+      "id": "d1791a74d5e24e784460d1068044ab847d86bbe756e18976cd0d6481bbfb0944",
+      "type": "MENTIONS",
+      "source_id": "disease:acute-scrotum-in-children",
+      "source_label": "Disease",
+      "target_id": "icd10code:n50-8",
+      "target_label": "ICD10Code",
+      "document_id": "ICMR_STW_acute-scrotum_6e0cb369",
+      "guideline_title": "Acute Scrotum",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_acute-scrotum_6e0cb369",
+        "guideline_title": "Acute Scrotum",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "ICD-10-N50.8"
+      },
+      "source_text": "ICD-10-N50.8"
+    },
+    {
+      "id": "e3610fb0724b4683ecf406811597a23c82afbc879e321d1dca9a16e7ba84e773",
+      "type": "SUPPORTED_BY",
+      "source_id": "symptom:swelling",
+      "source_label": "Symptom",
+      "target_id": "clinicalchunk:a7a073685938d6226ecf2d12",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_acute-scrotum_6e0cb369",
+      "guideline_title": "Acute Scrotum",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_acute-scrotum_6e0cb369",
+        "guideline_title": "Acute Scrotum",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "swelling of the"
+      },
+      "source_text": "swelling of the"
+    },
+    {
+      "id": "72c25490fdd72ddd42a72c2981f3769539bdfa09a41597adecb2f59c7d1a9b42",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:a7a073685938d6226ecf2d12",
+      "source_label": "ClinicalChunk",
+      "target_id": "symptom:swelling",
+      "target_label": "Symptom",
+      "document_id": "ICMR_STW_acute-scrotum_6e0cb369",
+      "guideline_title": "Acute Scrotum",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_acute-scrotum_6e0cb369",
+        "guideline_title": "Acute Scrotum",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "swelling of the"
+      },
+      "source_text": "swelling of the"
+    },
+    {
+      "id": "7aee8678232f769b5219630cde6a1e025659ba7df786d04de9168444a1db048b",
+      "type": "HAS_SYMPTOM",
+      "source_id": "disease:acute-scrotum-in-children",
+      "source_label": "Disease",
+      "target_id": "symptom:swelling",
+      "target_label": "Symptom",
+      "document_id": "ICMR_STW_acute-scrotum_6e0cb369",
+      "guideline_title": "Acute Scrotum",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_acute-scrotum_6e0cb369",
+        "guideline_title": "Acute Scrotum",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "swelling of the"
+      },
+      "source_text": "swelling of the"
+    },
+    {
+      "id": "4af760cf1a179c6544d3e5e557998bdca342dcd0d1f025187be4b0a48096ea60",
+      "type": "SUPPORTED_BY",
+      "source_id": "clinicalfinding:oedema",
+      "source_label": "ClinicalFinding",
+      "target_id": "clinicalchunk:a7a073685938d6226ecf2d12",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_acute-scrotum_6e0cb369",
+      "guideline_title": "Acute Scrotum",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_acute-scrotum_6e0cb369",
+        "guideline_title": "Acute Scrotum",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Idiopathic scrotal edema"
+      },
+      "source_text": "Idiopathic scrotal edema"
+    },
+    {
+      "id": "fd3c477511e8980c9853ac9536e112e3f473d44e8a0dc0659687a1303f36678a",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:a7a073685938d6226ecf2d12",
+      "source_label": "ClinicalChunk",
+      "target_id": "clinicalfinding:oedema",
+      "target_label": "ClinicalFinding",
+      "document_id": "ICMR_STW_acute-scrotum_6e0cb369",
+      "guideline_title": "Acute Scrotum",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_acute-scrotum_6e0cb369",
+        "guideline_title": "Acute Scrotum",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Idiopathic scrotal edema"
+      },
+      "source_text": "Idiopathic scrotal edema"
+    },
+    {
+      "id": "dfb20974c2a82e59a46bccf9dde07ead90c271cd022e093a05ad6648fd68ae94",
+      "type": "HAS_FINDING",
+      "source_id": "disease:acute-scrotum-in-children",
+      "source_label": "Disease",
+      "target_id": "clinicalfinding:oedema",
+      "target_label": "ClinicalFinding",
+      "document_id": "ICMR_STW_acute-scrotum_6e0cb369",
+      "guideline_title": "Acute Scrotum",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_acute-scrotum_6e0cb369",
+        "guideline_title": "Acute Scrotum",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Idiopathic scrotal edema"
+      },
+      "source_text": "Idiopathic scrotal edema"
+    },
+    {
+      "id": "045e67dca9fbecb8ccf8ef04f6038ba5c4b616582a829473d3c074451d0a041b",
+      "type": "SUPPORTED_BY",
+      "source_id": "symptom:vomiting",
+      "source_label": "Symptom",
+      "target_id": "clinicalchunk:74f8acb3cc49dd13d127c2a8",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_acute-scrotum_6e0cb369",
+      "guideline_title": "Acute Scrotum",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_acute-scrotum_6e0cb369",
+        "guideline_title": "Acute Scrotum",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Associated with nausea and vomiting"
+      },
+      "source_text": "Associated with nausea and vomiting"
+    },
+    {
+      "id": "ab3e84a0d5fb94061001595c112b53669c0d4799975e0258a2557c5483adb8c6",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:74f8acb3cc49dd13d127c2a8",
+      "source_label": "ClinicalChunk",
+      "target_id": "symptom:vomiting",
+      "target_label": "Symptom",
+      "document_id": "ICMR_STW_acute-scrotum_6e0cb369",
+      "guideline_title": "Acute Scrotum",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_acute-scrotum_6e0cb369",
+        "guideline_title": "Acute Scrotum",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Associated with nausea and vomiting"
+      },
+      "source_text": "Associated with nausea and vomiting"
+    },
+    {
+      "id": "6fd4cfc5f5acc62355f76f1cb180b6651694958b75009a019458d4efc3c7c31c",
+      "type": "HAS_SYMPTOM",
+      "source_id": "disease:acute-scrotum-in-children",
+      "source_label": "Disease",
+      "target_id": "symptom:vomiting",
+      "target_label": "Symptom",
+      "document_id": "ICMR_STW_acute-scrotum_6e0cb369",
+      "guideline_title": "Acute Scrotum",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_acute-scrotum_6e0cb369",
+        "guideline_title": "Acute Scrotum",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Associated with nausea and vomiting"
+      },
+      "source_text": "Associated with nausea and vomiting"
+    },
+    {
+      "id": "472ed650d7c9150f04cac9a8363e4d7b27557f13b7b172b205460b222e10d1b6",
+      "type": "SUPPORTED_BY",
+      "source_id": "symptom:nausea",
+      "source_label": "Symptom",
+      "target_id": "clinicalchunk:74f8acb3cc49dd13d127c2a8",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_acute-scrotum_6e0cb369",
+      "guideline_title": "Acute Scrotum",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_acute-scrotum_6e0cb369",
+        "guideline_title": "Acute Scrotum",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Associated with nausea and vomiting"
+      },
+      "source_text": "Associated with nausea and vomiting"
+    },
+    {
+      "id": "9a3b894a1984e20d62186f54ea0bdc5dfbb0c9c632c63c08e9436c5e0e3856f3",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:74f8acb3cc49dd13d127c2a8",
+      "source_label": "ClinicalChunk",
+      "target_id": "symptom:nausea",
+      "target_label": "Symptom",
+      "document_id": "ICMR_STW_acute-scrotum_6e0cb369",
+      "guideline_title": "Acute Scrotum",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_acute-scrotum_6e0cb369",
+        "guideline_title": "Acute Scrotum",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Associated with nausea and vomiting"
+      },
+      "source_text": "Associated with nausea and vomiting"
+    },
+    {
+      "id": "5f6978970947acb570a7c734366f230636f9ae0b2c5ee77e633c70767973ff93",
+      "type": "HAS_SYMPTOM",
+      "source_id": "disease:acute-scrotum-in-children",
+      "source_label": "Disease",
+      "target_id": "symptom:nausea",
+      "target_label": "Symptom",
+      "document_id": "ICMR_STW_acute-scrotum_6e0cb369",
+      "guideline_title": "Acute Scrotum",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_acute-scrotum_6e0cb369",
+        "guideline_title": "Acute Scrotum",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Associated with nausea and vomiting"
+      },
+      "source_text": "Associated with nausea and vomiting"
+    },
+    {
+      "id": "19d81b54aff0a75f82731bd8371c2c8e737a4e9d877e90f1acf5ef55a6a81cea",
+      "type": "SUPPORTED_BY",
+      "source_id": "treatment:rarely-systemic",
+      "source_label": "Treatment",
+      "target_id": "clinicalchunk:4f9ba6f4b27c35b243a9e5b4",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_acute-scrotum_6e0cb369",
+      "guideline_title": "Acute Scrotum",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_acute-scrotum_6e0cb369",
+        "guideline_title": "Acute Scrotum",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Rarely systemic"
+      },
+      "source_text": "• Rarely systemic"
+    },
+    {
+      "id": "d9b4a24f2462f31ec5d1447498ae63579df56fbf31fba73f3361fbcd77a8d7ef",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:4f9ba6f4b27c35b243a9e5b4",
+      "source_label": "ClinicalChunk",
+      "target_id": "treatment:rarely-systemic",
+      "target_label": "Treatment",
+      "document_id": "ICMR_STW_acute-scrotum_6e0cb369",
+      "guideline_title": "Acute Scrotum",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_acute-scrotum_6e0cb369",
+        "guideline_title": "Acute Scrotum",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Rarely systemic"
+      },
+      "source_text": "• Rarely systemic"
+    },
+    {
+      "id": "4c2c3f9a2829eefb84d8640de321fcd2405950d96ab4acc8398bda2acc680dca",
+      "type": "TREATED_WITH",
+      "source_id": "disease:acute-scrotum-in-children",
+      "source_label": "Disease",
+      "target_id": "treatment:rarely-systemic",
+      "target_label": "Treatment",
+      "document_id": "ICMR_STW_acute-scrotum_6e0cb369",
+      "guideline_title": "Acute Scrotum",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_acute-scrotum_6e0cb369",
+        "guideline_title": "Acute Scrotum",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Rarely systemic"
+      },
+      "source_text": "• Rarely systemic"
+    },
+    {
+      "id": "d798535e3fbc76bfd29328a1bc90dea2aa0ce538dd8fad0d6b53e89a250f35c1",
+      "type": "SUPPORTED_BY",
+      "source_id": "treatment:mostly",
+      "source_label": "Treatment",
+      "target_id": "clinicalchunk:4f9ba6f4b27c35b243a9e5b4",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_acute-scrotum_6e0cb369",
+      "guideline_title": "Acute Scrotum",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_acute-scrotum_6e0cb369",
+        "guideline_title": "Acute Scrotum",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Mostly"
+      },
+      "source_text": "• Mostly"
+    },
+    {
+      "id": "75933305f4dedc32ed0e6673804163e482748ccb573dcd886981d380a673d8bc",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:4f9ba6f4b27c35b243a9e5b4",
+      "source_label": "ClinicalChunk",
+      "target_id": "treatment:mostly",
+      "target_label": "Treatment",
+      "document_id": "ICMR_STW_acute-scrotum_6e0cb369",
+      "guideline_title": "Acute Scrotum",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_acute-scrotum_6e0cb369",
+        "guideline_title": "Acute Scrotum",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Mostly"
+      },
+      "source_text": "• Mostly"
+    },
+    {
+      "id": "f2f9ea61395fbe2c511e6a64f932f60136e94580524bcf17ceed7400327154b9",
+      "type": "TREATED_WITH",
+      "source_id": "disease:acute-scrotum-in-children",
+      "source_label": "Disease",
+      "target_id": "treatment:mostly",
+      "target_label": "Treatment",
+      "document_id": "ICMR_STW_acute-scrotum_6e0cb369",
+      "guideline_title": "Acute Scrotum",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_acute-scrotum_6e0cb369",
+        "guideline_title": "Acute Scrotum",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Mostly"
+      },
+      "source_text": "• Mostly"
+    },
+    {
+      "id": "de986390d7436a43a84f911b4367625d7e8e51cee4209de757dee00c3a7c6860",
+      "type": "SUPPORTED_BY",
+      "source_id": "treatment:surgery-if-large",
+      "source_label": "Treatment",
+      "target_id": "clinicalchunk:4f9ba6f4b27c35b243a9e5b4",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_acute-scrotum_6e0cb369",
+      "guideline_title": "Acute Scrotum",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_acute-scrotum_6e0cb369",
+        "guideline_title": "Acute Scrotum",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Surgery if large"
+      },
+      "source_text": "• Surgery if large"
+    },
+    {
+      "id": "c710e7d902fb6d5c19d87907b79774361a0bd589db64356c0bcd3ce52dc4b8c1",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:4f9ba6f4b27c35b243a9e5b4",
+      "source_label": "ClinicalChunk",
+      "target_id": "treatment:surgery-if-large",
+      "target_label": "Treatment",
+      "document_id": "ICMR_STW_acute-scrotum_6e0cb369",
+      "guideline_title": "Acute Scrotum",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_acute-scrotum_6e0cb369",
+        "guideline_title": "Acute Scrotum",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Surgery if large"
+      },
+      "source_text": "• Surgery if large"
+    },
+    {
+      "id": "baab7bfb75389d346ce83be49aa9621ef506b2c4ef58b1a47ea5930e56b02ce3",
+      "type": "TREATED_WITH",
+      "source_id": "disease:acute-scrotum-in-children",
+      "source_label": "Disease",
+      "target_id": "treatment:surgery-if-large",
+      "target_label": "Treatment",
+      "document_id": "ICMR_STW_acute-scrotum_6e0cb369",
+      "guideline_title": "Acute Scrotum",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_acute-scrotum_6e0cb369",
+        "guideline_title": "Acute Scrotum",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Surgery if large"
+      },
+      "source_text": "• Surgery if large"
+    },
+    {
+      "id": "4b7f7cc7c60afdc137a2476d7a35a9cb8064f4965ba1ae789c626660dab907b2",
+      "type": "SUPPORTED_BY",
+      "source_id": "diagnostictest:ultrasonography",
+      "source_label": "DiagnosticTest",
+      "target_id": "clinicalchunk:f1e1ef57b6d312f3fa5d1084",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_acute-scrotum_6e0cb369",
+      "guideline_title": "Acute Scrotum",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_acute-scrotum_6e0cb369",
+        "guideline_title": "Acute Scrotum",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Ultrasonography of"
+      },
+      "source_text": "Ultrasonography of"
+    },
+    {
+      "id": "036c7dcbe13c22985e9049bdb2fdad869f96c1698bb5b01665aa27e1e07599cf",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:f1e1ef57b6d312f3fa5d1084",
+      "source_label": "ClinicalChunk",
+      "target_id": "diagnostictest:ultrasonography",
+      "target_label": "DiagnosticTest",
+      "document_id": "ICMR_STW_acute-scrotum_6e0cb369",
+      "guideline_title": "Acute Scrotum",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_acute-scrotum_6e0cb369",
+        "guideline_title": "Acute Scrotum",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Ultrasonography of"
+      },
+      "source_text": "Ultrasonography of"
+    },
+    {
+      "id": "c75c751de66ffdd97c70ca77d0a7aa6e95211b0d8c1016902b2668f99368b747",
+      "type": "REQUIRES_TEST",
+      "source_id": "disease:acute-scrotum-in-children",
+      "source_label": "Disease",
+      "target_id": "diagnostictest:ultrasonography",
+      "target_label": "DiagnosticTest",
+      "document_id": "ICMR_STW_acute-scrotum_6e0cb369",
+      "guideline_title": "Acute Scrotum",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_acute-scrotum_6e0cb369",
+        "guideline_title": "Acute Scrotum",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Ultrasonography of"
+      },
+      "source_text": "Ultrasonography of"
+    },
+    {
+      "id": "0fb1ad0aa7a0c95031d6fcc68d3cd5c650e099dbe3c29b0582cb7861eed18832",
+      "type": "SUPPORTED_BY",
+      "source_id": "referralcriteria:refer-if-no-surgical-facility-available",
+      "source_label": "ReferralCriteria",
+      "target_id": "clinicalchunk:4f9ba6f4b27c35b243a9e5b4",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_acute-scrotum_6e0cb369",
+      "guideline_title": "Acute Scrotum",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_acute-scrotum_6e0cb369",
+        "guideline_title": "Acute Scrotum",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Refer if no surgical facility available"
+      },
+      "source_text": "Refer if no surgical facility available"
+    },
+    {
+      "id": "c2d880903e98674220198cacacf60ce22bc28d56948aec2113a5435e92956356",
+      "type": "REFER_IF",
+      "source_id": "disease:acute-scrotum-in-children",
+      "source_label": "Disease",
+      "target_id": "referralcriteria:refer-if-no-surgical-facility-available",
+      "target_label": "ReferralCriteria",
+      "document_id": "ICMR_STW_acute-scrotum_6e0cb369",
+      "guideline_title": "Acute Scrotum",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_acute-scrotum_6e0cb369",
+        "guideline_title": "Acute Scrotum",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Refer if no surgical facility available"
+      },
+      "source_text": "Refer if no surgical facility available"
+    }
+  ]
+}

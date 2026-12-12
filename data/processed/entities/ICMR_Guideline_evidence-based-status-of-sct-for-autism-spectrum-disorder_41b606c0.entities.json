@@ -1,0 +1,1930 @@
+{
+  "document_id": "ICMR_Guideline_evidence-based-status-of-sct-for-autism-spectrum-disorder_41b606c0",
+  "guideline_title": "Evidence Based Status of SCT for Autism Spectrum Disorder",
+  "source_checksum": "ea3f998262724f7c4ba6ff7807178bca03827d18e774f0fe9b8530b656885e59",
+  "extraction_method": "rule_nlp_extracted",
+  "node_count": 44,
+  "relationship_count": 48,
+  "nodes": [
+    {
+      "id": "guideline:evidence-based-status-of-sct-for-autism-spectrum-disorder",
+      "label": "Guideline",
+      "name": "Evidence Based Status of SCT for Autism Spectrum Disorder",
+      "document_id": "ICMR_Guideline_evidence-based-status-of-sct-for-autism-spectrum-disorder_41b606c0",
+      "guideline_title": "Evidence Based Status of SCT for Autism Spectrum Disorder",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_Guideline_evidence-based-status-of-sct-for-autism-spectrum-disorder_41b606c0",
+          "guideline_title": "Evidence Based Status of SCT for Autism Spectrum Disorder",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Evidence Based Status of SCT for Autism Spectrum Disorder"
+        }
+      ],
+      "properties": {
+        "source_url": "https://www.icmr.gov.in/icmrobject/custom_data/pdf/resource-guidelines/Evidence_Based_Status_of_SCT_for_Autism_Spectrum_Disorder.pdf",
+        "original_filename": "ICMR_Guideline_evidence-based-status-of-sct-for-autism-spectrum-disorder_41b606c0.pdf",
+        "specialty": "Evidence Based Status of SCT"
+      }
+    },
+    {
+      "id": "clinicalchunk:2ddc992a88af23f8f8155fd1",
+      "label": "ClinicalChunk",
+      "name": "Evidence Based Status of Stem Cell Therapy for Human Diseases - 2021 1 Introduction Stem cells and their unique properties: Stem cells are special cells which not only have the ability of self-renewal but can also be a lifelong source of specialised functional cells of different human organs. Development of a human embryo into a healthy new-born child is possible because of the unique ability of embryonic stem cells to form different tissues and organs. Most adult human tissues and organs also have stem cells that can produce their functional specialised cells as and when required. The self-renewal ability of stem cells ensures that stem cells are not depleted and enough stem cells remain to produce sufficient number of specialized cells of that organ during the long human lifespan, until aging starts affecting stem cells. Stem cells in Regenerative Medicine and human diseases: When a di",
+      "document_id": "ICMR_Guideline_evidence-based-status-of-sct-for-autism-spectrum-disorder_41b606c0",
+      "guideline_title": "Evidence Based Status of SCT for Autism Spectrum Disorder",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_Guideline_evidence-based-status-of-sct-for-autism-spectrum-disorder_41b606c0",
+          "guideline_title": "Evidence Based Status of SCT for Autism Spectrum Disorder",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Evidence Based Status of Stem Cell Therapy for Human Diseases - 2021 1 Introduction Stem cells and their unique properties: Stem cells are special cells which not only have the ability of self-renewal but can also be a lifelong source of specialised functional cells of different human organs. Development of a human embryo into a healthy new-born child is possible because of the unique ability of embryonic stem cells to form different tissues and organs. Most adult human tissues and organs also h"
+        }
+      ],
+      "properties": {
+        "text": "Evidence Based Status of Stem Cell Therapy for Human Diseases - 2021 1 Introduction Stem cells and their unique properties: Stem cells are special cells which not only have the ability of self-renewal but can also be a lifelong source of specialised functional cells of different human organs. Development of a human embryo into a healthy new-born child is possible because of the unique ability of embryonic stem cells to form different tissues and organs. Most adult human tissues and organs also have stem cells that can produce their functional specialised cells as and when required. The self-renewal ability of stem cells ensures that stem cells are not depleted and enough stem cells remain to produce sufficient number of specialized cells of that organ during the long human lifespan, until aging starts affecting stem cells. Stem cells in Regenerative Medicine and human diseases: When a di",
+        "status": "extracted"
+      }
+    },
+    {
+      "id": "clinicalchunk:ec43e09dcb7e3ad18c733c18",
+      "label": "ClinicalChunk",
+      "name": "sease or injury causes severe depletion of the functional cells of a human organ or system, the function of that organ or organ system is lost. In the natural healing process, some organs such as skin, blood, liver etc. can often regenerate its form and function by producing sufficient numbers of new functional cells from the stem cells present in them. However, specialized cells of some organs like the nerve cells in the brain, spinal cord, eyes and muscles have limited or no capacity to regenerate and restore full function. In the last two decades, medical science has undertaken extensive research to explore the potential of stem cells from the same organ or tissue type (homologous use) or from a different organ or tissue type (non-homologous use) to restore some lost bodily function. These stem cells may be from the same person (autologous source) or from another person (allogeneic so",
+      "document_id": "ICMR_Guideline_evidence-based-status-of-sct-for-autism-spectrum-disorder_41b606c0",
+      "guideline_title": "Evidence Based Status of SCT for Autism Spectrum Disorder",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_Guideline_evidence-based-status-of-sct-for-autism-spectrum-disorder_41b606c0",
+          "guideline_title": "Evidence Based Status of SCT for Autism Spectrum Disorder",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "sease or injury causes severe depletion of the functional cells of a human organ or system, the function of that organ or organ system is lost. In the natural healing process, some organs such as skin, blood, liver etc. can often regenerate its form and function by producing sufficient numbers of new functional cells from the stem cells present in them. However, specialized cells of some organs like the nerve cells in the brain, spinal cord, eyes and muscles have limited or no capacity to regene"
+        }
+      ],
+      "properties": {
+        "text": "sease or injury causes severe depletion of the functional cells of a human organ or system, the function of that organ or organ system is lost. In the natural healing process, some organs such as skin, blood, liver etc. can often regenerate its form and function by producing sufficient numbers of new functional cells from the stem cells present in them. However, specialized cells of some organs like the nerve cells in the brain, spinal cord, eyes and muscles have limited or no capacity to regenerate and restore full function. In the last two decades, medical science has undertaken extensive research to explore the potential of stem cells from the same organ or tissue type (homologous use) or from a different organ or tissue type (non-homologous use) to restore some lost bodily function. These stem cells may be from the same person (autologous source) or from another person (allogeneic so",
+        "status": "extracted"
+      }
+    },
+    {
+      "id": "clinicalchunk:af84a686e468385a60119b8a",
+      "label": "ClinicalChunk",
+      "name": "urce). Research to regenerate the form and function of a human organ or organ system from stem cells or tissue engineering is called ‘Regenerative Medicine’. Status of Stem cells in Regenerative Medicine and human diseases: Unfortunately, the promise of Regenerative Medicine in general, and stem cells in particular, is yet to be realized due to several technical, biological, ethical and medical challenges. To produce sufficient number of specialised cells for restoring a lost body function with just a small number of stem cells or by using stem cells from one organ to restore cells and function of a different organ (such as mesenchymal stem cells in bone marrow or fat tissue to restore nerve or muscle function) has proven to be far more difficult in humans than what was thought based on animal experiments. As a result, the inherent appeal of stem cells has remained largely unfulfilled in",
+      "document_id": "ICMR_Guideline_evidence-based-status-of-sct-for-autism-spectrum-disorder_41b606c0",
+      "guideline_title": "Evidence Based Status of SCT for Autism Spectrum Disorder",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_Guideline_evidence-based-status-of-sct-for-autism-spectrum-disorder_41b606c0",
+          "guideline_title": "Evidence Based Status of SCT for Autism Spectrum Disorder",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "urce). Research to regenerate the form and function of a human organ or organ system from stem cells or tissue engineering is called ‘Regenerative Medicine’. Status of Stem cells in Regenerative Medicine and human diseases: Unfortunately, the promise of Regenerative Medicine in general, and stem cells in particular, is yet to be realized due to several technical, biological, ethical and medical challenges. To produce sufficient number of specialised cells for restoring a lost body function with "
+        }
+      ],
+      "properties": {
+        "text": "urce). Research to regenerate the form and function of a human organ or organ system from stem cells or tissue engineering is called ‘Regenerative Medicine’. Status of Stem cells in Regenerative Medicine and human diseases: Unfortunately, the promise of Regenerative Medicine in general, and stem cells in particular, is yet to be realized due to several technical, biological, ethical and medical challenges. To produce sufficient number of specialised cells for restoring a lost body function with just a small number of stem cells or by using stem cells from one organ to restore cells and function of a different organ (such as mesenchymal stem cells in bone marrow or fat tissue to restore nerve or muscle function) has proven to be far more difficult in humans than what was thought based on animal experiments. As a result, the inherent appeal of stem cells has remained largely unfulfilled in",
+        "status": "extracted"
+      }
+    },
+    {
+      "id": "clinicalchunk:2610e63c77d3192d17b73379",
+      "label": "ClinicalChunk",
+      "name": "human diseases. The exception is however the use of “Haematopoietic Stem Cells” for reconstituting or regenerating the bone marrow in order to start producing blood and immune",
+      "document_id": "ICMR_Guideline_evidence-based-status-of-sct-for-autism-spectrum-disorder_41b606c0",
+      "guideline_title": "Evidence Based Status of SCT for Autism Spectrum Disorder",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_Guideline_evidence-based-status-of-sct-for-autism-spectrum-disorder_41b606c0",
+          "guideline_title": "Evidence Based Status of SCT for Autism Spectrum Disorder",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "human diseases. The exception is however the use of “Haematopoietic Stem Cells” for reconstituting or regenerating the bone marrow in order to start producing blood and immune"
+        }
+      ],
+      "properties": {
+        "text": "human diseases. The exception is however the use of “Haematopoietic Stem Cells” for reconstituting or regenerating the bone marrow in order to start producing blood and immune",
+        "status": "extracted"
+      }
+    },
+    {
+      "id": "clinicalchunk:add48ccb49be83f311dee910",
+      "label": "ClinicalChunk",
+      "name": "Evidence Based Status of Stem Cell Therapy for Human Diseases - 2021 2 cells. Transplantation of enough number of “Haematopoietic Stem Cell” in a procedure called Bone Marrow Transplantation or Haematopoietic Stem Cell Transplantation from the same person (autologous) or from another human donor (allogenic) is a recognized medical indication of stem cell use for benign and malignant life threatening haemato-lymphoid diseases or few immune related diseases. Haematopoetic stem cells are also progenitors for other cells like osteoclasts and have successfully used in osteopetrosis and some inborn errors of metabolism like Gaucher disease, mucopolysaccharidosis. Use of other types of stem cells and even the bone marrow derived stem cells to restore function of other organs remains experimental and is subject of ongoing controlled clinical trials. Not only the efficacy of these experimental st",
+      "document_id": "ICMR_Guideline_evidence-based-status-of-sct-for-autism-spectrum-disorder_41b606c0",
+      "guideline_title": "Evidence Based Status of SCT for Autism Spectrum Disorder",
+      "page_number": 2,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_Guideline_evidence-based-status-of-sct-for-autism-spectrum-disorder_41b606c0",
+          "guideline_title": "Evidence Based Status of SCT for Autism Spectrum Disorder",
+          "page_number": 2,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Evidence Based Status of Stem Cell Therapy for Human Diseases - 2021 2 cells. Transplantation of enough number of “Haematopoietic Stem Cell” in a procedure called Bone Marrow Transplantation or Haematopoietic Stem Cell Transplantation from the same person (autologous) or from another human donor (allogenic) is a recognized medical indication of stem cell use for benign and malignant life threatening haemato-lymphoid diseases or few immune related diseases. Haematopoetic stem cells are also proge"
+        }
+      ],
+      "properties": {
+        "text": "Evidence Based Status of Stem Cell Therapy for Human Diseases - 2021 2 cells. Transplantation of enough number of “Haematopoietic Stem Cell” in a procedure called Bone Marrow Transplantation or Haematopoietic Stem Cell Transplantation from the same person (autologous) or from another human donor (allogenic) is a recognized medical indication of stem cell use for benign and malignant life threatening haemato-lymphoid diseases or few immune related diseases. Haematopoetic stem cells are also progenitors for other cells like osteoclasts and have successfully used in osteopetrosis and some inborn errors of metabolism like Gaucher disease, mucopolysaccharidosis. Use of other types of stem cells and even the bone marrow derived stem cells to restore function of other organs remains experimental and is subject of ongoing controlled clinical trials. Not only the efficacy of these experimental st",
+        "status": "extracted"
+      }
+    },
+    {
+      "id": "clinicalchunk:258107111f7dd523d9a40679",
+      "label": "ClinicalChunk",
+      "name": "em cell use is uncertain, the process of taking out stem cells, culturing or growing them, storing them and putting them back can cause changes in these cells and sometimes serious side effects, including some reported cases of cancers. Why Stem cells continue to be used for debilitating or incurable conditions outside controlled research studies: A large number of controlled prospective research studies (phase I, II and III clinical trials) investigating the safety and efficacy of stem cells for different diseases have been completed or are ongoing in Europe, USA, Korea and Japan. A small number of such research studies are also being conducted in other countries, including India. All developed countries have taken a very cautious and stringent regulatory approach regarding how different types of stem cells can be procured, processed, stored and used for preclinical or clinical research",
+      "document_id": "ICMR_Guideline_evidence-based-status-of-sct-for-autism-spectrum-disorder_41b606c0",
+      "guideline_title": "Evidence Based Status of SCT for Autism Spectrum Disorder",
+      "page_number": 2,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_Guideline_evidence-based-status-of-sct-for-autism-spectrum-disorder_41b606c0",
+          "guideline_title": "Evidence Based Status of SCT for Autism Spectrum Disorder",
+          "page_number": 2,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "em cell use is uncertain, the process of taking out stem cells, culturing or growing them, storing them and putting them back can cause changes in these cells and sometimes serious side effects, including some reported cases of cancers. Why Stem cells continue to be used for debilitating or incurable conditions outside controlled research studies: A large number of controlled prospective research studies (phase I, II and III clinical trials) investigating the safety and efficacy of stem cells fo"
+        }
+      ],
+      "properties": {
+        "text": "em cell use is uncertain, the process of taking out stem cells, culturing or growing them, storing them and putting them back can cause changes in these cells and sometimes serious side effects, including some reported cases of cancers. Why Stem cells continue to be used for debilitating or incurable conditions outside controlled research studies: A large number of controlled prospective research studies (phase I, II and III clinical trials) investigating the safety and efficacy of stem cells for different diseases have been completed or are ongoing in Europe, USA, Korea and Japan. A small number of such research studies are also being conducted in other countries, including India. All developed countries have taken a very cautious and stringent regulatory approach regarding how different types of stem cells can be procured, processed, stored and used for preclinical or clinical research",
+        "status": "extracted"
+      }
+    },
+    {
+      "id": "clinicalchunk:7527062046195f1f13a375bf",
+      "label": "ClinicalChunk",
+      "name": "or as stem cell therapy outside research studies. Participants of regulated interventional research in any field, including stem cells, are made aware through a detailed written informed consent process about the experimental nature of the therapy, unproven efficacy and uncertainty regarding the benefits and risks of stem cells, the natural history of the disease, current standard therapy for that disease and any alternative treatments. It is the duty of the research sponsors to provide free of cost medical tests and treatments done as part of stem cell clinical trial and research, including the cost of procuring, storing and using stem cells. Circumventing the route of rigorous research studies to establish the safety and efficacy of a particular type of stem cells for a specific disease or aging condition, some unlicensed or even licenced and registered medical practitioners engage in",
+      "document_id": "ICMR_Guideline_evidence-based-status-of-sct-for-autism-spectrum-disorder_41b606c0",
+      "guideline_title": "Evidence Based Status of SCT for Autism Spectrum Disorder",
+      "page_number": 2,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_Guideline_evidence-based-status-of-sct-for-autism-spectrum-disorder_41b606c0",
+          "guideline_title": "Evidence Based Status of SCT for Autism Spectrum Disorder",
+          "page_number": 2,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "or as stem cell therapy outside research studies. Participants of regulated interventional research in any field, including stem cells, are made aware through a detailed written informed consent process about the experimental nature of the therapy, unproven efficacy and uncertainty regarding the benefits and risks of stem cells, the natural history of the disease, current standard therapy for that disease and any alternative treatments. It is the duty of the research sponsors to provide free of "
+        }
+      ],
+      "properties": {
+        "text": "or as stem cell therapy outside research studies. Participants of regulated interventional research in any field, including stem cells, are made aware through a detailed written informed consent process about the experimental nature of the therapy, unproven efficacy and uncertainty regarding the benefits and risks of stem cells, the natural history of the disease, current standard therapy for that disease and any alternative treatments. It is the duty of the research sponsors to provide free of cost medical tests and treatments done as part of stem cell clinical trial and research, including the cost of procuring, storing and using stem cells. Circumventing the route of rigorous research studies to establish the safety and efficacy of a particular type of stem cells for a specific disease or aging condition, some unlicensed or even licenced and registered medical practitioners engage in",
+        "status": "extracted"
+      }
+    },
+    {
+      "id": "clinicalchunk:98632aafcdbff24a60c8d4a3",
+      "label": "ClinicalChunk",
+      "name": "unethical practices of selling unproven stem cell therapy as a magical remedy to desperate families with incurable and potentially fatal diseases with little or no hope of cure from other methods. Desperate patients from around the world including USA and Europe with stricter enforcement of regulations for stem cell use outside clinical trials get lured to stem cell clinics in South America, China, Russia and India. The US FDA and European Medical Agency has warned against this practice through several such advisories. https://www.fda.gov/consumers/consumer-updates/fda-warns-about-stem-cell-therapies",
+      "document_id": "ICMR_Guideline_evidence-based-status-of-sct-for-autism-spectrum-disorder_41b606c0",
+      "guideline_title": "Evidence Based Status of SCT for Autism Spectrum Disorder",
+      "page_number": 2,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_Guideline_evidence-based-status-of-sct-for-autism-spectrum-disorder_41b606c0",
+          "guideline_title": "Evidence Based Status of SCT for Autism Spectrum Disorder",
+          "page_number": 2,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "unethical practices of selling unproven stem cell therapy as a magical remedy to desperate families with incurable and potentially fatal diseases with little or no hope of cure from other methods. Desperate patients from around the world including USA and Europe with stricter enforcement of regulations for stem cell use outside clinical trials get lured to stem cell clinics in South America, China, Russia and India. The US FDA and European Medical Agency has warned against this practice through "
+        }
+      ],
+      "properties": {
+        "text": "unethical practices of selling unproven stem cell therapy as a magical remedy to desperate families with incurable and potentially fatal diseases with little or no hope of cure from other methods. Desperate patients from around the world including USA and Europe with stricter enforcement of regulations for stem cell use outside clinical trials get lured to stem cell clinics in South America, China, Russia and India. The US FDA and European Medical Agency has warned against this practice through several such advisories. https://www.fda.gov/consumers/consumer-updates/fda-warns-about-stem-cell-therapies",
+        "status": "extracted"
+      }
+    },
+    {
+      "id": "clinicalchunk:2b394a0af04f15295bd1892c",
+      "label": "ClinicalChunk",
+      "name": "Evidence Based Status of Stem Cell Therapy for Human Diseases - 2021 3 https://www.fda.gov/news-events/press-announcements/statement-stem-cell-clinic- permanent-injunction-and-fdas-ongoing-efforts-protect-patients-risks https://www.fda.gov/news-events/press-announcements/federal-court-issues-decision- holding-us-stem-cell-clinics-and-owner-adulterated-and-misbranded-stem Is Stem cell research permitted or encouraged by the governmental agencies? The unethical and unregulated use of stem cells as, often promoted as a magical remedy is not allowed by the government in the developed world and many Low and Middle Income Countries (LMIC) including India. However, considering the incurable nature of many diseases, and the acknowledged potential of stem cells, most countries, including India, encourage and fund scientific, ethical and regulated research in the field of stem cells. The purpose o",
+      "document_id": "ICMR_Guideline_evidence-based-status-of-sct-for-autism-spectrum-disorder_41b606c0",
+      "guideline_title": "Evidence Based Status of SCT for Autism Spectrum Disorder",
+      "page_number": 3,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_Guideline_evidence-based-status-of-sct-for-autism-spectrum-disorder_41b606c0",
+          "guideline_title": "Evidence Based Status of SCT for Autism Spectrum Disorder",
+          "page_number": 3,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Evidence Based Status of Stem Cell Therapy for Human Diseases - 2021 3 https://www.fda.gov/news-events/press-announcements/statement-stem-cell-clinic- permanent-injunction-and-fdas-ongoing-efforts-protect-patients-risks https://www.fda.gov/news-events/press-announcements/federal-court-issues-decision- holding-us-stem-cell-clinics-and-owner-adulterated-and-misbranded-stem Is Stem cell research permitted or encouraged by the governmental agencies? The unethical and unregulated use of stem cells as"
+        }
+      ],
+      "properties": {
+        "text": "Evidence Based Status of Stem Cell Therapy for Human Diseases - 2021 3 https://www.fda.gov/news-events/press-announcements/statement-stem-cell-clinic- permanent-injunction-and-fdas-ongoing-efforts-protect-patients-risks https://www.fda.gov/news-events/press-announcements/federal-court-issues-decision- holding-us-stem-cell-clinics-and-owner-adulterated-and-misbranded-stem Is Stem cell research permitted or encouraged by the governmental agencies? The unethical and unregulated use of stem cells as, often promoted as a magical remedy is not allowed by the government in the developed world and many Low and Middle Income Countries (LMIC) including India. However, considering the incurable nature of many diseases, and the acknowledged potential of stem cells, most countries, including India, encourage and fund scientific, ethical and regulated research in the field of stem cells. The purpose o",
+        "status": "extracted"
+      }
+    },
+    {
+      "id": "clinicalchunk:7720f2da842d7a0bc89b4b94",
+      "label": "ClinicalChunk",
+      "name": "f such research is to obtain safety and efficacy data with the use of a particular type of stem cell in a particular condition. To provide guidance and to facilitate human research in stem cells, while curbing exploitation of vulnerable patients, the Indian government through the Indian Council of Medical Research (ICMR) has come out with successive National Guidelines in this field since 2007. The most recent National Guidelines for Stem Cell Research with inputs from all stakeholders including various government agencies and regulators, patients, medical and scientific experts and the industry, was released in 2017. These guidelines are revised at regular intervals to incorporate any new evidence for the safety or efficacy of stem cells. https://www.icmr.nic.in/sites/default/files/guidelines/Guidelines_for_stem_cell_research_201 7.pdf Need for National Guidelines for evidence-based use",
+      "document_id": "ICMR_Guideline_evidence-based-status-of-sct-for-autism-spectrum-disorder_41b606c0",
+      "guideline_title": "Evidence Based Status of SCT for Autism Spectrum Disorder",
+      "page_number": 3,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_Guideline_evidence-based-status-of-sct-for-autism-spectrum-disorder_41b606c0",
+          "guideline_title": "Evidence Based Status of SCT for Autism Spectrum Disorder",
+          "page_number": 3,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "f such research is to obtain safety and efficacy data with the use of a particular type of stem cell in a particular condition. To provide guidance and to facilitate human research in stem cells, while curbing exploitation of vulnerable patients, the Indian government through the Indian Council of Medical Research (ICMR) has come out with successive National Guidelines in this field since 2007. The most recent National Guidelines for Stem Cell Research with inputs from all stakeholders including"
+        }
+      ],
+      "properties": {
+        "text": "f such research is to obtain safety and efficacy data with the use of a particular type of stem cell in a particular condition. To provide guidance and to facilitate human research in stem cells, while curbing exploitation of vulnerable patients, the Indian government through the Indian Council of Medical Research (ICMR) has come out with successive National Guidelines in this field since 2007. The most recent National Guidelines for Stem Cell Research with inputs from all stakeholders including various government agencies and regulators, patients, medical and scientific experts and the industry, was released in 2017. These guidelines are revised at regular intervals to incorporate any new evidence for the safety or efficacy of stem cells. https://www.icmr.nic.in/sites/default/files/guidelines/Guidelines_for_stem_cell_research_201 7.pdf Need for National Guidelines for evidence-based use",
+        "status": "extracted"
+      }
+    },
+    {
+      "id": "clinicalchunk:2c5c4ea563883071f7849400",
+      "label": "ClinicalChunk",
+      "name": "of Stem cells as a routine or standard treatment option:In many countries including India, there is a lack of clarity among patients, and to some extent among the medical community, whether stem cell therapy can be considered as a standard treatment option for a specific medical condition or should remain as an unproven experimental approach. There are several reports of increasing use of stem cells therapy for a wide range of diseases, often with little or no scientific evidence of efficacy or cure. Unethical promotions with false claims and misleading advertisements have been widely used to promote unscientific stem cell therapy. Several instances of public exploitation and grievances from members of the public have been received by the ICMR and other government agencies from aggrieved patients describing how they were lured into unproven stem cell therapies. Often the complainants de",
+      "document_id": "ICMR_Guideline_evidence-based-status-of-sct-for-autism-spectrum-disorder_41b606c0",
+      "guideline_title": "Evidence Based Status of SCT for Autism Spectrum Disorder",
+      "page_number": 3,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_Guideline_evidence-based-status-of-sct-for-autism-spectrum-disorder_41b606c0",
+          "guideline_title": "Evidence Based Status of SCT for Autism Spectrum Disorder",
+          "page_number": 3,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "of Stem cells as a routine or standard treatment option:In many countries including India, there is a lack of clarity among patients, and to some extent among the medical community, whether stem cell therapy can be considered as a standard treatment option for a specific medical condition or should remain as an unproven experimental approach. There are several reports of increasing use of stem cells therapy for a wide range of diseases, often with little or no scientific evidence of efficacy or "
+        }
+      ],
+      "properties": {
+        "text": "of Stem cells as a routine or standard treatment option:In many countries including India, there is a lack of clarity among patients, and to some extent among the medical community, whether stem cell therapy can be considered as a standard treatment option for a specific medical condition or should remain as an unproven experimental approach. There are several reports of increasing use of stem cells therapy for a wide range of diseases, often with little or no scientific evidence of efficacy or cure. Unethical promotions with false claims and misleading advertisements have been widely used to promote unscientific stem cell therapy. Several instances of public exploitation and grievances from members of the public have been received by the ICMR and other government agencies from aggrieved patients describing how they were lured into unproven stem cell therapies. Often the complainants de",
+        "status": "extracted"
+      }
+    },
+    {
+      "id": "clinicalchunk:50d12b64659878b028754d6b",
+      "label": "ClinicalChunk",
+      "name": "manded actions to be taken by the regulatory agencies and professional bodies to curb such practices. With this background, the Govt. of India has entrusted the ICMR to frame guidelines on stem cell therapy.",
+      "document_id": "ICMR_Guideline_evidence-based-status-of-sct-for-autism-spectrum-disorder_41b606c0",
+      "guideline_title": "Evidence Based Status of SCT for Autism Spectrum Disorder",
+      "page_number": 3,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_Guideline_evidence-based-status-of-sct-for-autism-spectrum-disorder_41b606c0",
+          "guideline_title": "Evidence Based Status of SCT for Autism Spectrum Disorder",
+          "page_number": 3,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "manded actions to be taken by the regulatory agencies and professional bodies to curb such practices. With this background, the Govt. of India has entrusted the ICMR to frame guidelines on stem cell therapy."
+        }
+      ],
+      "properties": {
+        "text": "manded actions to be taken by the regulatory agencies and professional bodies to curb such practices. With this background, the Govt. of India has entrusted the ICMR to frame guidelines on stem cell therapy.",
+        "status": "extracted"
+      }
+    },
+    {
+      "id": "clinicalchunk:83d815c9a1add103e8bd9518",
+      "label": "ClinicalChunk",
+      "name": "Evidence Based Status of Stem Cell Therapy for Human Diseases - 2021 4 In order to develop a scientific and unbiased guideline for evidence based use of stem cell as a routine or standard treatment option in India, the ICMR has solicited opinion from expert clinicians, professional medical societies and through its website from any clinician or member of public to submit level I or level II scientific evidence for clinical efficacy of stem cells in any disease indications with reference for such evidence from peer reviewed Pubmed indexed medical and scientific journals. https://icmr.nic.in/content/icmr-inviting-level-i-or-level-ii-scientific-evidence-and-grade-or-b- recommendation-use-stem A critical review of the comments and evidence provided by medical experts and their professional societies or any member of the public and the scientific literature was done to draft guidelines and st",
+      "document_id": "ICMR_Guideline_evidence-based-status-of-sct-for-autism-spectrum-disorder_41b606c0",
+      "guideline_title": "Evidence Based Status of SCT for Autism Spectrum Disorder",
+      "page_number": 4,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_Guideline_evidence-based-status-of-sct-for-autism-spectrum-disorder_41b606c0",
+          "guideline_title": "Evidence Based Status of SCT for Autism Spectrum Disorder",
+          "page_number": 4,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Evidence Based Status of Stem Cell Therapy for Human Diseases - 2021 4 In order to develop a scientific and unbiased guideline for evidence based use of stem cell as a routine or standard treatment option in India, the ICMR has solicited opinion from expert clinicians, professional medical societies and through its website from any clinician or member of public to submit level I or level II scientific evidence for clinical efficacy of stem cells in any disease indications with reference for such"
+        }
+      ],
+      "properties": {
+        "text": "Evidence Based Status of Stem Cell Therapy for Human Diseases - 2021 4 In order to develop a scientific and unbiased guideline for evidence based use of stem cell as a routine or standard treatment option in India, the ICMR has solicited opinion from expert clinicians, professional medical societies and through its website from any clinician or member of public to submit level I or level II scientific evidence for clinical efficacy of stem cells in any disease indications with reference for such evidence from peer reviewed Pubmed indexed medical and scientific journals. https://icmr.nic.in/content/icmr-inviting-level-i-or-level-ii-scientific-evidence-and-grade-or-b- recommendation-use-stem A critical review of the comments and evidence provided by medical experts and their professional societies or any member of the public and the scientific literature was done to draft guidelines and st",
+        "status": "extracted"
+      }
+    },
+    {
+      "id": "clinicalchunk:ac02a2d5c78a91c6ecf869b7",
+      "label": "ClinicalChunk",
+      "name": "atements for evidence-based use of stem cell therapy. Statements have been prepared for individual diseases or groups of diseases or conditions on the “EVIDENCE BASED STATUS FOR THE USE OF STEM CELLS IN (Disease condition)”. In these statements the first section is for the public and patients using layman terms while the second section is for doctors, scientists and allied healthcare professionals providing major research studies in the scientific literature, scientific level of evidence and a summary recommendation based on the current scientific evidence. International Society for Stem Cell Research (ISSCR) The International Society for Stem Cell Research (https://www.isscr.org/) is the leading professional organization of stem cell scientists and represents over 4,000 members in 67 countries including India. Like ICMR in India, FDA in USA, EMA in Europe, this international society als",
+      "document_id": "ICMR_Guideline_evidence-based-status-of-sct-for-autism-spectrum-disorder_41b606c0",
+      "guideline_title": "Evidence Based Status of SCT for Autism Spectrum Disorder",
+      "page_number": 4,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_Guideline_evidence-based-status-of-sct-for-autism-spectrum-disorder_41b606c0",
+          "guideline_title": "Evidence Based Status of SCT for Autism Spectrum Disorder",
+          "page_number": 4,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "atements for evidence-based use of stem cell therapy. Statements have been prepared for individual diseases or groups of diseases or conditions on the “EVIDENCE BASED STATUS FOR THE USE OF STEM CELLS IN (Disease condition)”. In these statements the first section is for the public and patients using layman terms while the second section is for doctors, scientists and allied healthcare professionals providing major research studies in the scientific literature, scientific level of evidence and a s"
+        }
+      ],
+      "properties": {
+        "text": "atements for evidence-based use of stem cell therapy. Statements have been prepared for individual diseases or groups of diseases or conditions on the “EVIDENCE BASED STATUS FOR THE USE OF STEM CELLS IN (Disease condition)”. In these statements the first section is for the public and patients using layman terms while the second section is for doctors, scientists and allied healthcare professionals providing major research studies in the scientific literature, scientific level of evidence and a summary recommendation based on the current scientific evidence. International Society for Stem Cell Research (ISSCR) The International Society for Stem Cell Research (https://www.isscr.org/) is the leading professional organization of stem cell scientists and represents over 4,000 members in 67 countries including India. Like ICMR in India, FDA in USA, EMA in Europe, this international society als",
+        "status": "extracted"
+      }
+    },
+    {
+      "id": "clinicalchunk:42f4cf1f3bd6ec251618f095",
+      "label": "ClinicalChunk",
+      "name": "o felt the urgent need to address the growing public concern regarding the unscientific or unethical use of stem cell therapy. The ISSCR has also issued a statement on reporting false marketing claims and adverse events from clinics offering unapproved stem cell therapies. https://www.closerlookatstemcells.org/patient-resources/how-to-report-false-marketing- claims-and-adverse-events-from-clinics-offering-unapproved-stem-cell-therapies/. In parallel with the ICMR initiative and public advertisement inviting comments and evidence for stem cell use from public and medical professionals, the ISSCR has also come out with factsheets on current status of stem cell use. The ISSCR document highlights that other than Hematopoietic stem cell (also called Bone Marrow) transplant for certain haematological or immune system disorder, the “list of diseases for which stem cell treatments have been prov",
+      "document_id": "ICMR_Guideline_evidence-based-status-of-sct-for-autism-spectrum-disorder_41b606c0",
+      "guideline_title": "Evidence Based Status of SCT for Autism Spectrum Disorder",
+      "page_number": 4,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_Guideline_evidence-based-status-of-sct-for-autism-spectrum-disorder_41b606c0",
+          "guideline_title": "Evidence Based Status of SCT for Autism Spectrum Disorder",
+          "page_number": 4,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "o felt the urgent need to address the growing public concern regarding the unscientific or unethical use of stem cell therapy. The ISSCR has also issued a statement on reporting false marketing claims and adverse events from clinics offering unapproved stem cell therapies. https://www.closerlookatstemcells.org/patient-resources/how-to-report-false-marketing- claims-and-adverse-events-from-clinics-offering-unapproved-stem-cell-therapies/. In parallel with the ICMR initiative and public advertisem"
+        }
+      ],
+      "properties": {
+        "text": "o felt the urgent need to address the growing public concern regarding the unscientific or unethical use of stem cell therapy. The ISSCR has also issued a statement on reporting false marketing claims and adverse events from clinics offering unapproved stem cell therapies. https://www.closerlookatstemcells.org/patient-resources/how-to-report-false-marketing- claims-and-adverse-events-from-clinics-offering-unapproved-stem-cell-therapies/. In parallel with the ICMR initiative and public advertisement inviting comments and evidence for stem cell use from public and medical professionals, the ISSCR has also come out with factsheets on current status of stem cell use. The ISSCR document highlights that other than Hematopoietic stem cell (also called Bone Marrow) transplant for certain haematological or immune system disorder, the “list of diseases for which stem cell treatments have been prov",
+        "status": "extracted"
+      }
+    },
+    {
+      "id": "clinicalchunk:de8770ff1820a5e0e1525bc1",
+      "label": "ClinicalChunk",
+      "name": "Evidence Based Status of Stem Cell Therapy for Human Diseases - 2021 5 to be beneficial and/or have obtained regulatory approval for use is still very short” and that “some bone, skin and corneal (eye) injuries and diseases can be treated by grafting or implanting tissues in which stem cells are essential for the healing process”.The ISSCR cautions that “However, clinics around the world continue to provide unproven stem cell treatments and often market them as cures for a variety of diseases and conditions without sound scientific evidence or regulatory approval. These so-called treatments have, in some cases, caused patients great harm physically, and at great expense financially”. https://www.isscr.org/professional-resources/scientific-professional-resources/disease-fact- sheets https://www.isscr.org/scientific-clinical-resources/disease-fact- sheetshttps://www.closerlookatstemcells.o",
+      "document_id": "ICMR_Guideline_evidence-based-status-of-sct-for-autism-spectrum-disorder_41b606c0",
+      "guideline_title": "Evidence Based Status of SCT for Autism Spectrum Disorder",
+      "page_number": 5,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_Guideline_evidence-based-status-of-sct-for-autism-spectrum-disorder_41b606c0",
+          "guideline_title": "Evidence Based Status of SCT for Autism Spectrum Disorder",
+          "page_number": 5,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Evidence Based Status of Stem Cell Therapy for Human Diseases - 2021 5 to be beneficial and/or have obtained regulatory approval for use is still very short” and that “some bone, skin and corneal (eye) injuries and diseases can be treated by grafting or implanting tissues in which stem cells are essential for the healing process”.The ISSCR cautions that “However, clinics around the world continue to provide unproven stem cell treatments and often market them as cures for a variety of diseases an"
+        }
+      ],
+      "properties": {
+        "text": "Evidence Based Status of Stem Cell Therapy for Human Diseases - 2021 5 to be beneficial and/or have obtained regulatory approval for use is still very short” and that “some bone, skin and corneal (eye) injuries and diseases can be treated by grafting or implanting tissues in which stem cells are essential for the healing process”.The ISSCR cautions that “However, clinics around the world continue to provide unproven stem cell treatments and often market them as cures for a variety of diseases and conditions without sound scientific evidence or regulatory approval. These so-called treatments have, in some cases, caused patients great harm physically, and at great expense financially”. https://www.isscr.org/professional-resources/scientific-professional-resources/disease-fact- sheets https://www.isscr.org/scientific-clinical-resources/disease-fact- sheetshttps://www.closerlookatstemcells.o",
+        "status": "extracted"
+      }
+    },
+    {
+      "id": "clinicalchunk:71dba5fd76f89ceaa13cfe79",
+      "label": "ClinicalChunk",
+      "name": "rg/2020/01/14/truths-around-stem-cell-treatments/ The ISSCR concise factsheets provide the current state of stem cell science for specific diseases, including background on the disease, rationale for using cell-based therapies, evidence for specific approaches and current status of the field with respect to clinical trials. A total of 11 conditions have been covered so far. 1. Age-related macular degeneration 2. Amyotrophic lateral sclerosis 3. Chronic obstructive pulmonary disease 4. Diabetes 5. Huntington's disease 6. Liver disease 7. Multiple sclerosis 8. Myocardial infarction / Heart failure 9. Osteoarthritis 10. Parkinson's disease 11. Paediatric leukodystrophies",
+      "document_id": "ICMR_Guideline_evidence-based-status-of-sct-for-autism-spectrum-disorder_41b606c0",
+      "guideline_title": "Evidence Based Status of SCT for Autism Spectrum Disorder",
+      "page_number": 5,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_Guideline_evidence-based-status-of-sct-for-autism-spectrum-disorder_41b606c0",
+          "guideline_title": "Evidence Based Status of SCT for Autism Spectrum Disorder",
+          "page_number": 5,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "rg/2020/01/14/truths-around-stem-cell-treatments/ The ISSCR concise factsheets provide the current state of stem cell science for specific diseases, including background on the disease, rationale for using cell-based therapies, evidence for specific approaches and current status of the field with respect to clinical trials. A total of 11 conditions have been covered so far. 1. Age-related macular degeneration 2. Amyotrophic lateral sclerosis 3. Chronic obstructive pulmonary disease 4. Diabetes 5"
+        }
+      ],
+      "properties": {
+        "text": "rg/2020/01/14/truths-around-stem-cell-treatments/ The ISSCR concise factsheets provide the current state of stem cell science for specific diseases, including background on the disease, rationale for using cell-based therapies, evidence for specific approaches and current status of the field with respect to clinical trials. A total of 11 conditions have been covered so far. 1. Age-related macular degeneration 2. Amyotrophic lateral sclerosis 3. Chronic obstructive pulmonary disease 4. Diabetes 5. Huntington's disease 6. Liver disease 7. Multiple sclerosis 8. Myocardial infarction / Heart failure 9. Osteoarthritis 10. Parkinson's disease 11. Paediatric leukodystrophies",
+        "status": "extracted"
+      }
+    },
+    {
+      "id": "disease:chronic-obstructive-pulmonary-disease",
+      "label": "Disease",
+      "name": "chronic obstructive pulmonary disease",
+      "document_id": "ICMR_Guideline_evidence-based-status-of-sct-for-autism-spectrum-disorder_41b606c0",
+      "guideline_title": "Evidence Based Status of SCT for Autism Spectrum Disorder",
+      "page_number": 5,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_Guideline_evidence-based-status-of-sct-for-autism-spectrum-disorder_41b606c0",
+          "guideline_title": "Evidence Based Status of SCT for Autism Spectrum Disorder",
+          "page_number": 5,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Chronic obstructive pulmonary disease"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "disease:myocardial-infarction",
+      "label": "Disease",
+      "name": "myocardial infarction",
+      "document_id": "ICMR_Guideline_evidence-based-status-of-sct-for-autism-spectrum-disorder_41b606c0",
+      "guideline_title": "Evidence Based Status of SCT for Autism Spectrum Disorder",
+      "page_number": 5,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_Guideline_evidence-based-status-of-sct-for-autism-spectrum-disorder_41b606c0",
+          "guideline_title": "Evidence Based Status of SCT for Autism Spectrum Disorder",
+          "page_number": 5,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Myocardial infarction / Heart failure"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "disease:heart-failure",
+      "label": "Disease",
+      "name": "heart failure",
+      "document_id": "ICMR_Guideline_evidence-based-status-of-sct-for-autism-spectrum-disorder_41b606c0",
+      "guideline_title": "Evidence Based Status of SCT for Autism Spectrum Disorder",
+      "page_number": 5,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_Guideline_evidence-based-status-of-sct-for-autism-spectrum-disorder_41b606c0",
+          "guideline_title": "Evidence Based Status of SCT for Autism Spectrum Disorder",
+          "page_number": 5,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Myocardial infarction / Heart failure"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "clinicalchunk:b27542c7a90c2a4296c6f183",
+      "label": "ClinicalChunk",
+      "name": "Evidence Based Status of Stem Cell Therapy for Human Diseases - 2021 6 Evidence Based Status of Therapeutic Use of Stem Cells in Autism Spectrum Disorder (ASD) A. Information for public and patients What is Autism or Autism Spectrum Disorder? It is a neurological and developmental disorder which is first noticed in childhood and the condition remains the same or worsens in later life. It is termed “Autism Spectrum Disorder” as may cause a range of problems from difficulties in speaking, avoiding eye contact and doing or saying things repetitively. If ASD is suspected in your child, a more detailed evaluation is done by a team of specialists to make a diagnosis of ASD. Some genetic disorders namely, fragile X syndrome, Rett syndrome, Tuberous sclerosis have autistic features. However, there are no known or well-established causes for most of the cases of ASD. What is the treatment of auti",
+      "document_id": "ICMR_Guideline_evidence-based-status-of-sct-for-autism-spectrum-disorder_41b606c0",
+      "guideline_title": "Evidence Based Status of SCT for Autism Spectrum Disorder",
+      "page_number": 6,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_Guideline_evidence-based-status-of-sct-for-autism-spectrum-disorder_41b606c0",
+          "guideline_title": "Evidence Based Status of SCT for Autism Spectrum Disorder",
+          "page_number": 6,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Evidence Based Status of Stem Cell Therapy for Human Diseases - 2021 6 Evidence Based Status of Therapeutic Use of Stem Cells in Autism Spectrum Disorder (ASD) A. Information for public and patients What is Autism or Autism Spectrum Disorder? It is a neurological and developmental disorder which is first noticed in childhood and the condition remains the same or worsens in later life. It is termed “Autism Spectrum Disorder” as may cause a range of problems from difficulties in speaking, avoiding"
+        }
+      ],
+      "properties": {
+        "text": "Evidence Based Status of Stem Cell Therapy for Human Diseases - 2021 6 Evidence Based Status of Therapeutic Use of Stem Cells in Autism Spectrum Disorder (ASD) A. Information for public and patients What is Autism or Autism Spectrum Disorder? It is a neurological and developmental disorder which is first noticed in childhood and the condition remains the same or worsens in later life. It is termed “Autism Spectrum Disorder” as may cause a range of problems from difficulties in speaking, avoiding eye contact and doing or saying things repetitively. If ASD is suspected in your child, a more detailed evaluation is done by a team of specialists to make a diagnosis of ASD. Some genetic disorders namely, fragile X syndrome, Rett syndrome, Tuberous sclerosis have autistic features. However, there are no known or well-established causes for most of the cases of ASD. What is the treatment of auti",
+        "status": "extracted"
+      }
+    },
+    {
+      "id": "clinicalchunk:22f6070f836e395f330a7378",
+      "label": "ClinicalChunk",
+      "name": "sm? Patients with autism are advised behavioural and occupational therapy along with other forms of supportive therapies as required. Sometimes pharmacological agents are used for symptomatic management of certain manifestations of Autism spectrum disorder. Have stem cells been used in ASD? Along with supportive therapies and drug treatment, few studies have tested the use of various forms of stem cells to improve the outcome in children with Autism. We are aware that many Indian patients with ASD have been offered different types of stem cell therapies as a standard treatment option and not as part of any approved clinical trial / research. ICMR with inputs from medical specialists in this field has reviewed the existing scientific and medical literature and submissions from practicing doctors and their professional societies regarding any evidence-based safety and efficacy of stem cell",
+      "document_id": "ICMR_Guideline_evidence-based-status-of-sct-for-autism-spectrum-disorder_41b606c0",
+      "guideline_title": "Evidence Based Status of SCT for Autism Spectrum Disorder",
+      "page_number": 6,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_Guideline_evidence-based-status-of-sct-for-autism-spectrum-disorder_41b606c0",
+          "guideline_title": "Evidence Based Status of SCT for Autism Spectrum Disorder",
+          "page_number": 6,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "sm? Patients with autism are advised behavioural and occupational therapy along with other forms of supportive therapies as required. Sometimes pharmacological agents are used for symptomatic management of certain manifestations of Autism spectrum disorder. Have stem cells been used in ASD? Along with supportive therapies and drug treatment, few studies have tested the use of various forms of stem cells to improve the outcome in children with Autism. We are aware that many Indian patients with A"
+        }
+      ],
+      "properties": {
+        "text": "sm? Patients with autism are advised behavioural and occupational therapy along with other forms of supportive therapies as required. Sometimes pharmacological agents are used for symptomatic management of certain manifestations of Autism spectrum disorder. Have stem cells been used in ASD? Along with supportive therapies and drug treatment, few studies have tested the use of various forms of stem cells to improve the outcome in children with Autism. We are aware that many Indian patients with ASD have been offered different types of stem cell therapies as a standard treatment option and not as part of any approved clinical trial / research. ICMR with inputs from medical specialists in this field has reviewed the existing scientific and medical literature and submissions from practicing doctors and their professional societies regarding any evidence-based safety and efficacy of stem cell",
+        "status": "extracted"
+      }
+    },
+    {
+      "id": "clinicalchunk:14e307ad88b37e8578526238",
+      "label": "ClinicalChunk",
+      "name": "s in ASD. Critical review of the studies reported so far does not support the use of stem cell therapy over and above the behavioural and supportive therapies for ASD. Recommendations (2021): Based on the review of available scientific evidence, stem cell therapy should NOT be offered as a standard or routine therapy to patients with Autism. These guidelines will be periodically reviewed for any new evidence showing benefit or harm with the use of stem cells for Autism Spectrum Disorder. Therapeutic use of any type of stem cell in Autism should be restricted to clinical trials only after obtaining necessary regulatory",
+      "document_id": "ICMR_Guideline_evidence-based-status-of-sct-for-autism-spectrum-disorder_41b606c0",
+      "guideline_title": "Evidence Based Status of SCT for Autism Spectrum Disorder",
+      "page_number": 6,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_Guideline_evidence-based-status-of-sct-for-autism-spectrum-disorder_41b606c0",
+          "guideline_title": "Evidence Based Status of SCT for Autism Spectrum Disorder",
+          "page_number": 6,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "s in ASD. Critical review of the studies reported so far does not support the use of stem cell therapy over and above the behavioural and supportive therapies for ASD. Recommendations (2021): Based on the review of available scientific evidence, stem cell therapy should NOT be offered as a standard or routine therapy to patients with Autism. These guidelines will be periodically reviewed for any new evidence showing benefit or harm with the use of stem cells for Autism Spectrum Disorder. Therape"
+        }
+      ],
+      "properties": {
+        "text": "s in ASD. Critical review of the studies reported so far does not support the use of stem cell therapy over and above the behavioural and supportive therapies for ASD. Recommendations (2021): Based on the review of available scientific evidence, stem cell therapy should NOT be offered as a standard or routine therapy to patients with Autism. These guidelines will be periodically reviewed for any new evidence showing benefit or harm with the use of stem cells for Autism Spectrum Disorder. Therapeutic use of any type of stem cell in Autism should be restricted to clinical trials only after obtaining necessary regulatory",
+        "status": "extracted"
+      }
+    },
+    {
+      "id": "clinicalchunk:bd4d771a8913848c427e367f",
+      "label": "ClinicalChunk",
+      "name": "Evidence Based Status of Stem Cell Therapy for Human Diseases - 2021 7 approval as defined in National Guidelines for Stem Cell Research-2017. The patients participating in these clinical trials should be closely monitored for the possibility of any harm with use of stem cells. As per the ICMR National Bioethics Guidelines 2017, trial participants should have read and signed the informed consent form which explains them the alternative therapies, possible benefits as well as harm due to experimental treatments like stem cell therapy. Participants should not be made to pay for any expenses incurred beyond routine clinical care and which are research related including tests, investigations and any interventions (such as stem cells). This is applicable to all participants, including those in comparator/control groups. Participants in a clinical trial should be provided compensation in the e",
+      "document_id": "ICMR_Guideline_evidence-based-status-of-sct-for-autism-spectrum-disorder_41b606c0",
+      "guideline_title": "Evidence Based Status of SCT for Autism Spectrum Disorder",
+      "page_number": 7,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_Guideline_evidence-based-status-of-sct-for-autism-spectrum-disorder_41b606c0",
+          "guideline_title": "Evidence Based Status of SCT for Autism Spectrum Disorder",
+          "page_number": 7,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Evidence Based Status of Stem Cell Therapy for Human Diseases - 2021 7 approval as defined in National Guidelines for Stem Cell Research-2017. The patients participating in these clinical trials should be closely monitored for the possibility of any harm with use of stem cells. As per the ICMR National Bioethics Guidelines 2017, trial participants should have read and signed the informed consent form which explains them the alternative therapies, possible benefits as well as harm due to experime"
+        }
+      ],
+      "properties": {
+        "text": "Evidence Based Status of Stem Cell Therapy for Human Diseases - 2021 7 approval as defined in National Guidelines for Stem Cell Research-2017. The patients participating in these clinical trials should be closely monitored for the possibility of any harm with use of stem cells. As per the ICMR National Bioethics Guidelines 2017, trial participants should have read and signed the informed consent form which explains them the alternative therapies, possible benefits as well as harm due to experimental treatments like stem cell therapy. Participants should not be made to pay for any expenses incurred beyond routine clinical care and which are research related including tests, investigations and any interventions (such as stem cells). This is applicable to all participants, including those in comparator/control groups. Participants in a clinical trial should be provided compensation in the e",
+        "status": "extracted"
+      }
+    },
+    {
+      "id": "clinicalchunk:681e15d553e9b6e0aa7ddda5",
+      "label": "ClinicalChunk",
+      "name": "vent of any harm or permanent injury or death due to the use of experimental stem cell therapy. B. Information for Medical / Scientific / Allied Health Professional The diagnosis of Autism Spectrum Disorder is made after a detailed evaluation by a multidisciplinary team. There are very few established causes of ASD and this remains an active area of research. Based on their symptoms and signs, ASD patients are managed with behavioural and occupational therapy along with other forms of supportive therapies. In some ASD cases, pharmacological agents are used in an attempt to control some manifestations. Along with these supportive therapies and drug treatment, there are several reports of the use of stem cells to children with Autism. Many Indian patients with ASD have also been offered different types of stem cell therapies as part of research studies and also as a standard treatment opti",
+      "document_id": "ICMR_Guideline_evidence-based-status-of-sct-for-autism-spectrum-disorder_41b606c0",
+      "guideline_title": "Evidence Based Status of SCT for Autism Spectrum Disorder",
+      "page_number": 7,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_Guideline_evidence-based-status-of-sct-for-autism-spectrum-disorder_41b606c0",
+          "guideline_title": "Evidence Based Status of SCT for Autism Spectrum Disorder",
+          "page_number": 7,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "vent of any harm or permanent injury or death due to the use of experimental stem cell therapy. B. Information for Medical / Scientific / Allied Health Professional The diagnosis of Autism Spectrum Disorder is made after a detailed evaluation by a multidisciplinary team. There are very few established causes of ASD and this remains an active area of research. Based on their symptoms and signs, ASD patients are managed with behavioural and occupational therapy along with other forms of supportive"
+        }
+      ],
+      "properties": {
+        "text": "vent of any harm or permanent injury or death due to the use of experimental stem cell therapy. B. Information for Medical / Scientific / Allied Health Professional The diagnosis of Autism Spectrum Disorder is made after a detailed evaluation by a multidisciplinary team. There are very few established causes of ASD and this remains an active area of research. Based on their symptoms and signs, ASD patients are managed with behavioural and occupational therapy along with other forms of supportive therapies. In some ASD cases, pharmacological agents are used in an attempt to control some manifestations. Along with these supportive therapies and drug treatment, there are several reports of the use of stem cells to children with Autism. Many Indian patients with ASD have also been offered different types of stem cell therapies as part of research studies and also as a standard treatment opti",
+        "status": "extracted"
+      }
+    },
+    {
+      "id": "clinicalchunk:47115e9b2368bd5102a6acbb",
+      "label": "ClinicalChunk",
+      "name": "on which is outside the purview of approved clinical trial. ICMR with inputs from experts in this field has reviewed the existing scientific and medical literature and submissions from practicing doctors and their professional societies regarding level of evidence for efficacy and safety of stem cells in ASD. A critical review of the published human studies that are either randomized controlled trials or have been submitted in response to the ICMR call for Level I/II evidence supporting the use of stem cells in Autism Spectrum Disorder has been undertaken. Summary of some representative studies is outlined below:",
+      "document_id": "ICMR_Guideline_evidence-based-status-of-sct-for-autism-spectrum-disorder_41b606c0",
+      "guideline_title": "Evidence Based Status of SCT for Autism Spectrum Disorder",
+      "page_number": 7,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_Guideline_evidence-based-status-of-sct-for-autism-spectrum-disorder_41b606c0",
+          "guideline_title": "Evidence Based Status of SCT for Autism Spectrum Disorder",
+          "page_number": 7,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "on which is outside the purview of approved clinical trial. ICMR with inputs from experts in this field has reviewed the existing scientific and medical literature and submissions from practicing doctors and their professional societies regarding level of evidence for efficacy and safety of stem cells in ASD. A critical review of the published human studies that are either randomized controlled trials or have been submitted in response to the ICMR call for Level I/II evidence supporting the use "
+        }
+      ],
+      "properties": {
+        "text": "on which is outside the purview of approved clinical trial. ICMR with inputs from experts in this field has reviewed the existing scientific and medical literature and submissions from practicing doctors and their professional societies regarding level of evidence for efficacy and safety of stem cells in ASD. A critical review of the published human studies that are either randomized controlled trials or have been submitted in response to the ICMR call for Level I/II evidence supporting the use of stem cells in Autism Spectrum Disorder has been undertaken. Summary of some representative studies is outlined below:",
+        "status": "extracted"
+      }
+    },
+    {
+      "id": "clinicalchunk:4946e1ce2c90824b7e66ff50",
+      "label": "ClinicalChunk",
+      "name": "Evidence Based Status of Stem Cell Therapy for Human Diseases - 2021 8 Autism Spectrum Disorder S.No. Review of Literature Critique / Applicability of the study results i. Source:Human embryonic stem cell RoA:IV, IM, Epidural, popliteal block, brachial plexus block, intrathecal, epidural catheter caudal, deep spinal muscle Shroff G. Human Embryonic Stem Cells in the treatment of Autism: A case series. InnovClin Neurosciences. 2017, 14 (3-4), 12-16 PMID: 28584692 Three cases studied. No control used. The patients were treated with 3 to 4 sessions from 2011 to 2013. 'Results: The patients showed improvements in eye coordination, writing, balancing, cognition, and speech and showed reduced hypersensitivity to noises and smells.' The time period of post-treatment evaluation has not been given. The patients were given occupational and physical therapy additionally. It is mentioned that there",
+      "document_id": "ICMR_Guideline_evidence-based-status-of-sct-for-autism-spectrum-disorder_41b606c0",
+      "guideline_title": "Evidence Based Status of SCT for Autism Spectrum Disorder",
+      "page_number": 8,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_Guideline_evidence-based-status-of-sct-for-autism-spectrum-disorder_41b606c0",
+          "guideline_title": "Evidence Based Status of SCT for Autism Spectrum Disorder",
+          "page_number": 8,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Evidence Based Status of Stem Cell Therapy for Human Diseases - 2021 8 Autism Spectrum Disorder S.No. Review of Literature Critique / Applicability of the study results i. Source:Human embryonic stem cell RoA:IV, IM, Epidural, popliteal block, brachial plexus block, intrathecal, epidural catheter caudal, deep spinal muscle Shroff G. Human Embryonic Stem Cells in the treatment of Autism: A case series. InnovClin Neurosciences. 2017, 14 (3-4), 12-16 PMID: 28584692 Three cases studied. No control u"
+        }
+      ],
+      "properties": {
+        "text": "Evidence Based Status of Stem Cell Therapy for Human Diseases - 2021 8 Autism Spectrum Disorder S.No. Review of Literature Critique / Applicability of the study results i. Source:Human embryonic stem cell RoA:IV, IM, Epidural, popliteal block, brachial plexus block, intrathecal, epidural catheter caudal, deep spinal muscle Shroff G. Human Embryonic Stem Cells in the treatment of Autism: A case series. InnovClin Neurosciences. 2017, 14 (3-4), 12-16 PMID: 28584692 Three cases studied. No control used. The patients were treated with 3 to 4 sessions from 2011 to 2013. 'Results: The patients showed improvements in eye coordination, writing, balancing, cognition, and speech and showed reduced hypersensitivity to noises and smells.' The time period of post-treatment evaluation has not been given. The patients were given occupational and physical therapy additionally. It is mentioned that there",
+        "status": "extracted"
+      }
+    },
+    {
+      "id": "clinicalchunk:4e15c268a9908e2b15039c9f",
+      "label": "ClinicalChunk",
+      "name": "was improvement but tools for assessing behavioural & intellectual functions have not been described and there is no objective assessment pre- and post-therapy. The paper is published in 2017, but there is no data about follow up after therapies given in 2012-13. The weakness in this study prevents its findings from being used to support the use of stem cells. ii. Source:Human cord blood mononuclear cells (CBMNCs) & umbilical cord derived mesenchymal stem cells (UCMSCs) RoA:Combined IV and IT transplantation Lv YT, Zhang Y, Liu M, Qiuwaxi JN, et al. Transplantation of human cord blood mononuclear cells and umbilical cord-derived mesenchymal stem cells in autism. J Transl Med. 2013;11:196. doi: 10.1186/1479-5876-11-196. This non-randomized, open-label, single center phase I/II trial from China showed that combined (CBMNC and UCMSC) therapy showed significant improvement in CARS score by 2",
+      "document_id": "ICMR_Guideline_evidence-based-status-of-sct-for-autism-spectrum-disorder_41b606c0",
+      "guideline_title": "Evidence Based Status of SCT for Autism Spectrum Disorder",
+      "page_number": 8,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_Guideline_evidence-based-status-of-sct-for-autism-spectrum-disorder_41b606c0",
+          "guideline_title": "Evidence Based Status of SCT for Autism Spectrum Disorder",
+          "page_number": 8,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "was improvement but tools for assessing behavioural & intellectual functions have not been described and there is no objective assessment pre- and post-therapy. The paper is published in 2017, but there is no data about follow up after therapies given in 2012-13. The weakness in this study prevents its findings from being used to support the use of stem cells. ii. Source:Human cord blood mononuclear cells (CBMNCs) & umbilical cord derived mesenchymal stem cells (UCMSCs) RoA:Combined IV and IT tr"
+        }
+      ],
+      "properties": {
+        "text": "was improvement but tools for assessing behavioural & intellectual functions have not been described and there is no objective assessment pre- and post-therapy. The paper is published in 2017, but there is no data about follow up after therapies given in 2012-13. The weakness in this study prevents its findings from being used to support the use of stem cells. ii. Source:Human cord blood mononuclear cells (CBMNCs) & umbilical cord derived mesenchymal stem cells (UCMSCs) RoA:Combined IV and IT transplantation Lv YT, Zhang Y, Liu M, Qiuwaxi JN, et al. Transplantation of human cord blood mononuclear cells and umbilical cord-derived mesenchymal stem cells in autism. J Transl Med. 2013;11:196. doi: 10.1186/1479-5876-11-196. This non-randomized, open-label, single center phase I/II trial from China showed that combined (CBMNC and UCMSC) therapy showed significant improvement in CARS score by 2",
+        "status": "extracted"
+      }
+    },
+    {
+      "id": "clinicalchunk:78df321d77eb7cd587e86389",
+      "label": "ClinicalChunk",
+      "name": "4 weeks. However, it is a small study of 37 cases. It was an open label and non-randomized study.After the 2013 publication, there has been no follow up publication to see if there was any long-term benefit or harm iii. Source:Autologous umbilical cord blood (AUCB) RoA: Peripheral IV infusion Chez M, Lepage C, Parise C, et al. Safety & Observations from a Placebo-Controlled, Crossover Study to Assess Use of Autologous Umbilical Cord Blood Stem Cells to Improve Symptoms in Children with Autism. Stem Cells Transl Med. 7(4):333-341 A randomized, blinded, placebo-controlled trial but in only 29 children with autism. With autologous umbilical cord blood infused intravenously a trend towards improvement, particularly in socialization, was seen but there was no statistically significant differences for any endpoints",
+      "document_id": "ICMR_Guideline_evidence-based-status-of-sct-for-autism-spectrum-disorder_41b606c0",
+      "guideline_title": "Evidence Based Status of SCT for Autism Spectrum Disorder",
+      "page_number": 8,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_Guideline_evidence-based-status-of-sct-for-autism-spectrum-disorder_41b606c0",
+          "guideline_title": "Evidence Based Status of SCT for Autism Spectrum Disorder",
+          "page_number": 8,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "4 weeks. However, it is a small study of 37 cases. It was an open label and non-randomized study.After the 2013 publication, there has been no follow up publication to see if there was any long-term benefit or harm iii. Source:Autologous umbilical cord blood (AUCB) RoA: Peripheral IV infusion Chez M, Lepage C, Parise C, et al. Safety & Observations from a Placebo-Controlled, Crossover Study to Assess Use of Autologous Umbilical Cord Blood Stem Cells to Improve Symptoms in Children with Autism. S"
+        }
+      ],
+      "properties": {
+        "text": "4 weeks. However, it is a small study of 37 cases. It was an open label and non-randomized study.After the 2013 publication, there has been no follow up publication to see if there was any long-term benefit or harm iii. Source:Autologous umbilical cord blood (AUCB) RoA: Peripheral IV infusion Chez M, Lepage C, Parise C, et al. Safety & Observations from a Placebo-Controlled, Crossover Study to Assess Use of Autologous Umbilical Cord Blood Stem Cells to Improve Symptoms in Children with Autism. Stem Cells Transl Med. 7(4):333-341 A randomized, blinded, placebo-controlled trial but in only 29 children with autism. With autologous umbilical cord blood infused intravenously a trend towards improvement, particularly in socialization, was seen but there was no statistically significant differences for any endpoints",
+        "status": "extracted"
+      }
+    },
+    {
+      "id": "symptom:weakness",
+      "label": "Symptom",
+      "name": "weakness",
+      "document_id": "ICMR_Guideline_evidence-based-status-of-sct-for-autism-spectrum-disorder_41b606c0",
+      "guideline_title": "Evidence Based Status of SCT for Autism Spectrum Disorder",
+      "page_number": 8,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_Guideline_evidence-based-status-of-sct-for-autism-spectrum-disorder_41b606c0",
+          "guideline_title": "Evidence Based Status of SCT for Autism Spectrum Disorder",
+          "page_number": 8,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "there is no data about follow up after therapies given in 2012-13. The weakness in this study"
+        },
+        {
+          "document_id": "ICMR_Guideline_evidence-based-status-of-sct-for-autism-spectrum-disorder_41b606c0",
+          "guideline_title": "Evidence Based Status of SCT for Autism Spectrum Disorder",
+          "page_number": 8,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "i. | Source:Human embryonic stem cell RoA:IV, IM, Epidural, popliteal block, brachial plexus block, intrathecal, epidural catheter caudal, deep spinal muscle Shroff G. Human Embryonic Stem Cells in the treatment of Autism: A case series. InnovClin Neurosciences. 2017, 14 (3-4), 12-16 PMID: 28584692 Three cases studied. No control used. The patients were treated with 3 to 4 sessions from 2011 to 2013. 'Results: The patients showed improvements in eye coordination, writing, balancing, cognition, a"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "clinicalchunk:dbf98e3f19eae18f61d6b85f",
+      "label": "ClinicalChunk",
+      "name": "Evidence Based Status of Stem Cell Therapy for Human Diseases - 2021 9 iv. Source:Fetal stem cells RoA:IV or subcutaneous Bradstreet JJ, Sych N, Antonucci N, et al Efficacy of fetal stem cell transplantation in autism spectrum disorders: an open-labeled pilot study. Cell Transplant. 2014;23Suppl 1:S105-12. doi:10.3727/096368914X684916 This study used Fetal stem cells and relied on Autism Treatment Evaluation Checklist (ATEC) Structure to judge efficacy. ATEC is a caregiver-administered questionnaire designed to measure changes in severity of ASD after treatment. Caregiver’s assessment is likely to be a source of bias. Also the ATEC scores decrease with increasing age and this has not accounted for while interpreting the decrease in score as the efficacy of stem cell treatment. (See study on ATEC -Mahapatra S, Vyshedsky D, Martinez S, Kannel B, Braverman J, Edelson SM, Vyshedskiy A. Autis",
+      "document_id": "ICMR_Guideline_evidence-based-status-of-sct-for-autism-spectrum-disorder_41b606c0",
+      "guideline_title": "Evidence Based Status of SCT for Autism Spectrum Disorder",
+      "page_number": 9,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_Guideline_evidence-based-status-of-sct-for-autism-spectrum-disorder_41b606c0",
+          "guideline_title": "Evidence Based Status of SCT for Autism Spectrum Disorder",
+          "page_number": 9,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Evidence Based Status of Stem Cell Therapy for Human Diseases - 2021 9 iv. Source:Fetal stem cells RoA:IV or subcutaneous Bradstreet JJ, Sych N, Antonucci N, et al Efficacy of fetal stem cell transplantation in autism spectrum disorders: an open-labeled pilot study. Cell Transplant. 2014;23Suppl 1:S105-12. doi:10.3727/096368914X684916 This study used Fetal stem cells and relied on Autism Treatment Evaluation Checklist (ATEC) Structure to judge efficacy. ATEC is a caregiver-administered questionn"
+        }
+      ],
+      "properties": {
+        "text": "Evidence Based Status of Stem Cell Therapy for Human Diseases - 2021 9 iv. Source:Fetal stem cells RoA:IV or subcutaneous Bradstreet JJ, Sych N, Antonucci N, et al Efficacy of fetal stem cell transplantation in autism spectrum disorders: an open-labeled pilot study. Cell Transplant. 2014;23Suppl 1:S105-12. doi:10.3727/096368914X684916 This study used Fetal stem cells and relied on Autism Treatment Evaluation Checklist (ATEC) Structure to judge efficacy. ATEC is a caregiver-administered questionnaire designed to measure changes in severity of ASD after treatment. Caregiver’s assessment is likely to be a source of bias. Also the ATEC scores decrease with increasing age and this has not accounted for while interpreting the decrease in score as the efficacy of stem cell treatment. (See study on ATEC -Mahapatra S, Vyshedsky D, Martinez S, Kannel B, Braverman J, Edelson SM, Vyshedskiy A. Autis",
+        "status": "extracted"
+      }
+    },
+    {
+      "id": "clinicalchunk:5c98cba1c5c328966844941a",
+      "label": "ClinicalChunk",
+      "name": "m Treatment Evaluation Checklist (ATEC) Norms: A \"Growth Chart\" for ATEC Score Changes as a Function of Age. Children (Basel). 2018. 16;5(2). pii: E25. doi: 10.3390/children5020025) v. Source:Autologous bone marrow mononuclear cells RoA: Intrathecal Sharma A, Gokulchandran N, Sane H et al. Autologous bone marrow mononuclear cell therapy for autism: an open label proof of concept study. Stem Cells Int. 2013;2013:623875. doi: 10.1155/2013/623875. In a small study of 32 patients with Autism, autologous bone marrow mononuclear cells (BMMNCs) were given intrathecally along with multidisciplinary therapies. A significant improvement in certain scores was reported at a mean follow up of 12 months. Under the heading limitations and future directions, the authors acknowledge that “The study is an open label proof of concept. A small sample size, the absence of randomization, and the absence of co",
+      "document_id": "ICMR_Guideline_evidence-based-status-of-sct-for-autism-spectrum-disorder_41b606c0",
+      "guideline_title": "Evidence Based Status of SCT for Autism Spectrum Disorder",
+      "page_number": 9,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_Guideline_evidence-based-status-of-sct-for-autism-spectrum-disorder_41b606c0",
+          "guideline_title": "Evidence Based Status of SCT for Autism Spectrum Disorder",
+          "page_number": 9,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "m Treatment Evaluation Checklist (ATEC) Norms: A \"Growth Chart\" for ATEC Score Changes as a Function of Age. Children (Basel). 2018. 16;5(2). pii: E25. doi: 10.3390/children5020025) v. Source:Autologous bone marrow mononuclear cells RoA: Intrathecal Sharma A, Gokulchandran N, Sane H et al. Autologous bone marrow mononuclear cell therapy for autism: an open label proof of concept study. Stem Cells Int. 2013;2013:623875. doi: 10.1155/2013/623875. In a small study of 32 patients with Autism, autolo"
+        }
+      ],
+      "properties": {
+        "text": "m Treatment Evaluation Checklist (ATEC) Norms: A \"Growth Chart\" for ATEC Score Changes as a Function of Age. Children (Basel). 2018. 16;5(2). pii: E25. doi: 10.3390/children5020025) v. Source:Autologous bone marrow mononuclear cells RoA: Intrathecal Sharma A, Gokulchandran N, Sane H et al. Autologous bone marrow mononuclear cell therapy for autism: an open label proof of concept study. Stem Cells Int. 2013;2013:623875. doi: 10.1155/2013/623875. In a small study of 32 patients with Autism, autologous bone marrow mononuclear cells (BMMNCs) were given intrathecally along with multidisciplinary therapies. A significant improvement in certain scores was reported at a mean follow up of 12 months. Under the heading limitations and future directions, the authors acknowledge that “The study is an open label proof of concept. A small sample size, the absence of randomization, and the absence of co",
+        "status": "extracted"
+      }
+    },
+    {
+      "id": "clinicalchunk:0655d7c1a98175624235b427",
+      "label": "ClinicalChunk",
+      "name": "ntrol group were the limitations. Large scale, multicentre, and randomized controlled trials are recommended. A longer period of follow up may be required to further establish the safety and efficacy. Few patients had increased episodes of seizures after the intervention, which were controlled with medications...”. In fact, the 9% seizure rate after this therapy is a matter of concern. Without any follow up randomized or larger Phase II study after the ‘Proof of Concept’ study of 2013, its findings cannot be used to justify stem cells as a standard therapy option. vi. Source:Autologous umbilical cord blood RoA:IV Dawson G, Sun JM, Davlantis KS, et al. Autologous Cord Blood Infusions are Safe and Feasible in Young Children with Autism Spectrum Disorder: Results of a Single-Center Phase I Open-Label Trial. Stem Cells Transl Med. 2017; 6(5):1332-1339 Pre and post assessments were done based o",
+      "document_id": "ICMR_Guideline_evidence-based-status-of-sct-for-autism-spectrum-disorder_41b606c0",
+      "guideline_title": "Evidence Based Status of SCT for Autism Spectrum Disorder",
+      "page_number": 9,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_Guideline_evidence-based-status-of-sct-for-autism-spectrum-disorder_41b606c0",
+          "guideline_title": "Evidence Based Status of SCT for Autism Spectrum Disorder",
+          "page_number": 9,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "ntrol group were the limitations. Large scale, multicentre, and randomized controlled trials are recommended. A longer period of follow up may be required to further establish the safety and efficacy. Few patients had increased episodes of seizures after the intervention, which were controlled with medications…”. In fact, the 9% seizure rate after this therapy is a matter of concern. Without any follow up randomized or larger Phase II study after the ‘Proof of Concept’ study of 2013, its finding"
+        }
+      ],
+      "properties": {
+        "text": "ntrol group were the limitations. Large scale, multicentre, and randomized controlled trials are recommended. A longer period of follow up may be required to further establish the safety and efficacy. Few patients had increased episodes of seizures after the intervention, which were controlled with medications…”. In fact, the 9% seizure rate after this therapy is a matter of concern. Without any follow up randomized or larger Phase II study after the ‘Proof of Concept’ study of 2013, its findings cannot be used to justify stem cells as a standard therapy option. vi. Source:Autologous umbilical cord blood RoA:IV Dawson G, Sun JM, Davlantis KS, et al. Autologous Cord Blood Infusions are Safe and Feasible in Young Children with Autism Spectrum Disorder: Results of a Single-Center Phase I Open-Label Trial. Stem Cells Transl Med. 2017; 6(5):1332-1339 Pre and post assessments were done based o",
+        "status": "extracted"
+      }
+    },
+    {
+      "id": "clinicalchunk:349f1f9c791081b8f0400724",
+      "label": "ClinicalChunk",
+      "name": "n caregiver and clinician administered tools. Out of multiple scales used, most did not show significant p values. Discussion mentions about improvement in scores but does not refer to the p value for statistical significance.",
+      "document_id": "ICMR_Guideline_evidence-based-status-of-sct-for-autism-spectrum-disorder_41b606c0",
+      "guideline_title": "Evidence Based Status of SCT for Autism Spectrum Disorder",
+      "page_number": 9,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_Guideline_evidence-based-status-of-sct-for-autism-spectrum-disorder_41b606c0",
+          "guideline_title": "Evidence Based Status of SCT for Autism Spectrum Disorder",
+          "page_number": 9,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "n caregiver and clinician administered tools. Out of multiple scales used, most did not show significant p values. Discussion mentions about improvement in scores but does not refer to the p value for statistical significance."
+        }
+      ],
+      "properties": {
+        "text": "n caregiver and clinician administered tools. Out of multiple scales used, most did not show significant p values. Discussion mentions about improvement in scores but does not refer to the p value for statistical significance.",
+        "status": "extracted"
+      }
+    },
+    {
+      "id": "symptom:seizure",
+      "label": "Symptom",
+      "name": "seizure",
+      "document_id": "ICMR_Guideline_evidence-based-status-of-sct-for-autism-spectrum-disorder_41b606c0",
+      "guideline_title": "Evidence Based Status of SCT for Autism Spectrum Disorder",
+      "page_number": 9,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_Guideline_evidence-based-status-of-sct-for-autism-spectrum-disorder_41b606c0",
+          "guideline_title": "Evidence Based Status of SCT for Autism Spectrum Disorder",
+          "page_number": 9,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "intervention, which were controlled with medications...”. In fact, the 9% seizure rate after"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "referralcriteria:about-improvement-in-scores-but-does-not-refer-to-the-p-value-for-statistical-significance",
+      "label": "ReferralCriteria",
+      "name": "about improvement in scores but does not refer to the p value for statistical significance.",
+      "document_id": "ICMR_Guideline_evidence-based-status-of-sct-for-autism-spectrum-disorder_41b606c0",
+      "guideline_title": "Evidence Based Status of SCT for Autism Spectrum Disorder",
+      "page_number": 9,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_Guideline_evidence-based-status-of-sct-for-autism-spectrum-disorder_41b606c0",
+          "guideline_title": "Evidence Based Status of SCT for Autism Spectrum Disorder",
+          "page_number": 9,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "about improvement in scores but does not refer to the p value for statistical significance."
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "clinicalchunk:362beccc8f816b22eb1f3fc2",
+      "label": "ClinicalChunk",
+      "name": "Evidence Based Status of Stem Cell Therapy for Human Diseases - 2021 10 vii. Source:Autologous bone marrow aspirate concentrate RoA: Intrathecal Bansal H, Verma P, Agrawal A et al. A Short Study Report on Bone Marrow Aspirate Concentrate Cell Therapy in Ten South Asian Indian Patients with Autism. J Stem Cells. 2016;11:25-36 In this study, intrathecal transplantation of bone marrow aspirate concentrate stem cells was performed. The maximal effect of cell therapy was observed within the first 12 months following the treatment. Interestingly, they also found that improvement decreased with increasing age of the child. The authors acknowledge it was a pilot study and its findings cannot be used to justify stem cells as a standard therapy option. viii. Sharifzadeh N, Ghasemi A, TavakolAfshari J, Moharari F, Soltanifar A, Talaei A, Pouryousof HR, Nahidi M, FayyaziBordbar MR, Ziaee M. Intrathe",
+      "document_id": "ICMR_Guideline_evidence-based-status-of-sct-for-autism-spectrum-disorder_41b606c0",
+      "guideline_title": "Evidence Based Status of SCT for Autism Spectrum Disorder",
+      "page_number": 10,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_Guideline_evidence-based-status-of-sct-for-autism-spectrum-disorder_41b606c0",
+          "guideline_title": "Evidence Based Status of SCT for Autism Spectrum Disorder",
+          "page_number": 10,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Evidence Based Status of Stem Cell Therapy for Human Diseases - 2021 10 vii. Source:Autologous bone marrow aspirate concentrate RoA: Intrathecal Bansal H, Verma P, Agrawal A et al. A Short Study Report on Bone Marrow Aspirate Concentrate Cell Therapy in Ten South Asian Indian Patients with Autism. J Stem Cells. 2016;11:25-36 In this study, intrathecal transplantation of bone marrow aspirate concentrate stem cells was performed. The maximal effect of cell therapy was observed within the first 12 "
+        }
+      ],
+      "properties": {
+        "text": "Evidence Based Status of Stem Cell Therapy for Human Diseases - 2021 10 vii. Source:Autologous bone marrow aspirate concentrate RoA: Intrathecal Bansal H, Verma P, Agrawal A et al. A Short Study Report on Bone Marrow Aspirate Concentrate Cell Therapy in Ten South Asian Indian Patients with Autism. J Stem Cells. 2016;11:25-36 In this study, intrathecal transplantation of bone marrow aspirate concentrate stem cells was performed. The maximal effect of cell therapy was observed within the first 12 months following the treatment. Interestingly, they also found that improvement decreased with increasing age of the child. The authors acknowledge it was a pilot study and its findings cannot be used to justify stem cells as a standard therapy option. viii. Sharifzadeh N, Ghasemi A, TavakolAfshari J, Moharari F, Soltanifar A, Talaei A, Pouryousof HR, Nahidi M, FayyaziBordbar MR, Ziaee M. Intrathe",
+        "status": "extracted"
+      }
+    },
+    {
+      "id": "clinicalchunk:f5ba9528565450dab04486cb",
+      "label": "ClinicalChunk",
+      "name": "cal autologous bone marrow stem cell therapy in children with autism: A randomized controlled trial. Asia Pac Psychiatry. 2020 Nov 4:e12445. doi: 10.1111/appy.12445. Epub ahead of print. PMID: 33150703. Overall, 32 patients in two groups of intervention (n = 14) and control (n = 18) completed the study, of which 27 (84.4%) were male. Mean age was 9.50 ± 2.14 years. The improvements in CARS total score, GARS-II autism index, and CGI global improvement showed no significant differences between the groups over 12 months. ix. Price J. Cell therapy approaches to autism: a review of clinical trial data. Mol Autism. 2020 May 24;11(1):37. doi: 10.1186/s13229-020-00348-z. PMID: 32448347; PMCID: PMC7245880. The author is from the institute of psychiatry, Kings College, London. In this article all publications and clinical trials are reviewed. The author concludes that, these studies present a mixe",
+      "document_id": "ICMR_Guideline_evidence-based-status-of-sct-for-autism-spectrum-disorder_41b606c0",
+      "guideline_title": "Evidence Based Status of SCT for Autism Spectrum Disorder",
+      "page_number": 10,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_Guideline_evidence-based-status-of-sct-for-autism-spectrum-disorder_41b606c0",
+          "guideline_title": "Evidence Based Status of SCT for Autism Spectrum Disorder",
+          "page_number": 10,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "cal autologous bone marrow stem cell therapy in children with autism: A randomized controlled trial. Asia Pac Psychiatry. 2020 Nov 4:e12445. doi: 10.1111/appy.12445. Epub ahead of print. PMID: 33150703. Overall, 32 patients in two groups of intervention (n = 14) and control (n = 18) completed the study, of which 27 (84.4%) were male. Mean age was 9.50 ± 2.14 years. The improvements in CARS total score, GARS-II autism index, and CGI global improvement showed no significant differences between the"
+        }
+      ],
+      "properties": {
+        "text": "cal autologous bone marrow stem cell therapy in children with autism: A randomized controlled trial. Asia Pac Psychiatry. 2020 Nov 4:e12445. doi: 10.1111/appy.12445. Epub ahead of print. PMID: 33150703. Overall, 32 patients in two groups of intervention (n = 14) and control (n = 18) completed the study, of which 27 (84.4%) were male. Mean age was 9.50 ± 2.14 years. The improvements in CARS total score, GARS-II autism index, and CGI global improvement showed no significant differences between the groups over 12 months. ix. Price J. Cell therapy approaches to autism: a review of clinical trial data. Mol Autism. 2020 May 24;11(1):37. doi: 10.1186/s13229-020-00348-z. PMID: 32448347; PMCID: PMC7245880. The author is from the institute of psychiatry, Kings College, London. In this article all publications and clinical trials are reviewed. The author concludes that, these studies present a mixe",
+        "status": "extracted"
+      }
+    },
+    {
+      "id": "clinicalchunk:03245972a81fa17847c147e8",
+      "label": "ClinicalChunk",
+      "name": "d picture. The only placebo-controlled study resulted in a negative outcome, while the open-labelled studies provided mixed and, in most cases ambiguous, outcomes. The author gives the following conclusions and raises a strong question about exposing the children to probably unsafe and ineffective therapies. “A number of reservations arise from this tranche of studies, specifically the absence of identified therapeutic targets, and deficiencies in the therapeutic approach that is being employed. “ “The data on advanced therapies is currently too sparse to analyse robustly, but the experimental nature of these therapies means that their success rate is unlikely to be higher. This means that the overwhelming majority of patients taking part in trials such as those considered here are receiving treatments that are unsafe, ineffective, or both. Parents and clinicians would do well to remembe",
+      "document_id": "ICMR_Guideline_evidence-based-status-of-sct-for-autism-spectrum-disorder_41b606c0",
+      "guideline_title": "Evidence Based Status of SCT for Autism Spectrum Disorder",
+      "page_number": 10,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_Guideline_evidence-based-status-of-sct-for-autism-spectrum-disorder_41b606c0",
+          "guideline_title": "Evidence Based Status of SCT for Autism Spectrum Disorder",
+          "page_number": 10,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "d picture. The only placebo-controlled study resulted in a negative outcome, while the open-labelled studies provided mixed and, in most cases ambiguous, outcomes. The author gives the following conclusions and raises a strong question about exposing the children to probably unsafe and ineffective therapies. “A number of reservations arise from this tranche of studies, specifically the absence of identified therapeutic targets, and deficiencies in the therapeutic approach that is being employed."
+        }
+      ],
+      "properties": {
+        "text": "d picture. The only placebo-controlled study resulted in a negative outcome, while the open-labelled studies provided mixed and, in most cases ambiguous, outcomes. The author gives the following conclusions and raises a strong question about exposing the children to probably unsafe and ineffective therapies. “A number of reservations arise from this tranche of studies, specifically the absence of identified therapeutic targets, and deficiencies in the therapeutic approach that is being employed. “ “The data on advanced therapies is currently too sparse to analyse robustly, but the experimental nature of these therapies means that their success rate is unlikely to be higher. This means that the overwhelming majority of patients taking part in trials such as those considered here are receiving treatments that are unsafe, ineffective, or both. Parents and clinicians would do well to remembe",
+        "status": "extracted"
+      }
+    },
+    {
+      "id": "clinicalchunk:c4207c803ca6034b21bf1614",
+      "label": "ClinicalChunk",
+      "name": "r that these patients, for the most part, are children, unable themselves to give consent. In many cases, the future quality of life is very difficult to assess. How legitimate is it to expose these individuals to risk with such a low probability of success? Unfortunately, most of these studies have one or more flaws which prevent us from drawing an unbiased and valid conclusion to support the use of stem cell therapy over and above the behavioural and supportive therapies. These studies are not double-blind randomized studies and have other shortcomings like small number of patients, not using unbiased tools for objective quantification of pre- and post-stem cell therapy cognitive function and behaviour,",
+      "document_id": "ICMR_Guideline_evidence-based-status-of-sct-for-autism-spectrum-disorder_41b606c0",
+      "guideline_title": "Evidence Based Status of SCT for Autism Spectrum Disorder",
+      "page_number": 10,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_Guideline_evidence-based-status-of-sct-for-autism-spectrum-disorder_41b606c0",
+          "guideline_title": "Evidence Based Status of SCT for Autism Spectrum Disorder",
+          "page_number": 10,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "r that these patients, for the most part, are children, unable themselves to give consent. In many cases, the future quality of life is very difficult to assess. How legitimate is it to expose these individuals to risk with such a low probability of success? Unfortunately, most of these studies have one or more flaws which prevent us from drawing an unbiased and valid conclusion to support the use of stem cell therapy over and above the behavioural and supportive therapies. These studies are not"
+        }
+      ],
+      "properties": {
+        "text": "r that these patients, for the most part, are children, unable themselves to give consent. In many cases, the future quality of life is very difficult to assess. How legitimate is it to expose these individuals to risk with such a low probability of success? Unfortunately, most of these studies have one or more flaws which prevent us from drawing an unbiased and valid conclusion to support the use of stem cell therapy over and above the behavioural and supportive therapies. These studies are not double-blind randomized studies and have other shortcomings like small number of patients, not using unbiased tools for objective quantification of pre- and post-stem cell therapy cognitive function and behaviour,",
+        "status": "extracted"
+      }
+    },
+    {
+      "id": "clinicalchunk:5d7a56fe969b7d3d47ba5f3a",
+      "label": "ClinicalChunk",
+      "name": "Evidence Based Status of Stem Cell Therapy for Human Diseases - 2021 11 absence of long term follow up data and relying on caregivers assessment for benefit with stem cell therapy. As these studies have used behavioural therapy along with the stem cell therapy it is not clear if the observed benefit is from intensive supportive therapy during the initial period and at long term follow up. Summary of Evidence and Recommendations for Medical / Scientific Professionals (2021) Based on the review of available scientific evidence, stem cell therapy should NOT be offered as a standard or routine therapy to patients with Autism Spectrum Disorder. CAUTIONARY NOTE The experts observed that severe autism can have a major impact on the quality of life of the affected child and the family. There is therefore a need to undertake research into the causes and more effective management of ASD. Since con",
+      "document_id": "ICMR_Guideline_evidence-based-status-of-sct-for-autism-spectrum-disorder_41b606c0",
+      "guideline_title": "Evidence Based Status of SCT for Autism Spectrum Disorder",
+      "page_number": 11,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_Guideline_evidence-based-status-of-sct-for-autism-spectrum-disorder_41b606c0",
+          "guideline_title": "Evidence Based Status of SCT for Autism Spectrum Disorder",
+          "page_number": 11,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Evidence Based Status of Stem Cell Therapy for Human Diseases - 2021 11 absence of long term follow up data and relying on caregivers assessment for benefit with stem cell therapy. As these studies have used behavioural therapy along with the stem cell therapy it is not clear if the observed benefit is from intensive supportive therapy during the initial period and at long term follow up. Summary of Evidence and Recommendations for Medical / Scientific Professionals (2021) Based on the review of"
+        }
+      ],
+      "properties": {
+        "text": "Evidence Based Status of Stem Cell Therapy for Human Diseases - 2021 11 absence of long term follow up data and relying on caregivers assessment for benefit with stem cell therapy. As these studies have used behavioural therapy along with the stem cell therapy it is not clear if the observed benefit is from intensive supportive therapy during the initial period and at long term follow up. Summary of Evidence and Recommendations for Medical / Scientific Professionals (2021) Based on the review of available scientific evidence, stem cell therapy should NOT be offered as a standard or routine therapy to patients with Autism Spectrum Disorder. CAUTIONARY NOTE The experts observed that severe autism can have a major impact on the quality of life of the affected child and the family. There is therefore a need to undertake research into the causes and more effective management of ASD. Since con",
+        "status": "extracted"
+      }
+    },
+    {
+      "id": "clinicalchunk:0fbd0d9c4f324974deceb1b0",
+      "label": "ClinicalChunk",
+      "name": "ventional management fails to control symptoms in many cases, such families see hope in some miraculous recovery with the use of stem cells without understanding the risks versus benefit ratio. It is therefore imperative that use of any type of stem cells in ASD should be restricted to clinical trials with necessary approval from regulatory authorities in India and as per the National Guidelines on Stem Cell Research - 2017. https://www.icmr.nic.in/sites/default/files/guidelines/Guidelines_for_stem_cell_research_20 17.pdfAs per the ICMR National Bioethics guidelines 2017 https://www.icmr.nic.in/sites/default/files/guidelines/ICMR_Ethical_Guidelines_2017.pdf,tria l participants should have read and signed the informed consent form which explains them alternative therapies, possible benefits as well as harm due to experimental treatments like stem cell therapy. Participants should not be m",
+      "document_id": "ICMR_Guideline_evidence-based-status-of-sct-for-autism-spectrum-disorder_41b606c0",
+      "guideline_title": "Evidence Based Status of SCT for Autism Spectrum Disorder",
+      "page_number": 11,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_Guideline_evidence-based-status-of-sct-for-autism-spectrum-disorder_41b606c0",
+          "guideline_title": "Evidence Based Status of SCT for Autism Spectrum Disorder",
+          "page_number": 11,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "ventional management fails to control symptoms in many cases, such families see hope in some miraculous recovery with the use of stem cells without understanding the risks versus benefit ratio. It is therefore imperative that use of any type of stem cells in ASD should be restricted to clinical trials with necessary approval from regulatory authorities in India and as per the National Guidelines on Stem Cell Research - 2017. https://www.icmr.nic.in/sites/default/files/guidelines/Guidelines_for_s"
+        }
+      ],
+      "properties": {
+        "text": "ventional management fails to control symptoms in many cases, such families see hope in some miraculous recovery with the use of stem cells without understanding the risks versus benefit ratio. It is therefore imperative that use of any type of stem cells in ASD should be restricted to clinical trials with necessary approval from regulatory authorities in India and as per the National Guidelines on Stem Cell Research - 2017. https://www.icmr.nic.in/sites/default/files/guidelines/Guidelines_for_stem_cell_research_20 17.pdfAs per the ICMR National Bioethics guidelines 2017 https://www.icmr.nic.in/sites/default/files/guidelines/ICMR_Ethical_Guidelines_2017.pdf,tria l participants should have read and signed the informed consent form which explains them alternative therapies, possible benefits as well as harm due to experimental treatments like stem cell therapy. Participants should not be m",
+        "status": "extracted"
+      }
+    },
+    {
+      "id": "clinicalchunk:ad99413ffc6bc38d3c026aa8",
+      "label": "ClinicalChunk",
+      "name": "ade to pay for any expenses incurred beyond routine clinical care and which are research related including tests, investigations and any interventions (such as stem cells). This is applicable to all participants, including those in comparator/control groups. Participants in a clinical trial should be provided compensation in the event of any harm or permanent injury or death due to the use of experimental stem cell therapy. These guidelines will be periodically reviewed for any new evidence showing benefit or harm with the use of stem cells for Autism Spectrum Disorder.",
+      "document_id": "ICMR_Guideline_evidence-based-status-of-sct-for-autism-spectrum-disorder_41b606c0",
+      "guideline_title": "Evidence Based Status of SCT for Autism Spectrum Disorder",
+      "page_number": 11,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_Guideline_evidence-based-status-of-sct-for-autism-spectrum-disorder_41b606c0",
+          "guideline_title": "Evidence Based Status of SCT for Autism Spectrum Disorder",
+          "page_number": 11,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "ade to pay for any expenses incurred beyond routine clinical care and which are research related including tests, investigations and any interventions (such as stem cells). This is applicable to all participants, including those in comparator/control groups. Participants in a clinical trial should be provided compensation in the event of any harm or permanent injury or death due to the use of experimental stem cell therapy. These guidelines will be periodically reviewed for any new evidence show"
+        }
+      ],
+      "properties": {
+        "text": "ade to pay for any expenses incurred beyond routine clinical care and which are research related including tests, investigations and any interventions (such as stem cells). This is applicable to all participants, including those in comparator/control groups. Participants in a clinical trial should be provided compensation in the event of any harm or permanent injury or death due to the use of experimental stem cell therapy. These guidelines will be periodically reviewed for any new evidence showing benefit or harm with the use of stem cells for Autism Spectrum Disorder.",
+        "status": "extracted"
+      }
+    }
+  ],
+  "relationships": [
+    {
+      "id": "4fc6f85481943fb715e32aad7e498952667fb8e5bf7d48b65462ea575a443588",
+      "type": "HAS_CHUNK",
+      "source_id": "guideline:evidence-based-status-of-sct-for-autism-spectrum-disorder",
+      "source_label": "Guideline",
+      "target_id": "clinicalchunk:2ddc992a88af23f8f8155fd1",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_Guideline_evidence-based-status-of-sct-for-autism-spectrum-disorder_41b606c0",
+      "guideline_title": "Evidence Based Status of SCT for Autism Spectrum Disorder",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_Guideline_evidence-based-status-of-sct-for-autism-spectrum-disorder_41b606c0",
+        "guideline_title": "Evidence Based Status of SCT for Autism Spectrum Disorder",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Evidence Based Status of Stem Cell Therapy for Human Diseases - 2021 1 Introduction Stem cells and their unique properties: Stem cells are special cells which not only have the ability of self-renewal but can also be a lifelong source of specialised functional cells of different human organs. Development of a human embryo into a healthy new-born child is possible because of the unique ability of embryonic stem cells to form different tissues and organs. Most adult human tissues and organs also h"
+      },
+      "source_text": "Evidence Based Status of Stem Cell Therapy for Human Diseases - 2021 1 Introduction Stem cells and their unique properties: Stem cells are special cells which not only have the ability of self-renewal but can also be a lifelong source of specialised functional cells of different human organs. Development of a human embryo into a healthy new-born child is possible because of the unique ability of embryonic stem cells to form different tissues and organs. Most adult human tissues and organs also h"
+    },
+    {
+      "id": "e2b87ff9b6f17005f6403e18deab441ba716964241761bddfce2a4ac04f9ea54",
+      "type": "HAS_CHUNK",
+      "source_id": "guideline:evidence-based-status-of-sct-for-autism-spectrum-disorder",
+      "source_label": "Guideline",
+      "target_id": "clinicalchunk:ec43e09dcb7e3ad18c733c18",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_Guideline_evidence-based-status-of-sct-for-autism-spectrum-disorder_41b606c0",
+      "guideline_title": "Evidence Based Status of SCT for Autism Spectrum Disorder",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_Guideline_evidence-based-status-of-sct-for-autism-spectrum-disorder_41b606c0",
+        "guideline_title": "Evidence Based Status of SCT for Autism Spectrum Disorder",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "sease or injury causes severe depletion of the functional cells of a human organ or system, the function of that organ or organ system is lost. In the natural healing process, some organs such as skin, blood, liver etc. can often regenerate its form and function by producing sufficient numbers of new functional cells from the stem cells present in them. However, specialized cells of some organs like the nerve cells in the brain, spinal cord, eyes and muscles have limited or no capacity to regene"
+      },
+      "source_text": "sease or injury causes severe depletion of the functional cells of a human organ or system, the function of that organ or organ system is lost. In the natural healing process, some organs such as skin, blood, liver etc. can often regenerate its form and function by producing sufficient numbers of new functional cells from the stem cells present in them. However, specialized cells of some organs like the nerve cells in the brain, spinal cord, eyes and muscles have limited or no capacity to regene"
+    },
+    {
+      "id": "bf64ca6c0a7581202f64c7c32663b8608f807b6a234b928fdf77fbe7cb466a28",
+      "type": "HAS_CHUNK",
+      "source_id": "guideline:evidence-based-status-of-sct-for-autism-spectrum-disorder",
+      "source_label": "Guideline",
+      "target_id": "clinicalchunk:af84a686e468385a60119b8a",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_Guideline_evidence-based-status-of-sct-for-autism-spectrum-disorder_41b606c0",
+      "guideline_title": "Evidence Based Status of SCT for Autism Spectrum Disorder",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_Guideline_evidence-based-status-of-sct-for-autism-spectrum-disorder_41b606c0",
+        "guideline_title": "Evidence Based Status of SCT for Autism Spectrum Disorder",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "urce). Research to regenerate the form and function of a human organ or organ system from stem cells or tissue engineering is called ‘Regenerative Medicine’. Status of Stem cells in Regenerative Medicine and human diseases: Unfortunately, the promise of Regenerative Medicine in general, and stem cells in particular, is yet to be realized due to several technical, biological, ethical and medical challenges. To produce sufficient number of specialised cells for restoring a lost body function with "
+      },
+      "source_text": "urce). Research to regenerate the form and function of a human organ or organ system from stem cells or tissue engineering is called ‘Regenerative Medicine’. Status of Stem cells in Regenerative Medicine and human diseases: Unfortunately, the promise of Regenerative Medicine in general, and stem cells in particular, is yet to be realized due to several technical, biological, ethical and medical challenges. To produce sufficient number of specialised cells for restoring a lost body function with "
+    },
+    {
+      "id": "4909c7446ac6851ec3dad5d00158885324826d3e5a77951e3ac44246a1c9406a",
+      "type": "HAS_CHUNK",
+      "source_id": "guideline:evidence-based-status-of-sct-for-autism-spectrum-disorder",
+      "source_label": "Guideline",
+      "target_id": "clinicalchunk:2610e63c77d3192d17b73379",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_Guideline_evidence-based-status-of-sct-for-autism-spectrum-disorder_41b606c0",
+      "guideline_title": "Evidence Based Status of SCT for Autism Spectrum Disorder",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_Guideline_evidence-based-status-of-sct-for-autism-spectrum-disorder_41b606c0",
+        "guideline_title": "Evidence Based Status of SCT for Autism Spectrum Disorder",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "human diseases. The exception is however the use of “Haematopoietic Stem Cells” for reconstituting or regenerating the bone marrow in order to start producing blood and immune"
+      },
+      "source_text": "human diseases. The exception is however the use of “Haematopoietic Stem Cells” for reconstituting or regenerating the bone marrow in order to start producing blood and immune"
+    },
+    {
+      "id": "3ce8042f40f1d5ab64f5bedc844c334dc5c62b6f02893b38af74c4aec4f97b54",
+      "type": "HAS_CHUNK",
+      "source_id": "guideline:evidence-based-status-of-sct-for-autism-spectrum-disorder",
+      "source_label": "Guideline",
+      "target_id": "clinicalchunk:add48ccb49be83f311dee910",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_Guideline_evidence-based-status-of-sct-for-autism-spectrum-disorder_41b606c0",
+      "guideline_title": "Evidence Based Status of SCT for Autism Spectrum Disorder",
+      "page_number": 2,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_Guideline_evidence-based-status-of-sct-for-autism-spectrum-disorder_41b606c0",
+        "guideline_title": "Evidence Based Status of SCT for Autism Spectrum Disorder",
+        "page_number": 2,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Evidence Based Status of Stem Cell Therapy for Human Diseases - 2021 2 cells. Transplantation of enough number of “Haematopoietic Stem Cell” in a procedure called Bone Marrow Transplantation or Haematopoietic Stem Cell Transplantation from the same person (autologous) or from another human donor (allogenic) is a recognized medical indication of stem cell use for benign and malignant life threatening haemato-lymphoid diseases or few immune related diseases. Haematopoetic stem cells are also proge"
+      },
+      "source_text": "Evidence Based Status of Stem Cell Therapy for Human Diseases - 2021 2 cells. Transplantation of enough number of “Haematopoietic Stem Cell” in a procedure called Bone Marrow Transplantation or Haematopoietic Stem Cell Transplantation from the same person (autologous) or from another human donor (allogenic) is a recognized medical indication of stem cell use for benign and malignant life threatening haemato-lymphoid diseases or few immune related diseases. Haematopoetic stem cells are also proge"
+    },
+    {
+      "id": "a8ca932e28a48098f377fb36e31269d1bbb51361a4932da9a32f565d5da3bc0b",
+      "type": "HAS_CHUNK",
+      "source_id": "guideline:evidence-based-status-of-sct-for-autism-spectrum-disorder",
+      "source_label": "Guideline",
+      "target_id": "clinicalchunk:258107111f7dd523d9a40679",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_Guideline_evidence-based-status-of-sct-for-autism-spectrum-disorder_41b606c0",
+      "guideline_title": "Evidence Based Status of SCT for Autism Spectrum Disorder",
+      "page_number": 2,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_Guideline_evidence-based-status-of-sct-for-autism-spectrum-disorder_41b606c0",
+        "guideline_title": "Evidence Based Status of SCT for Autism Spectrum Disorder",
+        "page_number": 2,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "em cell use is uncertain, the process of taking out stem cells, culturing or growing them, storing them and putting them back can cause changes in these cells and sometimes serious side effects, including some reported cases of cancers. Why Stem cells continue to be used for debilitating or incurable conditions outside controlled research studies: A large number of controlled prospective research studies (phase I, II and III clinical trials) investigating the safety and efficacy of stem cells fo"
+      },
+      "source_text": "em cell use is uncertain, the process of taking out stem cells, culturing or growing them, storing them and putting them back can cause changes in these cells and sometimes serious side effects, including some reported cases of cancers. Why Stem cells continue to be used for debilitating or incurable conditions outside controlled research studies: A large number of controlled prospective research studies (phase I, II and III clinical trials) investigating the safety and efficacy of stem cells fo"
+    },
+    {
+      "id": "c7c41c491df391d84697ab51eda24e51831a8866b20295e6ac136392677689d9",
+      "type": "HAS_CHUNK",
+      "source_id": "guideline:evidence-based-status-of-sct-for-autism-spectrum-disorder",
+      "source_label": "Guideline",
+      "target_id": "clinicalchunk:7527062046195f1f13a375bf",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_Guideline_evidence-based-status-of-sct-for-autism-spectrum-disorder_41b606c0",
+      "guideline_title": "Evidence Based Status of SCT for Autism Spectrum Disorder",
+      "page_number": 2,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_Guideline_evidence-based-status-of-sct-for-autism-spectrum-disorder_41b606c0",
+        "guideline_title": "Evidence Based Status of SCT for Autism Spectrum Disorder",
+        "page_number": 2,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "or as stem cell therapy outside research studies. Participants of regulated interventional research in any field, including stem cells, are made aware through a detailed written informed consent process about the experimental nature of the therapy, unproven efficacy and uncertainty regarding the benefits and risks of stem cells, the natural history of the disease, current standard therapy for that disease and any alternative treatments. It is the duty of the research sponsors to provide free of "
+      },
+      "source_text": "or as stem cell therapy outside research studies. Participants of regulated interventional research in any field, including stem cells, are made aware through a detailed written informed consent process about the experimental nature of the therapy, unproven efficacy and uncertainty regarding the benefits and risks of stem cells, the natural history of the disease, current standard therapy for that disease and any alternative treatments. It is the duty of the research sponsors to provide free of "
+    },
+    {
+      "id": "6e95fd5982f99f269004775705d4a1ccbd5d3a6b9f8db41bf5fb44433575c674",
+      "type": "HAS_CHUNK",
+      "source_id": "guideline:evidence-based-status-of-sct-for-autism-spectrum-disorder",
+      "source_label": "Guideline",
+      "target_id": "clinicalchunk:98632aafcdbff24a60c8d4a3",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_Guideline_evidence-based-status-of-sct-for-autism-spectrum-disorder_41b606c0",
+      "guideline_title": "Evidence Based Status of SCT for Autism Spectrum Disorder",
+      "page_number": 2,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_Guideline_evidence-based-status-of-sct-for-autism-spectrum-disorder_41b606c0",
+        "guideline_title": "Evidence Based Status of SCT for Autism Spectrum Disorder",
+        "page_number": 2,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "unethical practices of selling unproven stem cell therapy as a magical remedy to desperate families with incurable and potentially fatal diseases with little or no hope of cure from other methods. Desperate patients from around the world including USA and Europe with stricter enforcement of regulations for stem cell use outside clinical trials get lured to stem cell clinics in South America, China, Russia and India. The US FDA and European Medical Agency has warned against this practice through "
+      },
+      "source_text": "unethical practices of selling unproven stem cell therapy as a magical remedy to desperate families with incurable and potentially fatal diseases with little or no hope of cure from other methods. Desperate patients from around the world including USA and Europe with stricter enforcement of regulations for stem cell use outside clinical trials get lured to stem cell clinics in South America, China, Russia and India. The US FDA and European Medical Agency has warned against this practice through "
+    },
+    {
+      "id": "b2f04340f6419d25e09399254cfcd864e17f98511994987730b9f2709f3e87fc",
+      "type": "HAS_CHUNK",
+      "source_id": "guideline:evidence-based-status-of-sct-for-autism-spectrum-disorder",
+      "source_label": "Guideline",
+      "target_id": "clinicalchunk:2b394a0af04f15295bd1892c",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_Guideline_evidence-based-status-of-sct-for-autism-spectrum-disorder_41b606c0",
+      "guideline_title": "Evidence Based Status of SCT for Autism Spectrum Disorder",
+      "page_number": 3,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_Guideline_evidence-based-status-of-sct-for-autism-spectrum-disorder_41b606c0",
+        "guideline_title": "Evidence Based Status of SCT for Autism Spectrum Disorder",
+        "page_number": 3,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Evidence Based Status of Stem Cell Therapy for Human Diseases - 2021 3 https://www.fda.gov/news-events/press-announcements/statement-stem-cell-clinic- permanent-injunction-and-fdas-ongoing-efforts-protect-patients-risks https://www.fda.gov/news-events/press-announcements/federal-court-issues-decision- holding-us-stem-cell-clinics-and-owner-adulterated-and-misbranded-stem Is Stem cell research permitted or encouraged by the governmental agencies? The unethical and unregulated use of stem cells as"
+      },
+      "source_text": "Evidence Based Status of Stem Cell Therapy for Human Diseases - 2021 3 https://www.fda.gov/news-events/press-announcements/statement-stem-cell-clinic- permanent-injunction-and-fdas-ongoing-efforts-protect-patients-risks https://www.fda.gov/news-events/press-announcements/federal-court-issues-decision- holding-us-stem-cell-clinics-and-owner-adulterated-and-misbranded-stem Is Stem cell research permitted or encouraged by the governmental agencies? The unethical and unregulated use of stem cells as"
+    },
+    {
+      "id": "485fcd4c5b1f419472a7d5dfa627d35e3473a123efa922f547345cc70ccdbe49",
+      "type": "HAS_CHUNK",
+      "source_id": "guideline:evidence-based-status-of-sct-for-autism-spectrum-disorder",
+      "source_label": "Guideline",
+      "target_id": "clinicalchunk:7720f2da842d7a0bc89b4b94",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_Guideline_evidence-based-status-of-sct-for-autism-spectrum-disorder_41b606c0",
+      "guideline_title": "Evidence Based Status of SCT for Autism Spectrum Disorder",
+      "page_number": 3,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_Guideline_evidence-based-status-of-sct-for-autism-spectrum-disorder_41b606c0",
+        "guideline_title": "Evidence Based Status of SCT for Autism Spectrum Disorder",
+        "page_number": 3,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "f such research is to obtain safety and efficacy data with the use of a particular type of stem cell in a particular condition. To provide guidance and to facilitate human research in stem cells, while curbing exploitation of vulnerable patients, the Indian government through the Indian Council of Medical Research (ICMR) has come out with successive National Guidelines in this field since 2007. The most recent National Guidelines for Stem Cell Research with inputs from all stakeholders including"
+      },
+      "source_text": "f such research is to obtain safety and efficacy data with the use of a particular type of stem cell in a particular condition. To provide guidance and to facilitate human research in stem cells, while curbing exploitation of vulnerable patients, the Indian government through the Indian Council of Medical Research (ICMR) has come out with successive National Guidelines in this field since 2007. The most recent National Guidelines for Stem Cell Research with inputs from all stakeholders including"
+    },
+    {
+      "id": "a923d6a9de2ab671c3997187518594bbe22f8c87a546e503226714b04a247b67",
+      "type": "HAS_CHUNK",
+      "source_id": "guideline:evidence-based-status-of-sct-for-autism-spectrum-disorder",
+      "source_label": "Guideline",
+      "target_id": "clinicalchunk:2c5c4ea563883071f7849400",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_Guideline_evidence-based-status-of-sct-for-autism-spectrum-disorder_41b606c0",
+      "guideline_title": "Evidence Based Status of SCT for Autism Spectrum Disorder",
+      "page_number": 3,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_Guideline_evidence-based-status-of-sct-for-autism-spectrum-disorder_41b606c0",
+        "guideline_title": "Evidence Based Status of SCT for Autism Spectrum Disorder",
+        "page_number": 3,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "of Stem cells as a routine or standard treatment option:In many countries including India, there is a lack of clarity among patients, and to some extent among the medical community, whether stem cell therapy can be considered as a standard treatment option for a specific medical condition or should remain as an unproven experimental approach. There are several reports of increasing use of stem cells therapy for a wide range of diseases, often with little or no scientific evidence of efficacy or "
+      },
+      "source_text": "of Stem cells as a routine or standard treatment option:In many countries including India, there is a lack of clarity among patients, and to some extent among the medical community, whether stem cell therapy can be considered as a standard treatment option for a specific medical condition or should remain as an unproven experimental approach. There are several reports of increasing use of stem cells therapy for a wide range of diseases, often with little or no scientific evidence of efficacy or "
+    },
+    {
+      "id": "0a312901a8ae3677ef72de1b16b9f2e0dac0ad823d9d2b228edea5e0dc3a729e",
+      "type": "HAS_CHUNK",
+      "source_id": "guideline:evidence-based-status-of-sct-for-autism-spectrum-disorder",
+      "source_label": "Guideline",
+      "target_id": "clinicalchunk:50d12b64659878b028754d6b",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_Guideline_evidence-based-status-of-sct-for-autism-spectrum-disorder_41b606c0",
+      "guideline_title": "Evidence Based Status of SCT for Autism Spectrum Disorder",
+      "page_number": 3,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_Guideline_evidence-based-status-of-sct-for-autism-spectrum-disorder_41b606c0",
+        "guideline_title": "Evidence Based Status of SCT for Autism Spectrum Disorder",
+        "page_number": 3,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "manded actions to be taken by the regulatory agencies and professional bodies to curb such practices. With this background, the Govt. of India has entrusted the ICMR to frame guidelines on stem cell therapy."
+      },
+      "source_text": "manded actions to be taken by the regulatory agencies and professional bodies to curb such practices. With this background, the Govt. of India has entrusted the ICMR to frame guidelines on stem cell therapy."
+    },
+    {
+      "id": "91e78ceaebdd84374661b3b6d3b9fa1c308eb06e6fe1836813d39197fee949da",
+      "type": "HAS_CHUNK",
+      "source_id": "guideline:evidence-based-status-of-sct-for-autism-spectrum-disorder",
+      "source_label": "Guideline",
+      "target_id": "clinicalchunk:83d815c9a1add103e8bd9518",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_Guideline_evidence-based-status-of-sct-for-autism-spectrum-disorder_41b606c0",
+      "guideline_title": "Evidence Based Status of SCT for Autism Spectrum Disorder",
+      "page_number": 4,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_Guideline_evidence-based-status-of-sct-for-autism-spectrum-disorder_41b606c0",
+        "guideline_title": "Evidence Based Status of SCT for Autism Spectrum Disorder",
+        "page_number": 4,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Evidence Based Status of Stem Cell Therapy for Human Diseases - 2021 4 In order to develop a scientific and unbiased guideline for evidence based use of stem cell as a routine or standard treatment option in India, the ICMR has solicited opinion from expert clinicians, professional medical societies and through its website from any clinician or member of public to submit level I or level II scientific evidence for clinical efficacy of stem cells in any disease indications with reference for such"
+      },
+      "source_text": "Evidence Based Status of Stem Cell Therapy for Human Diseases - 2021 4 In order to develop a scientific and unbiased guideline for evidence based use of stem cell as a routine or standard treatment option in India, the ICMR has solicited opinion from expert clinicians, professional medical societies and through its website from any clinician or member of public to submit level I or level II scientific evidence for clinical efficacy of stem cells in any disease indications with reference for such"
+    },
+    {
+      "id": "ade04223eafee983067916bf8a8afbea95a8ec10baf8065bb189d754725a4c57",
+      "type": "HAS_CHUNK",
+      "source_id": "guideline:evidence-based-status-of-sct-for-autism-spectrum-disorder",
+      "source_label": "Guideline",
+      "target_id": "clinicalchunk:ac02a2d5c78a91c6ecf869b7",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_Guideline_evidence-based-status-of-sct-for-autism-spectrum-disorder_41b606c0",
+      "guideline_title": "Evidence Based Status of SCT for Autism Spectrum Disorder",
+      "page_number": 4,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_Guideline_evidence-based-status-of-sct-for-autism-spectrum-disorder_41b606c0",
+        "guideline_title": "Evidence Based Status of SCT for Autism Spectrum Disorder",
+        "page_number": 4,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "atements for evidence-based use of stem cell therapy. Statements have been prepared for individual diseases or groups of diseases or conditions on the “EVIDENCE BASED STATUS FOR THE USE OF STEM CELLS IN (Disease condition)”. In these statements the first section is for the public and patients using layman terms while the second section is for doctors, scientists and allied healthcare professionals providing major research studies in the scientific literature, scientific level of evidence and a s"
+      },
+      "source_text": "atements for evidence-based use of stem cell therapy. Statements have been prepared for individual diseases or groups of diseases or conditions on the “EVIDENCE BASED STATUS FOR THE USE OF STEM CELLS IN (Disease condition)”. In these statements the first section is for the public and patients using layman terms while the second section is for doctors, scientists and allied healthcare professionals providing major research studies in the scientific literature, scientific level of evidence and a s"
+    },
+    {
+      "id": "30f1d5e223babe66fba8683bfcf33f53168b3c0ec2124fc5fc77c92e518b0d45",
+      "type": "HAS_CHUNK",
+      "source_id": "guideline:evidence-based-status-of-sct-for-autism-spectrum-disorder",
+      "source_label": "Guideline",
+      "target_id": "clinicalchunk:42f4cf1f3bd6ec251618f095",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_Guideline_evidence-based-status-of-sct-for-autism-spectrum-disorder_41b606c0",
+      "guideline_title": "Evidence Based Status of SCT for Autism Spectrum Disorder",
+      "page_number": 4,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_Guideline_evidence-based-status-of-sct-for-autism-spectrum-disorder_41b606c0",
+        "guideline_title": "Evidence Based Status of SCT for Autism Spectrum Disorder",
+        "page_number": 4,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "o felt the urgent need to address the growing public concern regarding the unscientific or unethical use of stem cell therapy. The ISSCR has also issued a statement on reporting false marketing claims and adverse events from clinics offering unapproved stem cell therapies. https://www.closerlookatstemcells.org/patient-resources/how-to-report-false-marketing- claims-and-adverse-events-from-clinics-offering-unapproved-stem-cell-therapies/. In parallel with the ICMR initiative and public advertisem"
+      },
+      "source_text": "o felt the urgent need to address the growing public concern regarding the unscientific or unethical use of stem cell therapy. The ISSCR has also issued a statement on reporting false marketing claims and adverse events from clinics offering unapproved stem cell therapies. https://www.closerlookatstemcells.org/patient-resources/how-to-report-false-marketing- claims-and-adverse-events-from-clinics-offering-unapproved-stem-cell-therapies/. In parallel with the ICMR initiative and public advertisem"
+    },
+    {
+      "id": "85c2738fd4c0472b0b8afd17e1a16058374aaab164c5f4f72a2038f1ac7a0064",
+      "type": "HAS_CHUNK",
+      "source_id": "guideline:evidence-based-status-of-sct-for-autism-spectrum-disorder",
+      "source_label": "Guideline",
+      "target_id": "clinicalchunk:de8770ff1820a5e0e1525bc1",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_Guideline_evidence-based-status-of-sct-for-autism-spectrum-disorder_41b606c0",
+      "guideline_title": "Evidence Based Status of SCT for Autism Spectrum Disorder",
+      "page_number": 5,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_Guideline_evidence-based-status-of-sct-for-autism-spectrum-disorder_41b606c0",
+        "guideline_title": "Evidence Based Status of SCT for Autism Spectrum Disorder",
+        "page_number": 5,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Evidence Based Status of Stem Cell Therapy for Human Diseases - 2021 5 to be beneficial and/or have obtained regulatory approval for use is still very short” and that “some bone, skin and corneal (eye) injuries and diseases can be treated by grafting or implanting tissues in which stem cells are essential for the healing process”.The ISSCR cautions that “However, clinics around the world continue to provide unproven stem cell treatments and often market them as cures for a variety of diseases an"
+      },
+      "source_text": "Evidence Based Status of Stem Cell Therapy for Human Diseases - 2021 5 to be beneficial and/or have obtained regulatory approval for use is still very short” and that “some bone, skin and corneal (eye) injuries and diseases can be treated by grafting or implanting tissues in which stem cells are essential for the healing process”.The ISSCR cautions that “However, clinics around the world continue to provide unproven stem cell treatments and often market them as cures for a variety of diseases an"
+    },
+    {
+      "id": "380d335134c77e20a979e15c685fa2f262007e0b38890192456243f32c22a0c8",
+      "type": "HAS_CHUNK",
+      "source_id": "guideline:evidence-based-status-of-sct-for-autism-spectrum-disorder",
+      "source_label": "Guideline",
+      "target_id": "clinicalchunk:71dba5fd76f89ceaa13cfe79",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_Guideline_evidence-based-status-of-sct-for-autism-spectrum-disorder_41b606c0",
+      "guideline_title": "Evidence Based Status of SCT for Autism Spectrum Disorder",
+      "page_number": 5,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_Guideline_evidence-based-status-of-sct-for-autism-spectrum-disorder_41b606c0",
+        "guideline_title": "Evidence Based Status of SCT for Autism Spectrum Disorder",
+        "page_number": 5,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "rg/2020/01/14/truths-around-stem-cell-treatments/ The ISSCR concise factsheets provide the current state of stem cell science for specific diseases, including background on the disease, rationale for using cell-based therapies, evidence for specific approaches and current status of the field with respect to clinical trials. A total of 11 conditions have been covered so far. 1. Age-related macular degeneration 2. Amyotrophic lateral sclerosis 3. Chronic obstructive pulmonary disease 4. Diabetes 5"
+      },
+      "source_text": "rg/2020/01/14/truths-around-stem-cell-treatments/ The ISSCR concise factsheets provide the current state of stem cell science for specific diseases, including background on the disease, rationale for using cell-based therapies, evidence for specific approaches and current status of the field with respect to clinical trials. A total of 11 conditions have been covered so far. 1. Age-related macular degeneration 2. Amyotrophic lateral sclerosis 3. Chronic obstructive pulmonary disease 4. Diabetes 5"
+    },
+    {
+      "id": "b60944b4e67c4253620a0eed2a6c8b34aaa2d78b884d43b65affb3221d82a64e",
+      "type": "SUPPORTED_BY",
+      "source_id": "disease:chronic-obstructive-pulmonary-disease",
+      "source_label": "Disease",
+      "target_id": "clinicalchunk:71dba5fd76f89ceaa13cfe79",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_Guideline_evidence-based-status-of-sct-for-autism-spectrum-disorder_41b606c0",
+      "guideline_title": "Evidence Based Status of SCT for Autism Spectrum Disorder",
+      "page_number": 5,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_Guideline_evidence-based-status-of-sct-for-autism-spectrum-disorder_41b606c0",
+        "guideline_title": "Evidence Based Status of SCT for Autism Spectrum Disorder",
+        "page_number": 5,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Chronic obstructive pulmonary disease"
+      },
+      "source_text": "Chronic obstructive pulmonary disease"
+    },
+    {
+      "id": "1213d28c5990883efa846a7c82324f02c7feef59c9b118477ef888c439057685",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:71dba5fd76f89ceaa13cfe79",
+      "source_label": "ClinicalChunk",
+      "target_id": "disease:chronic-obstructive-pulmonary-disease",
+      "target_label": "Disease",
+      "document_id": "ICMR_Guideline_evidence-based-status-of-sct-for-autism-spectrum-disorder_41b606c0",
+      "guideline_title": "Evidence Based Status of SCT for Autism Spectrum Disorder",
+      "page_number": 5,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_Guideline_evidence-based-status-of-sct-for-autism-spectrum-disorder_41b606c0",
+        "guideline_title": "Evidence Based Status of SCT for Autism Spectrum Disorder",
+        "page_number": 5,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Chronic obstructive pulmonary disease"
+      },
+      "source_text": "Chronic obstructive pulmonary disease"
+    },
+    {
+      "id": "8962133b914eee32a0fe1efc91cd8683e375805eace22cf4a99e10408de6c393",
+      "type": "SUPPORTED_BY",
+      "source_id": "disease:myocardial-infarction",
+      "source_label": "Disease",
+      "target_id": "clinicalchunk:71dba5fd76f89ceaa13cfe79",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_Guideline_evidence-based-status-of-sct-for-autism-spectrum-disorder_41b606c0",
+      "guideline_title": "Evidence Based Status of SCT for Autism Spectrum Disorder",
+      "page_number": 5,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_Guideline_evidence-based-status-of-sct-for-autism-spectrum-disorder_41b606c0",
+        "guideline_title": "Evidence Based Status of SCT for Autism Spectrum Disorder",
+        "page_number": 5,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Myocardial infarction / Heart failure"
+      },
+      "source_text": "Myocardial infarction / Heart failure"
+    },
+    {
+      "id": "60f5df33b2a12b7e516dbeb68a77844b64c3c26e4bcefe73a6e5a4a294bbb741",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:71dba5fd76f89ceaa13cfe79",
+      "source_label": "ClinicalChunk",
+      "target_id": "disease:myocardial-infarction",
+      "target_label": "Disease",
+      "document_id": "ICMR_Guideline_evidence-based-status-of-sct-for-autism-spectrum-disorder_41b606c0",
+      "guideline_title": "Evidence Based Status of SCT for Autism Spectrum Disorder",
+      "page_number": 5,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_Guideline_evidence-based-status-of-sct-for-autism-spectrum-disorder_41b606c0",
+        "guideline_title": "Evidence Based Status of SCT for Autism Spectrum Disorder",
+        "page_number": 5,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Myocardial infarction / Heart failure"
+      },
+      "source_text": "Myocardial infarction / Heart failure"
+    },
+    {
+      "id": "3b010e554e4c966ec2499ca2d45e579869ca9c785970e0351656a1982ac9079a",
+      "type": "SUPPORTED_BY",
+      "source_id": "disease:heart-failure",
+      "source_label": "Disease",
+      "target_id": "clinicalchunk:71dba5fd76f89ceaa13cfe79",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_Guideline_evidence-based-status-of-sct-for-autism-spectrum-disorder_41b606c0",
+      "guideline_title": "Evidence Based Status of SCT for Autism Spectrum Disorder",
+      "page_number": 5,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_Guideline_evidence-based-status-of-sct-for-autism-spectrum-disorder_41b606c0",
+        "guideline_title": "Evidence Based Status of SCT for Autism Spectrum Disorder",
+        "page_number": 5,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Myocardial infarction / Heart failure"
+      },
+      "source_text": "Myocardial infarction / Heart failure"
+    },
+    {
+      "id": "5f04dae929c839c2c19436d0e3894760e0fc0598d14e6a9939a87201521e9c9a",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:71dba5fd76f89ceaa13cfe79",
+      "source_label": "ClinicalChunk",
+      "target_id": "disease:heart-failure",
+      "target_label": "Disease",
+      "document_id": "ICMR_Guideline_evidence-based-status-of-sct-for-autism-spectrum-disorder_41b606c0",
+      "guideline_title": "Evidence Based Status of SCT for Autism Spectrum Disorder",
+      "page_number": 5,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_Guideline_evidence-based-status-of-sct-for-autism-spectrum-disorder_41b606c0",
+        "guideline_title": "Evidence Based Status of SCT for Autism Spectrum Disorder",
+        "page_number": 5,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Myocardial infarction / Heart failure"
+      },
+      "source_text": "Myocardial infarction / Heart failure"
+    },
+    {
+      "id": "38627ef03358d4f23f0af1a1626c7139b23818eec758beab1198ff91abd349b3",
+      "type": "HAS_CHUNK",
+      "source_id": "guideline:evidence-based-status-of-sct-for-autism-spectrum-disorder",
+      "source_label": "Guideline",
+      "target_id": "clinicalchunk:b27542c7a90c2a4296c6f183",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_Guideline_evidence-based-status-of-sct-for-autism-spectrum-disorder_41b606c0",
+      "guideline_title": "Evidence Based Status of SCT for Autism Spectrum Disorder",
+      "page_number": 6,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_Guideline_evidence-based-status-of-sct-for-autism-spectrum-disorder_41b606c0",
+        "guideline_title": "Evidence Based Status of SCT for Autism Spectrum Disorder",
+        "page_number": 6,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Evidence Based Status of Stem Cell Therapy for Human Diseases - 2021 6 Evidence Based Status of Therapeutic Use of Stem Cells in Autism Spectrum Disorder (ASD) A. Information for public and patients What is Autism or Autism Spectrum Disorder? It is a neurological and developmental disorder which is first noticed in childhood and the condition remains the same or worsens in later life. It is termed “Autism Spectrum Disorder” as may cause a range of problems from difficulties in speaking, avoiding"
+      },
+      "source_text": "Evidence Based Status of Stem Cell Therapy for Human Diseases - 2021 6 Evidence Based Status of Therapeutic Use of Stem Cells in Autism Spectrum Disorder (ASD) A. Information for public and patients What is Autism or Autism Spectrum Disorder? It is a neurological and developmental disorder which is first noticed in childhood and the condition remains the same or worsens in later life. It is termed “Autism Spectrum Disorder” as may cause a range of problems from difficulties in speaking, avoiding"
+    },
+    {
+      "id": "fd428491abf48d43eb0412df592f8e70a303021fd66cbc56cb70e1b11f589698",
+      "type": "HAS_CHUNK",
+      "source_id": "guideline:evidence-based-status-of-sct-for-autism-spectrum-disorder",
+      "source_label": "Guideline",
+      "target_id": "clinicalchunk:22f6070f836e395f330a7378",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_Guideline_evidence-based-status-of-sct-for-autism-spectrum-disorder_41b606c0",
+      "guideline_title": "Evidence Based Status of SCT for Autism Spectrum Disorder",
+      "page_number": 6,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_Guideline_evidence-based-status-of-sct-for-autism-spectrum-disorder_41b606c0",
+        "guideline_title": "Evidence Based Status of SCT for Autism Spectrum Disorder",
+        "page_number": 6,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "sm? Patients with autism are advised behavioural and occupational therapy along with other forms of supportive therapies as required. Sometimes pharmacological agents are used for symptomatic management of certain manifestations of Autism spectrum disorder. Have stem cells been used in ASD? Along with supportive therapies and drug treatment, few studies have tested the use of various forms of stem cells to improve the outcome in children with Autism. We are aware that many Indian patients with A"
+      },
+      "source_text": "sm? Patients with autism are advised behavioural and occupational therapy along with other forms of supportive therapies as required. Sometimes pharmacological agents are used for symptomatic management of certain manifestations of Autism spectrum disorder. Have stem cells been used in ASD? Along with supportive therapies and drug treatment, few studies have tested the use of various forms of stem cells to improve the outcome in children with Autism. We are aware that many Indian patients with A"
+    },
+    {
+      "id": "bc10cd0b4c94ce4fc1643634cad3a37dd01b53c9cc86f15dd2fd7a47902b83cd",
+      "type": "HAS_CHUNK",
+      "source_id": "guideline:evidence-based-status-of-sct-for-autism-spectrum-disorder",
+      "source_label": "Guideline",
+      "target_id": "clinicalchunk:14e307ad88b37e8578526238",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_Guideline_evidence-based-status-of-sct-for-autism-spectrum-disorder_41b606c0",
+      "guideline_title": "Evidence Based Status of SCT for Autism Spectrum Disorder",
+      "page_number": 6,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_Guideline_evidence-based-status-of-sct-for-autism-spectrum-disorder_41b606c0",
+        "guideline_title": "Evidence Based Status of SCT for Autism Spectrum Disorder",
+        "page_number": 6,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "s in ASD. Critical review of the studies reported so far does not support the use of stem cell therapy over and above the behavioural and supportive therapies for ASD. Recommendations (2021): Based on the review of available scientific evidence, stem cell therapy should NOT be offered as a standard or routine therapy to patients with Autism. These guidelines will be periodically reviewed for any new evidence showing benefit or harm with the use of stem cells for Autism Spectrum Disorder. Therape"
+      },
+      "source_text": "s in ASD. Critical review of the studies reported so far does not support the use of stem cell therapy over and above the behavioural and supportive therapies for ASD. Recommendations (2021): Based on the review of available scientific evidence, stem cell therapy should NOT be offered as a standard or routine therapy to patients with Autism. These guidelines will be periodically reviewed for any new evidence showing benefit or harm with the use of stem cells for Autism Spectrum Disorder. Therape"
+    },
+    {
+      "id": "3fde2bea9c72f99f6a1ecb51e0fde07c334576ecdccee12bc1d2e1cfe89678b5",
+      "type": "HAS_CHUNK",
+      "source_id": "guideline:evidence-based-status-of-sct-for-autism-spectrum-disorder",
+      "source_label": "Guideline",
+      "target_id": "clinicalchunk:bd4d771a8913848c427e367f",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_Guideline_evidence-based-status-of-sct-for-autism-spectrum-disorder_41b606c0",
+      "guideline_title": "Evidence Based Status of SCT for Autism Spectrum Disorder",
+      "page_number": 7,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_Guideline_evidence-based-status-of-sct-for-autism-spectrum-disorder_41b606c0",
+        "guideline_title": "Evidence Based Status of SCT for Autism Spectrum Disorder",
+        "page_number": 7,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Evidence Based Status of Stem Cell Therapy for Human Diseases - 2021 7 approval as defined in National Guidelines for Stem Cell Research-2017. The patients participating in these clinical trials should be closely monitored for the possibility of any harm with use of stem cells. As per the ICMR National Bioethics Guidelines 2017, trial participants should have read and signed the informed consent form which explains them the alternative therapies, possible benefits as well as harm due to experime"
+      },
+      "source_text": "Evidence Based Status of Stem Cell Therapy for Human Diseases - 2021 7 approval as defined in National Guidelines for Stem Cell Research-2017. The patients participating in these clinical trials should be closely monitored for the possibility of any harm with use of stem cells. As per the ICMR National Bioethics Guidelines 2017, trial participants should have read and signed the informed consent form which explains them the alternative therapies, possible benefits as well as harm due to experime"
+    },
+    {
+      "id": "62ce9a2e054dc56de44cf71886dbce98520fe1aebf4ce939f7f1a54c601eaa93",
+      "type": "HAS_CHUNK",
+      "source_id": "guideline:evidence-based-status-of-sct-for-autism-spectrum-disorder",
+      "source_label": "Guideline",
+      "target_id": "clinicalchunk:681e15d553e9b6e0aa7ddda5",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_Guideline_evidence-based-status-of-sct-for-autism-spectrum-disorder_41b606c0",
+      "guideline_title": "Evidence Based Status of SCT for Autism Spectrum Disorder",
+      "page_number": 7,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_Guideline_evidence-based-status-of-sct-for-autism-spectrum-disorder_41b606c0",
+        "guideline_title": "Evidence Based Status of SCT for Autism Spectrum Disorder",
+        "page_number": 7,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "vent of any harm or permanent injury or death due to the use of experimental stem cell therapy. B. Information for Medical / Scientific / Allied Health Professional The diagnosis of Autism Spectrum Disorder is made after a detailed evaluation by a multidisciplinary team. There are very few established causes of ASD and this remains an active area of research. Based on their symptoms and signs, ASD patients are managed with behavioural and occupational therapy along with other forms of supportive"
+      },
+      "source_text": "vent of any harm or permanent injury or death due to the use of experimental stem cell therapy. B. Information for Medical / Scientific / Allied Health Professional The diagnosis of Autism Spectrum Disorder is made after a detailed evaluation by a multidisciplinary team. There are very few established causes of ASD and this remains an active area of research. Based on their symptoms and signs, ASD patients are managed with behavioural and occupational therapy along with other forms of supportive"
+    },
+    {
+      "id": "df92d1707d19ab051a7e78d20c4f24742945f9df6a012776f24757b714faea0b",
+      "type": "HAS_CHUNK",
+      "source_id": "guideline:evidence-based-status-of-sct-for-autism-spectrum-disorder",
+      "source_label": "Guideline",
+      "target_id": "clinicalchunk:47115e9b2368bd5102a6acbb",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_Guideline_evidence-based-status-of-sct-for-autism-spectrum-disorder_41b606c0",
+      "guideline_title": "Evidence Based Status of SCT for Autism Spectrum Disorder",
+      "page_number": 7,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_Guideline_evidence-based-status-of-sct-for-autism-spectrum-disorder_41b606c0",
+        "guideline_title": "Evidence Based Status of SCT for Autism Spectrum Disorder",
+        "page_number": 7,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "on which is outside the purview of approved clinical trial. ICMR with inputs from experts in this field has reviewed the existing scientific and medical literature and submissions from practicing doctors and their professional societies regarding level of evidence for efficacy and safety of stem cells in ASD. A critical review of the published human studies that are either randomized controlled trials or have been submitted in response to the ICMR call for Level I/II evidence supporting the use "
+      },
+      "source_text": "on which is outside the purview of approved clinical trial. ICMR with inputs from experts in this field has reviewed the existing scientific and medical literature and submissions from practicing doctors and their professional societies regarding level of evidence for efficacy and safety of stem cells in ASD. A critical review of the published human studies that are either randomized controlled trials or have been submitted in response to the ICMR call for Level I/II evidence supporting the use "
+    },
+    {
+      "id": "0dc28622a1951d6245b268c9f165933bb2b04d3ddc96ee90a105d118cbeed941",
+      "type": "HAS_CHUNK",
+      "source_id": "guideline:evidence-based-status-of-sct-for-autism-spectrum-disorder",
+      "source_label": "Guideline",
+      "target_id": "clinicalchunk:4946e1ce2c90824b7e66ff50",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_Guideline_evidence-based-status-of-sct-for-autism-spectrum-disorder_41b606c0",
+      "guideline_title": "Evidence Based Status of SCT for Autism Spectrum Disorder",
+      "page_number": 8,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_Guideline_evidence-based-status-of-sct-for-autism-spectrum-disorder_41b606c0",
+        "guideline_title": "Evidence Based Status of SCT for Autism Spectrum Disorder",
+        "page_number": 8,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Evidence Based Status of Stem Cell Therapy for Human Diseases - 2021 8 Autism Spectrum Disorder S.No. Review of Literature Critique / Applicability of the study results i. Source:Human embryonic stem cell RoA:IV, IM, Epidural, popliteal block, brachial plexus block, intrathecal, epidural catheter caudal, deep spinal muscle Shroff G. Human Embryonic Stem Cells in the treatment of Autism: A case series. InnovClin Neurosciences. 2017, 14 (3-4), 12-16 PMID: 28584692 Three cases studied. No control u"
+      },
+      "source_text": "Evidence Based Status of Stem Cell Therapy for Human Diseases - 2021 8 Autism Spectrum Disorder S.No. Review of Literature Critique / Applicability of the study results i. Source:Human embryonic stem cell RoA:IV, IM, Epidural, popliteal block, brachial plexus block, intrathecal, epidural catheter caudal, deep spinal muscle Shroff G. Human Embryonic Stem Cells in the treatment of Autism: A case series. InnovClin Neurosciences. 2017, 14 (3-4), 12-16 PMID: 28584692 Three cases studied. No control u"
+    },
+    {
+      "id": "fdc66bc008e948eea2aeaa53d798800c48054de8e6ba919b642f1a2d0c76212f",
+      "type": "HAS_CHUNK",
+      "source_id": "guideline:evidence-based-status-of-sct-for-autism-spectrum-disorder",
+      "source_label": "Guideline",
+      "target_id": "clinicalchunk:4e15c268a9908e2b15039c9f",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_Guideline_evidence-based-status-of-sct-for-autism-spectrum-disorder_41b606c0",
+      "guideline_title": "Evidence Based Status of SCT for Autism Spectrum Disorder",
+      "page_number": 8,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_Guideline_evidence-based-status-of-sct-for-autism-spectrum-disorder_41b606c0",
+        "guideline_title": "Evidence Based Status of SCT for Autism Spectrum Disorder",
+        "page_number": 8,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "was improvement but tools for assessing behavioural & intellectual functions have not been described and there is no objective assessment pre- and post-therapy. The paper is published in 2017, but there is no data about follow up after therapies given in 2012-13. The weakness in this study prevents its findings from being used to support the use of stem cells. ii. Source:Human cord blood mononuclear cells (CBMNCs) & umbilical cord derived mesenchymal stem cells (UCMSCs) RoA:Combined IV and IT tr"
+      },
+      "source_text": "was improvement but tools for assessing behavioural & intellectual functions have not been described and there is no objective assessment pre- and post-therapy. The paper is published in 2017, but there is no data about follow up after therapies given in 2012-13. The weakness in this study prevents its findings from being used to support the use of stem cells. ii. Source:Human cord blood mononuclear cells (CBMNCs) & umbilical cord derived mesenchymal stem cells (UCMSCs) RoA:Combined IV and IT tr"
+    },
+    {
+      "id": "a688c5fb40520763e9b712f6bf6b605b67ac14fb38b8f18e648baa53b5f5ee7e",
+      "type": "HAS_CHUNK",
+      "source_id": "guideline:evidence-based-status-of-sct-for-autism-spectrum-disorder",
+      "source_label": "Guideline",
+      "target_id": "clinicalchunk:78df321d77eb7cd587e86389",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_Guideline_evidence-based-status-of-sct-for-autism-spectrum-disorder_41b606c0",
+      "guideline_title": "Evidence Based Status of SCT for Autism Spectrum Disorder",
+      "page_number": 8,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_Guideline_evidence-based-status-of-sct-for-autism-spectrum-disorder_41b606c0",
+        "guideline_title": "Evidence Based Status of SCT for Autism Spectrum Disorder",
+        "page_number": 8,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "4 weeks. However, it is a small study of 37 cases. It was an open label and non-randomized study.After the 2013 publication, there has been no follow up publication to see if there was any long-term benefit or harm iii. Source:Autologous umbilical cord blood (AUCB) RoA: Peripheral IV infusion Chez M, Lepage C, Parise C, et al. Safety & Observations from a Placebo-Controlled, Crossover Study to Assess Use of Autologous Umbilical Cord Blood Stem Cells to Improve Symptoms in Children with Autism. S"
+      },
+      "source_text": "4 weeks. However, it is a small study of 37 cases. It was an open label and non-randomized study.After the 2013 publication, there has been no follow up publication to see if there was any long-term benefit or harm iii. Source:Autologous umbilical cord blood (AUCB) RoA: Peripheral IV infusion Chez M, Lepage C, Parise C, et al. Safety & Observations from a Placebo-Controlled, Crossover Study to Assess Use of Autologous Umbilical Cord Blood Stem Cells to Improve Symptoms in Children with Autism. S"
+    },
+    {
+      "id": "8787a3880d183bc04ca312a6f4a2d44b1d668b8fab82ec671c1f5b1c16e34665",
+      "type": "SUPPORTED_BY",
+      "source_id": "symptom:weakness",
+      "source_label": "Symptom",
+      "target_id": "clinicalchunk:4e15c268a9908e2b15039c9f",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_Guideline_evidence-based-status-of-sct-for-autism-spectrum-disorder_41b606c0",
+      "guideline_title": "Evidence Based Status of SCT for Autism Spectrum Disorder",
+      "page_number": 8,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_Guideline_evidence-based-status-of-sct-for-autism-spectrum-disorder_41b606c0",
+        "guideline_title": "Evidence Based Status of SCT for Autism Spectrum Disorder",
+        "page_number": 8,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "there is no data about follow up after therapies given in 2012-13. The weakness in this study"
+      },
+      "source_text": "there is no data about follow up after therapies given in 2012-13. The weakness in this study"
+    },
+    {
+      "id": "1f4657a8f034764572f1f51f08a6893e0559e8598b1915caaac6a97ed08196ad",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:4e15c268a9908e2b15039c9f",
+      "source_label": "ClinicalChunk",
+      "target_id": "symptom:weakness",
+      "target_label": "Symptom",
+      "document_id": "ICMR_Guideline_evidence-based-status-of-sct-for-autism-spectrum-disorder_41b606c0",
+      "guideline_title": "Evidence Based Status of SCT for Autism Spectrum Disorder",
+      "page_number": 8,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_Guideline_evidence-based-status-of-sct-for-autism-spectrum-disorder_41b606c0",
+        "guideline_title": "Evidence Based Status of SCT for Autism Spectrum Disorder",
+        "page_number": 8,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "there is no data about follow up after therapies given in 2012-13. The weakness in this study"
+      },
+      "source_text": "there is no data about follow up after therapies given in 2012-13. The weakness in this study"
+    },
+    {
+      "id": "7a7d6311fde1ad5ea03f35cd4141d3fe2ea3adc7c045aa45d21f605714cc99c0",
+      "type": "HAS_CHUNK",
+      "source_id": "guideline:evidence-based-status-of-sct-for-autism-spectrum-disorder",
+      "source_label": "Guideline",
+      "target_id": "clinicalchunk:dbf98e3f19eae18f61d6b85f",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_Guideline_evidence-based-status-of-sct-for-autism-spectrum-disorder_41b606c0",
+      "guideline_title": "Evidence Based Status of SCT for Autism Spectrum Disorder",
+      "page_number": 9,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_Guideline_evidence-based-status-of-sct-for-autism-spectrum-disorder_41b606c0",
+        "guideline_title": "Evidence Based Status of SCT for Autism Spectrum Disorder",
+        "page_number": 9,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Evidence Based Status of Stem Cell Therapy for Human Diseases - 2021 9 iv. Source:Fetal stem cells RoA:IV or subcutaneous Bradstreet JJ, Sych N, Antonucci N, et al Efficacy of fetal stem cell transplantation in autism spectrum disorders: an open-labeled pilot study. Cell Transplant. 2014;23Suppl 1:S105-12. doi:10.3727/096368914X684916 This study used Fetal stem cells and relied on Autism Treatment Evaluation Checklist (ATEC) Structure to judge efficacy. ATEC is a caregiver-administered questionn"
+      },
+      "source_text": "Evidence Based Status of Stem Cell Therapy for Human Diseases - 2021 9 iv. Source:Fetal stem cells RoA:IV or subcutaneous Bradstreet JJ, Sych N, Antonucci N, et al Efficacy of fetal stem cell transplantation in autism spectrum disorders: an open-labeled pilot study. Cell Transplant. 2014;23Suppl 1:S105-12. doi:10.3727/096368914X684916 This study used Fetal stem cells and relied on Autism Treatment Evaluation Checklist (ATEC) Structure to judge efficacy. ATEC is a caregiver-administered questionn"
+    },
+    {
+      "id": "d180dd5d86cdfc6112f0ab64da068e13298b0ffebde55113cf6184ed723aafcc",
+      "type": "HAS_CHUNK",
+      "source_id": "guideline:evidence-based-status-of-sct-for-autism-spectrum-disorder",
+      "source_label": "Guideline",
+      "target_id": "clinicalchunk:5c98cba1c5c328966844941a",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_Guideline_evidence-based-status-of-sct-for-autism-spectrum-disorder_41b606c0",
+      "guideline_title": "Evidence Based Status of SCT for Autism Spectrum Disorder",
+      "page_number": 9,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_Guideline_evidence-based-status-of-sct-for-autism-spectrum-disorder_41b606c0",
+        "guideline_title": "Evidence Based Status of SCT for Autism Spectrum Disorder",
+        "page_number": 9,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "m Treatment Evaluation Checklist (ATEC) Norms: A \"Growth Chart\" for ATEC Score Changes as a Function of Age. Children (Basel). 2018. 16;5(2). pii: E25. doi: 10.3390/children5020025) v. Source:Autologous bone marrow mononuclear cells RoA: Intrathecal Sharma A, Gokulchandran N, Sane H et al. Autologous bone marrow mononuclear cell therapy for autism: an open label proof of concept study. Stem Cells Int. 2013;2013:623875. doi: 10.1155/2013/623875. In a small study of 32 patients with Autism, autolo"
+      },
+      "source_text": "m Treatment Evaluation Checklist (ATEC) Norms: A \"Growth Chart\" for ATEC Score Changes as a Function of Age. Children (Basel). 2018. 16;5(2). pii: E25. doi: 10.3390/children5020025) v. Source:Autologous bone marrow mononuclear cells RoA: Intrathecal Sharma A, Gokulchandran N, Sane H et al. Autologous bone marrow mononuclear cell therapy for autism: an open label proof of concept study. Stem Cells Int. 2013;2013:623875. doi: 10.1155/2013/623875. In a small study of 32 patients with Autism, autolo"
+    },
+    {
+      "id": "1a896aaf8862dd6bcb274577b4dff98fff75ccfec5c9db5941a24a8fdf89cb7e",
+      "type": "HAS_CHUNK",
+      "source_id": "guideline:evidence-based-status-of-sct-for-autism-spectrum-disorder",
+      "source_label": "Guideline",
+      "target_id": "clinicalchunk:0655d7c1a98175624235b427",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_Guideline_evidence-based-status-of-sct-for-autism-spectrum-disorder_41b606c0",
+      "guideline_title": "Evidence Based Status of SCT for Autism Spectrum Disorder",
+      "page_number": 9,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_Guideline_evidence-based-status-of-sct-for-autism-spectrum-disorder_41b606c0",
+        "guideline_title": "Evidence Based Status of SCT for Autism Spectrum Disorder",
+        "page_number": 9,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "ntrol group were the limitations. Large scale, multicentre, and randomized controlled trials are recommended. A longer period of follow up may be required to further establish the safety and efficacy. Few patients had increased episodes of seizures after the intervention, which were controlled with medications…”. In fact, the 9% seizure rate after this therapy is a matter of concern. Without any follow up randomized or larger Phase II study after the ‘Proof of Concept’ study of 2013, its finding"
+      },
+      "source_text": "ntrol group were the limitations. Large scale, multicentre, and randomized controlled trials are recommended. A longer period of follow up may be required to further establish the safety and efficacy. Few patients had increased episodes of seizures after the intervention, which were controlled with medications…”. In fact, the 9% seizure rate after this therapy is a matter of concern. Without any follow up randomized or larger Phase II study after the ‘Proof of Concept’ study of 2013, its finding"
+    },
+    {
+      "id": "25c78b849e562f5b408fb0ffbb3f2d1b3b15b330c23ce3e4d8f13ac6228dc81e",
+      "type": "HAS_CHUNK",
+      "source_id": "guideline:evidence-based-status-of-sct-for-autism-spectrum-disorder",
+      "source_label": "Guideline",
+      "target_id": "clinicalchunk:349f1f9c791081b8f0400724",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_Guideline_evidence-based-status-of-sct-for-autism-spectrum-disorder_41b606c0",
+      "guideline_title": "Evidence Based Status of SCT for Autism Spectrum Disorder",
+      "page_number": 9,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_Guideline_evidence-based-status-of-sct-for-autism-spectrum-disorder_41b606c0",
+        "guideline_title": "Evidence Based Status of SCT for Autism Spectrum Disorder",
+        "page_number": 9,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "n caregiver and clinician administered tools. Out of multiple scales used, most did not show significant p values. Discussion mentions about improvement in scores but does not refer to the p value for statistical significance."
+      },
+      "source_text": "n caregiver and clinician administered tools. Out of multiple scales used, most did not show significant p values. Discussion mentions about improvement in scores but does not refer to the p value for statistical significance."
+    },
+    {
+      "id": "67c632ae8ea3b9767f58c3c164bce52a3d09c7710a200b1a3f6a5d32315ac26a",
+      "type": "SUPPORTED_BY",
+      "source_id": "symptom:seizure",
+      "source_label": "Symptom",
+      "target_id": "clinicalchunk:0655d7c1a98175624235b427",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_Guideline_evidence-based-status-of-sct-for-autism-spectrum-disorder_41b606c0",
+      "guideline_title": "Evidence Based Status of SCT for Autism Spectrum Disorder",
+      "page_number": 9,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_Guideline_evidence-based-status-of-sct-for-autism-spectrum-disorder_41b606c0",
+        "guideline_title": "Evidence Based Status of SCT for Autism Spectrum Disorder",
+        "page_number": 9,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "intervention, which were controlled with medications...”. In fact, the 9% seizure rate after"
+      },
+      "source_text": "intervention, which were controlled with medications...”. In fact, the 9% seizure rate after"
+    },
+    {
+      "id": "3ae2df6c311ea25909073082160b459d2a81a90102cb80bfa1cae38f5aec647a",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:0655d7c1a98175624235b427",
+      "source_label": "ClinicalChunk",
+      "target_id": "symptom:seizure",
+      "target_label": "Symptom",
+      "document_id": "ICMR_Guideline_evidence-based-status-of-sct-for-autism-spectrum-disorder_41b606c0",
+      "guideline_title": "Evidence Based Status of SCT for Autism Spectrum Disorder",
+      "page_number": 9,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_Guideline_evidence-based-status-of-sct-for-autism-spectrum-disorder_41b606c0",
+        "guideline_title": "Evidence Based Status of SCT for Autism Spectrum Disorder",
+        "page_number": 9,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "intervention, which were controlled with medications...”. In fact, the 9% seizure rate after"
+      },
+      "source_text": "intervention, which were controlled with medications...”. In fact, the 9% seizure rate after"
+    },
+    {
+      "id": "298701db316133c58c6be41aef66c172af11fbc7278a79fcefd5209da4bbe034",
+      "type": "SUPPORTED_BY",
+      "source_id": "referralcriteria:about-improvement-in-scores-but-does-not-refer-to-the-p-value-for-statistical-significance",
+      "source_label": "ReferralCriteria",
+      "target_id": "clinicalchunk:349f1f9c791081b8f0400724",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_Guideline_evidence-based-status-of-sct-for-autism-spectrum-disorder_41b606c0",
+      "guideline_title": "Evidence Based Status of SCT for Autism Spectrum Disorder",
+      "page_number": 9,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_Guideline_evidence-based-status-of-sct-for-autism-spectrum-disorder_41b606c0",
+        "guideline_title": "Evidence Based Status of SCT for Autism Spectrum Disorder",
+        "page_number": 9,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "about improvement in scores but does not refer to the p value for statistical significance."
+      },
+      "source_text": "about improvement in scores but does not refer to the p value for statistical significance."
+    },
+    {
+      "id": "f3e25c3eccc2f9df423833651a769537aa61153b9c4619a63e38bacc6eb767af",
+      "type": "HAS_CHUNK",
+      "source_id": "guideline:evidence-based-status-of-sct-for-autism-spectrum-disorder",
+      "source_label": "Guideline",
+      "target_id": "clinicalchunk:362beccc8f816b22eb1f3fc2",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_Guideline_evidence-based-status-of-sct-for-autism-spectrum-disorder_41b606c0",
+      "guideline_title": "Evidence Based Status of SCT for Autism Spectrum Disorder",
+      "page_number": 10,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_Guideline_evidence-based-status-of-sct-for-autism-spectrum-disorder_41b606c0",
+        "guideline_title": "Evidence Based Status of SCT for Autism Spectrum Disorder",
+        "page_number": 10,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Evidence Based Status of Stem Cell Therapy for Human Diseases - 2021 10 vii. Source:Autologous bone marrow aspirate concentrate RoA: Intrathecal Bansal H, Verma P, Agrawal A et al. A Short Study Report on Bone Marrow Aspirate Concentrate Cell Therapy in Ten South Asian Indian Patients with Autism. J Stem Cells. 2016;11:25-36 In this study, intrathecal transplantation of bone marrow aspirate concentrate stem cells was performed. The maximal effect of cell therapy was observed within the first 12 "
+      },
+      "source_text": "Evidence Based Status of Stem Cell Therapy for Human Diseases - 2021 10 vii. Source:Autologous bone marrow aspirate concentrate RoA: Intrathecal Bansal H, Verma P, Agrawal A et al. A Short Study Report on Bone Marrow Aspirate Concentrate Cell Therapy in Ten South Asian Indian Patients with Autism. J Stem Cells. 2016;11:25-36 In this study, intrathecal transplantation of bone marrow aspirate concentrate stem cells was performed. The maximal effect of cell therapy was observed within the first 12 "
+    },
+    {
+      "id": "7b3dd3c4295cd43eb1f2ffc9d86bc05f1a9013a2482d016ac3d64468c588ff73",
+      "type": "HAS_CHUNK",
+      "source_id": "guideline:evidence-based-status-of-sct-for-autism-spectrum-disorder",
+      "source_label": "Guideline",
+      "target_id": "clinicalchunk:f5ba9528565450dab04486cb",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_Guideline_evidence-based-status-of-sct-for-autism-spectrum-disorder_41b606c0",
+      "guideline_title": "Evidence Based Status of SCT for Autism Spectrum Disorder",
+      "page_number": 10,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_Guideline_evidence-based-status-of-sct-for-autism-spectrum-disorder_41b606c0",
+        "guideline_title": "Evidence Based Status of SCT for Autism Spectrum Disorder",
+        "page_number": 10,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "cal autologous bone marrow stem cell therapy in children with autism: A randomized controlled trial. Asia Pac Psychiatry. 2020 Nov 4:e12445. doi: 10.1111/appy.12445. Epub ahead of print. PMID: 33150703. Overall, 32 patients in two groups of intervention (n = 14) and control (n = 18) completed the study, of which 27 (84.4%) were male. Mean age was 9.50 ± 2.14 years. The improvements in CARS total score, GARS-II autism index, and CGI global improvement showed no significant differences between the"
+      },
+      "source_text": "cal autologous bone marrow stem cell therapy in children with autism: A randomized controlled trial. Asia Pac Psychiatry. 2020 Nov 4:e12445. doi: 10.1111/appy.12445. Epub ahead of print. PMID: 33150703. Overall, 32 patients in two groups of intervention (n = 14) and control (n = 18) completed the study, of which 27 (84.4%) were male. Mean age was 9.50 ± 2.14 years. The improvements in CARS total score, GARS-II autism index, and CGI global improvement showed no significant differences between the"
+    },
+    {
+      "id": "fcd685ebd3c30ba594ef8e36eed0e061b3464eead3d3a1d5e1907435260d1ac3",
+      "type": "HAS_CHUNK",
+      "source_id": "guideline:evidence-based-status-of-sct-for-autism-spectrum-disorder",
+      "source_label": "Guideline",
+      "target_id": "clinicalchunk:03245972a81fa17847c147e8",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_Guideline_evidence-based-status-of-sct-for-autism-spectrum-disorder_41b606c0",
+      "guideline_title": "Evidence Based Status of SCT for Autism Spectrum Disorder",
+      "page_number": 10,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_Guideline_evidence-based-status-of-sct-for-autism-spectrum-disorder_41b606c0",
+        "guideline_title": "Evidence Based Status of SCT for Autism Spectrum Disorder",
+        "page_number": 10,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "d picture. The only placebo-controlled study resulted in a negative outcome, while the open-labelled studies provided mixed and, in most cases ambiguous, outcomes. The author gives the following conclusions and raises a strong question about exposing the children to probably unsafe and ineffective therapies. “A number of reservations arise from this tranche of studies, specifically the absence of identified therapeutic targets, and deficiencies in the therapeutic approach that is being employed."
+      },
+      "source_text": "d picture. The only placebo-controlled study resulted in a negative outcome, while the open-labelled studies provided mixed and, in most cases ambiguous, outcomes. The author gives the following conclusions and raises a strong question about exposing the children to probably unsafe and ineffective therapies. “A number of reservations arise from this tranche of studies, specifically the absence of identified therapeutic targets, and deficiencies in the therapeutic approach that is being employed."
+    },
+    {
+      "id": "4415131c0c76652b21347584ef525908e386aa419ae7aa79c725b87404566105",
+      "type": "HAS_CHUNK",
+      "source_id": "guideline:evidence-based-status-of-sct-for-autism-spectrum-disorder",
+      "source_label": "Guideline",
+      "target_id": "clinicalchunk:c4207c803ca6034b21bf1614",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_Guideline_evidence-based-status-of-sct-for-autism-spectrum-disorder_41b606c0",
+      "guideline_title": "Evidence Based Status of SCT for Autism Spectrum Disorder",
+      "page_number": 10,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_Guideline_evidence-based-status-of-sct-for-autism-spectrum-disorder_41b606c0",
+        "guideline_title": "Evidence Based Status of SCT for Autism Spectrum Disorder",
+        "page_number": 10,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "r that these patients, for the most part, are children, unable themselves to give consent. In many cases, the future quality of life is very difficult to assess. How legitimate is it to expose these individuals to risk with such a low probability of success? Unfortunately, most of these studies have one or more flaws which prevent us from drawing an unbiased and valid conclusion to support the use of stem cell therapy over and above the behavioural and supportive therapies. These studies are not"
+      },
+      "source_text": "r that these patients, for the most part, are children, unable themselves to give consent. In many cases, the future quality of life is very difficult to assess. How legitimate is it to expose these individuals to risk with such a low probability of success? Unfortunately, most of these studies have one or more flaws which prevent us from drawing an unbiased and valid conclusion to support the use of stem cell therapy over and above the behavioural and supportive therapies. These studies are not"
+    },
+    {
+      "id": "a953b4246ef37f07f1fc2a2e9a55fcf175fcd46e42c7a676ef708943a8342731",
+      "type": "HAS_CHUNK",
+      "source_id": "guideline:evidence-based-status-of-sct-for-autism-spectrum-disorder",
+      "source_label": "Guideline",
+      "target_id": "clinicalchunk:5d7a56fe969b7d3d47ba5f3a",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_Guideline_evidence-based-status-of-sct-for-autism-spectrum-disorder_41b606c0",
+      "guideline_title": "Evidence Based Status of SCT for Autism Spectrum Disorder",
+      "page_number": 11,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_Guideline_evidence-based-status-of-sct-for-autism-spectrum-disorder_41b606c0",
+        "guideline_title": "Evidence Based Status of SCT for Autism Spectrum Disorder",
+        "page_number": 11,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Evidence Based Status of Stem Cell Therapy for Human Diseases - 2021 11 absence of long term follow up data and relying on caregivers assessment for benefit with stem cell therapy. As these studies have used behavioural therapy along with the stem cell therapy it is not clear if the observed benefit is from intensive supportive therapy during the initial period and at long term follow up. Summary of Evidence and Recommendations for Medical / Scientific Professionals (2021) Based on the review of"
+      },
+      "source_text": "Evidence Based Status of Stem Cell Therapy for Human Diseases - 2021 11 absence of long term follow up data and relying on caregivers assessment for benefit with stem cell therapy. As these studies have used behavioural therapy along with the stem cell therapy it is not clear if the observed benefit is from intensive supportive therapy during the initial period and at long term follow up. Summary of Evidence and Recommendations for Medical / Scientific Professionals (2021) Based on the review of"
+    },
+    {
+      "id": "701286f85433cede5c37aac0f722ebeee7f038af6f29fe417c4fc83785e58a58",
+      "type": "HAS_CHUNK",
+      "source_id": "guideline:evidence-based-status-of-sct-for-autism-spectrum-disorder",
+      "source_label": "Guideline",
+      "target_id": "clinicalchunk:0fbd0d9c4f324974deceb1b0",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_Guideline_evidence-based-status-of-sct-for-autism-spectrum-disorder_41b606c0",
+      "guideline_title": "Evidence Based Status of SCT for Autism Spectrum Disorder",
+      "page_number": 11,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_Guideline_evidence-based-status-of-sct-for-autism-spectrum-disorder_41b606c0",
+        "guideline_title": "Evidence Based Status of SCT for Autism Spectrum Disorder",
+        "page_number": 11,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "ventional management fails to control symptoms in many cases, such families see hope in some miraculous recovery with the use of stem cells without understanding the risks versus benefit ratio. It is therefore imperative that use of any type of stem cells in ASD should be restricted to clinical trials with necessary approval from regulatory authorities in India and as per the National Guidelines on Stem Cell Research - 2017. https://www.icmr.nic.in/sites/default/files/guidelines/Guidelines_for_s"
+      },
+      "source_text": "ventional management fails to control symptoms in many cases, such families see hope in some miraculous recovery with the use of stem cells without understanding the risks versus benefit ratio. It is therefore imperative that use of any type of stem cells in ASD should be restricted to clinical trials with necessary approval from regulatory authorities in India and as per the National Guidelines on Stem Cell Research - 2017. https://www.icmr.nic.in/sites/default/files/guidelines/Guidelines_for_s"
+    },
+    {
+      "id": "1d3dacdb24b91696e2509c78819aa64b02209c5b73cd3d5606a3450e54a7d1ce",
+      "type": "HAS_CHUNK",
+      "source_id": "guideline:evidence-based-status-of-sct-for-autism-spectrum-disorder",
+      "source_label": "Guideline",
+      "target_id": "clinicalchunk:ad99413ffc6bc38d3c026aa8",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_Guideline_evidence-based-status-of-sct-for-autism-spectrum-disorder_41b606c0",
+      "guideline_title": "Evidence Based Status of SCT for Autism Spectrum Disorder",
+      "page_number": 11,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_Guideline_evidence-based-status-of-sct-for-autism-spectrum-disorder_41b606c0",
+        "guideline_title": "Evidence Based Status of SCT for Autism Spectrum Disorder",
+        "page_number": 11,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "ade to pay for any expenses incurred beyond routine clinical care and which are research related including tests, investigations and any interventions (such as stem cells). This is applicable to all participants, including those in comparator/control groups. Participants in a clinical trial should be provided compensation in the event of any harm or permanent injury or death due to the use of experimental stem cell therapy. These guidelines will be periodically reviewed for any new evidence show"
+      },
+      "source_text": "ade to pay for any expenses incurred beyond routine clinical care and which are research related including tests, investigations and any interventions (such as stem cells). This is applicable to all participants, including those in comparator/control groups. Participants in a clinical trial should be provided compensation in the event of any harm or permanent injury or death due to the use of experimental stem cell therapy. These guidelines will be periodically reviewed for any new evidence show"
+    }
+  ]
+}

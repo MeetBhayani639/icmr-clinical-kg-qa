@@ -1,0 +1,3326 @@
+{
+  "document_id": "ICMR_STW_urticaria_4326a434",
+  "guideline_title": "Urticaria",
+  "source_checksum": "3e75e93932420d421462c2f8c7dd30c08bd7bf42c580352c5a334bac53db8531",
+  "extraction_method": "rule_nlp_extracted",
+  "node_count": 49,
+  "relationship_count": 115,
+  "nodes": [
+    {
+      "id": "guideline:urticaria",
+      "label": "Guideline",
+      "name": "Urticaria",
+      "document_id": "ICMR_STW_urticaria_4326a434",
+      "guideline_title": "Urticaria",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_urticaria_4326a434",
+          "guideline_title": "Urticaria",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Urticaria"
+        }
+      ],
+      "properties": {
+        "source_url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1725967365_urticaria_and_angioedema.pdf",
+        "original_filename": "ICMR_STW_urticaria_4326a434.pdf",
+        "specialty": "Dermatology"
+      }
+    },
+    {
+      "id": "organization:department-of-health-research",
+      "label": "Organization",
+      "name": "Department of Health Research",
+      "document_id": "ICMR_STW_urticaria_4326a434",
+      "guideline_title": "Urticaria",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_urticaria_4326a434",
+          "guideline_title": "Urticaria",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Department of Health Research"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "disease:urticaria-and-angioedema",
+      "label": "Disease",
+      "name": "URTICARIA AND ANGIOEDEMA",
+      "document_id": "ICMR_STW_urticaria_4326a434",
+      "guideline_title": "Urticaria",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_urticaria_4326a434",
+          "guideline_title": "Urticaria",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "URTICARIA AND ANGIOEDEMA"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "workflow:urticaria-and-angioedema",
+      "label": "Workflow",
+      "name": "URTICARIA AND ANGIOEDEMA",
+      "document_id": "ICMR_STW_urticaria_4326a434",
+      "guideline_title": "Urticaria",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_urticaria_4326a434",
+          "guideline_title": "Urticaria",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "URTICARIA AND ANGIOEDEMA"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "section:urticaria-and-angioedema-clinical-findings",
+      "label": "Section",
+      "name": "URTICARIA AND ANGIOEDEMA — Clinical Findings",
+      "document_id": "ICMR_STW_urticaria_4326a434",
+      "guideline_title": "Urticaria",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_urticaria_4326a434",
+          "guideline_title": "Urticaria",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "EXAMINATION"
+        }
+      ],
+      "properties": {
+        "section_type": "Clinical Findings"
+      }
+    },
+    {
+      "id": "section:urticaria-and-angioedema-investigations",
+      "label": "Section",
+      "name": "URTICARIA AND ANGIOEDEMA — Investigations",
+      "document_id": "ICMR_STW_urticaria_4326a434",
+      "guideline_title": "Urticaria",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_urticaria_4326a434",
+          "guideline_title": "Urticaria",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "INVESTIGATIONS"
+        }
+      ],
+      "properties": {
+        "section_type": "Investigations"
+      }
+    },
+    {
+      "id": "section:urticaria-and-angioedema-treatment",
+      "label": "Section",
+      "name": "URTICARIA AND ANGIOEDEMA — Treatment",
+      "document_id": "ICMR_STW_urticaria_4326a434",
+      "guideline_title": "Urticaria",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_urticaria_4326a434",
+          "guideline_title": "Urticaria",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "TREATMENT"
+        }
+      ],
+      "properties": {
+        "section_type": "Treatment"
+      }
+    },
+    {
+      "id": "clinicalchunk:a7706f512420206eb6e8ca38",
+      "label": "ClinicalChunk",
+      "name": "July/ 2022 Department of Health Research Ministry of Health and Family Welfare, Government of India Standard Treatment Workflow (STW) URTICARIA AND ANGIOEDEMA ICD-10-L50.9 This STW has been prepared by national experts of India with feasibility considerations for various levels of healthcare system in the country. These broad guidelines are advisory, and are based on expert opinions and available scientific evidence. There may be variations in the management of an individual patient based on his/her specific condition, as decided by the treating physician. There will be no indemnity for direct or indirect consequences. Kindly visit the website of DHR for more information: (stw.icmr.org.in) for more information. ©Department of Health Research, Ministry of Health & Family Welfare, Government of India. URTICARIA TREATMENT GOAL IS DISEASE REMISSION-NOT CURE • Urticaria -sudden appearance of whe",
+      "document_id": "ICMR_STW_urticaria_4326a434",
+      "guideline_title": "Urticaria",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_urticaria_4326a434",
+          "guideline_title": "Urticaria",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "July/ 2022 Department of Health Research Ministry of Health and Family Welfare, Government of India Standard Treatment Workﬂow (STW) URTICARIA AND ANGIOEDEMA ICD-10-L50.9 This STW has been prepared by national experts of India with feasibility considerations for various levels of healthcare system in the country. These broad guidelines are advisory, and are based on expert opinions and available scientiﬁc evidence. There may be variations in the management of an individual patient based on his/h"
+        }
+      ],
+      "properties": {
+        "text": "July/ 2022 Department of Health Research Ministry of Health and Family Welfare, Government of India Standard Treatment Workﬂow (STW) URTICARIA AND ANGIOEDEMA ICD-10-L50.9 This STW has been prepared by national experts of India with feasibility considerations for various levels of healthcare system in the country. These broad guidelines are advisory, and are based on expert opinions and available scientiﬁc evidence. There may be variations in the management of an individual patient based on his/her speciﬁc condition, as decided by the treating physician. There will be no indemnity for direct or indirect consequences. Kindly visit the website of DHR for more information: (stw.icmr.org.in) for more information. ©Department of Health Research, Ministry of Health & Family Welfare, Government of India. URTICARIA TREATMENT GOAL IS DISEASE REMISSION-NOT CURE • Urticaria -sudden appearance of whe",
+        "status": "extracted"
+      }
+    },
+    {
+      "id": "clinicalchunk:45f0335de75374beed82ce90",
+      "label": "ClinicalChunk",
+      "name": "als, angioedema, or both • A wheal- A sharply circumscribed superficial central swelling of variable size and shape, surrounded by reflex erythema > Associated with itching / burning sensation and of fleeting nature- resolves within 1–24 hours > Chronic urticaria implies duration for more than 6 weeks • Angioedema > Sudden, pronounced, erythematous or skin-colored swelling of lower dermis and subcutis with frequent involvement of mucous membranes > Associated pain, rather than itching /resolution is slower and can take up to 72 hours • Time to onset • Frequency / duration • Diurnal variation • Associated angioedema • Associated pain, itch • Induction by physical agents or exercise • Family history • Previous allergies • Surgical implantations • Gastric / intestinal problem • Due to evanescent nature the examination may not show any lesions • Presence of wheals of various sizes and shapes •",
+      "document_id": "ICMR_STW_urticaria_4326a434",
+      "guideline_title": "Urticaria",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_urticaria_4326a434",
+          "guideline_title": "Urticaria",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "als, angioedema, or both • A wheal- A sharply circumscribed superﬁcial central swelling of variable size and shape, surrounded by reﬂex erythema > Associated with itching / burning sensation and of ﬂeeting nature- resolves within 1–24 hours > Chronic urticaria implies duration for more than 6 weeks • Angioedema > Sudden, pronounced, erythematous or skin-colored swelling of lower dermis and subcutis with frequent involvement of mucous membranes > Associated pain, rather than itching /resolution i"
+        }
+      ],
+      "properties": {
+        "text": "als, angioedema, or both • A wheal- A sharply circumscribed superﬁcial central swelling of variable size and shape, surrounded by reﬂex erythema > Associated with itching / burning sensation and of ﬂeeting nature- resolves within 1–24 hours > Chronic urticaria implies duration for more than 6 weeks • Angioedema > Sudden, pronounced, erythematous or skin-colored swelling of lower dermis and subcutis with frequent involvement of mucous membranes > Associated pain, rather than itching /resolution is slower and can take up to 72 hours • Time to onset • Frequency / duration • Diurnal variation • Associated angioedema • Associated pain, itch • Induction by physical agents or exercise • Family history • Previous allergies • Surgical implantations • Gastric / intestinal problem • Due to evanescent nature the examination may not show any lesions • Presence of wheals of various sizes and shapes •",
+        "status": "extracted"
+      }
+    },
+    {
+      "id": "clinicalchunk:17696ad2fdadd8dc44e6477c",
+      "label": "ClinicalChunk",
+      "name": "The lesions are non-scaly but show an intense erythema and a trailing clearing region in older areas which may lead to a target configuration in expanding plaques • Drug history • Correlation with food • Correlation with menses • Smoking • Work profile • Hobbies • Stress • Quality of life impact • Response to therapy HISTORY Chronic spontaneous EXAMINATION URTICARIA-CLINICAL APPEARANCE CLASSIFICATION OF CHRONIC URTICARIA SUBTYPES (presenting with wheals, angioedema, or both) Inducible (mostly physical) • Spontaneous appearance of wheals, angioedema, or both for ≥6 weeks • Symptomatic dermographism • Delayed pressure urticaria • Cholinergic urticaria • Cold/Heat urticaria • Solar urticaria • Aquagenic urticaria • Contact urticaria • Insect /Bedbug bites • Urticarial vasculitis- painful, persist for 24-48 hours and fade to leave bruising; ± fever and arthralgia • Pre bullous phase of bullous",
+      "document_id": "ICMR_STW_urticaria_4326a434",
+      "guideline_title": "Urticaria",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_urticaria_4326a434",
+          "guideline_title": "Urticaria",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "The lesions are non-scaly but show an intense erythema and a trailing clearing region in older areas which may lead to a target conﬁguration in expanding plaques • Drug history • Correlation with food • Correlation with menses • Smoking • Work proﬁle • Hobbies • Stress • Quality of life impact • Response to therapy HISTORY Chronic spontaneous EXAMINATION URTICARIA-CLINICAL APPEARANCE CLASSIFICATION OF CHRONIC URTICARIA SUBTYPES (presenting with wheals, angioedema, or both) Inducible (mostly phys"
+        }
+      ],
+      "properties": {
+        "text": "The lesions are non-scaly but show an intense erythema and a trailing clearing region in older areas which may lead to a target conﬁguration in expanding plaques • Drug history • Correlation with food • Correlation with menses • Smoking • Work proﬁle • Hobbies • Stress • Quality of life impact • Response to therapy HISTORY Chronic spontaneous EXAMINATION URTICARIA-CLINICAL APPEARANCE CLASSIFICATION OF CHRONIC URTICARIA SUBTYPES (presenting with wheals, angioedema, or both) Inducible (mostly physical) • Spontaneous appearance of wheals, angioedema, or both for ≥6 weeks • Symptomatic dermographism • Delayed pressure urticaria • Cholinergic urticaria • Cold/Heat urticaria • Solar urticaria • Aquagenic urticaria • Contact urticaria • Insect /Bedbug bites • Urticarial vasculitis- painful, persist for 24-48 hours and fade to leave bruising; ± fever and arthralgia • Pre bullous phase of bullous",
+        "status": "extracted"
+      }
+    },
+    {
+      "id": "clinicalchunk:ffa40670d0b992be2d15f6f0",
+      "label": "ClinicalChunk",
+      "name": "pemphigoid • Maculopapular drug/ viral rash INVESTIGATIONS Generally, no investigations are needed to confirm the diagnosis • Skin biopsy may be indicated if other diagnoses are being suspected • C4 and C1 inhibitor quantitation to detect C1 inhibitor deficiency may be done in suspected hereditary angioedema (Angioedema without urticaria) • Tests for current or past viral, bacterial or parasitic infections should be guided by history and clinical findings • Lab tests may be needed if patient is planned for immunosuppressive treatment • Certain investigations that are often ordered, but are of limited utility > Thyroid function tests and antithyroid peroxidase (TPO) antibodies > Autologous serum skin test (ASST) > Skin prick / specific IgE test GENERAL PRINCIPLES • Reassure -remits spontaneously in 12-24 months in ~50% patients • Treat with antihistamines. Reassure that prolonged treatment w",
+      "document_id": "ICMR_STW_urticaria_4326a434",
+      "guideline_title": "Urticaria",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_urticaria_4326a434",
+          "guideline_title": "Urticaria",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "pemphigoid • Maculopapular drug/ viral rash INVESTIGATIONS Generally, no investigations are needed to conﬁrm the diagnosis • Skin biopsy may be indicated if other diagnoses are being suspected • C4 and C1 inhibitor quantitation to detect C1 inhibitor deﬁciency may be done in suspected hereditary angioedema (Angioedema without urticaria) • Tests for current or past viral, bacterial or parasitic infections should be guided by history and clinical ﬁndings • Lab tests may be needed if patient is pla"
+        }
+      ],
+      "properties": {
+        "text": "pemphigoid • Maculopapular drug/ viral rash INVESTIGATIONS Generally, no investigations are needed to conﬁrm the diagnosis • Skin biopsy may be indicated if other diagnoses are being suspected • C4 and C1 inhibitor quantitation to detect C1 inhibitor deﬁciency may be done in suspected hereditary angioedema (Angioedema without urticaria) • Tests for current or past viral, bacterial or parasitic infections should be guided by history and clinical ﬁndings • Lab tests may be needed if patient is planned for immunosuppressive treatment • Certain investigations that are often ordered, but are of limited utility > Thyroid function tests and antithyroid peroxidase (TPO) antibodies > Autologous serum skin test (ASST) > Skin prick / speciﬁc IgE test GENERAL PRINCIPLES • Reassure -remits spontaneously in 12-24 months in ~50% patients • Treat with antihistamines. Reassure that prolonged treatment w",
+        "status": "extracted"
+      }
+    },
+    {
+      "id": "clinicalchunk:7e2189cd9e956c731c95e00e",
+      "label": "ClinicalChunk",
+      "name": "ith long-acting, non-sedating antihistamines is not harmful • Non-sedating antihistamines (e.g. Cetirizine 10mg, Levocetirizine 5mg, Loratadine 10mg, or Fexofenadine 180mg once daily) mainstay of treatment. Dose can be increased 4-fold safely if needed • Long-term first generation antihistamines e.g. Chlorphenamine, Hydroxyzine avoided if possible due to risk of sedation and psychomotor impairment • Avoid triggers including drugs such as NSAIDs, PCM, ACE inhibitors if history is suggestive of drug induced or exacerbated urticaria/ angioedema TREATMENT • Severe urticaria with respiratory distress- maintain airway; injectable Hydrocortisone and Pheniramine (Avil) may be required • Intra-muscular Adrenaline of 1:1000 dilution (1 mg in 1 mL), 0.2 to 0.5 mg (0.01 mg/kg in children; maximum dose: 0.3 mg) administered intramuscularly every 5 to 15 minutes if choking/respiratory distress/shock *",
+      "document_id": "ICMR_STW_urticaria_4326a434",
+      "guideline_title": "Urticaria",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_urticaria_4326a434",
+          "guideline_title": "Urticaria",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "ith long-acting, non-sedating antihistamines is not harmful • Non-sedating antihistamines (e.g. Cetirizine 10mg, Levocetirizine 5mg, Loratadine 10mg, or Fexofenadine 180mg once daily) mainstay of treatment. Dose can be increased 4-fold safely if needed • Long-term ﬁrst generation antihistamines e.g. Chlorphenamine, Hydroxyzine avoided if possible due to risk of sedation and psychomotor impairment • Avoid triggers including drugs such as NSAIDs, PCM, ACE inhibitors if history is suggestive of dru"
+        }
+      ],
+      "properties": {
+        "text": "ith long-acting, non-sedating antihistamines is not harmful • Non-sedating antihistamines (e.g. Cetirizine 10mg, Levocetirizine 5mg, Loratadine 10mg, or Fexofenadine 180mg once daily) mainstay of treatment. Dose can be increased 4-fold safely if needed • Long-term ﬁrst generation antihistamines e.g. Chlorphenamine, Hydroxyzine avoided if possible due to risk of sedation and psychomotor impairment • Avoid triggers including drugs such as NSAIDs, PCM, ACE inhibitors if history is suggestive of drug induced or exacerbated urticaria/ angioedema TREATMENT • Severe urticaria with respiratory distress- maintain airway; injectable Hydrocortisone and Pheniramine (Avil) may be required • Intra-muscular Adrenaline of 1:1000 dilution (1 mg in 1 mL), 0.2 to 0.5 mg (0.01 mg/kg in children; maximum dose: 0.3 mg) administered intramuscularly every 5 to 15 minutes if choking/respiratory distress/shock *",
+        "status": "extracted"
+      }
+    },
+    {
+      "id": "clinicalchunk:671b12149e59660180155053",
+      "label": "ClinicalChunk",
+      "name": "Angioedema with respiratory or laryngeal symptom requires emergency management -refer to higher center after vital stabilization; oral Prednisolone may be initiated to take care of biphasic response REFER TO A HIGHER CENTRE • Patients whose urticaria is difficult to control with antihistamines despite fourfold higher dosage than the licensed doses of Cetirizine, Levocetirizine or Fexofenadine • Patients with polypharmacy • Unusual urticaria e.g. long lasting lesions >24-48 hours with bruising • Associate angioedema that is unresponsive or presents with choking/ dyspnoea • Investigations not available First Line: 2nd generation non-sedating antihistamines Second Line: Increase dosage (upto fourfold) of 2nd generation antihistamines Refer to higher centre If symptoms persist after 2 weeks If symptoms persist after 2–4 further weeks TREATMENT OF URTICARIA/ANGIOEDEMA* AT PRIMARY CARE LEVEL Fi",
+      "document_id": "ICMR_STW_urticaria_4326a434",
+      "guideline_title": "Urticaria",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_urticaria_4326a434",
+          "guideline_title": "Urticaria",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Angioedema with respiratory or laryngeal symptom requires emergency management -refer to higher center after vital stabilization; oral Prednisolone may be initiated to take care of biphasic response REFER TO A HIGHER CENTRE • Patients whose urticaria is difﬁcult to control with antihistamines despite fourfold higher dosage than the licensed doses of Cetirizine, Levocetirizine or Fexofenadine • Patients with polypharmacy • Unusual urticaria e.g. long lasting lesions >24-48 hours with bruising • A"
+        }
+      ],
+      "properties": {
+        "text": "Angioedema with respiratory or laryngeal symptom requires emergency management -refer to higher center after vital stabilization; oral Prednisolone may be initiated to take care of biphasic response REFER TO A HIGHER CENTRE • Patients whose urticaria is difﬁcult to control with antihistamines despite fourfold higher dosage than the licensed doses of Cetirizine, Levocetirizine or Fexofenadine • Patients with polypharmacy • Unusual urticaria e.g. long lasting lesions >24-48 hours with bruising • Associate angioedema that is unresponsive or presents with choking/ dyspnoea • Investigations not available First Line: 2nd generation non-sedating antihistamines Second Line: Increase dosage (upto fourfold) of 2nd generation antihistamines Refer to higher centre If symptoms persist after 2 weeks If symptoms persist after 2–4 further weeks TREATMENT OF URTICARIA/ANGIOEDEMA* AT PRIMARY CARE LEVEL Fi",
+        "status": "extracted"
+      }
+    },
+    {
+      "id": "clinicalchunk:87bbddaeb8f3a53422bde120",
+      "label": "ClinicalChunk",
+      "name": "rst Line: 2nd generation antihistamines Second Line: Increase dosage (upto fourfold) of 2nd generation antihistamines If symptoms persist after 2 weeks If symptoms persist after 2–4 further weeks MANAGEMENT AT SECONDARY CARE LEVEL First Line: 2nd generation antihistamines Second Line: Increase dosage (upto fourfold) of 2nd generation antihistamines If symptoms persist after 2 weeks If symptoms persist after 2–4 further weeks MANAGEMENT AT TERTIARY CARE LEVEL Add third line on to second line: Cyclosporine A (3-5 mg/Kg) or Montelukast (10 mg HS) Short course (max 10 days) of corticosteroids (Prednisolone-0.3-0.5 mg/kg)# Third line: Add on to second line Omalizumab (300mg s/c every 4 weeks) or Cyclosporine A or Montelukast Short course (max 10 days) of corticosteroids # #Oral or injectable conticosteroids are generally not used, except in uncontrolled disease or with associated respiratory",
+      "document_id": "ICMR_STW_urticaria_4326a434",
+      "guideline_title": "Urticaria",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_urticaria_4326a434",
+          "guideline_title": "Urticaria",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "rst Line: 2nd generation antihistamines Second Line: Increase dosage (upto fourfold) of 2nd generation antihistamines If symptoms persist after 2 weeks If symptoms persist after 2–4 further weeks MANAGEMENT AT SECONDARY CARE LEVEL First Line: 2nd generation antihistamines Second Line: Increase dosage (upto fourfold) of 2nd generation antihistamines If symptoms persist after 2 weeks If symptoms persist after 2–4 further weeks MANAGEMENT AT TERTIARY CARE LEVEL Add third line on to second line: Cyc"
+        }
+      ],
+      "properties": {
+        "text": "rst Line: 2nd generation antihistamines Second Line: Increase dosage (upto fourfold) of 2nd generation antihistamines If symptoms persist after 2 weeks If symptoms persist after 2–4 further weeks MANAGEMENT AT SECONDARY CARE LEVEL First Line: 2nd generation antihistamines Second Line: Increase dosage (upto fourfold) of 2nd generation antihistamines If symptoms persist after 2 weeks If symptoms persist after 2–4 further weeks MANAGEMENT AT TERTIARY CARE LEVEL Add third line on to second line: Cyclosporine A (3-5 mg/Kg) or Montelukast (10 mg HS) Short course (max 10 days) of corticosteroids (Prednisolone-0.3-0.5 mg/kg)# Third line: Add on to second line Omalizumab (300mg s/c every 4 weeks) or Cyclosporine A or Montelukast Short course (max 10 days) of corticosteroids # #Oral or injectable conticosteroids are generally not used, except in uncontrolled disease or with associated respiratory",
+        "status": "extracted"
+      }
+    },
+    {
+      "id": "clinicalchunk:cd148c9a43452f859c9c328c",
+      "label": "ClinicalChunk",
+      "name": "symtoms INVESTIGATIONS URTICARIA URTICARIAL VASCULITIS DIFFERENTIAL DIAGNOSES OF URTICARIA",
+      "document_id": "ICMR_STW_urticaria_4326a434",
+      "guideline_title": "Urticaria",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_urticaria_4326a434",
+          "guideline_title": "Urticaria",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "symtoms INVESTIGATIONS URTICARIA URTICARIAL VASCULITIS DIFFERENTIAL DIAGNOSES OF URTICARIA"
+        }
+      ],
+      "properties": {
+        "text": "symtoms INVESTIGATIONS URTICARIA URTICARIAL VASCULITIS DIFFERENTIAL DIAGNOSES OF URTICARIA",
+        "status": "extracted"
+      }
+    },
+    {
+      "id": "icd10code:l50-9",
+      "label": "ICD10Code",
+      "name": "L50.9",
+      "document_id": "ICMR_STW_urticaria_4326a434",
+      "guideline_title": "Urticaria",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_urticaria_4326a434",
+          "guideline_title": "Urticaria",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "ICD-10-L50.9"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "symptom:swelling",
+      "label": "Symptom",
+      "name": "swelling",
+      "document_id": "ICMR_STW_urticaria_4326a434",
+      "guideline_title": "Urticaria",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_urticaria_4326a434",
+          "guideline_title": "Urticaria",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "A wheal- A sharply circumscribed superficial central swelling of"
+        },
+        {
+          "document_id": "ICMR_STW_urticaria_4326a434",
+          "guideline_title": "Urticaria",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "> Sudden, pronounced, erythematous or skin-colored swelling of"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "symptom:itching",
+      "label": "Symptom",
+      "name": "itching",
+      "document_id": "ICMR_STW_urticaria_4326a434",
+      "guideline_title": "Urticaria",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_urticaria_4326a434",
+          "guideline_title": "Urticaria",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "> Associated with itching / burning sensation and of fleeting"
+        },
+        {
+          "document_id": "ICMR_STW_urticaria_4326a434",
+          "guideline_title": "Urticaria",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "> Associated pain, rather than itching /resolution is slower and"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "symptom:fever",
+      "label": "Symptom",
+      "name": "fever",
+      "document_id": "ICMR_STW_urticaria_4326a434",
+      "guideline_title": "Urticaria",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_urticaria_4326a434",
+          "guideline_title": "Urticaria",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "± fever and arthralgia"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "symptom:joint-pain",
+      "label": "Symptom",
+      "name": "joint pain",
+      "document_id": "ICMR_STW_urticaria_4326a434",
+      "guideline_title": "Urticaria",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_urticaria_4326a434",
+          "guideline_title": "Urticaria",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "± fever and arthralgia"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "symptom:rash",
+      "label": "Symptom",
+      "name": "rash",
+      "document_id": "ICMR_STW_urticaria_4326a434",
+      "guideline_title": "Urticaria",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_urticaria_4326a434",
+          "guideline_title": "Urticaria",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Maculopapular drug/ viral rash"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "diagnostictest:biopsy",
+      "label": "DiagnosticTest",
+      "name": "biopsy",
+      "document_id": "ICMR_STW_urticaria_4326a434",
+      "guideline_title": "Urticaria",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_urticaria_4326a434",
+          "guideline_title": "Urticaria",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Skin biopsy may be indicated if other diagnoses are being suspected"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "diagnostictest:skin-biopsy-may-be-indicated-if-other-diagnoses-are-being-suspected",
+      "label": "DiagnosticTest",
+      "name": "Skin biopsy may be indicated if other diagnoses are being suspected",
+      "document_id": "ICMR_STW_urticaria_4326a434",
+      "guideline_title": "Urticaria",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_urticaria_4326a434",
+          "guideline_title": "Urticaria",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "• Skin biopsy may be indicated if other diagnoses are being suspected"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "diagnostictest:c4-and-c1-inhibitor-quantitation-to-detect-c1-inhibitor-deficiency-may",
+      "label": "DiagnosticTest",
+      "name": "C4 and C1 inhibitor quantitation to detect C1 inhibitor deficiency may",
+      "document_id": "ICMR_STW_urticaria_4326a434",
+      "guideline_title": "Urticaria",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_urticaria_4326a434",
+          "guideline_title": "Urticaria",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "• C4 and C1 inhibitor quantitation to detect C1 inhibitor deﬁciency may"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "diagnostictest:tests-for-current-or-past-viral",
+      "label": "DiagnosticTest",
+      "name": "Tests for current or past viral",
+      "document_id": "ICMR_STW_urticaria_4326a434",
+      "guideline_title": "Urticaria",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_urticaria_4326a434",
+          "guideline_title": "Urticaria",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "• Tests for current or past viral, bacterial or parasitic infections should"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "diagnostictest:bacterial-or-parasitic-infections-should",
+      "label": "DiagnosticTest",
+      "name": "bacterial or parasitic infections should",
+      "document_id": "ICMR_STW_urticaria_4326a434",
+      "guideline_title": "Urticaria",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_urticaria_4326a434",
+          "guideline_title": "Urticaria",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "• Tests for current or past viral, bacterial or parasitic infections should"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "diagnostictest:lab-tests-may-be-needed-if-patient-is-planned-for",
+      "label": "DiagnosticTest",
+      "name": "Lab tests may be needed if patient is planned for",
+      "document_id": "ICMR_STW_urticaria_4326a434",
+      "guideline_title": "Urticaria",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_urticaria_4326a434",
+          "guideline_title": "Urticaria",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "• Lab tests may be needed if patient is planned for"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "diagnostictest:certain-investigations-that-are-often-ordered",
+      "label": "DiagnosticTest",
+      "name": "Certain investigations that are often ordered",
+      "document_id": "ICMR_STW_urticaria_4326a434",
+      "guideline_title": "Urticaria",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_urticaria_4326a434",
+          "guideline_title": "Urticaria",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "• Certain investigations that are often ordered, but are of limited utility"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "diagnostictest:but-are-of-limited-utility",
+      "label": "DiagnosticTest",
+      "name": "but are of limited utility",
+      "document_id": "ICMR_STW_urticaria_4326a434",
+      "guideline_title": "Urticaria",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_urticaria_4326a434",
+          "guideline_title": "Urticaria",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "• Certain investigations that are often ordered, but are of limited utility"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "medication:cetirizine",
+      "label": "Medication",
+      "name": "cetirizine",
+      "document_id": "ICMR_STW_urticaria_4326a434",
+      "guideline_title": "Urticaria",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_urticaria_4326a434",
+          "guideline_title": "Urticaria",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Non-sedating antihistamines (e.g. Cetirizine 10mg, Levocetirizine 5mg,"
+        },
+        {
+          "document_id": "ICMR_STW_urticaria_4326a434",
+          "guideline_title": "Urticaria",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "doses of Cetirizine, Levocetirizine or"
+        }
+      ],
+      "properties": {
+        "dosage_mentions": [
+          "10mg",
+          "5mg"
+        ]
+      }
+    },
+    {
+      "id": "medication:fexofenadine",
+      "label": "Medication",
+      "name": "fexofenadine",
+      "document_id": "ICMR_STW_urticaria_4326a434",
+      "guideline_title": "Urticaria",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_urticaria_4326a434",
+          "guideline_title": "Urticaria",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Loratadine 10mg, or Fexofenadine 180mg once daily) mainstay of"
+        },
+        {
+          "document_id": "ICMR_STW_urticaria_4326a434",
+          "guideline_title": "Urticaria",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Fexofenadine"
+        }
+      ],
+      "properties": {
+        "dosage_mentions": [
+          "10mg",
+          "180mg once daily"
+        ]
+      }
+    },
+    {
+      "id": "clinicalfinding:respiratory-distress",
+      "label": "ClinicalFinding",
+      "name": "respiratory distress",
+      "document_id": "ICMR_STW_urticaria_4326a434",
+      "guideline_title": "Urticaria",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_urticaria_4326a434",
+          "guideline_title": "Urticaria",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Severe urticaria with respiratory distress-"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "treatment:severe-urticaria-with-respiratory-distress",
+      "label": "Treatment",
+      "name": "Severe urticaria with respiratory distress",
+      "document_id": "ICMR_STW_urticaria_4326a434",
+      "guideline_title": "Urticaria",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_urticaria_4326a434",
+          "guideline_title": "Urticaria",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "• Severe urticaria with respiratory distress-"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "medication:hydrocortisone",
+      "label": "Medication",
+      "name": "hydrocortisone",
+      "document_id": "ICMR_STW_urticaria_4326a434",
+      "guideline_title": "Urticaria",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_urticaria_4326a434",
+          "guideline_title": "Urticaria",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "maintain airway; injectable Hydrocortisone"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "recommendation:226bc7e07a94c1a956eb2098",
+      "label": "Recommendation",
+      "name": "maintain airway; injectable Hydrocortisone",
+      "document_id": "ICMR_STW_urticaria_4326a434",
+      "guideline_title": "Urticaria",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_urticaria_4326a434",
+          "guideline_title": "Urticaria",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "maintain airway; injectable  Hydrocortisone"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "medication:adrenaline",
+      "label": "Medication",
+      "name": "adrenaline",
+      "document_id": "ICMR_STW_urticaria_4326a434",
+      "guideline_title": "Urticaria",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_urticaria_4326a434",
+          "guideline_title": "Urticaria",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Intra-muscular Adrenaline of 1:1000 dilution"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "clinicalfinding:shock",
+      "label": "ClinicalFinding",
+      "name": "shock",
+      "document_id": "ICMR_STW_urticaria_4326a434",
+      "guideline_title": "Urticaria",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_urticaria_4326a434",
+          "guideline_title": "Urticaria",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "distress/shock"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "treatment:angioedema-with-respiratory-or-laryngeal",
+      "label": "Treatment",
+      "name": "Angioedema with respiratory or laryngeal",
+      "document_id": "ICMR_STW_urticaria_4326a434",
+      "guideline_title": "Urticaria",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_urticaria_4326a434",
+          "guideline_title": "Urticaria",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "* Angioedema with respiratory or laryngeal"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "recommendation:f95b27d179007d6f1c1a5051",
+      "label": "Recommendation",
+      "name": "management -refer to higher center after",
+      "document_id": "ICMR_STW_urticaria_4326a434",
+      "guideline_title": "Urticaria",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_urticaria_4326a434",
+          "guideline_title": "Urticaria",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "management -refer to higher center after"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "medication:prednisolone",
+      "label": "Medication",
+      "name": "prednisolone",
+      "document_id": "ICMR_STW_urticaria_4326a434",
+      "guideline_title": "Urticaria",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_urticaria_4326a434",
+          "guideline_title": "Urticaria",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "vital stabilization; oral Prednisolone may"
+        },
+        {
+          "document_id": "ICMR_STW_urticaria_4326a434",
+          "guideline_title": "Urticaria",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "(Prednisolone-0.3-0.5 mg/kg)#"
+        }
+      ],
+      "properties": {
+        "dosage_mentions": [
+          "0.5 mg/kg"
+        ]
+      }
+    },
+    {
+      "id": "treatment:patients-whose-urticaria-is-difficult-to",
+      "label": "Treatment",
+      "name": "Patients whose urticaria is difficult to",
+      "document_id": "ICMR_STW_urticaria_4326a434",
+      "guideline_title": "Urticaria",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_urticaria_4326a434",
+          "guideline_title": "Urticaria",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "• Patients whose urticaria is difﬁcult to"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "treatment:patients-with-polypharmacy",
+      "label": "Treatment",
+      "name": "Patients with polypharmacy",
+      "document_id": "ICMR_STW_urticaria_4326a434",
+      "guideline_title": "Urticaria",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_urticaria_4326a434",
+          "guideline_title": "Urticaria",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "• Patients with polypharmacy"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "treatment:unusual-urticaria-e-g-long-lasting-lesions",
+      "label": "Treatment",
+      "name": "Unusual urticaria e.g. long lasting lesions",
+      "document_id": "ICMR_STW_urticaria_4326a434",
+      "guideline_title": "Urticaria",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_urticaria_4326a434",
+          "guideline_title": "Urticaria",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "• Unusual urticaria e.g. long lasting lesions"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "treatment:associate-angioedema-that-is",
+      "label": "Treatment",
+      "name": "Associate angioedema that is",
+      "document_id": "ICMR_STW_urticaria_4326a434",
+      "guideline_title": "Urticaria",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_urticaria_4326a434",
+          "guideline_title": "Urticaria",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "• Associate angioedema that is"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "symptom:shortness-of-breath",
+      "label": "Symptom",
+      "name": "shortness of breath",
+      "document_id": "ICMR_STW_urticaria_4326a434",
+      "guideline_title": "Urticaria",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_urticaria_4326a434",
+          "guideline_title": "Urticaria",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "dyspnoea"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "treatment:investigations-not-available",
+      "label": "Treatment",
+      "name": "Investigations not available",
+      "document_id": "ICMR_STW_urticaria_4326a434",
+      "guideline_title": "Urticaria",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_urticaria_4326a434",
+          "guideline_title": "Urticaria",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "• Investigations not available"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "referralcriteria:management-refer-to-higher-center-after",
+      "label": "ReferralCriteria",
+      "name": "management -refer to higher center after",
+      "document_id": "ICMR_STW_urticaria_4326a434",
+      "guideline_title": "Urticaria",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_urticaria_4326a434",
+          "guideline_title": "Urticaria",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "management -refer to higher center after"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "referralcriteria:refer-to-a-higher-centre",
+      "label": "ReferralCriteria",
+      "name": "REFER TO A HIGHER CENTRE",
+      "document_id": "ICMR_STW_urticaria_4326a434",
+      "guideline_title": "Urticaria",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_urticaria_4326a434",
+          "guideline_title": "Urticaria",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "REFER TO A HIGHER CENTRE"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "referralcriteria:refer-to-higher-centre",
+      "label": "ReferralCriteria",
+      "name": "Refer to higher centre",
+      "document_id": "ICMR_STW_urticaria_4326a434",
+      "guideline_title": "Urticaria",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_urticaria_4326a434",
+          "guideline_title": "Urticaria",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Refer to higher centre"
+        }
+      ],
+      "properties": {}
+    }
+  ],
+  "relationships": [
+    {
+      "id": "65c9d72ce22063f189c13fe7714e6e555c4cbad98516e9be79b1d9b924356bb5",
+      "type": "PUBLISHED_BY",
+      "source_id": "guideline:urticaria",
+      "source_label": "Guideline",
+      "target_id": "organization:department-of-health-research",
+      "target_label": "Organization",
+      "document_id": "ICMR_STW_urticaria_4326a434",
+      "guideline_title": "Urticaria",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_urticaria_4326a434",
+        "guideline_title": "Urticaria",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Department of Health Research"
+      },
+      "source_text": "Department of Health Research"
+    },
+    {
+      "id": "16a9ea7ec06965bc01a775a2526110647d15ca3d74ce37196bd456973ee91197",
+      "type": "PART_OF_GUIDELINE",
+      "source_id": "workflow:urticaria-and-angioedema",
+      "source_label": "Workflow",
+      "target_id": "guideline:urticaria",
+      "target_label": "Guideline",
+      "document_id": "ICMR_STW_urticaria_4326a434",
+      "guideline_title": "Urticaria",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_urticaria_4326a434",
+        "guideline_title": "Urticaria",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "URTICARIA AND ANGIOEDEMA"
+      },
+      "source_text": "URTICARIA AND ANGIOEDEMA"
+    },
+    {
+      "id": "61c6eabc0924331d22826b38b1772aa709b5e6e28ee70e11e74aa252ddce28ea",
+      "type": "MENTIONS",
+      "source_id": "workflow:urticaria-and-angioedema",
+      "source_label": "Workflow",
+      "target_id": "disease:urticaria-and-angioedema",
+      "target_label": "Disease",
+      "document_id": "ICMR_STW_urticaria_4326a434",
+      "guideline_title": "Urticaria",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_urticaria_4326a434",
+        "guideline_title": "Urticaria",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "URTICARIA AND ANGIOEDEMA"
+      },
+      "source_text": "URTICARIA AND ANGIOEDEMA"
+    },
+    {
+      "id": "9621644649016666b7917541c1706b44490f8e2a46122b81c6a38e655879b219",
+      "type": "HAS_SECTION",
+      "source_id": "workflow:urticaria-and-angioedema",
+      "source_label": "Workflow",
+      "target_id": "section:urticaria-and-angioedema-clinical-findings",
+      "target_label": "Section",
+      "document_id": "ICMR_STW_urticaria_4326a434",
+      "guideline_title": "Urticaria",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_urticaria_4326a434",
+        "guideline_title": "Urticaria",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "EXAMINATION"
+      },
+      "source_text": "EXAMINATION"
+    },
+    {
+      "id": "1a21e371ddf9b44c7dc4b6bd713d58423666ecae0e05710b4e8c851917e1bed5",
+      "type": "HAS_SECTION",
+      "source_id": "workflow:urticaria-and-angioedema",
+      "source_label": "Workflow",
+      "target_id": "section:urticaria-and-angioedema-investigations",
+      "target_label": "Section",
+      "document_id": "ICMR_STW_urticaria_4326a434",
+      "guideline_title": "Urticaria",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_urticaria_4326a434",
+        "guideline_title": "Urticaria",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "INVESTIGATIONS"
+      },
+      "source_text": "INVESTIGATIONS"
+    },
+    {
+      "id": "826d958328643ba22b83d3d1eae5ebce214d430aea822cbc5c461ffa3d3bba5c",
+      "type": "HAS_SECTION",
+      "source_id": "workflow:urticaria-and-angioedema",
+      "source_label": "Workflow",
+      "target_id": "section:urticaria-and-angioedema-treatment",
+      "target_label": "Section",
+      "document_id": "ICMR_STW_urticaria_4326a434",
+      "guideline_title": "Urticaria",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_urticaria_4326a434",
+        "guideline_title": "Urticaria",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "TREATMENT"
+      },
+      "source_text": "TREATMENT"
+    },
+    {
+      "id": "aca5723176ccfe0c4ec5afaa2b07f3a8c380f8d96c3cb876f74b89880ae1adbd",
+      "type": "HAS_CHUNK",
+      "source_id": "workflow:urticaria-and-angioedema",
+      "source_label": "Workflow",
+      "target_id": "clinicalchunk:a7706f512420206eb6e8ca38",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_urticaria_4326a434",
+      "guideline_title": "Urticaria",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_urticaria_4326a434",
+        "guideline_title": "Urticaria",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "July/ 2022 Department of Health Research Ministry of Health and Family Welfare, Government of India Standard Treatment Workﬂow (STW) URTICARIA AND ANGIOEDEMA ICD-10-L50.9 This STW has been prepared by national experts of India with feasibility considerations for various levels of healthcare system in the country. These broad guidelines are advisory, and are based on expert opinions and available scientiﬁc evidence. There may be variations in the management of an individual patient based on his/h"
+      },
+      "source_text": "July/ 2022 Department of Health Research Ministry of Health and Family Welfare, Government of India Standard Treatment Workﬂow (STW) URTICARIA AND ANGIOEDEMA ICD-10-L50.9 This STW has been prepared by national experts of India with feasibility considerations for various levels of healthcare system in the country. These broad guidelines are advisory, and are based on expert opinions and available scientiﬁc evidence. There may be variations in the management of an individual patient based on his/h"
+    },
+    {
+      "id": "dae154ed73a5db2f2eed20e2751663c53489632b6fb10b927f9225493d419f4f",
+      "type": "HAS_CHUNK",
+      "source_id": "workflow:urticaria-and-angioedema",
+      "source_label": "Workflow",
+      "target_id": "clinicalchunk:45f0335de75374beed82ce90",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_urticaria_4326a434",
+      "guideline_title": "Urticaria",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_urticaria_4326a434",
+        "guideline_title": "Urticaria",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "als, angioedema, or both • A wheal- A sharply circumscribed superﬁcial central swelling of variable size and shape, surrounded by reﬂex erythema > Associated with itching / burning sensation and of ﬂeeting nature- resolves within 1–24 hours > Chronic urticaria implies duration for more than 6 weeks • Angioedema > Sudden, pronounced, erythematous or skin-colored swelling of lower dermis and subcutis with frequent involvement of mucous membranes > Associated pain, rather than itching /resolution i"
+      },
+      "source_text": "als, angioedema, or both • A wheal- A sharply circumscribed superﬁcial central swelling of variable size and shape, surrounded by reﬂex erythema > Associated with itching / burning sensation and of ﬂeeting nature- resolves within 1–24 hours > Chronic urticaria implies duration for more than 6 weeks • Angioedema > Sudden, pronounced, erythematous or skin-colored swelling of lower dermis and subcutis with frequent involvement of mucous membranes > Associated pain, rather than itching /resolution i"
+    },
+    {
+      "id": "838d8cb366b104cc719adff274f9b6b33fb0778c19b6ef3b2ffb9037ced233d7",
+      "type": "HAS_CHUNK",
+      "source_id": "workflow:urticaria-and-angioedema",
+      "source_label": "Workflow",
+      "target_id": "clinicalchunk:17696ad2fdadd8dc44e6477c",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_urticaria_4326a434",
+      "guideline_title": "Urticaria",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_urticaria_4326a434",
+        "guideline_title": "Urticaria",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "The lesions are non-scaly but show an intense erythema and a trailing clearing region in older areas which may lead to a target conﬁguration in expanding plaques • Drug history • Correlation with food • Correlation with menses • Smoking • Work proﬁle • Hobbies • Stress • Quality of life impact • Response to therapy HISTORY Chronic spontaneous EXAMINATION URTICARIA-CLINICAL APPEARANCE CLASSIFICATION OF CHRONIC URTICARIA SUBTYPES (presenting with wheals, angioedema, or both) Inducible (mostly phys"
+      },
+      "source_text": "The lesions are non-scaly but show an intense erythema and a trailing clearing region in older areas which may lead to a target conﬁguration in expanding plaques • Drug history • Correlation with food • Correlation with menses • Smoking • Work proﬁle • Hobbies • Stress • Quality of life impact • Response to therapy HISTORY Chronic spontaneous EXAMINATION URTICARIA-CLINICAL APPEARANCE CLASSIFICATION OF CHRONIC URTICARIA SUBTYPES (presenting with wheals, angioedema, or both) Inducible (mostly phys"
+    },
+    {
+      "id": "5aab4a2e0849661ca71d7dbc2a69aef228cc39795384f695b43e28f1be57ff5c",
+      "type": "HAS_CHUNK",
+      "source_id": "section:urticaria-and-angioedema-clinical-findings",
+      "source_label": "Section",
+      "target_id": "clinicalchunk:17696ad2fdadd8dc44e6477c",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_urticaria_4326a434",
+      "guideline_title": "Urticaria",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_urticaria_4326a434",
+        "guideline_title": "Urticaria",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "The lesions are non-scaly but show an intense erythema and a trailing clearing region in older areas which may lead to a target conﬁguration in expanding plaques • Drug history • Correlation with food • Correlation with menses • Smoking • Work proﬁle • Hobbies • Stress • Quality of life impact • Response to therapy HISTORY Chronic spontaneous EXAMINATION URTICARIA-CLINICAL APPEARANCE CLASSIFICATION OF CHRONIC URTICARIA SUBTYPES (presenting with wheals, angioedema, or both) Inducible (mostly phys"
+      },
+      "source_text": "The lesions are non-scaly but show an intense erythema and a trailing clearing region in older areas which may lead to a target conﬁguration in expanding plaques • Drug history • Correlation with food • Correlation with menses • Smoking • Work proﬁle • Hobbies • Stress • Quality of life impact • Response to therapy HISTORY Chronic spontaneous EXAMINATION URTICARIA-CLINICAL APPEARANCE CLASSIFICATION OF CHRONIC URTICARIA SUBTYPES (presenting with wheals, angioedema, or both) Inducible (mostly phys"
+    },
+    {
+      "id": "276d7fdb2de162000dd9c31e123c7e450abaf04683741851a7661280bbd20310",
+      "type": "HAS_CHUNK",
+      "source_id": "section:urticaria-and-angioedema-clinical-findings",
+      "source_label": "Section",
+      "target_id": "clinicalchunk:ffa40670d0b992be2d15f6f0",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_urticaria_4326a434",
+      "guideline_title": "Urticaria",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_urticaria_4326a434",
+        "guideline_title": "Urticaria",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "pemphigoid • Maculopapular drug/ viral rash INVESTIGATIONS Generally, no investigations are needed to conﬁrm the diagnosis • Skin biopsy may be indicated if other diagnoses are being suspected • C4 and C1 inhibitor quantitation to detect C1 inhibitor deﬁciency may be done in suspected hereditary angioedema (Angioedema without urticaria) • Tests for current or past viral, bacterial or parasitic infections should be guided by history and clinical ﬁndings • Lab tests may be needed if patient is pla"
+      },
+      "source_text": "pemphigoid • Maculopapular drug/ viral rash INVESTIGATIONS Generally, no investigations are needed to conﬁrm the diagnosis • Skin biopsy may be indicated if other diagnoses are being suspected • C4 and C1 inhibitor quantitation to detect C1 inhibitor deﬁciency may be done in suspected hereditary angioedema (Angioedema without urticaria) • Tests for current or past viral, bacterial or parasitic infections should be guided by history and clinical ﬁndings • Lab tests may be needed if patient is pla"
+    },
+    {
+      "id": "73615ee719bdfc4954cf8396af71c65edb8a6405497ce1d096f6a43108a3911a",
+      "type": "HAS_CHUNK",
+      "source_id": "section:urticaria-and-angioedema-investigations",
+      "source_label": "Section",
+      "target_id": "clinicalchunk:ffa40670d0b992be2d15f6f0",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_urticaria_4326a434",
+      "guideline_title": "Urticaria",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_urticaria_4326a434",
+        "guideline_title": "Urticaria",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "pemphigoid • Maculopapular drug/ viral rash INVESTIGATIONS Generally, no investigations are needed to conﬁrm the diagnosis • Skin biopsy may be indicated if other diagnoses are being suspected • C4 and C1 inhibitor quantitation to detect C1 inhibitor deﬁciency may be done in suspected hereditary angioedema (Angioedema without urticaria) • Tests for current or past viral, bacterial or parasitic infections should be guided by history and clinical ﬁndings • Lab tests may be needed if patient is pla"
+      },
+      "source_text": "pemphigoid • Maculopapular drug/ viral rash INVESTIGATIONS Generally, no investigations are needed to conﬁrm the diagnosis • Skin biopsy may be indicated if other diagnoses are being suspected • C4 and C1 inhibitor quantitation to detect C1 inhibitor deﬁciency may be done in suspected hereditary angioedema (Angioedema without urticaria) • Tests for current or past viral, bacterial or parasitic infections should be guided by history and clinical ﬁndings • Lab tests may be needed if patient is pla"
+    },
+    {
+      "id": "7478845e1d70fd4a4bc279229585b19973d14042b309914f63588fe2858662f5",
+      "type": "HAS_CHUNK",
+      "source_id": "section:urticaria-and-angioedema-investigations",
+      "source_label": "Section",
+      "target_id": "clinicalchunk:7e2189cd9e956c731c95e00e",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_urticaria_4326a434",
+      "guideline_title": "Urticaria",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_urticaria_4326a434",
+        "guideline_title": "Urticaria",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "ith long-acting, non-sedating antihistamines is not harmful • Non-sedating antihistamines (e.g. Cetirizine 10mg, Levocetirizine 5mg, Loratadine 10mg, or Fexofenadine 180mg once daily) mainstay of treatment. Dose can be increased 4-fold safely if needed • Long-term ﬁrst generation antihistamines e.g. Chlorphenamine, Hydroxyzine avoided if possible due to risk of sedation and psychomotor impairment • Avoid triggers including drugs such as NSAIDs, PCM, ACE inhibitors if history is suggestive of dru"
+      },
+      "source_text": "ith long-acting, non-sedating antihistamines is not harmful • Non-sedating antihistamines (e.g. Cetirizine 10mg, Levocetirizine 5mg, Loratadine 10mg, or Fexofenadine 180mg once daily) mainstay of treatment. Dose can be increased 4-fold safely if needed • Long-term ﬁrst generation antihistamines e.g. Chlorphenamine, Hydroxyzine avoided if possible due to risk of sedation and psychomotor impairment • Avoid triggers including drugs such as NSAIDs, PCM, ACE inhibitors if history is suggestive of dru"
+    },
+    {
+      "id": "5957a8b628b2d7bdc8292ece81bb0751a29258fa82dc32109f7de5e0fbb21bc3",
+      "type": "HAS_CHUNK",
+      "source_id": "section:urticaria-and-angioedema-treatment",
+      "source_label": "Section",
+      "target_id": "clinicalchunk:7e2189cd9e956c731c95e00e",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_urticaria_4326a434",
+      "guideline_title": "Urticaria",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_urticaria_4326a434",
+        "guideline_title": "Urticaria",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "ith long-acting, non-sedating antihistamines is not harmful • Non-sedating antihistamines (e.g. Cetirizine 10mg, Levocetirizine 5mg, Loratadine 10mg, or Fexofenadine 180mg once daily) mainstay of treatment. Dose can be increased 4-fold safely if needed • Long-term ﬁrst generation antihistamines e.g. Chlorphenamine, Hydroxyzine avoided if possible due to risk of sedation and psychomotor impairment • Avoid triggers including drugs such as NSAIDs, PCM, ACE inhibitors if history is suggestive of dru"
+      },
+      "source_text": "ith long-acting, non-sedating antihistamines is not harmful • Non-sedating antihistamines (e.g. Cetirizine 10mg, Levocetirizine 5mg, Loratadine 10mg, or Fexofenadine 180mg once daily) mainstay of treatment. Dose can be increased 4-fold safely if needed • Long-term ﬁrst generation antihistamines e.g. Chlorphenamine, Hydroxyzine avoided if possible due to risk of sedation and psychomotor impairment • Avoid triggers including drugs such as NSAIDs, PCM, ACE inhibitors if history is suggestive of dru"
+    },
+    {
+      "id": "bb3a35ce3a818c81783968125ea05735408eef4e64123e16fb08150457ba5dff",
+      "type": "HAS_CHUNK",
+      "source_id": "section:urticaria-and-angioedema-treatment",
+      "source_label": "Section",
+      "target_id": "clinicalchunk:671b12149e59660180155053",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_urticaria_4326a434",
+      "guideline_title": "Urticaria",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_urticaria_4326a434",
+        "guideline_title": "Urticaria",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Angioedema with respiratory or laryngeal symptom requires emergency management -refer to higher center after vital stabilization; oral Prednisolone may be initiated to take care of biphasic response REFER TO A HIGHER CENTRE • Patients whose urticaria is difﬁcult to control with antihistamines despite fourfold higher dosage than the licensed doses of Cetirizine, Levocetirizine or Fexofenadine • Patients with polypharmacy • Unusual urticaria e.g. long lasting lesions >24-48 hours with bruising • A"
+      },
+      "source_text": "Angioedema with respiratory or laryngeal symptom requires emergency management -refer to higher center after vital stabilization; oral Prednisolone may be initiated to take care of biphasic response REFER TO A HIGHER CENTRE • Patients whose urticaria is difﬁcult to control with antihistamines despite fourfold higher dosage than the licensed doses of Cetirizine, Levocetirizine or Fexofenadine • Patients with polypharmacy • Unusual urticaria e.g. long lasting lesions >24-48 hours with bruising • A"
+    },
+    {
+      "id": "dae8961bba00f0d91e98bb031a9669315c032d5d1ab938d9fddfc88620182cca",
+      "type": "HAS_CHUNK",
+      "source_id": "section:urticaria-and-angioedema-treatment",
+      "source_label": "Section",
+      "target_id": "clinicalchunk:87bbddaeb8f3a53422bde120",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_urticaria_4326a434",
+      "guideline_title": "Urticaria",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_urticaria_4326a434",
+        "guideline_title": "Urticaria",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "rst Line: 2nd generation antihistamines Second Line: Increase dosage (upto fourfold) of 2nd generation antihistamines If symptoms persist after 2 weeks If symptoms persist after 2–4 further weeks MANAGEMENT AT SECONDARY CARE LEVEL First Line: 2nd generation antihistamines Second Line: Increase dosage (upto fourfold) of 2nd generation antihistamines If symptoms persist after 2 weeks If symptoms persist after 2–4 further weeks MANAGEMENT AT TERTIARY CARE LEVEL Add third line on to second line: Cyc"
+      },
+      "source_text": "rst Line: 2nd generation antihistamines Second Line: Increase dosage (upto fourfold) of 2nd generation antihistamines If symptoms persist after 2 weeks If symptoms persist after 2–4 further weeks MANAGEMENT AT SECONDARY CARE LEVEL First Line: 2nd generation antihistamines Second Line: Increase dosage (upto fourfold) of 2nd generation antihistamines If symptoms persist after 2 weeks If symptoms persist after 2–4 further weeks MANAGEMENT AT TERTIARY CARE LEVEL Add third line on to second line: Cyc"
+    },
+    {
+      "id": "83802822d9f0fc8e288a4e8cd0c031f7b8b20a35ce18eaad49199127fd29d8b1",
+      "type": "HAS_CHUNK",
+      "source_id": "section:urticaria-and-angioedema-treatment",
+      "source_label": "Section",
+      "target_id": "clinicalchunk:cd148c9a43452f859c9c328c",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_urticaria_4326a434",
+      "guideline_title": "Urticaria",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_urticaria_4326a434",
+        "guideline_title": "Urticaria",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "symtoms INVESTIGATIONS URTICARIA URTICARIAL VASCULITIS DIFFERENTIAL DIAGNOSES OF URTICARIA"
+      },
+      "source_text": "symtoms INVESTIGATIONS URTICARIA URTICARIAL VASCULITIS DIFFERENTIAL DIAGNOSES OF URTICARIA"
+    },
+    {
+      "id": "8d3741b3607b7d8324e14c1d6da35f945cd0c9c90bd8fa68924a659df514fdb5",
+      "type": "HAS_CHUNK",
+      "source_id": "section:urticaria-and-angioedema-investigations",
+      "source_label": "Section",
+      "target_id": "clinicalchunk:cd148c9a43452f859c9c328c",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_urticaria_4326a434",
+      "guideline_title": "Urticaria",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_urticaria_4326a434",
+        "guideline_title": "Urticaria",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "symtoms INVESTIGATIONS URTICARIA URTICARIAL VASCULITIS DIFFERENTIAL DIAGNOSES OF URTICARIA"
+      },
+      "source_text": "symtoms INVESTIGATIONS URTICARIA URTICARIAL VASCULITIS DIFFERENTIAL DIAGNOSES OF URTICARIA"
+    },
+    {
+      "id": "48c68bb418c97a9f70a2b00c92055af6daad015ce6c5142da35a6b01cee4780f",
+      "type": "SUPPORTED_BY",
+      "source_id": "icd10code:l50-9",
+      "source_label": "ICD10Code",
+      "target_id": "clinicalchunk:a7706f512420206eb6e8ca38",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_urticaria_4326a434",
+      "guideline_title": "Urticaria",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_urticaria_4326a434",
+        "guideline_title": "Urticaria",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "ICD-10-L50.9"
+      },
+      "source_text": "ICD-10-L50.9"
+    },
+    {
+      "id": "0fd46d38b4446d0a747b0f4e8b14f411e73529970f8b89ed999a1c821e5e7def",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:a7706f512420206eb6e8ca38",
+      "source_label": "ClinicalChunk",
+      "target_id": "icd10code:l50-9",
+      "target_label": "ICD10Code",
+      "document_id": "ICMR_STW_urticaria_4326a434",
+      "guideline_title": "Urticaria",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_urticaria_4326a434",
+        "guideline_title": "Urticaria",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "ICD-10-L50.9"
+      },
+      "source_text": "ICD-10-L50.9"
+    },
+    {
+      "id": "86b7a937778bcb0e7bf4855d8f5607a3c1180fd4e7c46dd1bd27e2a02ec9b7ad",
+      "type": "MENTIONS",
+      "source_id": "disease:urticaria-and-angioedema",
+      "source_label": "Disease",
+      "target_id": "icd10code:l50-9",
+      "target_label": "ICD10Code",
+      "document_id": "ICMR_STW_urticaria_4326a434",
+      "guideline_title": "Urticaria",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_urticaria_4326a434",
+        "guideline_title": "Urticaria",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "ICD-10-L50.9"
+      },
+      "source_text": "ICD-10-L50.9"
+    },
+    {
+      "id": "f5f1ea8c24202f2ccc3c7615561994b60e625cd572369b1256a651a0bf041a5c",
+      "type": "SUPPORTED_BY",
+      "source_id": "symptom:swelling",
+      "source_label": "Symptom",
+      "target_id": "clinicalchunk:45f0335de75374beed82ce90",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_urticaria_4326a434",
+      "guideline_title": "Urticaria",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_urticaria_4326a434",
+        "guideline_title": "Urticaria",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "A wheal- A sharply circumscribed superficial central swelling of"
+      },
+      "source_text": "A wheal- A sharply circumscribed superficial central swelling of"
+    },
+    {
+      "id": "755d6472bce9d81ad8bd805c3ac7880fe6b2f5c4ea8ffaafe06dd746bf46ea68",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:45f0335de75374beed82ce90",
+      "source_label": "ClinicalChunk",
+      "target_id": "symptom:swelling",
+      "target_label": "Symptom",
+      "document_id": "ICMR_STW_urticaria_4326a434",
+      "guideline_title": "Urticaria",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_urticaria_4326a434",
+        "guideline_title": "Urticaria",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "A wheal- A sharply circumscribed superficial central swelling of"
+      },
+      "source_text": "A wheal- A sharply circumscribed superficial central swelling of"
+    },
+    {
+      "id": "11d1fb8798f0f18034323c0476abfeab169943cffde9882ba864dc72ac8bdf48",
+      "type": "HAS_SYMPTOM",
+      "source_id": "disease:urticaria-and-angioedema",
+      "source_label": "Disease",
+      "target_id": "symptom:swelling",
+      "target_label": "Symptom",
+      "document_id": "ICMR_STW_urticaria_4326a434",
+      "guideline_title": "Urticaria",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_urticaria_4326a434",
+        "guideline_title": "Urticaria",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "A wheal- A sharply circumscribed superficial central swelling of"
+      },
+      "source_text": "A wheal- A sharply circumscribed superficial central swelling of"
+    },
+    {
+      "id": "9b1c806475fd4a52b8d568216c66562cbd03a687eb368ac75360f8adac5b8388",
+      "type": "SUPPORTED_BY",
+      "source_id": "symptom:itching",
+      "source_label": "Symptom",
+      "target_id": "clinicalchunk:45f0335de75374beed82ce90",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_urticaria_4326a434",
+      "guideline_title": "Urticaria",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_urticaria_4326a434",
+        "guideline_title": "Urticaria",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "> Associated with itching / burning sensation and of fleeting"
+      },
+      "source_text": "> Associated with itching / burning sensation and of fleeting"
+    },
+    {
+      "id": "6ea9d4142710938b8f8ba6fc0129e4b22ffa73ffa6878c21eaa27798844d7178",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:45f0335de75374beed82ce90",
+      "source_label": "ClinicalChunk",
+      "target_id": "symptom:itching",
+      "target_label": "Symptom",
+      "document_id": "ICMR_STW_urticaria_4326a434",
+      "guideline_title": "Urticaria",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_urticaria_4326a434",
+        "guideline_title": "Urticaria",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "> Associated with itching / burning sensation and of fleeting"
+      },
+      "source_text": "> Associated with itching / burning sensation and of fleeting"
+    },
+    {
+      "id": "0129d0b581753c92b29d57efcb0f445b8d9cae516b506e75a53fb2c8f68f4f2a",
+      "type": "HAS_SYMPTOM",
+      "source_id": "disease:urticaria-and-angioedema",
+      "source_label": "Disease",
+      "target_id": "symptom:itching",
+      "target_label": "Symptom",
+      "document_id": "ICMR_STW_urticaria_4326a434",
+      "guideline_title": "Urticaria",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_urticaria_4326a434",
+        "guideline_title": "Urticaria",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "> Associated with itching / burning sensation and of fleeting"
+      },
+      "source_text": "> Associated with itching / burning sensation and of fleeting"
+    },
+    {
+      "id": "e619cf6da883b11055a36308d71602c4672fc1d039480da04d15b6fd1a0b3539",
+      "type": "SUPPORTED_BY",
+      "source_id": "symptom:fever",
+      "source_label": "Symptom",
+      "target_id": "clinicalchunk:17696ad2fdadd8dc44e6477c",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_urticaria_4326a434",
+      "guideline_title": "Urticaria",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_urticaria_4326a434",
+        "guideline_title": "Urticaria",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "± fever and arthralgia"
+      },
+      "source_text": "± fever and arthralgia"
+    },
+    {
+      "id": "cecb71c00f60a44019c9667a2a98470059b6e65e7518df0bfbf3f76b99261c7f",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:17696ad2fdadd8dc44e6477c",
+      "source_label": "ClinicalChunk",
+      "target_id": "symptom:fever",
+      "target_label": "Symptom",
+      "document_id": "ICMR_STW_urticaria_4326a434",
+      "guideline_title": "Urticaria",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_urticaria_4326a434",
+        "guideline_title": "Urticaria",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "± fever and arthralgia"
+      },
+      "source_text": "± fever and arthralgia"
+    },
+    {
+      "id": "04ac738b3dde8579896aa4d998f7fea9997791b0d6a05fa523910f4042a1c1e2",
+      "type": "HAS_SYMPTOM",
+      "source_id": "disease:urticaria-and-angioedema",
+      "source_label": "Disease",
+      "target_id": "symptom:fever",
+      "target_label": "Symptom",
+      "document_id": "ICMR_STW_urticaria_4326a434",
+      "guideline_title": "Urticaria",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_urticaria_4326a434",
+        "guideline_title": "Urticaria",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "± fever and arthralgia"
+      },
+      "source_text": "± fever and arthralgia"
+    },
+    {
+      "id": "b62f4775e7d099c613e7f9500374ae3045f56d037f0d221bc13ac02c688a940e",
+      "type": "SUPPORTED_BY",
+      "source_id": "symptom:joint-pain",
+      "source_label": "Symptom",
+      "target_id": "clinicalchunk:17696ad2fdadd8dc44e6477c",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_urticaria_4326a434",
+      "guideline_title": "Urticaria",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_urticaria_4326a434",
+        "guideline_title": "Urticaria",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "± fever and arthralgia"
+      },
+      "source_text": "± fever and arthralgia"
+    },
+    {
+      "id": "0fed9b4f76136eb011db0a9dc248e066ca85280bd2e543ce641a51559ef7b7db",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:17696ad2fdadd8dc44e6477c",
+      "source_label": "ClinicalChunk",
+      "target_id": "symptom:joint-pain",
+      "target_label": "Symptom",
+      "document_id": "ICMR_STW_urticaria_4326a434",
+      "guideline_title": "Urticaria",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_urticaria_4326a434",
+        "guideline_title": "Urticaria",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "± fever and arthralgia"
+      },
+      "source_text": "± fever and arthralgia"
+    },
+    {
+      "id": "011018c885556fd42cbec15ed179b4f20042f942ab35b0fc67caaa07b4b56eb0",
+      "type": "HAS_SYMPTOM",
+      "source_id": "disease:urticaria-and-angioedema",
+      "source_label": "Disease",
+      "target_id": "symptom:joint-pain",
+      "target_label": "Symptom",
+      "document_id": "ICMR_STW_urticaria_4326a434",
+      "guideline_title": "Urticaria",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_urticaria_4326a434",
+        "guideline_title": "Urticaria",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "± fever and arthralgia"
+      },
+      "source_text": "± fever and arthralgia"
+    },
+    {
+      "id": "ded323624b6d116a2cbb33cbc5149ae2f0bdfcfcae021eeb5c1e719c40c3440b",
+      "type": "SUPPORTED_BY",
+      "source_id": "symptom:rash",
+      "source_label": "Symptom",
+      "target_id": "clinicalchunk:ffa40670d0b992be2d15f6f0",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_urticaria_4326a434",
+      "guideline_title": "Urticaria",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_urticaria_4326a434",
+        "guideline_title": "Urticaria",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Maculopapular drug/ viral rash"
+      },
+      "source_text": "Maculopapular drug/ viral rash"
+    },
+    {
+      "id": "6277426fcab6adc914ecb0b2bd862f874f6028270b714fb7f8a47ff3b0241cb4",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:ffa40670d0b992be2d15f6f0",
+      "source_label": "ClinicalChunk",
+      "target_id": "symptom:rash",
+      "target_label": "Symptom",
+      "document_id": "ICMR_STW_urticaria_4326a434",
+      "guideline_title": "Urticaria",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_urticaria_4326a434",
+        "guideline_title": "Urticaria",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Maculopapular drug/ viral rash"
+      },
+      "source_text": "Maculopapular drug/ viral rash"
+    },
+    {
+      "id": "3ab1b1fa9d434c94b771c58650989fc45743c3f811aedd4e487a7b9bfe6c3431",
+      "type": "HAS_SYMPTOM",
+      "source_id": "disease:urticaria-and-angioedema",
+      "source_label": "Disease",
+      "target_id": "symptom:rash",
+      "target_label": "Symptom",
+      "document_id": "ICMR_STW_urticaria_4326a434",
+      "guideline_title": "Urticaria",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_urticaria_4326a434",
+        "guideline_title": "Urticaria",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Maculopapular drug/ viral rash"
+      },
+      "source_text": "Maculopapular drug/ viral rash"
+    },
+    {
+      "id": "42af72b923d791d2ec94640c3baecec58185ada2b7f820727f7de77be4724ba3",
+      "type": "SUPPORTED_BY",
+      "source_id": "diagnostictest:biopsy",
+      "source_label": "DiagnosticTest",
+      "target_id": "clinicalchunk:ffa40670d0b992be2d15f6f0",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_urticaria_4326a434",
+      "guideline_title": "Urticaria",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_urticaria_4326a434",
+        "guideline_title": "Urticaria",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Skin biopsy may be indicated if other diagnoses are being suspected"
+      },
+      "source_text": "Skin biopsy may be indicated if other diagnoses are being suspected"
+    },
+    {
+      "id": "8a848c1c442d5e5d0b009f03ebcc0073a1b61c963a781b7c419399b3a464b61b",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:ffa40670d0b992be2d15f6f0",
+      "source_label": "ClinicalChunk",
+      "target_id": "diagnostictest:biopsy",
+      "target_label": "DiagnosticTest",
+      "document_id": "ICMR_STW_urticaria_4326a434",
+      "guideline_title": "Urticaria",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_urticaria_4326a434",
+        "guideline_title": "Urticaria",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Skin biopsy may be indicated if other diagnoses are being suspected"
+      },
+      "source_text": "Skin biopsy may be indicated if other diagnoses are being suspected"
+    },
+    {
+      "id": "0ec30cc542c9967dac9af68225aba8a658d6eee37db7550bc37c58c49787974a",
+      "type": "REQUIRES_TEST",
+      "source_id": "disease:urticaria-and-angioedema",
+      "source_label": "Disease",
+      "target_id": "diagnostictest:biopsy",
+      "target_label": "DiagnosticTest",
+      "document_id": "ICMR_STW_urticaria_4326a434",
+      "guideline_title": "Urticaria",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_urticaria_4326a434",
+        "guideline_title": "Urticaria",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Skin biopsy may be indicated if other diagnoses are being suspected"
+      },
+      "source_text": "Skin biopsy may be indicated if other diagnoses are being suspected"
+    },
+    {
+      "id": "da9fec102806ea354537dbcf02ae5597c9021a803eaace9456d45c0126d216f3",
+      "type": "SUPPORTED_BY",
+      "source_id": "diagnostictest:skin-biopsy-may-be-indicated-if-other-diagnoses-are-being-suspected",
+      "source_label": "DiagnosticTest",
+      "target_id": "clinicalchunk:ffa40670d0b992be2d15f6f0",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_urticaria_4326a434",
+      "guideline_title": "Urticaria",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_urticaria_4326a434",
+        "guideline_title": "Urticaria",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Skin biopsy may be indicated if other diagnoses are being suspected"
+      },
+      "source_text": "• Skin biopsy may be indicated if other diagnoses are being suspected"
+    },
+    {
+      "id": "14ac2ee2c08751c0e15a13658b7c43549acca36990ce26c168275e0401daa1cd",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:ffa40670d0b992be2d15f6f0",
+      "source_label": "ClinicalChunk",
+      "target_id": "diagnostictest:skin-biopsy-may-be-indicated-if-other-diagnoses-are-being-suspected",
+      "target_label": "DiagnosticTest",
+      "document_id": "ICMR_STW_urticaria_4326a434",
+      "guideline_title": "Urticaria",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_urticaria_4326a434",
+        "guideline_title": "Urticaria",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Skin biopsy may be indicated if other diagnoses are being suspected"
+      },
+      "source_text": "• Skin biopsy may be indicated if other diagnoses are being suspected"
+    },
+    {
+      "id": "b3e5959009bfe28064f4739f2621aa8b0cd68e8f0243b1a97de09b61886825ec",
+      "type": "REQUIRES_TEST",
+      "source_id": "disease:urticaria-and-angioedema",
+      "source_label": "Disease",
+      "target_id": "diagnostictest:skin-biopsy-may-be-indicated-if-other-diagnoses-are-being-suspected",
+      "target_label": "DiagnosticTest",
+      "document_id": "ICMR_STW_urticaria_4326a434",
+      "guideline_title": "Urticaria",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_urticaria_4326a434",
+        "guideline_title": "Urticaria",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Skin biopsy may be indicated if other diagnoses are being suspected"
+      },
+      "source_text": "• Skin biopsy may be indicated if other diagnoses are being suspected"
+    },
+    {
+      "id": "23edfd01baba7fb331bad6f0859a175618273aef88333afa7e36d85ff9c9f033",
+      "type": "SUPPORTED_BY",
+      "source_id": "diagnostictest:c4-and-c1-inhibitor-quantitation-to-detect-c1-inhibitor-deficiency-may",
+      "source_label": "DiagnosticTest",
+      "target_id": "clinicalchunk:ffa40670d0b992be2d15f6f0",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_urticaria_4326a434",
+      "guideline_title": "Urticaria",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_urticaria_4326a434",
+        "guideline_title": "Urticaria",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• C4 and C1 inhibitor quantitation to detect C1 inhibitor deﬁciency may"
+      },
+      "source_text": "• C4 and C1 inhibitor quantitation to detect C1 inhibitor deﬁciency may"
+    },
+    {
+      "id": "0dce1ef321d00ab0a420c861c9b2237f9cc52857e4356fcc2aadd9aadf89c433",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:ffa40670d0b992be2d15f6f0",
+      "source_label": "ClinicalChunk",
+      "target_id": "diagnostictest:c4-and-c1-inhibitor-quantitation-to-detect-c1-inhibitor-deficiency-may",
+      "target_label": "DiagnosticTest",
+      "document_id": "ICMR_STW_urticaria_4326a434",
+      "guideline_title": "Urticaria",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_urticaria_4326a434",
+        "guideline_title": "Urticaria",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• C4 and C1 inhibitor quantitation to detect C1 inhibitor deﬁciency may"
+      },
+      "source_text": "• C4 and C1 inhibitor quantitation to detect C1 inhibitor deﬁciency may"
+    },
+    {
+      "id": "74d9d117f7c00b09458ad15409a03facab0e3df25de80ae0c9bead2aa8f7fe1a",
+      "type": "REQUIRES_TEST",
+      "source_id": "disease:urticaria-and-angioedema",
+      "source_label": "Disease",
+      "target_id": "diagnostictest:c4-and-c1-inhibitor-quantitation-to-detect-c1-inhibitor-deficiency-may",
+      "target_label": "DiagnosticTest",
+      "document_id": "ICMR_STW_urticaria_4326a434",
+      "guideline_title": "Urticaria",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_urticaria_4326a434",
+        "guideline_title": "Urticaria",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• C4 and C1 inhibitor quantitation to detect C1 inhibitor deﬁciency may"
+      },
+      "source_text": "• C4 and C1 inhibitor quantitation to detect C1 inhibitor deﬁciency may"
+    },
+    {
+      "id": "879b28ff85bd0629bf5d70a2d5700c2c43a87146002879fa4bc866fad8bdb79f",
+      "type": "SUPPORTED_BY",
+      "source_id": "diagnostictest:tests-for-current-or-past-viral",
+      "source_label": "DiagnosticTest",
+      "target_id": "clinicalchunk:ffa40670d0b992be2d15f6f0",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_urticaria_4326a434",
+      "guideline_title": "Urticaria",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_urticaria_4326a434",
+        "guideline_title": "Urticaria",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Tests for current or past viral, bacterial or parasitic infections should"
+      },
+      "source_text": "• Tests for current or past viral, bacterial or parasitic infections should"
+    },
+    {
+      "id": "ffc8e2aa01a4a0d7b321cdfb1b989eb741ec722cd7aa83cbf92f2356da7a45f9",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:ffa40670d0b992be2d15f6f0",
+      "source_label": "ClinicalChunk",
+      "target_id": "diagnostictest:tests-for-current-or-past-viral",
+      "target_label": "DiagnosticTest",
+      "document_id": "ICMR_STW_urticaria_4326a434",
+      "guideline_title": "Urticaria",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_urticaria_4326a434",
+        "guideline_title": "Urticaria",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Tests for current or past viral, bacterial or parasitic infections should"
+      },
+      "source_text": "• Tests for current or past viral, bacterial or parasitic infections should"
+    },
+    {
+      "id": "b3ff6111cc3ab168c9a92f2e0c85a90713bfd25f37510229e5c921658b0cd702",
+      "type": "REQUIRES_TEST",
+      "source_id": "disease:urticaria-and-angioedema",
+      "source_label": "Disease",
+      "target_id": "diagnostictest:tests-for-current-or-past-viral",
+      "target_label": "DiagnosticTest",
+      "document_id": "ICMR_STW_urticaria_4326a434",
+      "guideline_title": "Urticaria",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_urticaria_4326a434",
+        "guideline_title": "Urticaria",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Tests for current or past viral, bacterial or parasitic infections should"
+      },
+      "source_text": "• Tests for current or past viral, bacterial or parasitic infections should"
+    },
+    {
+      "id": "cc011c28fe961d507c3b1d70433ee97596107acca387b4b2563b43f4b7f3b772",
+      "type": "SUPPORTED_BY",
+      "source_id": "diagnostictest:bacterial-or-parasitic-infections-should",
+      "source_label": "DiagnosticTest",
+      "target_id": "clinicalchunk:ffa40670d0b992be2d15f6f0",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_urticaria_4326a434",
+      "guideline_title": "Urticaria",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_urticaria_4326a434",
+        "guideline_title": "Urticaria",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Tests for current or past viral, bacterial or parasitic infections should"
+      },
+      "source_text": "• Tests for current or past viral, bacterial or parasitic infections should"
+    },
+    {
+      "id": "8a214e1f4c37f88c804de2e2c70d9b02bb002475cf129d83ddd84f22c7d24148",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:ffa40670d0b992be2d15f6f0",
+      "source_label": "ClinicalChunk",
+      "target_id": "diagnostictest:bacterial-or-parasitic-infections-should",
+      "target_label": "DiagnosticTest",
+      "document_id": "ICMR_STW_urticaria_4326a434",
+      "guideline_title": "Urticaria",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_urticaria_4326a434",
+        "guideline_title": "Urticaria",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Tests for current or past viral, bacterial or parasitic infections should"
+      },
+      "source_text": "• Tests for current or past viral, bacterial or parasitic infections should"
+    },
+    {
+      "id": "ffcf2fff59c48b0430eb756ecc4f2eaf9e15bdf066baf3f8a05011f0ebbc0880",
+      "type": "REQUIRES_TEST",
+      "source_id": "disease:urticaria-and-angioedema",
+      "source_label": "Disease",
+      "target_id": "diagnostictest:bacterial-or-parasitic-infections-should",
+      "target_label": "DiagnosticTest",
+      "document_id": "ICMR_STW_urticaria_4326a434",
+      "guideline_title": "Urticaria",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_urticaria_4326a434",
+        "guideline_title": "Urticaria",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Tests for current or past viral, bacterial or parasitic infections should"
+      },
+      "source_text": "• Tests for current or past viral, bacterial or parasitic infections should"
+    },
+    {
+      "id": "5290220db5b8edd319620d911b6c20d214c8d0b0a4e673add130aa789dd3e7f1",
+      "type": "SUPPORTED_BY",
+      "source_id": "diagnostictest:lab-tests-may-be-needed-if-patient-is-planned-for",
+      "source_label": "DiagnosticTest",
+      "target_id": "clinicalchunk:ffa40670d0b992be2d15f6f0",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_urticaria_4326a434",
+      "guideline_title": "Urticaria",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_urticaria_4326a434",
+        "guideline_title": "Urticaria",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Lab tests may be needed if patient is planned for"
+      },
+      "source_text": "• Lab tests may be needed if patient is planned for"
+    },
+    {
+      "id": "bf35512902a936b1e4157222d30f82440ae015b5095d4349266daa22bc125df8",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:ffa40670d0b992be2d15f6f0",
+      "source_label": "ClinicalChunk",
+      "target_id": "diagnostictest:lab-tests-may-be-needed-if-patient-is-planned-for",
+      "target_label": "DiagnosticTest",
+      "document_id": "ICMR_STW_urticaria_4326a434",
+      "guideline_title": "Urticaria",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_urticaria_4326a434",
+        "guideline_title": "Urticaria",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Lab tests may be needed if patient is planned for"
+      },
+      "source_text": "• Lab tests may be needed if patient is planned for"
+    },
+    {
+      "id": "873d4a63b1a4a723152de331ab779cbe6f77664d0513bac609476837efd041bb",
+      "type": "REQUIRES_TEST",
+      "source_id": "disease:urticaria-and-angioedema",
+      "source_label": "Disease",
+      "target_id": "diagnostictest:lab-tests-may-be-needed-if-patient-is-planned-for",
+      "target_label": "DiagnosticTest",
+      "document_id": "ICMR_STW_urticaria_4326a434",
+      "guideline_title": "Urticaria",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_urticaria_4326a434",
+        "guideline_title": "Urticaria",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Lab tests may be needed if patient is planned for"
+      },
+      "source_text": "• Lab tests may be needed if patient is planned for"
+    },
+    {
+      "id": "335688ebbcf6964693abb5fcb21d4f207742609adbad973cdf9c570804086035",
+      "type": "SUPPORTED_BY",
+      "source_id": "diagnostictest:certain-investigations-that-are-often-ordered",
+      "source_label": "DiagnosticTest",
+      "target_id": "clinicalchunk:ffa40670d0b992be2d15f6f0",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_urticaria_4326a434",
+      "guideline_title": "Urticaria",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_urticaria_4326a434",
+        "guideline_title": "Urticaria",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Certain investigations that are often ordered, but are of limited utility"
+      },
+      "source_text": "• Certain investigations that are often ordered, but are of limited utility"
+    },
+    {
+      "id": "add500c4fe193c253f5dbfd4d4a8977fc191548bf0493a1b39749c4d19cb38bc",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:ffa40670d0b992be2d15f6f0",
+      "source_label": "ClinicalChunk",
+      "target_id": "diagnostictest:certain-investigations-that-are-often-ordered",
+      "target_label": "DiagnosticTest",
+      "document_id": "ICMR_STW_urticaria_4326a434",
+      "guideline_title": "Urticaria",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_urticaria_4326a434",
+        "guideline_title": "Urticaria",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Certain investigations that are often ordered, but are of limited utility"
+      },
+      "source_text": "• Certain investigations that are often ordered, but are of limited utility"
+    },
+    {
+      "id": "9c3fe727b5727c7aebee0550eeba8289d765fd790d06502d8d3df8ee5093ca17",
+      "type": "REQUIRES_TEST",
+      "source_id": "disease:urticaria-and-angioedema",
+      "source_label": "Disease",
+      "target_id": "diagnostictest:certain-investigations-that-are-often-ordered",
+      "target_label": "DiagnosticTest",
+      "document_id": "ICMR_STW_urticaria_4326a434",
+      "guideline_title": "Urticaria",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_urticaria_4326a434",
+        "guideline_title": "Urticaria",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Certain investigations that are often ordered, but are of limited utility"
+      },
+      "source_text": "• Certain investigations that are often ordered, but are of limited utility"
+    },
+    {
+      "id": "bc3a791fbbceda4bbe8e756ad6b4b9d72516e25eca3bbce8bf6dfc199ea4cecd",
+      "type": "SUPPORTED_BY",
+      "source_id": "diagnostictest:but-are-of-limited-utility",
+      "source_label": "DiagnosticTest",
+      "target_id": "clinicalchunk:ffa40670d0b992be2d15f6f0",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_urticaria_4326a434",
+      "guideline_title": "Urticaria",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_urticaria_4326a434",
+        "guideline_title": "Urticaria",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Certain investigations that are often ordered, but are of limited utility"
+      },
+      "source_text": "• Certain investigations that are often ordered, but are of limited utility"
+    },
+    {
+      "id": "ce98c28857e47f92203cd724e46212b01e232a257f0f38e9e149eb494ba27cb7",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:ffa40670d0b992be2d15f6f0",
+      "source_label": "ClinicalChunk",
+      "target_id": "diagnostictest:but-are-of-limited-utility",
+      "target_label": "DiagnosticTest",
+      "document_id": "ICMR_STW_urticaria_4326a434",
+      "guideline_title": "Urticaria",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_urticaria_4326a434",
+        "guideline_title": "Urticaria",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Certain investigations that are often ordered, but are of limited utility"
+      },
+      "source_text": "• Certain investigations that are often ordered, but are of limited utility"
+    },
+    {
+      "id": "483c1f63d920258d0924d00ce3a034e61448a3fb96a014c3fbecc69438c2a4a5",
+      "type": "REQUIRES_TEST",
+      "source_id": "disease:urticaria-and-angioedema",
+      "source_label": "Disease",
+      "target_id": "diagnostictest:but-are-of-limited-utility",
+      "target_label": "DiagnosticTest",
+      "document_id": "ICMR_STW_urticaria_4326a434",
+      "guideline_title": "Urticaria",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_urticaria_4326a434",
+        "guideline_title": "Urticaria",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Certain investigations that are often ordered, but are of limited utility"
+      },
+      "source_text": "• Certain investigations that are often ordered, but are of limited utility"
+    },
+    {
+      "id": "cf63ee245fb8f9645241f978abf90c5ac28c3ad2b0f9407c00ba913ac896c709",
+      "type": "SUPPORTED_BY",
+      "source_id": "medication:cetirizine",
+      "source_label": "Medication",
+      "target_id": "clinicalchunk:7e2189cd9e956c731c95e00e",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_urticaria_4326a434",
+      "guideline_title": "Urticaria",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_urticaria_4326a434",
+        "guideline_title": "Urticaria",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Non-sedating antihistamines (e.g. Cetirizine 10mg, Levocetirizine 5mg,"
+      },
+      "source_text": "Non-sedating antihistamines (e.g. Cetirizine 10mg, Levocetirizine 5mg,"
+    },
+    {
+      "id": "aa06db338609c34c8030c9ae18da8a956f7e420f99d88f45498dc930e3c54297",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:7e2189cd9e956c731c95e00e",
+      "source_label": "ClinicalChunk",
+      "target_id": "medication:cetirizine",
+      "target_label": "Medication",
+      "document_id": "ICMR_STW_urticaria_4326a434",
+      "guideline_title": "Urticaria",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_urticaria_4326a434",
+        "guideline_title": "Urticaria",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Non-sedating antihistamines (e.g. Cetirizine 10mg, Levocetirizine 5mg,"
+      },
+      "source_text": "Non-sedating antihistamines (e.g. Cetirizine 10mg, Levocetirizine 5mg,"
+    },
+    {
+      "id": "9efdc5bd492ea5c6d9fac4a2ad7f42020e23a575b8b378103c4194cbc6ef453b",
+      "type": "SUPPORTED_BY",
+      "source_id": "medication:fexofenadine",
+      "source_label": "Medication",
+      "target_id": "clinicalchunk:7e2189cd9e956c731c95e00e",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_urticaria_4326a434",
+      "guideline_title": "Urticaria",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_urticaria_4326a434",
+        "guideline_title": "Urticaria",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Loratadine 10mg, or Fexofenadine 180mg once daily) mainstay of"
+      },
+      "source_text": "Loratadine 10mg, or Fexofenadine 180mg once daily) mainstay of"
+    },
+    {
+      "id": "0f2bf6eeb96ca281cec9be3a0e493616f0b0d38cccc851ad28aae72ea78b29d6",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:7e2189cd9e956c731c95e00e",
+      "source_label": "ClinicalChunk",
+      "target_id": "medication:fexofenadine",
+      "target_label": "Medication",
+      "document_id": "ICMR_STW_urticaria_4326a434",
+      "guideline_title": "Urticaria",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_urticaria_4326a434",
+        "guideline_title": "Urticaria",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Loratadine 10mg, or Fexofenadine 180mg once daily) mainstay of"
+      },
+      "source_text": "Loratadine 10mg, or Fexofenadine 180mg once daily) mainstay of"
+    },
+    {
+      "id": "5456f1646ecb864cc501c8cb64df0740dfd4a8601a6b1091b232e3dbcdfa398b",
+      "type": "SUPPORTED_BY",
+      "source_id": "clinicalfinding:respiratory-distress",
+      "source_label": "ClinicalFinding",
+      "target_id": "clinicalchunk:7e2189cd9e956c731c95e00e",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_urticaria_4326a434",
+      "guideline_title": "Urticaria",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_urticaria_4326a434",
+        "guideline_title": "Urticaria",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Severe urticaria with respiratory distress-"
+      },
+      "source_text": "Severe urticaria with respiratory distress-"
+    },
+    {
+      "id": "6d7a2b33ad6bb750639110f157ae8f786bc8f14c8b7b1d895895bc49b18c55ee",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:7e2189cd9e956c731c95e00e",
+      "source_label": "ClinicalChunk",
+      "target_id": "clinicalfinding:respiratory-distress",
+      "target_label": "ClinicalFinding",
+      "document_id": "ICMR_STW_urticaria_4326a434",
+      "guideline_title": "Urticaria",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_urticaria_4326a434",
+        "guideline_title": "Urticaria",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Severe urticaria with respiratory distress-"
+      },
+      "source_text": "Severe urticaria with respiratory distress-"
+    },
+    {
+      "id": "99f1f9349c5ec0d1869caaafbc8d6bbcc0cb5449e3b6bf4213e30ed2c1d1b249",
+      "type": "HAS_FINDING",
+      "source_id": "disease:urticaria-and-angioedema",
+      "source_label": "Disease",
+      "target_id": "clinicalfinding:respiratory-distress",
+      "target_label": "ClinicalFinding",
+      "document_id": "ICMR_STW_urticaria_4326a434",
+      "guideline_title": "Urticaria",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_urticaria_4326a434",
+        "guideline_title": "Urticaria",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Severe urticaria with respiratory distress-"
+      },
+      "source_text": "Severe urticaria with respiratory distress-"
+    },
+    {
+      "id": "c7010881754c3036a9fe2cdcd753c24483bc58cdfb7245dffd6c58f391d690f2",
+      "type": "SUPPORTED_BY",
+      "source_id": "treatment:severe-urticaria-with-respiratory-distress",
+      "source_label": "Treatment",
+      "target_id": "clinicalchunk:7e2189cd9e956c731c95e00e",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_urticaria_4326a434",
+      "guideline_title": "Urticaria",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_urticaria_4326a434",
+        "guideline_title": "Urticaria",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Severe urticaria with respiratory distress-"
+      },
+      "source_text": "• Severe urticaria with respiratory distress-"
+    },
+    {
+      "id": "1cc1d2156ea90e692684311c1246c6c914068eb41fef7760767451b937c29473",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:7e2189cd9e956c731c95e00e",
+      "source_label": "ClinicalChunk",
+      "target_id": "treatment:severe-urticaria-with-respiratory-distress",
+      "target_label": "Treatment",
+      "document_id": "ICMR_STW_urticaria_4326a434",
+      "guideline_title": "Urticaria",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_urticaria_4326a434",
+        "guideline_title": "Urticaria",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Severe urticaria with respiratory distress-"
+      },
+      "source_text": "• Severe urticaria with respiratory distress-"
+    },
+    {
+      "id": "384ca2b0f1759584f680f6e17b6a60f4ecc7fb85befd3793f0403e3d40058a2f",
+      "type": "TREATED_WITH",
+      "source_id": "disease:urticaria-and-angioedema",
+      "source_label": "Disease",
+      "target_id": "treatment:severe-urticaria-with-respiratory-distress",
+      "target_label": "Treatment",
+      "document_id": "ICMR_STW_urticaria_4326a434",
+      "guideline_title": "Urticaria",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_urticaria_4326a434",
+        "guideline_title": "Urticaria",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Severe urticaria with respiratory distress-"
+      },
+      "source_text": "• Severe urticaria with respiratory distress-"
+    },
+    {
+      "id": "82fcee7c2229cfda1f5e5c1f84cd8f686cb6f15c36046560ec59c650259c0af3",
+      "type": "SUPPORTED_BY",
+      "source_id": "medication:hydrocortisone",
+      "source_label": "Medication",
+      "target_id": "clinicalchunk:7e2189cd9e956c731c95e00e",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_urticaria_4326a434",
+      "guideline_title": "Urticaria",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_urticaria_4326a434",
+        "guideline_title": "Urticaria",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "maintain airway; injectable Hydrocortisone"
+      },
+      "source_text": "maintain airway; injectable Hydrocortisone"
+    },
+    {
+      "id": "f6a1f457f0facd8074fdff84641c698a30415c4d2eef16f69c22df0acc8820ca",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:7e2189cd9e956c731c95e00e",
+      "source_label": "ClinicalChunk",
+      "target_id": "medication:hydrocortisone",
+      "target_label": "Medication",
+      "document_id": "ICMR_STW_urticaria_4326a434",
+      "guideline_title": "Urticaria",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_urticaria_4326a434",
+        "guideline_title": "Urticaria",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "maintain airway; injectable Hydrocortisone"
+      },
+      "source_text": "maintain airway; injectable Hydrocortisone"
+    },
+    {
+      "id": "ed3e850d21947968e4710eaf6f7224e29b1ce3f0b1ee499d31696c81ab31223d",
+      "type": "TREATED_WITH",
+      "source_id": "disease:urticaria-and-angioedema",
+      "source_label": "Disease",
+      "target_id": "medication:hydrocortisone",
+      "target_label": "Medication",
+      "document_id": "ICMR_STW_urticaria_4326a434",
+      "guideline_title": "Urticaria",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_urticaria_4326a434",
+        "guideline_title": "Urticaria",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "maintain airway; injectable Hydrocortisone"
+      },
+      "source_text": "maintain airway; injectable Hydrocortisone"
+    },
+    {
+      "id": "a0fc45f4ff6f718ede2fbff15fd96c04dfd6d05140d802f67e47222945eed8be",
+      "type": "HAS_RECOMMENDATION",
+      "source_id": "section:urticaria-and-angioedema-treatment",
+      "source_label": "Section",
+      "target_id": "recommendation:226bc7e07a94c1a956eb2098",
+      "target_label": "Recommendation",
+      "document_id": "ICMR_STW_urticaria_4326a434",
+      "guideline_title": "Urticaria",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_urticaria_4326a434",
+        "guideline_title": "Urticaria",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "maintain airway; injectable  Hydrocortisone"
+      },
+      "source_text": "maintain airway; injectable  Hydrocortisone"
+    },
+    {
+      "id": "ef61901d7d37cca24195d152cc4ad016ecaaea36d2de5088c6f1f52d0ca7d32e",
+      "type": "SUPPORTED_BY",
+      "source_id": "recommendation:226bc7e07a94c1a956eb2098",
+      "source_label": "Recommendation",
+      "target_id": "clinicalchunk:7e2189cd9e956c731c95e00e",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_urticaria_4326a434",
+      "guideline_title": "Urticaria",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_urticaria_4326a434",
+        "guideline_title": "Urticaria",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "maintain airway; injectable  Hydrocortisone"
+      },
+      "source_text": "maintain airway; injectable  Hydrocortisone"
+    },
+    {
+      "id": "e9abdf3531fc65a7a83303b93b98b1d25fc9b1f124009b1d6edc96ba4eb4e859",
+      "type": "HAS_RECOMMENDATION",
+      "source_id": "disease:urticaria-and-angioedema",
+      "source_label": "Disease",
+      "target_id": "recommendation:226bc7e07a94c1a956eb2098",
+      "target_label": "Recommendation",
+      "document_id": "ICMR_STW_urticaria_4326a434",
+      "guideline_title": "Urticaria",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_urticaria_4326a434",
+        "guideline_title": "Urticaria",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "maintain airway; injectable  Hydrocortisone"
+      },
+      "source_text": "maintain airway; injectable  Hydrocortisone"
+    },
+    {
+      "id": "0fbf152384d52a2c04a61f6ae148e963371e685a11248fe605d2bb523ee75a0c",
+      "type": "SUPPORTED_BY",
+      "source_id": "medication:adrenaline",
+      "source_label": "Medication",
+      "target_id": "clinicalchunk:7e2189cd9e956c731c95e00e",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_urticaria_4326a434",
+      "guideline_title": "Urticaria",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_urticaria_4326a434",
+        "guideline_title": "Urticaria",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Intra-muscular Adrenaline of 1:1000 dilution"
+      },
+      "source_text": "Intra-muscular Adrenaline of 1:1000 dilution"
+    },
+    {
+      "id": "82153b06fa5d73cf00bdad6244d0f9c182d68e840ec2c5be1719ffa97560bf14",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:7e2189cd9e956c731c95e00e",
+      "source_label": "ClinicalChunk",
+      "target_id": "medication:adrenaline",
+      "target_label": "Medication",
+      "document_id": "ICMR_STW_urticaria_4326a434",
+      "guideline_title": "Urticaria",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_urticaria_4326a434",
+        "guideline_title": "Urticaria",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Intra-muscular Adrenaline of 1:1000 dilution"
+      },
+      "source_text": "Intra-muscular Adrenaline of 1:1000 dilution"
+    },
+    {
+      "id": "4bc585086f74f7d9f08f73003211753d7be077ae4197963e3cc3546630976e2c",
+      "type": "TREATED_WITH",
+      "source_id": "disease:urticaria-and-angioedema",
+      "source_label": "Disease",
+      "target_id": "medication:adrenaline",
+      "target_label": "Medication",
+      "document_id": "ICMR_STW_urticaria_4326a434",
+      "guideline_title": "Urticaria",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_urticaria_4326a434",
+        "guideline_title": "Urticaria",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Intra-muscular Adrenaline of 1:1000 dilution"
+      },
+      "source_text": "Intra-muscular Adrenaline of 1:1000 dilution"
+    },
+    {
+      "id": "5f48cbe269da7da3b7712cf22249dfa984477a582bb24f8b7e35b6cf6b0c4794",
+      "type": "SUPPORTED_BY",
+      "source_id": "clinicalfinding:shock",
+      "source_label": "ClinicalFinding",
+      "target_id": "clinicalchunk:7e2189cd9e956c731c95e00e",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_urticaria_4326a434",
+      "guideline_title": "Urticaria",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_urticaria_4326a434",
+        "guideline_title": "Urticaria",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "distress/shock"
+      },
+      "source_text": "distress/shock"
+    },
+    {
+      "id": "b47a9ee8a2d418e9ca0851869579d1af090d11f4d1a4b88866cbe5d63c61335e",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:7e2189cd9e956c731c95e00e",
+      "source_label": "ClinicalChunk",
+      "target_id": "clinicalfinding:shock",
+      "target_label": "ClinicalFinding",
+      "document_id": "ICMR_STW_urticaria_4326a434",
+      "guideline_title": "Urticaria",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_urticaria_4326a434",
+        "guideline_title": "Urticaria",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "distress/shock"
+      },
+      "source_text": "distress/shock"
+    },
+    {
+      "id": "ea4de0e64de2d7e83182bfed94771208d89a93f07dfe7ee8815712a0334a08c6",
+      "type": "HAS_FINDING",
+      "source_id": "disease:urticaria-and-angioedema",
+      "source_label": "Disease",
+      "target_id": "clinicalfinding:shock",
+      "target_label": "ClinicalFinding",
+      "document_id": "ICMR_STW_urticaria_4326a434",
+      "guideline_title": "Urticaria",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_urticaria_4326a434",
+        "guideline_title": "Urticaria",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "distress/shock"
+      },
+      "source_text": "distress/shock"
+    },
+    {
+      "id": "4bcaae18f104d92622f821edde8bd55040ad3c63bfa4e45cb398708cfddc09c6",
+      "type": "SUPPORTED_BY",
+      "source_id": "treatment:angioedema-with-respiratory-or-laryngeal",
+      "source_label": "Treatment",
+      "target_id": "clinicalchunk:a7706f512420206eb6e8ca38",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_urticaria_4326a434",
+      "guideline_title": "Urticaria",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_urticaria_4326a434",
+        "guideline_title": "Urticaria",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "* Angioedema with respiratory or laryngeal"
+      },
+      "source_text": "* Angioedema with respiratory or laryngeal"
+    },
+    {
+      "id": "4ed0b42e83e2ac46971de73f28f282a2b8ac8008e4827ba7a11725c78ac65ce0",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:a7706f512420206eb6e8ca38",
+      "source_label": "ClinicalChunk",
+      "target_id": "treatment:angioedema-with-respiratory-or-laryngeal",
+      "target_label": "Treatment",
+      "document_id": "ICMR_STW_urticaria_4326a434",
+      "guideline_title": "Urticaria",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_urticaria_4326a434",
+        "guideline_title": "Urticaria",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "* Angioedema with respiratory or laryngeal"
+      },
+      "source_text": "* Angioedema with respiratory or laryngeal"
+    },
+    {
+      "id": "e0145935a8c2df0d2d15c63267cf841b3b63c4548cb7c3066866884cf8aca07f",
+      "type": "TREATED_WITH",
+      "source_id": "disease:urticaria-and-angioedema",
+      "source_label": "Disease",
+      "target_id": "treatment:angioedema-with-respiratory-or-laryngeal",
+      "target_label": "Treatment",
+      "document_id": "ICMR_STW_urticaria_4326a434",
+      "guideline_title": "Urticaria",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_urticaria_4326a434",
+        "guideline_title": "Urticaria",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "* Angioedema with respiratory or laryngeal"
+      },
+      "source_text": "* Angioedema with respiratory or laryngeal"
+    },
+    {
+      "id": "5b96a77c07e055a666d4e8eb4c03ba42e73725d626badd2fbbeb28e7063cea00",
+      "type": "HAS_RECOMMENDATION",
+      "source_id": "section:urticaria-and-angioedema-treatment",
+      "source_label": "Section",
+      "target_id": "recommendation:f95b27d179007d6f1c1a5051",
+      "target_label": "Recommendation",
+      "document_id": "ICMR_STW_urticaria_4326a434",
+      "guideline_title": "Urticaria",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_urticaria_4326a434",
+        "guideline_title": "Urticaria",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "management -refer to higher center after"
+      },
+      "source_text": "management -refer to higher center after"
+    },
+    {
+      "id": "c6c9ac21cd519d37b5735dbcb8e0b7202d2fca0177c6ae04468be0316742ba32",
+      "type": "SUPPORTED_BY",
+      "source_id": "recommendation:f95b27d179007d6f1c1a5051",
+      "source_label": "Recommendation",
+      "target_id": "clinicalchunk:671b12149e59660180155053",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_urticaria_4326a434",
+      "guideline_title": "Urticaria",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_urticaria_4326a434",
+        "guideline_title": "Urticaria",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "management -refer to higher center after"
+      },
+      "source_text": "management -refer to higher center after"
+    },
+    {
+      "id": "137a1661febbb98051b77aa434c57f35bd602a30cf7408829799e653ff62be03",
+      "type": "HAS_RECOMMENDATION",
+      "source_id": "disease:urticaria-and-angioedema",
+      "source_label": "Disease",
+      "target_id": "recommendation:f95b27d179007d6f1c1a5051",
+      "target_label": "Recommendation",
+      "document_id": "ICMR_STW_urticaria_4326a434",
+      "guideline_title": "Urticaria",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_urticaria_4326a434",
+        "guideline_title": "Urticaria",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "management -refer to higher center after"
+      },
+      "source_text": "management -refer to higher center after"
+    },
+    {
+      "id": "565c3f19e352ffb279672b37727d94237946aa96b7ca1abcefbb2dd0aaca9ac4",
+      "type": "SUPPORTED_BY",
+      "source_id": "medication:prednisolone",
+      "source_label": "Medication",
+      "target_id": "clinicalchunk:671b12149e59660180155053",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_urticaria_4326a434",
+      "guideline_title": "Urticaria",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_urticaria_4326a434",
+        "guideline_title": "Urticaria",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "vital stabilization; oral Prednisolone may"
+      },
+      "source_text": "vital stabilization; oral Prednisolone may"
+    },
+    {
+      "id": "1d562c78e89c0613698920c4b1dcc930fed6d70ba444e53d8fa45e28e65fca57",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:671b12149e59660180155053",
+      "source_label": "ClinicalChunk",
+      "target_id": "medication:prednisolone",
+      "target_label": "Medication",
+      "document_id": "ICMR_STW_urticaria_4326a434",
+      "guideline_title": "Urticaria",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_urticaria_4326a434",
+        "guideline_title": "Urticaria",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "vital stabilization; oral Prednisolone may"
+      },
+      "source_text": "vital stabilization; oral Prednisolone may"
+    },
+    {
+      "id": "cf309d41b99bed96a0ebc6e78d1c30497242f48607c344f83598079d477cfc8f",
+      "type": "TREATED_WITH",
+      "source_id": "disease:urticaria-and-angioedema",
+      "source_label": "Disease",
+      "target_id": "medication:prednisolone",
+      "target_label": "Medication",
+      "document_id": "ICMR_STW_urticaria_4326a434",
+      "guideline_title": "Urticaria",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_urticaria_4326a434",
+        "guideline_title": "Urticaria",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "vital stabilization; oral Prednisolone may"
+      },
+      "source_text": "vital stabilization; oral Prednisolone may"
+    },
+    {
+      "id": "2009562e1b336156cc9a0a5fe3996b28d393cc7be164b2e85535b346cb37421d",
+      "type": "SUPPORTED_BY",
+      "source_id": "treatment:patients-whose-urticaria-is-difficult-to",
+      "source_label": "Treatment",
+      "target_id": "clinicalchunk:671b12149e59660180155053",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_urticaria_4326a434",
+      "guideline_title": "Urticaria",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_urticaria_4326a434",
+        "guideline_title": "Urticaria",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Patients whose urticaria is difﬁcult to"
+      },
+      "source_text": "• Patients whose urticaria is difﬁcult to"
+    },
+    {
+      "id": "f4c833c4e41972197489da361134863da426b46f6a375c5d07547a91d0be4cd1",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:671b12149e59660180155053",
+      "source_label": "ClinicalChunk",
+      "target_id": "treatment:patients-whose-urticaria-is-difficult-to",
+      "target_label": "Treatment",
+      "document_id": "ICMR_STW_urticaria_4326a434",
+      "guideline_title": "Urticaria",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_urticaria_4326a434",
+        "guideline_title": "Urticaria",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Patients whose urticaria is difﬁcult to"
+      },
+      "source_text": "• Patients whose urticaria is difﬁcult to"
+    },
+    {
+      "id": "e9985cb3e5fa798ae8215eb906b7f2ea58a6accabbd54fb43d354bf3e2e3aabe",
+      "type": "TREATED_WITH",
+      "source_id": "disease:urticaria-and-angioedema",
+      "source_label": "Disease",
+      "target_id": "treatment:patients-whose-urticaria-is-difficult-to",
+      "target_label": "Treatment",
+      "document_id": "ICMR_STW_urticaria_4326a434",
+      "guideline_title": "Urticaria",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_urticaria_4326a434",
+        "guideline_title": "Urticaria",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Patients whose urticaria is difﬁcult to"
+      },
+      "source_text": "• Patients whose urticaria is difﬁcult to"
+    },
+    {
+      "id": "73873732d7d1d6c228899015522ccce398c2907b17def85a26f31d77e395fe63",
+      "type": "SUPPORTED_BY",
+      "source_id": "treatment:patients-with-polypharmacy",
+      "source_label": "Treatment",
+      "target_id": "clinicalchunk:671b12149e59660180155053",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_urticaria_4326a434",
+      "guideline_title": "Urticaria",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_urticaria_4326a434",
+        "guideline_title": "Urticaria",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Patients with polypharmacy"
+      },
+      "source_text": "• Patients with polypharmacy"
+    },
+    {
+      "id": "5c3a3654885e0224b2b964fb17f7334265c1a720715249295bae21dc96a3edba",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:671b12149e59660180155053",
+      "source_label": "ClinicalChunk",
+      "target_id": "treatment:patients-with-polypharmacy",
+      "target_label": "Treatment",
+      "document_id": "ICMR_STW_urticaria_4326a434",
+      "guideline_title": "Urticaria",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_urticaria_4326a434",
+        "guideline_title": "Urticaria",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Patients with polypharmacy"
+      },
+      "source_text": "• Patients with polypharmacy"
+    },
+    {
+      "id": "836ac5599303aa6a43f8520f2a5afeb2c560bf258bce8ce9a4daf9d219fa461f",
+      "type": "TREATED_WITH",
+      "source_id": "disease:urticaria-and-angioedema",
+      "source_label": "Disease",
+      "target_id": "treatment:patients-with-polypharmacy",
+      "target_label": "Treatment",
+      "document_id": "ICMR_STW_urticaria_4326a434",
+      "guideline_title": "Urticaria",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_urticaria_4326a434",
+        "guideline_title": "Urticaria",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Patients with polypharmacy"
+      },
+      "source_text": "• Patients with polypharmacy"
+    },
+    {
+      "id": "20e2f730e2f3be49efc189592dafaf12467fefd99c5f154045622a1912c8e4f6",
+      "type": "SUPPORTED_BY",
+      "source_id": "treatment:unusual-urticaria-e-g-long-lasting-lesions",
+      "source_label": "Treatment",
+      "target_id": "clinicalchunk:671b12149e59660180155053",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_urticaria_4326a434",
+      "guideline_title": "Urticaria",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_urticaria_4326a434",
+        "guideline_title": "Urticaria",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Unusual urticaria e.g. long lasting lesions"
+      },
+      "source_text": "• Unusual urticaria e.g. long lasting lesions"
+    },
+    {
+      "id": "86ce441001993eca7b8bc299591a038a5f4bdee7ae6695aada4f5fdd0a8ef3cd",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:671b12149e59660180155053",
+      "source_label": "ClinicalChunk",
+      "target_id": "treatment:unusual-urticaria-e-g-long-lasting-lesions",
+      "target_label": "Treatment",
+      "document_id": "ICMR_STW_urticaria_4326a434",
+      "guideline_title": "Urticaria",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_urticaria_4326a434",
+        "guideline_title": "Urticaria",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Unusual urticaria e.g. long lasting lesions"
+      },
+      "source_text": "• Unusual urticaria e.g. long lasting lesions"
+    },
+    {
+      "id": "3071d4bec33a09cfec0bba6ac51e7af50d94fdeb0f5082b570a9bac236b3b352",
+      "type": "TREATED_WITH",
+      "source_id": "disease:urticaria-and-angioedema",
+      "source_label": "Disease",
+      "target_id": "treatment:unusual-urticaria-e-g-long-lasting-lesions",
+      "target_label": "Treatment",
+      "document_id": "ICMR_STW_urticaria_4326a434",
+      "guideline_title": "Urticaria",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_urticaria_4326a434",
+        "guideline_title": "Urticaria",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Unusual urticaria e.g. long lasting lesions"
+      },
+      "source_text": "• Unusual urticaria e.g. long lasting lesions"
+    },
+    {
+      "id": "c0e038de1dfd42788e725211c9ed7f4f032c855162cfb34a058e1fbe2293246e",
+      "type": "SUPPORTED_BY",
+      "source_id": "treatment:associate-angioedema-that-is",
+      "source_label": "Treatment",
+      "target_id": "clinicalchunk:671b12149e59660180155053",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_urticaria_4326a434",
+      "guideline_title": "Urticaria",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_urticaria_4326a434",
+        "guideline_title": "Urticaria",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Associate angioedema that is"
+      },
+      "source_text": "• Associate angioedema that is"
+    },
+    {
+      "id": "0e39b164d5ca31d467e293cf049df02d44f7972fc5c18640989af37773d310d0",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:671b12149e59660180155053",
+      "source_label": "ClinicalChunk",
+      "target_id": "treatment:associate-angioedema-that-is",
+      "target_label": "Treatment",
+      "document_id": "ICMR_STW_urticaria_4326a434",
+      "guideline_title": "Urticaria",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_urticaria_4326a434",
+        "guideline_title": "Urticaria",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Associate angioedema that is"
+      },
+      "source_text": "• Associate angioedema that is"
+    },
+    {
+      "id": "008824a100fa7308ba4bcab723efdca5a3275054737a8379f09374e781843370",
+      "type": "TREATED_WITH",
+      "source_id": "disease:urticaria-and-angioedema",
+      "source_label": "Disease",
+      "target_id": "treatment:associate-angioedema-that-is",
+      "target_label": "Treatment",
+      "document_id": "ICMR_STW_urticaria_4326a434",
+      "guideline_title": "Urticaria",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_urticaria_4326a434",
+        "guideline_title": "Urticaria",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Associate angioedema that is"
+      },
+      "source_text": "• Associate angioedema that is"
+    },
+    {
+      "id": "8e8a9d461e894e21a24de93b7e86fd80db32f84f0c70d8c3ca10ecd3bf779980",
+      "type": "SUPPORTED_BY",
+      "source_id": "symptom:shortness-of-breath",
+      "source_label": "Symptom",
+      "target_id": "clinicalchunk:671b12149e59660180155053",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_urticaria_4326a434",
+      "guideline_title": "Urticaria",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_urticaria_4326a434",
+        "guideline_title": "Urticaria",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "dyspnoea"
+      },
+      "source_text": "dyspnoea"
+    },
+    {
+      "id": "a77b012a192b7012486db3519de7653b8b1da0ada3ba5e430f3511923f146a10",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:671b12149e59660180155053",
+      "source_label": "ClinicalChunk",
+      "target_id": "symptom:shortness-of-breath",
+      "target_label": "Symptom",
+      "document_id": "ICMR_STW_urticaria_4326a434",
+      "guideline_title": "Urticaria",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_urticaria_4326a434",
+        "guideline_title": "Urticaria",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "dyspnoea"
+      },
+      "source_text": "dyspnoea"
+    },
+    {
+      "id": "31374b12762a67b21182449213b8911a1979ed17c4064a2b66086b1d3d165a78",
+      "type": "HAS_SYMPTOM",
+      "source_id": "disease:urticaria-and-angioedema",
+      "source_label": "Disease",
+      "target_id": "symptom:shortness-of-breath",
+      "target_label": "Symptom",
+      "document_id": "ICMR_STW_urticaria_4326a434",
+      "guideline_title": "Urticaria",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_urticaria_4326a434",
+        "guideline_title": "Urticaria",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "dyspnoea"
+      },
+      "source_text": "dyspnoea"
+    },
+    {
+      "id": "c7c2c24116f19b17631bed58bfc016d127043738a7d00c27511d268925aa7e10",
+      "type": "SUPPORTED_BY",
+      "source_id": "treatment:investigations-not-available",
+      "source_label": "Treatment",
+      "target_id": "clinicalchunk:671b12149e59660180155053",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_urticaria_4326a434",
+      "guideline_title": "Urticaria",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_urticaria_4326a434",
+        "guideline_title": "Urticaria",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Investigations not available"
+      },
+      "source_text": "• Investigations not available"
+    },
+    {
+      "id": "9837be483efe150b334ea09845e795af8a1e9a48ee341b2939a2b90d24f4adb8",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:671b12149e59660180155053",
+      "source_label": "ClinicalChunk",
+      "target_id": "treatment:investigations-not-available",
+      "target_label": "Treatment",
+      "document_id": "ICMR_STW_urticaria_4326a434",
+      "guideline_title": "Urticaria",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_urticaria_4326a434",
+        "guideline_title": "Urticaria",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Investigations not available"
+      },
+      "source_text": "• Investigations not available"
+    },
+    {
+      "id": "3147d6de4bdfebe5d8f40c8e7c87ec24fc51cb5c13d7bc5d58fbe70153fbc887",
+      "type": "TREATED_WITH",
+      "source_id": "disease:urticaria-and-angioedema",
+      "source_label": "Disease",
+      "target_id": "treatment:investigations-not-available",
+      "target_label": "Treatment",
+      "document_id": "ICMR_STW_urticaria_4326a434",
+      "guideline_title": "Urticaria",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_urticaria_4326a434",
+        "guideline_title": "Urticaria",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Investigations not available"
+      },
+      "source_text": "• Investigations not available"
+    },
+    {
+      "id": "e7778dd9ed403dcc3b22209a2b5b6481132f2ab17f8f60ccdb60b475cd42049e",
+      "type": "SUPPORTED_BY",
+      "source_id": "referralcriteria:management-refer-to-higher-center-after",
+      "source_label": "ReferralCriteria",
+      "target_id": "clinicalchunk:671b12149e59660180155053",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_urticaria_4326a434",
+      "guideline_title": "Urticaria",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_urticaria_4326a434",
+        "guideline_title": "Urticaria",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "management -refer to higher center after"
+      },
+      "source_text": "management -refer to higher center after"
+    },
+    {
+      "id": "1c585a058a4ca26b7bc30ea3a1ea88f55ff291367926c613853c670cfb4cff29",
+      "type": "REFER_IF",
+      "source_id": "disease:urticaria-and-angioedema",
+      "source_label": "Disease",
+      "target_id": "referralcriteria:management-refer-to-higher-center-after",
+      "target_label": "ReferralCriteria",
+      "document_id": "ICMR_STW_urticaria_4326a434",
+      "guideline_title": "Urticaria",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_urticaria_4326a434",
+        "guideline_title": "Urticaria",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "management -refer to higher center after"
+      },
+      "source_text": "management -refer to higher center after"
+    },
+    {
+      "id": "5a22ccfddc519dff39fbcac34538c07c58e0f93b796558116d7d4e4f8154af5b",
+      "type": "SUPPORTED_BY",
+      "source_id": "referralcriteria:refer-to-a-higher-centre",
+      "source_label": "ReferralCriteria",
+      "target_id": "clinicalchunk:671b12149e59660180155053",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_urticaria_4326a434",
+      "guideline_title": "Urticaria",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_urticaria_4326a434",
+        "guideline_title": "Urticaria",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "REFER TO A HIGHER CENTRE"
+      },
+      "source_text": "REFER TO A HIGHER CENTRE"
+    },
+    {
+      "id": "8279fa57954866265a09d6cc8d3f08bf20abf4bb3f2f57b2c335cc369f0a914f",
+      "type": "REFER_IF",
+      "source_id": "disease:urticaria-and-angioedema",
+      "source_label": "Disease",
+      "target_id": "referralcriteria:refer-to-a-higher-centre",
+      "target_label": "ReferralCriteria",
+      "document_id": "ICMR_STW_urticaria_4326a434",
+      "guideline_title": "Urticaria",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_urticaria_4326a434",
+        "guideline_title": "Urticaria",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "REFER TO A HIGHER CENTRE"
+      },
+      "source_text": "REFER TO A HIGHER CENTRE"
+    },
+    {
+      "id": "28e4cab35197447e7b68d2179d5175638395066668180c52017c3ac0ca0680ea",
+      "type": "SUPPORTED_BY",
+      "source_id": "referralcriteria:refer-to-higher-centre",
+      "source_label": "ReferralCriteria",
+      "target_id": "clinicalchunk:671b12149e59660180155053",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_urticaria_4326a434",
+      "guideline_title": "Urticaria",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_urticaria_4326a434",
+        "guideline_title": "Urticaria",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Refer to higher centre"
+      },
+      "source_text": "Refer to higher centre"
+    },
+    {
+      "id": "a6ad437176bbac97137909ac0504ee3c836bc38d6ac1df46c09e31fb4d6f0767",
+      "type": "REFER_IF",
+      "source_id": "disease:urticaria-and-angioedema",
+      "source_label": "Disease",
+      "target_id": "referralcriteria:refer-to-higher-centre",
+      "target_label": "ReferralCriteria",
+      "document_id": "ICMR_STW_urticaria_4326a434",
+      "guideline_title": "Urticaria",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_urticaria_4326a434",
+        "guideline_title": "Urticaria",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Refer to higher centre"
+      },
+      "source_text": "Refer to higher centre"
+    }
+  ]
+}

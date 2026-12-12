@@ -1,0 +1,15 @@
+__pycache__/
+*.py[cod]
+.venv/
+.env
+.env.*
+!config/openai.env.example
+.pytest_cache/
+*.tmp
+*.temp
+*.part
+*.download
+*.log
+/data/raw/*.pdf
+data/registry/*.sqlite
+reports/*.html

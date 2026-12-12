@@ -1,0 +1,1141 @@
+{
+  "document_id": "ICMR_STW_hernia-in-children-congenital-hernia_a37a6cac",
+  "guideline_title": "Hernia in children/ Congenital Hernia",
+  "source_checksum": "304d14413a58979e07c9660323013bce03319b966713cdda2af80c58bef0442b",
+  "extraction_method": "rule_nlp_extracted",
+  "node_count": 20,
+  "relationship_count": 35,
+  "nodes": [
+    {
+      "id": "guideline:hernia-in-children-congenital-hernia",
+      "label": "Guideline",
+      "name": "Hernia in children/ Congenital Hernia",
+      "document_id": "ICMR_STW_hernia-in-children-congenital-hernia_a37a6cac",
+      "guideline_title": "Hernia in children/ Congenital Hernia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_hernia-in-children-congenital-hernia_a37a6cac",
+          "guideline_title": "Hernia in children/ Congenital Hernia",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Hernia in children/ Congenital Hernia"
+        }
+      ],
+      "properties": {
+        "source_url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1726569368_congenital_inguinal_hernias.pdf",
+        "original_filename": "ICMR_STW_hernia-in-children-congenital-hernia_a37a6cac.pdf",
+        "specialty": "Paediatric Surgery"
+      }
+    },
+    {
+      "id": "organization:department-of-health-research",
+      "label": "Organization",
+      "name": "Department of Health Research",
+      "document_id": "ICMR_STW_hernia-in-children-congenital-hernia_a37a6cac",
+      "guideline_title": "Hernia in children/ Congenital Hernia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_hernia-in-children-congenital-hernia_a37a6cac",
+          "guideline_title": "Hernia in children/ Congenital Hernia",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "©Department of Health Research, Ministry of Health & Family Welfare, Government of India."
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "disease:congenital-inguinal-hernias",
+      "label": "Disease",
+      "name": "CONGENITAL INGUINAL HERNIAS",
+      "document_id": "ICMR_STW_hernia-in-children-congenital-hernia_a37a6cac",
+      "guideline_title": "Hernia in children/ Congenital Hernia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_hernia-in-children-congenital-hernia_a37a6cac",
+          "guideline_title": "Hernia in children/ Congenital Hernia",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "CONGENITAL INGUINAL HERNIAS"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "workflow:congenital-inguinal-hernias",
+      "label": "Workflow",
+      "name": "CONGENITAL INGUINAL HERNIAS",
+      "document_id": "ICMR_STW_hernia-in-children-congenital-hernia_a37a6cac",
+      "guideline_title": "Hernia in children/ Congenital Hernia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_hernia-in-children-congenital-hernia_a37a6cac",
+          "guideline_title": "Hernia in children/ Congenital Hernia",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "CONGENITAL INGUINAL HERNIAS"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "section:congenital-inguinal-hernias-clinical-findings",
+      "label": "Section",
+      "name": "CONGENITAL INGUINAL HERNIAS — Clinical Findings",
+      "document_id": "ICMR_STW_hernia-in-children-congenital-hernia_a37a6cac",
+      "guideline_title": "Hernia in children/ Congenital Hernia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_hernia-in-children-congenital-hernia_a37a6cac",
+          "guideline_title": "Hernia in children/ Congenital Hernia",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "EXAMINATION"
+        }
+      ],
+      "properties": {
+        "section_type": "Clinical Findings"
+      }
+    },
+    {
+      "id": "section:congenital-inguinal-hernias-clinical-presentation",
+      "label": "Section",
+      "name": "CONGENITAL INGUINAL HERNIAS — Clinical Presentation",
+      "document_id": "ICMR_STW_hernia-in-children-congenital-hernia_a37a6cac",
+      "guideline_title": "Hernia in children/ Congenital Hernia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_hernia-in-children-congenital-hernia_a37a6cac",
+          "guideline_title": "Hernia in children/ Congenital Hernia",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "PRESENTATION"
+        }
+      ],
+      "properties": {
+        "section_type": "Clinical Presentation"
+      }
+    },
+    {
+      "id": "section:congenital-inguinal-hernias-investigations",
+      "label": "Section",
+      "name": "CONGENITAL INGUINAL HERNIAS — Investigations",
+      "document_id": "ICMR_STW_hernia-in-children-congenital-hernia_a37a6cac",
+      "guideline_title": "Hernia in children/ Congenital Hernia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_hernia-in-children-congenital-hernia_a37a6cac",
+          "guideline_title": "Hernia in children/ Congenital Hernia",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "INVESTIGATION"
+        }
+      ],
+      "properties": {
+        "section_type": "Investigations"
+      }
+    },
+    {
+      "id": "clinicalchunk:fd723af399ad2c035f24953b",
+      "label": "ClinicalChunk",
+      "name": "Standard Treatment Workflow (STW) CONGENITAL INGUINAL HERNIAS ICD-10-K46 TREATMENT OF CHOICE: Inguinal herniotomy or laparoscopic repair under general anaesthesia • Complicated hernias may need additional manoeuvres: simple reduction or laproscopic reduction for irreducible hernias, bowel repair/ resection-anastomosis for vascular comprise of bowel • In female hernia, the sac should be opened and inspected for presence of fallopian tube which must be preserved. • It is recommended that the surgery be carried out by a paediatric surgeon and that anaesthetist should be experienced in paediatric and neonatal anaesthesia MANDATORY FACILITIES IN THE CENTER • Term neonate or pre-term neonate (less than 60 weeks post-conception age): dedicated Surgical NICU managed by pediatric surgeon or NICU managed by neonatologist • Older kids: round-the-clock paediatrician or paediatric surgeon for post-ope",
+      "document_id": "ICMR_STW_hernia-in-children-congenital-hernia_a37a6cac",
+      "guideline_title": "Hernia in children/ Congenital Hernia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_hernia-in-children-congenital-hernia_a37a6cac",
+          "guideline_title": "Hernia in children/ Congenital Hernia",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Standard Treatment Workﬂow (STW) CONGENITAL INGUINAL HERNIAS ICD-10-K46 TREATMENT OF CHOICE: Inguinal herniotomy or laparoscopic repair under general anaesthesia • Complicated hernias may need additional manoeuvres: simple reduction or laproscopic reduction for irreducible hernias, bowel repair/ resection-anastomosis for vascular comprise of bowel • In female hernia, the sac should be opened and inspected for presence of fallopian tube which must be preserved. • It is recommended that the surger"
+        }
+      ],
+      "properties": {
+        "text": "Standard Treatment Workﬂow (STW) CONGENITAL INGUINAL HERNIAS ICD-10-K46 TREATMENT OF CHOICE: Inguinal herniotomy or laparoscopic repair under general anaesthesia • Complicated hernias may need additional manoeuvres: simple reduction or laproscopic reduction for irreducible hernias, bowel repair/ resection-anastomosis for vascular comprise of bowel • In female hernia, the sac should be opened and inspected for presence of fallopian tube which must be preserved. • It is recommended that the surgery be carried out by a paediatric surgeon and that anaesthetist should be experienced in paediatric and neonatal anaesthesia MANDATORY FACILITIES IN THE CENTER • Term neonate or pre-term neonate (less than 60 weeks post-conception age): dedicated Surgical NICU managed by pediatric surgeon or NICU managed by neonatologist • Older kids: round-the-clock paediatrician or paediatric surgeon for post-ope",
+        "status": "extracted"
+      }
+    },
+    {
+      "id": "clinicalchunk:1a9390e72fb945750d75bad8",
+      "label": "ClinicalChunk",
+      "name": "rative monitoring • The primary/ community/ district health centre should make the diagnosis, explain the danger signs to the parents and refer the patient to a higher centre with defined infrastructure • Children with complicated hernia without peritonitis: Should attempt reduction without sedation. With peritonitis: Insert NG and initiate reduction and refer to higher facility immediately TIMING AND PLACE OF SURGERY As early as possible but not a dire emergency. Danger signs should be explained to the parents at the time of making the diagnosis itself Surgical NICU managed by Pediatric Surgeon or NICU managed by neonatologist In inborn neonates who are diagnosed with inguinal hernia, surgery should preferably be performed prior to discharge FOLLOW-UP: WITH WHOM? • The first follow-up after discharge should be with the operating surgeon. • Subsequent follow-up may be with the primary heal",
+      "document_id": "ICMR_STW_hernia-in-children-congenital-hernia_a37a6cac",
+      "guideline_title": "Hernia in children/ Congenital Hernia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_hernia-in-children-congenital-hernia_a37a6cac",
+          "guideline_title": "Hernia in children/ Congenital Hernia",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "rative monitoring • The primary/ community/ district health centre should make the diagnosis, explain the danger signs to the parents and refer the patient to a higher centre with deﬁned infrastructure • Children with complicated hernia without peritonitis: Should attempt reduction without sedation. With peritonitis: Insert NG and initiate reduction and refer to higher facility immediately TIMING AND PLACE OF SURGERY As early as possible but not a dire emergency. Danger signs should be explained"
+        }
+      ],
+      "properties": {
+        "text": "rative monitoring • The primary/ community/ district health centre should make the diagnosis, explain the danger signs to the parents and refer the patient to a higher centre with deﬁned infrastructure • Children with complicated hernia without peritonitis: Should attempt reduction without sedation. With peritonitis: Insert NG and initiate reduction and refer to higher facility immediately TIMING AND PLACE OF SURGERY As early as possible but not a dire emergency. Danger signs should be explained to the parents at the time of making the diagnosis itself Surgical NICU managed by Pediatric Surgeon or NICU managed by neonatologist In inborn neonates who are diagnosed with inguinal hernia, surgery should preferably be performed prior to discharge FOLLOW-UP: WITH WHOM? • The ﬁrst follow-up after discharge should be with the operating surgeon. • Subsequent follow-up may be with the primary heal",
+        "status": "extracted"
+      }
+    },
+    {
+      "id": "clinicalchunk:164154b2b5d7743ce1e5f2db",
+      "label": "ClinicalChunk",
+      "name": "th centre close to the residence of the patient subject to approval by the operative surgeon Complicated Irreducible with features of peritonitis Stabilize followed by urgent surgery Surgeon’s comfort SWELLING: Inguinal or inguinoscrotal (inguinolabial), reducible (with or without gurgling sound) or irreducible, cough impulse SILK GLOVE SIGN: Palpable silky thickening of cord CONTRALATERAL INGUINAL HERNIA: Upto 20% of patients may have synchronous contralateral inguinal hernia AGGRAVATING FACTORS: In males with bilateral inguinal hernia (especially if associated with umbilical hernia), lower urinary tract outflow obstruction must be ruled out; connective tissue disorders, etc CONTENT OF SWELLING: Usually only bowel and omentum, ovary (and/ or fallopian tube) in females and testis in boys with associated cryptorchidism; torsion of gonad to be ruled out LOOK FOR DANGER SIGNS SWELLING: Locat",
+      "document_id": "ICMR_STW_hernia-in-children-congenital-hernia_a37a6cac",
+      "guideline_title": "Hernia in children/ Congenital Hernia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_hernia-in-children-congenital-hernia_a37a6cac",
+          "guideline_title": "Hernia in children/ Congenital Hernia",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "th centre close to the residence of the patient subject to approval by the operative surgeon Complicated Irreducible with features of peritonitis Stabilize followed by urgent surgery Surgeon’s comfort SWELLING: Inguinal or inguinoscrotal (inguinolabial), reducible (with or without gurgling sound) or irreducible, cough impulse SILK GLOVE SIGN: Palpable silky thickening of cord CONTRALATERAL INGUINAL HERNIA: Upto 20% of patients may have synchronous contralateral inguinal hernia AGGRAVATING FACTOR"
+        }
+      ],
+      "properties": {
+        "text": "th centre close to the residence of the patient subject to approval by the operative surgeon Complicated Irreducible with features of peritonitis Stabilize followed by urgent surgery Surgeon’s comfort SWELLING: Inguinal or inguinoscrotal (inguinolabial), reducible (with or without gurgling sound) or irreducible, cough impulse SILK GLOVE SIGN: Palpable silky thickening of cord CONTRALATERAL INGUINAL HERNIA: Upto 20% of patients may have synchronous contralateral inguinal hernia AGGRAVATING FACTORS: In males with bilateral inguinal hernia (especially if associated with umbilical hernia), lower urinary tract outﬂow obstruction must be ruled out; connective tissue disorders, etc CONTENT OF SWELLING: Usually only bowel and omentum, ovary (and/ or fallopian tube) in females and testis in boys with associated cryptorchidism; torsion of gonad to be ruled out LOOK FOR DANGER SIGNS SWELLING: Locat",
+        "status": "extracted"
+      }
+    },
+    {
+      "id": "clinicalchunk:6642944a382e44aa38885964",
+      "label": "ClinicalChunk",
+      "name": "ed in groin, labia, scrotum or inguino-scrotal, intermittent, reducible or irreducible, more prominent upon straining or crying EXAMINATION ESSENTIAL: Hemogram, serum electrolytes, other blood investigations depending upon general condition of patient and co-morbidities as per anaesthetist DESIRABLE: Ultrasonography & Karyotype (in all female inguinal hernias) to rule out complete androgen insensitivity syndrome PRE-ANAESTHESIA ASSESSMENT KEEP A HIGH THRESHOLD FOR INVASIVE PROCEDURES PRESENTATION This STW has been prepared by national experts of India with feasibility considerations for various levels of healthcare system in the country. These broad guidelines are advisory, and are based on expert opinions and available scientific evidence. There may be variations in the management of an individual patient based on his/her specific condition, as decided by the treating physician. There wil",
+      "document_id": "ICMR_STW_hernia-in-children-congenital-hernia_a37a6cac",
+      "guideline_title": "Hernia in children/ Congenital Hernia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_hernia-in-children-congenital-hernia_a37a6cac",
+          "guideline_title": "Hernia in children/ Congenital Hernia",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "ed in groin, labia, scrotum or inguino-scrotal, intermittent, reducible or irreducible, more prominent upon straining or crying EXAMINATION ESSENTIAL: Hemogram, serum electrolytes, other blood investigations depending upon general condition of patient and co-morbidities as per anaesthetist DESIRABLE: Ultrasonography & Karyotype (in all female inguinal hernias) to rule out complete androgen insensitivity syndrome PRE-ANAESTHESIA ASSESSMENT KEEP A HIGH THRESHOLD FOR INVASIVE PROCEDURES PRESENTATIO"
+        }
+      ],
+      "properties": {
+        "text": "ed in groin, labia, scrotum or inguino-scrotal, intermittent, reducible or irreducible, more prominent upon straining or crying EXAMINATION ESSENTIAL: Hemogram, serum electrolytes, other blood investigations depending upon general condition of patient and co-morbidities as per anaesthetist DESIRABLE: Ultrasonography & Karyotype (in all female inguinal hernias) to rule out complete androgen insensitivity syndrome PRE-ANAESTHESIA ASSESSMENT KEEP A HIGH THRESHOLD FOR INVASIVE PROCEDURES PRESENTATION This STW has been prepared by national experts of India with feasibility considerations for various levels of healthcare system in the country. These broad guidelines are advisory, and are based on expert opinions and available scientiﬁc evidence. There may be variations in the management of an individual patient based on his/her speciﬁc condition, as decided by the treating physician. There wil",
+        "status": "extracted"
+      }
+    },
+    {
+      "id": "clinicalchunk:b60cb0da47cf7ba0abea2dad",
+      "label": "ClinicalChunk",
+      "name": "l be no indemnity for direct or indirect consequences. Kindly visit the website of DHR for more information: (stw.icmr.org.in) for more information. ©Department of Health Research, Ministry of Health & Family Welfare, Government of India. Urgent surgery INGUINAL HERNIA DECISION TREE TREATMENT (SURGERY) INVESTIGATION WHAT IS IT? Condition wherein the processus vaginalis fails to obliterate after descent of the respective testis resulting in protrusion of bowel, omentum or other intra-abdominal contents into the inguinal canal or beyond. Occurs in 1-5% of new-borns, 10% of preterm new-borns CONSTITUTIONAL SYMPTOMS: When the hernia is incarcerated, and the bowel perforated ABDOMINAL DISTENTION, OBSTIPATION OR VOMITING (BILIOUS OR NON-BILIOUS): When the hernia is obstructed or incarcerated Herniotomy by inguinal approach Laparotomy by lower transverse incision, reduction of con- tents & deep",
+      "document_id": "ICMR_STW_hernia-in-children-congenital-hernia_a37a6cac",
+      "guideline_title": "Hernia in children/ Congenital Hernia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_hernia-in-children-congenital-hernia_a37a6cac",
+          "guideline_title": "Hernia in children/ Congenital Hernia",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "l be no indemnity for direct or indirect consequences. Kindly visit the website of DHR for more information: (stw.icmr.org.in) for more information. ©Department of Health Research, Ministry of Health & Family Welfare, Government of India. Urgent surgery INGUINAL HERNIA DECISION TREE TREATMENT (SURGERY) INVESTIGATION WHAT IS IT? Condition wherein the processus vaginalis fails to obliterate after descent of the respective testis resulting in protrusion of bowel, omentum or other intra-abdominal co"
+        }
+      ],
+      "properties": {
+        "text": "l be no indemnity for direct or indirect consequences. Kindly visit the website of DHR for more information: (stw.icmr.org.in) for more information. ©Department of Health Research, Ministry of Health & Family Welfare, Government of India. Urgent surgery INGUINAL HERNIA DECISION TREE TREATMENT (SURGERY) INVESTIGATION WHAT IS IT? Condition wherein the processus vaginalis fails to obliterate after descent of the respective testis resulting in protrusion of bowel, omentum or other intra-abdominal contents into the inguinal canal or beyond. Occurs in 1-5% of new-borns, 10% of preterm new-borns CONSTITUTIONAL SYMPTOMS: When the hernia is incarcerated, and the bowel perforated ABDOMINAL DISTENTION, OBSTIPATION OR VOMITING (BILIOUS OR NON-BILIOUS): When the hernia is obstructed or incarcerated Herniotomy by inguinal approach Laparotomy by lower transverse incision, reduction of con- tents & deep",
+        "status": "extracted"
+      }
+    },
+    {
+      "id": "clinicalchunk:1124049c26b0acc6e4de7c06",
+      "label": "ClinicalChunk",
+      "name": "ring closure/ tightening Irreducible with No signs of peritonitis Reduction (+ sedation) Reduction successful Reduction not successful Herniotomy after 24-48 hours Uncomplicated Lap repair of hernia along with Herniotomy DANGER SIGNS Irreducibility of swelling in isolation or associated with: • Irritable, inconsolable child • Distention of abdomen and obstipation • Bilious vomiting • Unilateral, swollen and erythematous labia: may suggest torsion of ovary • Peritonitis Note: Few scenarios like doubtful contralateral hernia, patients with conditions like exstrophic bladder may require bilateral exploration July/ 2022 Department of Health Research Ministry of Health and Family Welfare, Government of India Obstructive inguinal hernia",
+      "document_id": "ICMR_STW_hernia-in-children-congenital-hernia_a37a6cac",
+      "guideline_title": "Hernia in children/ Congenital Hernia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_hernia-in-children-congenital-hernia_a37a6cac",
+          "guideline_title": "Hernia in children/ Congenital Hernia",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "ring closure/ tightening Irreducible with No signs of peritonitis Reduction (+ sedation) Reduction successful Reduction not successful Herniotomy after 24-48 hours Uncomplicated Lap repair of hernia along with Herniotomy DANGER SIGNS Irreducibility of swelling in isolation or associated with: • Irritable, inconsolable child • Distention of abdomen and obstipation • Bilious vomiting • Unilateral, swollen and erythematous labia: may suggest torsion of ovary • Peritonitis Note: Few scenarios like d"
+        }
+      ],
+      "properties": {
+        "text": "ring closure/ tightening Irreducible with No signs of peritonitis Reduction (+ sedation) Reduction successful Reduction not successful Herniotomy after 24-48 hours Uncomplicated Lap repair of hernia along with Herniotomy DANGER SIGNS Irreducibility of swelling in isolation or associated with: • Irritable, inconsolable child • Distention of abdomen and obstipation • Bilious vomiting • Unilateral, swollen and erythematous labia: may suggest torsion of ovary • Peritonitis Note: Few scenarios like doubtful contralateral hernia, patients with conditions like exstrophic bladder may require bilateral exploration July/ 2022 Department of Health Research Ministry of Health and Family Welfare, Government of India Obstructive inguinal hernia",
+        "status": "extracted"
+      }
+    },
+    {
+      "id": "icd10code:k46",
+      "label": "ICD10Code",
+      "name": "K46",
+      "document_id": "ICMR_STW_hernia-in-children-congenital-hernia_a37a6cac",
+      "guideline_title": "Hernia in children/ Congenital Hernia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_hernia-in-children-congenital-hernia_a37a6cac",
+          "guideline_title": "Hernia in children/ Congenital Hernia",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "ICD-10-K46"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "symptom:swelling",
+      "label": "Symptom",
+      "name": "swelling",
+      "document_id": "ICMR_STW_hernia-in-children-congenital-hernia_a37a6cac",
+      "guideline_title": "Hernia in children/ Congenital Hernia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_hernia-in-children-congenital-hernia_a37a6cac",
+          "guideline_title": "Hernia in children/ Congenital Hernia",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "SWELLING: Inguinal or inguinoscrotal (inguinolabial),"
+        },
+        {
+          "document_id": "ICMR_STW_hernia-in-children-congenital-hernia_a37a6cac",
+          "guideline_title": "Hernia in children/ Congenital Hernia",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "CONTENT OF SWELLING: Usually only bowel and"
+        },
+        {
+          "document_id": "ICMR_STW_hernia-in-children-congenital-hernia_a37a6cac",
+          "guideline_title": "Hernia in children/ Congenital Hernia",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "SWELLING: Located in groin,"
+        },
+        {
+          "document_id": "ICMR_STW_hernia-in-children-congenital-hernia_a37a6cac",
+          "guideline_title": "Hernia in children/ Congenital Hernia",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Irreducibility of swelling in isolation or associated"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "symptom:cough",
+      "label": "Symptom",
+      "name": "cough",
+      "document_id": "ICMR_STW_hernia-in-children-congenital-hernia_a37a6cac",
+      "guideline_title": "Hernia in children/ Congenital Hernia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_hernia-in-children-congenital-hernia_a37a6cac",
+          "guideline_title": "Hernia in children/ Congenital Hernia",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "irreducible, cough impulse"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "diagnostictest:serum-electrolytes",
+      "label": "DiagnosticTest",
+      "name": "serum electrolytes",
+      "document_id": "ICMR_STW_hernia-in-children-congenital-hernia_a37a6cac",
+      "guideline_title": "Hernia in children/ Congenital Hernia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_hernia-in-children-congenital-hernia_a37a6cac",
+          "guideline_title": "Hernia in children/ Congenital Hernia",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "ESSENTIAL: Hemogram, serum electrolytes, other blood"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "diagnostictest:ultrasonography",
+      "label": "DiagnosticTest",
+      "name": "ultrasonography",
+      "document_id": "ICMR_STW_hernia-in-children-congenital-hernia_a37a6cac",
+      "guideline_title": "Hernia in children/ Congenital Hernia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_hernia-in-children-congenital-hernia_a37a6cac",
+          "guideline_title": "Hernia in children/ Congenital Hernia",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "DESIRABLE: Ultrasonography & Karyotype (in all female inguinal"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "symptom:vomiting",
+      "label": "Symptom",
+      "name": "vomiting",
+      "document_id": "ICMR_STW_hernia-in-children-congenital-hernia_a37a6cac",
+      "guideline_title": "Hernia in children/ Congenital Hernia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_hernia-in-children-congenital-hernia_a37a6cac",
+          "guideline_title": "Hernia in children/ Congenital Hernia",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Bilious vomiting"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "referralcriteria:initiate-reduction-and-refer-to-higher-facility-immediately",
+      "label": "ReferralCriteria",
+      "name": "initiate reduction and refer to higher facility immediately",
+      "document_id": "ICMR_STW_hernia-in-children-congenital-hernia_a37a6cac",
+      "guideline_title": "Hernia in children/ Congenital Hernia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_hernia-in-children-congenital-hernia_a37a6cac",
+          "guideline_title": "Hernia in children/ Congenital Hernia",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "initiate reduction and refer to higher facility immediately"
+        }
+      ],
+      "properties": {}
+    }
+  ],
+  "relationships": [
+    {
+      "id": "cdae300765a3eea2e155311b88d9b74fe2a53ba37bc171bc19d24423386fd1d9",
+      "type": "PUBLISHED_BY",
+      "source_id": "guideline:hernia-in-children-congenital-hernia",
+      "source_label": "Guideline",
+      "target_id": "organization:department-of-health-research",
+      "target_label": "Organization",
+      "document_id": "ICMR_STW_hernia-in-children-congenital-hernia_a37a6cac",
+      "guideline_title": "Hernia in children/ Congenital Hernia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_hernia-in-children-congenital-hernia_a37a6cac",
+        "guideline_title": "Hernia in children/ Congenital Hernia",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "©Department of Health Research, Ministry of Health & Family Welfare, Government of India."
+      },
+      "source_text": "©Department of Health Research, Ministry of Health & Family Welfare, Government of India."
+    },
+    {
+      "id": "1aa08b442bb5c59cd2e6ccc7cfc706ca6b2bf138f40b9148671316afc04f5455",
+      "type": "PART_OF_GUIDELINE",
+      "source_id": "workflow:congenital-inguinal-hernias",
+      "source_label": "Workflow",
+      "target_id": "guideline:hernia-in-children-congenital-hernia",
+      "target_label": "Guideline",
+      "document_id": "ICMR_STW_hernia-in-children-congenital-hernia_a37a6cac",
+      "guideline_title": "Hernia in children/ Congenital Hernia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_hernia-in-children-congenital-hernia_a37a6cac",
+        "guideline_title": "Hernia in children/ Congenital Hernia",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "CONGENITAL INGUINAL HERNIAS"
+      },
+      "source_text": "CONGENITAL INGUINAL HERNIAS"
+    },
+    {
+      "id": "b8a18b4f525468b55a18f7d20123f558a218fc0068736427ef66fe950f424918",
+      "type": "MENTIONS",
+      "source_id": "workflow:congenital-inguinal-hernias",
+      "source_label": "Workflow",
+      "target_id": "disease:congenital-inguinal-hernias",
+      "target_label": "Disease",
+      "document_id": "ICMR_STW_hernia-in-children-congenital-hernia_a37a6cac",
+      "guideline_title": "Hernia in children/ Congenital Hernia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_hernia-in-children-congenital-hernia_a37a6cac",
+        "guideline_title": "Hernia in children/ Congenital Hernia",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "CONGENITAL INGUINAL HERNIAS"
+      },
+      "source_text": "CONGENITAL INGUINAL HERNIAS"
+    },
+    {
+      "id": "deaba2b45ac52f5724f9f3e115c6c599c352878ae4bb482d013f7937bcee7d2c",
+      "type": "HAS_SECTION",
+      "source_id": "workflow:congenital-inguinal-hernias",
+      "source_label": "Workflow",
+      "target_id": "section:congenital-inguinal-hernias-clinical-findings",
+      "target_label": "Section",
+      "document_id": "ICMR_STW_hernia-in-children-congenital-hernia_a37a6cac",
+      "guideline_title": "Hernia in children/ Congenital Hernia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_hernia-in-children-congenital-hernia_a37a6cac",
+        "guideline_title": "Hernia in children/ Congenital Hernia",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "EXAMINATION"
+      },
+      "source_text": "EXAMINATION"
+    },
+    {
+      "id": "8cce8460cdd66d9d7b61ea311124d164653dd21716ebe91ebc26022990a9af08",
+      "type": "HAS_SECTION",
+      "source_id": "workflow:congenital-inguinal-hernias",
+      "source_label": "Workflow",
+      "target_id": "section:congenital-inguinal-hernias-clinical-presentation",
+      "target_label": "Section",
+      "document_id": "ICMR_STW_hernia-in-children-congenital-hernia_a37a6cac",
+      "guideline_title": "Hernia in children/ Congenital Hernia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_hernia-in-children-congenital-hernia_a37a6cac",
+        "guideline_title": "Hernia in children/ Congenital Hernia",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "PRESENTATION"
+      },
+      "source_text": "PRESENTATION"
+    },
+    {
+      "id": "463ca39b5980ca4515a9f52c17373851bb75c86420b5ce66e225c7b9f8cb6c1d",
+      "type": "HAS_SECTION",
+      "source_id": "workflow:congenital-inguinal-hernias",
+      "source_label": "Workflow",
+      "target_id": "section:congenital-inguinal-hernias-investigations",
+      "target_label": "Section",
+      "document_id": "ICMR_STW_hernia-in-children-congenital-hernia_a37a6cac",
+      "guideline_title": "Hernia in children/ Congenital Hernia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_hernia-in-children-congenital-hernia_a37a6cac",
+        "guideline_title": "Hernia in children/ Congenital Hernia",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "INVESTIGATION"
+      },
+      "source_text": "INVESTIGATION"
+    },
+    {
+      "id": "24f7bfdfdaf5fe6145cc27af4c63b07ca06fca02c33b1c2e29acd72e1f6a92ea",
+      "type": "HAS_CHUNK",
+      "source_id": "workflow:congenital-inguinal-hernias",
+      "source_label": "Workflow",
+      "target_id": "clinicalchunk:fd723af399ad2c035f24953b",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_hernia-in-children-congenital-hernia_a37a6cac",
+      "guideline_title": "Hernia in children/ Congenital Hernia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_hernia-in-children-congenital-hernia_a37a6cac",
+        "guideline_title": "Hernia in children/ Congenital Hernia",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Standard Treatment Workﬂow (STW) CONGENITAL INGUINAL HERNIAS ICD-10-K46 TREATMENT OF CHOICE: Inguinal herniotomy or laparoscopic repair under general anaesthesia • Complicated hernias may need additional manoeuvres: simple reduction or laproscopic reduction for irreducible hernias, bowel repair/ resection-anastomosis for vascular comprise of bowel • In female hernia, the sac should be opened and inspected for presence of fallopian tube which must be preserved. • It is recommended that the surger"
+      },
+      "source_text": "Standard Treatment Workﬂow (STW) CONGENITAL INGUINAL HERNIAS ICD-10-K46 TREATMENT OF CHOICE: Inguinal herniotomy or laparoscopic repair under general anaesthesia • Complicated hernias may need additional manoeuvres: simple reduction or laproscopic reduction for irreducible hernias, bowel repair/ resection-anastomosis for vascular comprise of bowel • In female hernia, the sac should be opened and inspected for presence of fallopian tube which must be preserved. • It is recommended that the surger"
+    },
+    {
+      "id": "55b2787254f115ade2b2fc61fddfdcc59701321390a7b817f183c3246a9008f6",
+      "type": "HAS_CHUNK",
+      "source_id": "workflow:congenital-inguinal-hernias",
+      "source_label": "Workflow",
+      "target_id": "clinicalchunk:1a9390e72fb945750d75bad8",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_hernia-in-children-congenital-hernia_a37a6cac",
+      "guideline_title": "Hernia in children/ Congenital Hernia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_hernia-in-children-congenital-hernia_a37a6cac",
+        "guideline_title": "Hernia in children/ Congenital Hernia",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "rative monitoring • The primary/ community/ district health centre should make the diagnosis, explain the danger signs to the parents and refer the patient to a higher centre with deﬁned infrastructure • Children with complicated hernia without peritonitis: Should attempt reduction without sedation. With peritonitis: Insert NG and initiate reduction and refer to higher facility immediately TIMING AND PLACE OF SURGERY As early as possible but not a dire emergency. Danger signs should be explained"
+      },
+      "source_text": "rative monitoring • The primary/ community/ district health centre should make the diagnosis, explain the danger signs to the parents and refer the patient to a higher centre with deﬁned infrastructure • Children with complicated hernia without peritonitis: Should attempt reduction without sedation. With peritonitis: Insert NG and initiate reduction and refer to higher facility immediately TIMING AND PLACE OF SURGERY As early as possible but not a dire emergency. Danger signs should be explained"
+    },
+    {
+      "id": "714e725a51b653c9d352dfa1ff7b8854a957241138236fd3d5196043712f6950",
+      "type": "HAS_CHUNK",
+      "source_id": "workflow:congenital-inguinal-hernias",
+      "source_label": "Workflow",
+      "target_id": "clinicalchunk:164154b2b5d7743ce1e5f2db",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_hernia-in-children-congenital-hernia_a37a6cac",
+      "guideline_title": "Hernia in children/ Congenital Hernia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_hernia-in-children-congenital-hernia_a37a6cac",
+        "guideline_title": "Hernia in children/ Congenital Hernia",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "th centre close to the residence of the patient subject to approval by the operative surgeon Complicated Irreducible with features of peritonitis Stabilize followed by urgent surgery Surgeon’s comfort SWELLING: Inguinal or inguinoscrotal (inguinolabial), reducible (with or without gurgling sound) or irreducible, cough impulse SILK GLOVE SIGN: Palpable silky thickening of cord CONTRALATERAL INGUINAL HERNIA: Upto 20% of patients may have synchronous contralateral inguinal hernia AGGRAVATING FACTOR"
+      },
+      "source_text": "th centre close to the residence of the patient subject to approval by the operative surgeon Complicated Irreducible with features of peritonitis Stabilize followed by urgent surgery Surgeon’s comfort SWELLING: Inguinal or inguinoscrotal (inguinolabial), reducible (with or without gurgling sound) or irreducible, cough impulse SILK GLOVE SIGN: Palpable silky thickening of cord CONTRALATERAL INGUINAL HERNIA: Upto 20% of patients may have synchronous contralateral inguinal hernia AGGRAVATING FACTOR"
+    },
+    {
+      "id": "7c313f420e7fc11c4e6c66a8eb5b566d3c6d52b6b34ec318906f04c52fb1dba9",
+      "type": "HAS_CHUNK",
+      "source_id": "workflow:congenital-inguinal-hernias",
+      "source_label": "Workflow",
+      "target_id": "clinicalchunk:6642944a382e44aa38885964",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_hernia-in-children-congenital-hernia_a37a6cac",
+      "guideline_title": "Hernia in children/ Congenital Hernia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_hernia-in-children-congenital-hernia_a37a6cac",
+        "guideline_title": "Hernia in children/ Congenital Hernia",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "ed in groin, labia, scrotum or inguino-scrotal, intermittent, reducible or irreducible, more prominent upon straining or crying EXAMINATION ESSENTIAL: Hemogram, serum electrolytes, other blood investigations depending upon general condition of patient and co-morbidities as per anaesthetist DESIRABLE: Ultrasonography & Karyotype (in all female inguinal hernias) to rule out complete androgen insensitivity syndrome PRE-ANAESTHESIA ASSESSMENT KEEP A HIGH THRESHOLD FOR INVASIVE PROCEDURES PRESENTATIO"
+      },
+      "source_text": "ed in groin, labia, scrotum or inguino-scrotal, intermittent, reducible or irreducible, more prominent upon straining or crying EXAMINATION ESSENTIAL: Hemogram, serum electrolytes, other blood investigations depending upon general condition of patient and co-morbidities as per anaesthetist DESIRABLE: Ultrasonography & Karyotype (in all female inguinal hernias) to rule out complete androgen insensitivity syndrome PRE-ANAESTHESIA ASSESSMENT KEEP A HIGH THRESHOLD FOR INVASIVE PROCEDURES PRESENTATIO"
+    },
+    {
+      "id": "217f928118a72715acb00777b2a70a73b37aa9ead6d7be420b91a6fc6aaf9306",
+      "type": "HAS_CHUNK",
+      "source_id": "section:congenital-inguinal-hernias-clinical-findings",
+      "source_label": "Section",
+      "target_id": "clinicalchunk:6642944a382e44aa38885964",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_hernia-in-children-congenital-hernia_a37a6cac",
+      "guideline_title": "Hernia in children/ Congenital Hernia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_hernia-in-children-congenital-hernia_a37a6cac",
+        "guideline_title": "Hernia in children/ Congenital Hernia",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "ed in groin, labia, scrotum or inguino-scrotal, intermittent, reducible or irreducible, more prominent upon straining or crying EXAMINATION ESSENTIAL: Hemogram, serum electrolytes, other blood investigations depending upon general condition of patient and co-morbidities as per anaesthetist DESIRABLE: Ultrasonography & Karyotype (in all female inguinal hernias) to rule out complete androgen insensitivity syndrome PRE-ANAESTHESIA ASSESSMENT KEEP A HIGH THRESHOLD FOR INVASIVE PROCEDURES PRESENTATIO"
+      },
+      "source_text": "ed in groin, labia, scrotum or inguino-scrotal, intermittent, reducible or irreducible, more prominent upon straining or crying EXAMINATION ESSENTIAL: Hemogram, serum electrolytes, other blood investigations depending upon general condition of patient and co-morbidities as per anaesthetist DESIRABLE: Ultrasonography & Karyotype (in all female inguinal hernias) to rule out complete androgen insensitivity syndrome PRE-ANAESTHESIA ASSESSMENT KEEP A HIGH THRESHOLD FOR INVASIVE PROCEDURES PRESENTATIO"
+    },
+    {
+      "id": "05bfde14671a3bb3f342c9a0db8a2ffc9007a0d93e8b4225b387c0e957144d79",
+      "type": "HAS_CHUNK",
+      "source_id": "section:congenital-inguinal-hernias-clinical-presentation",
+      "source_label": "Section",
+      "target_id": "clinicalchunk:6642944a382e44aa38885964",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_hernia-in-children-congenital-hernia_a37a6cac",
+      "guideline_title": "Hernia in children/ Congenital Hernia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_hernia-in-children-congenital-hernia_a37a6cac",
+        "guideline_title": "Hernia in children/ Congenital Hernia",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "ed in groin, labia, scrotum or inguino-scrotal, intermittent, reducible or irreducible, more prominent upon straining or crying EXAMINATION ESSENTIAL: Hemogram, serum electrolytes, other blood investigations depending upon general condition of patient and co-morbidities as per anaesthetist DESIRABLE: Ultrasonography & Karyotype (in all female inguinal hernias) to rule out complete androgen insensitivity syndrome PRE-ANAESTHESIA ASSESSMENT KEEP A HIGH THRESHOLD FOR INVASIVE PROCEDURES PRESENTATIO"
+      },
+      "source_text": "ed in groin, labia, scrotum or inguino-scrotal, intermittent, reducible or irreducible, more prominent upon straining or crying EXAMINATION ESSENTIAL: Hemogram, serum electrolytes, other blood investigations depending upon general condition of patient and co-morbidities as per anaesthetist DESIRABLE: Ultrasonography & Karyotype (in all female inguinal hernias) to rule out complete androgen insensitivity syndrome PRE-ANAESTHESIA ASSESSMENT KEEP A HIGH THRESHOLD FOR INVASIVE PROCEDURES PRESENTATIO"
+    },
+    {
+      "id": "6d1db74296e9d39fd73000d8bc39241916189cc8580dfb1a7ec9da4683044c17",
+      "type": "HAS_CHUNK",
+      "source_id": "section:congenital-inguinal-hernias-clinical-presentation",
+      "source_label": "Section",
+      "target_id": "clinicalchunk:b60cb0da47cf7ba0abea2dad",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_hernia-in-children-congenital-hernia_a37a6cac",
+      "guideline_title": "Hernia in children/ Congenital Hernia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_hernia-in-children-congenital-hernia_a37a6cac",
+        "guideline_title": "Hernia in children/ Congenital Hernia",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "l be no indemnity for direct or indirect consequences. Kindly visit the website of DHR for more information: (stw.icmr.org.in) for more information. ©Department of Health Research, Ministry of Health & Family Welfare, Government of India. Urgent surgery INGUINAL HERNIA DECISION TREE TREATMENT (SURGERY) INVESTIGATION WHAT IS IT? Condition wherein the processus vaginalis fails to obliterate after descent of the respective testis resulting in protrusion of bowel, omentum or other intra-abdominal co"
+      },
+      "source_text": "l be no indemnity for direct or indirect consequences. Kindly visit the website of DHR for more information: (stw.icmr.org.in) for more information. ©Department of Health Research, Ministry of Health & Family Welfare, Government of India. Urgent surgery INGUINAL HERNIA DECISION TREE TREATMENT (SURGERY) INVESTIGATION WHAT IS IT? Condition wherein the processus vaginalis fails to obliterate after descent of the respective testis resulting in protrusion of bowel, omentum or other intra-abdominal co"
+    },
+    {
+      "id": "61c319069913ac9a9773e913bd58f3700bf501e0c16171a08d41c435a43f46fc",
+      "type": "HAS_CHUNK",
+      "source_id": "section:congenital-inguinal-hernias-investigations",
+      "source_label": "Section",
+      "target_id": "clinicalchunk:b60cb0da47cf7ba0abea2dad",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_hernia-in-children-congenital-hernia_a37a6cac",
+      "guideline_title": "Hernia in children/ Congenital Hernia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_hernia-in-children-congenital-hernia_a37a6cac",
+        "guideline_title": "Hernia in children/ Congenital Hernia",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "l be no indemnity for direct or indirect consequences. Kindly visit the website of DHR for more information: (stw.icmr.org.in) for more information. ©Department of Health Research, Ministry of Health & Family Welfare, Government of India. Urgent surgery INGUINAL HERNIA DECISION TREE TREATMENT (SURGERY) INVESTIGATION WHAT IS IT? Condition wherein the processus vaginalis fails to obliterate after descent of the respective testis resulting in protrusion of bowel, omentum or other intra-abdominal co"
+      },
+      "source_text": "l be no indemnity for direct or indirect consequences. Kindly visit the website of DHR for more information: (stw.icmr.org.in) for more information. ©Department of Health Research, Ministry of Health & Family Welfare, Government of India. Urgent surgery INGUINAL HERNIA DECISION TREE TREATMENT (SURGERY) INVESTIGATION WHAT IS IT? Condition wherein the processus vaginalis fails to obliterate after descent of the respective testis resulting in protrusion of bowel, omentum or other intra-abdominal co"
+    },
+    {
+      "id": "344cb7175874542533eb9c7bc8c06c62e56ee86020190a96affefd4de3139456",
+      "type": "HAS_CHUNK",
+      "source_id": "section:congenital-inguinal-hernias-investigations",
+      "source_label": "Section",
+      "target_id": "clinicalchunk:1124049c26b0acc6e4de7c06",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_hernia-in-children-congenital-hernia_a37a6cac",
+      "guideline_title": "Hernia in children/ Congenital Hernia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_hernia-in-children-congenital-hernia_a37a6cac",
+        "guideline_title": "Hernia in children/ Congenital Hernia",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "ring closure/ tightening Irreducible with No signs of peritonitis Reduction (+ sedation) Reduction successful Reduction not successful Herniotomy after 24-48 hours Uncomplicated Lap repair of hernia along with Herniotomy DANGER SIGNS Irreducibility of swelling in isolation or associated with: • Irritable, inconsolable child • Distention of abdomen and obstipation • Bilious vomiting • Unilateral, swollen and erythematous labia: may suggest torsion of ovary • Peritonitis Note: Few scenarios like d"
+      },
+      "source_text": "ring closure/ tightening Irreducible with No signs of peritonitis Reduction (+ sedation) Reduction successful Reduction not successful Herniotomy after 24-48 hours Uncomplicated Lap repair of hernia along with Herniotomy DANGER SIGNS Irreducibility of swelling in isolation or associated with: • Irritable, inconsolable child • Distention of abdomen and obstipation • Bilious vomiting • Unilateral, swollen and erythematous labia: may suggest torsion of ovary • Peritonitis Note: Few scenarios like d"
+    },
+    {
+      "id": "4acd7e112ebc339539b4c5bff52d9c7e25761551d6d6b86ca1eb0d9a9dd41e4b",
+      "type": "SUPPORTED_BY",
+      "source_id": "icd10code:k46",
+      "source_label": "ICD10Code",
+      "target_id": "clinicalchunk:fd723af399ad2c035f24953b",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_hernia-in-children-congenital-hernia_a37a6cac",
+      "guideline_title": "Hernia in children/ Congenital Hernia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_hernia-in-children-congenital-hernia_a37a6cac",
+        "guideline_title": "Hernia in children/ Congenital Hernia",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "ICD-10-K46"
+      },
+      "source_text": "ICD-10-K46"
+    },
+    {
+      "id": "84cae06935e7ccfff244d2158fc7003145d6cd7b9d75e3172b4f258654af0c2d",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:fd723af399ad2c035f24953b",
+      "source_label": "ClinicalChunk",
+      "target_id": "icd10code:k46",
+      "target_label": "ICD10Code",
+      "document_id": "ICMR_STW_hernia-in-children-congenital-hernia_a37a6cac",
+      "guideline_title": "Hernia in children/ Congenital Hernia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_hernia-in-children-congenital-hernia_a37a6cac",
+        "guideline_title": "Hernia in children/ Congenital Hernia",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "ICD-10-K46"
+      },
+      "source_text": "ICD-10-K46"
+    },
+    {
+      "id": "d47ae48c9c267b75e9a0628b0b24481e4f4d7bf54a72735be26c4434b3f67904",
+      "type": "MENTIONS",
+      "source_id": "disease:congenital-inguinal-hernias",
+      "source_label": "Disease",
+      "target_id": "icd10code:k46",
+      "target_label": "ICD10Code",
+      "document_id": "ICMR_STW_hernia-in-children-congenital-hernia_a37a6cac",
+      "guideline_title": "Hernia in children/ Congenital Hernia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_hernia-in-children-congenital-hernia_a37a6cac",
+        "guideline_title": "Hernia in children/ Congenital Hernia",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "ICD-10-K46"
+      },
+      "source_text": "ICD-10-K46"
+    },
+    {
+      "id": "cd35bd00ac8fb649286d9e03f6910b57a8af879bf30a4cfa3e72560efd98fc55",
+      "type": "SUPPORTED_BY",
+      "source_id": "symptom:swelling",
+      "source_label": "Symptom",
+      "target_id": "clinicalchunk:164154b2b5d7743ce1e5f2db",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_hernia-in-children-congenital-hernia_a37a6cac",
+      "guideline_title": "Hernia in children/ Congenital Hernia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_hernia-in-children-congenital-hernia_a37a6cac",
+        "guideline_title": "Hernia in children/ Congenital Hernia",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "SWELLING: Inguinal or inguinoscrotal (inguinolabial),"
+      },
+      "source_text": "SWELLING: Inguinal or inguinoscrotal (inguinolabial),"
+    },
+    {
+      "id": "b2e26b1ae45bacac9923935ab2f5377335d2213c8f0c8eb94dcd1f885d8b2d62",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:164154b2b5d7743ce1e5f2db",
+      "source_label": "ClinicalChunk",
+      "target_id": "symptom:swelling",
+      "target_label": "Symptom",
+      "document_id": "ICMR_STW_hernia-in-children-congenital-hernia_a37a6cac",
+      "guideline_title": "Hernia in children/ Congenital Hernia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_hernia-in-children-congenital-hernia_a37a6cac",
+        "guideline_title": "Hernia in children/ Congenital Hernia",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "SWELLING: Inguinal or inguinoscrotal (inguinolabial),"
+      },
+      "source_text": "SWELLING: Inguinal or inguinoscrotal (inguinolabial),"
+    },
+    {
+      "id": "7f1d984f33245c9ed1eb19b8ed3e918fed7522a01daa5e546eb26837cc374489",
+      "type": "HAS_SYMPTOM",
+      "source_id": "disease:congenital-inguinal-hernias",
+      "source_label": "Disease",
+      "target_id": "symptom:swelling",
+      "target_label": "Symptom",
+      "document_id": "ICMR_STW_hernia-in-children-congenital-hernia_a37a6cac",
+      "guideline_title": "Hernia in children/ Congenital Hernia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_hernia-in-children-congenital-hernia_a37a6cac",
+        "guideline_title": "Hernia in children/ Congenital Hernia",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "SWELLING: Inguinal or inguinoscrotal (inguinolabial),"
+      },
+      "source_text": "SWELLING: Inguinal or inguinoscrotal (inguinolabial),"
+    },
+    {
+      "id": "53dbd8213f2b868c43e4d6e95eea34f5ddfdc34a502ce38f0d29d259859b2175",
+      "type": "SUPPORTED_BY",
+      "source_id": "symptom:cough",
+      "source_label": "Symptom",
+      "target_id": "clinicalchunk:164154b2b5d7743ce1e5f2db",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_hernia-in-children-congenital-hernia_a37a6cac",
+      "guideline_title": "Hernia in children/ Congenital Hernia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_hernia-in-children-congenital-hernia_a37a6cac",
+        "guideline_title": "Hernia in children/ Congenital Hernia",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "irreducible, cough impulse"
+      },
+      "source_text": "irreducible, cough impulse"
+    },
+    {
+      "id": "c11fc5485d03052f1f81d1d65f77be35a4abcef27687373f97ddf09b7399382c",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:164154b2b5d7743ce1e5f2db",
+      "source_label": "ClinicalChunk",
+      "target_id": "symptom:cough",
+      "target_label": "Symptom",
+      "document_id": "ICMR_STW_hernia-in-children-congenital-hernia_a37a6cac",
+      "guideline_title": "Hernia in children/ Congenital Hernia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_hernia-in-children-congenital-hernia_a37a6cac",
+        "guideline_title": "Hernia in children/ Congenital Hernia",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "irreducible, cough impulse"
+      },
+      "source_text": "irreducible, cough impulse"
+    },
+    {
+      "id": "a126707a025b464d5565495b71875db90e9a1389a0a37fb7fff9dd93682e73a9",
+      "type": "HAS_SYMPTOM",
+      "source_id": "disease:congenital-inguinal-hernias",
+      "source_label": "Disease",
+      "target_id": "symptom:cough",
+      "target_label": "Symptom",
+      "document_id": "ICMR_STW_hernia-in-children-congenital-hernia_a37a6cac",
+      "guideline_title": "Hernia in children/ Congenital Hernia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_hernia-in-children-congenital-hernia_a37a6cac",
+        "guideline_title": "Hernia in children/ Congenital Hernia",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "irreducible, cough impulse"
+      },
+      "source_text": "irreducible, cough impulse"
+    },
+    {
+      "id": "6ed6936ba60a97e8c20e494a730f9ccb583b6a8011d778d3d22f7b354a78eaaf",
+      "type": "SUPPORTED_BY",
+      "source_id": "diagnostictest:serum-electrolytes",
+      "source_label": "DiagnosticTest",
+      "target_id": "clinicalchunk:6642944a382e44aa38885964",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_hernia-in-children-congenital-hernia_a37a6cac",
+      "guideline_title": "Hernia in children/ Congenital Hernia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_hernia-in-children-congenital-hernia_a37a6cac",
+        "guideline_title": "Hernia in children/ Congenital Hernia",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "ESSENTIAL: Hemogram, serum electrolytes, other blood"
+      },
+      "source_text": "ESSENTIAL: Hemogram, serum electrolytes, other blood"
+    },
+    {
+      "id": "a92bb5d1e34a54ebe6f284af9131edf6ad8128624ea9d4351b7b764868ea92f5",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:6642944a382e44aa38885964",
+      "source_label": "ClinicalChunk",
+      "target_id": "diagnostictest:serum-electrolytes",
+      "target_label": "DiagnosticTest",
+      "document_id": "ICMR_STW_hernia-in-children-congenital-hernia_a37a6cac",
+      "guideline_title": "Hernia in children/ Congenital Hernia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_hernia-in-children-congenital-hernia_a37a6cac",
+        "guideline_title": "Hernia in children/ Congenital Hernia",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "ESSENTIAL: Hemogram, serum electrolytes, other blood"
+      },
+      "source_text": "ESSENTIAL: Hemogram, serum electrolytes, other blood"
+    },
+    {
+      "id": "ebc5279a4b804f3c9f71ee4611b239a55912c64ac97716999f69be11c56fcb6c",
+      "type": "REQUIRES_TEST",
+      "source_id": "disease:congenital-inguinal-hernias",
+      "source_label": "Disease",
+      "target_id": "diagnostictest:serum-electrolytes",
+      "target_label": "DiagnosticTest",
+      "document_id": "ICMR_STW_hernia-in-children-congenital-hernia_a37a6cac",
+      "guideline_title": "Hernia in children/ Congenital Hernia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_hernia-in-children-congenital-hernia_a37a6cac",
+        "guideline_title": "Hernia in children/ Congenital Hernia",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "ESSENTIAL: Hemogram, serum electrolytes, other blood"
+      },
+      "source_text": "ESSENTIAL: Hemogram, serum electrolytes, other blood"
+    },
+    {
+      "id": "9aca01ccc6856bb4f807c88535918291856b2a8a854ba966736f2da755d3eb20",
+      "type": "SUPPORTED_BY",
+      "source_id": "diagnostictest:ultrasonography",
+      "source_label": "DiagnosticTest",
+      "target_id": "clinicalchunk:6642944a382e44aa38885964",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_hernia-in-children-congenital-hernia_a37a6cac",
+      "guideline_title": "Hernia in children/ Congenital Hernia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_hernia-in-children-congenital-hernia_a37a6cac",
+        "guideline_title": "Hernia in children/ Congenital Hernia",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "DESIRABLE: Ultrasonography & Karyotype (in all female inguinal"
+      },
+      "source_text": "DESIRABLE: Ultrasonography & Karyotype (in all female inguinal"
+    },
+    {
+      "id": "dc239d46a271439f3cc7d9ab6de4d5212afc86d25ee9d341a59817f63662e841",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:6642944a382e44aa38885964",
+      "source_label": "ClinicalChunk",
+      "target_id": "diagnostictest:ultrasonography",
+      "target_label": "DiagnosticTest",
+      "document_id": "ICMR_STW_hernia-in-children-congenital-hernia_a37a6cac",
+      "guideline_title": "Hernia in children/ Congenital Hernia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_hernia-in-children-congenital-hernia_a37a6cac",
+        "guideline_title": "Hernia in children/ Congenital Hernia",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "DESIRABLE: Ultrasonography & Karyotype (in all female inguinal"
+      },
+      "source_text": "DESIRABLE: Ultrasonography & Karyotype (in all female inguinal"
+    },
+    {
+      "id": "55c1386726f3ffa8b853e6d1e6742589bb240200324d0ee5d7c1989bbcce2115",
+      "type": "REQUIRES_TEST",
+      "source_id": "disease:congenital-inguinal-hernias",
+      "source_label": "Disease",
+      "target_id": "diagnostictest:ultrasonography",
+      "target_label": "DiagnosticTest",
+      "document_id": "ICMR_STW_hernia-in-children-congenital-hernia_a37a6cac",
+      "guideline_title": "Hernia in children/ Congenital Hernia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_hernia-in-children-congenital-hernia_a37a6cac",
+        "guideline_title": "Hernia in children/ Congenital Hernia",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "DESIRABLE: Ultrasonography & Karyotype (in all female inguinal"
+      },
+      "source_text": "DESIRABLE: Ultrasonography & Karyotype (in all female inguinal"
+    },
+    {
+      "id": "29307e84e33e3e18af6975b9ec47d4d2434e30677150974ffa7444d270c3bf1d",
+      "type": "SUPPORTED_BY",
+      "source_id": "symptom:vomiting",
+      "source_label": "Symptom",
+      "target_id": "clinicalchunk:1124049c26b0acc6e4de7c06",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_hernia-in-children-congenital-hernia_a37a6cac",
+      "guideline_title": "Hernia in children/ Congenital Hernia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_hernia-in-children-congenital-hernia_a37a6cac",
+        "guideline_title": "Hernia in children/ Congenital Hernia",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Bilious vomiting"
+      },
+      "source_text": "Bilious vomiting"
+    },
+    {
+      "id": "579163e0e0a36a7f7e31abe4ae5d6861a90e5d8eaf83c2613da89f1de2532190",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:1124049c26b0acc6e4de7c06",
+      "source_label": "ClinicalChunk",
+      "target_id": "symptom:vomiting",
+      "target_label": "Symptom",
+      "document_id": "ICMR_STW_hernia-in-children-congenital-hernia_a37a6cac",
+      "guideline_title": "Hernia in children/ Congenital Hernia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_hernia-in-children-congenital-hernia_a37a6cac",
+        "guideline_title": "Hernia in children/ Congenital Hernia",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Bilious vomiting"
+      },
+      "source_text": "Bilious vomiting"
+    },
+    {
+      "id": "a33607b2c0078cdf7981860f9e3ddaf71c9217746d457ebad0c3b77e87949ccb",
+      "type": "HAS_SYMPTOM",
+      "source_id": "disease:congenital-inguinal-hernias",
+      "source_label": "Disease",
+      "target_id": "symptom:vomiting",
+      "target_label": "Symptom",
+      "document_id": "ICMR_STW_hernia-in-children-congenital-hernia_a37a6cac",
+      "guideline_title": "Hernia in children/ Congenital Hernia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_hernia-in-children-congenital-hernia_a37a6cac",
+        "guideline_title": "Hernia in children/ Congenital Hernia",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Bilious vomiting"
+      },
+      "source_text": "Bilious vomiting"
+    },
+    {
+      "id": "14cd10615eca726dba6af9834318b2d233abb97f2c989085f3201776c68cf43d",
+      "type": "SUPPORTED_BY",
+      "source_id": "referralcriteria:initiate-reduction-and-refer-to-higher-facility-immediately",
+      "source_label": "ReferralCriteria",
+      "target_id": "clinicalchunk:1a9390e72fb945750d75bad8",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_hernia-in-children-congenital-hernia_a37a6cac",
+      "guideline_title": "Hernia in children/ Congenital Hernia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_hernia-in-children-congenital-hernia_a37a6cac",
+        "guideline_title": "Hernia in children/ Congenital Hernia",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "initiate reduction and refer to higher facility immediately"
+      },
+      "source_text": "initiate reduction and refer to higher facility immediately"
+    },
+    {
+      "id": "5070afaf2301b405acb78ee5a3548b4543d236df701dd5db94bf91016209c90b",
+      "type": "REFER_IF",
+      "source_id": "disease:congenital-inguinal-hernias",
+      "source_label": "Disease",
+      "target_id": "referralcriteria:initiate-reduction-and-refer-to-higher-facility-immediately",
+      "target_label": "ReferralCriteria",
+      "document_id": "ICMR_STW_hernia-in-children-congenital-hernia_a37a6cac",
+      "guideline_title": "Hernia in children/ Congenital Hernia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_hernia-in-children-congenital-hernia_a37a6cac",
+        "guideline_title": "Hernia in children/ Congenital Hernia",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "initiate reduction and refer to higher facility immediately"
+      },
+      "source_text": "initiate reduction and refer to higher facility immediately"
+    }
+  ]
+}

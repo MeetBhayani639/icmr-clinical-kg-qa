@@ -1,0 +1,3527 @@
+{
+  "document_id": "ICMR_STW_anxiety-and-ocd_02e44e08",
+  "guideline_title": "Anxiety and OCD",
+  "source_checksum": "abb9cca061fd9bea5421d727f74ef3fff4f2591b52ee57b7f764232ac9d09168",
+  "extraction_method": "rule_nlp_extracted",
+  "node_count": 52,
+  "relationship_count": 124,
+  "nodes": [
+    {
+      "id": "guideline:anxiety-and-ocd",
+      "label": "Guideline",
+      "name": "Anxiety and OCD",
+      "document_id": "ICMR_STW_anxiety-and-ocd_02e44e08",
+      "guideline_title": "Anxiety and OCD",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_anxiety-and-ocd_02e44e08",
+          "guideline_title": "Anxiety and OCD",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Anxiety and OCD"
+        }
+      ],
+      "properties": {
+        "source_url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1725952333_psychiatry_anxiety_disorder.pdf",
+        "original_filename": "ICMR_STW_anxiety-and-ocd_02e44e08.pdf",
+        "specialty": "Psychiatry"
+      }
+    },
+    {
+      "id": "organization:indian-council-of-medical-research",
+      "label": "Organization",
+      "name": "Indian Council of Medical Research",
+      "document_id": "ICMR_STW_anxiety-and-ocd_02e44e08",
+      "guideline_title": "Anxiety and OCD",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_anxiety-and-ocd_02e44e08",
+          "guideline_title": "Anxiety and OCD",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "© Indian Council of Medical Research and Department of Health Research, Ministry of Health & Family Welfare, Government of India."
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "organization:department-of-health-research",
+      "label": "Organization",
+      "name": "Department of Health Research",
+      "document_id": "ICMR_STW_anxiety-and-ocd_02e44e08",
+      "guideline_title": "Anxiety and OCD",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_anxiety-and-ocd_02e44e08",
+          "guideline_title": "Anxiety and OCD",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "© Indian Council of Medical Research and Department of Health Research, Ministry of Health & Family Welfare, Government of India."
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "disease:anxiety-disorders",
+      "label": "Disease",
+      "name": "ANXIETY DISORDERS",
+      "document_id": "ICMR_STW_anxiety-and-ocd_02e44e08",
+      "guideline_title": "Anxiety and OCD",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_anxiety-and-ocd_02e44e08",
+          "guideline_title": "Anxiety and OCD",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "ANXIETY DISORDERS"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "workflow:anxiety-disorders",
+      "label": "Workflow",
+      "name": "ANXIETY DISORDERS",
+      "document_id": "ICMR_STW_anxiety-and-ocd_02e44e08",
+      "guideline_title": "Anxiety and OCD",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_anxiety-and-ocd_02e44e08",
+          "guideline_title": "Anxiety and OCD",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "ANXIETY DISORDERS"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "section:anxiety-disorders-management",
+      "label": "Section",
+      "name": "ANXIETY DISORDERS — Management",
+      "document_id": "ICMR_STW_anxiety-and-ocd_02e44e08",
+      "guideline_title": "Anxiety and OCD",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_anxiety-and-ocd_02e44e08",
+          "guideline_title": "Anxiety and OCD",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "MANAGEMENT"
+        }
+      ],
+      "properties": {
+        "section_type": "Management"
+      }
+    },
+    {
+      "id": "section:anxiety-disorders-primary-care",
+      "label": "Section",
+      "name": "ANXIETY DISORDERS — Primary Care",
+      "document_id": "ICMR_STW_anxiety-and-ocd_02e44e08",
+      "guideline_title": "Anxiety and OCD",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_anxiety-and-ocd_02e44e08",
+          "guideline_title": "Anxiety and OCD",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "PRIMARY CARE LEVEL"
+        }
+      ],
+      "properties": {
+        "section_type": "Primary Care"
+      }
+    },
+    {
+      "id": "section:anxiety-disorders-secondary-care",
+      "label": "Section",
+      "name": "ANXIETY DISORDERS — Secondary Care",
+      "document_id": "ICMR_STW_anxiety-and-ocd_02e44e08",
+      "guideline_title": "Anxiety and OCD",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_anxiety-and-ocd_02e44e08",
+          "guideline_title": "Anxiety and OCD",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "SECONDARY CARE LEVEL"
+        }
+      ],
+      "properties": {
+        "section_type": "Secondary Care"
+      }
+    },
+    {
+      "id": "section:anxiety-disorders-diagnosis",
+      "label": "Section",
+      "name": "ANXIETY DISORDERS — Diagnosis",
+      "document_id": "ICMR_STW_anxiety-and-ocd_02e44e08",
+      "guideline_title": "Anxiety and OCD",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_anxiety-and-ocd_02e44e08",
+          "guideline_title": "Anxiety and OCD",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "DIAGNOSIS"
+        }
+      ],
+      "properties": {
+        "section_type": "Diagnosis"
+      }
+    },
+    {
+      "id": "clinicalchunk:3c9247c34edf2d3f956a34de",
+      "label": "ClinicalChunk",
+      "name": "Standard Treatment Workflow (STW) for the Management of ANXIETY DISORDERS ICD-10-F40-F42 KEEP A HIGH THRESHOLD FOR INVASIVE PROCEDURES Tension, anxiety, apprehension, fear, worrying Episodes of palpitations, difficulty in breathing, feelings of choking, light headededness, dizziness, fainting, trembling Sadness, lack of interest, uncontrolled negative thoughts Unexplained physical symptoms like chest pain, abdominal pain, muscular tension, headache, nausea Attacks of fear, losing control or going “crazy”, fear of dying Repetitive unwanted thoughts and behaviours MANAGEMENT PRIMARY CARE LEVEL Psychoeducation • Reassurance • Explain symptoms are of anxiety/ fear and mimic symptoms of physical illnesses (e.g., heart attack) • Do not investigate excessively. Few investigations like ECG, ECHO maybe necessary in some patients • Discourage doctor shopping • Do not avoid triggers of panic attacks (",
+      "document_id": "ICMR_STW_anxiety-and-ocd_02e44e08",
+      "guideline_title": "Anxiety and OCD",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_anxiety-and-ocd_02e44e08",
+          "guideline_title": "Anxiety and OCD",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Standard Treatment Workﬂow (STW) for the Management of ANXIETY DISORDERS ICD-10-F40-F42 KEEP A HIGH THRESHOLD FOR INVASIVE PROCEDURES Tension, anxiety, apprehension, fear, worrying Episodes of palpitations, diﬃculty in breathing, feelings of choking, light headededness, dizziness, fainting, trembling Sadness, lack of interest, uncontrolled negative thoughts Unexplained physical symptoms like chest pain, abdominal pain, muscular tension, headache, nausea Attacks of fear, losing control or going “"
+        }
+      ],
+      "properties": {
+        "text": "Standard Treatment Workﬂow (STW) for the Management of ANXIETY DISORDERS ICD-10-F40-F42 KEEP A HIGH THRESHOLD FOR INVASIVE PROCEDURES Tension, anxiety, apprehension, fear, worrying Episodes of palpitations, diﬃculty in breathing, feelings of choking, light headededness, dizziness, fainting, trembling Sadness, lack of interest, uncontrolled negative thoughts Unexplained physical symptoms like chest pain, abdominal pain, muscular tension, headache, nausea Attacks of fear, losing control or going “crazy”, fear of dying Repetitive unwanted thoughts and behaviours MANAGEMENT PRIMARY CARE LEVEL Psychoeducation • Reassurance • Explain symptoms are of anxiety/ fear and mimic symptoms of physical illnesses (e.g., heart attack) • Do not investigate excessively. Few investigations like ECG, ECHO maybe necessary in some patients • Discourage doctor shopping • Do not avoid triggers of panic attacks (",
+        "status": "extracted"
+      }
+    },
+    {
+      "id": "clinicalchunk:4d1a0f42dfea322a20866198",
+      "label": "ClinicalChunk",
+      "name": "e.g., physical exertion, agoraphobic situations) and fear (e.g., travelling by public transport). • Emphasize avoidance maintains fears and phobias. • OCD: Educate that the unwanted thoughts are a part of illness, and not a reflection of character or hidden intentions. Pharmacological treatment • Mild illness: Spending time, reassurance, and psychoeducation. May not need any medications. • No improvement (few weeks): Escitalopram 5mg / day at night, with increase to 10 mg/d in a week. No satisfactory improvement in 4-6 weeks, may increase to 20 mg / day. If there is no significant improvement in another 4-6 weeks, refer to a specialist. • Severe and unbearable anxiety: Diazepam (5 -10 mg) may be given at night. Do not continue for > 1 month. Taper and stop over 2 weeks. Long-term treatment with benzodiazepines to be avoided • Escitalopram to be continued for at least 1-2 years after remiss",
+      "document_id": "ICMR_STW_anxiety-and-ocd_02e44e08",
+      "guideline_title": "Anxiety and OCD",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_anxiety-and-ocd_02e44e08",
+          "guideline_title": "Anxiety and OCD",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "e.g., physical exertion, agoraphobic situations) and fear (e.g., travelling by public transport). • Emphasize avoidance maintains fears and phobias. • OCD: Educate that the unwanted thoughts are a part of illness, and not a reﬂection of character or hidden intentions. Pharmacological treatment • Mild illness: Spending time, reassurance, and psychoeducation. May not need any medications. • No improvement (few weeks): Escitalopram 5mg / day at night, with increase to 10 mg/d in a week. No satisfac"
+        }
+      ],
+      "properties": {
+        "text": "e.g., physical exertion, agoraphobic situations) and fear (e.g., travelling by public transport). • Emphasize avoidance maintains fears and phobias. • OCD: Educate that the unwanted thoughts are a part of illness, and not a reﬂection of character or hidden intentions. Pharmacological treatment • Mild illness: Spending time, reassurance, and psychoeducation. May not need any medications. • No improvement (few weeks): Escitalopram 5mg / day at night, with increase to 10 mg/d in a week. No satisfactory improvement in 4-6 weeks, may increase to 20 mg / day. If there is no signiﬁcant improvement in another 4-6 weeks, refer to a specialist. • Severe and unbearable anxiety: Diazepam (5 -10 mg) may be given at night. Do not continue for > 1 month. Taper and stop over 2 weeks. Long-term treatment with benzodiazepines to be avoided • Escitalopram to be continued for at least 1-2 years after remiss",
+        "status": "extracted"
+      }
+    },
+    {
+      "id": "clinicalchunk:9b6a3d328247da3c16ca02d3",
+      "label": "ClinicalChunk",
+      "name": "ion • Side-effects (sexual dysfunction, sedation, weight gain) : monitor and address periodically SECONDARY CARE LEVEL (DISTRICT HOSPITAL) • Review diagnosis and treatment history if there is no improvement with a trial of Escitalopram. • Check whether the patient has taken medication at prescribed dose and on a regular basis • Second SSRI (either of them for about 2-3 months): • Sertraline upto 200 mg/day, • Fluoxetine upto 60 mg/day, • Paroxetine upto 50 mg/day, • Fluvoxamine upto 300 mg/day • No response to second SSRI: cognitive behaviour therapy (CBT) if trained therapists available. • Refer to tertiary centre if unsatisfactory response after second SSRI and / or addition of CBT. • If referral to tertiary centre is not feasible, psychiatrists may try other strategies (other than Deep Brain Stimulation and surgery for OCD) mentioned under the “tertiary care” at the secondary level it",
+      "document_id": "ICMR_STW_anxiety-and-ocd_02e44e08",
+      "guideline_title": "Anxiety and OCD",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_anxiety-and-ocd_02e44e08",
+          "guideline_title": "Anxiety and OCD",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "ion • Side-effects (sexual dysfunction, sedation, weight gain) : monitor and address periodically SECONDARY CARE LEVEL (DISTRICT HOSPITAL) • Review diagnosis and treatment history if there is no improvement with a trial of Escitalopram. • Check whether the patient has taken medication at prescribed dose and on a regular basis • Second SSRI (either of them for about 2-3 months): • Sertraline upto 200 mg/day, • Fluoxetine upto 60 mg/day, • Paroxetine upto 50 mg/day, • Fluvoxamine upto 300 mg/day •"
+        }
+      ],
+      "properties": {
+        "text": "ion • Side-effects (sexual dysfunction, sedation, weight gain) : monitor and address periodically SECONDARY CARE LEVEL (DISTRICT HOSPITAL) • Review diagnosis and treatment history if there is no improvement with a trial of Escitalopram. • Check whether the patient has taken medication at prescribed dose and on a regular basis • Second SSRI (either of them for about 2-3 months): • Sertraline upto 200 mg/day, • Fluoxetine upto 60 mg/day, • Paroxetine upto 50 mg/day, • Fluvoxamine upto 300 mg/day • No response to second SSRI: cognitive behaviour therapy (CBT) if trained therapists available. • Refer to tertiary centre if unsatisfactory response after second SSRI and / or addition of CBT. • If referral to tertiary centre is not feasible, psychiatrists may try other strategies (other than Deep Brain Stimulation and surgery for OCD) mentioned under the “tertiary care” at the secondary level it",
+        "status": "extracted"
+      }
+    },
+    {
+      "id": "clinicalchunk:d19f7bd81a7af6bf5fbb9dca",
+      "label": "ClinicalChunk",
+      "name": "self. TERTIARY CENTRE (MEDICAL COLLEGE, REGIONAL MEDICAL CENTRE, PSYCHIATRIC HOSPITAL) • Evaluate reasons for treatment resistance like • Wrong diagnosis • Inadequate drug treatment, • Poor adherence to treatment • Inadequate CBT, • Presence of comorbid conditions such as personality disorders and organicity • Panic disorder: evaluate any medical conditions that mimic panic disorder (hyperthyroidism, hyperparathyroidism, pheochromocytoma, vestibular diseases, seizures, arrhythmias, etc.). • OCD: Trial of third SSRI or clomipramine • Treatment resistant OCD: inpatient treatment for intensive therapist-assisted daily CBT and for rationalization of medication regimen. • Other anxiety disorders: Trial of non-SSRIs (e.g., venlafaxine, duloxetine, pregabalin etc.) and tricyclic antidepressants • If response to medications is poor or unsatisfactory: • CBT is the preferred mode of treatment alon",
+      "document_id": "ICMR_STW_anxiety-and-ocd_02e44e08",
+      "guideline_title": "Anxiety and OCD",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_anxiety-and-ocd_02e44e08",
+          "guideline_title": "Anxiety and OCD",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "self. TERTIARY CENTRE (MEDICAL COLLEGE, REGIONAL MEDICAL CENTRE, PSYCHIATRIC HOSPITAL) • Evaluate reasons for treatment resistance like • Wrong diagnosis • Inadequate drug treatment, • Poor adherence to treatment • Inadequate CBT, • Presence of comorbid conditions such as personality disorders and organicity • Panic disorder: evaluate any medical conditions that mimic panic disorder (hyperthyroidism, hyperparathyroidism, pheochromocytoma, vestibular diseases, seizures, arrhythmias, etc.). • OCD:"
+        }
+      ],
+      "properties": {
+        "text": "self. TERTIARY CENTRE (MEDICAL COLLEGE, REGIONAL MEDICAL CENTRE, PSYCHIATRIC HOSPITAL) • Evaluate reasons for treatment resistance like • Wrong diagnosis • Inadequate drug treatment, • Poor adherence to treatment • Inadequate CBT, • Presence of comorbid conditions such as personality disorders and organicity • Panic disorder: evaluate any medical conditions that mimic panic disorder (hyperthyroidism, hyperparathyroidism, pheochromocytoma, vestibular diseases, seizures, arrhythmias, etc.). • OCD: Trial of third SSRI or clomipramine • Treatment resistant OCD: inpatient treatment for intensive therapist-assisted daily CBT and for rationalization of medication regimen. • Other anxiety disorders: Trial of non-SSRIs (e.g., venlafaxine, duloxetine, pregabalin etc.) and tricyclic antidepressants • If response to medications is poor or unsatisfactory: • CBT is the preferred mode of treatment alon",
+        "status": "extracted"
+      }
+    },
+    {
+      "id": "clinicalchunk:5e3ad117a110778241963348",
+      "label": "ClinicalChunk",
+      "name": "e or in combination with medications. • Treat comorbid psychiatric disorders (e.g., personality disorders) • Pharmacological augmenting strategies if antidepressants and CBT do not provide relief. This STW has been prepared by national experts of India with feasibility considerations for various levels of healthcare system in the country. These broad guidelines are advisory, and are based on expert opinions and available scientific evidence. There may be variations in the management of an individual patient based on his/her specific condition, as decided by the treating physician. There will be no indemnity for direct or indirect consequences. Kindly visit our web portal (stw.icmr.org.in) for more information. © Indian Council of Medical Research and Department of Health Research, Ministry of Health & Family Welfare, Government of India. Generalized Anxiety Disorder (GAD): Chronic feeling",
+      "document_id": "ICMR_STW_anxiety-and-ocd_02e44e08",
+      "guideline_title": "Anxiety and OCD",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_anxiety-and-ocd_02e44e08",
+          "guideline_title": "Anxiety and OCD",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "e or in combination with medications. • Treat comorbid psychiatric disorders (e.g., personality disorders) • Pharmacological augmenting strategies if antidepressants and CBT do not provide relief. This STW has been prepared by national experts of India with feasibility considerations for various levels of healthcare system in the country. These broad guidelines are advisory, and are based on expert opinions and available scientiﬁc evidence. There may be variations in the management of an individ"
+        }
+      ],
+      "properties": {
+        "text": "e or in combination with medications. • Treat comorbid psychiatric disorders (e.g., personality disorders) • Pharmacological augmenting strategies if antidepressants and CBT do not provide relief. This STW has been prepared by national experts of India with feasibility considerations for various levels of healthcare system in the country. These broad guidelines are advisory, and are based on expert opinions and available scientiﬁc evidence. There may be variations in the management of an individual patient based on his/her speciﬁc condition, as decided by the treating physician. There will be no indemnity for direct or indirect consequences. Kindly visit our web portal (stw.icmr.org.in) for more information. © Indian Council of Medical Research and Department of Health Research, Ministry of Health & Family Welfare, Government of India. Generalized Anxiety Disorder (GAD): Chronic feeling",
+        "status": "extracted"
+      }
+    },
+    {
+      "id": "clinicalchunk:263348e9e463441be82a508c",
+      "label": "ClinicalChunk",
+      "name": "of tension, apprehension, anxiety or worrying about a number of events or activities that involve every day routine life circumstances (e.g., work, school, health, finance, household chores etc.) Panic Disorder: Recurrent unexpected attacks of intense fear/ anxiety along with physical symptoms (palpitations, feelings of “choking”, trembling, chest pain feeling dizzy/faint etc.) Social Phobia: Marked fear and avoidance of social situations (e.g., interaction with strangers, meeting unfamiliar people, performing in front of others) Obsessive-compulsive disorder (OCD): Recurrent and persistent unwanted thoughts (e.g., unwanted sexual and blasphemous thoughts, fear of harming self or others, fear of contamination, doubts about daily activities etc.) and repetitive behaviours (e.g., excessive washing / cleaning, checking, ordering etc.) DIAGNOSIS Agoraphobia: Fear of going out of home alone, b",
+      "document_id": "ICMR_STW_anxiety-and-ocd_02e44e08",
+      "guideline_title": "Anxiety and OCD",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_anxiety-and-ocd_02e44e08",
+          "guideline_title": "Anxiety and OCD",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "of tension, apprehension, anxiety or worrying about a number of events or activities that involve every day routine life circumstances (e.g., work, school, health, ﬁnance, household chores etc.) Panic Disorder: Recurrent unexpected attacks of intense fear/ anxiety along with physical symptoms (palpitations, feelings of “choking”, trembling, chest pain feeling dizzy/faint etc.) Social Phobia: Marked fear and avoidance of social situations (e.g., interaction with strangers, meeting unfamiliar peop"
+        }
+      ],
+      "properties": {
+        "text": "of tension, apprehension, anxiety or worrying about a number of events or activities that involve every day routine life circumstances (e.g., work, school, health, ﬁnance, household chores etc.) Panic Disorder: Recurrent unexpected attacks of intense fear/ anxiety along with physical symptoms (palpitations, feelings of “choking”, trembling, chest pain feeling dizzy/faint etc.) Social Phobia: Marked fear and avoidance of social situations (e.g., interaction with strangers, meeting unfamiliar people, performing in front of others) Obsessive-compulsive disorder (OCD): Recurrent and persistent unwanted thoughts (e.g., unwanted sexual and blasphemous thoughts, fear of harming self or others, fear of contamination, doubts about daily activities etc.) and repetitive behaviours (e.g., excessive washing / cleaning, checking, ordering etc.) DIAGNOSIS Agoraphobia: Fear of going out of home alone, b",
+        "status": "extracted"
+      }
+    },
+    {
+      "id": "clinicalchunk:e0cba6bc19019fccbcc93dfa",
+      "label": "ClinicalChunk",
+      "name": "eing in enclosed spaces (e.g., malls, cinemas etc.), open spaces (e.g., bridges, vast playgrounds etc.), using public transportation (e.g., trains, buses, planes etc.) ASSESSMENT • Duration of anxiety • Degree of distress, and impairment of day-to-day functioning • Symptoms of depression • Substance and alcohol misuse • Physical disorders: thyrotoxicosis, pheochromocytoma and hypoglycaemia • Psychosocial factors: ongoing stress and other issues pertaining to work, family Department of Health Research Ministry of Health and Family Welfare, Government of India October/ 2019 stw.icmr.org.in",
+      "document_id": "ICMR_STW_anxiety-and-ocd_02e44e08",
+      "guideline_title": "Anxiety and OCD",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_anxiety-and-ocd_02e44e08",
+          "guideline_title": "Anxiety and OCD",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "eing in enclosed spaces (e.g., malls, cinemas etc.), open spaces (e.g., bridges, vast playgrounds etc.), using public transportation (e.g., trains, buses, planes etc.) ASSESSMENT • Duration of anxiety • Degree of distress, and impairment of day-to-day functioning • Symptoms of depression • Substance and alcohol misuse • Physical disorders: thyrotoxicosis, pheochromocytoma and hypoglycaemia • Psychosocial factors: ongoing stress and other issues pertaining to work, family Department of Health Res"
+        }
+      ],
+      "properties": {
+        "text": "eing in enclosed spaces (e.g., malls, cinemas etc.), open spaces (e.g., bridges, vast playgrounds etc.), using public transportation (e.g., trains, buses, planes etc.) ASSESSMENT • Duration of anxiety • Degree of distress, and impairment of day-to-day functioning • Symptoms of depression • Substance and alcohol misuse • Physical disorders: thyrotoxicosis, pheochromocytoma and hypoglycaemia • Psychosocial factors: ongoing stress and other issues pertaining to work, family Department of Health Research Ministry of Health and Family Welfare, Government of India October/ 2019 stw.icmr.org.in",
+        "status": "extracted"
+      }
+    },
+    {
+      "id": "icd10code:f40",
+      "label": "ICD10Code",
+      "name": "F40",
+      "document_id": "ICMR_STW_anxiety-and-ocd_02e44e08",
+      "guideline_title": "Anxiety and OCD",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_anxiety-and-ocd_02e44e08",
+          "guideline_title": "Anxiety and OCD",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "ICD-10-F40-F42"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "icd10code:f42",
+      "label": "ICD10Code",
+      "name": "F42",
+      "document_id": "ICMR_STW_anxiety-and-ocd_02e44e08",
+      "guideline_title": "Anxiety and OCD",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_anxiety-and-ocd_02e44e08",
+          "guideline_title": "Anxiety and OCD",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "ICD-10-F40-F42"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "symptom:palpitations",
+      "label": "Symptom",
+      "name": "palpitations",
+      "document_id": "ICMR_STW_anxiety-and-ocd_02e44e08",
+      "guideline_title": "Anxiety and OCD",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_anxiety-and-ocd_02e44e08",
+          "guideline_title": "Anxiety and OCD",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Episodes of palpitations, difficulty in"
+        },
+        {
+          "document_id": "ICMR_STW_anxiety-and-ocd_02e44e08",
+          "guideline_title": "Anxiety and OCD",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "physical symptoms (palpitations, feelings of"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "symptom:dizziness",
+      "label": "Symptom",
+      "name": "dizziness",
+      "document_id": "ICMR_STW_anxiety-and-ocd_02e44e08",
+      "guideline_title": "Anxiety and OCD",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_anxiety-and-ocd_02e44e08",
+          "guideline_title": "Anxiety and OCD",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "headededness, dizziness, fainting,"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "symptom:syncope",
+      "label": "Symptom",
+      "name": "syncope",
+      "document_id": "ICMR_STW_anxiety-and-ocd_02e44e08",
+      "guideline_title": "Anxiety and OCD",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_anxiety-and-ocd_02e44e08",
+          "guideline_title": "Anxiety and OCD",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "headededness, dizziness, fainting,"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "symptom:chest-pain",
+      "label": "Symptom",
+      "name": "chest pain",
+      "document_id": "ICMR_STW_anxiety-and-ocd_02e44e08",
+      "guideline_title": "Anxiety and OCD",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_anxiety-and-ocd_02e44e08",
+          "guideline_title": "Anxiety and OCD",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "like chest pain, abdominal pain,"
+        },
+        {
+          "document_id": "ICMR_STW_anxiety-and-ocd_02e44e08",
+          "guideline_title": "Anxiety and OCD",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "“choking”, trembling, chest pain feeling"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "symptom:abdominal-pain",
+      "label": "Symptom",
+      "name": "abdominal pain",
+      "document_id": "ICMR_STW_anxiety-and-ocd_02e44e08",
+      "guideline_title": "Anxiety and OCD",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_anxiety-and-ocd_02e44e08",
+          "guideline_title": "Anxiety and OCD",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "like chest pain, abdominal pain,"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "symptom:headache",
+      "label": "Symptom",
+      "name": "headache",
+      "document_id": "ICMR_STW_anxiety-and-ocd_02e44e08",
+      "guideline_title": "Anxiety and OCD",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_anxiety-and-ocd_02e44e08",
+          "guideline_title": "Anxiety and OCD",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "muscular tension, headache,"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "symptom:nausea",
+      "label": "Symptom",
+      "name": "nausea",
+      "document_id": "ICMR_STW_anxiety-and-ocd_02e44e08",
+      "guideline_title": "Anxiety and OCD",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_anxiety-and-ocd_02e44e08",
+          "guideline_title": "Anxiety and OCD",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "nausea"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "recommendation:7100263386af0784f080dd1c",
+      "label": "Recommendation",
+      "name": "Explain symptoms are of anxiety/ fear and mimic",
+      "document_id": "ICMR_STW_anxiety-and-ocd_02e44e08",
+      "guideline_title": "Anxiety and OCD",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_anxiety-and-ocd_02e44e08",
+          "guideline_title": "Anxiety and OCD",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "• Explain symptoms are of anxiety/ fear and mimic"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "recommendation:ed1f79f0228780b06dc27fa8",
+      "label": "Recommendation",
+      "name": "Do not investigate excessively. Few investigations",
+      "document_id": "ICMR_STW_anxiety-and-ocd_02e44e08",
+      "guideline_title": "Anxiety and OCD",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_anxiety-and-ocd_02e44e08",
+          "guideline_title": "Anxiety and OCD",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "• Do not investigate excessively. Few investigations"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "diagnostictest:electrocardiogram",
+      "label": "DiagnosticTest",
+      "name": "electrocardiogram",
+      "document_id": "ICMR_STW_anxiety-and-ocd_02e44e08",
+      "guideline_title": "Anxiety and OCD",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_anxiety-and-ocd_02e44e08",
+          "guideline_title": "Anxiety and OCD",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "like ECG, ECHO maybe necessary in some patients"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "diagnostictest:echocardiography",
+      "label": "DiagnosticTest",
+      "name": "echocardiography",
+      "document_id": "ICMR_STW_anxiety-and-ocd_02e44e08",
+      "guideline_title": "Anxiety and OCD",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_anxiety-and-ocd_02e44e08",
+          "guideline_title": "Anxiety and OCD",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "like ECG, ECHO maybe necessary in some patients"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "recommendation:649426f61f0be1f28986fdaa",
+      "label": "Recommendation",
+      "name": "Discourage doctor shopping",
+      "document_id": "ICMR_STW_anxiety-and-ocd_02e44e08",
+      "guideline_title": "Anxiety and OCD",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_anxiety-and-ocd_02e44e08",
+          "guideline_title": "Anxiety and OCD",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "• Discourage doctor shopping"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "recommendation:a69a512ebdc8445287e61ca0",
+      "label": "Recommendation",
+      "name": "Do not avoid triggers of panic attacks (e.g., physical",
+      "document_id": "ICMR_STW_anxiety-and-ocd_02e44e08",
+      "guideline_title": "Anxiety and OCD",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_anxiety-and-ocd_02e44e08",
+          "guideline_title": "Anxiety and OCD",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "• Do not avoid triggers of panic attacks (e.g.,  physical"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "recommendation:2a02e8db5d08903e00a0c630",
+      "label": "Recommendation",
+      "name": "Emphasize avoidance maintains fears and phobias.",
+      "document_id": "ICMR_STW_anxiety-and-ocd_02e44e08",
+      "guideline_title": "Anxiety and OCD",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_anxiety-and-ocd_02e44e08",
+          "guideline_title": "Anxiety and OCD",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "• Emphasize avoidance maintains fears and phobias."
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "recommendation:d6d0702357f9fa80ae7b176b",
+      "label": "Recommendation",
+      "name": "OCD: Educate that the unwanted thoughts are a",
+      "document_id": "ICMR_STW_anxiety-and-ocd_02e44e08",
+      "guideline_title": "Anxiety and OCD",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_anxiety-and-ocd_02e44e08",
+          "guideline_title": "Anxiety and OCD",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "• OCD: Educate that the unwanted thoughts are a"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "recommendation:09e2c9b486f0aaa45c2cb923",
+      "label": "Recommendation",
+      "name": "Mild illness: Spending time, reassurance, and",
+      "document_id": "ICMR_STW_anxiety-and-ocd_02e44e08",
+      "guideline_title": "Anxiety and OCD",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_anxiety-and-ocd_02e44e08",
+          "guideline_title": "Anxiety and OCD",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "• Mild illness: Spending time, reassurance, and"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "recommendation:ef08f6a8aa73143dd6036565",
+      "label": "Recommendation",
+      "name": "No improvement (few weeks): Escitalopram 5mg /",
+      "document_id": "ICMR_STW_anxiety-and-ocd_02e44e08",
+      "guideline_title": "Anxiety and OCD",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_anxiety-and-ocd_02e44e08",
+          "guideline_title": "Anxiety and OCD",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "• No improvement (few weeks): Escitalopram 5mg /"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "recommendation:f2d4fd89bfe0af392466e6ce",
+      "label": "Recommendation",
+      "name": "improvement in another 4-6 weeks, refer to a",
+      "document_id": "ICMR_STW_anxiety-and-ocd_02e44e08",
+      "guideline_title": "Anxiety and OCD",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_anxiety-and-ocd_02e44e08",
+          "guideline_title": "Anxiety and OCD",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "improvement in another 4-6 weeks, refer to a"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "medication:diazepam",
+      "label": "Medication",
+      "name": "diazepam",
+      "document_id": "ICMR_STW_anxiety-and-ocd_02e44e08",
+      "guideline_title": "Anxiety and OCD",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_anxiety-and-ocd_02e44e08",
+          "guideline_title": "Anxiety and OCD",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Severe and unbearable anxiety: Diazepam (5 -10"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "recommendation:646f8db7958f6271eca59e75",
+      "label": "Recommendation",
+      "name": "Severe and unbearable anxiety: Diazepam (5 -10",
+      "document_id": "ICMR_STW_anxiety-and-ocd_02e44e08",
+      "guideline_title": "Anxiety and OCD",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_anxiety-and-ocd_02e44e08",
+          "guideline_title": "Anxiety and OCD",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "• Severe and unbearable anxiety: Diazepam (5 -10"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "recommendation:3ef8f6df9378deb7302f797c",
+      "label": "Recommendation",
+      "name": "mg) may be given at night. Do not continue for > 1",
+      "document_id": "ICMR_STW_anxiety-and-ocd_02e44e08",
+      "guideline_title": "Anxiety and OCD",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_anxiety-and-ocd_02e44e08",
+          "guideline_title": "Anxiety and OCD",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "mg) may be given at night. Do not continue for > 1"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "recommendation:0ffd3272b79f1bf8feaa7178",
+      "label": "Recommendation",
+      "name": "Escitalopram to be continued for at least 1-2 years",
+      "document_id": "ICMR_STW_anxiety-and-ocd_02e44e08",
+      "guideline_title": "Anxiety and OCD",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_anxiety-and-ocd_02e44e08",
+          "guideline_title": "Anxiety and OCD",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "• Escitalopram to be continued for at least 1-2 years"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "recommendation:5c5113e0b66d824852d43847",
+      "label": "Recommendation",
+      "name": "Side-effects (sexual dysfunction, sedation, weight",
+      "document_id": "ICMR_STW_anxiety-and-ocd_02e44e08",
+      "guideline_title": "Anxiety and OCD",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_anxiety-and-ocd_02e44e08",
+          "guideline_title": "Anxiety and OCD",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "• Side-effects (sexual dysfunction, sedation, weight"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "recommendation:72fe273ae28b1e9a82275706",
+      "label": "Recommendation",
+      "name": "gain) : monitor and address periodically",
+      "document_id": "ICMR_STW_anxiety-and-ocd_02e44e08",
+      "guideline_title": "Anxiety and OCD",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_anxiety-and-ocd_02e44e08",
+          "guideline_title": "Anxiety and OCD",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "gain) : monitor and address periodically"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "diagnostictest:duration-of-anxiety",
+      "label": "DiagnosticTest",
+      "name": "Duration of anxiety",
+      "document_id": "ICMR_STW_anxiety-and-ocd_02e44e08",
+      "guideline_title": "Anxiety and OCD",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_anxiety-and-ocd_02e44e08",
+          "guideline_title": "Anxiety and OCD",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "• Duration of anxiety"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "diagnostictest:degree-of-distress",
+      "label": "DiagnosticTest",
+      "name": "Degree of distress",
+      "document_id": "ICMR_STW_anxiety-and-ocd_02e44e08",
+      "guideline_title": "Anxiety and OCD",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_anxiety-and-ocd_02e44e08",
+          "guideline_title": "Anxiety and OCD",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "• Degree of distress, and"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "diagnostictest:and",
+      "label": "DiagnosticTest",
+      "name": "and",
+      "document_id": "ICMR_STW_anxiety-and-ocd_02e44e08",
+      "guideline_title": "Anxiety and OCD",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_anxiety-and-ocd_02e44e08",
+          "guideline_title": "Anxiety and OCD",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "• Degree of distress, and"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "diagnostictest:symptoms-of",
+      "label": "DiagnosticTest",
+      "name": "Symptoms of",
+      "document_id": "ICMR_STW_anxiety-and-ocd_02e44e08",
+      "guideline_title": "Anxiety and OCD",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_anxiety-and-ocd_02e44e08",
+          "guideline_title": "Anxiety and OCD",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "• Symptoms of"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "diagnostictest:substance-and-alcohol",
+      "label": "DiagnosticTest",
+      "name": "Substance and alcohol",
+      "document_id": "ICMR_STW_anxiety-and-ocd_02e44e08",
+      "guideline_title": "Anxiety and OCD",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_anxiety-and-ocd_02e44e08",
+          "guideline_title": "Anxiety and OCD",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "• Substance and alcohol"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "diagnostictest:physical-disorders",
+      "label": "DiagnosticTest",
+      "name": "Physical disorders",
+      "document_id": "ICMR_STW_anxiety-and-ocd_02e44e08",
+      "guideline_title": "Anxiety and OCD",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_anxiety-and-ocd_02e44e08",
+          "guideline_title": "Anxiety and OCD",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "• Physical disorders:"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "diagnostictest:psychosocial-factors",
+      "label": "DiagnosticTest",
+      "name": "Psychosocial factors",
+      "document_id": "ICMR_STW_anxiety-and-ocd_02e44e08",
+      "guideline_title": "Anxiety and OCD",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_anxiety-and-ocd_02e44e08",
+          "guideline_title": "Anxiety and OCD",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "• Psychosocial factors:"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "referralcriteria:improvement-in-another-4-6-weeks-refer-to-a",
+      "label": "ReferralCriteria",
+      "name": "improvement in another 4-6 weeks, refer to a",
+      "document_id": "ICMR_STW_anxiety-and-ocd_02e44e08",
+      "guideline_title": "Anxiety and OCD",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_anxiety-and-ocd_02e44e08",
+          "guideline_title": "Anxiety and OCD",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "improvement in another 4-6 weeks, refer to a"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "referralcriteria:refer-to-tertiary-centre-if",
+      "label": "ReferralCriteria",
+      "name": "Refer to tertiary centre if",
+      "document_id": "ICMR_STW_anxiety-and-ocd_02e44e08",
+      "guideline_title": "Anxiety and OCD",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_anxiety-and-ocd_02e44e08",
+          "guideline_title": "Anxiety and OCD",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Refer to tertiary centre if"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "referralcriteria:if-referral-to-tertiary-centre-is-not",
+      "label": "ReferralCriteria",
+      "name": "If referral to tertiary centre is not",
+      "document_id": "ICMR_STW_anxiety-and-ocd_02e44e08",
+      "guideline_title": "Anxiety and OCD",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_anxiety-and-ocd_02e44e08",
+          "guideline_title": "Anxiety and OCD",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "If referral to tertiary centre is not"
+        }
+      ],
+      "properties": {}
+    }
+  ],
+  "relationships": [
+    {
+      "id": "7662785ca615632de5ce1e1db11b689ec6ad169f74f036b4bb424fd7807cd3b6",
+      "type": "PUBLISHED_BY",
+      "source_id": "guideline:anxiety-and-ocd",
+      "source_label": "Guideline",
+      "target_id": "organization:indian-council-of-medical-research",
+      "target_label": "Organization",
+      "document_id": "ICMR_STW_anxiety-and-ocd_02e44e08",
+      "guideline_title": "Anxiety and OCD",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_anxiety-and-ocd_02e44e08",
+        "guideline_title": "Anxiety and OCD",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "© Indian Council of Medical Research and Department of Health Research, Ministry of Health & Family Welfare, Government of India."
+      },
+      "source_text": "© Indian Council of Medical Research and Department of Health Research, Ministry of Health & Family Welfare, Government of India."
+    },
+    {
+      "id": "076b8367193608b35f8c25bd5ba5af3da6dcad500cf777ca395f32a451855fa4",
+      "type": "PUBLISHED_BY",
+      "source_id": "guideline:anxiety-and-ocd",
+      "source_label": "Guideline",
+      "target_id": "organization:department-of-health-research",
+      "target_label": "Organization",
+      "document_id": "ICMR_STW_anxiety-and-ocd_02e44e08",
+      "guideline_title": "Anxiety and OCD",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_anxiety-and-ocd_02e44e08",
+        "guideline_title": "Anxiety and OCD",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "© Indian Council of Medical Research and Department of Health Research, Ministry of Health & Family Welfare, Government of India."
+      },
+      "source_text": "© Indian Council of Medical Research and Department of Health Research, Ministry of Health & Family Welfare, Government of India."
+    },
+    {
+      "id": "dd723debdddaf12b869d64df847b8fc4a696ae86204de8e849f8be85793c3504",
+      "type": "PART_OF_GUIDELINE",
+      "source_id": "workflow:anxiety-disorders",
+      "source_label": "Workflow",
+      "target_id": "guideline:anxiety-and-ocd",
+      "target_label": "Guideline",
+      "document_id": "ICMR_STW_anxiety-and-ocd_02e44e08",
+      "guideline_title": "Anxiety and OCD",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_anxiety-and-ocd_02e44e08",
+        "guideline_title": "Anxiety and OCD",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "ANXIETY DISORDERS"
+      },
+      "source_text": "ANXIETY DISORDERS"
+    },
+    {
+      "id": "6ffbc36f6d5a5a364c0b0d004ca515e2834c78ca53a441730a7982e533a16340",
+      "type": "MENTIONS",
+      "source_id": "workflow:anxiety-disorders",
+      "source_label": "Workflow",
+      "target_id": "disease:anxiety-disorders",
+      "target_label": "Disease",
+      "document_id": "ICMR_STW_anxiety-and-ocd_02e44e08",
+      "guideline_title": "Anxiety and OCD",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_anxiety-and-ocd_02e44e08",
+        "guideline_title": "Anxiety and OCD",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "ANXIETY DISORDERS"
+      },
+      "source_text": "ANXIETY DISORDERS"
+    },
+    {
+      "id": "82778e156ec813dc6e1443c04b08ebf5265d5301ffe2480b21b6128684fc91ac",
+      "type": "HAS_SECTION",
+      "source_id": "workflow:anxiety-disorders",
+      "source_label": "Workflow",
+      "target_id": "section:anxiety-disorders-management",
+      "target_label": "Section",
+      "document_id": "ICMR_STW_anxiety-and-ocd_02e44e08",
+      "guideline_title": "Anxiety and OCD",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_anxiety-and-ocd_02e44e08",
+        "guideline_title": "Anxiety and OCD",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "MANAGEMENT"
+      },
+      "source_text": "MANAGEMENT"
+    },
+    {
+      "id": "967dcad25e5030724678d76d5598ed0d15be7296655b6c45261f2495a256e4d1",
+      "type": "HAS_SECTION",
+      "source_id": "workflow:anxiety-disorders",
+      "source_label": "Workflow",
+      "target_id": "section:anxiety-disorders-primary-care",
+      "target_label": "Section",
+      "document_id": "ICMR_STW_anxiety-and-ocd_02e44e08",
+      "guideline_title": "Anxiety and OCD",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_anxiety-and-ocd_02e44e08",
+        "guideline_title": "Anxiety and OCD",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "PRIMARY CARE LEVEL"
+      },
+      "source_text": "PRIMARY CARE LEVEL"
+    },
+    {
+      "id": "a17331152b3c50bb18643696cd1f0e1b2cc8b30b2fe0a87d4a2aac26263fa3fb",
+      "type": "HAS_SECTION",
+      "source_id": "workflow:anxiety-disorders",
+      "source_label": "Workflow",
+      "target_id": "section:anxiety-disorders-secondary-care",
+      "target_label": "Section",
+      "document_id": "ICMR_STW_anxiety-and-ocd_02e44e08",
+      "guideline_title": "Anxiety and OCD",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_anxiety-and-ocd_02e44e08",
+        "guideline_title": "Anxiety and OCD",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "SECONDARY CARE LEVEL"
+      },
+      "source_text": "SECONDARY CARE LEVEL"
+    },
+    {
+      "id": "8f01510c7b0a60467ba17c587ed83f8fc7bcbb9dff1cfe0128400114beab0fd9",
+      "type": "HAS_SECTION",
+      "source_id": "workflow:anxiety-disorders",
+      "source_label": "Workflow",
+      "target_id": "section:anxiety-disorders-diagnosis",
+      "target_label": "Section",
+      "document_id": "ICMR_STW_anxiety-and-ocd_02e44e08",
+      "guideline_title": "Anxiety and OCD",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_anxiety-and-ocd_02e44e08",
+        "guideline_title": "Anxiety and OCD",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "DIAGNOSIS"
+      },
+      "source_text": "DIAGNOSIS"
+    },
+    {
+      "id": "24e99df0e88738e290529a6ed9cb265cc23dcdd1966d09e41bed15d51ac7047a",
+      "type": "HAS_CHUNK",
+      "source_id": "workflow:anxiety-disorders",
+      "source_label": "Workflow",
+      "target_id": "clinicalchunk:3c9247c34edf2d3f956a34de",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_anxiety-and-ocd_02e44e08",
+      "guideline_title": "Anxiety and OCD",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_anxiety-and-ocd_02e44e08",
+        "guideline_title": "Anxiety and OCD",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Standard Treatment Workﬂow (STW) for the Management of ANXIETY DISORDERS ICD-10-F40-F42 KEEP A HIGH THRESHOLD FOR INVASIVE PROCEDURES Tension, anxiety, apprehension, fear, worrying Episodes of palpitations, diﬃculty in breathing, feelings of choking, light headededness, dizziness, fainting, trembling Sadness, lack of interest, uncontrolled negative thoughts Unexplained physical symptoms like chest pain, abdominal pain, muscular tension, headache, nausea Attacks of fear, losing control or going “"
+      },
+      "source_text": "Standard Treatment Workﬂow (STW) for the Management of ANXIETY DISORDERS ICD-10-F40-F42 KEEP A HIGH THRESHOLD FOR INVASIVE PROCEDURES Tension, anxiety, apprehension, fear, worrying Episodes of palpitations, diﬃculty in breathing, feelings of choking, light headededness, dizziness, fainting, trembling Sadness, lack of interest, uncontrolled negative thoughts Unexplained physical symptoms like chest pain, abdominal pain, muscular tension, headache, nausea Attacks of fear, losing control or going “"
+    },
+    {
+      "id": "3ec05df718ca9605bb0e595dcbe02a815f1f402d989a65958f176302cc7bd065",
+      "type": "HAS_CHUNK",
+      "source_id": "section:anxiety-disorders-management",
+      "source_label": "Section",
+      "target_id": "clinicalchunk:3c9247c34edf2d3f956a34de",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_anxiety-and-ocd_02e44e08",
+      "guideline_title": "Anxiety and OCD",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_anxiety-and-ocd_02e44e08",
+        "guideline_title": "Anxiety and OCD",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Standard Treatment Workﬂow (STW) for the Management of ANXIETY DISORDERS ICD-10-F40-F42 KEEP A HIGH THRESHOLD FOR INVASIVE PROCEDURES Tension, anxiety, apprehension, fear, worrying Episodes of palpitations, diﬃculty in breathing, feelings of choking, light headededness, dizziness, fainting, trembling Sadness, lack of interest, uncontrolled negative thoughts Unexplained physical symptoms like chest pain, abdominal pain, muscular tension, headache, nausea Attacks of fear, losing control or going “"
+      },
+      "source_text": "Standard Treatment Workﬂow (STW) for the Management of ANXIETY DISORDERS ICD-10-F40-F42 KEEP A HIGH THRESHOLD FOR INVASIVE PROCEDURES Tension, anxiety, apprehension, fear, worrying Episodes of palpitations, diﬃculty in breathing, feelings of choking, light headededness, dizziness, fainting, trembling Sadness, lack of interest, uncontrolled negative thoughts Unexplained physical symptoms like chest pain, abdominal pain, muscular tension, headache, nausea Attacks of fear, losing control or going “"
+    },
+    {
+      "id": "bfcb1cf5bf3e024a45c1d00810c64a1df833b81cb194cfa90bed7ac7fcfd227f",
+      "type": "HAS_CHUNK",
+      "source_id": "section:anxiety-disorders-primary-care",
+      "source_label": "Section",
+      "target_id": "clinicalchunk:3c9247c34edf2d3f956a34de",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_anxiety-and-ocd_02e44e08",
+      "guideline_title": "Anxiety and OCD",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_anxiety-and-ocd_02e44e08",
+        "guideline_title": "Anxiety and OCD",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Standard Treatment Workﬂow (STW) for the Management of ANXIETY DISORDERS ICD-10-F40-F42 KEEP A HIGH THRESHOLD FOR INVASIVE PROCEDURES Tension, anxiety, apprehension, fear, worrying Episodes of palpitations, diﬃculty in breathing, feelings of choking, light headededness, dizziness, fainting, trembling Sadness, lack of interest, uncontrolled negative thoughts Unexplained physical symptoms like chest pain, abdominal pain, muscular tension, headache, nausea Attacks of fear, losing control or going “"
+      },
+      "source_text": "Standard Treatment Workﬂow (STW) for the Management of ANXIETY DISORDERS ICD-10-F40-F42 KEEP A HIGH THRESHOLD FOR INVASIVE PROCEDURES Tension, anxiety, apprehension, fear, worrying Episodes of palpitations, diﬃculty in breathing, feelings of choking, light headededness, dizziness, fainting, trembling Sadness, lack of interest, uncontrolled negative thoughts Unexplained physical symptoms like chest pain, abdominal pain, muscular tension, headache, nausea Attacks of fear, losing control or going “"
+    },
+    {
+      "id": "e1e812f55be20b2560a7f2ac9060328b21aea3d9e5c2fbeef8714c93669e0869",
+      "type": "HAS_CHUNK",
+      "source_id": "section:anxiety-disorders-primary-care",
+      "source_label": "Section",
+      "target_id": "clinicalchunk:4d1a0f42dfea322a20866198",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_anxiety-and-ocd_02e44e08",
+      "guideline_title": "Anxiety and OCD",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_anxiety-and-ocd_02e44e08",
+        "guideline_title": "Anxiety and OCD",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "e.g., physical exertion, agoraphobic situations) and fear (e.g., travelling by public transport). • Emphasize avoidance maintains fears and phobias. • OCD: Educate that the unwanted thoughts are a part of illness, and not a reﬂection of character or hidden intentions. Pharmacological treatment • Mild illness: Spending time, reassurance, and psychoeducation. May not need any medications. • No improvement (few weeks): Escitalopram 5mg / day at night, with increase to 10 mg/d in a week. No satisfac"
+      },
+      "source_text": "e.g., physical exertion, agoraphobic situations) and fear (e.g., travelling by public transport). • Emphasize avoidance maintains fears and phobias. • OCD: Educate that the unwanted thoughts are a part of illness, and not a reﬂection of character or hidden intentions. Pharmacological treatment • Mild illness: Spending time, reassurance, and psychoeducation. May not need any medications. • No improvement (few weeks): Escitalopram 5mg / day at night, with increase to 10 mg/d in a week. No satisfac"
+    },
+    {
+      "id": "0e6e8260c2a0c00d29a4545a9beab48c4c9c5061aa9542e58450f011e5f17161",
+      "type": "HAS_CHUNK",
+      "source_id": "section:anxiety-disorders-primary-care",
+      "source_label": "Section",
+      "target_id": "clinicalchunk:9b6a3d328247da3c16ca02d3",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_anxiety-and-ocd_02e44e08",
+      "guideline_title": "Anxiety and OCD",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_anxiety-and-ocd_02e44e08",
+        "guideline_title": "Anxiety and OCD",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "ion • Side-effects (sexual dysfunction, sedation, weight gain) : monitor and address periodically SECONDARY CARE LEVEL (DISTRICT HOSPITAL) • Review diagnosis and treatment history if there is no improvement with a trial of Escitalopram. • Check whether the patient has taken medication at prescribed dose and on a regular basis • Second SSRI (either of them for about 2-3 months): • Sertraline upto 200 mg/day, • Fluoxetine upto 60 mg/day, • Paroxetine upto 50 mg/day, • Fluvoxamine upto 300 mg/day •"
+      },
+      "source_text": "ion • Side-effects (sexual dysfunction, sedation, weight gain) : monitor and address periodically SECONDARY CARE LEVEL (DISTRICT HOSPITAL) • Review diagnosis and treatment history if there is no improvement with a trial of Escitalopram. • Check whether the patient has taken medication at prescribed dose and on a regular basis • Second SSRI (either of them for about 2-3 months): • Sertraline upto 200 mg/day, • Fluoxetine upto 60 mg/day, • Paroxetine upto 50 mg/day, • Fluvoxamine upto 300 mg/day •"
+    },
+    {
+      "id": "358df9f0011fb5e30cf7499f5ef64710b888f395475e70bf1eedaf5491e4bdf6",
+      "type": "HAS_CHUNK",
+      "source_id": "section:anxiety-disorders-secondary-care",
+      "source_label": "Section",
+      "target_id": "clinicalchunk:9b6a3d328247da3c16ca02d3",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_anxiety-and-ocd_02e44e08",
+      "guideline_title": "Anxiety and OCD",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_anxiety-and-ocd_02e44e08",
+        "guideline_title": "Anxiety and OCD",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "ion • Side-effects (sexual dysfunction, sedation, weight gain) : monitor and address periodically SECONDARY CARE LEVEL (DISTRICT HOSPITAL) • Review diagnosis and treatment history if there is no improvement with a trial of Escitalopram. • Check whether the patient has taken medication at prescribed dose and on a regular basis • Second SSRI (either of them for about 2-3 months): • Sertraline upto 200 mg/day, • Fluoxetine upto 60 mg/day, • Paroxetine upto 50 mg/day, • Fluvoxamine upto 300 mg/day •"
+      },
+      "source_text": "ion • Side-effects (sexual dysfunction, sedation, weight gain) : monitor and address periodically SECONDARY CARE LEVEL (DISTRICT HOSPITAL) • Review diagnosis and treatment history if there is no improvement with a trial of Escitalopram. • Check whether the patient has taken medication at prescribed dose and on a regular basis • Second SSRI (either of them for about 2-3 months): • Sertraline upto 200 mg/day, • Fluoxetine upto 60 mg/day, • Paroxetine upto 50 mg/day, • Fluvoxamine upto 300 mg/day •"
+    },
+    {
+      "id": "a3383c470223e5995b2fdbf1986935512e899db84d8dce21b4c9f3a8de3cacaa",
+      "type": "HAS_CHUNK",
+      "source_id": "section:anxiety-disorders-secondary-care",
+      "source_label": "Section",
+      "target_id": "clinicalchunk:d19f7bd81a7af6bf5fbb9dca",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_anxiety-and-ocd_02e44e08",
+      "guideline_title": "Anxiety and OCD",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_anxiety-and-ocd_02e44e08",
+        "guideline_title": "Anxiety and OCD",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "self. TERTIARY CENTRE (MEDICAL COLLEGE, REGIONAL MEDICAL CENTRE, PSYCHIATRIC HOSPITAL) • Evaluate reasons for treatment resistance like • Wrong diagnosis • Inadequate drug treatment, • Poor adherence to treatment • Inadequate CBT, • Presence of comorbid conditions such as personality disorders and organicity • Panic disorder: evaluate any medical conditions that mimic panic disorder (hyperthyroidism, hyperparathyroidism, pheochromocytoma, vestibular diseases, seizures, arrhythmias, etc.). • OCD:"
+      },
+      "source_text": "self. TERTIARY CENTRE (MEDICAL COLLEGE, REGIONAL MEDICAL CENTRE, PSYCHIATRIC HOSPITAL) • Evaluate reasons for treatment resistance like • Wrong diagnosis • Inadequate drug treatment, • Poor adherence to treatment • Inadequate CBT, • Presence of comorbid conditions such as personality disorders and organicity • Panic disorder: evaluate any medical conditions that mimic panic disorder (hyperthyroidism, hyperparathyroidism, pheochromocytoma, vestibular diseases, seizures, arrhythmias, etc.). • OCD:"
+    },
+    {
+      "id": "8a71ef9d914949fc093d64bf6878e71ce4e2f386bdaf94819b9b1710da10a8f8",
+      "type": "HAS_CHUNK",
+      "source_id": "section:anxiety-disorders-secondary-care",
+      "source_label": "Section",
+      "target_id": "clinicalchunk:5e3ad117a110778241963348",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_anxiety-and-ocd_02e44e08",
+      "guideline_title": "Anxiety and OCD",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_anxiety-and-ocd_02e44e08",
+        "guideline_title": "Anxiety and OCD",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "e or in combination with medications. • Treat comorbid psychiatric disorders (e.g., personality disorders) • Pharmacological augmenting strategies if antidepressants and CBT do not provide relief. This STW has been prepared by national experts of India with feasibility considerations for various levels of healthcare system in the country. These broad guidelines are advisory, and are based on expert opinions and available scientiﬁc evidence. There may be variations in the management of an individ"
+      },
+      "source_text": "e or in combination with medications. • Treat comorbid psychiatric disorders (e.g., personality disorders) • Pharmacological augmenting strategies if antidepressants and CBT do not provide relief. This STW has been prepared by national experts of India with feasibility considerations for various levels of healthcare system in the country. These broad guidelines are advisory, and are based on expert opinions and available scientiﬁc evidence. There may be variations in the management of an individ"
+    },
+    {
+      "id": "be32700f0e661965d8c1d49ec55f4076080c3b659191ad13a6c1cc1475385bb9",
+      "type": "HAS_CHUNK",
+      "source_id": "section:anxiety-disorders-secondary-care",
+      "source_label": "Section",
+      "target_id": "clinicalchunk:263348e9e463441be82a508c",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_anxiety-and-ocd_02e44e08",
+      "guideline_title": "Anxiety and OCD",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_anxiety-and-ocd_02e44e08",
+        "guideline_title": "Anxiety and OCD",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "of tension, apprehension, anxiety or worrying about a number of events or activities that involve every day routine life circumstances (e.g., work, school, health, ﬁnance, household chores etc.) Panic Disorder: Recurrent unexpected attacks of intense fear/ anxiety along with physical symptoms (palpitations, feelings of “choking”, trembling, chest pain feeling dizzy/faint etc.) Social Phobia: Marked fear and avoidance of social situations (e.g., interaction with strangers, meeting unfamiliar peop"
+      },
+      "source_text": "of tension, apprehension, anxiety or worrying about a number of events or activities that involve every day routine life circumstances (e.g., work, school, health, ﬁnance, household chores etc.) Panic Disorder: Recurrent unexpected attacks of intense fear/ anxiety along with physical symptoms (palpitations, feelings of “choking”, trembling, chest pain feeling dizzy/faint etc.) Social Phobia: Marked fear and avoidance of social situations (e.g., interaction with strangers, meeting unfamiliar peop"
+    },
+    {
+      "id": "6e50e9f194a1b10fe8a6634ca6bab029880395230ac0387e3a805cf7a7a27bc1",
+      "type": "HAS_CHUNK",
+      "source_id": "section:anxiety-disorders-diagnosis",
+      "source_label": "Section",
+      "target_id": "clinicalchunk:263348e9e463441be82a508c",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_anxiety-and-ocd_02e44e08",
+      "guideline_title": "Anxiety and OCD",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_anxiety-and-ocd_02e44e08",
+        "guideline_title": "Anxiety and OCD",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "of tension, apprehension, anxiety or worrying about a number of events or activities that involve every day routine life circumstances (e.g., work, school, health, ﬁnance, household chores etc.) Panic Disorder: Recurrent unexpected attacks of intense fear/ anxiety along with physical symptoms (palpitations, feelings of “choking”, trembling, chest pain feeling dizzy/faint etc.) Social Phobia: Marked fear and avoidance of social situations (e.g., interaction with strangers, meeting unfamiliar peop"
+      },
+      "source_text": "of tension, apprehension, anxiety or worrying about a number of events or activities that involve every day routine life circumstances (e.g., work, school, health, ﬁnance, household chores etc.) Panic Disorder: Recurrent unexpected attacks of intense fear/ anxiety along with physical symptoms (palpitations, feelings of “choking”, trembling, chest pain feeling dizzy/faint etc.) Social Phobia: Marked fear and avoidance of social situations (e.g., interaction with strangers, meeting unfamiliar peop"
+    },
+    {
+      "id": "a32e2e92c5bed791cb12915f2ac4fb7998216199efab08db18304a3a1ef45d3e",
+      "type": "HAS_CHUNK",
+      "source_id": "section:anxiety-disorders-diagnosis",
+      "source_label": "Section",
+      "target_id": "clinicalchunk:e0cba6bc19019fccbcc93dfa",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_anxiety-and-ocd_02e44e08",
+      "guideline_title": "Anxiety and OCD",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_anxiety-and-ocd_02e44e08",
+        "guideline_title": "Anxiety and OCD",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "eing in enclosed spaces (e.g., malls, cinemas etc.), open spaces (e.g., bridges, vast playgrounds etc.), using public transportation (e.g., trains, buses, planes etc.) ASSESSMENT • Duration of anxiety • Degree of distress, and impairment of day-to-day functioning • Symptoms of depression • Substance and alcohol misuse • Physical disorders: thyrotoxicosis, pheochromocytoma and hypoglycaemia • Psychosocial factors: ongoing stress and other issues pertaining to work, family Department of Health Res"
+      },
+      "source_text": "eing in enclosed spaces (e.g., malls, cinemas etc.), open spaces (e.g., bridges, vast playgrounds etc.), using public transportation (e.g., trains, buses, planes etc.) ASSESSMENT • Duration of anxiety • Degree of distress, and impairment of day-to-day functioning • Symptoms of depression • Substance and alcohol misuse • Physical disorders: thyrotoxicosis, pheochromocytoma and hypoglycaemia • Psychosocial factors: ongoing stress and other issues pertaining to work, family Department of Health Res"
+    },
+    {
+      "id": "70320909e79226c291ee563b1e5d289a80ce1eb805b862709ce306d22791e1e7",
+      "type": "SUPPORTED_BY",
+      "source_id": "icd10code:f40",
+      "source_label": "ICD10Code",
+      "target_id": "clinicalchunk:3c9247c34edf2d3f956a34de",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_anxiety-and-ocd_02e44e08",
+      "guideline_title": "Anxiety and OCD",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_anxiety-and-ocd_02e44e08",
+        "guideline_title": "Anxiety and OCD",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "ICD-10-F40-F42"
+      },
+      "source_text": "ICD-10-F40-F42"
+    },
+    {
+      "id": "f03852c1a5012c4d20449e2144dd1a8912f009bdc92893268af0158357f9d74d",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:3c9247c34edf2d3f956a34de",
+      "source_label": "ClinicalChunk",
+      "target_id": "icd10code:f40",
+      "target_label": "ICD10Code",
+      "document_id": "ICMR_STW_anxiety-and-ocd_02e44e08",
+      "guideline_title": "Anxiety and OCD",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_anxiety-and-ocd_02e44e08",
+        "guideline_title": "Anxiety and OCD",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "ICD-10-F40-F42"
+      },
+      "source_text": "ICD-10-F40-F42"
+    },
+    {
+      "id": "1cc1d30e190fe002408b5e62b21a7e0c9450c3643aaba1c7efe8c48716bcbfaf",
+      "type": "MENTIONS",
+      "source_id": "disease:anxiety-disorders",
+      "source_label": "Disease",
+      "target_id": "icd10code:f40",
+      "target_label": "ICD10Code",
+      "document_id": "ICMR_STW_anxiety-and-ocd_02e44e08",
+      "guideline_title": "Anxiety and OCD",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_anxiety-and-ocd_02e44e08",
+        "guideline_title": "Anxiety and OCD",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "ICD-10-F40-F42"
+      },
+      "source_text": "ICD-10-F40-F42"
+    },
+    {
+      "id": "9f7148ee89650b6dafbc83a2beb31941d72c994d283d8c53ef9f44dd9780c8e5",
+      "type": "SUPPORTED_BY",
+      "source_id": "icd10code:f42",
+      "source_label": "ICD10Code",
+      "target_id": "clinicalchunk:3c9247c34edf2d3f956a34de",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_anxiety-and-ocd_02e44e08",
+      "guideline_title": "Anxiety and OCD",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_anxiety-and-ocd_02e44e08",
+        "guideline_title": "Anxiety and OCD",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "ICD-10-F40-F42"
+      },
+      "source_text": "ICD-10-F40-F42"
+    },
+    {
+      "id": "b886f818aba54db9edb8a50b33910c1961228bdd0a1e4da1b8a52f328b1a80b8",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:3c9247c34edf2d3f956a34de",
+      "source_label": "ClinicalChunk",
+      "target_id": "icd10code:f42",
+      "target_label": "ICD10Code",
+      "document_id": "ICMR_STW_anxiety-and-ocd_02e44e08",
+      "guideline_title": "Anxiety and OCD",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_anxiety-and-ocd_02e44e08",
+        "guideline_title": "Anxiety and OCD",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "ICD-10-F40-F42"
+      },
+      "source_text": "ICD-10-F40-F42"
+    },
+    {
+      "id": "be620b26cad48ade40a7de92737217cf81a02081ee49c906be4bf9590e4f3d1a",
+      "type": "MENTIONS",
+      "source_id": "disease:anxiety-disorders",
+      "source_label": "Disease",
+      "target_id": "icd10code:f42",
+      "target_label": "ICD10Code",
+      "document_id": "ICMR_STW_anxiety-and-ocd_02e44e08",
+      "guideline_title": "Anxiety and OCD",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_anxiety-and-ocd_02e44e08",
+        "guideline_title": "Anxiety and OCD",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "ICD-10-F40-F42"
+      },
+      "source_text": "ICD-10-F40-F42"
+    },
+    {
+      "id": "312faf4bacb9d53c0cfe229bfd13572ecd16a27bf1d361bcd8a6103cba71ce34",
+      "type": "SUPPORTED_BY",
+      "source_id": "symptom:palpitations",
+      "source_label": "Symptom",
+      "target_id": "clinicalchunk:3c9247c34edf2d3f956a34de",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_anxiety-and-ocd_02e44e08",
+      "guideline_title": "Anxiety and OCD",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_anxiety-and-ocd_02e44e08",
+        "guideline_title": "Anxiety and OCD",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Episodes of palpitations, difficulty in"
+      },
+      "source_text": "Episodes of palpitations, difficulty in"
+    },
+    {
+      "id": "f63ccd9668a84c76d32738ba28ce7406f6f97130b0b12a84a78541fb27c93d66",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:3c9247c34edf2d3f956a34de",
+      "source_label": "ClinicalChunk",
+      "target_id": "symptom:palpitations",
+      "target_label": "Symptom",
+      "document_id": "ICMR_STW_anxiety-and-ocd_02e44e08",
+      "guideline_title": "Anxiety and OCD",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_anxiety-and-ocd_02e44e08",
+        "guideline_title": "Anxiety and OCD",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Episodes of palpitations, difficulty in"
+      },
+      "source_text": "Episodes of palpitations, difficulty in"
+    },
+    {
+      "id": "f575ef4dc8f5b75e42ea3bea3777884c96ff6822c4ef1a676525584c5fee1957",
+      "type": "HAS_SYMPTOM",
+      "source_id": "disease:anxiety-disorders",
+      "source_label": "Disease",
+      "target_id": "symptom:palpitations",
+      "target_label": "Symptom",
+      "document_id": "ICMR_STW_anxiety-and-ocd_02e44e08",
+      "guideline_title": "Anxiety and OCD",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_anxiety-and-ocd_02e44e08",
+        "guideline_title": "Anxiety and OCD",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Episodes of palpitations, difficulty in"
+      },
+      "source_text": "Episodes of palpitations, difficulty in"
+    },
+    {
+      "id": "9fa749d6073035eb8f63357cd81fc2aa415b5901eeea435efc68b876149069e4",
+      "type": "SUPPORTED_BY",
+      "source_id": "symptom:dizziness",
+      "source_label": "Symptom",
+      "target_id": "clinicalchunk:3c9247c34edf2d3f956a34de",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_anxiety-and-ocd_02e44e08",
+      "guideline_title": "Anxiety and OCD",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_anxiety-and-ocd_02e44e08",
+        "guideline_title": "Anxiety and OCD",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "headededness, dizziness, fainting,"
+      },
+      "source_text": "headededness, dizziness, fainting,"
+    },
+    {
+      "id": "437d55072f368698fbc088691f7a4ef5c5084f0f4edc2f68409dc57294110ca7",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:3c9247c34edf2d3f956a34de",
+      "source_label": "ClinicalChunk",
+      "target_id": "symptom:dizziness",
+      "target_label": "Symptom",
+      "document_id": "ICMR_STW_anxiety-and-ocd_02e44e08",
+      "guideline_title": "Anxiety and OCD",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_anxiety-and-ocd_02e44e08",
+        "guideline_title": "Anxiety and OCD",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "headededness, dizziness, fainting,"
+      },
+      "source_text": "headededness, dizziness, fainting,"
+    },
+    {
+      "id": "1d8308c87d0817444fd2e957af1469f241e820aeddb40abf5827dfe4b0ab859a",
+      "type": "HAS_SYMPTOM",
+      "source_id": "disease:anxiety-disorders",
+      "source_label": "Disease",
+      "target_id": "symptom:dizziness",
+      "target_label": "Symptom",
+      "document_id": "ICMR_STW_anxiety-and-ocd_02e44e08",
+      "guideline_title": "Anxiety and OCD",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_anxiety-and-ocd_02e44e08",
+        "guideline_title": "Anxiety and OCD",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "headededness, dizziness, fainting,"
+      },
+      "source_text": "headededness, dizziness, fainting,"
+    },
+    {
+      "id": "eb6a1b6e3eb42276ea724fd184dc4a7dba6f3a51bbe7d59cec64df7958c357cb",
+      "type": "SUPPORTED_BY",
+      "source_id": "symptom:syncope",
+      "source_label": "Symptom",
+      "target_id": "clinicalchunk:3c9247c34edf2d3f956a34de",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_anxiety-and-ocd_02e44e08",
+      "guideline_title": "Anxiety and OCD",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_anxiety-and-ocd_02e44e08",
+        "guideline_title": "Anxiety and OCD",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "headededness, dizziness, fainting,"
+      },
+      "source_text": "headededness, dizziness, fainting,"
+    },
+    {
+      "id": "61287f2ad5707fad5af3ac30a84f1f5611b92149d954e228e8b5c64c08c01842",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:3c9247c34edf2d3f956a34de",
+      "source_label": "ClinicalChunk",
+      "target_id": "symptom:syncope",
+      "target_label": "Symptom",
+      "document_id": "ICMR_STW_anxiety-and-ocd_02e44e08",
+      "guideline_title": "Anxiety and OCD",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_anxiety-and-ocd_02e44e08",
+        "guideline_title": "Anxiety and OCD",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "headededness, dizziness, fainting,"
+      },
+      "source_text": "headededness, dizziness, fainting,"
+    },
+    {
+      "id": "be6d10f9722a4513af75defd730bc7a61614066f296e863123f9a108774236ec",
+      "type": "HAS_SYMPTOM",
+      "source_id": "disease:anxiety-disorders",
+      "source_label": "Disease",
+      "target_id": "symptom:syncope",
+      "target_label": "Symptom",
+      "document_id": "ICMR_STW_anxiety-and-ocd_02e44e08",
+      "guideline_title": "Anxiety and OCD",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_anxiety-and-ocd_02e44e08",
+        "guideline_title": "Anxiety and OCD",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "headededness, dizziness, fainting,"
+      },
+      "source_text": "headededness, dizziness, fainting,"
+    },
+    {
+      "id": "796aa7a0dc3aff8684d4ce0a95161bee0a032c7def5dd8e1525f7331727ae706",
+      "type": "SUPPORTED_BY",
+      "source_id": "symptom:chest-pain",
+      "source_label": "Symptom",
+      "target_id": "clinicalchunk:3c9247c34edf2d3f956a34de",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_anxiety-and-ocd_02e44e08",
+      "guideline_title": "Anxiety and OCD",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_anxiety-and-ocd_02e44e08",
+        "guideline_title": "Anxiety and OCD",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "like chest pain, abdominal pain,"
+      },
+      "source_text": "like chest pain, abdominal pain,"
+    },
+    {
+      "id": "93234958b9f00555c30fd73c53a05094e390dbb810291441715d70b8d0c30a20",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:3c9247c34edf2d3f956a34de",
+      "source_label": "ClinicalChunk",
+      "target_id": "symptom:chest-pain",
+      "target_label": "Symptom",
+      "document_id": "ICMR_STW_anxiety-and-ocd_02e44e08",
+      "guideline_title": "Anxiety and OCD",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_anxiety-and-ocd_02e44e08",
+        "guideline_title": "Anxiety and OCD",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "like chest pain, abdominal pain,"
+      },
+      "source_text": "like chest pain, abdominal pain,"
+    },
+    {
+      "id": "fc29b32f90a06c730e135f3bb6375ed038a1b5f6b008a8ae867b231cefcedd57",
+      "type": "HAS_SYMPTOM",
+      "source_id": "disease:anxiety-disorders",
+      "source_label": "Disease",
+      "target_id": "symptom:chest-pain",
+      "target_label": "Symptom",
+      "document_id": "ICMR_STW_anxiety-and-ocd_02e44e08",
+      "guideline_title": "Anxiety and OCD",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_anxiety-and-ocd_02e44e08",
+        "guideline_title": "Anxiety and OCD",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "like chest pain, abdominal pain,"
+      },
+      "source_text": "like chest pain, abdominal pain,"
+    },
+    {
+      "id": "b33ebf73f901820cbc9b6cfe1c311c682d255492a523dc532eb95a58ef637a3a",
+      "type": "SUPPORTED_BY",
+      "source_id": "symptom:abdominal-pain",
+      "source_label": "Symptom",
+      "target_id": "clinicalchunk:3c9247c34edf2d3f956a34de",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_anxiety-and-ocd_02e44e08",
+      "guideline_title": "Anxiety and OCD",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_anxiety-and-ocd_02e44e08",
+        "guideline_title": "Anxiety and OCD",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "like chest pain, abdominal pain,"
+      },
+      "source_text": "like chest pain, abdominal pain,"
+    },
+    {
+      "id": "c65d5a02b104f32963eb0c42961031dda779da9cb53e0f3cae4e2fdedad2da16",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:3c9247c34edf2d3f956a34de",
+      "source_label": "ClinicalChunk",
+      "target_id": "symptom:abdominal-pain",
+      "target_label": "Symptom",
+      "document_id": "ICMR_STW_anxiety-and-ocd_02e44e08",
+      "guideline_title": "Anxiety and OCD",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_anxiety-and-ocd_02e44e08",
+        "guideline_title": "Anxiety and OCD",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "like chest pain, abdominal pain,"
+      },
+      "source_text": "like chest pain, abdominal pain,"
+    },
+    {
+      "id": "574a5fe89c166ff12f226bb5466d0c8c2b6ed4506ddaa31aa790a3a69e2be088",
+      "type": "HAS_SYMPTOM",
+      "source_id": "disease:anxiety-disorders",
+      "source_label": "Disease",
+      "target_id": "symptom:abdominal-pain",
+      "target_label": "Symptom",
+      "document_id": "ICMR_STW_anxiety-and-ocd_02e44e08",
+      "guideline_title": "Anxiety and OCD",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_anxiety-and-ocd_02e44e08",
+        "guideline_title": "Anxiety and OCD",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "like chest pain, abdominal pain,"
+      },
+      "source_text": "like chest pain, abdominal pain,"
+    },
+    {
+      "id": "11afecf85d875dfd5855fab2118307cb2efa33e35952930a0624ac5af216abae",
+      "type": "SUPPORTED_BY",
+      "source_id": "symptom:headache",
+      "source_label": "Symptom",
+      "target_id": "clinicalchunk:3c9247c34edf2d3f956a34de",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_anxiety-and-ocd_02e44e08",
+      "guideline_title": "Anxiety and OCD",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_anxiety-and-ocd_02e44e08",
+        "guideline_title": "Anxiety and OCD",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "muscular tension, headache,"
+      },
+      "source_text": "muscular tension, headache,"
+    },
+    {
+      "id": "6da4ac36908f36fbcbedaa0f77fc7761e2895c3fd000b86e9f308efa0578dcae",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:3c9247c34edf2d3f956a34de",
+      "source_label": "ClinicalChunk",
+      "target_id": "symptom:headache",
+      "target_label": "Symptom",
+      "document_id": "ICMR_STW_anxiety-and-ocd_02e44e08",
+      "guideline_title": "Anxiety and OCD",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_anxiety-and-ocd_02e44e08",
+        "guideline_title": "Anxiety and OCD",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "muscular tension, headache,"
+      },
+      "source_text": "muscular tension, headache,"
+    },
+    {
+      "id": "c239bd01146f10ad6e3155b3d75aafaeb8fba5c202ade3ac14c8389b6fa772b4",
+      "type": "HAS_SYMPTOM",
+      "source_id": "disease:anxiety-disorders",
+      "source_label": "Disease",
+      "target_id": "symptom:headache",
+      "target_label": "Symptom",
+      "document_id": "ICMR_STW_anxiety-and-ocd_02e44e08",
+      "guideline_title": "Anxiety and OCD",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_anxiety-and-ocd_02e44e08",
+        "guideline_title": "Anxiety and OCD",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "muscular tension, headache,"
+      },
+      "source_text": "muscular tension, headache,"
+    },
+    {
+      "id": "7dec9751439a3d3b1e38f0e3e4da0c8522cb24b912169d55185e80686c644b2a",
+      "type": "SUPPORTED_BY",
+      "source_id": "symptom:nausea",
+      "source_label": "Symptom",
+      "target_id": "clinicalchunk:3c9247c34edf2d3f956a34de",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_anxiety-and-ocd_02e44e08",
+      "guideline_title": "Anxiety and OCD",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_anxiety-and-ocd_02e44e08",
+        "guideline_title": "Anxiety and OCD",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "nausea"
+      },
+      "source_text": "nausea"
+    },
+    {
+      "id": "560a537a0942fcdf8d56211a22b2ab5e97de7c61bf2ca3ce076e23a036a9d1b0",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:3c9247c34edf2d3f956a34de",
+      "source_label": "ClinicalChunk",
+      "target_id": "symptom:nausea",
+      "target_label": "Symptom",
+      "document_id": "ICMR_STW_anxiety-and-ocd_02e44e08",
+      "guideline_title": "Anxiety and OCD",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_anxiety-and-ocd_02e44e08",
+        "guideline_title": "Anxiety and OCD",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "nausea"
+      },
+      "source_text": "nausea"
+    },
+    {
+      "id": "ad57b7a638d876d13734624f80d781a9359e63c922f031fe35a2301b9a3f26ea",
+      "type": "HAS_SYMPTOM",
+      "source_id": "disease:anxiety-disorders",
+      "source_label": "Disease",
+      "target_id": "symptom:nausea",
+      "target_label": "Symptom",
+      "document_id": "ICMR_STW_anxiety-and-ocd_02e44e08",
+      "guideline_title": "Anxiety and OCD",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_anxiety-and-ocd_02e44e08",
+        "guideline_title": "Anxiety and OCD",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "nausea"
+      },
+      "source_text": "nausea"
+    },
+    {
+      "id": "44810b405ca733158dc36470cebcb80737b8cab309baf94b098481bd831a1369",
+      "type": "HAS_RECOMMENDATION",
+      "source_id": "section:anxiety-disorders-primary-care",
+      "source_label": "Section",
+      "target_id": "recommendation:7100263386af0784f080dd1c",
+      "target_label": "Recommendation",
+      "document_id": "ICMR_STW_anxiety-and-ocd_02e44e08",
+      "guideline_title": "Anxiety and OCD",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_anxiety-and-ocd_02e44e08",
+        "guideline_title": "Anxiety and OCD",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Explain symptoms are of anxiety/ fear and mimic"
+      },
+      "source_text": "• Explain symptoms are of anxiety/ fear and mimic"
+    },
+    {
+      "id": "4bed269f920e1de34beb64c35793be6d6e564903b3406f6b843e804a862a6d5f",
+      "type": "SUPPORTED_BY",
+      "source_id": "recommendation:7100263386af0784f080dd1c",
+      "source_label": "Recommendation",
+      "target_id": "clinicalchunk:3c9247c34edf2d3f956a34de",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_anxiety-and-ocd_02e44e08",
+      "guideline_title": "Anxiety and OCD",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_anxiety-and-ocd_02e44e08",
+        "guideline_title": "Anxiety and OCD",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Explain symptoms are of anxiety/ fear and mimic"
+      },
+      "source_text": "• Explain symptoms are of anxiety/ fear and mimic"
+    },
+    {
+      "id": "bc8ba485777f04de4927079beadada1da9dc959a33dc3f8f6b3c4212ac692028",
+      "type": "HAS_RECOMMENDATION",
+      "source_id": "disease:anxiety-disorders",
+      "source_label": "Disease",
+      "target_id": "recommendation:7100263386af0784f080dd1c",
+      "target_label": "Recommendation",
+      "document_id": "ICMR_STW_anxiety-and-ocd_02e44e08",
+      "guideline_title": "Anxiety and OCD",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_anxiety-and-ocd_02e44e08",
+        "guideline_title": "Anxiety and OCD",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Explain symptoms are of anxiety/ fear and mimic"
+      },
+      "source_text": "• Explain symptoms are of anxiety/ fear and mimic"
+    },
+    {
+      "id": "c3a01a365bba6b1bf39d6b7715c28b45c262a301810cd469bc9f2bebab22e580",
+      "type": "HAS_RECOMMENDATION",
+      "source_id": "section:anxiety-disorders-primary-care",
+      "source_label": "Section",
+      "target_id": "recommendation:ed1f79f0228780b06dc27fa8",
+      "target_label": "Recommendation",
+      "document_id": "ICMR_STW_anxiety-and-ocd_02e44e08",
+      "guideline_title": "Anxiety and OCD",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_anxiety-and-ocd_02e44e08",
+        "guideline_title": "Anxiety and OCD",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Do not investigate excessively. Few investigations"
+      },
+      "source_text": "• Do not investigate excessively. Few investigations"
+    },
+    {
+      "id": "ceb57df6e85fe9c0bf58ffd8810a9b8672f962176f384f19077744e6c948aaef",
+      "type": "SUPPORTED_BY",
+      "source_id": "recommendation:ed1f79f0228780b06dc27fa8",
+      "source_label": "Recommendation",
+      "target_id": "clinicalchunk:3c9247c34edf2d3f956a34de",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_anxiety-and-ocd_02e44e08",
+      "guideline_title": "Anxiety and OCD",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_anxiety-and-ocd_02e44e08",
+        "guideline_title": "Anxiety and OCD",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Do not investigate excessively. Few investigations"
+      },
+      "source_text": "• Do not investigate excessively. Few investigations"
+    },
+    {
+      "id": "efbeebbf9d9367a9c9cc428e63641f869f0ab5382d21d43fe3b9e3af2b1591ce",
+      "type": "HAS_RECOMMENDATION",
+      "source_id": "disease:anxiety-disorders",
+      "source_label": "Disease",
+      "target_id": "recommendation:ed1f79f0228780b06dc27fa8",
+      "target_label": "Recommendation",
+      "document_id": "ICMR_STW_anxiety-and-ocd_02e44e08",
+      "guideline_title": "Anxiety and OCD",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_anxiety-and-ocd_02e44e08",
+        "guideline_title": "Anxiety and OCD",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Do not investigate excessively. Few investigations"
+      },
+      "source_text": "• Do not investigate excessively. Few investigations"
+    },
+    {
+      "id": "ac01e21e43335cee68502da5c0a066c932445f89dc714bf5d036fbcbd1cc182c",
+      "type": "SUPPORTED_BY",
+      "source_id": "diagnostictest:electrocardiogram",
+      "source_label": "DiagnosticTest",
+      "target_id": "clinicalchunk:3c9247c34edf2d3f956a34de",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_anxiety-and-ocd_02e44e08",
+      "guideline_title": "Anxiety and OCD",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_anxiety-and-ocd_02e44e08",
+        "guideline_title": "Anxiety and OCD",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "like ECG, ECHO maybe necessary in some patients"
+      },
+      "source_text": "like ECG, ECHO maybe necessary in some patients"
+    },
+    {
+      "id": "a0614831de0198b25cadd67909979f2175e22d03ecee307da504295274ac94fc",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:3c9247c34edf2d3f956a34de",
+      "source_label": "ClinicalChunk",
+      "target_id": "diagnostictest:electrocardiogram",
+      "target_label": "DiagnosticTest",
+      "document_id": "ICMR_STW_anxiety-and-ocd_02e44e08",
+      "guideline_title": "Anxiety and OCD",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_anxiety-and-ocd_02e44e08",
+        "guideline_title": "Anxiety and OCD",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "like ECG, ECHO maybe necessary in some patients"
+      },
+      "source_text": "like ECG, ECHO maybe necessary in some patients"
+    },
+    {
+      "id": "fef9755e6ad4b74804b108371587e7bee09558e51fa18b4afbfa5630de085caf",
+      "type": "REQUIRES_TEST",
+      "source_id": "disease:anxiety-disorders",
+      "source_label": "Disease",
+      "target_id": "diagnostictest:electrocardiogram",
+      "target_label": "DiagnosticTest",
+      "document_id": "ICMR_STW_anxiety-and-ocd_02e44e08",
+      "guideline_title": "Anxiety and OCD",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_anxiety-and-ocd_02e44e08",
+        "guideline_title": "Anxiety and OCD",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "like ECG, ECHO maybe necessary in some patients"
+      },
+      "source_text": "like ECG, ECHO maybe necessary in some patients"
+    },
+    {
+      "id": "dd20a86dc7b0c9f3841eb074ef17fba635786b50fea39435362dc5cf59da70c8",
+      "type": "SUPPORTED_BY",
+      "source_id": "diagnostictest:echocardiography",
+      "source_label": "DiagnosticTest",
+      "target_id": "clinicalchunk:3c9247c34edf2d3f956a34de",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_anxiety-and-ocd_02e44e08",
+      "guideline_title": "Anxiety and OCD",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_anxiety-and-ocd_02e44e08",
+        "guideline_title": "Anxiety and OCD",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "like ECG, ECHO maybe necessary in some patients"
+      },
+      "source_text": "like ECG, ECHO maybe necessary in some patients"
+    },
+    {
+      "id": "c27b606b596f2505fd7fae1077278f9ea7c295dbeb8a0f2a7b2643d03b5845eb",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:3c9247c34edf2d3f956a34de",
+      "source_label": "ClinicalChunk",
+      "target_id": "diagnostictest:echocardiography",
+      "target_label": "DiagnosticTest",
+      "document_id": "ICMR_STW_anxiety-and-ocd_02e44e08",
+      "guideline_title": "Anxiety and OCD",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_anxiety-and-ocd_02e44e08",
+        "guideline_title": "Anxiety and OCD",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "like ECG, ECHO maybe necessary in some patients"
+      },
+      "source_text": "like ECG, ECHO maybe necessary in some patients"
+    },
+    {
+      "id": "96b71dded6e0c7f564dadc54089fd486e042c20b484f30474ea85101355d0473",
+      "type": "REQUIRES_TEST",
+      "source_id": "disease:anxiety-disorders",
+      "source_label": "Disease",
+      "target_id": "diagnostictest:echocardiography",
+      "target_label": "DiagnosticTest",
+      "document_id": "ICMR_STW_anxiety-and-ocd_02e44e08",
+      "guideline_title": "Anxiety and OCD",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_anxiety-and-ocd_02e44e08",
+        "guideline_title": "Anxiety and OCD",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "like ECG, ECHO maybe necessary in some patients"
+      },
+      "source_text": "like ECG, ECHO maybe necessary in some patients"
+    },
+    {
+      "id": "153e62874fad11974d6bd7ee2584d17b20265926b87bd7e22c8bc2795080d54d",
+      "type": "HAS_RECOMMENDATION",
+      "source_id": "section:anxiety-disorders-primary-care",
+      "source_label": "Section",
+      "target_id": "recommendation:649426f61f0be1f28986fdaa",
+      "target_label": "Recommendation",
+      "document_id": "ICMR_STW_anxiety-and-ocd_02e44e08",
+      "guideline_title": "Anxiety and OCD",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_anxiety-and-ocd_02e44e08",
+        "guideline_title": "Anxiety and OCD",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Discourage doctor shopping"
+      },
+      "source_text": "• Discourage doctor shopping"
+    },
+    {
+      "id": "8341432996d2748e3d18f5c63c3b5a4bd1838f36bfd1984a1241fe3a44d2e261",
+      "type": "SUPPORTED_BY",
+      "source_id": "recommendation:649426f61f0be1f28986fdaa",
+      "source_label": "Recommendation",
+      "target_id": "clinicalchunk:3c9247c34edf2d3f956a34de",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_anxiety-and-ocd_02e44e08",
+      "guideline_title": "Anxiety and OCD",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_anxiety-and-ocd_02e44e08",
+        "guideline_title": "Anxiety and OCD",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Discourage doctor shopping"
+      },
+      "source_text": "• Discourage doctor shopping"
+    },
+    {
+      "id": "32fc0865bb55558a0f95928aa35f2334da920fab69f8c43a5660b781ffd421ee",
+      "type": "HAS_RECOMMENDATION",
+      "source_id": "disease:anxiety-disorders",
+      "source_label": "Disease",
+      "target_id": "recommendation:649426f61f0be1f28986fdaa",
+      "target_label": "Recommendation",
+      "document_id": "ICMR_STW_anxiety-and-ocd_02e44e08",
+      "guideline_title": "Anxiety and OCD",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_anxiety-and-ocd_02e44e08",
+        "guideline_title": "Anxiety and OCD",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Discourage doctor shopping"
+      },
+      "source_text": "• Discourage doctor shopping"
+    },
+    {
+      "id": "a4665ea2b52fe96f78c440de978748961b953bbdc2dc95da7bef60057eabb467",
+      "type": "HAS_RECOMMENDATION",
+      "source_id": "section:anxiety-disorders-primary-care",
+      "source_label": "Section",
+      "target_id": "recommendation:a69a512ebdc8445287e61ca0",
+      "target_label": "Recommendation",
+      "document_id": "ICMR_STW_anxiety-and-ocd_02e44e08",
+      "guideline_title": "Anxiety and OCD",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_anxiety-and-ocd_02e44e08",
+        "guideline_title": "Anxiety and OCD",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Do not avoid triggers of panic attacks (e.g.,  physical"
+      },
+      "source_text": "• Do not avoid triggers of panic attacks (e.g.,  physical"
+    },
+    {
+      "id": "792db83ac69558ca9b1c7a5858e08a5ca2f0013cdffebdf9e81bbc3665e4ab34",
+      "type": "SUPPORTED_BY",
+      "source_id": "recommendation:a69a512ebdc8445287e61ca0",
+      "source_label": "Recommendation",
+      "target_id": "clinicalchunk:3c9247c34edf2d3f956a34de",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_anxiety-and-ocd_02e44e08",
+      "guideline_title": "Anxiety and OCD",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_anxiety-and-ocd_02e44e08",
+        "guideline_title": "Anxiety and OCD",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Do not avoid triggers of panic attacks (e.g.,  physical"
+      },
+      "source_text": "• Do not avoid triggers of panic attacks (e.g.,  physical"
+    },
+    {
+      "id": "2b0fbd611e4bc3c03b5e05a4704576a62bcd531ff41a63fafe5ea7369cb8c756",
+      "type": "HAS_RECOMMENDATION",
+      "source_id": "disease:anxiety-disorders",
+      "source_label": "Disease",
+      "target_id": "recommendation:a69a512ebdc8445287e61ca0",
+      "target_label": "Recommendation",
+      "document_id": "ICMR_STW_anxiety-and-ocd_02e44e08",
+      "guideline_title": "Anxiety and OCD",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_anxiety-and-ocd_02e44e08",
+        "guideline_title": "Anxiety and OCD",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Do not avoid triggers of panic attacks (e.g.,  physical"
+      },
+      "source_text": "• Do not avoid triggers of panic attacks (e.g.,  physical"
+    },
+    {
+      "id": "19bcce6e381b7d4da36c6c1524d1da7b78c8a0ae1808f2eabdefac46428baae1",
+      "type": "HAS_RECOMMENDATION",
+      "source_id": "section:anxiety-disorders-primary-care",
+      "source_label": "Section",
+      "target_id": "recommendation:2a02e8db5d08903e00a0c630",
+      "target_label": "Recommendation",
+      "document_id": "ICMR_STW_anxiety-and-ocd_02e44e08",
+      "guideline_title": "Anxiety and OCD",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_anxiety-and-ocd_02e44e08",
+        "guideline_title": "Anxiety and OCD",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Emphasize avoidance maintains fears and phobias."
+      },
+      "source_text": "• Emphasize avoidance maintains fears and phobias."
+    },
+    {
+      "id": "068b70ec11ba2643af64d7b207045a985c5b5cf9243ce943911642ffe4ad7c25",
+      "type": "SUPPORTED_BY",
+      "source_id": "recommendation:2a02e8db5d08903e00a0c630",
+      "source_label": "Recommendation",
+      "target_id": "clinicalchunk:4d1a0f42dfea322a20866198",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_anxiety-and-ocd_02e44e08",
+      "guideline_title": "Anxiety and OCD",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_anxiety-and-ocd_02e44e08",
+        "guideline_title": "Anxiety and OCD",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Emphasize avoidance maintains fears and phobias."
+      },
+      "source_text": "• Emphasize avoidance maintains fears and phobias."
+    },
+    {
+      "id": "5f5d9fa3705a8b788c7b3a1f805dc615cb6103e95f8dd00c014b50784ce3dc39",
+      "type": "HAS_RECOMMENDATION",
+      "source_id": "disease:anxiety-disorders",
+      "source_label": "Disease",
+      "target_id": "recommendation:2a02e8db5d08903e00a0c630",
+      "target_label": "Recommendation",
+      "document_id": "ICMR_STW_anxiety-and-ocd_02e44e08",
+      "guideline_title": "Anxiety and OCD",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_anxiety-and-ocd_02e44e08",
+        "guideline_title": "Anxiety and OCD",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Emphasize avoidance maintains fears and phobias."
+      },
+      "source_text": "• Emphasize avoidance maintains fears and phobias."
+    },
+    {
+      "id": "4a041fa4d4d5b8e9d47a18682b0c242d3ed4ca91bbef98ad7e6310020e42a0b3",
+      "type": "HAS_RECOMMENDATION",
+      "source_id": "section:anxiety-disorders-primary-care",
+      "source_label": "Section",
+      "target_id": "recommendation:d6d0702357f9fa80ae7b176b",
+      "target_label": "Recommendation",
+      "document_id": "ICMR_STW_anxiety-and-ocd_02e44e08",
+      "guideline_title": "Anxiety and OCD",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_anxiety-and-ocd_02e44e08",
+        "guideline_title": "Anxiety and OCD",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• OCD: Educate that the unwanted thoughts are a"
+      },
+      "source_text": "• OCD: Educate that the unwanted thoughts are a"
+    },
+    {
+      "id": "38eeeca7d7778543675e233933ab3f39cee9cdef7b80d83db31b2678977aea9e",
+      "type": "SUPPORTED_BY",
+      "source_id": "recommendation:d6d0702357f9fa80ae7b176b",
+      "source_label": "Recommendation",
+      "target_id": "clinicalchunk:4d1a0f42dfea322a20866198",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_anxiety-and-ocd_02e44e08",
+      "guideline_title": "Anxiety and OCD",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_anxiety-and-ocd_02e44e08",
+        "guideline_title": "Anxiety and OCD",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• OCD: Educate that the unwanted thoughts are a"
+      },
+      "source_text": "• OCD: Educate that the unwanted thoughts are a"
+    },
+    {
+      "id": "8c45902d61898436a1542dc9f40ab9af01e9bdc151591ae3683ade15ce997a05",
+      "type": "HAS_RECOMMENDATION",
+      "source_id": "disease:anxiety-disorders",
+      "source_label": "Disease",
+      "target_id": "recommendation:d6d0702357f9fa80ae7b176b",
+      "target_label": "Recommendation",
+      "document_id": "ICMR_STW_anxiety-and-ocd_02e44e08",
+      "guideline_title": "Anxiety and OCD",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_anxiety-and-ocd_02e44e08",
+        "guideline_title": "Anxiety and OCD",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• OCD: Educate that the unwanted thoughts are a"
+      },
+      "source_text": "• OCD: Educate that the unwanted thoughts are a"
+    },
+    {
+      "id": "3886b353005db1ef79de15751d31db5229920d5cf1c51d7146e6c09120c42613",
+      "type": "HAS_RECOMMENDATION",
+      "source_id": "section:anxiety-disorders-primary-care",
+      "source_label": "Section",
+      "target_id": "recommendation:09e2c9b486f0aaa45c2cb923",
+      "target_label": "Recommendation",
+      "document_id": "ICMR_STW_anxiety-and-ocd_02e44e08",
+      "guideline_title": "Anxiety and OCD",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_anxiety-and-ocd_02e44e08",
+        "guideline_title": "Anxiety and OCD",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Mild illness: Spending time, reassurance, and"
+      },
+      "source_text": "• Mild illness: Spending time, reassurance, and"
+    },
+    {
+      "id": "302e1c2de9584f0a88c8f28e882a337d05d8290637d9ed5158725e991f09dde5",
+      "type": "SUPPORTED_BY",
+      "source_id": "recommendation:09e2c9b486f0aaa45c2cb923",
+      "source_label": "Recommendation",
+      "target_id": "clinicalchunk:4d1a0f42dfea322a20866198",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_anxiety-and-ocd_02e44e08",
+      "guideline_title": "Anxiety and OCD",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_anxiety-and-ocd_02e44e08",
+        "guideline_title": "Anxiety and OCD",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Mild illness: Spending time, reassurance, and"
+      },
+      "source_text": "• Mild illness: Spending time, reassurance, and"
+    },
+    {
+      "id": "6ce47f8ec7c4a90d170a8204bbb82845a0eff75c874a4bcd3f5b63a9e274186f",
+      "type": "HAS_RECOMMENDATION",
+      "source_id": "disease:anxiety-disorders",
+      "source_label": "Disease",
+      "target_id": "recommendation:09e2c9b486f0aaa45c2cb923",
+      "target_label": "Recommendation",
+      "document_id": "ICMR_STW_anxiety-and-ocd_02e44e08",
+      "guideline_title": "Anxiety and OCD",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_anxiety-and-ocd_02e44e08",
+        "guideline_title": "Anxiety and OCD",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Mild illness: Spending time, reassurance, and"
+      },
+      "source_text": "• Mild illness: Spending time, reassurance, and"
+    },
+    {
+      "id": "893baa65b9a8d7d15edef04f5d56863e1b8fddd08af4b9e54aeaca5baea3c5a2",
+      "type": "HAS_RECOMMENDATION",
+      "source_id": "section:anxiety-disorders-primary-care",
+      "source_label": "Section",
+      "target_id": "recommendation:ef08f6a8aa73143dd6036565",
+      "target_label": "Recommendation",
+      "document_id": "ICMR_STW_anxiety-and-ocd_02e44e08",
+      "guideline_title": "Anxiety and OCD",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_anxiety-and-ocd_02e44e08",
+        "guideline_title": "Anxiety and OCD",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• No improvement (few weeks): Escitalopram 5mg /"
+      },
+      "source_text": "• No improvement (few weeks): Escitalopram 5mg /"
+    },
+    {
+      "id": "04652d95af553ba2c2152e77528e3db34cfe36ef0e496a43acbe3e93f0c9b138",
+      "type": "SUPPORTED_BY",
+      "source_id": "recommendation:ef08f6a8aa73143dd6036565",
+      "source_label": "Recommendation",
+      "target_id": "clinicalchunk:4d1a0f42dfea322a20866198",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_anxiety-and-ocd_02e44e08",
+      "guideline_title": "Anxiety and OCD",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_anxiety-and-ocd_02e44e08",
+        "guideline_title": "Anxiety and OCD",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• No improvement (few weeks): Escitalopram 5mg /"
+      },
+      "source_text": "• No improvement (few weeks): Escitalopram 5mg /"
+    },
+    {
+      "id": "d3a476f2f7fb38440782b2abeeb12540df3c150ad9bcc90223f3723f11a37aab",
+      "type": "HAS_RECOMMENDATION",
+      "source_id": "disease:anxiety-disorders",
+      "source_label": "Disease",
+      "target_id": "recommendation:ef08f6a8aa73143dd6036565",
+      "target_label": "Recommendation",
+      "document_id": "ICMR_STW_anxiety-and-ocd_02e44e08",
+      "guideline_title": "Anxiety and OCD",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_anxiety-and-ocd_02e44e08",
+        "guideline_title": "Anxiety and OCD",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• No improvement (few weeks): Escitalopram 5mg /"
+      },
+      "source_text": "• No improvement (few weeks): Escitalopram 5mg /"
+    },
+    {
+      "id": "042cc6d97cc70df0c09b9665e0e62cf1ae4f7e6cbd22534e8fe7e4dbb4498432",
+      "type": "HAS_RECOMMENDATION",
+      "source_id": "section:anxiety-disorders-primary-care",
+      "source_label": "Section",
+      "target_id": "recommendation:f2d4fd89bfe0af392466e6ce",
+      "target_label": "Recommendation",
+      "document_id": "ICMR_STW_anxiety-and-ocd_02e44e08",
+      "guideline_title": "Anxiety and OCD",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_anxiety-and-ocd_02e44e08",
+        "guideline_title": "Anxiety and OCD",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "improvement in another 4-6 weeks, refer to a"
+      },
+      "source_text": "improvement in another 4-6 weeks, refer to a"
+    },
+    {
+      "id": "bb425e55dbd18c1df3278eec5f28b1b0cd51e24298572bd75527b58c928040dd",
+      "type": "SUPPORTED_BY",
+      "source_id": "recommendation:f2d4fd89bfe0af392466e6ce",
+      "source_label": "Recommendation",
+      "target_id": "clinicalchunk:4d1a0f42dfea322a20866198",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_anxiety-and-ocd_02e44e08",
+      "guideline_title": "Anxiety and OCD",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_anxiety-and-ocd_02e44e08",
+        "guideline_title": "Anxiety and OCD",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "improvement in another 4-6 weeks, refer to a"
+      },
+      "source_text": "improvement in another 4-6 weeks, refer to a"
+    },
+    {
+      "id": "ec62c4dca6440ea92aa2877a2dcf850a978a4d86e5587b961691dd56336e7c0d",
+      "type": "HAS_RECOMMENDATION",
+      "source_id": "disease:anxiety-disorders",
+      "source_label": "Disease",
+      "target_id": "recommendation:f2d4fd89bfe0af392466e6ce",
+      "target_label": "Recommendation",
+      "document_id": "ICMR_STW_anxiety-and-ocd_02e44e08",
+      "guideline_title": "Anxiety and OCD",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_anxiety-and-ocd_02e44e08",
+        "guideline_title": "Anxiety and OCD",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "improvement in another 4-6 weeks, refer to a"
+      },
+      "source_text": "improvement in another 4-6 weeks, refer to a"
+    },
+    {
+      "id": "7725baae02228a9003cbde3b3ab2f6f83eebb8e75f5655aec02b1e432c12161f",
+      "type": "SUPPORTED_BY",
+      "source_id": "medication:diazepam",
+      "source_label": "Medication",
+      "target_id": "clinicalchunk:4d1a0f42dfea322a20866198",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_anxiety-and-ocd_02e44e08",
+      "guideline_title": "Anxiety and OCD",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_anxiety-and-ocd_02e44e08",
+        "guideline_title": "Anxiety and OCD",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Severe and unbearable anxiety: Diazepam (5 -10"
+      },
+      "source_text": "Severe and unbearable anxiety: Diazepam (5 -10"
+    },
+    {
+      "id": "f1355865bdb17104ddafbf097afa0bece920b863839e82d7bda44281b5b4cb8a",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:4d1a0f42dfea322a20866198",
+      "source_label": "ClinicalChunk",
+      "target_id": "medication:diazepam",
+      "target_label": "Medication",
+      "document_id": "ICMR_STW_anxiety-and-ocd_02e44e08",
+      "guideline_title": "Anxiety and OCD",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_anxiety-and-ocd_02e44e08",
+        "guideline_title": "Anxiety and OCD",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Severe and unbearable anxiety: Diazepam (5 -10"
+      },
+      "source_text": "Severe and unbearable anxiety: Diazepam (5 -10"
+    },
+    {
+      "id": "591c5ab411ac5f26c58c4e85c2c1063403bb0b34f851c08d9c03659fcc73a315",
+      "type": "TREATED_WITH",
+      "source_id": "disease:anxiety-disorders",
+      "source_label": "Disease",
+      "target_id": "medication:diazepam",
+      "target_label": "Medication",
+      "document_id": "ICMR_STW_anxiety-and-ocd_02e44e08",
+      "guideline_title": "Anxiety and OCD",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_anxiety-and-ocd_02e44e08",
+        "guideline_title": "Anxiety and OCD",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Severe and unbearable anxiety: Diazepam (5 -10"
+      },
+      "source_text": "Severe and unbearable anxiety: Diazepam (5 -10"
+    },
+    {
+      "id": "9fcd6346432068653d9abfd9b0a4881ab44774b7741ccc17acb209d616425152",
+      "type": "HAS_RECOMMENDATION",
+      "source_id": "section:anxiety-disorders-primary-care",
+      "source_label": "Section",
+      "target_id": "recommendation:646f8db7958f6271eca59e75",
+      "target_label": "Recommendation",
+      "document_id": "ICMR_STW_anxiety-and-ocd_02e44e08",
+      "guideline_title": "Anxiety and OCD",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_anxiety-and-ocd_02e44e08",
+        "guideline_title": "Anxiety and OCD",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Severe and unbearable anxiety: Diazepam (5 -10"
+      },
+      "source_text": "• Severe and unbearable anxiety: Diazepam (5 -10"
+    },
+    {
+      "id": "93945c2a79997616a5e93d101349f97216689b996d3e232e7288f25ea04e7eaa",
+      "type": "SUPPORTED_BY",
+      "source_id": "recommendation:646f8db7958f6271eca59e75",
+      "source_label": "Recommendation",
+      "target_id": "clinicalchunk:4d1a0f42dfea322a20866198",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_anxiety-and-ocd_02e44e08",
+      "guideline_title": "Anxiety and OCD",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_anxiety-and-ocd_02e44e08",
+        "guideline_title": "Anxiety and OCD",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Severe and unbearable anxiety: Diazepam (5 -10"
+      },
+      "source_text": "• Severe and unbearable anxiety: Diazepam (5 -10"
+    },
+    {
+      "id": "9a4f923724d03534a3cdf04368ea63d9faad6928242513dc83ffe96a23864899",
+      "type": "HAS_RECOMMENDATION",
+      "source_id": "disease:anxiety-disorders",
+      "source_label": "Disease",
+      "target_id": "recommendation:646f8db7958f6271eca59e75",
+      "target_label": "Recommendation",
+      "document_id": "ICMR_STW_anxiety-and-ocd_02e44e08",
+      "guideline_title": "Anxiety and OCD",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_anxiety-and-ocd_02e44e08",
+        "guideline_title": "Anxiety and OCD",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Severe and unbearable anxiety: Diazepam (5 -10"
+      },
+      "source_text": "• Severe and unbearable anxiety: Diazepam (5 -10"
+    },
+    {
+      "id": "35499626a40d77b6be6bdc120b1522973beedb60348a2d1cdc2a086a3e46b8f0",
+      "type": "HAS_RECOMMENDATION",
+      "source_id": "section:anxiety-disorders-primary-care",
+      "source_label": "Section",
+      "target_id": "recommendation:3ef8f6df9378deb7302f797c",
+      "target_label": "Recommendation",
+      "document_id": "ICMR_STW_anxiety-and-ocd_02e44e08",
+      "guideline_title": "Anxiety and OCD",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_anxiety-and-ocd_02e44e08",
+        "guideline_title": "Anxiety and OCD",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "mg) may be given at night. Do not continue for > 1"
+      },
+      "source_text": "mg) may be given at night. Do not continue for > 1"
+    },
+    {
+      "id": "02aa820eaa01e52b7211ce1853eb7187d6448e83e5b05eab47d4f8e2f79c6fa9",
+      "type": "SUPPORTED_BY",
+      "source_id": "recommendation:3ef8f6df9378deb7302f797c",
+      "source_label": "Recommendation",
+      "target_id": "clinicalchunk:4d1a0f42dfea322a20866198",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_anxiety-and-ocd_02e44e08",
+      "guideline_title": "Anxiety and OCD",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_anxiety-and-ocd_02e44e08",
+        "guideline_title": "Anxiety and OCD",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "mg) may be given at night. Do not continue for > 1"
+      },
+      "source_text": "mg) may be given at night. Do not continue for > 1"
+    },
+    {
+      "id": "511cc437968c1e58831a87ceace827398f79e608d5fd3263f9b82d8ae8562587",
+      "type": "HAS_RECOMMENDATION",
+      "source_id": "disease:anxiety-disorders",
+      "source_label": "Disease",
+      "target_id": "recommendation:3ef8f6df9378deb7302f797c",
+      "target_label": "Recommendation",
+      "document_id": "ICMR_STW_anxiety-and-ocd_02e44e08",
+      "guideline_title": "Anxiety and OCD",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_anxiety-and-ocd_02e44e08",
+        "guideline_title": "Anxiety and OCD",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "mg) may be given at night. Do not continue for > 1"
+      },
+      "source_text": "mg) may be given at night. Do not continue for > 1"
+    },
+    {
+      "id": "d47d690884abbc944b01c3e1a69a7993b75c0b5f3f310cee09a1f9d6b3d621d4",
+      "type": "HAS_RECOMMENDATION",
+      "source_id": "section:anxiety-disorders-primary-care",
+      "source_label": "Section",
+      "target_id": "recommendation:0ffd3272b79f1bf8feaa7178",
+      "target_label": "Recommendation",
+      "document_id": "ICMR_STW_anxiety-and-ocd_02e44e08",
+      "guideline_title": "Anxiety and OCD",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_anxiety-and-ocd_02e44e08",
+        "guideline_title": "Anxiety and OCD",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Escitalopram to be continued for at least 1-2 years"
+      },
+      "source_text": "• Escitalopram to be continued for at least 1-2 years"
+    },
+    {
+      "id": "2742f9d5397018c10deabf95647d2e29d19bfc9caa9809950e96a33ffc67eba0",
+      "type": "SUPPORTED_BY",
+      "source_id": "recommendation:0ffd3272b79f1bf8feaa7178",
+      "source_label": "Recommendation",
+      "target_id": "clinicalchunk:4d1a0f42dfea322a20866198",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_anxiety-and-ocd_02e44e08",
+      "guideline_title": "Anxiety and OCD",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_anxiety-and-ocd_02e44e08",
+        "guideline_title": "Anxiety and OCD",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Escitalopram to be continued for at least 1-2 years"
+      },
+      "source_text": "• Escitalopram to be continued for at least 1-2 years"
+    },
+    {
+      "id": "efa0bfe2a99e3ec8decd865c6925a2814de4284c374373b346fecee71b8b959c",
+      "type": "HAS_RECOMMENDATION",
+      "source_id": "disease:anxiety-disorders",
+      "source_label": "Disease",
+      "target_id": "recommendation:0ffd3272b79f1bf8feaa7178",
+      "target_label": "Recommendation",
+      "document_id": "ICMR_STW_anxiety-and-ocd_02e44e08",
+      "guideline_title": "Anxiety and OCD",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_anxiety-and-ocd_02e44e08",
+        "guideline_title": "Anxiety and OCD",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Escitalopram to be continued for at least 1-2 years"
+      },
+      "source_text": "• Escitalopram to be continued for at least 1-2 years"
+    },
+    {
+      "id": "11363096df8f40b68d1ff1e01d52aad44e3e90d6c71f0519fc7d8613003b59c8",
+      "type": "HAS_RECOMMENDATION",
+      "source_id": "section:anxiety-disorders-primary-care",
+      "source_label": "Section",
+      "target_id": "recommendation:5c5113e0b66d824852d43847",
+      "target_label": "Recommendation",
+      "document_id": "ICMR_STW_anxiety-and-ocd_02e44e08",
+      "guideline_title": "Anxiety and OCD",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_anxiety-and-ocd_02e44e08",
+        "guideline_title": "Anxiety and OCD",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Side-effects (sexual dysfunction, sedation, weight"
+      },
+      "source_text": "• Side-effects (sexual dysfunction, sedation, weight"
+    },
+    {
+      "id": "395bba39a0cefee9044a32c798cb751ec2240df6c6803d39e903ab5fb0fc2d81",
+      "type": "SUPPORTED_BY",
+      "source_id": "recommendation:5c5113e0b66d824852d43847",
+      "source_label": "Recommendation",
+      "target_id": "clinicalchunk:9b6a3d328247da3c16ca02d3",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_anxiety-and-ocd_02e44e08",
+      "guideline_title": "Anxiety and OCD",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_anxiety-and-ocd_02e44e08",
+        "guideline_title": "Anxiety and OCD",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Side-effects (sexual dysfunction, sedation, weight"
+      },
+      "source_text": "• Side-effects (sexual dysfunction, sedation, weight"
+    },
+    {
+      "id": "7c33586052ac7e1f1e3c6769c4e95982f5169adfaf8863fbc47dc878be3389ed",
+      "type": "HAS_RECOMMENDATION",
+      "source_id": "disease:anxiety-disorders",
+      "source_label": "Disease",
+      "target_id": "recommendation:5c5113e0b66d824852d43847",
+      "target_label": "Recommendation",
+      "document_id": "ICMR_STW_anxiety-and-ocd_02e44e08",
+      "guideline_title": "Anxiety and OCD",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_anxiety-and-ocd_02e44e08",
+        "guideline_title": "Anxiety and OCD",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Side-effects (sexual dysfunction, sedation, weight"
+      },
+      "source_text": "• Side-effects (sexual dysfunction, sedation, weight"
+    },
+    {
+      "id": "b4051d8b6ece0a5a7669161e9d5157aa6751892068e03953dedd6e9aa7bbbf00",
+      "type": "HAS_RECOMMENDATION",
+      "source_id": "section:anxiety-disorders-primary-care",
+      "source_label": "Section",
+      "target_id": "recommendation:72fe273ae28b1e9a82275706",
+      "target_label": "Recommendation",
+      "document_id": "ICMR_STW_anxiety-and-ocd_02e44e08",
+      "guideline_title": "Anxiety and OCD",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_anxiety-and-ocd_02e44e08",
+        "guideline_title": "Anxiety and OCD",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "gain) : monitor and address periodically"
+      },
+      "source_text": "gain) : monitor and address periodically"
+    },
+    {
+      "id": "35bc7fe7176ddbcddaee90e06eb4fbab9a04a597a56f4c165420fa5bab31b924",
+      "type": "SUPPORTED_BY",
+      "source_id": "recommendation:72fe273ae28b1e9a82275706",
+      "source_label": "Recommendation",
+      "target_id": "clinicalchunk:9b6a3d328247da3c16ca02d3",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_anxiety-and-ocd_02e44e08",
+      "guideline_title": "Anxiety and OCD",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_anxiety-and-ocd_02e44e08",
+        "guideline_title": "Anxiety and OCD",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "gain) : monitor and address periodically"
+      },
+      "source_text": "gain) : monitor and address periodically"
+    },
+    {
+      "id": "a84c0eb477c871f6ad4f71e986120224f699c18785a8e6bf900df3e75dd77b74",
+      "type": "HAS_RECOMMENDATION",
+      "source_id": "disease:anxiety-disorders",
+      "source_label": "Disease",
+      "target_id": "recommendation:72fe273ae28b1e9a82275706",
+      "target_label": "Recommendation",
+      "document_id": "ICMR_STW_anxiety-and-ocd_02e44e08",
+      "guideline_title": "Anxiety and OCD",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_anxiety-and-ocd_02e44e08",
+        "guideline_title": "Anxiety and OCD",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "gain) : monitor and address periodically"
+      },
+      "source_text": "gain) : monitor and address periodically"
+    },
+    {
+      "id": "5e976ba251e383268f9a77e84949f5d7f4e706f4ecd9f4a9fb047c7e66a8eac0",
+      "type": "SUPPORTED_BY",
+      "source_id": "diagnostictest:duration-of-anxiety",
+      "source_label": "DiagnosticTest",
+      "target_id": "clinicalchunk:e0cba6bc19019fccbcc93dfa",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_anxiety-and-ocd_02e44e08",
+      "guideline_title": "Anxiety and OCD",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_anxiety-and-ocd_02e44e08",
+        "guideline_title": "Anxiety and OCD",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Duration of anxiety"
+      },
+      "source_text": "• Duration of anxiety"
+    },
+    {
+      "id": "75f8db87beab3f06b67bbc702de69b2e067236588ca3579011e9ea3ab490c32e",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:e0cba6bc19019fccbcc93dfa",
+      "source_label": "ClinicalChunk",
+      "target_id": "diagnostictest:duration-of-anxiety",
+      "target_label": "DiagnosticTest",
+      "document_id": "ICMR_STW_anxiety-and-ocd_02e44e08",
+      "guideline_title": "Anxiety and OCD",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_anxiety-and-ocd_02e44e08",
+        "guideline_title": "Anxiety and OCD",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Duration of anxiety"
+      },
+      "source_text": "• Duration of anxiety"
+    },
+    {
+      "id": "6a638bfc7c7a12f0006add0a588bde5d10588f69716cdba193ad2ca08a59a61e",
+      "type": "DIAGNOSED_BY",
+      "source_id": "disease:anxiety-disorders",
+      "source_label": "Disease",
+      "target_id": "diagnostictest:duration-of-anxiety",
+      "target_label": "DiagnosticTest",
+      "document_id": "ICMR_STW_anxiety-and-ocd_02e44e08",
+      "guideline_title": "Anxiety and OCD",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_anxiety-and-ocd_02e44e08",
+        "guideline_title": "Anxiety and OCD",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Duration of anxiety"
+      },
+      "source_text": "• Duration of anxiety"
+    },
+    {
+      "id": "754f401e46ca7a04da6c1a0f7869209140a8765047c987e8179ca52aab200d0d",
+      "type": "SUPPORTED_BY",
+      "source_id": "diagnostictest:degree-of-distress",
+      "source_label": "DiagnosticTest",
+      "target_id": "clinicalchunk:e0cba6bc19019fccbcc93dfa",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_anxiety-and-ocd_02e44e08",
+      "guideline_title": "Anxiety and OCD",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_anxiety-and-ocd_02e44e08",
+        "guideline_title": "Anxiety and OCD",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Degree of distress, and"
+      },
+      "source_text": "• Degree of distress, and"
+    },
+    {
+      "id": "722c1b81a97a103c3acfd8ffd26fac47b0eb2f04b12b941358e54e2f4d737e21",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:e0cba6bc19019fccbcc93dfa",
+      "source_label": "ClinicalChunk",
+      "target_id": "diagnostictest:degree-of-distress",
+      "target_label": "DiagnosticTest",
+      "document_id": "ICMR_STW_anxiety-and-ocd_02e44e08",
+      "guideline_title": "Anxiety and OCD",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_anxiety-and-ocd_02e44e08",
+        "guideline_title": "Anxiety and OCD",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Degree of distress, and"
+      },
+      "source_text": "• Degree of distress, and"
+    },
+    {
+      "id": "4e982945be5187c3de58f80ea074d07d1159dd8a3baa2881346610ec1af3ac1c",
+      "type": "DIAGNOSED_BY",
+      "source_id": "disease:anxiety-disorders",
+      "source_label": "Disease",
+      "target_id": "diagnostictest:degree-of-distress",
+      "target_label": "DiagnosticTest",
+      "document_id": "ICMR_STW_anxiety-and-ocd_02e44e08",
+      "guideline_title": "Anxiety and OCD",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_anxiety-and-ocd_02e44e08",
+        "guideline_title": "Anxiety and OCD",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Degree of distress, and"
+      },
+      "source_text": "• Degree of distress, and"
+    },
+    {
+      "id": "0a1961f7e4fbdc07a9af99f11aaa92c17805710407e8486b62b40bbaefe57e9d",
+      "type": "SUPPORTED_BY",
+      "source_id": "diagnostictest:and",
+      "source_label": "DiagnosticTest",
+      "target_id": "clinicalchunk:e0cba6bc19019fccbcc93dfa",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_anxiety-and-ocd_02e44e08",
+      "guideline_title": "Anxiety and OCD",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_anxiety-and-ocd_02e44e08",
+        "guideline_title": "Anxiety and OCD",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Degree of distress, and"
+      },
+      "source_text": "• Degree of distress, and"
+    },
+    {
+      "id": "66378dd4df339ed08f24c95eaa4352b30493f8c4f793b20b6c10f346f4c8cd50",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:e0cba6bc19019fccbcc93dfa",
+      "source_label": "ClinicalChunk",
+      "target_id": "diagnostictest:and",
+      "target_label": "DiagnosticTest",
+      "document_id": "ICMR_STW_anxiety-and-ocd_02e44e08",
+      "guideline_title": "Anxiety and OCD",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_anxiety-and-ocd_02e44e08",
+        "guideline_title": "Anxiety and OCD",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Degree of distress, and"
+      },
+      "source_text": "• Degree of distress, and"
+    },
+    {
+      "id": "d79c5e9736ad331d10a860e920a0833a53b1932ddd7307b0a9b03c0b8a91b048",
+      "type": "DIAGNOSED_BY",
+      "source_id": "disease:anxiety-disorders",
+      "source_label": "Disease",
+      "target_id": "diagnostictest:and",
+      "target_label": "DiagnosticTest",
+      "document_id": "ICMR_STW_anxiety-and-ocd_02e44e08",
+      "guideline_title": "Anxiety and OCD",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_anxiety-and-ocd_02e44e08",
+        "guideline_title": "Anxiety and OCD",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Degree of distress, and"
+      },
+      "source_text": "• Degree of distress, and"
+    },
+    {
+      "id": "0ff6aca6006c8202556e564421ad7041c7d4566ed5e8f4e5264c7c8c8a8a039b",
+      "type": "SUPPORTED_BY",
+      "source_id": "diagnostictest:symptoms-of",
+      "source_label": "DiagnosticTest",
+      "target_id": "clinicalchunk:e0cba6bc19019fccbcc93dfa",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_anxiety-and-ocd_02e44e08",
+      "guideline_title": "Anxiety and OCD",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_anxiety-and-ocd_02e44e08",
+        "guideline_title": "Anxiety and OCD",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Symptoms of"
+      },
+      "source_text": "• Symptoms of"
+    },
+    {
+      "id": "1ecb587adfd3cb54c6f205bb5d4970b6c35130e67f14973febd1ff22963846ec",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:e0cba6bc19019fccbcc93dfa",
+      "source_label": "ClinicalChunk",
+      "target_id": "diagnostictest:symptoms-of",
+      "target_label": "DiagnosticTest",
+      "document_id": "ICMR_STW_anxiety-and-ocd_02e44e08",
+      "guideline_title": "Anxiety and OCD",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_anxiety-and-ocd_02e44e08",
+        "guideline_title": "Anxiety and OCD",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Symptoms of"
+      },
+      "source_text": "• Symptoms of"
+    },
+    {
+      "id": "8746fd341d4714df46c603f40c527b0fbdcba00b2f74524a1fdda04c9bb732ed",
+      "type": "DIAGNOSED_BY",
+      "source_id": "disease:anxiety-disorders",
+      "source_label": "Disease",
+      "target_id": "diagnostictest:symptoms-of",
+      "target_label": "DiagnosticTest",
+      "document_id": "ICMR_STW_anxiety-and-ocd_02e44e08",
+      "guideline_title": "Anxiety and OCD",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_anxiety-and-ocd_02e44e08",
+        "guideline_title": "Anxiety and OCD",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Symptoms of"
+      },
+      "source_text": "• Symptoms of"
+    },
+    {
+      "id": "4e84a52d1e4a8e3805581eb32b86444da9aaca6270b66c56af298b6d102b22c0",
+      "type": "SUPPORTED_BY",
+      "source_id": "diagnostictest:substance-and-alcohol",
+      "source_label": "DiagnosticTest",
+      "target_id": "clinicalchunk:e0cba6bc19019fccbcc93dfa",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_anxiety-and-ocd_02e44e08",
+      "guideline_title": "Anxiety and OCD",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_anxiety-and-ocd_02e44e08",
+        "guideline_title": "Anxiety and OCD",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Substance and alcohol"
+      },
+      "source_text": "• Substance and alcohol"
+    },
+    {
+      "id": "28e9a60d167e38c47110e7b5c26a660a4f3d5863608979dd1e7fa50eb3555ed5",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:e0cba6bc19019fccbcc93dfa",
+      "source_label": "ClinicalChunk",
+      "target_id": "diagnostictest:substance-and-alcohol",
+      "target_label": "DiagnosticTest",
+      "document_id": "ICMR_STW_anxiety-and-ocd_02e44e08",
+      "guideline_title": "Anxiety and OCD",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_anxiety-and-ocd_02e44e08",
+        "guideline_title": "Anxiety and OCD",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Substance and alcohol"
+      },
+      "source_text": "• Substance and alcohol"
+    },
+    {
+      "id": "e437770312fc12c0ee7a9dd4145b90960f6c5667c8014129d6c92a6bba56044c",
+      "type": "DIAGNOSED_BY",
+      "source_id": "disease:anxiety-disorders",
+      "source_label": "Disease",
+      "target_id": "diagnostictest:substance-and-alcohol",
+      "target_label": "DiagnosticTest",
+      "document_id": "ICMR_STW_anxiety-and-ocd_02e44e08",
+      "guideline_title": "Anxiety and OCD",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_anxiety-and-ocd_02e44e08",
+        "guideline_title": "Anxiety and OCD",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Substance and alcohol"
+      },
+      "source_text": "• Substance and alcohol"
+    },
+    {
+      "id": "926ae01d2e75868a69972a6ac16d01ac1cfa3f7f3ceeb9c85ceee17defbad1ea",
+      "type": "SUPPORTED_BY",
+      "source_id": "diagnostictest:physical-disorders",
+      "source_label": "DiagnosticTest",
+      "target_id": "clinicalchunk:e0cba6bc19019fccbcc93dfa",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_anxiety-and-ocd_02e44e08",
+      "guideline_title": "Anxiety and OCD",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_anxiety-and-ocd_02e44e08",
+        "guideline_title": "Anxiety and OCD",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Physical disorders:"
+      },
+      "source_text": "• Physical disorders:"
+    },
+    {
+      "id": "e745e5708d6edf8b3d1b5a6b1ce6c2430b5252a6ec18ed21d315a5eb7443889d",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:e0cba6bc19019fccbcc93dfa",
+      "source_label": "ClinicalChunk",
+      "target_id": "diagnostictest:physical-disorders",
+      "target_label": "DiagnosticTest",
+      "document_id": "ICMR_STW_anxiety-and-ocd_02e44e08",
+      "guideline_title": "Anxiety and OCD",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_anxiety-and-ocd_02e44e08",
+        "guideline_title": "Anxiety and OCD",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Physical disorders:"
+      },
+      "source_text": "• Physical disorders:"
+    },
+    {
+      "id": "5da436081aa82d5a8f138df75ac4eb88382c75ec5281ad4c10439b255111bac9",
+      "type": "DIAGNOSED_BY",
+      "source_id": "disease:anxiety-disorders",
+      "source_label": "Disease",
+      "target_id": "diagnostictest:physical-disorders",
+      "target_label": "DiagnosticTest",
+      "document_id": "ICMR_STW_anxiety-and-ocd_02e44e08",
+      "guideline_title": "Anxiety and OCD",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_anxiety-and-ocd_02e44e08",
+        "guideline_title": "Anxiety and OCD",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Physical disorders:"
+      },
+      "source_text": "• Physical disorders:"
+    },
+    {
+      "id": "b895e40561c3a13f927ccb34992f605ac2d7e7baa532dc71d5414e0c86ca7e6a",
+      "type": "SUPPORTED_BY",
+      "source_id": "diagnostictest:psychosocial-factors",
+      "source_label": "DiagnosticTest",
+      "target_id": "clinicalchunk:e0cba6bc19019fccbcc93dfa",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_anxiety-and-ocd_02e44e08",
+      "guideline_title": "Anxiety and OCD",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_anxiety-and-ocd_02e44e08",
+        "guideline_title": "Anxiety and OCD",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Psychosocial factors:"
+      },
+      "source_text": "• Psychosocial factors:"
+    },
+    {
+      "id": "fa208d2e0e31cd9e34a33c0d2d7655a651ece46dd93c0da13bee89611c39ce4e",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:e0cba6bc19019fccbcc93dfa",
+      "source_label": "ClinicalChunk",
+      "target_id": "diagnostictest:psychosocial-factors",
+      "target_label": "DiagnosticTest",
+      "document_id": "ICMR_STW_anxiety-and-ocd_02e44e08",
+      "guideline_title": "Anxiety and OCD",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_anxiety-and-ocd_02e44e08",
+        "guideline_title": "Anxiety and OCD",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Psychosocial factors:"
+      },
+      "source_text": "• Psychosocial factors:"
+    },
+    {
+      "id": "4afd5bf0e0ef91ea658248827aa35de30f1a6d6f95173d4245888c0e7a27f20d",
+      "type": "DIAGNOSED_BY",
+      "source_id": "disease:anxiety-disorders",
+      "source_label": "Disease",
+      "target_id": "diagnostictest:psychosocial-factors",
+      "target_label": "DiagnosticTest",
+      "document_id": "ICMR_STW_anxiety-and-ocd_02e44e08",
+      "guideline_title": "Anxiety and OCD",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_anxiety-and-ocd_02e44e08",
+        "guideline_title": "Anxiety and OCD",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Psychosocial factors:"
+      },
+      "source_text": "• Psychosocial factors:"
+    },
+    {
+      "id": "6991e5fca26c7181121c0a88f034261948fbd9858d1f789bf89b2939e3e4c1fc",
+      "type": "SUPPORTED_BY",
+      "source_id": "referralcriteria:improvement-in-another-4-6-weeks-refer-to-a",
+      "source_label": "ReferralCriteria",
+      "target_id": "clinicalchunk:4d1a0f42dfea322a20866198",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_anxiety-and-ocd_02e44e08",
+      "guideline_title": "Anxiety and OCD",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_anxiety-and-ocd_02e44e08",
+        "guideline_title": "Anxiety and OCD",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "improvement in another 4-6 weeks, refer to a"
+      },
+      "source_text": "improvement in another 4-6 weeks, refer to a"
+    },
+    {
+      "id": "411ff617e2f5647f85fd48fb203e7f5eeb93455f1a81f0e0820a587e70593851",
+      "type": "REFER_IF",
+      "source_id": "disease:anxiety-disorders",
+      "source_label": "Disease",
+      "target_id": "referralcriteria:improvement-in-another-4-6-weeks-refer-to-a",
+      "target_label": "ReferralCriteria",
+      "document_id": "ICMR_STW_anxiety-and-ocd_02e44e08",
+      "guideline_title": "Anxiety and OCD",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_anxiety-and-ocd_02e44e08",
+        "guideline_title": "Anxiety and OCD",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "improvement in another 4-6 weeks, refer to a"
+      },
+      "source_text": "improvement in another 4-6 weeks, refer to a"
+    },
+    {
+      "id": "be1d104e6770bfe933e1d98f7aceab6e5973643ea32d8d0c17f93fb20fd0dddb",
+      "type": "SUPPORTED_BY",
+      "source_id": "referralcriteria:refer-to-tertiary-centre-if",
+      "source_label": "ReferralCriteria",
+      "target_id": "clinicalchunk:9b6a3d328247da3c16ca02d3",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_anxiety-and-ocd_02e44e08",
+      "guideline_title": "Anxiety and OCD",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_anxiety-and-ocd_02e44e08",
+        "guideline_title": "Anxiety and OCD",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Refer to tertiary centre if"
+      },
+      "source_text": "Refer to tertiary centre if"
+    },
+    {
+      "id": "bfd1058235b0bb5eeed2fc6f6c265cbda796d3c9668e9c77434e9db1c4c8f0bc",
+      "type": "REFER_IF",
+      "source_id": "disease:anxiety-disorders",
+      "source_label": "Disease",
+      "target_id": "referralcriteria:refer-to-tertiary-centre-if",
+      "target_label": "ReferralCriteria",
+      "document_id": "ICMR_STW_anxiety-and-ocd_02e44e08",
+      "guideline_title": "Anxiety and OCD",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_anxiety-and-ocd_02e44e08",
+        "guideline_title": "Anxiety and OCD",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Refer to tertiary centre if"
+      },
+      "source_text": "Refer to tertiary centre if"
+    },
+    {
+      "id": "7a45aa89ad4d47b28e767fbdfae2a1e433b11e3425ce57a66b6b177ee45caf7f",
+      "type": "SUPPORTED_BY",
+      "source_id": "referralcriteria:if-referral-to-tertiary-centre-is-not",
+      "source_label": "ReferralCriteria",
+      "target_id": "clinicalchunk:9b6a3d328247da3c16ca02d3",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_anxiety-and-ocd_02e44e08",
+      "guideline_title": "Anxiety and OCD",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_anxiety-and-ocd_02e44e08",
+        "guideline_title": "Anxiety and OCD",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "If referral to tertiary centre is not"
+      },
+      "source_text": "If referral to tertiary centre is not"
+    },
+    {
+      "id": "be77d4f7c7f66d1ad2469aad9d70792ddf697853c1a2c7c4ac94f56a537a5222",
+      "type": "REFER_IF",
+      "source_id": "disease:anxiety-disorders",
+      "source_label": "Disease",
+      "target_id": "referralcriteria:if-referral-to-tertiary-centre-is-not",
+      "target_label": "ReferralCriteria",
+      "document_id": "ICMR_STW_anxiety-and-ocd_02e44e08",
+      "guideline_title": "Anxiety and OCD",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_anxiety-and-ocd_02e44e08",
+        "guideline_title": "Anxiety and OCD",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "If referral to tertiary centre is not"
+      },
+      "source_text": "If referral to tertiary centre is not"
+    }
+  ]
+}

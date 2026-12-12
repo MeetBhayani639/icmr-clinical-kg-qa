@@ -1,0 +1,2589 @@
+{
+  "document_id": "ICMR_STW_renal-ureteric-stones_9dd7b7d3",
+  "guideline_title": "Renal & Ureteric Stones",
+  "source_checksum": "f5dcbb55a23e68b1e41f6871aa7338cf75a569d87662f3d9609a76748edc7d4e",
+  "extraction_method": "rule_nlp_extracted",
+  "node_count": 39,
+  "relationship_count": 89,
+  "nodes": [
+    {
+      "id": "guideline:renal-ureteric-stones",
+      "label": "Guideline",
+      "name": "Renal & Ureteric Stones",
+      "document_id": "ICMR_STW_renal-ureteric-stones_9dd7b7d3",
+      "guideline_title": "Renal & Ureteric Stones",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_renal-ureteric-stones_9dd7b7d3",
+          "guideline_title": "Renal & Ureteric Stones",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Renal & Ureteric Stones"
+        }
+      ],
+      "properties": {
+        "source_url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1768800256_renalanduretericstones3.pdf",
+        "original_filename": "ICMR_STW_renal-ureteric-stones_9dd7b7d3.pdf",
+        "specialty": "Urology"
+      }
+    },
+    {
+      "id": "organization:indian-council-of-medical-research",
+      "label": "Organization",
+      "name": "Indian Council of Medical Research",
+      "document_id": "ICMR_STW_renal-ureteric-stones_9dd7b7d3",
+      "guideline_title": "Renal & Ureteric Stones",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_renal-ureteric-stones_9dd7b7d3",
+          "guideline_title": "Renal & Ureteric Stones",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "© Indian Council of Medical Research and Department of Health Research, Ministry of Health & Family Welfare, Government of India."
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "organization:department-of-health-research",
+      "label": "Organization",
+      "name": "Department of Health Research",
+      "document_id": "ICMR_STW_renal-ureteric-stones_9dd7b7d3",
+      "guideline_title": "Renal & Ureteric Stones",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_renal-ureteric-stones_9dd7b7d3",
+          "guideline_title": "Renal & Ureteric Stones",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "© Indian Council of Medical Research and Department of Health Research, Ministry of Health & Family Welfare, Government of India."
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "disease:renal-and-ureteric-stones",
+      "label": "Disease",
+      "name": "RENAL AND URETERIC STONES",
+      "document_id": "ICMR_STW_renal-ureteric-stones_9dd7b7d3",
+      "guideline_title": "Renal & Ureteric Stones",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_renal-ureteric-stones_9dd7b7d3",
+          "guideline_title": "Renal & Ureteric Stones",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "RENAL AND URETERIC STONES"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "workflow:renal-and-ureteric-stones",
+      "label": "Workflow",
+      "name": "RENAL AND URETERIC STONES",
+      "document_id": "ICMR_STW_renal-ureteric-stones_9dd7b7d3",
+      "guideline_title": "Renal & Ureteric Stones",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_renal-ureteric-stones_9dd7b7d3",
+          "guideline_title": "Renal & Ureteric Stones",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "RENAL AND URETERIC STONES"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "specialty:nephrology",
+      "label": "Specialty",
+      "name": "Nephrology",
+      "document_id": "ICMR_STW_renal-ureteric-stones_9dd7b7d3",
+      "guideline_title": "Renal & Ureteric Stones",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_renal-ureteric-stones_9dd7b7d3",
+          "guideline_title": "Renal & Ureteric Stones",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "RENAL AND URETERIC STONES"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "section:renal-and-ureteric-stones-treatment",
+      "label": "Section",
+      "name": "RENAL AND URETERIC STONES — Treatment",
+      "document_id": "ICMR_STW_renal-ureteric-stones_9dd7b7d3",
+      "guideline_title": "Renal & Ureteric Stones",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_renal-ureteric-stones_9dd7b7d3",
+          "guideline_title": "Renal & Ureteric Stones",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "treatment"
+        }
+      ],
+      "properties": {
+        "section_type": "Treatment"
+      }
+    },
+    {
+      "id": "section:renal-and-ureteric-stones-symptoms",
+      "label": "Section",
+      "name": "RENAL AND URETERIC STONES — Symptoms",
+      "document_id": "ICMR_STW_renal-ureteric-stones_9dd7b7d3",
+      "guideline_title": "Renal & Ureteric Stones",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_renal-ureteric-stones_9dd7b7d3",
+          "guideline_title": "Renal & Ureteric Stones",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "SYMPTOMS"
+        }
+      ],
+      "properties": {
+        "section_type": "Symptoms"
+      }
+    },
+    {
+      "id": "section:renal-and-ureteric-stones-investigations",
+      "label": "Section",
+      "name": "RENAL AND URETERIC STONES — Investigations",
+      "document_id": "ICMR_STW_renal-ureteric-stones_9dd7b7d3",
+      "guideline_title": "Renal & Ureteric Stones",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_renal-ureteric-stones_9dd7b7d3",
+          "guideline_title": "Renal & Ureteric Stones",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "INVESTIGATION"
+        }
+      ],
+      "properties": {
+        "section_type": "Investigations"
+      }
+    },
+    {
+      "id": "clinicalchunk:14c84825cd8216d3f8871ce5",
+      "label": "ClinicalChunk",
+      "name": "To be done in recurrent stone former, stone in children, bilateral stones, family history of stone, history of gut surgery, solitary kidney and cysteine stones. Typically to be done at 3-4 weeks after stone clearance Should include initial metabolic evaluation plus 24-hour urinary levels of calcium, uric acid, and creatinine. Preferable to do intact parathyroid hormone (if not done earlier)and urinary oxalate and citrate levels A STONE REOCCURENCE IS COMMON FOLLOW PREVENTIVE STRATEGIES Standard Treatment Workflow (STW) RENAL AND URETERIC STONES ICD-11-GB70 HOW WILL YOUR PATIENT PRESENT AND WHAT TO SUSPECT METABOLIC EVALUATION History of site & type of pain, associated symptoms hint towards possible site of stones. Remember to take past history of stone diseases, medications, family history etc NAME X-KUB USG IVP CT Scan ADVANTAGES AND DISADVANTAGES Readily available, inexpensive, minimal",
+      "document_id": "ICMR_STW_renal-ureteric-stones_9dd7b7d3",
+      "guideline_title": "Renal & Ureteric Stones",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_renal-ureteric-stones_9dd7b7d3",
+          "guideline_title": "Renal & Ureteric Stones",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "To be done in recurrent stone former, stone in children, bilateral stones, family history of stone, history of gut surgery, solitary kidney and cysteine stones. Typically to be done at 3-4 weeks after stone clearance Should include initial metabolic evaluation plus 24-hour urinary levels of calcium, uric acid, and creatinine. Preferable to do intact parathyroid hormone (if not done earlier)and urinary oxalate and citrate levels A STONE REOCCURENCE IS COMMON FOLLOW PREVENTIVE STRATEGIES Standard "
+        }
+      ],
+      "properties": {
+        "text": "To be done in recurrent stone former, stone in children, bilateral stones, family history of stone, history of gut surgery, solitary kidney and cysteine stones. Typically to be done at 3-4 weeks after stone clearance Should include initial metabolic evaluation plus 24-hour urinary levels of calcium, uric acid, and creatinine. Preferable to do intact parathyroid hormone (if not done earlier)and urinary oxalate and citrate levels A STONE REOCCURENCE IS COMMON FOLLOW PREVENTIVE STRATEGIES Standard Treatment Workﬂow (STW) RENAL AND URETERIC STONES ICD-11-GB70 HOW WILL YOUR PATIENT PRESENT AND WHAT TO SUSPECT METABOLIC EVALUATION History of site & type of pain, associated symptoms hint towards possible site of stones. Remember to take past history of stone diseases, medications, family history etc NAME X-KUB USG IVP CT Scan ADVANTAGES AND DISADVANTAGES Readily available, inexpensive, minimal",
+        "status": "extracted"
+      }
+    },
+    {
+      "id": "clinicalchunk:f8ec69fc35c793c769f24cc3",
+      "label": "ClinicalChunk",
+      "name": "radiation but needs preparation hence may not be the preferred test in emergency settings • Order X-KUB and Ultrasound in all patients of suspected renal stones (90% of renal stones are radio-opaque). • In acute colic NCCT should be preferred if available • Once the stone is detected, get Intravenous pyelography if stone is seen on X-ray • CT urography if stone is radiolucent to aid further treatment TIPS FOR ORDERING INVESTIGATIONS Readily available, no radiation, safe test in pregnancy, detects radiolucent stones, high sensitivity for hydronephrosis. Can miss a ureteric calulus Anatomical and functional imaging, aids in planning surgery but high radiation and needs preparation. Not useful in poor renal function No contrast required, highly sensitive and specific, detect radiolucent stones, detect other causes of flank pain, but risks higher radiation and cost MANAGEMENT ALGORITHM REFEREN",
+      "document_id": "ICMR_STW_renal-ureteric-stones_9dd7b7d3",
+      "guideline_title": "Renal & Ureteric Stones",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_renal-ureteric-stones_9dd7b7d3",
+          "guideline_title": "Renal & Ureteric Stones",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "radiation but needs preparation hence may not be the preferred test in emergency settings • Order X-KUB and Ultrasound in all patients of suspected renal stones (90% of renal stones are radio-opaque). • In acute colic NCCT should be preferred if available • Once the stone is detected, get Intravenous pyelography if stone is seen on X-ray • CT urography if stone is radiolucent to aid further treatment TIPS FOR ORDERING INVESTIGATIONS Readily available, no radiation, safe test in pregnancy, detect"
+        }
+      ],
+      "properties": {
+        "text": "radiation but needs preparation hence may not be the preferred test in emergency settings • Order X-KUB and Ultrasound in all patients of suspected renal stones (90% of renal stones are radio-opaque). • In acute colic NCCT should be preferred if available • Once the stone is detected, get Intravenous pyelography if stone is seen on X-ray • CT urography if stone is radiolucent to aid further treatment TIPS FOR ORDERING INVESTIGATIONS Readily available, no radiation, safe test in pregnancy, detects radiolucent stones, high sensitivity for hydronephrosis. Can miss a ureteric calulus Anatomical and functional imaging, aids in planning surgery but high radiation and needs preparation. Not useful in poor renal function No contrast required, highly sensitive and speciﬁc, detect radiolucent stones, detect other causes of ﬂank pain, but risks higher radiation and cost MANAGEMENT ALGORITHM REFEREN",
+        "status": "extracted"
+      }
+    },
+    {
+      "id": "clinicalchunk:4ea5a4cdf04b260d751d223f",
+      "label": "ClinicalChunk",
+      "name": "CES • Increase daily fluid intake to ensure a urine output >2 lit/day • Restrict extra salt intake and increase dietary fibre. • Do not restrict calcium intake. • Increase citrate rich food such as lemon, orange juice etc. • Decrease consumption of food rich in oxalates like spinach, nuts, beet root, potato chips, French fries. • Avoid purine rich foods like animal protein, alcoholic drinks like beer Warning signs for immediate referral ∙ Anuria ∙ Fever with chills and rigors ∙ Suspected renal failure ∙ Persistent haematuria Medical Expulsive Therapy (MET) • Alpha blockers such as Tamsulosin(0.4mg/day) Alfuzosin (10mg/day); Silodosin(8mg/day) • MET should be offered ◦In Ureteric stones <10mm ◦In the absence of infection, obstruction or deranged renal function. • MET can be tried for upto 4 weeks Analgesics Hydration Flank Pain, Hematuria Fevers with chills & rigors/ Anuria Empiric Antibi",
+      "document_id": "ICMR_STW_renal-ureteric-stones_9dd7b7d3",
+      "guideline_title": "Renal & Ureteric Stones",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_renal-ureteric-stones_9dd7b7d3",
+          "guideline_title": "Renal & Ureteric Stones",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "CES • Increase daily fluid intake to ensure a urine output >2 lit/day • Restrict extra salt intake and increase dietary fibre. • Do not restrict calcium intake. • Increase citrate rich food such as lemon, orange juice etc. • Decrease consumption of food rich in oxalates like spinach, nuts, beet root, potato chips, French fries. • Avoid purine rich foods like animal protein, alcoholic drinks like beer Warning signs for immediate referral ∙ Anuria ∙ Fever with chills and rigors ∙ Suspected renal f"
+        }
+      ],
+      "properties": {
+        "text": "CES • Increase daily fluid intake to ensure a urine output >2 lit/day • Restrict extra salt intake and increase dietary fibre. • Do not restrict calcium intake. • Increase citrate rich food such as lemon, orange juice etc. • Decrease consumption of food rich in oxalates like spinach, nuts, beet root, potato chips, French fries. • Avoid purine rich foods like animal protein, alcoholic drinks like beer Warning signs for immediate referral ∙ Anuria ∙ Fever with chills and rigors ∙ Suspected renal failure ∙ Persistent haematuria Medical Expulsive Therapy (MET) • Alpha blockers such as Tamsulosin(0.4mg/day) Alfuzosin (10mg/day); Silodosin(8mg/day) • MET should be offered ◦In Ureteric stones <10mm ◦In the absence of infection, obstruction or deranged renal function. • MET can be tried for upto 4 weeks Analgesics Hydration Flank Pain, Hematuria Fevers with chills & rigors/ Anuria Empiric Antibi",
+        "status": "extracted"
+      }
+    },
+    {
+      "id": "clinicalchunk:e44ab2117682cb98987c69e6",
+      "label": "ClinicalChunk",
+      "name": "otic/ hydration HIGHER CENTRE REFERRAL Tertiary Center X- Ray KUB USG Abdomen. If HDN present on USG, IVU/ CTU Urine Analysis Initial Metabolic screen + Single Stone > 5mm, Baseline investigation normal Renal Stone <1cm Uteric Stone >5mm <1cm Kidney/ ureteric stone >1cm Counsel the patient for future preventive strategies Medical expulsive therapy Alpha Blockers Potassium citrate SYMPTOMS Renal Stone Upper ureteric stone Mid ureteric stone Lower ureteric stone Flank pain Colicky pain starting from back and radiating to front Colicky pain starting from back & radiating upto groin Colicky pain starting from back & radiating to upper thigh & scrotum/ vulva • Haematuria may be present with stone at any location • Lower ureteric stones may also present with difficulty in passing urine • Colics may be associated with nausea and vomiting • Can present as anuria in bilateral ureteric stones, uret",
+      "document_id": "ICMR_STW_renal-ureteric-stones_9dd7b7d3",
+      "guideline_title": "Renal & Ureteric Stones",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_renal-ureteric-stones_9dd7b7d3",
+          "guideline_title": "Renal & Ureteric Stones",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "otic/ hydration HIGHER CENTRE REFERRAL Tertiary Center X- Ray KUB USG Abdomen. If HDN present on USG, IVU/ CTU Urine Analysis Initial Metabolic screen + Single Stone > 5mm, Baseline investigation normal Renal Stone <1cm Uteric Stone >5mm <1cm Kidney/ ureteric stone >1cm Counsel the patient for future preventive strategies Medical expulsive therapy Alpha Blockers Potassium citrate SYMPTOMS Renal Stone Upper ureteric stone Mid ureteric stone Lower ureteric stone Flank pain Colicky pain starting fr"
+        }
+      ],
+      "properties": {
+        "text": "otic/ hydration HIGHER CENTRE REFERRAL Tertiary Center X- Ray KUB USG Abdomen. If HDN present on USG, IVU/ CTU Urine Analysis Initial Metabolic screen + Single Stone > 5mm, Baseline investigation normal Renal Stone <1cm Uteric Stone >5mm <1cm Kidney/ ureteric stone >1cm Counsel the patient for future preventive strategies Medical expulsive therapy Alpha Blockers Potassium citrate SYMPTOMS Renal Stone Upper ureteric stone Mid ureteric stone Lower ureteric stone Flank pain Colicky pain starting from back and radiating to front Colicky pain starting from back & radiating upto groin Colicky pain starting from back & radiating to upper thigh & scrotum/ vulva • Haematuria may be present with stone at any location • Lower ureteric stones may also present with difﬁculty in passing urine • Colics may be associated with nausea and vomiting • Can present as anuria in bilateral ureteric stones, uret",
+        "status": "extracted"
+      }
+    },
+    {
+      "id": "clinicalchunk:92ccffd7f0e494778fb0807a",
+      "label": "ClinicalChunk",
+      "name": "eric stone in a solitary kidney Urine analysis, serum creatinine, electrolytes namely calcium, phosphorous and uric acid. Intact parathyroid hormone and stone analysis are preferrable. Initial biochemical evaluation in all stone formers Extended Evaluation Renal Pelvic Stone Upper Ureteric Stone SUSPECT CLINICAL SCENARIO RADIOLOGY INVESTIGATION November/ 2025 This STW has been prepared by national experts of India with feasibility considerations for various levels of healthcare system in the country. These broad guidelines are advisory, and are based on expert opinions and available scientific evidence. There may be variations in the management of an individual patient based on his/her specific condition, as decided by the treating physician. There will be no indemnity for direct or indirect consequences. Kindly visit our web portal (stw.icmr.org.in) for more information. © Indian Council",
+      "document_id": "ICMR_STW_renal-ureteric-stones_9dd7b7d3",
+      "guideline_title": "Renal & Ureteric Stones",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_renal-ureteric-stones_9dd7b7d3",
+          "guideline_title": "Renal & Ureteric Stones",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "eric stone in a solitary kidney Urine analysis, serum creatinine, electrolytes namely calcium, phosphorous and uric acid. Intact parathyroid hormone and stone analysis are preferrable. Initial biochemical evaluation in all stone formers Extended Evaluation Renal Pelvic Stone Upper Ureteric Stone SUSPECT CLINICAL SCENARIO RADIOLOGY INVESTIGATION November/ 2025 This STW has been prepared by national experts of India with feasibility considerations for various levels of healthcare system in the cou"
+        }
+      ],
+      "properties": {
+        "text": "eric stone in a solitary kidney Urine analysis, serum creatinine, electrolytes namely calcium, phosphorous and uric acid. Intact parathyroid hormone and stone analysis are preferrable. Initial biochemical evaluation in all stone formers Extended Evaluation Renal Pelvic Stone Upper Ureteric Stone SUSPECT CLINICAL SCENARIO RADIOLOGY INVESTIGATION November/ 2025 This STW has been prepared by national experts of India with feasibility considerations for various levels of healthcare system in the country. These broad guidelines are advisory, and are based on expert opinions and available scientiﬁc evidence. There may be variations in the management of an individual patient based on his/her speciﬁc condition, as decided by the treating physician. There will be no indemnity for direct or indirect consequences. Kindly visit our web portal (stw.icmr.org.in) for more information. © Indian Council",
+        "status": "extracted"
+      }
+    },
+    {
+      "id": "clinicalchunk:2167006772678f72405dfd95",
+      "label": "ClinicalChunk",
+      "name": "of Medical Research and Department of Health Research, Ministry of Health & Family Welfare, Government of India. 1. Vilapurathu, Jobin Kunjumona,*; Carlmana, Camila A.a; Francisa, Dilnaa; Varghesea, Siballaa. A comprehensive investigation of the prevalence and risk factors associated with renal calculi in Southern India: A prospective study. Urological Science 36(1):p 20-24, March 2025. | DOI: 10.1097/us9.0000000000000054. 2. Leslie SW, Sajjad H, Murphy PB. Renal Calculi, Nephrolithiasis. [Updated 2024 Apr 20]. In: StatPearls [Internet]. Treasure Island (FL): StatPearls Publishing; 2025 Jan-. Available from: https://www.ncbi.nlm.nih.gov/books/NBK442014 Department of Health Research Ministry of Health and Family Welfare, Government of India PHC/CHC level",
+      "document_id": "ICMR_STW_renal-ureteric-stones_9dd7b7d3",
+      "guideline_title": "Renal & Ureteric Stones",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_renal-ureteric-stones_9dd7b7d3",
+          "guideline_title": "Renal & Ureteric Stones",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "of Medical Research and Department of Health Research, Ministry of Health & Family Welfare, Government of India. 1. Vilapurathu, Jobin Kunjumona,*; Carlmana, Camila A.a; Francisa, Dilnaa; Varghesea, Siballaa. A comprehensive investigation of the prevalence and risk factors associated with renal calculi in Southern India: A prospective study. Urological Science 36(1):p 20-24, March 2025. | DOI: 10.1097/us9.0000000000000054. 2. Leslie SW, Sajjad H, Murphy PB. Renal Calculi, Nephrolithiasis. [Updat"
+        }
+      ],
+      "properties": {
+        "text": "of Medical Research and Department of Health Research, Ministry of Health & Family Welfare, Government of India. 1. Vilapurathu, Jobin Kunjumona,*; Carlmana, Camila A.a; Francisa, Dilnaa; Varghesea, Siballaa. A comprehensive investigation of the prevalence and risk factors associated with renal calculi in Southern India: A prospective study. Urological Science 36(1):p 20-24, March 2025. | DOI: 10.1097/us9.0000000000000054. 2. Leslie SW, Sajjad H, Murphy PB. Renal Calculi, Nephrolithiasis. [Updated 2024 Apr 20]. In: StatPearls [Internet]. Treasure Island (FL): StatPearls Publishing; 2025 Jan-. Available from: https://www.ncbi.nlm.nih.gov/books/NBK442014 Department of Health Research Ministry of Health and Family Welfare, Government of India PHC/CHC level",
+        "status": "extracted"
+      }
+    },
+    {
+      "id": "diagnostictest:serum-creatinine",
+      "label": "DiagnosticTest",
+      "name": "serum creatinine",
+      "document_id": "ICMR_STW_renal-ureteric-stones_9dd7b7d3",
+      "guideline_title": "Renal & Ureteric Stones",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_renal-ureteric-stones_9dd7b7d3",
+          "guideline_title": "Renal & Ureteric Stones",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "urinary levels of calcium, uric acid, and creatinine."
+        },
+        {
+          "document_id": "ICMR_STW_renal-ureteric-stones_9dd7b7d3",
+          "guideline_title": "Renal & Ureteric Stones",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Urine analysis, serum creatinine,"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "diagnostictest:computed-tomography",
+      "label": "DiagnosticTest",
+      "name": "computed tomography",
+      "document_id": "ICMR_STW_renal-ureteric-stones_9dd7b7d3",
+      "guideline_title": "Renal & Ureteric Stones",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_renal-ureteric-stones_9dd7b7d3",
+          "guideline_title": "Renal & Ureteric Stones",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "CT Scan"
+        },
+        {
+          "document_id": "ICMR_STW_renal-ureteric-stones_9dd7b7d3",
+          "guideline_title": "Renal & Ureteric Stones",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "CT urography if stone is radiolucent to aid further"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "diagnostictest:ultrasonography",
+      "label": "DiagnosticTest",
+      "name": "ultrasonography",
+      "document_id": "ICMR_STW_renal-ureteric-stones_9dd7b7d3",
+      "guideline_title": "Renal & Ureteric Stones",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_renal-ureteric-stones_9dd7b7d3",
+          "guideline_title": "Renal & Ureteric Stones",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Order X-KUB and Ultrasound in all patients of"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "symptom:fever",
+      "label": "Symptom",
+      "name": "fever",
+      "document_id": "ICMR_STW_renal-ureteric-stones_9dd7b7d3",
+      "guideline_title": "Renal & Ureteric Stones",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_renal-ureteric-stones_9dd7b7d3",
+          "guideline_title": "Renal & Ureteric Stones",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "∙ Fever with chills and"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "clinicalfinding:haematuria",
+      "label": "ClinicalFinding",
+      "name": "haematuria",
+      "document_id": "ICMR_STW_renal-ureteric-stones_9dd7b7d3",
+      "guideline_title": "Renal & Ureteric Stones",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_renal-ureteric-stones_9dd7b7d3",
+          "guideline_title": "Renal & Ureteric Stones",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "∙ Persistent haematuria"
+        },
+        {
+          "document_id": "ICMR_STW_renal-ureteric-stones_9dd7b7d3",
+          "guideline_title": "Renal & Ureteric Stones",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Hematuria"
+        },
+        {
+          "document_id": "ICMR_STW_renal-ureteric-stones_9dd7b7d3",
+          "guideline_title": "Renal & Ureteric Stones",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Haematuria may be present with"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "symptom:haematuria-may-be-present-with",
+      "label": "Symptom",
+      "name": "Haematuria may be present with",
+      "document_id": "ICMR_STW_renal-ureteric-stones_9dd7b7d3",
+      "guideline_title": "Renal & Ureteric Stones",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_renal-ureteric-stones_9dd7b7d3",
+          "guideline_title": "Renal & Ureteric Stones",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "• Haematuria may be present with"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "symptom:lower-ureteric-stones-may-also",
+      "label": "Symptom",
+      "name": "Lower ureteric stones may also",
+      "document_id": "ICMR_STW_renal-ureteric-stones_9dd7b7d3",
+      "guideline_title": "Renal & Ureteric Stones",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_renal-ureteric-stones_9dd7b7d3",
+          "guideline_title": "Renal & Ureteric Stones",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "• Lower ureteric stones may also"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "symptom:colics-may-be-associated-with",
+      "label": "Symptom",
+      "name": "Colics may be associated with",
+      "document_id": "ICMR_STW_renal-ureteric-stones_9dd7b7d3",
+      "guideline_title": "Renal & Ureteric Stones",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_renal-ureteric-stones_9dd7b7d3",
+          "guideline_title": "Renal & Ureteric Stones",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "• Colics may be associated with"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "symptom:vomiting",
+      "label": "Symptom",
+      "name": "vomiting",
+      "document_id": "ICMR_STW_renal-ureteric-stones_9dd7b7d3",
+      "guideline_title": "Renal & Ureteric Stones",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_renal-ureteric-stones_9dd7b7d3",
+          "guideline_title": "Renal & Ureteric Stones",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "nausea and vomiting"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "symptom:nausea",
+      "label": "Symptom",
+      "name": "nausea",
+      "document_id": "ICMR_STW_renal-ureteric-stones_9dd7b7d3",
+      "guideline_title": "Renal & Ureteric Stones",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_renal-ureteric-stones_9dd7b7d3",
+          "guideline_title": "Renal & Ureteric Stones",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "nausea and vomiting"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "symptom:can-present-as-anuria-in-bilateral",
+      "label": "Symptom",
+      "name": "Can present as anuria in bilateral",
+      "document_id": "ICMR_STW_renal-ureteric-stones_9dd7b7d3",
+      "guideline_title": "Renal & Ureteric Stones",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_renal-ureteric-stones_9dd7b7d3",
+          "guideline_title": "Renal & Ureteric Stones",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "• Can present as anuria in bilateral"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "diagnostictest:vilapurathu",
+      "label": "DiagnosticTest",
+      "name": "Vilapurathu",
+      "document_id": "ICMR_STW_renal-ureteric-stones_9dd7b7d3",
+      "guideline_title": "Renal & Ureteric Stones",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_renal-ureteric-stones_9dd7b7d3",
+          "guideline_title": "Renal & Ureteric Stones",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "1. Vilapurathu, Jobin Kunjumona,*; Carlmana, Camila A.a; Francisa, Dilnaa; Varghesea, Siballaa. A comprehensive investigation of the prevalence and risk factors associated with renal"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "diagnostictest:jobin-kunjumona",
+      "label": "DiagnosticTest",
+      "name": "Jobin Kunjumona",
+      "document_id": "ICMR_STW_renal-ureteric-stones_9dd7b7d3",
+      "guideline_title": "Renal & Ureteric Stones",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_renal-ureteric-stones_9dd7b7d3",
+          "guideline_title": "Renal & Ureteric Stones",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "1. Vilapurathu, Jobin Kunjumona,*; Carlmana, Camila A.a; Francisa, Dilnaa; Varghesea, Siballaa. A comprehensive investigation of the prevalence and risk factors associated with renal"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "diagnostictest:carlmana",
+      "label": "DiagnosticTest",
+      "name": "Carlmana",
+      "document_id": "ICMR_STW_renal-ureteric-stones_9dd7b7d3",
+      "guideline_title": "Renal & Ureteric Stones",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_renal-ureteric-stones_9dd7b7d3",
+          "guideline_title": "Renal & Ureteric Stones",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "1. Vilapurathu, Jobin Kunjumona,*; Carlmana, Camila A.a; Francisa, Dilnaa; Varghesea, Siballaa. A comprehensive investigation of the prevalence and risk factors associated with renal"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "diagnostictest:camila-a-a",
+      "label": "DiagnosticTest",
+      "name": "Camila A.a",
+      "document_id": "ICMR_STW_renal-ureteric-stones_9dd7b7d3",
+      "guideline_title": "Renal & Ureteric Stones",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_renal-ureteric-stones_9dd7b7d3",
+          "guideline_title": "Renal & Ureteric Stones",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "1. Vilapurathu, Jobin Kunjumona,*; Carlmana, Camila A.a; Francisa, Dilnaa; Varghesea, Siballaa. A comprehensive investigation of the prevalence and risk factors associated with renal"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "diagnostictest:francisa",
+      "label": "DiagnosticTest",
+      "name": "Francisa",
+      "document_id": "ICMR_STW_renal-ureteric-stones_9dd7b7d3",
+      "guideline_title": "Renal & Ureteric Stones",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_renal-ureteric-stones_9dd7b7d3",
+          "guideline_title": "Renal & Ureteric Stones",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "1. Vilapurathu, Jobin Kunjumona,*; Carlmana, Camila A.a; Francisa, Dilnaa; Varghesea, Siballaa. A comprehensive investigation of the prevalence and risk factors associated with renal"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "diagnostictest:dilnaa",
+      "label": "DiagnosticTest",
+      "name": "Dilnaa",
+      "document_id": "ICMR_STW_renal-ureteric-stones_9dd7b7d3",
+      "guideline_title": "Renal & Ureteric Stones",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_renal-ureteric-stones_9dd7b7d3",
+          "guideline_title": "Renal & Ureteric Stones",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "1. Vilapurathu, Jobin Kunjumona,*; Carlmana, Camila A.a; Francisa, Dilnaa; Varghesea, Siballaa. A comprehensive investigation of the prevalence and risk factors associated with renal"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "diagnostictest:varghesea",
+      "label": "DiagnosticTest",
+      "name": "Varghesea",
+      "document_id": "ICMR_STW_renal-ureteric-stones_9dd7b7d3",
+      "guideline_title": "Renal & Ureteric Stones",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_renal-ureteric-stones_9dd7b7d3",
+          "guideline_title": "Renal & Ureteric Stones",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "1. Vilapurathu, Jobin Kunjumona,*; Carlmana, Camila A.a; Francisa, Dilnaa; Varghesea, Siballaa. A comprehensive investigation of the prevalence and risk factors associated with renal"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "diagnostictest:siballaa-a-comprehensive-investigation-of-the-prevalence-and-risk-factors-associated-with-renal",
+      "label": "DiagnosticTest",
+      "name": "Siballaa. A comprehensive investigation of the prevalence and risk factors associated with renal",
+      "document_id": "ICMR_STW_renal-ureteric-stones_9dd7b7d3",
+      "guideline_title": "Renal & Ureteric Stones",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_renal-ureteric-stones_9dd7b7d3",
+          "guideline_title": "Renal & Ureteric Stones",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "1. Vilapurathu, Jobin Kunjumona,*; Carlmana, Camila A.a; Francisa, Dilnaa; Varghesea, Siballaa. A comprehensive investigation of the prevalence and risk factors associated with renal"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "diagnostictest:leslie-sw",
+      "label": "DiagnosticTest",
+      "name": "Leslie SW",
+      "document_id": "ICMR_STW_renal-ureteric-stones_9dd7b7d3",
+      "guideline_title": "Renal & Ureteric Stones",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_renal-ureteric-stones_9dd7b7d3",
+          "guideline_title": "Renal & Ureteric Stones",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "2. Leslie SW, Sajjad H, Murphy PB. Renal Calculi, Nephrolithiasis. [Updated 2024 Apr 20]. In: StatPearls [Internet]. Treasure Island (FL): StatPearls Publishing; 2025 Jan-. Available from:"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "diagnostictest:sajjad-h",
+      "label": "DiagnosticTest",
+      "name": "Sajjad H",
+      "document_id": "ICMR_STW_renal-ureteric-stones_9dd7b7d3",
+      "guideline_title": "Renal & Ureteric Stones",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_renal-ureteric-stones_9dd7b7d3",
+          "guideline_title": "Renal & Ureteric Stones",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "2. Leslie SW, Sajjad H, Murphy PB. Renal Calculi, Nephrolithiasis. [Updated 2024 Apr 20]. In: StatPearls [Internet]. Treasure Island (FL): StatPearls Publishing; 2025 Jan-. Available from:"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "diagnostictest:murphy-pb-renal-calculi",
+      "label": "DiagnosticTest",
+      "name": "Murphy PB. Renal Calculi",
+      "document_id": "ICMR_STW_renal-ureteric-stones_9dd7b7d3",
+      "guideline_title": "Renal & Ureteric Stones",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_renal-ureteric-stones_9dd7b7d3",
+          "guideline_title": "Renal & Ureteric Stones",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "2. Leslie SW, Sajjad H, Murphy PB. Renal Calculi, Nephrolithiasis. [Updated 2024 Apr 20]. In: StatPearls [Internet]. Treasure Island (FL): StatPearls Publishing; 2025 Jan-. Available from:"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "diagnostictest:nephrolithiasis-updated-2024-apr-20-in-statpearls-internet-treasure-island-fl-statpearls-publishing",
+      "label": "DiagnosticTest",
+      "name": "Nephrolithiasis. [Updated 2024 Apr 20]. In: StatPearls [Internet]. Treasure Island (FL): StatPearls Publishing",
+      "document_id": "ICMR_STW_renal-ureteric-stones_9dd7b7d3",
+      "guideline_title": "Renal & Ureteric Stones",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_renal-ureteric-stones_9dd7b7d3",
+          "guideline_title": "Renal & Ureteric Stones",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "2. Leslie SW, Sajjad H, Murphy PB. Renal Calculi, Nephrolithiasis. [Updated 2024 Apr 20]. In: StatPearls [Internet]. Treasure Island (FL): StatPearls Publishing; 2025 Jan-. Available from:"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "diagnostictest:2025-jan-available-from",
+      "label": "DiagnosticTest",
+      "name": "2025 Jan-. Available from",
+      "document_id": "ICMR_STW_renal-ureteric-stones_9dd7b7d3",
+      "guideline_title": "Renal & Ureteric Stones",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_renal-ureteric-stones_9dd7b7d3",
+          "guideline_title": "Renal & Ureteric Stones",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "2. Leslie SW, Sajjad H, Murphy PB. Renal Calculi, Nephrolithiasis. [Updated 2024 Apr 20]. In: StatPearls [Internet]. Treasure Island (FL): StatPearls Publishing; 2025 Jan-. Available from:"
+        }
+      ],
+      "properties": {}
+    }
+  ],
+  "relationships": [
+    {
+      "id": "9ac196ce6d2699b7e5170c7ea684824df23085af68b9b43fa3260e33f97857bb",
+      "type": "PUBLISHED_BY",
+      "source_id": "guideline:renal-ureteric-stones",
+      "source_label": "Guideline",
+      "target_id": "organization:indian-council-of-medical-research",
+      "target_label": "Organization",
+      "document_id": "ICMR_STW_renal-ureteric-stones_9dd7b7d3",
+      "guideline_title": "Renal & Ureteric Stones",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_renal-ureteric-stones_9dd7b7d3",
+        "guideline_title": "Renal & Ureteric Stones",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "© Indian Council of Medical Research and Department of Health Research, Ministry of Health & Family Welfare, Government of India."
+      },
+      "source_text": "© Indian Council of Medical Research and Department of Health Research, Ministry of Health & Family Welfare, Government of India."
+    },
+    {
+      "id": "5ec48f578f3c82c67b4e9afba939d2f7f7e8a2a6f0bc8e21b01259e517e395c7",
+      "type": "PUBLISHED_BY",
+      "source_id": "guideline:renal-ureteric-stones",
+      "source_label": "Guideline",
+      "target_id": "organization:department-of-health-research",
+      "target_label": "Organization",
+      "document_id": "ICMR_STW_renal-ureteric-stones_9dd7b7d3",
+      "guideline_title": "Renal & Ureteric Stones",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_renal-ureteric-stones_9dd7b7d3",
+        "guideline_title": "Renal & Ureteric Stones",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "© Indian Council of Medical Research and Department of Health Research, Ministry of Health & Family Welfare, Government of India."
+      },
+      "source_text": "© Indian Council of Medical Research and Department of Health Research, Ministry of Health & Family Welfare, Government of India."
+    },
+    {
+      "id": "ad5d7ad9a3e2bd772505ff10ff2f3b353630e06c56fe61c6ce94f83b76569d1d",
+      "type": "PART_OF_GUIDELINE",
+      "source_id": "workflow:renal-and-ureteric-stones",
+      "source_label": "Workflow",
+      "target_id": "guideline:renal-ureteric-stones",
+      "target_label": "Guideline",
+      "document_id": "ICMR_STW_renal-ureteric-stones_9dd7b7d3",
+      "guideline_title": "Renal & Ureteric Stones",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_renal-ureteric-stones_9dd7b7d3",
+        "guideline_title": "Renal & Ureteric Stones",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "RENAL AND URETERIC STONES"
+      },
+      "source_text": "RENAL AND URETERIC STONES"
+    },
+    {
+      "id": "7520fc19419cb33f58cf9089cc2c52f5829795904fd4b8a5978d528464c034bc",
+      "type": "MENTIONS",
+      "source_id": "workflow:renal-and-ureteric-stones",
+      "source_label": "Workflow",
+      "target_id": "disease:renal-and-ureteric-stones",
+      "target_label": "Disease",
+      "document_id": "ICMR_STW_renal-ureteric-stones_9dd7b7d3",
+      "guideline_title": "Renal & Ureteric Stones",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_renal-ureteric-stones_9dd7b7d3",
+        "guideline_title": "Renal & Ureteric Stones",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "RENAL AND URETERIC STONES"
+      },
+      "source_text": "RENAL AND URETERIC STONES"
+    },
+    {
+      "id": "babfc21cc18c0be705bc7c39e3ffbe621b5c7fa882de549d59bcabad02a63d3a",
+      "type": "BELONGS_TO_SPECIALTY",
+      "source_id": "workflow:renal-and-ureteric-stones",
+      "source_label": "Workflow",
+      "target_id": "specialty:nephrology",
+      "target_label": "Specialty",
+      "document_id": "ICMR_STW_renal-ureteric-stones_9dd7b7d3",
+      "guideline_title": "Renal & Ureteric Stones",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_renal-ureteric-stones_9dd7b7d3",
+        "guideline_title": "Renal & Ureteric Stones",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "RENAL AND URETERIC STONES"
+      },
+      "source_text": "RENAL AND URETERIC STONES"
+    },
+    {
+      "id": "c95ee32c6f2581918f801584c2ec57ac060069945d2479be2d9dfe88ba8e23b5",
+      "type": "HAS_SECTION",
+      "source_id": "workflow:renal-and-ureteric-stones",
+      "source_label": "Workflow",
+      "target_id": "section:renal-and-ureteric-stones-treatment",
+      "target_label": "Section",
+      "document_id": "ICMR_STW_renal-ureteric-stones_9dd7b7d3",
+      "guideline_title": "Renal & Ureteric Stones",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_renal-ureteric-stones_9dd7b7d3",
+        "guideline_title": "Renal & Ureteric Stones",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "treatment"
+      },
+      "source_text": "treatment"
+    },
+    {
+      "id": "215f7644d5c22bb83a390cf851c21f0d11576a728c6e9ebc60a1a5592a4abb54",
+      "type": "HAS_SECTION",
+      "source_id": "workflow:renal-and-ureteric-stones",
+      "source_label": "Workflow",
+      "target_id": "section:renal-and-ureteric-stones-symptoms",
+      "target_label": "Section",
+      "document_id": "ICMR_STW_renal-ureteric-stones_9dd7b7d3",
+      "guideline_title": "Renal & Ureteric Stones",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_renal-ureteric-stones_9dd7b7d3",
+        "guideline_title": "Renal & Ureteric Stones",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "SYMPTOMS"
+      },
+      "source_text": "SYMPTOMS"
+    },
+    {
+      "id": "4708a88dcb1e6f519821474db4cdfc793e1d1843fd6379e03bf6354119369440",
+      "type": "HAS_SECTION",
+      "source_id": "workflow:renal-and-ureteric-stones",
+      "source_label": "Workflow",
+      "target_id": "section:renal-and-ureteric-stones-investigations",
+      "target_label": "Section",
+      "document_id": "ICMR_STW_renal-ureteric-stones_9dd7b7d3",
+      "guideline_title": "Renal & Ureteric Stones",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_renal-ureteric-stones_9dd7b7d3",
+        "guideline_title": "Renal & Ureteric Stones",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "INVESTIGATION"
+      },
+      "source_text": "INVESTIGATION"
+    },
+    {
+      "id": "7b23a6ea6ad8b50a89d26b3e3965b958b6e9f8376cf168bd01e8299e232407bb",
+      "type": "HAS_CHUNK",
+      "source_id": "workflow:renal-and-ureteric-stones",
+      "source_label": "Workflow",
+      "target_id": "clinicalchunk:14c84825cd8216d3f8871ce5",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_renal-ureteric-stones_9dd7b7d3",
+      "guideline_title": "Renal & Ureteric Stones",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_renal-ureteric-stones_9dd7b7d3",
+        "guideline_title": "Renal & Ureteric Stones",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "To be done in recurrent stone former, stone in children, bilateral stones, family history of stone, history of gut surgery, solitary kidney and cysteine stones. Typically to be done at 3-4 weeks after stone clearance Should include initial metabolic evaluation plus 24-hour urinary levels of calcium, uric acid, and creatinine. Preferable to do intact parathyroid hormone (if not done earlier)and urinary oxalate and citrate levels A STONE REOCCURENCE IS COMMON FOLLOW PREVENTIVE STRATEGIES Standard "
+      },
+      "source_text": "To be done in recurrent stone former, stone in children, bilateral stones, family history of stone, history of gut surgery, solitary kidney and cysteine stones. Typically to be done at 3-4 weeks after stone clearance Should include initial metabolic evaluation plus 24-hour urinary levels of calcium, uric acid, and creatinine. Preferable to do intact parathyroid hormone (if not done earlier)and urinary oxalate and citrate levels A STONE REOCCURENCE IS COMMON FOLLOW PREVENTIVE STRATEGIES Standard "
+    },
+    {
+      "id": "9317bd9d8ebf807b3db1308a9c7e06fc2a7cebb89b7bee4e76c619c8b308a275",
+      "type": "HAS_CHUNK",
+      "source_id": "workflow:renal-and-ureteric-stones",
+      "source_label": "Workflow",
+      "target_id": "clinicalchunk:f8ec69fc35c793c769f24cc3",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_renal-ureteric-stones_9dd7b7d3",
+      "guideline_title": "Renal & Ureteric Stones",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_renal-ureteric-stones_9dd7b7d3",
+        "guideline_title": "Renal & Ureteric Stones",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "radiation but needs preparation hence may not be the preferred test in emergency settings • Order X-KUB and Ultrasound in all patients of suspected renal stones (90% of renal stones are radio-opaque). • In acute colic NCCT should be preferred if available • Once the stone is detected, get Intravenous pyelography if stone is seen on X-ray • CT urography if stone is radiolucent to aid further treatment TIPS FOR ORDERING INVESTIGATIONS Readily available, no radiation, safe test in pregnancy, detect"
+      },
+      "source_text": "radiation but needs preparation hence may not be the preferred test in emergency settings • Order X-KUB and Ultrasound in all patients of suspected renal stones (90% of renal stones are radio-opaque). • In acute colic NCCT should be preferred if available • Once the stone is detected, get Intravenous pyelography if stone is seen on X-ray • CT urography if stone is radiolucent to aid further treatment TIPS FOR ORDERING INVESTIGATIONS Readily available, no radiation, safe test in pregnancy, detect"
+    },
+    {
+      "id": "a94a36ac37b776a21fa838a15fba0720e76f1af27f1d2a2a3fe11dcaa785720b",
+      "type": "HAS_CHUNK",
+      "source_id": "section:renal-and-ureteric-stones-treatment",
+      "source_label": "Section",
+      "target_id": "clinicalchunk:f8ec69fc35c793c769f24cc3",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_renal-ureteric-stones_9dd7b7d3",
+      "guideline_title": "Renal & Ureteric Stones",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_renal-ureteric-stones_9dd7b7d3",
+        "guideline_title": "Renal & Ureteric Stones",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "radiation but needs preparation hence may not be the preferred test in emergency settings • Order X-KUB and Ultrasound in all patients of suspected renal stones (90% of renal stones are radio-opaque). • In acute colic NCCT should be preferred if available • Once the stone is detected, get Intravenous pyelography if stone is seen on X-ray • CT urography if stone is radiolucent to aid further treatment TIPS FOR ORDERING INVESTIGATIONS Readily available, no radiation, safe test in pregnancy, detect"
+      },
+      "source_text": "radiation but needs preparation hence may not be the preferred test in emergency settings • Order X-KUB and Ultrasound in all patients of suspected renal stones (90% of renal stones are radio-opaque). • In acute colic NCCT should be preferred if available • Once the stone is detected, get Intravenous pyelography if stone is seen on X-ray • CT urography if stone is radiolucent to aid further treatment TIPS FOR ORDERING INVESTIGATIONS Readily available, no radiation, safe test in pregnancy, detect"
+    },
+    {
+      "id": "38249041998b2dd279cd956efa5051620b71513428b1f9916983cb05fab11045",
+      "type": "HAS_CHUNK",
+      "source_id": "section:renal-and-ureteric-stones-treatment",
+      "source_label": "Section",
+      "target_id": "clinicalchunk:4ea5a4cdf04b260d751d223f",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_renal-ureteric-stones_9dd7b7d3",
+      "guideline_title": "Renal & Ureteric Stones",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_renal-ureteric-stones_9dd7b7d3",
+        "guideline_title": "Renal & Ureteric Stones",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "CES • Increase daily fluid intake to ensure a urine output >2 lit/day • Restrict extra salt intake and increase dietary fibre. • Do not restrict calcium intake. • Increase citrate rich food such as lemon, orange juice etc. • Decrease consumption of food rich in oxalates like spinach, nuts, beet root, potato chips, French fries. • Avoid purine rich foods like animal protein, alcoholic drinks like beer Warning signs for immediate referral ∙ Anuria ∙ Fever with chills and rigors ∙ Suspected renal f"
+      },
+      "source_text": "CES • Increase daily fluid intake to ensure a urine output >2 lit/day • Restrict extra salt intake and increase dietary fibre. • Do not restrict calcium intake. • Increase citrate rich food such as lemon, orange juice etc. • Decrease consumption of food rich in oxalates like spinach, nuts, beet root, potato chips, French fries. • Avoid purine rich foods like animal protein, alcoholic drinks like beer Warning signs for immediate referral ∙ Anuria ∙ Fever with chills and rigors ∙ Suspected renal f"
+    },
+    {
+      "id": "9db4dbaa4b5ef43eeb555d18bbf4daeee0b45cfaa9745617dd2eadbe0ab27737",
+      "type": "HAS_CHUNK",
+      "source_id": "section:renal-and-ureteric-stones-treatment",
+      "source_label": "Section",
+      "target_id": "clinicalchunk:e44ab2117682cb98987c69e6",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_renal-ureteric-stones_9dd7b7d3",
+      "guideline_title": "Renal & Ureteric Stones",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_renal-ureteric-stones_9dd7b7d3",
+        "guideline_title": "Renal & Ureteric Stones",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "otic/ hydration HIGHER CENTRE REFERRAL Tertiary Center X- Ray KUB USG Abdomen. If HDN present on USG, IVU/ CTU Urine Analysis Initial Metabolic screen + Single Stone > 5mm, Baseline investigation normal Renal Stone <1cm Uteric Stone >5mm <1cm Kidney/ ureteric stone >1cm Counsel the patient for future preventive strategies Medical expulsive therapy Alpha Blockers Potassium citrate SYMPTOMS Renal Stone Upper ureteric stone Mid ureteric stone Lower ureteric stone Flank pain Colicky pain starting fr"
+      },
+      "source_text": "otic/ hydration HIGHER CENTRE REFERRAL Tertiary Center X- Ray KUB USG Abdomen. If HDN present on USG, IVU/ CTU Urine Analysis Initial Metabolic screen + Single Stone > 5mm, Baseline investigation normal Renal Stone <1cm Uteric Stone >5mm <1cm Kidney/ ureteric stone >1cm Counsel the patient for future preventive strategies Medical expulsive therapy Alpha Blockers Potassium citrate SYMPTOMS Renal Stone Upper ureteric stone Mid ureteric stone Lower ureteric stone Flank pain Colicky pain starting fr"
+    },
+    {
+      "id": "acb75a8d2dc34c2c4254a72a984f7b1bf55830b8526c064d955da71dde8bc6e2",
+      "type": "HAS_CHUNK",
+      "source_id": "section:renal-and-ureteric-stones-symptoms",
+      "source_label": "Section",
+      "target_id": "clinicalchunk:e44ab2117682cb98987c69e6",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_renal-ureteric-stones_9dd7b7d3",
+      "guideline_title": "Renal & Ureteric Stones",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_renal-ureteric-stones_9dd7b7d3",
+        "guideline_title": "Renal & Ureteric Stones",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "otic/ hydration HIGHER CENTRE REFERRAL Tertiary Center X- Ray KUB USG Abdomen. If HDN present on USG, IVU/ CTU Urine Analysis Initial Metabolic screen + Single Stone > 5mm, Baseline investigation normal Renal Stone <1cm Uteric Stone >5mm <1cm Kidney/ ureteric stone >1cm Counsel the patient for future preventive strategies Medical expulsive therapy Alpha Blockers Potassium citrate SYMPTOMS Renal Stone Upper ureteric stone Mid ureteric stone Lower ureteric stone Flank pain Colicky pain starting fr"
+      },
+      "source_text": "otic/ hydration HIGHER CENTRE REFERRAL Tertiary Center X- Ray KUB USG Abdomen. If HDN present on USG, IVU/ CTU Urine Analysis Initial Metabolic screen + Single Stone > 5mm, Baseline investigation normal Renal Stone <1cm Uteric Stone >5mm <1cm Kidney/ ureteric stone >1cm Counsel the patient for future preventive strategies Medical expulsive therapy Alpha Blockers Potassium citrate SYMPTOMS Renal Stone Upper ureteric stone Mid ureteric stone Lower ureteric stone Flank pain Colicky pain starting fr"
+    },
+    {
+      "id": "336ee447729e52dff0dc50d24d344898f0003ce280cd9130e97de4647feaf84b",
+      "type": "HAS_CHUNK",
+      "source_id": "section:renal-and-ureteric-stones-symptoms",
+      "source_label": "Section",
+      "target_id": "clinicalchunk:92ccffd7f0e494778fb0807a",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_renal-ureteric-stones_9dd7b7d3",
+      "guideline_title": "Renal & Ureteric Stones",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_renal-ureteric-stones_9dd7b7d3",
+        "guideline_title": "Renal & Ureteric Stones",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "eric stone in a solitary kidney Urine analysis, serum creatinine, electrolytes namely calcium, phosphorous and uric acid. Intact parathyroid hormone and stone analysis are preferrable. Initial biochemical evaluation in all stone formers Extended Evaluation Renal Pelvic Stone Upper Ureteric Stone SUSPECT CLINICAL SCENARIO RADIOLOGY INVESTIGATION November/ 2025 This STW has been prepared by national experts of India with feasibility considerations for various levels of healthcare system in the cou"
+      },
+      "source_text": "eric stone in a solitary kidney Urine analysis, serum creatinine, electrolytes namely calcium, phosphorous and uric acid. Intact parathyroid hormone and stone analysis are preferrable. Initial biochemical evaluation in all stone formers Extended Evaluation Renal Pelvic Stone Upper Ureteric Stone SUSPECT CLINICAL SCENARIO RADIOLOGY INVESTIGATION November/ 2025 This STW has been prepared by national experts of India with feasibility considerations for various levels of healthcare system in the cou"
+    },
+    {
+      "id": "9c26dd79c8803099ae2b7a653ce0e21e00ae0571e9e40b6f7f3ee76ce27fd32c",
+      "type": "HAS_CHUNK",
+      "source_id": "section:renal-and-ureteric-stones-investigations",
+      "source_label": "Section",
+      "target_id": "clinicalchunk:92ccffd7f0e494778fb0807a",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_renal-ureteric-stones_9dd7b7d3",
+      "guideline_title": "Renal & Ureteric Stones",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_renal-ureteric-stones_9dd7b7d3",
+        "guideline_title": "Renal & Ureteric Stones",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "eric stone in a solitary kidney Urine analysis, serum creatinine, electrolytes namely calcium, phosphorous and uric acid. Intact parathyroid hormone and stone analysis are preferrable. Initial biochemical evaluation in all stone formers Extended Evaluation Renal Pelvic Stone Upper Ureteric Stone SUSPECT CLINICAL SCENARIO RADIOLOGY INVESTIGATION November/ 2025 This STW has been prepared by national experts of India with feasibility considerations for various levels of healthcare system in the cou"
+      },
+      "source_text": "eric stone in a solitary kidney Urine analysis, serum creatinine, electrolytes namely calcium, phosphorous and uric acid. Intact parathyroid hormone and stone analysis are preferrable. Initial biochemical evaluation in all stone formers Extended Evaluation Renal Pelvic Stone Upper Ureteric Stone SUSPECT CLINICAL SCENARIO RADIOLOGY INVESTIGATION November/ 2025 This STW has been prepared by national experts of India with feasibility considerations for various levels of healthcare system in the cou"
+    },
+    {
+      "id": "ab6e6db4957fffba8d2ba7851fae9ab3d39d6800326610ad9e58cc15e799cd73",
+      "type": "HAS_CHUNK",
+      "source_id": "section:renal-and-ureteric-stones-investigations",
+      "source_label": "Section",
+      "target_id": "clinicalchunk:2167006772678f72405dfd95",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_renal-ureteric-stones_9dd7b7d3",
+      "guideline_title": "Renal & Ureteric Stones",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_renal-ureteric-stones_9dd7b7d3",
+        "guideline_title": "Renal & Ureteric Stones",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "of Medical Research and Department of Health Research, Ministry of Health & Family Welfare, Government of India. 1. Vilapurathu, Jobin Kunjumona,*; Carlmana, Camila A.a; Francisa, Dilnaa; Varghesea, Siballaa. A comprehensive investigation of the prevalence and risk factors associated with renal calculi in Southern India: A prospective study. Urological Science 36(1):p 20-24, March 2025. | DOI: 10.1097/us9.0000000000000054. 2. Leslie SW, Sajjad H, Murphy PB. Renal Calculi, Nephrolithiasis. [Updat"
+      },
+      "source_text": "of Medical Research and Department of Health Research, Ministry of Health & Family Welfare, Government of India. 1. Vilapurathu, Jobin Kunjumona,*; Carlmana, Camila A.a; Francisa, Dilnaa; Varghesea, Siballaa. A comprehensive investigation of the prevalence and risk factors associated with renal calculi in Southern India: A prospective study. Urological Science 36(1):p 20-24, March 2025. | DOI: 10.1097/us9.0000000000000054. 2. Leslie SW, Sajjad H, Murphy PB. Renal Calculi, Nephrolithiasis. [Updat"
+    },
+    {
+      "id": "f065385bcc08b80f5379d327c05eb35981402ce3faa8511d26daaad417c223e5",
+      "type": "SUPPORTED_BY",
+      "source_id": "diagnostictest:serum-creatinine",
+      "source_label": "DiagnosticTest",
+      "target_id": "clinicalchunk:14c84825cd8216d3f8871ce5",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_renal-ureteric-stones_9dd7b7d3",
+      "guideline_title": "Renal & Ureteric Stones",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_renal-ureteric-stones_9dd7b7d3",
+        "guideline_title": "Renal & Ureteric Stones",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "urinary levels of calcium, uric acid, and creatinine."
+      },
+      "source_text": "urinary levels of calcium, uric acid, and creatinine."
+    },
+    {
+      "id": "10b5eeeb2f9a5b676c999c12abb827e5f7bbd92f34c12cbe2abc0590117a994c",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:14c84825cd8216d3f8871ce5",
+      "source_label": "ClinicalChunk",
+      "target_id": "diagnostictest:serum-creatinine",
+      "target_label": "DiagnosticTest",
+      "document_id": "ICMR_STW_renal-ureteric-stones_9dd7b7d3",
+      "guideline_title": "Renal & Ureteric Stones",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_renal-ureteric-stones_9dd7b7d3",
+        "guideline_title": "Renal & Ureteric Stones",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "urinary levels of calcium, uric acid, and creatinine."
+      },
+      "source_text": "urinary levels of calcium, uric acid, and creatinine."
+    },
+    {
+      "id": "5f8a4460598c7f792211654f5a03e067491834c9e15bbbf65202d6c9daa7c7e9",
+      "type": "REQUIRES_TEST",
+      "source_id": "disease:renal-and-ureteric-stones",
+      "source_label": "Disease",
+      "target_id": "diagnostictest:serum-creatinine",
+      "target_label": "DiagnosticTest",
+      "document_id": "ICMR_STW_renal-ureteric-stones_9dd7b7d3",
+      "guideline_title": "Renal & Ureteric Stones",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_renal-ureteric-stones_9dd7b7d3",
+        "guideline_title": "Renal & Ureteric Stones",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "urinary levels of calcium, uric acid, and creatinine."
+      },
+      "source_text": "urinary levels of calcium, uric acid, and creatinine."
+    },
+    {
+      "id": "4ae6fabe4d400f75ed70cf8ce062e7baff6c92c3793ba732584365c3e524ee54",
+      "type": "SUPPORTED_BY",
+      "source_id": "diagnostictest:computed-tomography",
+      "source_label": "DiagnosticTest",
+      "target_id": "clinicalchunk:14c84825cd8216d3f8871ce5",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_renal-ureteric-stones_9dd7b7d3",
+      "guideline_title": "Renal & Ureteric Stones",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_renal-ureteric-stones_9dd7b7d3",
+        "guideline_title": "Renal & Ureteric Stones",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "CT Scan"
+      },
+      "source_text": "CT Scan"
+    },
+    {
+      "id": "490576452e643ab0e04e035dc02102c67777e2a4592c2538a17b2dc463d72082",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:14c84825cd8216d3f8871ce5",
+      "source_label": "ClinicalChunk",
+      "target_id": "diagnostictest:computed-tomography",
+      "target_label": "DiagnosticTest",
+      "document_id": "ICMR_STW_renal-ureteric-stones_9dd7b7d3",
+      "guideline_title": "Renal & Ureteric Stones",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_renal-ureteric-stones_9dd7b7d3",
+        "guideline_title": "Renal & Ureteric Stones",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "CT Scan"
+      },
+      "source_text": "CT Scan"
+    },
+    {
+      "id": "31c434cab34275433b9d85c8f4c5cf02b4a24861c8ccec2bca19cfd11e065d6a",
+      "type": "REQUIRES_TEST",
+      "source_id": "disease:renal-and-ureteric-stones",
+      "source_label": "Disease",
+      "target_id": "diagnostictest:computed-tomography",
+      "target_label": "DiagnosticTest",
+      "document_id": "ICMR_STW_renal-ureteric-stones_9dd7b7d3",
+      "guideline_title": "Renal & Ureteric Stones",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_renal-ureteric-stones_9dd7b7d3",
+        "guideline_title": "Renal & Ureteric Stones",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "CT Scan"
+      },
+      "source_text": "CT Scan"
+    },
+    {
+      "id": "242772c2bc25e13600ea4160b6b407511166f2094dd279b7c3cc5a62d47f1bc5",
+      "type": "SUPPORTED_BY",
+      "source_id": "diagnostictest:ultrasonography",
+      "source_label": "DiagnosticTest",
+      "target_id": "clinicalchunk:f8ec69fc35c793c769f24cc3",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_renal-ureteric-stones_9dd7b7d3",
+      "guideline_title": "Renal & Ureteric Stones",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_renal-ureteric-stones_9dd7b7d3",
+        "guideline_title": "Renal & Ureteric Stones",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Order X-KUB and Ultrasound in all patients of"
+      },
+      "source_text": "Order X-KUB and Ultrasound in all patients of"
+    },
+    {
+      "id": "ee108e1a6c6e0ca8a8e13279537a80db0a0ca211f4af6f354b1553552adce2e8",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:f8ec69fc35c793c769f24cc3",
+      "source_label": "ClinicalChunk",
+      "target_id": "diagnostictest:ultrasonography",
+      "target_label": "DiagnosticTest",
+      "document_id": "ICMR_STW_renal-ureteric-stones_9dd7b7d3",
+      "guideline_title": "Renal & Ureteric Stones",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_renal-ureteric-stones_9dd7b7d3",
+        "guideline_title": "Renal & Ureteric Stones",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Order X-KUB and Ultrasound in all patients of"
+      },
+      "source_text": "Order X-KUB and Ultrasound in all patients of"
+    },
+    {
+      "id": "9596e7a44b37ef4c0dbefacb86cab478ec59fb36a18e5febd927f95d8f8b8add",
+      "type": "REQUIRES_TEST",
+      "source_id": "disease:renal-and-ureteric-stones",
+      "source_label": "Disease",
+      "target_id": "diagnostictest:ultrasonography",
+      "target_label": "DiagnosticTest",
+      "document_id": "ICMR_STW_renal-ureteric-stones_9dd7b7d3",
+      "guideline_title": "Renal & Ureteric Stones",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_renal-ureteric-stones_9dd7b7d3",
+        "guideline_title": "Renal & Ureteric Stones",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Order X-KUB and Ultrasound in all patients of"
+      },
+      "source_text": "Order X-KUB and Ultrasound in all patients of"
+    },
+    {
+      "id": "f7f028a79d152b7a21207e50357f8a2f8ab5427ddc4486d652015b9017d2fdac",
+      "type": "SUPPORTED_BY",
+      "source_id": "symptom:fever",
+      "source_label": "Symptom",
+      "target_id": "clinicalchunk:4ea5a4cdf04b260d751d223f",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_renal-ureteric-stones_9dd7b7d3",
+      "guideline_title": "Renal & Ureteric Stones",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_renal-ureteric-stones_9dd7b7d3",
+        "guideline_title": "Renal & Ureteric Stones",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "∙ Fever with chills and"
+      },
+      "source_text": "∙ Fever with chills and"
+    },
+    {
+      "id": "70a9d330bc523740c7c86a7cf60a5bd9dab793924fcc4104bad5f721df6229ac",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:4ea5a4cdf04b260d751d223f",
+      "source_label": "ClinicalChunk",
+      "target_id": "symptom:fever",
+      "target_label": "Symptom",
+      "document_id": "ICMR_STW_renal-ureteric-stones_9dd7b7d3",
+      "guideline_title": "Renal & Ureteric Stones",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_renal-ureteric-stones_9dd7b7d3",
+        "guideline_title": "Renal & Ureteric Stones",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "∙ Fever with chills and"
+      },
+      "source_text": "∙ Fever with chills and"
+    },
+    {
+      "id": "72aa90531e2aee179a6ac2536030ef51845544d0cf97fcb77932ada8758c4b15",
+      "type": "HAS_SYMPTOM",
+      "source_id": "disease:renal-and-ureteric-stones",
+      "source_label": "Disease",
+      "target_id": "symptom:fever",
+      "target_label": "Symptom",
+      "document_id": "ICMR_STW_renal-ureteric-stones_9dd7b7d3",
+      "guideline_title": "Renal & Ureteric Stones",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_renal-ureteric-stones_9dd7b7d3",
+        "guideline_title": "Renal & Ureteric Stones",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "∙ Fever with chills and"
+      },
+      "source_text": "∙ Fever with chills and"
+    },
+    {
+      "id": "8b4ad64b4c929450c7de6c50131b6030dd1918aee042acadf0d803c781f4e8a4",
+      "type": "SUPPORTED_BY",
+      "source_id": "clinicalfinding:haematuria",
+      "source_label": "ClinicalFinding",
+      "target_id": "clinicalchunk:4ea5a4cdf04b260d751d223f",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_renal-ureteric-stones_9dd7b7d3",
+      "guideline_title": "Renal & Ureteric Stones",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_renal-ureteric-stones_9dd7b7d3",
+        "guideline_title": "Renal & Ureteric Stones",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "∙ Persistent haematuria"
+      },
+      "source_text": "∙ Persistent haematuria"
+    },
+    {
+      "id": "261817ec128ff93bba6276661d3737192ab801aa0eb9f44c81b07c2e196c1acf",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:4ea5a4cdf04b260d751d223f",
+      "source_label": "ClinicalChunk",
+      "target_id": "clinicalfinding:haematuria",
+      "target_label": "ClinicalFinding",
+      "document_id": "ICMR_STW_renal-ureteric-stones_9dd7b7d3",
+      "guideline_title": "Renal & Ureteric Stones",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_renal-ureteric-stones_9dd7b7d3",
+        "guideline_title": "Renal & Ureteric Stones",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "∙ Persistent haematuria"
+      },
+      "source_text": "∙ Persistent haematuria"
+    },
+    {
+      "id": "a245b3cbf868dffd937191e4e99ce6589cfdd4b65b50f54637f03b605036ad4f",
+      "type": "HAS_FINDING",
+      "source_id": "disease:renal-and-ureteric-stones",
+      "source_label": "Disease",
+      "target_id": "clinicalfinding:haematuria",
+      "target_label": "ClinicalFinding",
+      "document_id": "ICMR_STW_renal-ureteric-stones_9dd7b7d3",
+      "guideline_title": "Renal & Ureteric Stones",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_renal-ureteric-stones_9dd7b7d3",
+        "guideline_title": "Renal & Ureteric Stones",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "∙ Persistent haematuria"
+      },
+      "source_text": "∙ Persistent haematuria"
+    },
+    {
+      "id": "f09674167d4b99d685de9b3b84b4839738de19b7f4cb8f311c63db2c49b024ef",
+      "type": "SUPPORTED_BY",
+      "source_id": "symptom:haematuria-may-be-present-with",
+      "source_label": "Symptom",
+      "target_id": "clinicalchunk:e44ab2117682cb98987c69e6",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_renal-ureteric-stones_9dd7b7d3",
+      "guideline_title": "Renal & Ureteric Stones",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_renal-ureteric-stones_9dd7b7d3",
+        "guideline_title": "Renal & Ureteric Stones",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Haematuria may be present with"
+      },
+      "source_text": "• Haematuria may be present with"
+    },
+    {
+      "id": "8e1af39a394fddeab7c98afb169e75d44f613beb256180a018986b57c97fa0a9",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:e44ab2117682cb98987c69e6",
+      "source_label": "ClinicalChunk",
+      "target_id": "symptom:haematuria-may-be-present-with",
+      "target_label": "Symptom",
+      "document_id": "ICMR_STW_renal-ureteric-stones_9dd7b7d3",
+      "guideline_title": "Renal & Ureteric Stones",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_renal-ureteric-stones_9dd7b7d3",
+        "guideline_title": "Renal & Ureteric Stones",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Haematuria may be present with"
+      },
+      "source_text": "• Haematuria may be present with"
+    },
+    {
+      "id": "675429eada6dcfa45f3405b5a36182e74ae216b75a9831c5e062c15d835974a4",
+      "type": "HAS_SYMPTOM",
+      "source_id": "disease:renal-and-ureteric-stones",
+      "source_label": "Disease",
+      "target_id": "symptom:haematuria-may-be-present-with",
+      "target_label": "Symptom",
+      "document_id": "ICMR_STW_renal-ureteric-stones_9dd7b7d3",
+      "guideline_title": "Renal & Ureteric Stones",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_renal-ureteric-stones_9dd7b7d3",
+        "guideline_title": "Renal & Ureteric Stones",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Haematuria may be present with"
+      },
+      "source_text": "• Haematuria may be present with"
+    },
+    {
+      "id": "98996fe6c7b75d3d93a6785891f5672e6ad0a8f38973a7572c3d74b9b04ca744",
+      "type": "SUPPORTED_BY",
+      "source_id": "symptom:lower-ureteric-stones-may-also",
+      "source_label": "Symptom",
+      "target_id": "clinicalchunk:e44ab2117682cb98987c69e6",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_renal-ureteric-stones_9dd7b7d3",
+      "guideline_title": "Renal & Ureteric Stones",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_renal-ureteric-stones_9dd7b7d3",
+        "guideline_title": "Renal & Ureteric Stones",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Lower ureteric stones may also"
+      },
+      "source_text": "• Lower ureteric stones may also"
+    },
+    {
+      "id": "ccc05cc367c8711d338e23af13893cf55ce024af9d40954d135a8aad8f41bfce",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:e44ab2117682cb98987c69e6",
+      "source_label": "ClinicalChunk",
+      "target_id": "symptom:lower-ureteric-stones-may-also",
+      "target_label": "Symptom",
+      "document_id": "ICMR_STW_renal-ureteric-stones_9dd7b7d3",
+      "guideline_title": "Renal & Ureteric Stones",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_renal-ureteric-stones_9dd7b7d3",
+        "guideline_title": "Renal & Ureteric Stones",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Lower ureteric stones may also"
+      },
+      "source_text": "• Lower ureteric stones may also"
+    },
+    {
+      "id": "32a4d90af87aa567acaa9690c2dcb5b95b14245b05e6d460aac70a717c41c93d",
+      "type": "HAS_SYMPTOM",
+      "source_id": "disease:renal-and-ureteric-stones",
+      "source_label": "Disease",
+      "target_id": "symptom:lower-ureteric-stones-may-also",
+      "target_label": "Symptom",
+      "document_id": "ICMR_STW_renal-ureteric-stones_9dd7b7d3",
+      "guideline_title": "Renal & Ureteric Stones",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_renal-ureteric-stones_9dd7b7d3",
+        "guideline_title": "Renal & Ureteric Stones",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Lower ureteric stones may also"
+      },
+      "source_text": "• Lower ureteric stones may also"
+    },
+    {
+      "id": "55dc407152e3f282de5eaf57e550c7a24358faff0122dc2bd7ea00a461d551e8",
+      "type": "SUPPORTED_BY",
+      "source_id": "symptom:colics-may-be-associated-with",
+      "source_label": "Symptom",
+      "target_id": "clinicalchunk:e44ab2117682cb98987c69e6",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_renal-ureteric-stones_9dd7b7d3",
+      "guideline_title": "Renal & Ureteric Stones",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_renal-ureteric-stones_9dd7b7d3",
+        "guideline_title": "Renal & Ureteric Stones",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Colics may be associated with"
+      },
+      "source_text": "• Colics may be associated with"
+    },
+    {
+      "id": "3cdc02160de22be65b4f34f26b08bafde33961cce606164a06ae159caa9a3b88",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:e44ab2117682cb98987c69e6",
+      "source_label": "ClinicalChunk",
+      "target_id": "symptom:colics-may-be-associated-with",
+      "target_label": "Symptom",
+      "document_id": "ICMR_STW_renal-ureteric-stones_9dd7b7d3",
+      "guideline_title": "Renal & Ureteric Stones",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_renal-ureteric-stones_9dd7b7d3",
+        "guideline_title": "Renal & Ureteric Stones",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Colics may be associated with"
+      },
+      "source_text": "• Colics may be associated with"
+    },
+    {
+      "id": "b6b26ba7df1db217259a4711315813a48da6438a6ba9b7427ed7d7466c78fb89",
+      "type": "HAS_SYMPTOM",
+      "source_id": "disease:renal-and-ureteric-stones",
+      "source_label": "Disease",
+      "target_id": "symptom:colics-may-be-associated-with",
+      "target_label": "Symptom",
+      "document_id": "ICMR_STW_renal-ureteric-stones_9dd7b7d3",
+      "guideline_title": "Renal & Ureteric Stones",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_renal-ureteric-stones_9dd7b7d3",
+        "guideline_title": "Renal & Ureteric Stones",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Colics may be associated with"
+      },
+      "source_text": "• Colics may be associated with"
+    },
+    {
+      "id": "96d099cddda5c002da118f500dc807770a3fef7c1b53a868a2b2115f2eeff15e",
+      "type": "SUPPORTED_BY",
+      "source_id": "symptom:vomiting",
+      "source_label": "Symptom",
+      "target_id": "clinicalchunk:e44ab2117682cb98987c69e6",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_renal-ureteric-stones_9dd7b7d3",
+      "guideline_title": "Renal & Ureteric Stones",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_renal-ureteric-stones_9dd7b7d3",
+        "guideline_title": "Renal & Ureteric Stones",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "nausea and vomiting"
+      },
+      "source_text": "nausea and vomiting"
+    },
+    {
+      "id": "d18a80819d9413e7ac0226b4825a9e1d507b903755d9969b4fede26b8ed346b0",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:e44ab2117682cb98987c69e6",
+      "source_label": "ClinicalChunk",
+      "target_id": "symptom:vomiting",
+      "target_label": "Symptom",
+      "document_id": "ICMR_STW_renal-ureteric-stones_9dd7b7d3",
+      "guideline_title": "Renal & Ureteric Stones",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_renal-ureteric-stones_9dd7b7d3",
+        "guideline_title": "Renal & Ureteric Stones",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "nausea and vomiting"
+      },
+      "source_text": "nausea and vomiting"
+    },
+    {
+      "id": "b166a85aa83baa17656cab15a1d36800eeb3cb436c77a49c534c2796a10e2ee1",
+      "type": "HAS_SYMPTOM",
+      "source_id": "disease:renal-and-ureteric-stones",
+      "source_label": "Disease",
+      "target_id": "symptom:vomiting",
+      "target_label": "Symptom",
+      "document_id": "ICMR_STW_renal-ureteric-stones_9dd7b7d3",
+      "guideline_title": "Renal & Ureteric Stones",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_renal-ureteric-stones_9dd7b7d3",
+        "guideline_title": "Renal & Ureteric Stones",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "nausea and vomiting"
+      },
+      "source_text": "nausea and vomiting"
+    },
+    {
+      "id": "63270f2fc220d073197bb41a0529cdae52238023eda1f77faae9d9fdbb10cb55",
+      "type": "SUPPORTED_BY",
+      "source_id": "symptom:nausea",
+      "source_label": "Symptom",
+      "target_id": "clinicalchunk:e44ab2117682cb98987c69e6",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_renal-ureteric-stones_9dd7b7d3",
+      "guideline_title": "Renal & Ureteric Stones",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_renal-ureteric-stones_9dd7b7d3",
+        "guideline_title": "Renal & Ureteric Stones",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "nausea and vomiting"
+      },
+      "source_text": "nausea and vomiting"
+    },
+    {
+      "id": "aaae009068292dc67330236788d1b72e0d413afbd78d8eabac215af173ee1530",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:e44ab2117682cb98987c69e6",
+      "source_label": "ClinicalChunk",
+      "target_id": "symptom:nausea",
+      "target_label": "Symptom",
+      "document_id": "ICMR_STW_renal-ureteric-stones_9dd7b7d3",
+      "guideline_title": "Renal & Ureteric Stones",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_renal-ureteric-stones_9dd7b7d3",
+        "guideline_title": "Renal & Ureteric Stones",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "nausea and vomiting"
+      },
+      "source_text": "nausea and vomiting"
+    },
+    {
+      "id": "c7623b19844d3a736f50666c48d6e4616324e3d97d4878fcca2c49b320d9715e",
+      "type": "HAS_SYMPTOM",
+      "source_id": "disease:renal-and-ureteric-stones",
+      "source_label": "Disease",
+      "target_id": "symptom:nausea",
+      "target_label": "Symptom",
+      "document_id": "ICMR_STW_renal-ureteric-stones_9dd7b7d3",
+      "guideline_title": "Renal & Ureteric Stones",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_renal-ureteric-stones_9dd7b7d3",
+        "guideline_title": "Renal & Ureteric Stones",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "nausea and vomiting"
+      },
+      "source_text": "nausea and vomiting"
+    },
+    {
+      "id": "4dbea81850f89b1b654106dfe5407adb5fab228453192fdcdbf57d5a5f329d60",
+      "type": "SUPPORTED_BY",
+      "source_id": "symptom:can-present-as-anuria-in-bilateral",
+      "source_label": "Symptom",
+      "target_id": "clinicalchunk:e44ab2117682cb98987c69e6",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_renal-ureteric-stones_9dd7b7d3",
+      "guideline_title": "Renal & Ureteric Stones",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_renal-ureteric-stones_9dd7b7d3",
+        "guideline_title": "Renal & Ureteric Stones",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Can present as anuria in bilateral"
+      },
+      "source_text": "• Can present as anuria in bilateral"
+    },
+    {
+      "id": "3687bcb336ae1fefcfef77c0d9de0d53890c25c45c52175c27040a6aec63f261",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:e44ab2117682cb98987c69e6",
+      "source_label": "ClinicalChunk",
+      "target_id": "symptom:can-present-as-anuria-in-bilateral",
+      "target_label": "Symptom",
+      "document_id": "ICMR_STW_renal-ureteric-stones_9dd7b7d3",
+      "guideline_title": "Renal & Ureteric Stones",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_renal-ureteric-stones_9dd7b7d3",
+        "guideline_title": "Renal & Ureteric Stones",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Can present as anuria in bilateral"
+      },
+      "source_text": "• Can present as anuria in bilateral"
+    },
+    {
+      "id": "9f07a780eeb4a5cfa4b2d2ce3bf1531ef45040152ed2b03eb57ad4829b744b3e",
+      "type": "HAS_SYMPTOM",
+      "source_id": "disease:renal-and-ureteric-stones",
+      "source_label": "Disease",
+      "target_id": "symptom:can-present-as-anuria-in-bilateral",
+      "target_label": "Symptom",
+      "document_id": "ICMR_STW_renal-ureteric-stones_9dd7b7d3",
+      "guideline_title": "Renal & Ureteric Stones",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_renal-ureteric-stones_9dd7b7d3",
+        "guideline_title": "Renal & Ureteric Stones",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Can present as anuria in bilateral"
+      },
+      "source_text": "• Can present as anuria in bilateral"
+    },
+    {
+      "id": "092d51b73c16e6bfd2872b6d9e081ad10be48fcac405ae340e5a98427548e6da",
+      "type": "SUPPORTED_BY",
+      "source_id": "diagnostictest:vilapurathu",
+      "source_label": "DiagnosticTest",
+      "target_id": "clinicalchunk:2167006772678f72405dfd95",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_renal-ureteric-stones_9dd7b7d3",
+      "guideline_title": "Renal & Ureteric Stones",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_renal-ureteric-stones_9dd7b7d3",
+        "guideline_title": "Renal & Ureteric Stones",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "1. Vilapurathu, Jobin Kunjumona,*; Carlmana, Camila A.a; Francisa, Dilnaa; Varghesea, Siballaa. A comprehensive investigation of the prevalence and risk factors associated with renal"
+      },
+      "source_text": "1. Vilapurathu, Jobin Kunjumona,*; Carlmana, Camila A.a; Francisa, Dilnaa; Varghesea, Siballaa. A comprehensive investigation of the prevalence and risk factors associated with renal"
+    },
+    {
+      "id": "a4e50862589a9efbcc27d6e9688e354f0f0527deafd201b83ec3a1b40b7bda55",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:2167006772678f72405dfd95",
+      "source_label": "ClinicalChunk",
+      "target_id": "diagnostictest:vilapurathu",
+      "target_label": "DiagnosticTest",
+      "document_id": "ICMR_STW_renal-ureteric-stones_9dd7b7d3",
+      "guideline_title": "Renal & Ureteric Stones",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_renal-ureteric-stones_9dd7b7d3",
+        "guideline_title": "Renal & Ureteric Stones",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "1. Vilapurathu, Jobin Kunjumona,*; Carlmana, Camila A.a; Francisa, Dilnaa; Varghesea, Siballaa. A comprehensive investigation of the prevalence and risk factors associated with renal"
+      },
+      "source_text": "1. Vilapurathu, Jobin Kunjumona,*; Carlmana, Camila A.a; Francisa, Dilnaa; Varghesea, Siballaa. A comprehensive investigation of the prevalence and risk factors associated with renal"
+    },
+    {
+      "id": "db87066ef194e799fe3bbbb6a9dfc1d2f839ef7c5fde9892d94d3a57cc9e80ad",
+      "type": "REQUIRES_TEST",
+      "source_id": "disease:renal-and-ureteric-stones",
+      "source_label": "Disease",
+      "target_id": "diagnostictest:vilapurathu",
+      "target_label": "DiagnosticTest",
+      "document_id": "ICMR_STW_renal-ureteric-stones_9dd7b7d3",
+      "guideline_title": "Renal & Ureteric Stones",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_renal-ureteric-stones_9dd7b7d3",
+        "guideline_title": "Renal & Ureteric Stones",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "1. Vilapurathu, Jobin Kunjumona,*; Carlmana, Camila A.a; Francisa, Dilnaa; Varghesea, Siballaa. A comprehensive investigation of the prevalence and risk factors associated with renal"
+      },
+      "source_text": "1. Vilapurathu, Jobin Kunjumona,*; Carlmana, Camila A.a; Francisa, Dilnaa; Varghesea, Siballaa. A comprehensive investigation of the prevalence and risk factors associated with renal"
+    },
+    {
+      "id": "9f96466b96579f4f18bc58ff1331b835ca380839aa224a3860f7d121c8ef8b00",
+      "type": "SUPPORTED_BY",
+      "source_id": "diagnostictest:jobin-kunjumona",
+      "source_label": "DiagnosticTest",
+      "target_id": "clinicalchunk:2167006772678f72405dfd95",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_renal-ureteric-stones_9dd7b7d3",
+      "guideline_title": "Renal & Ureteric Stones",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_renal-ureteric-stones_9dd7b7d3",
+        "guideline_title": "Renal & Ureteric Stones",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "1. Vilapurathu, Jobin Kunjumona,*; Carlmana, Camila A.a; Francisa, Dilnaa; Varghesea, Siballaa. A comprehensive investigation of the prevalence and risk factors associated with renal"
+      },
+      "source_text": "1. Vilapurathu, Jobin Kunjumona,*; Carlmana, Camila A.a; Francisa, Dilnaa; Varghesea, Siballaa. A comprehensive investigation of the prevalence and risk factors associated with renal"
+    },
+    {
+      "id": "643f7026138ce3b7c58e2506252fbb59cfb55c6b60f2f482311062f7bbd7916d",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:2167006772678f72405dfd95",
+      "source_label": "ClinicalChunk",
+      "target_id": "diagnostictest:jobin-kunjumona",
+      "target_label": "DiagnosticTest",
+      "document_id": "ICMR_STW_renal-ureteric-stones_9dd7b7d3",
+      "guideline_title": "Renal & Ureteric Stones",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_renal-ureteric-stones_9dd7b7d3",
+        "guideline_title": "Renal & Ureteric Stones",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "1. Vilapurathu, Jobin Kunjumona,*; Carlmana, Camila A.a; Francisa, Dilnaa; Varghesea, Siballaa. A comprehensive investigation of the prevalence and risk factors associated with renal"
+      },
+      "source_text": "1. Vilapurathu, Jobin Kunjumona,*; Carlmana, Camila A.a; Francisa, Dilnaa; Varghesea, Siballaa. A comprehensive investigation of the prevalence and risk factors associated with renal"
+    },
+    {
+      "id": "3fad843c72b49fbb73b68e413ab30065fc3813c70147e60972920bd698a0598a",
+      "type": "REQUIRES_TEST",
+      "source_id": "disease:renal-and-ureteric-stones",
+      "source_label": "Disease",
+      "target_id": "diagnostictest:jobin-kunjumona",
+      "target_label": "DiagnosticTest",
+      "document_id": "ICMR_STW_renal-ureteric-stones_9dd7b7d3",
+      "guideline_title": "Renal & Ureteric Stones",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_renal-ureteric-stones_9dd7b7d3",
+        "guideline_title": "Renal & Ureteric Stones",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "1. Vilapurathu, Jobin Kunjumona,*; Carlmana, Camila A.a; Francisa, Dilnaa; Varghesea, Siballaa. A comprehensive investigation of the prevalence and risk factors associated with renal"
+      },
+      "source_text": "1. Vilapurathu, Jobin Kunjumona,*; Carlmana, Camila A.a; Francisa, Dilnaa; Varghesea, Siballaa. A comprehensive investigation of the prevalence and risk factors associated with renal"
+    },
+    {
+      "id": "0db4c18304bc1d27b68476786fdd5aac2fd1b686caded1ec3e964b4de7d68c57",
+      "type": "SUPPORTED_BY",
+      "source_id": "diagnostictest:carlmana",
+      "source_label": "DiagnosticTest",
+      "target_id": "clinicalchunk:2167006772678f72405dfd95",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_renal-ureteric-stones_9dd7b7d3",
+      "guideline_title": "Renal & Ureteric Stones",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_renal-ureteric-stones_9dd7b7d3",
+        "guideline_title": "Renal & Ureteric Stones",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "1. Vilapurathu, Jobin Kunjumona,*; Carlmana, Camila A.a; Francisa, Dilnaa; Varghesea, Siballaa. A comprehensive investigation of the prevalence and risk factors associated with renal"
+      },
+      "source_text": "1. Vilapurathu, Jobin Kunjumona,*; Carlmana, Camila A.a; Francisa, Dilnaa; Varghesea, Siballaa. A comprehensive investigation of the prevalence and risk factors associated with renal"
+    },
+    {
+      "id": "e2838ce067330b793c61aa2a1da3d19281db4a8de9470202eef63053ea242eeb",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:2167006772678f72405dfd95",
+      "source_label": "ClinicalChunk",
+      "target_id": "diagnostictest:carlmana",
+      "target_label": "DiagnosticTest",
+      "document_id": "ICMR_STW_renal-ureteric-stones_9dd7b7d3",
+      "guideline_title": "Renal & Ureteric Stones",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_renal-ureteric-stones_9dd7b7d3",
+        "guideline_title": "Renal & Ureteric Stones",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "1. Vilapurathu, Jobin Kunjumona,*; Carlmana, Camila A.a; Francisa, Dilnaa; Varghesea, Siballaa. A comprehensive investigation of the prevalence and risk factors associated with renal"
+      },
+      "source_text": "1. Vilapurathu, Jobin Kunjumona,*; Carlmana, Camila A.a; Francisa, Dilnaa; Varghesea, Siballaa. A comprehensive investigation of the prevalence and risk factors associated with renal"
+    },
+    {
+      "id": "e2cce432a62a1e8bf3797d6d14196370540f7cb30f1c8a324b412f9848b3859c",
+      "type": "REQUIRES_TEST",
+      "source_id": "disease:renal-and-ureteric-stones",
+      "source_label": "Disease",
+      "target_id": "diagnostictest:carlmana",
+      "target_label": "DiagnosticTest",
+      "document_id": "ICMR_STW_renal-ureteric-stones_9dd7b7d3",
+      "guideline_title": "Renal & Ureteric Stones",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_renal-ureteric-stones_9dd7b7d3",
+        "guideline_title": "Renal & Ureteric Stones",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "1. Vilapurathu, Jobin Kunjumona,*; Carlmana, Camila A.a; Francisa, Dilnaa; Varghesea, Siballaa. A comprehensive investigation of the prevalence and risk factors associated with renal"
+      },
+      "source_text": "1. Vilapurathu, Jobin Kunjumona,*; Carlmana, Camila A.a; Francisa, Dilnaa; Varghesea, Siballaa. A comprehensive investigation of the prevalence and risk factors associated with renal"
+    },
+    {
+      "id": "d42eb684a45ca32ac78dc693efbfda1f8e00db60a2cdb544d152b81fef0e8bf4",
+      "type": "SUPPORTED_BY",
+      "source_id": "diagnostictest:camila-a-a",
+      "source_label": "DiagnosticTest",
+      "target_id": "clinicalchunk:2167006772678f72405dfd95",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_renal-ureteric-stones_9dd7b7d3",
+      "guideline_title": "Renal & Ureteric Stones",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_renal-ureteric-stones_9dd7b7d3",
+        "guideline_title": "Renal & Ureteric Stones",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "1. Vilapurathu, Jobin Kunjumona,*; Carlmana, Camila A.a; Francisa, Dilnaa; Varghesea, Siballaa. A comprehensive investigation of the prevalence and risk factors associated with renal"
+      },
+      "source_text": "1. Vilapurathu, Jobin Kunjumona,*; Carlmana, Camila A.a; Francisa, Dilnaa; Varghesea, Siballaa. A comprehensive investigation of the prevalence and risk factors associated with renal"
+    },
+    {
+      "id": "35c122b9e373e927501dd4c656ef7c2a24d3dc5b165b29fb7d11a34926d3e21c",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:2167006772678f72405dfd95",
+      "source_label": "ClinicalChunk",
+      "target_id": "diagnostictest:camila-a-a",
+      "target_label": "DiagnosticTest",
+      "document_id": "ICMR_STW_renal-ureteric-stones_9dd7b7d3",
+      "guideline_title": "Renal & Ureteric Stones",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_renal-ureteric-stones_9dd7b7d3",
+        "guideline_title": "Renal & Ureteric Stones",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "1. Vilapurathu, Jobin Kunjumona,*; Carlmana, Camila A.a; Francisa, Dilnaa; Varghesea, Siballaa. A comprehensive investigation of the prevalence and risk factors associated with renal"
+      },
+      "source_text": "1. Vilapurathu, Jobin Kunjumona,*; Carlmana, Camila A.a; Francisa, Dilnaa; Varghesea, Siballaa. A comprehensive investigation of the prevalence and risk factors associated with renal"
+    },
+    {
+      "id": "c117d0c90dd1b61afe9084623a43f9471216e3ba2530e31060a42fcd1ddcae18",
+      "type": "REQUIRES_TEST",
+      "source_id": "disease:renal-and-ureteric-stones",
+      "source_label": "Disease",
+      "target_id": "diagnostictest:camila-a-a",
+      "target_label": "DiagnosticTest",
+      "document_id": "ICMR_STW_renal-ureteric-stones_9dd7b7d3",
+      "guideline_title": "Renal & Ureteric Stones",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_renal-ureteric-stones_9dd7b7d3",
+        "guideline_title": "Renal & Ureteric Stones",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "1. Vilapurathu, Jobin Kunjumona,*; Carlmana, Camila A.a; Francisa, Dilnaa; Varghesea, Siballaa. A comprehensive investigation of the prevalence and risk factors associated with renal"
+      },
+      "source_text": "1. Vilapurathu, Jobin Kunjumona,*; Carlmana, Camila A.a; Francisa, Dilnaa; Varghesea, Siballaa. A comprehensive investigation of the prevalence and risk factors associated with renal"
+    },
+    {
+      "id": "1c5de802deee9f7fbff1461f966b70bb1d25ff88a34a25e454afd8c7ae9920e4",
+      "type": "SUPPORTED_BY",
+      "source_id": "diagnostictest:francisa",
+      "source_label": "DiagnosticTest",
+      "target_id": "clinicalchunk:2167006772678f72405dfd95",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_renal-ureteric-stones_9dd7b7d3",
+      "guideline_title": "Renal & Ureteric Stones",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_renal-ureteric-stones_9dd7b7d3",
+        "guideline_title": "Renal & Ureteric Stones",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "1. Vilapurathu, Jobin Kunjumona,*; Carlmana, Camila A.a; Francisa, Dilnaa; Varghesea, Siballaa. A comprehensive investigation of the prevalence and risk factors associated with renal"
+      },
+      "source_text": "1. Vilapurathu, Jobin Kunjumona,*; Carlmana, Camila A.a; Francisa, Dilnaa; Varghesea, Siballaa. A comprehensive investigation of the prevalence and risk factors associated with renal"
+    },
+    {
+      "id": "d2039107ceef6854bce648a99f29575817c4ce650e4f63885ae543f396ca0a7f",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:2167006772678f72405dfd95",
+      "source_label": "ClinicalChunk",
+      "target_id": "diagnostictest:francisa",
+      "target_label": "DiagnosticTest",
+      "document_id": "ICMR_STW_renal-ureteric-stones_9dd7b7d3",
+      "guideline_title": "Renal & Ureteric Stones",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_renal-ureteric-stones_9dd7b7d3",
+        "guideline_title": "Renal & Ureteric Stones",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "1. Vilapurathu, Jobin Kunjumona,*; Carlmana, Camila A.a; Francisa, Dilnaa; Varghesea, Siballaa. A comprehensive investigation of the prevalence and risk factors associated with renal"
+      },
+      "source_text": "1. Vilapurathu, Jobin Kunjumona,*; Carlmana, Camila A.a; Francisa, Dilnaa; Varghesea, Siballaa. A comprehensive investigation of the prevalence and risk factors associated with renal"
+    },
+    {
+      "id": "f5ba02737b9b48d5d5c90964969470ca717bda2b4972537c450fd9f6e0ff114b",
+      "type": "REQUIRES_TEST",
+      "source_id": "disease:renal-and-ureteric-stones",
+      "source_label": "Disease",
+      "target_id": "diagnostictest:francisa",
+      "target_label": "DiagnosticTest",
+      "document_id": "ICMR_STW_renal-ureteric-stones_9dd7b7d3",
+      "guideline_title": "Renal & Ureteric Stones",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_renal-ureteric-stones_9dd7b7d3",
+        "guideline_title": "Renal & Ureteric Stones",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "1. Vilapurathu, Jobin Kunjumona,*; Carlmana, Camila A.a; Francisa, Dilnaa; Varghesea, Siballaa. A comprehensive investigation of the prevalence and risk factors associated with renal"
+      },
+      "source_text": "1. Vilapurathu, Jobin Kunjumona,*; Carlmana, Camila A.a; Francisa, Dilnaa; Varghesea, Siballaa. A comprehensive investigation of the prevalence and risk factors associated with renal"
+    },
+    {
+      "id": "e6eae4b416c44a8df10213a15fc3787aa6f60e39732adce80e4c9b8bcf9f26d9",
+      "type": "SUPPORTED_BY",
+      "source_id": "diagnostictest:dilnaa",
+      "source_label": "DiagnosticTest",
+      "target_id": "clinicalchunk:2167006772678f72405dfd95",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_renal-ureteric-stones_9dd7b7d3",
+      "guideline_title": "Renal & Ureteric Stones",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_renal-ureteric-stones_9dd7b7d3",
+        "guideline_title": "Renal & Ureteric Stones",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "1. Vilapurathu, Jobin Kunjumona,*; Carlmana, Camila A.a; Francisa, Dilnaa; Varghesea, Siballaa. A comprehensive investigation of the prevalence and risk factors associated with renal"
+      },
+      "source_text": "1. Vilapurathu, Jobin Kunjumona,*; Carlmana, Camila A.a; Francisa, Dilnaa; Varghesea, Siballaa. A comprehensive investigation of the prevalence and risk factors associated with renal"
+    },
+    {
+      "id": "898aa5c42de51219aa30f2f8fed1bc884c627e8ce882a1b0b3e8f9394cd3a76e",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:2167006772678f72405dfd95",
+      "source_label": "ClinicalChunk",
+      "target_id": "diagnostictest:dilnaa",
+      "target_label": "DiagnosticTest",
+      "document_id": "ICMR_STW_renal-ureteric-stones_9dd7b7d3",
+      "guideline_title": "Renal & Ureteric Stones",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_renal-ureteric-stones_9dd7b7d3",
+        "guideline_title": "Renal & Ureteric Stones",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "1. Vilapurathu, Jobin Kunjumona,*; Carlmana, Camila A.a; Francisa, Dilnaa; Varghesea, Siballaa. A comprehensive investigation of the prevalence and risk factors associated with renal"
+      },
+      "source_text": "1. Vilapurathu, Jobin Kunjumona,*; Carlmana, Camila A.a; Francisa, Dilnaa; Varghesea, Siballaa. A comprehensive investigation of the prevalence and risk factors associated with renal"
+    },
+    {
+      "id": "9de719c717d92ec297bb708de52130ff09152d28dab633eed08450fe79e55389",
+      "type": "REQUIRES_TEST",
+      "source_id": "disease:renal-and-ureteric-stones",
+      "source_label": "Disease",
+      "target_id": "diagnostictest:dilnaa",
+      "target_label": "DiagnosticTest",
+      "document_id": "ICMR_STW_renal-ureteric-stones_9dd7b7d3",
+      "guideline_title": "Renal & Ureteric Stones",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_renal-ureteric-stones_9dd7b7d3",
+        "guideline_title": "Renal & Ureteric Stones",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "1. Vilapurathu, Jobin Kunjumona,*; Carlmana, Camila A.a; Francisa, Dilnaa; Varghesea, Siballaa. A comprehensive investigation of the prevalence and risk factors associated with renal"
+      },
+      "source_text": "1. Vilapurathu, Jobin Kunjumona,*; Carlmana, Camila A.a; Francisa, Dilnaa; Varghesea, Siballaa. A comprehensive investigation of the prevalence and risk factors associated with renal"
+    },
+    {
+      "id": "93a7fd124f27ed1f098f01c8c2694476fb1890944cc2117954b171923de8edc3",
+      "type": "SUPPORTED_BY",
+      "source_id": "diagnostictest:varghesea",
+      "source_label": "DiagnosticTest",
+      "target_id": "clinicalchunk:2167006772678f72405dfd95",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_renal-ureteric-stones_9dd7b7d3",
+      "guideline_title": "Renal & Ureteric Stones",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_renal-ureteric-stones_9dd7b7d3",
+        "guideline_title": "Renal & Ureteric Stones",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "1. Vilapurathu, Jobin Kunjumona,*; Carlmana, Camila A.a; Francisa, Dilnaa; Varghesea, Siballaa. A comprehensive investigation of the prevalence and risk factors associated with renal"
+      },
+      "source_text": "1. Vilapurathu, Jobin Kunjumona,*; Carlmana, Camila A.a; Francisa, Dilnaa; Varghesea, Siballaa. A comprehensive investigation of the prevalence and risk factors associated with renal"
+    },
+    {
+      "id": "0d5d5c7456edb7afa9fbd7438819d99a0999b94f3a3d48230d5d8ecefd8f35e3",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:2167006772678f72405dfd95",
+      "source_label": "ClinicalChunk",
+      "target_id": "diagnostictest:varghesea",
+      "target_label": "DiagnosticTest",
+      "document_id": "ICMR_STW_renal-ureteric-stones_9dd7b7d3",
+      "guideline_title": "Renal & Ureteric Stones",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_renal-ureteric-stones_9dd7b7d3",
+        "guideline_title": "Renal & Ureteric Stones",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "1. Vilapurathu, Jobin Kunjumona,*; Carlmana, Camila A.a; Francisa, Dilnaa; Varghesea, Siballaa. A comprehensive investigation of the prevalence and risk factors associated with renal"
+      },
+      "source_text": "1. Vilapurathu, Jobin Kunjumona,*; Carlmana, Camila A.a; Francisa, Dilnaa; Varghesea, Siballaa. A comprehensive investigation of the prevalence and risk factors associated with renal"
+    },
+    {
+      "id": "421da69bd56e067a8d064e36b0c00a52dfc195e3770acdec0c370ed36d81f816",
+      "type": "REQUIRES_TEST",
+      "source_id": "disease:renal-and-ureteric-stones",
+      "source_label": "Disease",
+      "target_id": "diagnostictest:varghesea",
+      "target_label": "DiagnosticTest",
+      "document_id": "ICMR_STW_renal-ureteric-stones_9dd7b7d3",
+      "guideline_title": "Renal & Ureteric Stones",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_renal-ureteric-stones_9dd7b7d3",
+        "guideline_title": "Renal & Ureteric Stones",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "1. Vilapurathu, Jobin Kunjumona,*; Carlmana, Camila A.a; Francisa, Dilnaa; Varghesea, Siballaa. A comprehensive investigation of the prevalence and risk factors associated with renal"
+      },
+      "source_text": "1. Vilapurathu, Jobin Kunjumona,*; Carlmana, Camila A.a; Francisa, Dilnaa; Varghesea, Siballaa. A comprehensive investigation of the prevalence and risk factors associated with renal"
+    },
+    {
+      "id": "a2099476799b483dc2e402cd89e37b17b675e7c2fec69c73b84ed31b22e0de5d",
+      "type": "SUPPORTED_BY",
+      "source_id": "diagnostictest:siballaa-a-comprehensive-investigation-of-the-prevalence-and-risk-factors-associated-with-renal",
+      "source_label": "DiagnosticTest",
+      "target_id": "clinicalchunk:2167006772678f72405dfd95",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_renal-ureteric-stones_9dd7b7d3",
+      "guideline_title": "Renal & Ureteric Stones",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_renal-ureteric-stones_9dd7b7d3",
+        "guideline_title": "Renal & Ureteric Stones",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "1. Vilapurathu, Jobin Kunjumona,*; Carlmana, Camila A.a; Francisa, Dilnaa; Varghesea, Siballaa. A comprehensive investigation of the prevalence and risk factors associated with renal"
+      },
+      "source_text": "1. Vilapurathu, Jobin Kunjumona,*; Carlmana, Camila A.a; Francisa, Dilnaa; Varghesea, Siballaa. A comprehensive investigation of the prevalence and risk factors associated with renal"
+    },
+    {
+      "id": "bc980b8fc564469d5740386e416277aecd8187e8b646cf9ca061c787a814a6b7",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:2167006772678f72405dfd95",
+      "source_label": "ClinicalChunk",
+      "target_id": "diagnostictest:siballaa-a-comprehensive-investigation-of-the-prevalence-and-risk-factors-associated-with-renal",
+      "target_label": "DiagnosticTest",
+      "document_id": "ICMR_STW_renal-ureteric-stones_9dd7b7d3",
+      "guideline_title": "Renal & Ureteric Stones",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_renal-ureteric-stones_9dd7b7d3",
+        "guideline_title": "Renal & Ureteric Stones",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "1. Vilapurathu, Jobin Kunjumona,*; Carlmana, Camila A.a; Francisa, Dilnaa; Varghesea, Siballaa. A comprehensive investigation of the prevalence and risk factors associated with renal"
+      },
+      "source_text": "1. Vilapurathu, Jobin Kunjumona,*; Carlmana, Camila A.a; Francisa, Dilnaa; Varghesea, Siballaa. A comprehensive investigation of the prevalence and risk factors associated with renal"
+    },
+    {
+      "id": "9597f53dc41f4c6c3f075eb374bdf6e87af32f529856f92dc0553d21377c6d4f",
+      "type": "REQUIRES_TEST",
+      "source_id": "disease:renal-and-ureteric-stones",
+      "source_label": "Disease",
+      "target_id": "diagnostictest:siballaa-a-comprehensive-investigation-of-the-prevalence-and-risk-factors-associated-with-renal",
+      "target_label": "DiagnosticTest",
+      "document_id": "ICMR_STW_renal-ureteric-stones_9dd7b7d3",
+      "guideline_title": "Renal & Ureteric Stones",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_renal-ureteric-stones_9dd7b7d3",
+        "guideline_title": "Renal & Ureteric Stones",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "1. Vilapurathu, Jobin Kunjumona,*; Carlmana, Camila A.a; Francisa, Dilnaa; Varghesea, Siballaa. A comprehensive investigation of the prevalence and risk factors associated with renal"
+      },
+      "source_text": "1. Vilapurathu, Jobin Kunjumona,*; Carlmana, Camila A.a; Francisa, Dilnaa; Varghesea, Siballaa. A comprehensive investigation of the prevalence and risk factors associated with renal"
+    },
+    {
+      "id": "18bfaf7c629fd5abf181c0c06ea929c8567b1936abdda0ad5a32a102d940100b",
+      "type": "SUPPORTED_BY",
+      "source_id": "diagnostictest:leslie-sw",
+      "source_label": "DiagnosticTest",
+      "target_id": "clinicalchunk:2167006772678f72405dfd95",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_renal-ureteric-stones_9dd7b7d3",
+      "guideline_title": "Renal & Ureteric Stones",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_renal-ureteric-stones_9dd7b7d3",
+        "guideline_title": "Renal & Ureteric Stones",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "2. Leslie SW, Sajjad H, Murphy PB. Renal Calculi, Nephrolithiasis. [Updated 2024 Apr 20]. In: StatPearls [Internet]. Treasure Island (FL): StatPearls Publishing; 2025 Jan-. Available from:"
+      },
+      "source_text": "2. Leslie SW, Sajjad H, Murphy PB. Renal Calculi, Nephrolithiasis. [Updated 2024 Apr 20]. In: StatPearls [Internet]. Treasure Island (FL): StatPearls Publishing; 2025 Jan-. Available from:"
+    },
+    {
+      "id": "6d1c2a2f5fc2cb22fbb7aea699b5c9e0bcbc11da76be19e5d2c3e89988444473",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:2167006772678f72405dfd95",
+      "source_label": "ClinicalChunk",
+      "target_id": "diagnostictest:leslie-sw",
+      "target_label": "DiagnosticTest",
+      "document_id": "ICMR_STW_renal-ureteric-stones_9dd7b7d3",
+      "guideline_title": "Renal & Ureteric Stones",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_renal-ureteric-stones_9dd7b7d3",
+        "guideline_title": "Renal & Ureteric Stones",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "2. Leslie SW, Sajjad H, Murphy PB. Renal Calculi, Nephrolithiasis. [Updated 2024 Apr 20]. In: StatPearls [Internet]. Treasure Island (FL): StatPearls Publishing; 2025 Jan-. Available from:"
+      },
+      "source_text": "2. Leslie SW, Sajjad H, Murphy PB. Renal Calculi, Nephrolithiasis. [Updated 2024 Apr 20]. In: StatPearls [Internet]. Treasure Island (FL): StatPearls Publishing; 2025 Jan-. Available from:"
+    },
+    {
+      "id": "098c13824c5010596edb80b143324b3d872d57dfb0c952a7ba9b242a74a333f6",
+      "type": "REQUIRES_TEST",
+      "source_id": "disease:renal-and-ureteric-stones",
+      "source_label": "Disease",
+      "target_id": "diagnostictest:leslie-sw",
+      "target_label": "DiagnosticTest",
+      "document_id": "ICMR_STW_renal-ureteric-stones_9dd7b7d3",
+      "guideline_title": "Renal & Ureteric Stones",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_renal-ureteric-stones_9dd7b7d3",
+        "guideline_title": "Renal & Ureteric Stones",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "2. Leslie SW, Sajjad H, Murphy PB. Renal Calculi, Nephrolithiasis. [Updated 2024 Apr 20]. In: StatPearls [Internet]. Treasure Island (FL): StatPearls Publishing; 2025 Jan-. Available from:"
+      },
+      "source_text": "2. Leslie SW, Sajjad H, Murphy PB. Renal Calculi, Nephrolithiasis. [Updated 2024 Apr 20]. In: StatPearls [Internet]. Treasure Island (FL): StatPearls Publishing; 2025 Jan-. Available from:"
+    },
+    {
+      "id": "618265c8b91f5540fbbac9c78cd33460f5d3c15ef2d9c1861743544b97c0e8ec",
+      "type": "SUPPORTED_BY",
+      "source_id": "diagnostictest:sajjad-h",
+      "source_label": "DiagnosticTest",
+      "target_id": "clinicalchunk:2167006772678f72405dfd95",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_renal-ureteric-stones_9dd7b7d3",
+      "guideline_title": "Renal & Ureteric Stones",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_renal-ureteric-stones_9dd7b7d3",
+        "guideline_title": "Renal & Ureteric Stones",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "2. Leslie SW, Sajjad H, Murphy PB. Renal Calculi, Nephrolithiasis. [Updated 2024 Apr 20]. In: StatPearls [Internet]. Treasure Island (FL): StatPearls Publishing; 2025 Jan-. Available from:"
+      },
+      "source_text": "2. Leslie SW, Sajjad H, Murphy PB. Renal Calculi, Nephrolithiasis. [Updated 2024 Apr 20]. In: StatPearls [Internet]. Treasure Island (FL): StatPearls Publishing; 2025 Jan-. Available from:"
+    },
+    {
+      "id": "f67be155f126d873be035a72fb3301de6fcb626aaf607bb973bd17a9ecd76ee8",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:2167006772678f72405dfd95",
+      "source_label": "ClinicalChunk",
+      "target_id": "diagnostictest:sajjad-h",
+      "target_label": "DiagnosticTest",
+      "document_id": "ICMR_STW_renal-ureteric-stones_9dd7b7d3",
+      "guideline_title": "Renal & Ureteric Stones",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_renal-ureteric-stones_9dd7b7d3",
+        "guideline_title": "Renal & Ureteric Stones",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "2. Leslie SW, Sajjad H, Murphy PB. Renal Calculi, Nephrolithiasis. [Updated 2024 Apr 20]. In: StatPearls [Internet]. Treasure Island (FL): StatPearls Publishing; 2025 Jan-. Available from:"
+      },
+      "source_text": "2. Leslie SW, Sajjad H, Murphy PB. Renal Calculi, Nephrolithiasis. [Updated 2024 Apr 20]. In: StatPearls [Internet]. Treasure Island (FL): StatPearls Publishing; 2025 Jan-. Available from:"
+    },
+    {
+      "id": "21a2eee50c6d7ff461d28ba1c998ed1e328584bc34f0ea22af4f6c78567533ee",
+      "type": "REQUIRES_TEST",
+      "source_id": "disease:renal-and-ureteric-stones",
+      "source_label": "Disease",
+      "target_id": "diagnostictest:sajjad-h",
+      "target_label": "DiagnosticTest",
+      "document_id": "ICMR_STW_renal-ureteric-stones_9dd7b7d3",
+      "guideline_title": "Renal & Ureteric Stones",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_renal-ureteric-stones_9dd7b7d3",
+        "guideline_title": "Renal & Ureteric Stones",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "2. Leslie SW, Sajjad H, Murphy PB. Renal Calculi, Nephrolithiasis. [Updated 2024 Apr 20]. In: StatPearls [Internet]. Treasure Island (FL): StatPearls Publishing; 2025 Jan-. Available from:"
+      },
+      "source_text": "2. Leslie SW, Sajjad H, Murphy PB. Renal Calculi, Nephrolithiasis. [Updated 2024 Apr 20]. In: StatPearls [Internet]. Treasure Island (FL): StatPearls Publishing; 2025 Jan-. Available from:"
+    },
+    {
+      "id": "6484322acfe1ecbb7f307c301e883ef7bf120403745340fde6d072ec73562137",
+      "type": "SUPPORTED_BY",
+      "source_id": "diagnostictest:murphy-pb-renal-calculi",
+      "source_label": "DiagnosticTest",
+      "target_id": "clinicalchunk:2167006772678f72405dfd95",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_renal-ureteric-stones_9dd7b7d3",
+      "guideline_title": "Renal & Ureteric Stones",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_renal-ureteric-stones_9dd7b7d3",
+        "guideline_title": "Renal & Ureteric Stones",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "2. Leslie SW, Sajjad H, Murphy PB. Renal Calculi, Nephrolithiasis. [Updated 2024 Apr 20]. In: StatPearls [Internet]. Treasure Island (FL): StatPearls Publishing; 2025 Jan-. Available from:"
+      },
+      "source_text": "2. Leslie SW, Sajjad H, Murphy PB. Renal Calculi, Nephrolithiasis. [Updated 2024 Apr 20]. In: StatPearls [Internet]. Treasure Island (FL): StatPearls Publishing; 2025 Jan-. Available from:"
+    },
+    {
+      "id": "a1c1815fc03cfebd98f980aa070505f4424c651fb5527b8bacb7c9ef129bec95",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:2167006772678f72405dfd95",
+      "source_label": "ClinicalChunk",
+      "target_id": "diagnostictest:murphy-pb-renal-calculi",
+      "target_label": "DiagnosticTest",
+      "document_id": "ICMR_STW_renal-ureteric-stones_9dd7b7d3",
+      "guideline_title": "Renal & Ureteric Stones",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_renal-ureteric-stones_9dd7b7d3",
+        "guideline_title": "Renal & Ureteric Stones",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "2. Leslie SW, Sajjad H, Murphy PB. Renal Calculi, Nephrolithiasis. [Updated 2024 Apr 20]. In: StatPearls [Internet]. Treasure Island (FL): StatPearls Publishing; 2025 Jan-. Available from:"
+      },
+      "source_text": "2. Leslie SW, Sajjad H, Murphy PB. Renal Calculi, Nephrolithiasis. [Updated 2024 Apr 20]. In: StatPearls [Internet]. Treasure Island (FL): StatPearls Publishing; 2025 Jan-. Available from:"
+    },
+    {
+      "id": "05192cb0ccaff72ba260a35e0a40e7119d4b6846df1d090551484efbf14a0aac",
+      "type": "REQUIRES_TEST",
+      "source_id": "disease:renal-and-ureteric-stones",
+      "source_label": "Disease",
+      "target_id": "diagnostictest:murphy-pb-renal-calculi",
+      "target_label": "DiagnosticTest",
+      "document_id": "ICMR_STW_renal-ureteric-stones_9dd7b7d3",
+      "guideline_title": "Renal & Ureteric Stones",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_renal-ureteric-stones_9dd7b7d3",
+        "guideline_title": "Renal & Ureteric Stones",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "2. Leslie SW, Sajjad H, Murphy PB. Renal Calculi, Nephrolithiasis. [Updated 2024 Apr 20]. In: StatPearls [Internet]. Treasure Island (FL): StatPearls Publishing; 2025 Jan-. Available from:"
+      },
+      "source_text": "2. Leslie SW, Sajjad H, Murphy PB. Renal Calculi, Nephrolithiasis. [Updated 2024 Apr 20]. In: StatPearls [Internet]. Treasure Island (FL): StatPearls Publishing; 2025 Jan-. Available from:"
+    },
+    {
+      "id": "16d3306b56a7b10cc2e457eb99641f0d8c87e82fae99da2eef3d1aa5f457a6e2",
+      "type": "SUPPORTED_BY",
+      "source_id": "diagnostictest:nephrolithiasis-updated-2024-apr-20-in-statpearls-internet-treasure-island-fl-statpearls-publishing",
+      "source_label": "DiagnosticTest",
+      "target_id": "clinicalchunk:2167006772678f72405dfd95",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_renal-ureteric-stones_9dd7b7d3",
+      "guideline_title": "Renal & Ureteric Stones",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_renal-ureteric-stones_9dd7b7d3",
+        "guideline_title": "Renal & Ureteric Stones",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "2. Leslie SW, Sajjad H, Murphy PB. Renal Calculi, Nephrolithiasis. [Updated 2024 Apr 20]. In: StatPearls [Internet]. Treasure Island (FL): StatPearls Publishing; 2025 Jan-. Available from:"
+      },
+      "source_text": "2. Leslie SW, Sajjad H, Murphy PB. Renal Calculi, Nephrolithiasis. [Updated 2024 Apr 20]. In: StatPearls [Internet]. Treasure Island (FL): StatPearls Publishing; 2025 Jan-. Available from:"
+    },
+    {
+      "id": "259e97504f0d20d16d822481e6a016699737b2bd4c0ff1d29efb0097a151822d",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:2167006772678f72405dfd95",
+      "source_label": "ClinicalChunk",
+      "target_id": "diagnostictest:nephrolithiasis-updated-2024-apr-20-in-statpearls-internet-treasure-island-fl-statpearls-publishing",
+      "target_label": "DiagnosticTest",
+      "document_id": "ICMR_STW_renal-ureteric-stones_9dd7b7d3",
+      "guideline_title": "Renal & Ureteric Stones",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_renal-ureteric-stones_9dd7b7d3",
+        "guideline_title": "Renal & Ureteric Stones",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "2. Leslie SW, Sajjad H, Murphy PB. Renal Calculi, Nephrolithiasis. [Updated 2024 Apr 20]. In: StatPearls [Internet]. Treasure Island (FL): StatPearls Publishing; 2025 Jan-. Available from:"
+      },
+      "source_text": "2. Leslie SW, Sajjad H, Murphy PB. Renal Calculi, Nephrolithiasis. [Updated 2024 Apr 20]. In: StatPearls [Internet]. Treasure Island (FL): StatPearls Publishing; 2025 Jan-. Available from:"
+    },
+    {
+      "id": "693dce5f8cfcd945321f72ab843a6c159a1b01b6507569a311b1c325a1405571",
+      "type": "REQUIRES_TEST",
+      "source_id": "disease:renal-and-ureteric-stones",
+      "source_label": "Disease",
+      "target_id": "diagnostictest:nephrolithiasis-updated-2024-apr-20-in-statpearls-internet-treasure-island-fl-statpearls-publishing",
+      "target_label": "DiagnosticTest",
+      "document_id": "ICMR_STW_renal-ureteric-stones_9dd7b7d3",
+      "guideline_title": "Renal & Ureteric Stones",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_renal-ureteric-stones_9dd7b7d3",
+        "guideline_title": "Renal & Ureteric Stones",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "2. Leslie SW, Sajjad H, Murphy PB. Renal Calculi, Nephrolithiasis. [Updated 2024 Apr 20]. In: StatPearls [Internet]. Treasure Island (FL): StatPearls Publishing; 2025 Jan-. Available from:"
+      },
+      "source_text": "2. Leslie SW, Sajjad H, Murphy PB. Renal Calculi, Nephrolithiasis. [Updated 2024 Apr 20]. In: StatPearls [Internet]. Treasure Island (FL): StatPearls Publishing; 2025 Jan-. Available from:"
+    },
+    {
+      "id": "6b72bce9648d4f81d72d22c65d250b3f4819ebcedcbea23aa3f9a9572a76071e",
+      "type": "SUPPORTED_BY",
+      "source_id": "diagnostictest:2025-jan-available-from",
+      "source_label": "DiagnosticTest",
+      "target_id": "clinicalchunk:2167006772678f72405dfd95",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_renal-ureteric-stones_9dd7b7d3",
+      "guideline_title": "Renal & Ureteric Stones",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_renal-ureteric-stones_9dd7b7d3",
+        "guideline_title": "Renal & Ureteric Stones",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "2. Leslie SW, Sajjad H, Murphy PB. Renal Calculi, Nephrolithiasis. [Updated 2024 Apr 20]. In: StatPearls [Internet]. Treasure Island (FL): StatPearls Publishing; 2025 Jan-. Available from:"
+      },
+      "source_text": "2. Leslie SW, Sajjad H, Murphy PB. Renal Calculi, Nephrolithiasis. [Updated 2024 Apr 20]. In: StatPearls [Internet]. Treasure Island (FL): StatPearls Publishing; 2025 Jan-. Available from:"
+    },
+    {
+      "id": "29e916d0ef22f68a481cb1bd6d11e18f33ed43f7e090e81b12ecfb7262f1103b",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:2167006772678f72405dfd95",
+      "source_label": "ClinicalChunk",
+      "target_id": "diagnostictest:2025-jan-available-from",
+      "target_label": "DiagnosticTest",
+      "document_id": "ICMR_STW_renal-ureteric-stones_9dd7b7d3",
+      "guideline_title": "Renal & Ureteric Stones",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_renal-ureteric-stones_9dd7b7d3",
+        "guideline_title": "Renal & Ureteric Stones",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "2. Leslie SW, Sajjad H, Murphy PB. Renal Calculi, Nephrolithiasis. [Updated 2024 Apr 20]. In: StatPearls [Internet]. Treasure Island (FL): StatPearls Publishing; 2025 Jan-. Available from:"
+      },
+      "source_text": "2. Leslie SW, Sajjad H, Murphy PB. Renal Calculi, Nephrolithiasis. [Updated 2024 Apr 20]. In: StatPearls [Internet]. Treasure Island (FL): StatPearls Publishing; 2025 Jan-. Available from:"
+    },
+    {
+      "id": "dd04461d1bc9e6818a79e0369a8e156e74cedbef238b7a6ac25fad425ef37aed",
+      "type": "REQUIRES_TEST",
+      "source_id": "disease:renal-and-ureteric-stones",
+      "source_label": "Disease",
+      "target_id": "diagnostictest:2025-jan-available-from",
+      "target_label": "DiagnosticTest",
+      "document_id": "ICMR_STW_renal-ureteric-stones_9dd7b7d3",
+      "guideline_title": "Renal & Ureteric Stones",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_renal-ureteric-stones_9dd7b7d3",
+        "guideline_title": "Renal & Ureteric Stones",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "2. Leslie SW, Sajjad H, Murphy PB. Renal Calculi, Nephrolithiasis. [Updated 2024 Apr 20]. In: StatPearls [Internet]. Treasure Island (FL): StatPearls Publishing; 2025 Jan-. Available from:"
+      },
+      "source_text": "2. Leslie SW, Sajjad H, Murphy PB. Renal Calculi, Nephrolithiasis. [Updated 2024 Apr 20]. In: StatPearls [Internet]. Treasure Island (FL): StatPearls Publishing; 2025 Jan-. Available from:"
+    }
+  ]
+}

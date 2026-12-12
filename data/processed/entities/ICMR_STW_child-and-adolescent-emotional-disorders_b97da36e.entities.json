@@ -1,0 +1,2873 @@
+{
+  "document_id": "ICMR_STW_child-and-adolescent-emotional-disorders_b97da36e",
+  "guideline_title": "Child and Adolescent Emotional Disorders",
+  "source_checksum": "fec9e144501813ba78e324a871ac246009541e39acd268101d0ec7f8de383b8e",
+  "extraction_method": "rule_nlp_extracted",
+  "node_count": 46,
+  "relationship_count": 96,
+  "nodes": [
+    {
+      "id": "guideline:child-and-adolescent-emotional-disorders",
+      "label": "Guideline",
+      "name": "Child and Adolescent Emotional Disorders",
+      "document_id": "ICMR_STW_child-and-adolescent-emotional-disorders_b97da36e",
+      "guideline_title": "Child and Adolescent Emotional Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_child-and-adolescent-emotional-disorders_b97da36e",
+          "guideline_title": "Child and Adolescent Emotional Disorders",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Child and Adolescent Emotional Disorders"
+        }
+      ],
+      "properties": {
+        "source_url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1725952332_psychiatry_childhood_emotional_disorders.pdf",
+        "original_filename": "ICMR_STW_child-and-adolescent-emotional-disorders_b97da36e.pdf",
+        "specialty": "Psychiatry"
+      }
+    },
+    {
+      "id": "organization:indian-council-of-medical-research",
+      "label": "Organization",
+      "name": "Indian Council of Medical Research",
+      "document_id": "ICMR_STW_child-and-adolescent-emotional-disorders_b97da36e",
+      "guideline_title": "Child and Adolescent Emotional Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_child-and-adolescent-emotional-disorders_b97da36e",
+          "guideline_title": "Child and Adolescent Emotional Disorders",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "© Indian Council of Medical Research and Department of Health Research, Ministry of Health & Family Welfare, Government of India."
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "organization:department-of-health-research",
+      "label": "Organization",
+      "name": "Department of Health Research",
+      "document_id": "ICMR_STW_child-and-adolescent-emotional-disorders_b97da36e",
+      "guideline_title": "Child and Adolescent Emotional Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_child-and-adolescent-emotional-disorders_b97da36e",
+          "guideline_title": "Child and Adolescent Emotional Disorders",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "© Department of Health Research, Ministry of Health & Family Welfare, Government of India."
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "disease:childhood-emotional-disorders",
+      "label": "Disease",
+      "name": "CHILDHOOD EMOTIONAL DISORDERS",
+      "document_id": "ICMR_STW_child-and-adolescent-emotional-disorders_b97da36e",
+      "guideline_title": "Child and Adolescent Emotional Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_child-and-adolescent-emotional-disorders_b97da36e",
+          "guideline_title": "Child and Adolescent Emotional Disorders",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "CHILDHOOD EMOTIONAL DISORDERS"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "workflow:childhood-emotional-disorders",
+      "label": "Workflow",
+      "name": "CHILDHOOD EMOTIONAL DISORDERS",
+      "document_id": "ICMR_STW_child-and-adolescent-emotional-disorders_b97da36e",
+      "guideline_title": "Child and Adolescent Emotional Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_child-and-adolescent-emotional-disorders_b97da36e",
+          "guideline_title": "Child and Adolescent Emotional Disorders",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "CHILDHOOD EMOTIONAL DISORDERS"
+        },
+        {
+          "document_id": "ICMR_STW_child-and-adolescent-emotional-disorders_b97da36e",
+          "guideline_title": "Child and Adolescent Emotional Disorders",
+          "page_number": 2,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "CHILDHOOD EMOTIONAL DISORDERS"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "specialty:pediatrics",
+      "label": "Specialty",
+      "name": "Pediatrics",
+      "document_id": "ICMR_STW_child-and-adolescent-emotional-disorders_b97da36e",
+      "guideline_title": "Child and Adolescent Emotional Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_child-and-adolescent-emotional-disorders_b97da36e",
+          "guideline_title": "Child and Adolescent Emotional Disorders",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "CHILDHOOD EMOTIONAL DISORDERS"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "section:childhood-emotional-disorders-symptoms",
+      "label": "Section",
+      "name": "CHILDHOOD EMOTIONAL DISORDERS — Symptoms",
+      "document_id": "ICMR_STW_child-and-adolescent-emotional-disorders_b97da36e",
+      "guideline_title": "Child and Adolescent Emotional Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_child-and-adolescent-emotional-disorders_b97da36e",
+          "guideline_title": "Child and Adolescent Emotional Disorders",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "symptoms"
+        }
+      ],
+      "properties": {
+        "section_type": "Symptoms"
+      }
+    },
+    {
+      "id": "section:childhood-emotional-disorders-clinical-findings",
+      "label": "Section",
+      "name": "CHILDHOOD EMOTIONAL DISORDERS — Clinical Findings",
+      "document_id": "ICMR_STW_child-and-adolescent-emotional-disorders_b97da36e",
+      "guideline_title": "Child and Adolescent Emotional Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_child-and-adolescent-emotional-disorders_b97da36e",
+          "guideline_title": "Child and Adolescent Emotional Disorders",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "PHYSICAL EXAMINATION"
+        }
+      ],
+      "properties": {
+        "section_type": "Clinical Findings"
+      }
+    },
+    {
+      "id": "section:childhood-emotional-disorders-management",
+      "label": "Section",
+      "name": "CHILDHOOD EMOTIONAL DISORDERS — Management",
+      "document_id": "ICMR_STW_child-and-adolescent-emotional-disorders_b97da36e",
+      "guideline_title": "Child and Adolescent Emotional Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_child-and-adolescent-emotional-disorders_b97da36e",
+          "guideline_title": "Child and Adolescent Emotional Disorders",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "MANAGEMENT"
+        }
+      ],
+      "properties": {
+        "section_type": "Management"
+      }
+    },
+    {
+      "id": "section:childhood-emotional-disorders-treatment",
+      "label": "Section",
+      "name": "CHILDHOOD EMOTIONAL DISORDERS — Treatment",
+      "document_id": "ICMR_STW_child-and-adolescent-emotional-disorders_b97da36e",
+      "guideline_title": "Child and Adolescent Emotional Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_child-and-adolescent-emotional-disorders_b97da36e",
+          "guideline_title": "Child and Adolescent Emotional Disorders",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "treatment"
+        }
+      ],
+      "properties": {
+        "section_type": "Treatment"
+      }
+    },
+    {
+      "id": "section:childhood-emotional-disorders-referral-criteria",
+      "label": "Section",
+      "name": "CHILDHOOD EMOTIONAL DISORDERS — Referral Criteria",
+      "document_id": "ICMR_STW_child-and-adolescent-emotional-disorders_b97da36e",
+      "guideline_title": "Child and Adolescent Emotional Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_child-and-adolescent-emotional-disorders_b97da36e",
+          "guideline_title": "Child and Adolescent Emotional Disorders",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "REFERRAL"
+        }
+      ],
+      "properties": {
+        "section_type": "Referral Criteria"
+      }
+    },
+    {
+      "id": "section:childhood-emotional-disorders-diagnosis",
+      "label": "Section",
+      "name": "CHILDHOOD EMOTIONAL DISORDERS — Diagnosis",
+      "document_id": "ICMR_STW_child-and-adolescent-emotional-disorders_b97da36e",
+      "guideline_title": "Child and Adolescent Emotional Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_child-and-adolescent-emotional-disorders_b97da36e",
+          "guideline_title": "Child and Adolescent Emotional Disorders",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "DIAGNOSIS"
+        }
+      ],
+      "properties": {
+        "section_type": "Diagnosis"
+      }
+    },
+    {
+      "id": "clinicalchunk:e38ee5eb1a771b2626c0c3f4",
+      "label": "ClinicalChunk",
+      "name": "CLINICAL PRESENTATION - Recent Onset Behavioral Changes Standard Treatment Workflow (STW) for the Management of CHILDHOOD EMOTIONAL DISORDERS This STW has been prepared by national experts of India with feasibility considerations for various levels of healthcare system in the country. Kindly visit the website of DHR for more information: https://dhr.gov.in/ © Department of Health Research, Ministry of Health & Family Welfare, Government of India. KEEP A HIGH THRESHOLD FOR INVASIVE PROCEDURES CAUTION • Assessment of suicidal risk and a plan of action is important in children with emotional disorders, especially depression (refer to appropriate STW) • Elicit h/o hypomania/mania in children with moderate to severe depression (consider diagnosis of bipolar disorder) • Physical conditions can cause similar symptoms (anemia and thyroid disturbance) ASSESSMENT • Onset, duration, severity and ful",
+      "document_id": "ICMR_STW_child-and-adolescent-emotional-disorders_b97da36e",
+      "guideline_title": "Child and Adolescent Emotional Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_child-and-adolescent-emotional-disorders_b97da36e",
+          "guideline_title": "Child and Adolescent Emotional Disorders",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "CLINICAL PRESENTATION - Recent Onset Behavioral Changes Standard Treatment Workﬂow (STW) for the Management of CHILDHOOD EMOTIONAL DISORDERS This STW has been prepared by national experts of India with feasibility considerations for various levels of healthcare system in the country. Kindly visit the website of DHR for more information: https://dhr.gov.in/ © Department of Health Research, Ministry of Health & Family Welfare, Government of India. KEEP A HIGH THRESHOLD FOR INVASIVE PROCEDURES CAUT"
+        }
+      ],
+      "properties": {
+        "text": "CLINICAL PRESENTATION - Recent Onset Behavioral Changes Standard Treatment Workﬂow (STW) for the Management of CHILDHOOD EMOTIONAL DISORDERS This STW has been prepared by national experts of India with feasibility considerations for various levels of healthcare system in the country. Kindly visit the website of DHR for more information: https://dhr.gov.in/ © Department of Health Research, Ministry of Health & Family Welfare, Government of India. KEEP A HIGH THRESHOLD FOR INVASIVE PROCEDURES CAUTION • Assessment of suicidal risk and a plan of action is important in children with emotional disorders, especially depression (refer to appropriate STW) • Elicit h/o hypomania/mania in children with moderate to severe depression (consider diagnosis of bipolar disorder) • Physical conditions can cause similar symptoms (anemia and thyroid disturbance) ASSESSMENT • Onset, duration, severity and ful",
+        "status": "extracted"
+      }
+    },
+    {
+      "id": "clinicalchunk:e97319602443e29ac774c92d",
+      "label": "ClinicalChunk",
+      "name": "l range of symptoms • Home environment, family life and relationships, parenting practices and stressors • Information (from paretns and school) about school performance, behavior, school refusal, bullying experiences, peer relations and any recent change PARENT INTERVIEW AND HISTORY TAKING • Develop rapport • Ask subjective distress (low mood, irritability, sadness, lack of enjoyment of activities, worries, fears, tensions, autonomic symptoms) • Stressful events (loss, death in the family, separation, frightening experiences, traumatic abusive or shocking events, humiliating experiences, bullying in school, academic stress) and interpersonal difficulties • Explore parent-child relations and interactions and any undue punishment or criticism CHILD INTERVIEW • Post-viral syndrome • Recurrent attacks of malaria • Chronic infections, chronic physical illness, anaemia, PCOD or thyroid disturba",
+      "document_id": "ICMR_STW_child-and-adolescent-emotional-disorders_b97da36e",
+      "guideline_title": "Child and Adolescent Emotional Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_child-and-adolescent-emotional-disorders_b97da36e",
+          "guideline_title": "Child and Adolescent Emotional Disorders",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "l range of symptoms • Home environment, family life and relationships, parenting practices and stressors • Information (from paretns and school) about school performance, behavior, school refusal, bullying experiences, peer relations and any recent change PARENT INTERVIEW AND HISTORY TAKING • Develop rapport • Ask subjective distress (low mood, irritability, sadness, lack of enjoyment of activities, worries, fears, tensions, autonomic symptoms) • Stressful events (loss, death in the family, sepa"
+        }
+      ],
+      "properties": {
+        "text": "l range of symptoms • Home environment, family life and relationships, parenting practices and stressors • Information (from paretns and school) about school performance, behavior, school refusal, bullying experiences, peer relations and any recent change PARENT INTERVIEW AND HISTORY TAKING • Develop rapport • Ask subjective distress (low mood, irritability, sadness, lack of enjoyment of activities, worries, fears, tensions, autonomic symptoms) • Stressful events (loss, death in the family, separation, frightening experiences, traumatic abusive or shocking events, humiliating experiences, bullying in school, academic stress) and interpersonal diﬃculties • Explore parent-child relations and interactions and any undue punishment or criticism CHILD INTERVIEW • Post-viral syndrome • Recurrent attacks of malaria • Chronic infections, chronic physical illness, anaemia, PCOD or thyroid disturba",
+        "status": "extracted"
+      }
+    },
+    {
+      "id": "clinicalchunk:92917fbf5467a618441087f2",
+      "label": "ClinicalChunk",
+      "name": "nce PHYSICAL EXAMINATION MANAGEMENT WORK WITH PARENTS • PSYCHOEDUCATION: - Child is emotionally disturbed and not able to function well - Not the child’s fault - Avoid undue criticism, over expectation, unfair comparison, scolding and punishment - Parents’ support, encouragement and understanding is important • Counsel about suicidal risk in depression and to be alert to pointers to suicidality • Evaluation and management of the mental health issues in parents • Discuss about specific steps to reduce undue stress the child is facing • Psycho-education of the child- explain they are suffering from an emotional problem and it is not their fault and they will get better with proper treatment • Anxiety management and emotional regulation skills - Muscle relaxation - Deep breathing exercises - Praanaayaama / yoga - Substituting distressing thoughts with more comforting thoughts • Counsel the c",
+      "document_id": "ICMR_STW_child-and-adolescent-emotional-disorders_b97da36e",
+      "guideline_title": "Child and Adolescent Emotional Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_child-and-adolescent-emotional-disorders_b97da36e",
+          "guideline_title": "Child and Adolescent Emotional Disorders",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "nce PHYSICAL EXAMINATION MANAGEMENT WORK WITH PARENTS • PSYCHOEDUCATION: - Child is emotionally disturbed and not able to function well - Not the child’s fault - Avoid undue criticism, over expectation, unfair comparison, scolding and punishment - Parents’ support, encouragement and understanding is important • Counsel about suicidal risk in depression and to be alert to pointers to suicidality • Evaluation and management of the mental health issues in parents • Discuss about speciﬁc steps to re"
+        }
+      ],
+      "properties": {
+        "text": "nce PHYSICAL EXAMINATION MANAGEMENT WORK WITH PARENTS • PSYCHOEDUCATION: - Child is emotionally disturbed and not able to function well - Not the child’s fault - Avoid undue criticism, over expectation, unfair comparison, scolding and punishment - Parents’ support, encouragement and understanding is important • Counsel about suicidal risk in depression and to be alert to pointers to suicidality • Evaluation and management of the mental health issues in parents • Discuss about speciﬁc steps to reduce undue stress the child is facing • Psycho-education of the child- explain they are suffering from an emotional problem and it is not their fault and they will get better with proper treatment • Anxiety management and emotional regulation skills - Muscle relaxation - Deep breathing exercises - Praanaayaama / yoga - Substituting distressing thoughts with more comforting thoughts • Counsel the c",
+        "status": "extracted"
+      }
+    },
+    {
+      "id": "clinicalchunk:494d05fdb0d6369e19395da3",
+      "label": "ClinicalChunk",
+      "name": "hild to confide any distressing thoughts, including thoughts of death and dying • Encourage the child to gradually return to the usual life and activities in a step-by step manner with parental support and encouragement WORK WITH THE CHILD WORK WITH SCHOOL • Give feedback to the school about child’s condition and stress, need for support, encouragement and school’s cooperation. • If school refusal, graded return to school: encourage child to return to school gradually with the support of family and cooperation of school (e.g. initially for a few minutes in school compound, later for 1 period in school and moving on to longer duration • Tab Fluoxetine - start at 10 mg OD morning, increase to 20 mg OD after 2 weeks depending on response • Inform adverse effects: behavioral activation (marked restlessness and irritability), onset of hypomanic symptoms, and worsening of suicidal ideas. Stop d",
+      "document_id": "ICMR_STW_child-and-adolescent-emotional-disorders_b97da36e",
+      "guideline_title": "Child and Adolescent Emotional Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_child-and-adolescent-emotional-disorders_b97da36e",
+          "guideline_title": "Child and Adolescent Emotional Disorders",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "hild to conﬁde any distressing thoughts, including thoughts of death and dying • Encourage the child to gradually return to the usual life and activities in a step-by step manner with parental support and encouragement WORK WITH THE CHILD WORK WITH SCHOOL • Give feedback to the school about child’s condition and stress, need for support, encouragement and school’s cooperation. • If school refusal, graded return to school: encourage child to return to school gradually with the support of family a"
+        }
+      ],
+      "properties": {
+        "text": "hild to conﬁde any distressing thoughts, including thoughts of death and dying • Encourage the child to gradually return to the usual life and activities in a step-by step manner with parental support and encouragement WORK WITH THE CHILD WORK WITH SCHOOL • Give feedback to the school about child’s condition and stress, need for support, encouragement and school’s cooperation. • If school refusal, graded return to school: encourage child to return to school gradually with the support of family and cooperation of school (e.g. initially for a few minutes in school compound, later for 1 period in school and moving on to longer duration • Tab Fluoxetine - start at 10 mg OD morning, increase to 20 mg OD after 2 weeks depending on response • Inform adverse effects: behavioral activation (marked restlessness and irritability), onset of hypomanic symptoms, and worsening of suicidal ideas. Stop d",
+        "status": "extracted"
+      }
+    },
+    {
+      "id": "clinicalchunk:2db5bbc76879413169e3fdcc",
+      "label": "ClinicalChunk",
+      "name": "rug if they are troublesome • Avoid benzodiazepines (except as temporary measure for few weeks in severe anxiety attacks or panic attacks - Clonazepam 0.25- 1 mg /day) MEDICATION (MODERATE CASE OF DEPRESSION OR ANXIETY IN ADOLESCENTS) SECONDARY CARE (DISTRICT HOSPITAL) • Review and reassess diagnosis through detailed clinical using Rutter’s multi-axial system • Review the treatment received and plan multi-modal treatment. • Reconsider medications, and augmentation strategies • Review child’s and family’s awareness of the illness and do psycho-education • Ascertain the presence of psychosocial factors : disturbed home environment, parent-child relationships and severe stressors • Screen parents for mental health problems and manage accordingly • Individual therapy focussing on identifying and challenging negative thoughts, anxiety management and coping with stress, helping them face difficu",
+      "document_id": "ICMR_STW_child-and-adolescent-emotional-disorders_b97da36e",
+      "guideline_title": "Child and Adolescent Emotional Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_child-and-adolescent-emotional-disorders_b97da36e",
+          "guideline_title": "Child and Adolescent Emotional Disorders",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "rug if they are troublesome • Avoid benzodiazepines (except as temporary measure for few weeks in severe anxiety attacks or panic attacks - Clonazepam 0.25- 1 mg /day) MEDICATION (MODERATE CASE OF DEPRESSION OR ANXIETY IN ADOLESCENTS) SECONDARY CARE (DISTRICT HOSPITAL) • Review and reassess diagnosis through detailed clinical using Rutter’s multi-axial system • Review the treatment received and plan multi-modal treatment. • Reconsider medications, and augmentation strategies • Review child’s and"
+        }
+      ],
+      "properties": {
+        "text": "rug if they are troublesome • Avoid benzodiazepines (except as temporary measure for few weeks in severe anxiety attacks or panic attacks - Clonazepam 0.25- 1 mg /day) MEDICATION (MODERATE CASE OF DEPRESSION OR ANXIETY IN ADOLESCENTS) SECONDARY CARE (DISTRICT HOSPITAL) • Review and reassess diagnosis through detailed clinical using Rutter’s multi-axial system • Review the treatment received and plan multi-modal treatment. • Reconsider medications, and augmentation strategies • Review child’s and family’s awareness of the illness and do psycho-education • Ascertain the presence of psychosocial factors : disturbed home environment, parent-child relationships and severe stressors • Screen parents for mental health problems and manage accordingly • Individual therapy focussing on identifying and challenging negative thoughts, anxiety management and coping with stress, helping them face diﬃcu",
+        "status": "extracted"
+      }
+    },
+    {
+      "id": "clinicalchunk:ab8ff1ca4ad3e1d8154816b4",
+      "label": "ClinicalChunk",
+      "name": "lt situations in small steps, improving interpersonal relationships • Parent counselling to address family issues, communication and interaction patterns • Collaborate with school wherever necessary (get school report; explain problem in simple terms, and suggest ways by which school can help) • Recognize and manage less common problems such as obsessive compulsive disorder, psychoses and bipolar disorders • Manage adolescents with mild / moderate suicidal risk TERTIARY CARE (MEDICAL COLLEGE / REGIONAL REFERRAL CENTRE) • Thorough diagnostic evaluation • Manage severe mental disorders – psychoses, recurrent mood disorders, adolescents with severe depression, & treatment resistant cases, persistent suicidality, recurrent self-cutting, if necessary in inpatient setting • Family therapy for dysfunctional / discordant families contributing to child’s condition • Cognitive behavior therapy for",
+      "document_id": "ICMR_STW_child-and-adolescent-emotional-disorders_b97da36e",
+      "guideline_title": "Child and Adolescent Emotional Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_child-and-adolescent-emotional-disorders_b97da36e",
+          "guideline_title": "Child and Adolescent Emotional Disorders",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "lt situations in small steps, improving interpersonal relationships • Parent counselling to address family issues, communication and interaction patterns • Collaborate with school wherever necessary (get school report; explain problem in simple terms, and suggest ways by which school can help) • Recognize and manage less common problems such as obsessive compulsive disorder, psychoses and bipolar disorders • Manage adolescents with mild / moderate suicidal risk TERTIARY CARE (MEDICAL COLLEGE / R"
+        }
+      ],
+      "properties": {
+        "text": "lt situations in small steps, improving interpersonal relationships • Parent counselling to address family issues, communication and interaction patterns • Collaborate with school wherever necessary (get school report; explain problem in simple terms, and suggest ways by which school can help) • Recognize and manage less common problems such as obsessive compulsive disorder, psychoses and bipolar disorders • Manage adolescents with mild / moderate suicidal risk TERTIARY CARE (MEDICAL COLLEGE / REGIONAL REFERRAL CENTRE) • Thorough diagnostic evaluation • Manage severe mental disorders – psychoses, recurrent mood disorders, adolescents with severe depression, & treatment resistant cases, persistent suicidality, recurrent self-cutting, if necessary in inpatient setting • Family therapy for dysfunctional / discordant families contributing to child’s condition • Cognitive behavior therapy for",
+        "status": "extracted"
+      }
+    },
+    {
+      "id": "clinicalchunk:b247c46098000f2397760117",
+      "label": "ClinicalChunk",
+      "name": "older children with severe OCD, depression, and anxiety disorders • ECT on case to case basis (older adolescents with severe depression, mania, psychosis or catatonia unresponsive to adequate pharmacological management) • Appropriate psycho-social steps if there is abuse, maltreatment or neglect • Neurology referral in suspected cases of epilepsy and organicity (Rule out) This STW has been prepared by national experts of India with feasibility considerations for various levels of healthcare system in the country. These broad guidelines are advisory, and are based on expert opinions and available scientific evidence. There may be variations in the management of an individual patient based on his/her specific condition, as decided by the treating physician. There will be no indemnity for direct or indirect consequences. Kindly visit our web portal (stw.icmr.org.in) for more information. © I",
+      "document_id": "ICMR_STW_child-and-adolescent-emotional-disorders_b97da36e",
+      "guideline_title": "Child and Adolescent Emotional Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_child-and-adolescent-emotional-disorders_b97da36e",
+          "guideline_title": "Child and Adolescent Emotional Disorders",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "older children with severe OCD, depression, and anxiety disorders • ECT on case to case basis (older adolescents with severe depression, mania, psychosis or catatonia unresponsive to adequate pharmacological management) • Appropriate psycho-social steps if there is abuse, maltreatment or neglect • Neurology referral in suspected cases of epilepsy and organicity (Rule out) This STW has been prepared by national experts of India with feasibility considerations for various levels of healthcare syst"
+        }
+      ],
+      "properties": {
+        "text": "older children with severe OCD, depression, and anxiety disorders • ECT on case to case basis (older adolescents with severe depression, mania, psychosis or catatonia unresponsive to adequate pharmacological management) • Appropriate psycho-social steps if there is abuse, maltreatment or neglect • Neurology referral in suspected cases of epilepsy and organicity (Rule out) This STW has been prepared by national experts of India with feasibility considerations for various levels of healthcare system in the country. These broad guidelines are advisory, and are based on expert opinions and available scientiﬁc evidence. There may be variations in the management of an individual patient based on his/her speciﬁc condition, as decided by the treating physician. There will be no indemnity for direct or indirect consequences. Kindly visit our web portal (stw.icmr.org.in) for more information. © I",
+        "status": "extracted"
+      }
+    },
+    {
+      "id": "clinicalchunk:3489784df644ed05a625f2a0",
+      "label": "ClinicalChunk",
+      "name": "ndian Council of Medical Research and Department of Health Research, Ministry of Health & Family Welfare, Government of India. KEEP A HIGH THRESHOLD FOR INVASIVE PROCEDURES SOMATIC (PHYSICALLY UNEXPLAINED) SYMPTOMS • Weakness and tiredness • Aches and pains • Headache • Non-epileptic attacks of fainting • Chest pain and stomach pain • Hyperventilation- often triggered by stress or distress SYMPTOMS OF DEPRESSION • Loss of interest in usual activities • Recent deterioration in school performance • Wanting to be alone, withdrawn, not interacting with people • Looks unhappy, “off mood”, crying for trivial or no reason, irritable, sensitive to any criticism • Decreased sleep, loss of appetite and weight loss • Talking about death and dying, self harm (eg. self-cutting) or suicidal attempt SYMPTOMS OF ANXIETY • Always worrying, tense • Exam tension, performance anxiety, worries about marks an",
+      "document_id": "ICMR_STW_child-and-adolescent-emotional-disorders_b97da36e",
+      "guideline_title": "Child and Adolescent Emotional Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_child-and-adolescent-emotional-disorders_b97da36e",
+          "guideline_title": "Child and Adolescent Emotional Disorders",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "ndian Council of Medical Research and Department of Health Research, Ministry of Health & Family Welfare, Government of India. KEEP A HIGH THRESHOLD FOR INVASIVE PROCEDURES SOMATIC (PHYSICALLY UNEXPLAINED) SYMPTOMS • Weakness and tiredness • Aches and pains • Headache • Non-epileptic attacks of fainting • Chest pain and stomach pain • Hyperventilation- often triggered by stress or distress SYMPTOMS OF DEPRESSION • Loss of interest in usual activities • Recent deterioration in school performance "
+        }
+      ],
+      "properties": {
+        "text": "ndian Council of Medical Research and Department of Health Research, Ministry of Health & Family Welfare, Government of India. KEEP A HIGH THRESHOLD FOR INVASIVE PROCEDURES SOMATIC (PHYSICALLY UNEXPLAINED) SYMPTOMS • Weakness and tiredness • Aches and pains • Headache • Non-epileptic attacks of fainting • Chest pain and stomach pain • Hyperventilation- often triggered by stress or distress SYMPTOMS OF DEPRESSION • Loss of interest in usual activities • Recent deterioration in school performance • Wanting to be alone, withdrawn, not interacting with people • Looks unhappy, “off mood”, crying for trivial or no reason, irritable, sensitive to any criticism • Decreased sleep, loss of appetite and weight loss • Talking about death and dying, self harm (eg. self-cutting) or suicidal attempt SYMPTOMS OF ANXIETY • Always worrying, tense • Exam tension, performance anxiety, worries about marks an",
+        "status": "extracted"
+      }
+    },
+    {
+      "id": "clinicalchunk:e99b9ca9318ce3d469a58d26",
+      "label": "ClinicalChunk",
+      "name": "d ranks • Excessive fear and avoidance of some objects or situations (insects, animals, ghosts) • Reluctance or refusal to go to school • Very shy, avoids social situations, scared of talking or interacting with strangers, • Clinging to mother, scared of being separated from mother • Frequent expression of suicidal ideation/ attempted suicide / self-harm behavior such as self-cutting • Severe symptoms • Complicated picture, or features of obsessive compulsive disorder (OCD) • No response to interventions in 4-6 weeks REASONS FOR REFERRAL DIAGNOSIS • Persistent symptoms of emotional disturbance for several weeks, significantly affecting the child’s life • Unexplained by medical condition such as hypothyroidism • Depression and anxiety symptoms can co-occur • Depression more common in adolescents, may have features similar to adult onset depression ? Department of Health Research Ministry o",
+      "document_id": "ICMR_STW_child-and-adolescent-emotional-disorders_b97da36e",
+      "guideline_title": "Child and Adolescent Emotional Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_child-and-adolescent-emotional-disorders_b97da36e",
+          "guideline_title": "Child and Adolescent Emotional Disorders",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "d ranks • Excessive fear and avoidance of some objects or situations (insects, animals, ghosts) • Reluctance or refusal to go to school • Very shy, avoids social situations, scared of talking or interacting with strangers, • Clinging to mother, scared of being separated from mother • Frequent expression of suicidal ideation/ attempted suicide / self-harm behavior such as self-cutting • Severe symptoms • Complicated picture, or features of obsessive compulsive disorder (OCD) • No response to inte"
+        }
+      ],
+      "properties": {
+        "text": "d ranks • Excessive fear and avoidance of some objects or situations (insects, animals, ghosts) • Reluctance or refusal to go to school • Very shy, avoids social situations, scared of talking or interacting with strangers, • Clinging to mother, scared of being separated from mother • Frequent expression of suicidal ideation/ attempted suicide / self-harm behavior such as self-cutting • Severe symptoms • Complicated picture, or features of obsessive compulsive disorder (OCD) • No response to interventions in 4-6 weeks REASONS FOR REFERRAL DIAGNOSIS • Persistent symptoms of emotional disturbance for several weeks, signiﬁcantly affecting the child’s life • Unexplained by medical condition such as hypothyroidism • Depression and anxiety symptoms can co-occur • Depression more common in adolescents, may have features similar to adult onset depression ? Department of Health Research Ministry o",
+        "status": "extracted"
+      }
+    },
+    {
+      "id": "clinicalchunk:b35e56f653c921a1f8175e3e",
+      "label": "ClinicalChunk",
+      "name": "f Health and Family Welfare, Government of India October/ 2019 stw.icmr.org.in",
+      "document_id": "ICMR_STW_child-and-adolescent-emotional-disorders_b97da36e",
+      "guideline_title": "Child and Adolescent Emotional Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_child-and-adolescent-emotional-disorders_b97da36e",
+          "guideline_title": "Child and Adolescent Emotional Disorders",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "f Health and Family Welfare, Government of India October/ 2019 stw.icmr.org.in"
+        }
+      ],
+      "properties": {
+        "text": "f Health and Family Welfare, Government of India October/ 2019 stw.icmr.org.in",
+        "status": "extracted"
+      }
+    },
+    {
+      "id": "clinicalfinding:anaemia",
+      "label": "ClinicalFinding",
+      "name": "anaemia",
+      "document_id": "ICMR_STW_child-and-adolescent-emotional-disorders_b97da36e",
+      "guideline_title": "Child and Adolescent Emotional Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_child-and-adolescent-emotional-disorders_b97da36e",
+          "guideline_title": "Child and Adolescent Emotional Disorders",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "(anemia and thyroid"
+        },
+        {
+          "document_id": "ICMR_STW_child-and-adolescent-emotional-disorders_b97da36e",
+          "guideline_title": "Child and Adolescent Emotional Disorders",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "anaemia, PCOD or thyroid"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "disease:anemia",
+      "label": "Disease",
+      "name": "anemia",
+      "document_id": "ICMR_STW_child-and-adolescent-emotional-disorders_b97da36e",
+      "guideline_title": "Child and Adolescent Emotional Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_child-and-adolescent-emotional-disorders_b97da36e",
+          "guideline_title": "Child and Adolescent Emotional Disorders",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "(anemia and thyroid"
+        },
+        {
+          "document_id": "ICMR_STW_child-and-adolescent-emotional-disorders_b97da36e",
+          "guideline_title": "Child and Adolescent Emotional Disorders",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "anaemia, PCOD or thyroid"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "symptom:home-environment",
+      "label": "Symptom",
+      "name": "Home environment",
+      "document_id": "ICMR_STW_child-and-adolescent-emotional-disorders_b97da36e",
+      "guideline_title": "Child and Adolescent Emotional Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_child-and-adolescent-emotional-disorders_b97da36e",
+          "guideline_title": "Child and Adolescent Emotional Disorders",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "• Home environment, family life and"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "symptom:family-life-and",
+      "label": "Symptom",
+      "name": "family life and",
+      "document_id": "ICMR_STW_child-and-adolescent-emotional-disorders_b97da36e",
+      "guideline_title": "Child and Adolescent Emotional Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_child-and-adolescent-emotional-disorders_b97da36e",
+          "guideline_title": "Child and Adolescent Emotional Disorders",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "• Home environment, family life and"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "symptom:information-from-paretns-and-school",
+      "label": "Symptom",
+      "name": "Information (from paretns and school)",
+      "document_id": "ICMR_STW_child-and-adolescent-emotional-disorders_b97da36e",
+      "guideline_title": "Child and Adolescent Emotional Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_child-and-adolescent-emotional-disorders_b97da36e",
+          "guideline_title": "Child and Adolescent Emotional Disorders",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "• Information (from paretns and school)"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "disease:malaria",
+      "label": "Disease",
+      "name": "malaria",
+      "document_id": "ICMR_STW_child-and-adolescent-emotional-disorders_b97da36e",
+      "guideline_title": "Child and Adolescent Emotional Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_child-and-adolescent-emotional-disorders_b97da36e",
+          "guideline_title": "Child and Adolescent Emotional Disorders",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "malaria"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "treatment:anxiety-management-and-emotional-regulation-skills",
+      "label": "Treatment",
+      "name": "Anxiety management and emotional regulation skills",
+      "document_id": "ICMR_STW_child-and-adolescent-emotional-disorders_b97da36e",
+      "guideline_title": "Child and Adolescent Emotional Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_child-and-adolescent-emotional-disorders_b97da36e",
+          "guideline_title": "Child and Adolescent Emotional Disorders",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "• Anxiety management and emotional regulation skills"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "treatment:muscle-relaxation",
+      "label": "Treatment",
+      "name": "Muscle relaxation",
+      "document_id": "ICMR_STW_child-and-adolescent-emotional-disorders_b97da36e",
+      "guideline_title": "Child and Adolescent Emotional Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_child-and-adolescent-emotional-disorders_b97da36e",
+          "guideline_title": "Child and Adolescent Emotional Disorders",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "- Muscle relaxation"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "treatment:deep-breathing-exercises",
+      "label": "Treatment",
+      "name": "Deep breathing exercises",
+      "document_id": "ICMR_STW_child-and-adolescent-emotional-disorders_b97da36e",
+      "guideline_title": "Child and Adolescent Emotional Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_child-and-adolescent-emotional-disorders_b97da36e",
+          "guideline_title": "Child and Adolescent Emotional Disorders",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "- Deep breathing exercises"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "treatment:praanaayaama-yoga",
+      "label": "Treatment",
+      "name": "Praanaayaama / yoga",
+      "document_id": "ICMR_STW_child-and-adolescent-emotional-disorders_b97da36e",
+      "guideline_title": "Child and Adolescent Emotional Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_child-and-adolescent-emotional-disorders_b97da36e",
+          "guideline_title": "Child and Adolescent Emotional Disorders",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "- Praanaayaama / yoga"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "treatment:substituting-distressing-thoughts-with-more",
+      "label": "Treatment",
+      "name": "Substituting distressing thoughts with more",
+      "document_id": "ICMR_STW_child-and-adolescent-emotional-disorders_b97da36e",
+      "guideline_title": "Child and Adolescent Emotional Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_child-and-adolescent-emotional-disorders_b97da36e",
+          "guideline_title": "Child and Adolescent Emotional Disorders",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "- Substituting distressing thoughts with more"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "treatment:counsel-the-child-to-confide-any-distressing-thoughts",
+      "label": "Treatment",
+      "name": "Counsel the child to confide any distressing thoughts",
+      "document_id": "ICMR_STW_child-and-adolescent-emotional-disorders_b97da36e",
+      "guideline_title": "Child and Adolescent Emotional Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_child-and-adolescent-emotional-disorders_b97da36e",
+          "guideline_title": "Child and Adolescent Emotional Disorders",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "• Counsel the child to conﬁde any distressing thoughts,"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "treatment:encourage-the-child-to-gradually-return-to-the-usual",
+      "label": "Treatment",
+      "name": "Encourage the child to gradually return to the usual",
+      "document_id": "ICMR_STW_child-and-adolescent-emotional-disorders_b97da36e",
+      "guideline_title": "Child and Adolescent Emotional Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_child-and-adolescent-emotional-disorders_b97da36e",
+          "guideline_title": "Child and Adolescent Emotional Disorders",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "• Encourage the child to gradually return to the usual"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "disease:epilepsy",
+      "label": "Disease",
+      "name": "epilepsy",
+      "document_id": "ICMR_STW_child-and-adolescent-emotional-disorders_b97da36e",
+      "guideline_title": "Child and Adolescent Emotional Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_child-and-adolescent-emotional-disorders_b97da36e",
+          "guideline_title": "Child and Adolescent Emotional Disorders",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Neurology referral in suspected cases of epilepsy and"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "symptom:weakness",
+      "label": "Symptom",
+      "name": "weakness",
+      "document_id": "ICMR_STW_child-and-adolescent-emotional-disorders_b97da36e",
+      "guideline_title": "Child and Adolescent Emotional Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_child-and-adolescent-emotional-disorders_b97da36e",
+          "guideline_title": "Child and Adolescent Emotional Disorders",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Weakness and tiredness"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "symptom:headache",
+      "label": "Symptom",
+      "name": "headache",
+      "document_id": "ICMR_STW_child-and-adolescent-emotional-disorders_b97da36e",
+      "guideline_title": "Child and Adolescent Emotional Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_child-and-adolescent-emotional-disorders_b97da36e",
+          "guideline_title": "Child and Adolescent Emotional Disorders",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Headache"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "symptom:syncope",
+      "label": "Symptom",
+      "name": "syncope",
+      "document_id": "ICMR_STW_child-and-adolescent-emotional-disorders_b97da36e",
+      "guideline_title": "Child and Adolescent Emotional Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_child-and-adolescent-emotional-disorders_b97da36e",
+          "guideline_title": "Child and Adolescent Emotional Disorders",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Non-epileptic attacks of fainting"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "symptom:chest-pain",
+      "label": "Symptom",
+      "name": "chest pain",
+      "document_id": "ICMR_STW_child-and-adolescent-emotional-disorders_b97da36e",
+      "guideline_title": "Child and Adolescent Emotional Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_child-and-adolescent-emotional-disorders_b97da36e",
+          "guideline_title": "Child and Adolescent Emotional Disorders",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Chest pain and stomach pain"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "symptom:weight-loss",
+      "label": "Symptom",
+      "name": "weight loss",
+      "document_id": "ICMR_STW_child-and-adolescent-emotional-disorders_b97da36e",
+      "guideline_title": "Child and Adolescent Emotional Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_child-and-adolescent-emotional-disorders_b97da36e",
+          "guideline_title": "Child and Adolescent Emotional Disorders",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Decreased sleep, loss of appetite and weight loss"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "symptom:loss-of-appetite",
+      "label": "Symptom",
+      "name": "loss of appetite",
+      "document_id": "ICMR_STW_child-and-adolescent-emotional-disorders_b97da36e",
+      "guideline_title": "Child and Adolescent Emotional Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_child-and-adolescent-emotional-disorders_b97da36e",
+          "guideline_title": "Child and Adolescent Emotional Disorders",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Decreased sleep, loss of appetite and weight loss"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "diagnostictest:persistent-symptoms-of",
+      "label": "DiagnosticTest",
+      "name": "Persistent symptoms of",
+      "document_id": "ICMR_STW_child-and-adolescent-emotional-disorders_b97da36e",
+      "guideline_title": "Child and Adolescent Emotional Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_child-and-adolescent-emotional-disorders_b97da36e",
+          "guideline_title": "Child and Adolescent Emotional Disorders",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "• Persistent symptoms of"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "diagnostictest:unexplained-by",
+      "label": "DiagnosticTest",
+      "name": "Unexplained by",
+      "document_id": "ICMR_STW_child-and-adolescent-emotional-disorders_b97da36e",
+      "guideline_title": "Child and Adolescent Emotional Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_child-and-adolescent-emotional-disorders_b97da36e",
+          "guideline_title": "Child and Adolescent Emotional Disorders",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "• Unexplained by"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "diagnostictest:depression-and-anxiety",
+      "label": "DiagnosticTest",
+      "name": "Depression and anxiety",
+      "document_id": "ICMR_STW_child-and-adolescent-emotional-disorders_b97da36e",
+      "guideline_title": "Child and Adolescent Emotional Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_child-and-adolescent-emotional-disorders_b97da36e",
+          "guideline_title": "Child and Adolescent Emotional Disorders",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "• Depression and anxiety"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "diagnostictest:depression-more",
+      "label": "DiagnosticTest",
+      "name": "Depression more",
+      "document_id": "ICMR_STW_child-and-adolescent-emotional-disorders_b97da36e",
+      "guideline_title": "Child and Adolescent Emotional Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_child-and-adolescent-emotional-disorders_b97da36e",
+          "guideline_title": "Child and Adolescent Emotional Disorders",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "• Depression more"
+        }
+      ],
+      "properties": {}
+    }
+  ],
+  "relationships": [
+    {
+      "id": "c8f2d4ded469b0820966c4119bb660a25acd81f070164aa2b047a1d8f8d69833",
+      "type": "PUBLISHED_BY",
+      "source_id": "guideline:child-and-adolescent-emotional-disorders",
+      "source_label": "Guideline",
+      "target_id": "organization:indian-council-of-medical-research",
+      "target_label": "Organization",
+      "document_id": "ICMR_STW_child-and-adolescent-emotional-disorders_b97da36e",
+      "guideline_title": "Child and Adolescent Emotional Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_child-and-adolescent-emotional-disorders_b97da36e",
+        "guideline_title": "Child and Adolescent Emotional Disorders",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "© Indian Council of Medical Research and Department of Health Research, Ministry of Health & Family Welfare, Government of India."
+      },
+      "source_text": "© Indian Council of Medical Research and Department of Health Research, Ministry of Health & Family Welfare, Government of India."
+    },
+    {
+      "id": "61c02671681bf50980ef752ef6d0810eb1de16e294354d265457924114da2471",
+      "type": "PUBLISHED_BY",
+      "source_id": "guideline:child-and-adolescent-emotional-disorders",
+      "source_label": "Guideline",
+      "target_id": "organization:department-of-health-research",
+      "target_label": "Organization",
+      "document_id": "ICMR_STW_child-and-adolescent-emotional-disorders_b97da36e",
+      "guideline_title": "Child and Adolescent Emotional Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_child-and-adolescent-emotional-disorders_b97da36e",
+        "guideline_title": "Child and Adolescent Emotional Disorders",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "© Department of Health Research, Ministry of Health & Family Welfare, Government of India."
+      },
+      "source_text": "© Department of Health Research, Ministry of Health & Family Welfare, Government of India."
+    },
+    {
+      "id": "59cf4cc99355d19d7fb3218e70dbecb94ac2d7bd45c45d896f53c378b7a06563",
+      "type": "PART_OF_GUIDELINE",
+      "source_id": "workflow:childhood-emotional-disorders",
+      "source_label": "Workflow",
+      "target_id": "guideline:child-and-adolescent-emotional-disorders",
+      "target_label": "Guideline",
+      "document_id": "ICMR_STW_child-and-adolescent-emotional-disorders_b97da36e",
+      "guideline_title": "Child and Adolescent Emotional Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_child-and-adolescent-emotional-disorders_b97da36e",
+        "guideline_title": "Child and Adolescent Emotional Disorders",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "CHILDHOOD EMOTIONAL DISORDERS"
+      },
+      "source_text": "CHILDHOOD EMOTIONAL DISORDERS"
+    },
+    {
+      "id": "c2f202c6343f93eacc01697a9a6ae638ed8a9203ce50a987e45636858f922c8f",
+      "type": "MENTIONS",
+      "source_id": "workflow:childhood-emotional-disorders",
+      "source_label": "Workflow",
+      "target_id": "disease:childhood-emotional-disorders",
+      "target_label": "Disease",
+      "document_id": "ICMR_STW_child-and-adolescent-emotional-disorders_b97da36e",
+      "guideline_title": "Child and Adolescent Emotional Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_child-and-adolescent-emotional-disorders_b97da36e",
+        "guideline_title": "Child and Adolescent Emotional Disorders",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "CHILDHOOD EMOTIONAL DISORDERS"
+      },
+      "source_text": "CHILDHOOD EMOTIONAL DISORDERS"
+    },
+    {
+      "id": "ca4e8439e7d82dd372b1a08310e516e7a05cb7d43a7237e49501dde407a7b4e6",
+      "type": "BELONGS_TO_SPECIALTY",
+      "source_id": "workflow:childhood-emotional-disorders",
+      "source_label": "Workflow",
+      "target_id": "specialty:pediatrics",
+      "target_label": "Specialty",
+      "document_id": "ICMR_STW_child-and-adolescent-emotional-disorders_b97da36e",
+      "guideline_title": "Child and Adolescent Emotional Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_child-and-adolescent-emotional-disorders_b97da36e",
+        "guideline_title": "Child and Adolescent Emotional Disorders",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "CHILDHOOD EMOTIONAL DISORDERS"
+      },
+      "source_text": "CHILDHOOD EMOTIONAL DISORDERS"
+    },
+    {
+      "id": "d47138bb5aa72df663b79f8003ed7b58764a0d4fa923001bd51e87eacd3455f3",
+      "type": "HAS_SECTION",
+      "source_id": "workflow:childhood-emotional-disorders",
+      "source_label": "Workflow",
+      "target_id": "section:childhood-emotional-disorders-symptoms",
+      "target_label": "Section",
+      "document_id": "ICMR_STW_child-and-adolescent-emotional-disorders_b97da36e",
+      "guideline_title": "Child and Adolescent Emotional Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_child-and-adolescent-emotional-disorders_b97da36e",
+        "guideline_title": "Child and Adolescent Emotional Disorders",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "symptoms"
+      },
+      "source_text": "symptoms"
+    },
+    {
+      "id": "8709c48a451eed9fda1b9d2ac880865cb7f8c4cec142b825e484090423529773",
+      "type": "HAS_SECTION",
+      "source_id": "workflow:childhood-emotional-disorders",
+      "source_label": "Workflow",
+      "target_id": "section:childhood-emotional-disorders-clinical-findings",
+      "target_label": "Section",
+      "document_id": "ICMR_STW_child-and-adolescent-emotional-disorders_b97da36e",
+      "guideline_title": "Child and Adolescent Emotional Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_child-and-adolescent-emotional-disorders_b97da36e",
+        "guideline_title": "Child and Adolescent Emotional Disorders",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "PHYSICAL EXAMINATION"
+      },
+      "source_text": "PHYSICAL EXAMINATION"
+    },
+    {
+      "id": "a79fd940e7ec72803af1093ba14bddb49558640d824e9500b653a8dc6605e3b0",
+      "type": "HAS_SECTION",
+      "source_id": "workflow:childhood-emotional-disorders",
+      "source_label": "Workflow",
+      "target_id": "section:childhood-emotional-disorders-management",
+      "target_label": "Section",
+      "document_id": "ICMR_STW_child-and-adolescent-emotional-disorders_b97da36e",
+      "guideline_title": "Child and Adolescent Emotional Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_child-and-adolescent-emotional-disorders_b97da36e",
+        "guideline_title": "Child and Adolescent Emotional Disorders",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "MANAGEMENT"
+      },
+      "source_text": "MANAGEMENT"
+    },
+    {
+      "id": "c092cee9ac2c17e89f6e0aaf12e236742e728be8c1d937c3e615c06f0ca78d10",
+      "type": "HAS_SECTION",
+      "source_id": "workflow:childhood-emotional-disorders",
+      "source_label": "Workflow",
+      "target_id": "section:childhood-emotional-disorders-treatment",
+      "target_label": "Section",
+      "document_id": "ICMR_STW_child-and-adolescent-emotional-disorders_b97da36e",
+      "guideline_title": "Child and Adolescent Emotional Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_child-and-adolescent-emotional-disorders_b97da36e",
+        "guideline_title": "Child and Adolescent Emotional Disorders",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "treatment"
+      },
+      "source_text": "treatment"
+    },
+    {
+      "id": "1092d1b6a4495f24953f75c57dbfc6a67bc93ea1fbc9df1cd6d1fe7bea136dac",
+      "type": "HAS_SECTION",
+      "source_id": "workflow:childhood-emotional-disorders",
+      "source_label": "Workflow",
+      "target_id": "section:childhood-emotional-disorders-referral-criteria",
+      "target_label": "Section",
+      "document_id": "ICMR_STW_child-and-adolescent-emotional-disorders_b97da36e",
+      "guideline_title": "Child and Adolescent Emotional Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_child-and-adolescent-emotional-disorders_b97da36e",
+        "guideline_title": "Child and Adolescent Emotional Disorders",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "REFERRAL"
+      },
+      "source_text": "REFERRAL"
+    },
+    {
+      "id": "c55f34d726ec950f19e4096acbc96c3ea1885ef3a7d7f39f9b7b794efd431dec",
+      "type": "HAS_SECTION",
+      "source_id": "workflow:childhood-emotional-disorders",
+      "source_label": "Workflow",
+      "target_id": "section:childhood-emotional-disorders-diagnosis",
+      "target_label": "Section",
+      "document_id": "ICMR_STW_child-and-adolescent-emotional-disorders_b97da36e",
+      "guideline_title": "Child and Adolescent Emotional Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_child-and-adolescent-emotional-disorders_b97da36e",
+        "guideline_title": "Child and Adolescent Emotional Disorders",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "DIAGNOSIS"
+      },
+      "source_text": "DIAGNOSIS"
+    },
+    {
+      "id": "cb65e15977e64e306ad8a8dfb507affbe27e210a9069ae880226e3806dec06c3",
+      "type": "HAS_CHUNK",
+      "source_id": "workflow:childhood-emotional-disorders",
+      "source_label": "Workflow",
+      "target_id": "clinicalchunk:e38ee5eb1a771b2626c0c3f4",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_child-and-adolescent-emotional-disorders_b97da36e",
+      "guideline_title": "Child and Adolescent Emotional Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_child-and-adolescent-emotional-disorders_b97da36e",
+        "guideline_title": "Child and Adolescent Emotional Disorders",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "CLINICAL PRESENTATION - Recent Onset Behavioral Changes Standard Treatment Workﬂow (STW) for the Management of CHILDHOOD EMOTIONAL DISORDERS This STW has been prepared by national experts of India with feasibility considerations for various levels of healthcare system in the country. Kindly visit the website of DHR for more information: https://dhr.gov.in/ © Department of Health Research, Ministry of Health & Family Welfare, Government of India. KEEP A HIGH THRESHOLD FOR INVASIVE PROCEDURES CAUT"
+      },
+      "source_text": "CLINICAL PRESENTATION - Recent Onset Behavioral Changes Standard Treatment Workﬂow (STW) for the Management of CHILDHOOD EMOTIONAL DISORDERS This STW has been prepared by national experts of India with feasibility considerations for various levels of healthcare system in the country. Kindly visit the website of DHR for more information: https://dhr.gov.in/ © Department of Health Research, Ministry of Health & Family Welfare, Government of India. KEEP A HIGH THRESHOLD FOR INVASIVE PROCEDURES CAUT"
+    },
+    {
+      "id": "9241929c475471301d56c936b10196a86272275180b563b7463341982d89886f",
+      "type": "HAS_CHUNK",
+      "source_id": "workflow:childhood-emotional-disorders",
+      "source_label": "Workflow",
+      "target_id": "clinicalchunk:e97319602443e29ac774c92d",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_child-and-adolescent-emotional-disorders_b97da36e",
+      "guideline_title": "Child and Adolescent Emotional Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_child-and-adolescent-emotional-disorders_b97da36e",
+        "guideline_title": "Child and Adolescent Emotional Disorders",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "l range of symptoms • Home environment, family life and relationships, parenting practices and stressors • Information (from paretns and school) about school performance, behavior, school refusal, bullying experiences, peer relations and any recent change PARENT INTERVIEW AND HISTORY TAKING • Develop rapport • Ask subjective distress (low mood, irritability, sadness, lack of enjoyment of activities, worries, fears, tensions, autonomic symptoms) • Stressful events (loss, death in the family, sepa"
+      },
+      "source_text": "l range of symptoms • Home environment, family life and relationships, parenting practices and stressors • Information (from paretns and school) about school performance, behavior, school refusal, bullying experiences, peer relations and any recent change PARENT INTERVIEW AND HISTORY TAKING • Develop rapport • Ask subjective distress (low mood, irritability, sadness, lack of enjoyment of activities, worries, fears, tensions, autonomic symptoms) • Stressful events (loss, death in the family, sepa"
+    },
+    {
+      "id": "a07817d6e010ed9fafd8e0d42b2ec053b026addfb230fb263a770fd2fabedb70",
+      "type": "HAS_CHUNK",
+      "source_id": "section:childhood-emotional-disorders-symptoms",
+      "source_label": "Section",
+      "target_id": "clinicalchunk:e97319602443e29ac774c92d",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_child-and-adolescent-emotional-disorders_b97da36e",
+      "guideline_title": "Child and Adolescent Emotional Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_child-and-adolescent-emotional-disorders_b97da36e",
+        "guideline_title": "Child and Adolescent Emotional Disorders",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "l range of symptoms • Home environment, family life and relationships, parenting practices and stressors • Information (from paretns and school) about school performance, behavior, school refusal, bullying experiences, peer relations and any recent change PARENT INTERVIEW AND HISTORY TAKING • Develop rapport • Ask subjective distress (low mood, irritability, sadness, lack of enjoyment of activities, worries, fears, tensions, autonomic symptoms) • Stressful events (loss, death in the family, sepa"
+      },
+      "source_text": "l range of symptoms • Home environment, family life and relationships, parenting practices and stressors • Information (from paretns and school) about school performance, behavior, school refusal, bullying experiences, peer relations and any recent change PARENT INTERVIEW AND HISTORY TAKING • Develop rapport • Ask subjective distress (low mood, irritability, sadness, lack of enjoyment of activities, worries, fears, tensions, autonomic symptoms) • Stressful events (loss, death in the family, sepa"
+    },
+    {
+      "id": "e7b41774da77ea7fe526307fbb07bd98f263150634de057a0ffb16e019177b8b",
+      "type": "HAS_CHUNK",
+      "source_id": "section:childhood-emotional-disorders-symptoms",
+      "source_label": "Section",
+      "target_id": "clinicalchunk:92917fbf5467a618441087f2",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_child-and-adolescent-emotional-disorders_b97da36e",
+      "guideline_title": "Child and Adolescent Emotional Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_child-and-adolescent-emotional-disorders_b97da36e",
+        "guideline_title": "Child and Adolescent Emotional Disorders",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "nce PHYSICAL EXAMINATION MANAGEMENT WORK WITH PARENTS • PSYCHOEDUCATION: - Child is emotionally disturbed and not able to function well - Not the child’s fault - Avoid undue criticism, over expectation, unfair comparison, scolding and punishment - Parents’ support, encouragement and understanding is important • Counsel about suicidal risk in depression and to be alert to pointers to suicidality • Evaluation and management of the mental health issues in parents • Discuss about speciﬁc steps to re"
+      },
+      "source_text": "nce PHYSICAL EXAMINATION MANAGEMENT WORK WITH PARENTS • PSYCHOEDUCATION: - Child is emotionally disturbed and not able to function well - Not the child’s fault - Avoid undue criticism, over expectation, unfair comparison, scolding and punishment - Parents’ support, encouragement and understanding is important • Counsel about suicidal risk in depression and to be alert to pointers to suicidality • Evaluation and management of the mental health issues in parents • Discuss about speciﬁc steps to re"
+    },
+    {
+      "id": "821d109c310ce80b1939cdec76e203c00523117d1c19ffcab568bbede3c871f5",
+      "type": "HAS_CHUNK",
+      "source_id": "section:childhood-emotional-disorders-clinical-findings",
+      "source_label": "Section",
+      "target_id": "clinicalchunk:92917fbf5467a618441087f2",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_child-and-adolescent-emotional-disorders_b97da36e",
+      "guideline_title": "Child and Adolescent Emotional Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_child-and-adolescent-emotional-disorders_b97da36e",
+        "guideline_title": "Child and Adolescent Emotional Disorders",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "nce PHYSICAL EXAMINATION MANAGEMENT WORK WITH PARENTS • PSYCHOEDUCATION: - Child is emotionally disturbed and not able to function well - Not the child’s fault - Avoid undue criticism, over expectation, unfair comparison, scolding and punishment - Parents’ support, encouragement and understanding is important • Counsel about suicidal risk in depression and to be alert to pointers to suicidality • Evaluation and management of the mental health issues in parents • Discuss about speciﬁc steps to re"
+      },
+      "source_text": "nce PHYSICAL EXAMINATION MANAGEMENT WORK WITH PARENTS • PSYCHOEDUCATION: - Child is emotionally disturbed and not able to function well - Not the child’s fault - Avoid undue criticism, over expectation, unfair comparison, scolding and punishment - Parents’ support, encouragement and understanding is important • Counsel about suicidal risk in depression and to be alert to pointers to suicidality • Evaluation and management of the mental health issues in parents • Discuss about speciﬁc steps to re"
+    },
+    {
+      "id": "671e8f806ea8ec45e7554472191b17a3f44752932b2d2c170a5fa86622b1f0d2",
+      "type": "HAS_CHUNK",
+      "source_id": "section:childhood-emotional-disorders-management",
+      "source_label": "Section",
+      "target_id": "clinicalchunk:92917fbf5467a618441087f2",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_child-and-adolescent-emotional-disorders_b97da36e",
+      "guideline_title": "Child and Adolescent Emotional Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_child-and-adolescent-emotional-disorders_b97da36e",
+        "guideline_title": "Child and Adolescent Emotional Disorders",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "nce PHYSICAL EXAMINATION MANAGEMENT WORK WITH PARENTS • PSYCHOEDUCATION: - Child is emotionally disturbed and not able to function well - Not the child’s fault - Avoid undue criticism, over expectation, unfair comparison, scolding and punishment - Parents’ support, encouragement and understanding is important • Counsel about suicidal risk in depression and to be alert to pointers to suicidality • Evaluation and management of the mental health issues in parents • Discuss about speciﬁc steps to re"
+      },
+      "source_text": "nce PHYSICAL EXAMINATION MANAGEMENT WORK WITH PARENTS • PSYCHOEDUCATION: - Child is emotionally disturbed and not able to function well - Not the child’s fault - Avoid undue criticism, over expectation, unfair comparison, scolding and punishment - Parents’ support, encouragement and understanding is important • Counsel about suicidal risk in depression and to be alert to pointers to suicidality • Evaluation and management of the mental health issues in parents • Discuss about speciﬁc steps to re"
+    },
+    {
+      "id": "0dcd167934457c7d9a264fc08443b6ba0aa38b5a399decbb6f59d83897331ede",
+      "type": "HAS_CHUNK",
+      "source_id": "section:childhood-emotional-disorders-treatment",
+      "source_label": "Section",
+      "target_id": "clinicalchunk:92917fbf5467a618441087f2",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_child-and-adolescent-emotional-disorders_b97da36e",
+      "guideline_title": "Child and Adolescent Emotional Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_child-and-adolescent-emotional-disorders_b97da36e",
+        "guideline_title": "Child and Adolescent Emotional Disorders",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "nce PHYSICAL EXAMINATION MANAGEMENT WORK WITH PARENTS • PSYCHOEDUCATION: - Child is emotionally disturbed and not able to function well - Not the child’s fault - Avoid undue criticism, over expectation, unfair comparison, scolding and punishment - Parents’ support, encouragement and understanding is important • Counsel about suicidal risk in depression and to be alert to pointers to suicidality • Evaluation and management of the mental health issues in parents • Discuss about speciﬁc steps to re"
+      },
+      "source_text": "nce PHYSICAL EXAMINATION MANAGEMENT WORK WITH PARENTS • PSYCHOEDUCATION: - Child is emotionally disturbed and not able to function well - Not the child’s fault - Avoid undue criticism, over expectation, unfair comparison, scolding and punishment - Parents’ support, encouragement and understanding is important • Counsel about suicidal risk in depression and to be alert to pointers to suicidality • Evaluation and management of the mental health issues in parents • Discuss about speciﬁc steps to re"
+    },
+    {
+      "id": "0f2c08738cbde3b271072c5ffa290d4c6f25c486100c5f22f5d7d8e8ff6afe91",
+      "type": "HAS_CHUNK",
+      "source_id": "section:childhood-emotional-disorders-treatment",
+      "source_label": "Section",
+      "target_id": "clinicalchunk:494d05fdb0d6369e19395da3",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_child-and-adolescent-emotional-disorders_b97da36e",
+      "guideline_title": "Child and Adolescent Emotional Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_child-and-adolescent-emotional-disorders_b97da36e",
+        "guideline_title": "Child and Adolescent Emotional Disorders",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "hild to conﬁde any distressing thoughts, including thoughts of death and dying • Encourage the child to gradually return to the usual life and activities in a step-by step manner with parental support and encouragement WORK WITH THE CHILD WORK WITH SCHOOL • Give feedback to the school about child’s condition and stress, need for support, encouragement and school’s cooperation. • If school refusal, graded return to school: encourage child to return to school gradually with the support of family a"
+      },
+      "source_text": "hild to conﬁde any distressing thoughts, including thoughts of death and dying • Encourage the child to gradually return to the usual life and activities in a step-by step manner with parental support and encouragement WORK WITH THE CHILD WORK WITH SCHOOL • Give feedback to the school about child’s condition and stress, need for support, encouragement and school’s cooperation. • If school refusal, graded return to school: encourage child to return to school gradually with the support of family a"
+    },
+    {
+      "id": "db83377958f3f1c379751d0f7087230cace24994eb209bbb1d83a52de2c79ed2",
+      "type": "HAS_CHUNK",
+      "source_id": "section:childhood-emotional-disorders-treatment",
+      "source_label": "Section",
+      "target_id": "clinicalchunk:2db5bbc76879413169e3fdcc",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_child-and-adolescent-emotional-disorders_b97da36e",
+      "guideline_title": "Child and Adolescent Emotional Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_child-and-adolescent-emotional-disorders_b97da36e",
+        "guideline_title": "Child and Adolescent Emotional Disorders",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "rug if they are troublesome • Avoid benzodiazepines (except as temporary measure for few weeks in severe anxiety attacks or panic attacks - Clonazepam 0.25- 1 mg /day) MEDICATION (MODERATE CASE OF DEPRESSION OR ANXIETY IN ADOLESCENTS) SECONDARY CARE (DISTRICT HOSPITAL) • Review and reassess diagnosis through detailed clinical using Rutter’s multi-axial system • Review the treatment received and plan multi-modal treatment. • Reconsider medications, and augmentation strategies • Review child’s and"
+      },
+      "source_text": "rug if they are troublesome • Avoid benzodiazepines (except as temporary measure for few weeks in severe anxiety attacks or panic attacks - Clonazepam 0.25- 1 mg /day) MEDICATION (MODERATE CASE OF DEPRESSION OR ANXIETY IN ADOLESCENTS) SECONDARY CARE (DISTRICT HOSPITAL) • Review and reassess diagnosis through detailed clinical using Rutter’s multi-axial system • Review the treatment received and plan multi-modal treatment. • Reconsider medications, and augmentation strategies • Review child’s and"
+    },
+    {
+      "id": "d693689e666ffcd6946b8e3d1e52fa0cac5a38c92b9b19231414d00c9c52e4e2",
+      "type": "HAS_CHUNK",
+      "source_id": "section:childhood-emotional-disorders-treatment",
+      "source_label": "Section",
+      "target_id": "clinicalchunk:ab8ff1ca4ad3e1d8154816b4",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_child-and-adolescent-emotional-disorders_b97da36e",
+      "guideline_title": "Child and Adolescent Emotional Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_child-and-adolescent-emotional-disorders_b97da36e",
+        "guideline_title": "Child and Adolescent Emotional Disorders",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "lt situations in small steps, improving interpersonal relationships • Parent counselling to address family issues, communication and interaction patterns • Collaborate with school wherever necessary (get school report; explain problem in simple terms, and suggest ways by which school can help) • Recognize and manage less common problems such as obsessive compulsive disorder, psychoses and bipolar disorders • Manage adolescents with mild / moderate suicidal risk TERTIARY CARE (MEDICAL COLLEGE / R"
+      },
+      "source_text": "lt situations in small steps, improving interpersonal relationships • Parent counselling to address family issues, communication and interaction patterns • Collaborate with school wherever necessary (get school report; explain problem in simple terms, and suggest ways by which school can help) • Recognize and manage less common problems such as obsessive compulsive disorder, psychoses and bipolar disorders • Manage adolescents with mild / moderate suicidal risk TERTIARY CARE (MEDICAL COLLEGE / R"
+    },
+    {
+      "id": "e337a65af160a20eba9f420990011b42f2851c814cc4aef905bedf385fbf89d4",
+      "type": "HAS_CHUNK",
+      "source_id": "section:childhood-emotional-disorders-treatment",
+      "source_label": "Section",
+      "target_id": "clinicalchunk:b247c46098000f2397760117",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_child-and-adolescent-emotional-disorders_b97da36e",
+      "guideline_title": "Child and Adolescent Emotional Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_child-and-adolescent-emotional-disorders_b97da36e",
+        "guideline_title": "Child and Adolescent Emotional Disorders",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "older children with severe OCD, depression, and anxiety disorders • ECT on case to case basis (older adolescents with severe depression, mania, psychosis or catatonia unresponsive to adequate pharmacological management) • Appropriate psycho-social steps if there is abuse, maltreatment or neglect • Neurology referral in suspected cases of epilepsy and organicity (Rule out) This STW has been prepared by national experts of India with feasibility considerations for various levels of healthcare syst"
+      },
+      "source_text": "older children with severe OCD, depression, and anxiety disorders • ECT on case to case basis (older adolescents with severe depression, mania, psychosis or catatonia unresponsive to adequate pharmacological management) • Appropriate psycho-social steps if there is abuse, maltreatment or neglect • Neurology referral in suspected cases of epilepsy and organicity (Rule out) This STW has been prepared by national experts of India with feasibility considerations for various levels of healthcare syst"
+    },
+    {
+      "id": "beb9c35d8f3f583bd6820100d9276d0f88a22ad960a11858ad41214d27e617e8",
+      "type": "HAS_CHUNK",
+      "source_id": "section:childhood-emotional-disorders-treatment",
+      "source_label": "Section",
+      "target_id": "clinicalchunk:3489784df644ed05a625f2a0",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_child-and-adolescent-emotional-disorders_b97da36e",
+      "guideline_title": "Child and Adolescent Emotional Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_child-and-adolescent-emotional-disorders_b97da36e",
+        "guideline_title": "Child and Adolescent Emotional Disorders",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "ndian Council of Medical Research and Department of Health Research, Ministry of Health & Family Welfare, Government of India. KEEP A HIGH THRESHOLD FOR INVASIVE PROCEDURES SOMATIC (PHYSICALLY UNEXPLAINED) SYMPTOMS • Weakness and tiredness • Aches and pains • Headache • Non-epileptic attacks of fainting • Chest pain and stomach pain • Hyperventilation- often triggered by stress or distress SYMPTOMS OF DEPRESSION • Loss of interest in usual activities • Recent deterioration in school performance "
+      },
+      "source_text": "ndian Council of Medical Research and Department of Health Research, Ministry of Health & Family Welfare, Government of India. KEEP A HIGH THRESHOLD FOR INVASIVE PROCEDURES SOMATIC (PHYSICALLY UNEXPLAINED) SYMPTOMS • Weakness and tiredness • Aches and pains • Headache • Non-epileptic attacks of fainting • Chest pain and stomach pain • Hyperventilation- often triggered by stress or distress SYMPTOMS OF DEPRESSION • Loss of interest in usual activities • Recent deterioration in school performance "
+    },
+    {
+      "id": "36159cad29865d4719930b2e68b655fc7c65809af98a8f5f9a2ccab2c162ca10",
+      "type": "HAS_CHUNK",
+      "source_id": "section:childhood-emotional-disorders-treatment",
+      "source_label": "Section",
+      "target_id": "clinicalchunk:e99b9ca9318ce3d469a58d26",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_child-and-adolescent-emotional-disorders_b97da36e",
+      "guideline_title": "Child and Adolescent Emotional Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_child-and-adolescent-emotional-disorders_b97da36e",
+        "guideline_title": "Child and Adolescent Emotional Disorders",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "d ranks • Excessive fear and avoidance of some objects or situations (insects, animals, ghosts) • Reluctance or refusal to go to school • Very shy, avoids social situations, scared of talking or interacting with strangers, • Clinging to mother, scared of being separated from mother • Frequent expression of suicidal ideation/ attempted suicide / self-harm behavior such as self-cutting • Severe symptoms • Complicated picture, or features of obsessive compulsive disorder (OCD) • No response to inte"
+      },
+      "source_text": "d ranks • Excessive fear and avoidance of some objects or situations (insects, animals, ghosts) • Reluctance or refusal to go to school • Very shy, avoids social situations, scared of talking or interacting with strangers, • Clinging to mother, scared of being separated from mother • Frequent expression of suicidal ideation/ attempted suicide / self-harm behavior such as self-cutting • Severe symptoms • Complicated picture, or features of obsessive compulsive disorder (OCD) • No response to inte"
+    },
+    {
+      "id": "e3a5d190850fb9a194c2025d098b03e60251d8a2714f8db5c7bbb2522db226e0",
+      "type": "HAS_CHUNK",
+      "source_id": "section:childhood-emotional-disorders-referral-criteria",
+      "source_label": "Section",
+      "target_id": "clinicalchunk:e99b9ca9318ce3d469a58d26",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_child-and-adolescent-emotional-disorders_b97da36e",
+      "guideline_title": "Child and Adolescent Emotional Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_child-and-adolescent-emotional-disorders_b97da36e",
+        "guideline_title": "Child and Adolescent Emotional Disorders",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "d ranks • Excessive fear and avoidance of some objects or situations (insects, animals, ghosts) • Reluctance or refusal to go to school • Very shy, avoids social situations, scared of talking or interacting with strangers, • Clinging to mother, scared of being separated from mother • Frequent expression of suicidal ideation/ attempted suicide / self-harm behavior such as self-cutting • Severe symptoms • Complicated picture, or features of obsessive compulsive disorder (OCD) • No response to inte"
+      },
+      "source_text": "d ranks • Excessive fear and avoidance of some objects or situations (insects, animals, ghosts) • Reluctance or refusal to go to school • Very shy, avoids social situations, scared of talking or interacting with strangers, • Clinging to mother, scared of being separated from mother • Frequent expression of suicidal ideation/ attempted suicide / self-harm behavior such as self-cutting • Severe symptoms • Complicated picture, or features of obsessive compulsive disorder (OCD) • No response to inte"
+    },
+    {
+      "id": "5a30e3bef3821a102cad398e979f0d2cd69140bffd3e5f7a4c3194d9d0a0d297",
+      "type": "HAS_CHUNK",
+      "source_id": "section:childhood-emotional-disorders-diagnosis",
+      "source_label": "Section",
+      "target_id": "clinicalchunk:e99b9ca9318ce3d469a58d26",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_child-and-adolescent-emotional-disorders_b97da36e",
+      "guideline_title": "Child and Adolescent Emotional Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_child-and-adolescent-emotional-disorders_b97da36e",
+        "guideline_title": "Child and Adolescent Emotional Disorders",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "d ranks • Excessive fear and avoidance of some objects or situations (insects, animals, ghosts) • Reluctance or refusal to go to school • Very shy, avoids social situations, scared of talking or interacting with strangers, • Clinging to mother, scared of being separated from mother • Frequent expression of suicidal ideation/ attempted suicide / self-harm behavior such as self-cutting • Severe symptoms • Complicated picture, or features of obsessive compulsive disorder (OCD) • No response to inte"
+      },
+      "source_text": "d ranks • Excessive fear and avoidance of some objects or situations (insects, animals, ghosts) • Reluctance or refusal to go to school • Very shy, avoids social situations, scared of talking or interacting with strangers, • Clinging to mother, scared of being separated from mother • Frequent expression of suicidal ideation/ attempted suicide / self-harm behavior such as self-cutting • Severe symptoms • Complicated picture, or features of obsessive compulsive disorder (OCD) • No response to inte"
+    },
+    {
+      "id": "a4795cedf8d76c527ed43b7b9b362e8ed747518c4627267b9a42a0e3401940d3",
+      "type": "HAS_CHUNK",
+      "source_id": "section:childhood-emotional-disorders-diagnosis",
+      "source_label": "Section",
+      "target_id": "clinicalchunk:b35e56f653c921a1f8175e3e",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_child-and-adolescent-emotional-disorders_b97da36e",
+      "guideline_title": "Child and Adolescent Emotional Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_child-and-adolescent-emotional-disorders_b97da36e",
+        "guideline_title": "Child and Adolescent Emotional Disorders",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "f Health and Family Welfare, Government of India October/ 2019 stw.icmr.org.in"
+      },
+      "source_text": "f Health and Family Welfare, Government of India October/ 2019 stw.icmr.org.in"
+    },
+    {
+      "id": "9fb34ed88043848fbd82b6d1059f5089af5f9e0326991f8f9e68fd8d5a591c3e",
+      "type": "SUPPORTED_BY",
+      "source_id": "clinicalfinding:anaemia",
+      "source_label": "ClinicalFinding",
+      "target_id": "clinicalchunk:e38ee5eb1a771b2626c0c3f4",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_child-and-adolescent-emotional-disorders_b97da36e",
+      "guideline_title": "Child and Adolescent Emotional Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_child-and-adolescent-emotional-disorders_b97da36e",
+        "guideline_title": "Child and Adolescent Emotional Disorders",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "(anemia and thyroid"
+      },
+      "source_text": "(anemia and thyroid"
+    },
+    {
+      "id": "a5199fb63ec4b30a9df7977c4515189f5999d257c4a8d4767d89d35bffc20ac9",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:e38ee5eb1a771b2626c0c3f4",
+      "source_label": "ClinicalChunk",
+      "target_id": "clinicalfinding:anaemia",
+      "target_label": "ClinicalFinding",
+      "document_id": "ICMR_STW_child-and-adolescent-emotional-disorders_b97da36e",
+      "guideline_title": "Child and Adolescent Emotional Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_child-and-adolescent-emotional-disorders_b97da36e",
+        "guideline_title": "Child and Adolescent Emotional Disorders",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "(anemia and thyroid"
+      },
+      "source_text": "(anemia and thyroid"
+    },
+    {
+      "id": "cc155d4a5094a1ceb91368a82bb97dfabb5ea5aba20fbeec85c48dae564283c4",
+      "type": "HAS_FINDING",
+      "source_id": "disease:childhood-emotional-disorders",
+      "source_label": "Disease",
+      "target_id": "clinicalfinding:anaemia",
+      "target_label": "ClinicalFinding",
+      "document_id": "ICMR_STW_child-and-adolescent-emotional-disorders_b97da36e",
+      "guideline_title": "Child and Adolescent Emotional Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_child-and-adolescent-emotional-disorders_b97da36e",
+        "guideline_title": "Child and Adolescent Emotional Disorders",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "(anemia and thyroid"
+      },
+      "source_text": "(anemia and thyroid"
+    },
+    {
+      "id": "c6d5740bdd6654f6b5af57dba7c0b636cc914545aa46ab66abc88506d50456bc",
+      "type": "SUPPORTED_BY",
+      "source_id": "disease:anemia",
+      "source_label": "Disease",
+      "target_id": "clinicalchunk:e38ee5eb1a771b2626c0c3f4",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_child-and-adolescent-emotional-disorders_b97da36e",
+      "guideline_title": "Child and Adolescent Emotional Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_child-and-adolescent-emotional-disorders_b97da36e",
+        "guideline_title": "Child and Adolescent Emotional Disorders",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "(anemia and thyroid"
+      },
+      "source_text": "(anemia and thyroid"
+    },
+    {
+      "id": "82608cc98743312b471137fb15eeaeed9904f69e8224b24ab043e9263178556f",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:e38ee5eb1a771b2626c0c3f4",
+      "source_label": "ClinicalChunk",
+      "target_id": "disease:anemia",
+      "target_label": "Disease",
+      "document_id": "ICMR_STW_child-and-adolescent-emotional-disorders_b97da36e",
+      "guideline_title": "Child and Adolescent Emotional Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_child-and-adolescent-emotional-disorders_b97da36e",
+        "guideline_title": "Child and Adolescent Emotional Disorders",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "(anemia and thyroid"
+      },
+      "source_text": "(anemia and thyroid"
+    },
+    {
+      "id": "66086b8dad1fdac6a0ade544809e419ac8d8285c11720796621cc844d42fc845",
+      "type": "SUPPORTED_BY",
+      "source_id": "symptom:home-environment",
+      "source_label": "Symptom",
+      "target_id": "clinicalchunk:e97319602443e29ac774c92d",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_child-and-adolescent-emotional-disorders_b97da36e",
+      "guideline_title": "Child and Adolescent Emotional Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_child-and-adolescent-emotional-disorders_b97da36e",
+        "guideline_title": "Child and Adolescent Emotional Disorders",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Home environment, family life and"
+      },
+      "source_text": "• Home environment, family life and"
+    },
+    {
+      "id": "4986a7e2b3f16ea6bc6b901e07a9ccf60b6854c884f61587d4fc30185172edfe",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:e97319602443e29ac774c92d",
+      "source_label": "ClinicalChunk",
+      "target_id": "symptom:home-environment",
+      "target_label": "Symptom",
+      "document_id": "ICMR_STW_child-and-adolescent-emotional-disorders_b97da36e",
+      "guideline_title": "Child and Adolescent Emotional Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_child-and-adolescent-emotional-disorders_b97da36e",
+        "guideline_title": "Child and Adolescent Emotional Disorders",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Home environment, family life and"
+      },
+      "source_text": "• Home environment, family life and"
+    },
+    {
+      "id": "aebb47d4b41a4842a46e825e725e4019709b6f578bf1566fc011b07a795832ad",
+      "type": "HAS_SYMPTOM",
+      "source_id": "disease:childhood-emotional-disorders",
+      "source_label": "Disease",
+      "target_id": "symptom:home-environment",
+      "target_label": "Symptom",
+      "document_id": "ICMR_STW_child-and-adolescent-emotional-disorders_b97da36e",
+      "guideline_title": "Child and Adolescent Emotional Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_child-and-adolescent-emotional-disorders_b97da36e",
+        "guideline_title": "Child and Adolescent Emotional Disorders",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Home environment, family life and"
+      },
+      "source_text": "• Home environment, family life and"
+    },
+    {
+      "id": "c24a4d7b9f372dd3c46ba3f670e82c61d76497da5f1cc657ea4919e989440323",
+      "type": "SUPPORTED_BY",
+      "source_id": "symptom:family-life-and",
+      "source_label": "Symptom",
+      "target_id": "clinicalchunk:e97319602443e29ac774c92d",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_child-and-adolescent-emotional-disorders_b97da36e",
+      "guideline_title": "Child and Adolescent Emotional Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_child-and-adolescent-emotional-disorders_b97da36e",
+        "guideline_title": "Child and Adolescent Emotional Disorders",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Home environment, family life and"
+      },
+      "source_text": "• Home environment, family life and"
+    },
+    {
+      "id": "070a8eaa7def2e7122b6aae422331b47ab786c46ec423557f20c01a07d61b367",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:e97319602443e29ac774c92d",
+      "source_label": "ClinicalChunk",
+      "target_id": "symptom:family-life-and",
+      "target_label": "Symptom",
+      "document_id": "ICMR_STW_child-and-adolescent-emotional-disorders_b97da36e",
+      "guideline_title": "Child and Adolescent Emotional Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_child-and-adolescent-emotional-disorders_b97da36e",
+        "guideline_title": "Child and Adolescent Emotional Disorders",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Home environment, family life and"
+      },
+      "source_text": "• Home environment, family life and"
+    },
+    {
+      "id": "6c7f2735e9bc234e98bf1f7cb5ab0c41608345583fefcbe4509fa8f7da84e804",
+      "type": "HAS_SYMPTOM",
+      "source_id": "disease:childhood-emotional-disorders",
+      "source_label": "Disease",
+      "target_id": "symptom:family-life-and",
+      "target_label": "Symptom",
+      "document_id": "ICMR_STW_child-and-adolescent-emotional-disorders_b97da36e",
+      "guideline_title": "Child and Adolescent Emotional Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_child-and-adolescent-emotional-disorders_b97da36e",
+        "guideline_title": "Child and Adolescent Emotional Disorders",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Home environment, family life and"
+      },
+      "source_text": "• Home environment, family life and"
+    },
+    {
+      "id": "950c38b29abd3e1e62113fbf40ac545e1376e8814d86a0790854030ce1ee7a41",
+      "type": "SUPPORTED_BY",
+      "source_id": "symptom:information-from-paretns-and-school",
+      "source_label": "Symptom",
+      "target_id": "clinicalchunk:e97319602443e29ac774c92d",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_child-and-adolescent-emotional-disorders_b97da36e",
+      "guideline_title": "Child and Adolescent Emotional Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_child-and-adolescent-emotional-disorders_b97da36e",
+        "guideline_title": "Child and Adolescent Emotional Disorders",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Information (from paretns and school)"
+      },
+      "source_text": "• Information (from paretns and school)"
+    },
+    {
+      "id": "4280969b8c3b10f43e69fa6780c803aef2445088ec1c4873f978cec07be83ccf",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:e97319602443e29ac774c92d",
+      "source_label": "ClinicalChunk",
+      "target_id": "symptom:information-from-paretns-and-school",
+      "target_label": "Symptom",
+      "document_id": "ICMR_STW_child-and-adolescent-emotional-disorders_b97da36e",
+      "guideline_title": "Child and Adolescent Emotional Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_child-and-adolescent-emotional-disorders_b97da36e",
+        "guideline_title": "Child and Adolescent Emotional Disorders",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Information (from paretns and school)"
+      },
+      "source_text": "• Information (from paretns and school)"
+    },
+    {
+      "id": "8f4e0cae91431ce9341f78691d79352fe4ab5a4bb1bc91b51ea5b3837b223f33",
+      "type": "HAS_SYMPTOM",
+      "source_id": "disease:childhood-emotional-disorders",
+      "source_label": "Disease",
+      "target_id": "symptom:information-from-paretns-and-school",
+      "target_label": "Symptom",
+      "document_id": "ICMR_STW_child-and-adolescent-emotional-disorders_b97da36e",
+      "guideline_title": "Child and Adolescent Emotional Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_child-and-adolescent-emotional-disorders_b97da36e",
+        "guideline_title": "Child and Adolescent Emotional Disorders",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Information (from paretns and school)"
+      },
+      "source_text": "• Information (from paretns and school)"
+    },
+    {
+      "id": "b32d7605a882d49b8e3c6566f3f9af4ebf3faf6d86d98736be62099766b16986",
+      "type": "SUPPORTED_BY",
+      "source_id": "disease:malaria",
+      "source_label": "Disease",
+      "target_id": "clinicalchunk:e97319602443e29ac774c92d",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_child-and-adolescent-emotional-disorders_b97da36e",
+      "guideline_title": "Child and Adolescent Emotional Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_child-and-adolescent-emotional-disorders_b97da36e",
+        "guideline_title": "Child and Adolescent Emotional Disorders",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "malaria"
+      },
+      "source_text": "malaria"
+    },
+    {
+      "id": "3cd9b830f94b6d171d6e157289025ae6e4a94820b9b29af84881b9063e27b6ba",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:e97319602443e29ac774c92d",
+      "source_label": "ClinicalChunk",
+      "target_id": "disease:malaria",
+      "target_label": "Disease",
+      "document_id": "ICMR_STW_child-and-adolescent-emotional-disorders_b97da36e",
+      "guideline_title": "Child and Adolescent Emotional Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_child-and-adolescent-emotional-disorders_b97da36e",
+        "guideline_title": "Child and Adolescent Emotional Disorders",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "malaria"
+      },
+      "source_text": "malaria"
+    },
+    {
+      "id": "3359b425c31541ceaa8f9921dac17f7769efc84548fab4475e543b053d4ec3c2",
+      "type": "SUPPORTED_BY",
+      "source_id": "treatment:anxiety-management-and-emotional-regulation-skills",
+      "source_label": "Treatment",
+      "target_id": "clinicalchunk:92917fbf5467a618441087f2",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_child-and-adolescent-emotional-disorders_b97da36e",
+      "guideline_title": "Child and Adolescent Emotional Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_child-and-adolescent-emotional-disorders_b97da36e",
+        "guideline_title": "Child and Adolescent Emotional Disorders",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Anxiety management and emotional regulation skills"
+      },
+      "source_text": "• Anxiety management and emotional regulation skills"
+    },
+    {
+      "id": "09173e738c6353836c239bc1d8dadaff43c708033c78a576e8ab82d84e60d351",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:92917fbf5467a618441087f2",
+      "source_label": "ClinicalChunk",
+      "target_id": "treatment:anxiety-management-and-emotional-regulation-skills",
+      "target_label": "Treatment",
+      "document_id": "ICMR_STW_child-and-adolescent-emotional-disorders_b97da36e",
+      "guideline_title": "Child and Adolescent Emotional Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_child-and-adolescent-emotional-disorders_b97da36e",
+        "guideline_title": "Child and Adolescent Emotional Disorders",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Anxiety management and emotional regulation skills"
+      },
+      "source_text": "• Anxiety management and emotional regulation skills"
+    },
+    {
+      "id": "1d1a97ce723a88595d9a290a51fb2bdf328bb9092558185504bf5bc65aaff0fd",
+      "type": "TREATED_WITH",
+      "source_id": "disease:childhood-emotional-disorders",
+      "source_label": "Disease",
+      "target_id": "treatment:anxiety-management-and-emotional-regulation-skills",
+      "target_label": "Treatment",
+      "document_id": "ICMR_STW_child-and-adolescent-emotional-disorders_b97da36e",
+      "guideline_title": "Child and Adolescent Emotional Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_child-and-adolescent-emotional-disorders_b97da36e",
+        "guideline_title": "Child and Adolescent Emotional Disorders",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Anxiety management and emotional regulation skills"
+      },
+      "source_text": "• Anxiety management and emotional regulation skills"
+    },
+    {
+      "id": "101963e08e9b00d6a07ac2c18c401f8e3edb08f494d62a7d8bcc1eb9e4dbd560",
+      "type": "SUPPORTED_BY",
+      "source_id": "treatment:muscle-relaxation",
+      "source_label": "Treatment",
+      "target_id": "clinicalchunk:92917fbf5467a618441087f2",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_child-and-adolescent-emotional-disorders_b97da36e",
+      "guideline_title": "Child and Adolescent Emotional Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_child-and-adolescent-emotional-disorders_b97da36e",
+        "guideline_title": "Child and Adolescent Emotional Disorders",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "- Muscle relaxation"
+      },
+      "source_text": "- Muscle relaxation"
+    },
+    {
+      "id": "48d2df8e17398a102e3144177b30f8aa5c7b84680adc120146ff094fe7366775",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:92917fbf5467a618441087f2",
+      "source_label": "ClinicalChunk",
+      "target_id": "treatment:muscle-relaxation",
+      "target_label": "Treatment",
+      "document_id": "ICMR_STW_child-and-adolescent-emotional-disorders_b97da36e",
+      "guideline_title": "Child and Adolescent Emotional Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_child-and-adolescent-emotional-disorders_b97da36e",
+        "guideline_title": "Child and Adolescent Emotional Disorders",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "- Muscle relaxation"
+      },
+      "source_text": "- Muscle relaxation"
+    },
+    {
+      "id": "5433d72fac8959eb15685d46ec1bbaa24fb1d13c8cce68b02bf0b1bb8dc6495c",
+      "type": "TREATED_WITH",
+      "source_id": "disease:childhood-emotional-disorders",
+      "source_label": "Disease",
+      "target_id": "treatment:muscle-relaxation",
+      "target_label": "Treatment",
+      "document_id": "ICMR_STW_child-and-adolescent-emotional-disorders_b97da36e",
+      "guideline_title": "Child and Adolescent Emotional Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_child-and-adolescent-emotional-disorders_b97da36e",
+        "guideline_title": "Child and Adolescent Emotional Disorders",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "- Muscle relaxation"
+      },
+      "source_text": "- Muscle relaxation"
+    },
+    {
+      "id": "5071e592031711e08d02fe4ac1ac31ab82c4631f60c1fa11955ef9e2cd7dad39",
+      "type": "SUPPORTED_BY",
+      "source_id": "treatment:deep-breathing-exercises",
+      "source_label": "Treatment",
+      "target_id": "clinicalchunk:92917fbf5467a618441087f2",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_child-and-adolescent-emotional-disorders_b97da36e",
+      "guideline_title": "Child and Adolescent Emotional Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_child-and-adolescent-emotional-disorders_b97da36e",
+        "guideline_title": "Child and Adolescent Emotional Disorders",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "- Deep breathing exercises"
+      },
+      "source_text": "- Deep breathing exercises"
+    },
+    {
+      "id": "9fffbaa996ffe20fe715e985722b19b45abf049b72b9906c952378c04650382d",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:92917fbf5467a618441087f2",
+      "source_label": "ClinicalChunk",
+      "target_id": "treatment:deep-breathing-exercises",
+      "target_label": "Treatment",
+      "document_id": "ICMR_STW_child-and-adolescent-emotional-disorders_b97da36e",
+      "guideline_title": "Child and Adolescent Emotional Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_child-and-adolescent-emotional-disorders_b97da36e",
+        "guideline_title": "Child and Adolescent Emotional Disorders",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "- Deep breathing exercises"
+      },
+      "source_text": "- Deep breathing exercises"
+    },
+    {
+      "id": "9eb3020cf83d022dcfb01c6e9f758930cb4fa529c75b89c623bf3ce8962fcfb5",
+      "type": "TREATED_WITH",
+      "source_id": "disease:childhood-emotional-disorders",
+      "source_label": "Disease",
+      "target_id": "treatment:deep-breathing-exercises",
+      "target_label": "Treatment",
+      "document_id": "ICMR_STW_child-and-adolescent-emotional-disorders_b97da36e",
+      "guideline_title": "Child and Adolescent Emotional Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_child-and-adolescent-emotional-disorders_b97da36e",
+        "guideline_title": "Child and Adolescent Emotional Disorders",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "- Deep breathing exercises"
+      },
+      "source_text": "- Deep breathing exercises"
+    },
+    {
+      "id": "cdd058a02fb021b9b746fa958c03bec7ee34fa8a3f88ab068b5a30d53cd5091e",
+      "type": "SUPPORTED_BY",
+      "source_id": "treatment:praanaayaama-yoga",
+      "source_label": "Treatment",
+      "target_id": "clinicalchunk:92917fbf5467a618441087f2",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_child-and-adolescent-emotional-disorders_b97da36e",
+      "guideline_title": "Child and Adolescent Emotional Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_child-and-adolescent-emotional-disorders_b97da36e",
+        "guideline_title": "Child and Adolescent Emotional Disorders",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "- Praanaayaama / yoga"
+      },
+      "source_text": "- Praanaayaama / yoga"
+    },
+    {
+      "id": "f6bdd23f3fb6a810fcafac9d360d4b3c2fd66c024c90ad1f1cff85354d29f34c",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:92917fbf5467a618441087f2",
+      "source_label": "ClinicalChunk",
+      "target_id": "treatment:praanaayaama-yoga",
+      "target_label": "Treatment",
+      "document_id": "ICMR_STW_child-and-adolescent-emotional-disorders_b97da36e",
+      "guideline_title": "Child and Adolescent Emotional Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_child-and-adolescent-emotional-disorders_b97da36e",
+        "guideline_title": "Child and Adolescent Emotional Disorders",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "- Praanaayaama / yoga"
+      },
+      "source_text": "- Praanaayaama / yoga"
+    },
+    {
+      "id": "97d8b8b63262fa30584d793acc6908df35c45b63324f13236e48a55efac90e17",
+      "type": "TREATED_WITH",
+      "source_id": "disease:childhood-emotional-disorders",
+      "source_label": "Disease",
+      "target_id": "treatment:praanaayaama-yoga",
+      "target_label": "Treatment",
+      "document_id": "ICMR_STW_child-and-adolescent-emotional-disorders_b97da36e",
+      "guideline_title": "Child and Adolescent Emotional Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_child-and-adolescent-emotional-disorders_b97da36e",
+        "guideline_title": "Child and Adolescent Emotional Disorders",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "- Praanaayaama / yoga"
+      },
+      "source_text": "- Praanaayaama / yoga"
+    },
+    {
+      "id": "00f3a9da2e15c78e45f3a0b4fa366594f0c20c53c1c2364fe544f2f910fd10ba",
+      "type": "SUPPORTED_BY",
+      "source_id": "treatment:substituting-distressing-thoughts-with-more",
+      "source_label": "Treatment",
+      "target_id": "clinicalchunk:92917fbf5467a618441087f2",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_child-and-adolescent-emotional-disorders_b97da36e",
+      "guideline_title": "Child and Adolescent Emotional Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_child-and-adolescent-emotional-disorders_b97da36e",
+        "guideline_title": "Child and Adolescent Emotional Disorders",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "- Substituting distressing thoughts with more"
+      },
+      "source_text": "- Substituting distressing thoughts with more"
+    },
+    {
+      "id": "da19b5914a6fe0bd50c98bff2316ee8df72f7215ca2a6cd00fddb3863d299a5d",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:92917fbf5467a618441087f2",
+      "source_label": "ClinicalChunk",
+      "target_id": "treatment:substituting-distressing-thoughts-with-more",
+      "target_label": "Treatment",
+      "document_id": "ICMR_STW_child-and-adolescent-emotional-disorders_b97da36e",
+      "guideline_title": "Child and Adolescent Emotional Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_child-and-adolescent-emotional-disorders_b97da36e",
+        "guideline_title": "Child and Adolescent Emotional Disorders",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "- Substituting distressing thoughts with more"
+      },
+      "source_text": "- Substituting distressing thoughts with more"
+    },
+    {
+      "id": "f1d884185005908adaa3bfc161b0fbcefd44bc10a39bc23f80f2ecad120b1a0c",
+      "type": "TREATED_WITH",
+      "source_id": "disease:childhood-emotional-disorders",
+      "source_label": "Disease",
+      "target_id": "treatment:substituting-distressing-thoughts-with-more",
+      "target_label": "Treatment",
+      "document_id": "ICMR_STW_child-and-adolescent-emotional-disorders_b97da36e",
+      "guideline_title": "Child and Adolescent Emotional Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_child-and-adolescent-emotional-disorders_b97da36e",
+        "guideline_title": "Child and Adolescent Emotional Disorders",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "- Substituting distressing thoughts with more"
+      },
+      "source_text": "- Substituting distressing thoughts with more"
+    },
+    {
+      "id": "2efd0ca57e8047877a8b5c7f46b1d1f7e737a4ab7bdc19af707b345c9b218d91",
+      "type": "SUPPORTED_BY",
+      "source_id": "treatment:counsel-the-child-to-confide-any-distressing-thoughts",
+      "source_label": "Treatment",
+      "target_id": "clinicalchunk:e38ee5eb1a771b2626c0c3f4",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_child-and-adolescent-emotional-disorders_b97da36e",
+      "guideline_title": "Child and Adolescent Emotional Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_child-and-adolescent-emotional-disorders_b97da36e",
+        "guideline_title": "Child and Adolescent Emotional Disorders",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Counsel the child to conﬁde any distressing thoughts,"
+      },
+      "source_text": "• Counsel the child to conﬁde any distressing thoughts,"
+    },
+    {
+      "id": "32d24e714c6b286e09e33e408ea900d726822da01135d6c31345a995e10a6f98",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:e38ee5eb1a771b2626c0c3f4",
+      "source_label": "ClinicalChunk",
+      "target_id": "treatment:counsel-the-child-to-confide-any-distressing-thoughts",
+      "target_label": "Treatment",
+      "document_id": "ICMR_STW_child-and-adolescent-emotional-disorders_b97da36e",
+      "guideline_title": "Child and Adolescent Emotional Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_child-and-adolescent-emotional-disorders_b97da36e",
+        "guideline_title": "Child and Adolescent Emotional Disorders",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Counsel the child to conﬁde any distressing thoughts,"
+      },
+      "source_text": "• Counsel the child to conﬁde any distressing thoughts,"
+    },
+    {
+      "id": "5ee949424d5e0236403bc3bbd293d26c683ebd7fb821d6aa672ddae59d4afdce",
+      "type": "TREATED_WITH",
+      "source_id": "disease:childhood-emotional-disorders",
+      "source_label": "Disease",
+      "target_id": "treatment:counsel-the-child-to-confide-any-distressing-thoughts",
+      "target_label": "Treatment",
+      "document_id": "ICMR_STW_child-and-adolescent-emotional-disorders_b97da36e",
+      "guideline_title": "Child and Adolescent Emotional Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_child-and-adolescent-emotional-disorders_b97da36e",
+        "guideline_title": "Child and Adolescent Emotional Disorders",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Counsel the child to conﬁde any distressing thoughts,"
+      },
+      "source_text": "• Counsel the child to conﬁde any distressing thoughts,"
+    },
+    {
+      "id": "cf267fcdbdacf1d4dc18d24c8ee04e609e99b1b39e9524ded88f68f0690b5eef",
+      "type": "SUPPORTED_BY",
+      "source_id": "treatment:encourage-the-child-to-gradually-return-to-the-usual",
+      "source_label": "Treatment",
+      "target_id": "clinicalchunk:494d05fdb0d6369e19395da3",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_child-and-adolescent-emotional-disorders_b97da36e",
+      "guideline_title": "Child and Adolescent Emotional Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_child-and-adolescent-emotional-disorders_b97da36e",
+        "guideline_title": "Child and Adolescent Emotional Disorders",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Encourage the child to gradually return to the usual"
+      },
+      "source_text": "• Encourage the child to gradually return to the usual"
+    },
+    {
+      "id": "45af6d0e8fbfa9769b1fa67bd2a18a0d6baf23c8e924f6aab1e41f000b7c0d00",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:494d05fdb0d6369e19395da3",
+      "source_label": "ClinicalChunk",
+      "target_id": "treatment:encourage-the-child-to-gradually-return-to-the-usual",
+      "target_label": "Treatment",
+      "document_id": "ICMR_STW_child-and-adolescent-emotional-disorders_b97da36e",
+      "guideline_title": "Child and Adolescent Emotional Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_child-and-adolescent-emotional-disorders_b97da36e",
+        "guideline_title": "Child and Adolescent Emotional Disorders",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Encourage the child to gradually return to the usual"
+      },
+      "source_text": "• Encourage the child to gradually return to the usual"
+    },
+    {
+      "id": "ab1fcb9ced144f5365c53a71207d10a67258681b9ecf2ee16adf6223a550cdc5",
+      "type": "TREATED_WITH",
+      "source_id": "disease:childhood-emotional-disorders",
+      "source_label": "Disease",
+      "target_id": "treatment:encourage-the-child-to-gradually-return-to-the-usual",
+      "target_label": "Treatment",
+      "document_id": "ICMR_STW_child-and-adolescent-emotional-disorders_b97da36e",
+      "guideline_title": "Child and Adolescent Emotional Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_child-and-adolescent-emotional-disorders_b97da36e",
+        "guideline_title": "Child and Adolescent Emotional Disorders",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Encourage the child to gradually return to the usual"
+      },
+      "source_text": "• Encourage the child to gradually return to the usual"
+    },
+    {
+      "id": "76718f28d050ac8dd29d99750686987f7bff3829d3aa0496edb0dcf80e891e86",
+      "type": "SUPPORTED_BY",
+      "source_id": "disease:epilepsy",
+      "source_label": "Disease",
+      "target_id": "clinicalchunk:b247c46098000f2397760117",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_child-and-adolescent-emotional-disorders_b97da36e",
+      "guideline_title": "Child and Adolescent Emotional Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_child-and-adolescent-emotional-disorders_b97da36e",
+        "guideline_title": "Child and Adolescent Emotional Disorders",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Neurology referral in suspected cases of epilepsy and"
+      },
+      "source_text": "Neurology referral in suspected cases of epilepsy and"
+    },
+    {
+      "id": "cc62d4866698d8b0876ff7cc2ba1bc29e34846bcd7c26b8784860f5189533274",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:b247c46098000f2397760117",
+      "source_label": "ClinicalChunk",
+      "target_id": "disease:epilepsy",
+      "target_label": "Disease",
+      "document_id": "ICMR_STW_child-and-adolescent-emotional-disorders_b97da36e",
+      "guideline_title": "Child and Adolescent Emotional Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_child-and-adolescent-emotional-disorders_b97da36e",
+        "guideline_title": "Child and Adolescent Emotional Disorders",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Neurology referral in suspected cases of epilepsy and"
+      },
+      "source_text": "Neurology referral in suspected cases of epilepsy and"
+    },
+    {
+      "id": "3c9e0b07cb3db810cfc10d8b36102438acbe8943d617d4eb48dbb231183b600d",
+      "type": "SUPPORTED_BY",
+      "source_id": "symptom:weakness",
+      "source_label": "Symptom",
+      "target_id": "clinicalchunk:3489784df644ed05a625f2a0",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_child-and-adolescent-emotional-disorders_b97da36e",
+      "guideline_title": "Child and Adolescent Emotional Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_child-and-adolescent-emotional-disorders_b97da36e",
+        "guideline_title": "Child and Adolescent Emotional Disorders",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Weakness and tiredness"
+      },
+      "source_text": "Weakness and tiredness"
+    },
+    {
+      "id": "156a48c8736cd61c81ddc1dcbc6cfb65665fb7e081ffb37e04dfa391f77542b5",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:3489784df644ed05a625f2a0",
+      "source_label": "ClinicalChunk",
+      "target_id": "symptom:weakness",
+      "target_label": "Symptom",
+      "document_id": "ICMR_STW_child-and-adolescent-emotional-disorders_b97da36e",
+      "guideline_title": "Child and Adolescent Emotional Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_child-and-adolescent-emotional-disorders_b97da36e",
+        "guideline_title": "Child and Adolescent Emotional Disorders",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Weakness and tiredness"
+      },
+      "source_text": "Weakness and tiredness"
+    },
+    {
+      "id": "f2e27711539d29da4c6f08ab816499444f1a1695ccaab59ac9840a743a13de7f",
+      "type": "HAS_SYMPTOM",
+      "source_id": "disease:childhood-emotional-disorders",
+      "source_label": "Disease",
+      "target_id": "symptom:weakness",
+      "target_label": "Symptom",
+      "document_id": "ICMR_STW_child-and-adolescent-emotional-disorders_b97da36e",
+      "guideline_title": "Child and Adolescent Emotional Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_child-and-adolescent-emotional-disorders_b97da36e",
+        "guideline_title": "Child and Adolescent Emotional Disorders",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Weakness and tiredness"
+      },
+      "source_text": "Weakness and tiredness"
+    },
+    {
+      "id": "17d2b429b88e883c4356c92aca129fca2524884fd79591d8ddb319580be97ce1",
+      "type": "SUPPORTED_BY",
+      "source_id": "symptom:headache",
+      "source_label": "Symptom",
+      "target_id": "clinicalchunk:3489784df644ed05a625f2a0",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_child-and-adolescent-emotional-disorders_b97da36e",
+      "guideline_title": "Child and Adolescent Emotional Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_child-and-adolescent-emotional-disorders_b97da36e",
+        "guideline_title": "Child and Adolescent Emotional Disorders",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Headache"
+      },
+      "source_text": "Headache"
+    },
+    {
+      "id": "7181a71dc77f0e5fa29d19e697b2410d7385254d9c462fc1644e5d970fdd5d94",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:3489784df644ed05a625f2a0",
+      "source_label": "ClinicalChunk",
+      "target_id": "symptom:headache",
+      "target_label": "Symptom",
+      "document_id": "ICMR_STW_child-and-adolescent-emotional-disorders_b97da36e",
+      "guideline_title": "Child and Adolescent Emotional Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_child-and-adolescent-emotional-disorders_b97da36e",
+        "guideline_title": "Child and Adolescent Emotional Disorders",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Headache"
+      },
+      "source_text": "Headache"
+    },
+    {
+      "id": "31e30b738abd1b79f33688e86a6d0918e21775b0519a5483b8a1e963cfe8dde7",
+      "type": "HAS_SYMPTOM",
+      "source_id": "disease:childhood-emotional-disorders",
+      "source_label": "Disease",
+      "target_id": "symptom:headache",
+      "target_label": "Symptom",
+      "document_id": "ICMR_STW_child-and-adolescent-emotional-disorders_b97da36e",
+      "guideline_title": "Child and Adolescent Emotional Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_child-and-adolescent-emotional-disorders_b97da36e",
+        "guideline_title": "Child and Adolescent Emotional Disorders",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Headache"
+      },
+      "source_text": "Headache"
+    },
+    {
+      "id": "c17dc556413e8e6b8f80921441ac273e3fb62536dff7078e746be658bc4f7e59",
+      "type": "SUPPORTED_BY",
+      "source_id": "symptom:syncope",
+      "source_label": "Symptom",
+      "target_id": "clinicalchunk:3489784df644ed05a625f2a0",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_child-and-adolescent-emotional-disorders_b97da36e",
+      "guideline_title": "Child and Adolescent Emotional Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_child-and-adolescent-emotional-disorders_b97da36e",
+        "guideline_title": "Child and Adolescent Emotional Disorders",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Non-epileptic attacks of fainting"
+      },
+      "source_text": "Non-epileptic attacks of fainting"
+    },
+    {
+      "id": "6ce15e80192d423b1784b50274f4bac62cbbd54678b6618eb127b367fd6d1768",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:3489784df644ed05a625f2a0",
+      "source_label": "ClinicalChunk",
+      "target_id": "symptom:syncope",
+      "target_label": "Symptom",
+      "document_id": "ICMR_STW_child-and-adolescent-emotional-disorders_b97da36e",
+      "guideline_title": "Child and Adolescent Emotional Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_child-and-adolescent-emotional-disorders_b97da36e",
+        "guideline_title": "Child and Adolescent Emotional Disorders",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Non-epileptic attacks of fainting"
+      },
+      "source_text": "Non-epileptic attacks of fainting"
+    },
+    {
+      "id": "acdab38e824b6a4a547bb93513f66a9851f17afa4dd0e32a5520ff0861143118",
+      "type": "HAS_SYMPTOM",
+      "source_id": "disease:childhood-emotional-disorders",
+      "source_label": "Disease",
+      "target_id": "symptom:syncope",
+      "target_label": "Symptom",
+      "document_id": "ICMR_STW_child-and-adolescent-emotional-disorders_b97da36e",
+      "guideline_title": "Child and Adolescent Emotional Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_child-and-adolescent-emotional-disorders_b97da36e",
+        "guideline_title": "Child and Adolescent Emotional Disorders",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Non-epileptic attacks of fainting"
+      },
+      "source_text": "Non-epileptic attacks of fainting"
+    },
+    {
+      "id": "3e56d4d962c4df7febdea4a98daa1d66172f6c99a19f5eed9033413d1acc0595",
+      "type": "SUPPORTED_BY",
+      "source_id": "symptom:chest-pain",
+      "source_label": "Symptom",
+      "target_id": "clinicalchunk:3489784df644ed05a625f2a0",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_child-and-adolescent-emotional-disorders_b97da36e",
+      "guideline_title": "Child and Adolescent Emotional Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_child-and-adolescent-emotional-disorders_b97da36e",
+        "guideline_title": "Child and Adolescent Emotional Disorders",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Chest pain and stomach pain"
+      },
+      "source_text": "Chest pain and stomach pain"
+    },
+    {
+      "id": "3ac9f83bc29a65b27e55f864dd5268477dbca237018216928501f236b65f0f54",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:3489784df644ed05a625f2a0",
+      "source_label": "ClinicalChunk",
+      "target_id": "symptom:chest-pain",
+      "target_label": "Symptom",
+      "document_id": "ICMR_STW_child-and-adolescent-emotional-disorders_b97da36e",
+      "guideline_title": "Child and Adolescent Emotional Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_child-and-adolescent-emotional-disorders_b97da36e",
+        "guideline_title": "Child and Adolescent Emotional Disorders",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Chest pain and stomach pain"
+      },
+      "source_text": "Chest pain and stomach pain"
+    },
+    {
+      "id": "e7f5e2843580ad192a6317639b0e80f2157d35ed00342448989e52b6c11257f8",
+      "type": "HAS_SYMPTOM",
+      "source_id": "disease:childhood-emotional-disorders",
+      "source_label": "Disease",
+      "target_id": "symptom:chest-pain",
+      "target_label": "Symptom",
+      "document_id": "ICMR_STW_child-and-adolescent-emotional-disorders_b97da36e",
+      "guideline_title": "Child and Adolescent Emotional Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_child-and-adolescent-emotional-disorders_b97da36e",
+        "guideline_title": "Child and Adolescent Emotional Disorders",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Chest pain and stomach pain"
+      },
+      "source_text": "Chest pain and stomach pain"
+    },
+    {
+      "id": "7a11201f20ed50ce0ac9135b3afc4ff146a86afd5f1b578243fba23960897122",
+      "type": "SUPPORTED_BY",
+      "source_id": "symptom:weight-loss",
+      "source_label": "Symptom",
+      "target_id": "clinicalchunk:3489784df644ed05a625f2a0",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_child-and-adolescent-emotional-disorders_b97da36e",
+      "guideline_title": "Child and Adolescent Emotional Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_child-and-adolescent-emotional-disorders_b97da36e",
+        "guideline_title": "Child and Adolescent Emotional Disorders",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Decreased sleep, loss of appetite and weight loss"
+      },
+      "source_text": "Decreased sleep, loss of appetite and weight loss"
+    },
+    {
+      "id": "9874bfb059830ba00fe533dfe277f7c6f2211a7caf83f29d92ae97451377f037",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:3489784df644ed05a625f2a0",
+      "source_label": "ClinicalChunk",
+      "target_id": "symptom:weight-loss",
+      "target_label": "Symptom",
+      "document_id": "ICMR_STW_child-and-adolescent-emotional-disorders_b97da36e",
+      "guideline_title": "Child and Adolescent Emotional Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_child-and-adolescent-emotional-disorders_b97da36e",
+        "guideline_title": "Child and Adolescent Emotional Disorders",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Decreased sleep, loss of appetite and weight loss"
+      },
+      "source_text": "Decreased sleep, loss of appetite and weight loss"
+    },
+    {
+      "id": "4794685cb6e33f90c9d8a5fe7bc427f64bf9f1115465c38e7d0ed5d752cca424",
+      "type": "HAS_SYMPTOM",
+      "source_id": "disease:childhood-emotional-disorders",
+      "source_label": "Disease",
+      "target_id": "symptom:weight-loss",
+      "target_label": "Symptom",
+      "document_id": "ICMR_STW_child-and-adolescent-emotional-disorders_b97da36e",
+      "guideline_title": "Child and Adolescent Emotional Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_child-and-adolescent-emotional-disorders_b97da36e",
+        "guideline_title": "Child and Adolescent Emotional Disorders",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Decreased sleep, loss of appetite and weight loss"
+      },
+      "source_text": "Decreased sleep, loss of appetite and weight loss"
+    },
+    {
+      "id": "fab831c1e5df3351518751448edc3888912866eb562c7125fda3de3251e1daa5",
+      "type": "SUPPORTED_BY",
+      "source_id": "symptom:loss-of-appetite",
+      "source_label": "Symptom",
+      "target_id": "clinicalchunk:3489784df644ed05a625f2a0",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_child-and-adolescent-emotional-disorders_b97da36e",
+      "guideline_title": "Child and Adolescent Emotional Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_child-and-adolescent-emotional-disorders_b97da36e",
+        "guideline_title": "Child and Adolescent Emotional Disorders",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Decreased sleep, loss of appetite and weight loss"
+      },
+      "source_text": "Decreased sleep, loss of appetite and weight loss"
+    },
+    {
+      "id": "98d5ba369f0301e9526bfc80afee3db3a357b18b6d2204c6f12cadf6de8bee6c",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:3489784df644ed05a625f2a0",
+      "source_label": "ClinicalChunk",
+      "target_id": "symptom:loss-of-appetite",
+      "target_label": "Symptom",
+      "document_id": "ICMR_STW_child-and-adolescent-emotional-disorders_b97da36e",
+      "guideline_title": "Child and Adolescent Emotional Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_child-and-adolescent-emotional-disorders_b97da36e",
+        "guideline_title": "Child and Adolescent Emotional Disorders",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Decreased sleep, loss of appetite and weight loss"
+      },
+      "source_text": "Decreased sleep, loss of appetite and weight loss"
+    },
+    {
+      "id": "510327d8a17b2cc1f29c186ec03bdb9f8383d2ff9b81968f90d023907af8b119",
+      "type": "HAS_SYMPTOM",
+      "source_id": "disease:childhood-emotional-disorders",
+      "source_label": "Disease",
+      "target_id": "symptom:loss-of-appetite",
+      "target_label": "Symptom",
+      "document_id": "ICMR_STW_child-and-adolescent-emotional-disorders_b97da36e",
+      "guideline_title": "Child and Adolescent Emotional Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_child-and-adolescent-emotional-disorders_b97da36e",
+        "guideline_title": "Child and Adolescent Emotional Disorders",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Decreased sleep, loss of appetite and weight loss"
+      },
+      "source_text": "Decreased sleep, loss of appetite and weight loss"
+    },
+    {
+      "id": "d423a0a3297cbda19b4bb387d029e5f2757c25629ad1f696e46d38978752e710",
+      "type": "SUPPORTED_BY",
+      "source_id": "diagnostictest:persistent-symptoms-of",
+      "source_label": "DiagnosticTest",
+      "target_id": "clinicalchunk:e99b9ca9318ce3d469a58d26",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_child-and-adolescent-emotional-disorders_b97da36e",
+      "guideline_title": "Child and Adolescent Emotional Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_child-and-adolescent-emotional-disorders_b97da36e",
+        "guideline_title": "Child and Adolescent Emotional Disorders",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Persistent symptoms of"
+      },
+      "source_text": "• Persistent symptoms of"
+    },
+    {
+      "id": "ad136ec8314a6c1b6d761152b5116f9c2f651730e6bd3987f9cee062baba0848",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:e99b9ca9318ce3d469a58d26",
+      "source_label": "ClinicalChunk",
+      "target_id": "diagnostictest:persistent-symptoms-of",
+      "target_label": "DiagnosticTest",
+      "document_id": "ICMR_STW_child-and-adolescent-emotional-disorders_b97da36e",
+      "guideline_title": "Child and Adolescent Emotional Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_child-and-adolescent-emotional-disorders_b97da36e",
+        "guideline_title": "Child and Adolescent Emotional Disorders",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Persistent symptoms of"
+      },
+      "source_text": "• Persistent symptoms of"
+    },
+    {
+      "id": "b38d367a90f205d42c263972bc593aee01e4230d9cdbdefb2e4b95d4e5406edc",
+      "type": "DIAGNOSED_BY",
+      "source_id": "disease:childhood-emotional-disorders",
+      "source_label": "Disease",
+      "target_id": "diagnostictest:persistent-symptoms-of",
+      "target_label": "DiagnosticTest",
+      "document_id": "ICMR_STW_child-and-adolescent-emotional-disorders_b97da36e",
+      "guideline_title": "Child and Adolescent Emotional Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_child-and-adolescent-emotional-disorders_b97da36e",
+        "guideline_title": "Child and Adolescent Emotional Disorders",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Persistent symptoms of"
+      },
+      "source_text": "• Persistent symptoms of"
+    },
+    {
+      "id": "555f95aba9a02cc50ee93e1f9633486872755086f395c67946872c84bb00186c",
+      "type": "SUPPORTED_BY",
+      "source_id": "diagnostictest:unexplained-by",
+      "source_label": "DiagnosticTest",
+      "target_id": "clinicalchunk:e99b9ca9318ce3d469a58d26",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_child-and-adolescent-emotional-disorders_b97da36e",
+      "guideline_title": "Child and Adolescent Emotional Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_child-and-adolescent-emotional-disorders_b97da36e",
+        "guideline_title": "Child and Adolescent Emotional Disorders",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Unexplained by"
+      },
+      "source_text": "• Unexplained by"
+    },
+    {
+      "id": "53f8b1ada6462526c71573b3cf7703631501f7ab7afd83a4ba8eada986228e8f",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:e99b9ca9318ce3d469a58d26",
+      "source_label": "ClinicalChunk",
+      "target_id": "diagnostictest:unexplained-by",
+      "target_label": "DiagnosticTest",
+      "document_id": "ICMR_STW_child-and-adolescent-emotional-disorders_b97da36e",
+      "guideline_title": "Child and Adolescent Emotional Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_child-and-adolescent-emotional-disorders_b97da36e",
+        "guideline_title": "Child and Adolescent Emotional Disorders",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Unexplained by"
+      },
+      "source_text": "• Unexplained by"
+    },
+    {
+      "id": "c21e0632ffb1de2b34ee3c5138d5b6b841b0723a0eaafcedb4622b2e4cbd2b5a",
+      "type": "DIAGNOSED_BY",
+      "source_id": "disease:childhood-emotional-disorders",
+      "source_label": "Disease",
+      "target_id": "diagnostictest:unexplained-by",
+      "target_label": "DiagnosticTest",
+      "document_id": "ICMR_STW_child-and-adolescent-emotional-disorders_b97da36e",
+      "guideline_title": "Child and Adolescent Emotional Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_child-and-adolescent-emotional-disorders_b97da36e",
+        "guideline_title": "Child and Adolescent Emotional Disorders",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Unexplained by"
+      },
+      "source_text": "• Unexplained by"
+    },
+    {
+      "id": "01fc8744649f65b081d18d9c9a0f24d00e22ae89f4944f0f944a27a1dcdb28f7",
+      "type": "SUPPORTED_BY",
+      "source_id": "diagnostictest:depression-and-anxiety",
+      "source_label": "DiagnosticTest",
+      "target_id": "clinicalchunk:e99b9ca9318ce3d469a58d26",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_child-and-adolescent-emotional-disorders_b97da36e",
+      "guideline_title": "Child and Adolescent Emotional Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_child-and-adolescent-emotional-disorders_b97da36e",
+        "guideline_title": "Child and Adolescent Emotional Disorders",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Depression and anxiety"
+      },
+      "source_text": "• Depression and anxiety"
+    },
+    {
+      "id": "51e484148dbb40a345ca27e9f29dfde1de9bb0457f32fce18f1b06f253d11d60",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:e99b9ca9318ce3d469a58d26",
+      "source_label": "ClinicalChunk",
+      "target_id": "diagnostictest:depression-and-anxiety",
+      "target_label": "DiagnosticTest",
+      "document_id": "ICMR_STW_child-and-adolescent-emotional-disorders_b97da36e",
+      "guideline_title": "Child and Adolescent Emotional Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_child-and-adolescent-emotional-disorders_b97da36e",
+        "guideline_title": "Child and Adolescent Emotional Disorders",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Depression and anxiety"
+      },
+      "source_text": "• Depression and anxiety"
+    },
+    {
+      "id": "12547d49bdd8e550e8020bcd03c747198ec30476e32e1b701f669abd680f44b8",
+      "type": "DIAGNOSED_BY",
+      "source_id": "disease:childhood-emotional-disorders",
+      "source_label": "Disease",
+      "target_id": "diagnostictest:depression-and-anxiety",
+      "target_label": "DiagnosticTest",
+      "document_id": "ICMR_STW_child-and-adolescent-emotional-disorders_b97da36e",
+      "guideline_title": "Child and Adolescent Emotional Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_child-and-adolescent-emotional-disorders_b97da36e",
+        "guideline_title": "Child and Adolescent Emotional Disorders",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Depression and anxiety"
+      },
+      "source_text": "• Depression and anxiety"
+    },
+    {
+      "id": "b615844ad741c533f148eba9622875738af7e3f159ac9a9cc27d96b29aa1c1f5",
+      "type": "SUPPORTED_BY",
+      "source_id": "diagnostictest:depression-more",
+      "source_label": "DiagnosticTest",
+      "target_id": "clinicalchunk:e99b9ca9318ce3d469a58d26",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_child-and-adolescent-emotional-disorders_b97da36e",
+      "guideline_title": "Child and Adolescent Emotional Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_child-and-adolescent-emotional-disorders_b97da36e",
+        "guideline_title": "Child and Adolescent Emotional Disorders",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Depression more"
+      },
+      "source_text": "• Depression more"
+    },
+    {
+      "id": "119614cc3fe2048003e902edb787f89f5585ba0572459c2f11db992fab094f68",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:e99b9ca9318ce3d469a58d26",
+      "source_label": "ClinicalChunk",
+      "target_id": "diagnostictest:depression-more",
+      "target_label": "DiagnosticTest",
+      "document_id": "ICMR_STW_child-and-adolescent-emotional-disorders_b97da36e",
+      "guideline_title": "Child and Adolescent Emotional Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_child-and-adolescent-emotional-disorders_b97da36e",
+        "guideline_title": "Child and Adolescent Emotional Disorders",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Depression more"
+      },
+      "source_text": "• Depression more"
+    },
+    {
+      "id": "add47e6db5bf979571a2ef414a9791d8376ac3002487b19050fcf14ddbb6b07d",
+      "type": "DIAGNOSED_BY",
+      "source_id": "disease:childhood-emotional-disorders",
+      "source_label": "Disease",
+      "target_id": "diagnostictest:depression-more",
+      "target_label": "DiagnosticTest",
+      "document_id": "ICMR_STW_child-and-adolescent-emotional-disorders_b97da36e",
+      "guideline_title": "Child and Adolescent Emotional Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_child-and-adolescent-emotional-disorders_b97da36e",
+        "guideline_title": "Child and Adolescent Emotional Disorders",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Depression more"
+      },
+      "source_text": "• Depression more"
+    }
+  ]
+}

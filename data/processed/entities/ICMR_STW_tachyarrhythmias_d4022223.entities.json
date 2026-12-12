@@ -1,0 +1,1759 @@
+{
+  "document_id": "ICMR_STW_tachyarrhythmias_d4022223",
+  "guideline_title": "Tachyarrhythmias",
+  "source_checksum": "f07615d1163196d10e029930de32bea19d4e08733fd3ed51d928d0e2577c6460",
+  "extraction_method": "rule_nlp_extracted",
+  "node_count": 27,
+  "relationship_count": 53,
+  "nodes": [
+    {
+      "id": "guideline:tachyarrhythmias",
+      "label": "Guideline",
+      "name": "Tachyarrhythmias",
+      "document_id": "ICMR_STW_tachyarrhythmias_d4022223",
+      "guideline_title": "Tachyarrhythmias",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_tachyarrhythmias_d4022223",
+          "guideline_title": "Tachyarrhythmias",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Tachyarrhythmias"
+        }
+      ],
+      "properties": {
+        "source_url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1726651144_6_tachyarrhythmia.pdf",
+        "original_filename": "ICMR_STW_tachyarrhythmias_d4022223.pdf",
+        "specialty": "Pediatric Cardiology"
+      }
+    },
+    {
+      "id": "organization:indian-council-of-medical-research",
+      "label": "Organization",
+      "name": "Indian Council of Medical Research",
+      "document_id": "ICMR_STW_tachyarrhythmias_d4022223",
+      "guideline_title": "Tachyarrhythmias",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_tachyarrhythmias_d4022223",
+          "guideline_title": "Tachyarrhythmias",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "indemnity for direct or indirect consequences. Kindly visit the website of ICMR for more information: (icmr.gov.in) for more information. ©Indian Council of Medical Research, Ministry of Health & Family"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "organization:department-of-health-research",
+      "label": "Organization",
+      "name": "Department of Health Research",
+      "document_id": "ICMR_STW_tachyarrhythmias_d4022223",
+      "guideline_title": "Tachyarrhythmias",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_tachyarrhythmias_d4022223",
+          "guideline_title": "Tachyarrhythmias",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Department of Health Research"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "disease:tachyarrhythmia",
+      "label": "Disease",
+      "name": "TACHYARRHYTHMIA",
+      "document_id": "ICMR_STW_tachyarrhythmias_d4022223",
+      "guideline_title": "Tachyarrhythmias",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_tachyarrhythmias_d4022223",
+          "guideline_title": "Tachyarrhythmias",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "TACHYARRHYTHMIA"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "workflow:tachyarrhythmia",
+      "label": "Workflow",
+      "name": "TACHYARRHYTHMIA",
+      "document_id": "ICMR_STW_tachyarrhythmias_d4022223",
+      "guideline_title": "Tachyarrhythmias",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_tachyarrhythmias_d4022223",
+          "guideline_title": "Tachyarrhythmias",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "TACHYARRHYTHMIA"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "specialty:cardiology",
+      "label": "Specialty",
+      "name": "Cardiology",
+      "document_id": "ICMR_STW_tachyarrhythmias_d4022223",
+      "guideline_title": "Tachyarrhythmias",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_tachyarrhythmias_d4022223",
+          "guideline_title": "Tachyarrhythmias",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "TACHYARRHYTHMIA"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "section:tachyarrhythmia-management",
+      "label": "Section",
+      "name": "TACHYARRHYTHMIA — Management",
+      "document_id": "ICMR_STW_tachyarrhythmias_d4022223",
+      "guideline_title": "Tachyarrhythmias",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_tachyarrhythmias_d4022223",
+          "guideline_title": "Tachyarrhythmias",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "MANAGEMENT"
+        }
+      ],
+      "properties": {
+        "section_type": "Management"
+      }
+    },
+    {
+      "id": "section:tachyarrhythmia-clinical-findings",
+      "label": "Section",
+      "name": "TACHYARRHYTHMIA — Clinical Findings",
+      "document_id": "ICMR_STW_tachyarrhythmias_d4022223",
+      "guideline_title": "Tachyarrhythmias",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_tachyarrhythmias_d4022223",
+          "guideline_title": "Tachyarrhythmias",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "SIGNS"
+        }
+      ],
+      "properties": {
+        "section_type": "Clinical Findings"
+      }
+    },
+    {
+      "id": "clinicalchunk:3cb5c6ac4644d838660b347a",
+      "label": "ClinicalChunk",
+      "name": "ALWAYS TRY IDENTIFY AND DOCUMENT THE ARRHYTHMIA PRIOR TO TREATMENT This STW has been prepared by national experts of India with feasibility considerations for various levels of healthcare system in the country. These broad guidelines are advisory, and are based on expert opinions and available scientific evidence. There may be variations in the management of an individual patient based on his/her specific condition, as decided by the treating physician. There will be no indemnity for direct or indirect consequences. Kindly visit the website of ICMR for more information: (icmr.gov.in) for more information. ©Indian Council of Medical Research, Ministry of Health & Family Welfare, Government of India. Standard Treatment Workflow (STW) TACHYARRHYTHMIA ICD-10-P29.11 Department of Health Research Ministry of Health and Family Welfare, Government of India REFERENCES ABBREVATIONS MANAGEMENT SUSPECT",
+      "document_id": "ICMR_STW_tachyarrhythmias_d4022223",
+      "guideline_title": "Tachyarrhythmias",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_tachyarrhythmias_d4022223",
+          "guideline_title": "Tachyarrhythmias",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "ALWAYS TRY IDENTIFY AND DOCUMENT THE ARRHYTHMIA PRIOR TO TREATMENT This STW has been prepared by national experts of India with feasibility considerations for various levels of healthcare system in the country. These broad guidelines are advisory, and are based on expert opinions and available scientiﬁc evidence. There may be variations in the management of an individual patient based on his/her speciﬁc condition, as decided by the treating physician. There will be no indemnity for direct or ind"
+        }
+      ],
+      "properties": {
+        "text": "ALWAYS TRY IDENTIFY AND DOCUMENT THE ARRHYTHMIA PRIOR TO TREATMENT This STW has been prepared by national experts of India with feasibility considerations for various levels of healthcare system in the country. These broad guidelines are advisory, and are based on expert opinions and available scientiﬁc evidence. There may be variations in the management of an individual patient based on his/her speciﬁc condition, as decided by the treating physician. There will be no indemnity for direct or indirect consequences. Kindly visit the website of ICMR for more information: (icmr.gov.in) for more information. ©Indian Council of Medical Research, Ministry of Health & Family Welfare, Government of India. Standard Treatment Workﬂow (STW) TACHYARRHYTHMIA ICD-10-P29.11 Department of Health Research Ministry of Health and Family Welfare, Government of India REFERENCES ABBREVATIONS MANAGEMENT SUSPECT",
+        "status": "extracted"
+      }
+    },
+    {
+      "id": "clinicalchunk:be47ba29df351911d11f0230",
+      "label": "ClinicalChunk",
+      "name": "ING TACHYARRHYTHMIA SYMPTOMS SIGNS • Palpitations/chest discomfort • Parents may report increased precordial activity or observe neck pulsations • Unexplained lethargy • Syncope/presyncope: Relatively rare in children but potentially serious KEY QUESTIONS • Is there hemodynamic instability? • Can the heart rate be explained by clinical condition (Fever etc.) • Is the arrhythmia incessant or episodic? • Is there an underlying structural heart disease? • Is this a re-entrant arrhythmia or does it involve an automatic focus? • Tachycardia out of proportion to clinical condition • Irregular heart rate • Unexplained heart failure Sudden termination No effect Adenosine Slow and unmask 0.5-2 J/Kg synchronized for suspected SVT/VT 2-4 J/Kg for VF; should not be synchronized 12 lead ECG recorded after termination of the tachycardia showing a clear substrate in the form of pre-excitation Sinus tac",
+      "document_id": "ICMR_STW_tachyarrhythmias_d4022223",
+      "guideline_title": "Tachyarrhythmias",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_tachyarrhythmias_d4022223",
+          "guideline_title": "Tachyarrhythmias",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "ING TACHYARRHYTHMIA SYMPTOMS SIGNS • Palpitations/chest discomfort • Parents may report increased precordial activity or observe neck pulsations • Unexplained lethargy • Syncope/presyncope: Relatively rare in children but potentially serious KEY QUESTIONS • Is there hemodynamic instability? • Can the heart rate be explained by clinical condition (Fever etc.) • Is the arrhythmia incessant or episodic? • Is there an underlying structural heart disease? • Is this a re-entrant arrhythmia or does it "
+        }
+      ],
+      "properties": {
+        "text": "ING TACHYARRHYTHMIA SYMPTOMS SIGNS • Palpitations/chest discomfort • Parents may report increased precordial activity or observe neck pulsations • Unexplained lethargy • Syncope/presyncope: Relatively rare in children but potentially serious KEY QUESTIONS • Is there hemodynamic instability? • Can the heart rate be explained by clinical condition (Fever etc.) • Is the arrhythmia incessant or episodic? • Is there an underlying structural heart disease? • Is this a re-entrant arrhythmia or does it involve an automatic focus? • Tachycardia out of proportion to clinical condition • Irregular heart rate • Unexplained heart failure Sudden termination No effect Adenosine Slow and unmask 0.5-2 J/Kg synchronized for suspected SVT/VT 2-4 J/Kg for VF; should not be synchronized 12 lead ECG recorded after termination of the tachycardia showing a clear substrate in the form of pre-excitation Sinus tac",
+        "status": "extracted"
+      }
+    },
+    {
+      "id": "clinicalchunk:f9f9c9018188ae47fac459e7",
+      "label": "ClinicalChunk",
+      "name": "hycardia, Junctional ectopic tachycardia, EAT Atrial Flutter, ectopic atrial tachycardia (EAT) Re-entrant supraventricular tachycardia Defibrillation Saline bolus, fast push Adenosine 100-200 mcg/kg, fast push Max 0.3mg/kg Central line, ideally Brachial line enough in small children Undiluted 5-10 cc ▶ ▶ ▶ ▶ ▶ ▶ ▶ ▶ Obtaining ECG during arrhythmia is of great value as it enables precise diagnosis and treatment. All efforts must be made to document the tachyarrhythmia and it’s response to treatment Adenosine administration EAT: Ectopic Atrial Tachycardia SVT: Supraventricular Tachycardia VT: Ventricular Tachycardia 1. Hanash CR, Crosson JE. Emergency diagnosis and management of pediatric arrhythmias. J Emerg Trauma Shock. 2010 Jul;3(3):251-60. doi: 10.4103/0974-2700.66525. PMID: 20930969; PMCID: PMC2938490. 2. Mani Ram Krishna, Rhythm disorders in children, in Kumar RK, Prabhu SS, Jain S,",
+      "document_id": "ICMR_STW_tachyarrhythmias_d4022223",
+      "guideline_title": "Tachyarrhythmias",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_tachyarrhythmias_d4022223",
+          "guideline_title": "Tachyarrhythmias",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "hycardia, Junctional ectopic tachycardia, EAT Atrial Flutter, ectopic atrial tachycardia (EAT) Re-entrant supraventricular tachycardia Deﬁbrillation Saline bolus, fast push Adenosine 100-200 mcg/kg, fast push Max 0.3mg/kg Central line, ideally Brachial line enough in small children Undiluted 5-10 cc ▶ ▶ ▶ ▶ ▶ ▶ ▶ ▶ Obtaining ECG during arrhythmia is of great value as it enables precise diagnosis and treatment. All efforts must be made to document the tachyarrhythmia and it’s response to treatmen"
+        }
+      ],
+      "properties": {
+        "text": "hycardia, Junctional ectopic tachycardia, EAT Atrial Flutter, ectopic atrial tachycardia (EAT) Re-entrant supraventricular tachycardia Deﬁbrillation Saline bolus, fast push Adenosine 100-200 mcg/kg, fast push Max 0.3mg/kg Central line, ideally Brachial line enough in small children Undiluted 5-10 cc ▶ ▶ ▶ ▶ ▶ ▶ ▶ ▶ Obtaining ECG during arrhythmia is of great value as it enables precise diagnosis and treatment. All efforts must be made to document the tachyarrhythmia and it’s response to treatment Adenosine administration EAT: Ectopic Atrial Tachycardia SVT: Supraventricular Tachycardia VT: Ventricular Tachycardia 1. Hanash CR, Crosson JE. Emergency diagnosis and management of pediatric arrhythmias. J Emerg Trauma Shock. 2010 Jul;3(3):251-60. doi: 10.4103/0974-2700.66525. PMID: 20930969; PMCID: PMC2938490. 2. Mani Ram Krishna, Rhythm disorders in children, in Kumar RK, Prabhu SS, Jain S,",
+        "status": "extracted"
+      }
+    },
+    {
+      "id": "clinicalchunk:82900a0c691b004d277881b5",
+      "label": "ClinicalChunk",
+      "name": "Venkatesh S, Ahamed Z, IAP Specialty Textbook of Pediatric Cardiology, Jaypee brothers, New Delhi, India, 3rd edition, 2021, pp 922-952 Tachyarrhythmia suggested by: • Fixed rates often >220 -age • Tachycardia not explained by clinical condition • Abnormal ECG (p waves not clearly seen or different from sinus rhythm or dissociated) • Adenosine administration with ECG record is often diagnostic Sinus tachycardia suggested by: • Heart rates <220 -age • Subtle variations in rates • Associated fever/systemic illness other conditions • Bronchodilators/ Adrenaline nebulization • Normal p prior to every QRS REGULAR TACHYCARDIA Adenosine • Proximal access • Connect three-way to I/V port • Adenosine 100-200 mcg/Kg rapid I/V push followed immediately by 5-10 ml saline bolus • Always record Electrocardiogram (ECG) during administration • Always record Electrocardiogram (ECG) after treating the arrh",
+      "document_id": "ICMR_STW_tachyarrhythmias_d4022223",
+      "guideline_title": "Tachyarrhythmias",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_tachyarrhythmias_d4022223",
+          "guideline_title": "Tachyarrhythmias",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Venkatesh S, Ahamed Z, IAP Specialty Textbook of Pediatric Cardiology, Jaypee brothers, New Delhi, India, 3rd edition, 2021, pp 922-952 Tachyarrhythmia suggested by: • Fixed rates often >220 -age • Tachycardia not explained by clinical condition • Abnormal ECG (p waves not clearly seen or different from sinus rhythm or dissociated) • Adenosine administration with ECG record is often diagnostic Sinus tachycardia suggested by: • Heart rates <220 -age • Subtle variations in rates • Associated fever"
+        }
+      ],
+      "properties": {
+        "text": "Venkatesh S, Ahamed Z, IAP Specialty Textbook of Pediatric Cardiology, Jaypee brothers, New Delhi, India, 3rd edition, 2021, pp 922-952 Tachyarrhythmia suggested by: • Fixed rates often >220 -age • Tachycardia not explained by clinical condition • Abnormal ECG (p waves not clearly seen or different from sinus rhythm or dissociated) • Adenosine administration with ECG record is often diagnostic Sinus tachycardia suggested by: • Heart rates <220 -age • Subtle variations in rates • Associated fever/systemic illness other conditions • Bronchodilators/ Adrenaline nebulization • Normal p prior to every QRS REGULAR TACHYCARDIA Adenosine • Proximal access • Connect three-way to I/V port • Adenosine 100-200 mcg/Kg rapid I/V push followed immediately by 5-10 ml saline bolus • Always record Electrocardiogram (ECG) during administration • Always record Electrocardiogram (ECG) after treating the arrh",
+        "status": "extracted"
+      }
+    },
+    {
+      "id": "clinicalchunk:e8ccfecb7fec78df6a6a89e4",
+      "label": "ClinicalChunk",
+      "name": "ythmia also Stable Unstable Connect to Defibrillator paddles Common Stable/minimally distressed Good perfusion Narrow QRS tachycardia Regular Wide QRS tachycardia Irregular Wide QRS tachycardia Uncommon Distressed In shock Poor perfusion; pulse not felt Obtain 1. 12 lead ECG; Limb leads alone if child does not cooperate (If ECG machine is unavailable, a video recording of the monitor must be obtained) 2. Reliable I/V access; Proximal sites preferred Hemodynamic Stability Defibrillation 2 J./Kg Synchronized Cardioversion 1J/Kg July/ 2024",
+      "document_id": "ICMR_STW_tachyarrhythmias_d4022223",
+      "guideline_title": "Tachyarrhythmias",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_tachyarrhythmias_d4022223",
+          "guideline_title": "Tachyarrhythmias",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "ythmia also Stable Unstable Connect to Deﬁbrillator paddles Common Stable/minimally distressed Good perfusion Narrow QRS tachycardia Regular Wide QRS tachycardia Irregular Wide QRS tachycardia Uncommon Distressed In shock Poor perfusion; pulse not felt Obtain 1. 12 lead ECG; Limb leads alone if child does not cooperate (If ECG machine is unavailable, a video recording of the monitor must be obtained) 2. Reliable I/V access; Proximal sites preferred Hemodynamic Stability Deﬁbrillation 2 J./Kg Syn"
+        }
+      ],
+      "properties": {
+        "text": "ythmia also Stable Unstable Connect to Deﬁbrillator paddles Common Stable/minimally distressed Good perfusion Narrow QRS tachycardia Regular Wide QRS tachycardia Irregular Wide QRS tachycardia Uncommon Distressed In shock Poor perfusion; pulse not felt Obtain 1. 12 lead ECG; Limb leads alone if child does not cooperate (If ECG machine is unavailable, a video recording of the monitor must be obtained) 2. Reliable I/V access; Proximal sites preferred Hemodynamic Stability Deﬁbrillation 2 J./Kg Synchronized Cardioversion 1J/Kg July/ 2024",
+        "status": "extracted"
+      }
+    },
+    {
+      "id": "icd10code:p29-11",
+      "label": "ICD10Code",
+      "name": "P29.11",
+      "document_id": "ICMR_STW_tachyarrhythmias_d4022223",
+      "guideline_title": "Tachyarrhythmias",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_tachyarrhythmias_d4022223",
+          "guideline_title": "Tachyarrhythmias",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "ICD-10-P29.11"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "symptom:palpitations",
+      "label": "Symptom",
+      "name": "palpitations",
+      "document_id": "ICMR_STW_tachyarrhythmias_d4022223",
+      "guideline_title": "Tachyarrhythmias",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_tachyarrhythmias_d4022223",
+          "guideline_title": "Tachyarrhythmias",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Palpitations/chest discomfort"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "clinicalfinding:palpitations-chest-discomfort",
+      "label": "ClinicalFinding",
+      "name": "Palpitations/chest discomfort",
+      "document_id": "ICMR_STW_tachyarrhythmias_d4022223",
+      "guideline_title": "Tachyarrhythmias",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_tachyarrhythmias_d4022223",
+          "guideline_title": "Tachyarrhythmias",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "• Palpitations/chest discomfort"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "clinicalfinding:parents-may-report-increased-precordial",
+      "label": "ClinicalFinding",
+      "name": "Parents may report increased precordial",
+      "document_id": "ICMR_STW_tachyarrhythmias_d4022223",
+      "guideline_title": "Tachyarrhythmias",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_tachyarrhythmias_d4022223",
+          "guideline_title": "Tachyarrhythmias",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "• Parents may report increased precordial"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "clinicalfinding:unexplained-lethargy",
+      "label": "ClinicalFinding",
+      "name": "Unexplained lethargy",
+      "document_id": "ICMR_STW_tachyarrhythmias_d4022223",
+      "guideline_title": "Tachyarrhythmias",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_tachyarrhythmias_d4022223",
+          "guideline_title": "Tachyarrhythmias",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "• Unexplained lethargy"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "symptom:syncope",
+      "label": "Symptom",
+      "name": "syncope",
+      "document_id": "ICMR_STW_tachyarrhythmias_d4022223",
+      "guideline_title": "Tachyarrhythmias",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_tachyarrhythmias_d4022223",
+          "guideline_title": "Tachyarrhythmias",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Syncope/presyncope: Relatively rare in"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "clinicalfinding:syncope-presyncope-relatively-rare-in",
+      "label": "ClinicalFinding",
+      "name": "Syncope/presyncope: Relatively rare in",
+      "document_id": "ICMR_STW_tachyarrhythmias_d4022223",
+      "guideline_title": "Tachyarrhythmias",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_tachyarrhythmias_d4022223",
+          "guideline_title": "Tachyarrhythmias",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "• Syncope/presyncope: Relatively rare in"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "symptom:fever",
+      "label": "Symptom",
+      "name": "fever",
+      "document_id": "ICMR_STW_tachyarrhythmias_d4022223",
+      "guideline_title": "Tachyarrhythmias",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_tachyarrhythmias_d4022223",
+          "guideline_title": "Tachyarrhythmias",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "clinical condition (Fever etc.)"
+        },
+        {
+          "document_id": "ICMR_STW_tachyarrhythmias_d4022223",
+          "guideline_title": "Tachyarrhythmias",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "fever/systemic illness"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "clinicalfinding:tachycardia",
+      "label": "ClinicalFinding",
+      "name": "tachycardia",
+      "document_id": "ICMR_STW_tachyarrhythmias_d4022223",
+      "guideline_title": "Tachyarrhythmias",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_tachyarrhythmias_d4022223",
+          "guideline_title": "Tachyarrhythmias",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Tachycardia out of proportion to clinical"
+        },
+        {
+          "document_id": "ICMR_STW_tachyarrhythmias_d4022223",
+          "guideline_title": "Tachyarrhythmias",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "12 lead ECG recorded after termination of the tachycardia"
+        },
+        {
+          "document_id": "ICMR_STW_tachyarrhythmias_d4022223",
+          "guideline_title": "Tachyarrhythmias",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "tachycardia,"
+        },
+        {
+          "document_id": "ICMR_STW_tachyarrhythmias_d4022223",
+          "guideline_title": "Tachyarrhythmias",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "ectopic atrial tachycardia"
+        },
+        {
+          "document_id": "ICMR_STW_tachyarrhythmias_d4022223",
+          "guideline_title": "Tachyarrhythmias",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "tachycardia"
+        },
+        {
+          "document_id": "ICMR_STW_tachyarrhythmias_d4022223",
+          "guideline_title": "Tachyarrhythmias",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "EAT: Ectopic Atrial Tachycardia"
+        },
+        {
+          "document_id": "ICMR_STW_tachyarrhythmias_d4022223",
+          "guideline_title": "Tachyarrhythmias",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "SVT: Supraventricular Tachycardia"
+        },
+        {
+          "document_id": "ICMR_STW_tachyarrhythmias_d4022223",
+          "guideline_title": "Tachyarrhythmias",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "VT: Ventricular Tachycardia"
+        },
+        {
+          "document_id": "ICMR_STW_tachyarrhythmias_d4022223",
+          "guideline_title": "Tachyarrhythmias",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Tachycardia not explained"
+        },
+        {
+          "document_id": "ICMR_STW_tachyarrhythmias_d4022223",
+          "guideline_title": "Tachyarrhythmias",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Sinus tachycardia"
+        },
+        {
+          "document_id": "ICMR_STW_tachyarrhythmias_d4022223",
+          "guideline_title": "Tachyarrhythmias",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "QRS tachycardia"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "disease:heart-failure",
+      "label": "Disease",
+      "name": "heart failure",
+      "document_id": "ICMR_STW_tachyarrhythmias_d4022223",
+      "guideline_title": "Tachyarrhythmias",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_tachyarrhythmias_d4022223",
+          "guideline_title": "Tachyarrhythmias",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Unexplained heart failure"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "medication:adenosine",
+      "label": "Medication",
+      "name": "adenosine",
+      "document_id": "ICMR_STW_tachyarrhythmias_d4022223",
+      "guideline_title": "Tachyarrhythmias",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_tachyarrhythmias_d4022223",
+          "guideline_title": "Tachyarrhythmias",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Adenosine"
+        },
+        {
+          "document_id": "ICMR_STW_tachyarrhythmias_d4022223",
+          "guideline_title": "Tachyarrhythmias",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Adenosine 100-200"
+        },
+        {
+          "document_id": "ICMR_STW_tachyarrhythmias_d4022223",
+          "guideline_title": "Tachyarrhythmias",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Adenosine administration"
+        },
+        {
+          "document_id": "ICMR_STW_tachyarrhythmias_d4022223",
+          "guideline_title": "Tachyarrhythmias",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Adenosine 100-200 mcg/Kg rapid I/V push followed"
+        }
+      ],
+      "properties": {
+        "dosage_mentions": [
+          "200 mcg/Kg"
+        ]
+      }
+    },
+    {
+      "id": "diagnostictest:electrocardiogram",
+      "label": "DiagnosticTest",
+      "name": "electrocardiogram",
+      "document_id": "ICMR_STW_tachyarrhythmias_d4022223",
+      "guideline_title": "Tachyarrhythmias",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_tachyarrhythmias_d4022223",
+          "guideline_title": "Tachyarrhythmias",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "12 lead ECG recorded after termination of the tachycardia"
+        },
+        {
+          "document_id": "ICMR_STW_tachyarrhythmias_d4022223",
+          "guideline_title": "Tachyarrhythmias",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Obtaining ECG during arrhythmia is of great value as it enables precise diagnosis and treatment. All efforts must be made to"
+        },
+        {
+          "document_id": "ICMR_STW_tachyarrhythmias_d4022223",
+          "guideline_title": "Tachyarrhythmias",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Abnormal ECG (p waves"
+        },
+        {
+          "document_id": "ICMR_STW_tachyarrhythmias_d4022223",
+          "guideline_title": "Tachyarrhythmias",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "with ECG record is often"
+        },
+        {
+          "document_id": "ICMR_STW_tachyarrhythmias_d4022223",
+          "guideline_title": "Tachyarrhythmias",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Always record Electrocardiogram (ECG) during"
+        },
+        {
+          "document_id": "ICMR_STW_tachyarrhythmias_d4022223",
+          "guideline_title": "Tachyarrhythmias",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Always record Electrocardiogram (ECG) after treating"
+        },
+        {
+          "document_id": "ICMR_STW_tachyarrhythmias_d4022223",
+          "guideline_title": "Tachyarrhythmias",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "12 lead ECG; Limb leads alone if child does not cooperate (If ECG machine is"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "clinicalfinding:shock",
+      "label": "ClinicalFinding",
+      "name": "shock",
+      "document_id": "ICMR_STW_tachyarrhythmias_d4022223",
+      "guideline_title": "Tachyarrhythmias",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_tachyarrhythmias_d4022223",
+          "guideline_title": "Tachyarrhythmias",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Hanash CR, Crosson JE. Emergency diagnosis and management of pediatric arrhythmias. J Emerg Trauma Shock. 2010 Jul;3(3):251-60. doi:"
+        },
+        {
+          "document_id": "ICMR_STW_tachyarrhythmias_d4022223",
+          "guideline_title": "Tachyarrhythmias",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "In shock"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "medication:adrenaline",
+      "label": "Medication",
+      "name": "adrenaline",
+      "document_id": "ICMR_STW_tachyarrhythmias_d4022223",
+      "guideline_title": "Tachyarrhythmias",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_tachyarrhythmias_d4022223",
+          "guideline_title": "Tachyarrhythmias",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Adrenaline"
+        }
+      ],
+      "properties": {}
+    }
+  ],
+  "relationships": [
+    {
+      "id": "733ef884826a65ad7749e25114718d6f6eac02334aaa5ef0f453469782807e25",
+      "type": "PUBLISHED_BY",
+      "source_id": "guideline:tachyarrhythmias",
+      "source_label": "Guideline",
+      "target_id": "organization:indian-council-of-medical-research",
+      "target_label": "Organization",
+      "document_id": "ICMR_STW_tachyarrhythmias_d4022223",
+      "guideline_title": "Tachyarrhythmias",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_tachyarrhythmias_d4022223",
+        "guideline_title": "Tachyarrhythmias",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "indemnity for direct or indirect consequences. Kindly visit the website of ICMR for more information: (icmr.gov.in) for more information. ©Indian Council of Medical Research, Ministry of Health & Family"
+      },
+      "source_text": "indemnity for direct or indirect consequences. Kindly visit the website of ICMR for more information: (icmr.gov.in) for more information. ©Indian Council of Medical Research, Ministry of Health & Family"
+    },
+    {
+      "id": "3e5f747a0903ea77d607feb70900b335e2f586c2246bc1834780a04531ab98bb",
+      "type": "PUBLISHED_BY",
+      "source_id": "guideline:tachyarrhythmias",
+      "source_label": "Guideline",
+      "target_id": "organization:department-of-health-research",
+      "target_label": "Organization",
+      "document_id": "ICMR_STW_tachyarrhythmias_d4022223",
+      "guideline_title": "Tachyarrhythmias",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_tachyarrhythmias_d4022223",
+        "guideline_title": "Tachyarrhythmias",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Department of Health Research"
+      },
+      "source_text": "Department of Health Research"
+    },
+    {
+      "id": "831e3687f55fcd18dd4a10867e8aca442d8d5e895ae9619cb7b37bd15bcd2ffa",
+      "type": "PART_OF_GUIDELINE",
+      "source_id": "workflow:tachyarrhythmia",
+      "source_label": "Workflow",
+      "target_id": "guideline:tachyarrhythmias",
+      "target_label": "Guideline",
+      "document_id": "ICMR_STW_tachyarrhythmias_d4022223",
+      "guideline_title": "Tachyarrhythmias",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_tachyarrhythmias_d4022223",
+        "guideline_title": "Tachyarrhythmias",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "TACHYARRHYTHMIA"
+      },
+      "source_text": "TACHYARRHYTHMIA"
+    },
+    {
+      "id": "daacbfb4aa9344a6689c21fe4dbf1b38a243166e87fe18818f0809fe02446da4",
+      "type": "MENTIONS",
+      "source_id": "workflow:tachyarrhythmia",
+      "source_label": "Workflow",
+      "target_id": "disease:tachyarrhythmia",
+      "target_label": "Disease",
+      "document_id": "ICMR_STW_tachyarrhythmias_d4022223",
+      "guideline_title": "Tachyarrhythmias",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_tachyarrhythmias_d4022223",
+        "guideline_title": "Tachyarrhythmias",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "TACHYARRHYTHMIA"
+      },
+      "source_text": "TACHYARRHYTHMIA"
+    },
+    {
+      "id": "d781db4061795ceecae5fc0f578f74362975398ba7860e69bec1f608217b522b",
+      "type": "BELONGS_TO_SPECIALTY",
+      "source_id": "workflow:tachyarrhythmia",
+      "source_label": "Workflow",
+      "target_id": "specialty:cardiology",
+      "target_label": "Specialty",
+      "document_id": "ICMR_STW_tachyarrhythmias_d4022223",
+      "guideline_title": "Tachyarrhythmias",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_tachyarrhythmias_d4022223",
+        "guideline_title": "Tachyarrhythmias",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "TACHYARRHYTHMIA"
+      },
+      "source_text": "TACHYARRHYTHMIA"
+    },
+    {
+      "id": "70ecb0156ab02b90aceb3b5080e0650920c234ded16af1e3afdc32cb2d57a1cf",
+      "type": "HAS_SECTION",
+      "source_id": "workflow:tachyarrhythmia",
+      "source_label": "Workflow",
+      "target_id": "section:tachyarrhythmia-management",
+      "target_label": "Section",
+      "document_id": "ICMR_STW_tachyarrhythmias_d4022223",
+      "guideline_title": "Tachyarrhythmias",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_tachyarrhythmias_d4022223",
+        "guideline_title": "Tachyarrhythmias",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "MANAGEMENT"
+      },
+      "source_text": "MANAGEMENT"
+    },
+    {
+      "id": "5b0d36f77e5c043dc7b4d0628127be3cef77b58bfcdc5d9473dd43e9157da63a",
+      "type": "HAS_SECTION",
+      "source_id": "workflow:tachyarrhythmia",
+      "source_label": "Workflow",
+      "target_id": "section:tachyarrhythmia-clinical-findings",
+      "target_label": "Section",
+      "document_id": "ICMR_STW_tachyarrhythmias_d4022223",
+      "guideline_title": "Tachyarrhythmias",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_tachyarrhythmias_d4022223",
+        "guideline_title": "Tachyarrhythmias",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "SIGNS"
+      },
+      "source_text": "SIGNS"
+    },
+    {
+      "id": "77a16af31e6f3a664201b58a78b098eb070c0c1e51eff3f7a5ea6b7d88516732",
+      "type": "HAS_CHUNK",
+      "source_id": "workflow:tachyarrhythmia",
+      "source_label": "Workflow",
+      "target_id": "clinicalchunk:3cb5c6ac4644d838660b347a",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_tachyarrhythmias_d4022223",
+      "guideline_title": "Tachyarrhythmias",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_tachyarrhythmias_d4022223",
+        "guideline_title": "Tachyarrhythmias",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "ALWAYS TRY IDENTIFY AND DOCUMENT THE ARRHYTHMIA PRIOR TO TREATMENT This STW has been prepared by national experts of India with feasibility considerations for various levels of healthcare system in the country. These broad guidelines are advisory, and are based on expert opinions and available scientiﬁc evidence. There may be variations in the management of an individual patient based on his/her speciﬁc condition, as decided by the treating physician. There will be no indemnity for direct or ind"
+      },
+      "source_text": "ALWAYS TRY IDENTIFY AND DOCUMENT THE ARRHYTHMIA PRIOR TO TREATMENT This STW has been prepared by national experts of India with feasibility considerations for various levels of healthcare system in the country. These broad guidelines are advisory, and are based on expert opinions and available scientiﬁc evidence. There may be variations in the management of an individual patient based on his/her speciﬁc condition, as decided by the treating physician. There will be no indemnity for direct or ind"
+    },
+    {
+      "id": "c729b91126ba2a3aee46e52558d52c5333672aed1d35e68af33787697250d394",
+      "type": "HAS_CHUNK",
+      "source_id": "section:tachyarrhythmia-management",
+      "source_label": "Section",
+      "target_id": "clinicalchunk:3cb5c6ac4644d838660b347a",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_tachyarrhythmias_d4022223",
+      "guideline_title": "Tachyarrhythmias",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_tachyarrhythmias_d4022223",
+        "guideline_title": "Tachyarrhythmias",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "ALWAYS TRY IDENTIFY AND DOCUMENT THE ARRHYTHMIA PRIOR TO TREATMENT This STW has been prepared by national experts of India with feasibility considerations for various levels of healthcare system in the country. These broad guidelines are advisory, and are based on expert opinions and available scientiﬁc evidence. There may be variations in the management of an individual patient based on his/her speciﬁc condition, as decided by the treating physician. There will be no indemnity for direct or ind"
+      },
+      "source_text": "ALWAYS TRY IDENTIFY AND DOCUMENT THE ARRHYTHMIA PRIOR TO TREATMENT This STW has been prepared by national experts of India with feasibility considerations for various levels of healthcare system in the country. These broad guidelines are advisory, and are based on expert opinions and available scientiﬁc evidence. There may be variations in the management of an individual patient based on his/her speciﬁc condition, as decided by the treating physician. There will be no indemnity for direct or ind"
+    },
+    {
+      "id": "2b76f3b830d1cc5a696854929c6b791749e2ac23eeedf75d6395f536dd052094",
+      "type": "HAS_CHUNK",
+      "source_id": "section:tachyarrhythmia-management",
+      "source_label": "Section",
+      "target_id": "clinicalchunk:be47ba29df351911d11f0230",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_tachyarrhythmias_d4022223",
+      "guideline_title": "Tachyarrhythmias",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_tachyarrhythmias_d4022223",
+        "guideline_title": "Tachyarrhythmias",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "ING TACHYARRHYTHMIA SYMPTOMS SIGNS • Palpitations/chest discomfort • Parents may report increased precordial activity or observe neck pulsations • Unexplained lethargy • Syncope/presyncope: Relatively rare in children but potentially serious KEY QUESTIONS • Is there hemodynamic instability? • Can the heart rate be explained by clinical condition (Fever etc.) • Is the arrhythmia incessant or episodic? • Is there an underlying structural heart disease? • Is this a re-entrant arrhythmia or does it "
+      },
+      "source_text": "ING TACHYARRHYTHMIA SYMPTOMS SIGNS • Palpitations/chest discomfort • Parents may report increased precordial activity or observe neck pulsations • Unexplained lethargy • Syncope/presyncope: Relatively rare in children but potentially serious KEY QUESTIONS • Is there hemodynamic instability? • Can the heart rate be explained by clinical condition (Fever etc.) • Is the arrhythmia incessant or episodic? • Is there an underlying structural heart disease? • Is this a re-entrant arrhythmia or does it "
+    },
+    {
+      "id": "dbd9f5ad874d57320c9cd9739d16acfa34e3d177a097a43827749db1f57d1cbd",
+      "type": "HAS_CHUNK",
+      "source_id": "section:tachyarrhythmia-clinical-findings",
+      "source_label": "Section",
+      "target_id": "clinicalchunk:be47ba29df351911d11f0230",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_tachyarrhythmias_d4022223",
+      "guideline_title": "Tachyarrhythmias",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_tachyarrhythmias_d4022223",
+        "guideline_title": "Tachyarrhythmias",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "ING TACHYARRHYTHMIA SYMPTOMS SIGNS • Palpitations/chest discomfort • Parents may report increased precordial activity or observe neck pulsations • Unexplained lethargy • Syncope/presyncope: Relatively rare in children but potentially serious KEY QUESTIONS • Is there hemodynamic instability? • Can the heart rate be explained by clinical condition (Fever etc.) • Is the arrhythmia incessant or episodic? • Is there an underlying structural heart disease? • Is this a re-entrant arrhythmia or does it "
+      },
+      "source_text": "ING TACHYARRHYTHMIA SYMPTOMS SIGNS • Palpitations/chest discomfort • Parents may report increased precordial activity or observe neck pulsations • Unexplained lethargy • Syncope/presyncope: Relatively rare in children but potentially serious KEY QUESTIONS • Is there hemodynamic instability? • Can the heart rate be explained by clinical condition (Fever etc.) • Is the arrhythmia incessant or episodic? • Is there an underlying structural heart disease? • Is this a re-entrant arrhythmia or does it "
+    },
+    {
+      "id": "0eb5f3c81503d9e4c6be763b01404e9b929afd765dba6c4a7c1dea8e8bd69121",
+      "type": "HAS_CHUNK",
+      "source_id": "section:tachyarrhythmia-clinical-findings",
+      "source_label": "Section",
+      "target_id": "clinicalchunk:f9f9c9018188ae47fac459e7",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_tachyarrhythmias_d4022223",
+      "guideline_title": "Tachyarrhythmias",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_tachyarrhythmias_d4022223",
+        "guideline_title": "Tachyarrhythmias",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "hycardia, Junctional ectopic tachycardia, EAT Atrial Flutter, ectopic atrial tachycardia (EAT) Re-entrant supraventricular tachycardia Deﬁbrillation Saline bolus, fast push Adenosine 100-200 mcg/kg, fast push Max 0.3mg/kg Central line, ideally Brachial line enough in small children Undiluted 5-10 cc ▶ ▶ ▶ ▶ ▶ ▶ ▶ ▶ Obtaining ECG during arrhythmia is of great value as it enables precise diagnosis and treatment. All efforts must be made to document the tachyarrhythmia and it’s response to treatmen"
+      },
+      "source_text": "hycardia, Junctional ectopic tachycardia, EAT Atrial Flutter, ectopic atrial tachycardia (EAT) Re-entrant supraventricular tachycardia Deﬁbrillation Saline bolus, fast push Adenosine 100-200 mcg/kg, fast push Max 0.3mg/kg Central line, ideally Brachial line enough in small children Undiluted 5-10 cc ▶ ▶ ▶ ▶ ▶ ▶ ▶ ▶ Obtaining ECG during arrhythmia is of great value as it enables precise diagnosis and treatment. All efforts must be made to document the tachyarrhythmia and it’s response to treatmen"
+    },
+    {
+      "id": "10140268d1c590391e760f773ba502ae84ad16d1507b5bfeda8e8549d3451e04",
+      "type": "HAS_CHUNK",
+      "source_id": "section:tachyarrhythmia-clinical-findings",
+      "source_label": "Section",
+      "target_id": "clinicalchunk:82900a0c691b004d277881b5",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_tachyarrhythmias_d4022223",
+      "guideline_title": "Tachyarrhythmias",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_tachyarrhythmias_d4022223",
+        "guideline_title": "Tachyarrhythmias",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Venkatesh S, Ahamed Z, IAP Specialty Textbook of Pediatric Cardiology, Jaypee brothers, New Delhi, India, 3rd edition, 2021, pp 922-952 Tachyarrhythmia suggested by: • Fixed rates often >220 -age • Tachycardia not explained by clinical condition • Abnormal ECG (p waves not clearly seen or different from sinus rhythm or dissociated) • Adenosine administration with ECG record is often diagnostic Sinus tachycardia suggested by: • Heart rates <220 -age • Subtle variations in rates • Associated fever"
+      },
+      "source_text": "Venkatesh S, Ahamed Z, IAP Specialty Textbook of Pediatric Cardiology, Jaypee brothers, New Delhi, India, 3rd edition, 2021, pp 922-952 Tachyarrhythmia suggested by: • Fixed rates often >220 -age • Tachycardia not explained by clinical condition • Abnormal ECG (p waves not clearly seen or different from sinus rhythm or dissociated) • Adenosine administration with ECG record is often diagnostic Sinus tachycardia suggested by: • Heart rates <220 -age • Subtle variations in rates • Associated fever"
+    },
+    {
+      "id": "072db79e938c069162feeedb2907633402509e071a62d43d78cf3f50c8c40ced",
+      "type": "HAS_CHUNK",
+      "source_id": "section:tachyarrhythmia-clinical-findings",
+      "source_label": "Section",
+      "target_id": "clinicalchunk:e8ccfecb7fec78df6a6a89e4",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_tachyarrhythmias_d4022223",
+      "guideline_title": "Tachyarrhythmias",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_tachyarrhythmias_d4022223",
+        "guideline_title": "Tachyarrhythmias",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "ythmia also Stable Unstable Connect to Deﬁbrillator paddles Common Stable/minimally distressed Good perfusion Narrow QRS tachycardia Regular Wide QRS tachycardia Irregular Wide QRS tachycardia Uncommon Distressed In shock Poor perfusion; pulse not felt Obtain 1. 12 lead ECG; Limb leads alone if child does not cooperate (If ECG machine is unavailable, a video recording of the monitor must be obtained) 2. Reliable I/V access; Proximal sites preferred Hemodynamic Stability Deﬁbrillation 2 J./Kg Syn"
+      },
+      "source_text": "ythmia also Stable Unstable Connect to Deﬁbrillator paddles Common Stable/minimally distressed Good perfusion Narrow QRS tachycardia Regular Wide QRS tachycardia Irregular Wide QRS tachycardia Uncommon Distressed In shock Poor perfusion; pulse not felt Obtain 1. 12 lead ECG; Limb leads alone if child does not cooperate (If ECG machine is unavailable, a video recording of the monitor must be obtained) 2. Reliable I/V access; Proximal sites preferred Hemodynamic Stability Deﬁbrillation 2 J./Kg Syn"
+    },
+    {
+      "id": "4d5b1246e5ff41264c5b1811ccbe559001ef678ba3a52405b585e7e87b84531e",
+      "type": "SUPPORTED_BY",
+      "source_id": "icd10code:p29-11",
+      "source_label": "ICD10Code",
+      "target_id": "clinicalchunk:3cb5c6ac4644d838660b347a",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_tachyarrhythmias_d4022223",
+      "guideline_title": "Tachyarrhythmias",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_tachyarrhythmias_d4022223",
+        "guideline_title": "Tachyarrhythmias",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "ICD-10-P29.11"
+      },
+      "source_text": "ICD-10-P29.11"
+    },
+    {
+      "id": "ff1f3f682abc01aa39a9344f92ee961d505d2b8a37d08a8a498540032a579132",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:3cb5c6ac4644d838660b347a",
+      "source_label": "ClinicalChunk",
+      "target_id": "icd10code:p29-11",
+      "target_label": "ICD10Code",
+      "document_id": "ICMR_STW_tachyarrhythmias_d4022223",
+      "guideline_title": "Tachyarrhythmias",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_tachyarrhythmias_d4022223",
+        "guideline_title": "Tachyarrhythmias",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "ICD-10-P29.11"
+      },
+      "source_text": "ICD-10-P29.11"
+    },
+    {
+      "id": "d02afbf5d1d788ffb3c62d11a9e9cf83938d28f69cc32ee4105781ec5103446e",
+      "type": "MENTIONS",
+      "source_id": "disease:tachyarrhythmia",
+      "source_label": "Disease",
+      "target_id": "icd10code:p29-11",
+      "target_label": "ICD10Code",
+      "document_id": "ICMR_STW_tachyarrhythmias_d4022223",
+      "guideline_title": "Tachyarrhythmias",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_tachyarrhythmias_d4022223",
+        "guideline_title": "Tachyarrhythmias",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "ICD-10-P29.11"
+      },
+      "source_text": "ICD-10-P29.11"
+    },
+    {
+      "id": "3c45f345892d24dcf6f26852b75f065f788b320b60f8579f772516fe66931d9e",
+      "type": "SUPPORTED_BY",
+      "source_id": "symptom:palpitations",
+      "source_label": "Symptom",
+      "target_id": "clinicalchunk:be47ba29df351911d11f0230",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_tachyarrhythmias_d4022223",
+      "guideline_title": "Tachyarrhythmias",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_tachyarrhythmias_d4022223",
+        "guideline_title": "Tachyarrhythmias",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Palpitations/chest discomfort"
+      },
+      "source_text": "Palpitations/chest discomfort"
+    },
+    {
+      "id": "c850e5b0bf7e192f80d3357da344bd91f010e8b2dcda237e0213c4c7e7b9d36f",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:be47ba29df351911d11f0230",
+      "source_label": "ClinicalChunk",
+      "target_id": "symptom:palpitations",
+      "target_label": "Symptom",
+      "document_id": "ICMR_STW_tachyarrhythmias_d4022223",
+      "guideline_title": "Tachyarrhythmias",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_tachyarrhythmias_d4022223",
+        "guideline_title": "Tachyarrhythmias",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Palpitations/chest discomfort"
+      },
+      "source_text": "Palpitations/chest discomfort"
+    },
+    {
+      "id": "c1a95c62d793fad7b66e0e74cb8eb73c4950ee6db0cbe4d6e3bc25f935806445",
+      "type": "HAS_SYMPTOM",
+      "source_id": "disease:tachyarrhythmia",
+      "source_label": "Disease",
+      "target_id": "symptom:palpitations",
+      "target_label": "Symptom",
+      "document_id": "ICMR_STW_tachyarrhythmias_d4022223",
+      "guideline_title": "Tachyarrhythmias",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_tachyarrhythmias_d4022223",
+        "guideline_title": "Tachyarrhythmias",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Palpitations/chest discomfort"
+      },
+      "source_text": "Palpitations/chest discomfort"
+    },
+    {
+      "id": "ba407604c798b528b12da3eb474ed816d33db4029289c406006a21d06a803764",
+      "type": "SUPPORTED_BY",
+      "source_id": "clinicalfinding:palpitations-chest-discomfort",
+      "source_label": "ClinicalFinding",
+      "target_id": "clinicalchunk:be47ba29df351911d11f0230",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_tachyarrhythmias_d4022223",
+      "guideline_title": "Tachyarrhythmias",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_tachyarrhythmias_d4022223",
+        "guideline_title": "Tachyarrhythmias",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Palpitations/chest discomfort"
+      },
+      "source_text": "• Palpitations/chest discomfort"
+    },
+    {
+      "id": "7270fb4531df456565777b3414c8e93cf9e197422ab2e8b9dcc6d385ae5b5111",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:be47ba29df351911d11f0230",
+      "source_label": "ClinicalChunk",
+      "target_id": "clinicalfinding:palpitations-chest-discomfort",
+      "target_label": "ClinicalFinding",
+      "document_id": "ICMR_STW_tachyarrhythmias_d4022223",
+      "guideline_title": "Tachyarrhythmias",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_tachyarrhythmias_d4022223",
+        "guideline_title": "Tachyarrhythmias",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Palpitations/chest discomfort"
+      },
+      "source_text": "• Palpitations/chest discomfort"
+    },
+    {
+      "id": "55a7f10b2bbccd6edb8d326d5e01e3584c28abb61545971693809b375c617e36",
+      "type": "HAS_FINDING",
+      "source_id": "disease:tachyarrhythmia",
+      "source_label": "Disease",
+      "target_id": "clinicalfinding:palpitations-chest-discomfort",
+      "target_label": "ClinicalFinding",
+      "document_id": "ICMR_STW_tachyarrhythmias_d4022223",
+      "guideline_title": "Tachyarrhythmias",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_tachyarrhythmias_d4022223",
+        "guideline_title": "Tachyarrhythmias",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Palpitations/chest discomfort"
+      },
+      "source_text": "• Palpitations/chest discomfort"
+    },
+    {
+      "id": "d474d49745db12acb99ea4456070c8a2553490beb5bf475a390888a93495f8d4",
+      "type": "SUPPORTED_BY",
+      "source_id": "clinicalfinding:parents-may-report-increased-precordial",
+      "source_label": "ClinicalFinding",
+      "target_id": "clinicalchunk:be47ba29df351911d11f0230",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_tachyarrhythmias_d4022223",
+      "guideline_title": "Tachyarrhythmias",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_tachyarrhythmias_d4022223",
+        "guideline_title": "Tachyarrhythmias",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Parents may report increased precordial"
+      },
+      "source_text": "• Parents may report increased precordial"
+    },
+    {
+      "id": "0b063bad449a4a79cb0c654c100424020ecc127d468fec1e30bdea803fcf0168",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:be47ba29df351911d11f0230",
+      "source_label": "ClinicalChunk",
+      "target_id": "clinicalfinding:parents-may-report-increased-precordial",
+      "target_label": "ClinicalFinding",
+      "document_id": "ICMR_STW_tachyarrhythmias_d4022223",
+      "guideline_title": "Tachyarrhythmias",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_tachyarrhythmias_d4022223",
+        "guideline_title": "Tachyarrhythmias",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Parents may report increased precordial"
+      },
+      "source_text": "• Parents may report increased precordial"
+    },
+    {
+      "id": "605ef1efc662d288671e8852a77dce62eebb1099234a1107738010c2b40d48ac",
+      "type": "HAS_FINDING",
+      "source_id": "disease:tachyarrhythmia",
+      "source_label": "Disease",
+      "target_id": "clinicalfinding:parents-may-report-increased-precordial",
+      "target_label": "ClinicalFinding",
+      "document_id": "ICMR_STW_tachyarrhythmias_d4022223",
+      "guideline_title": "Tachyarrhythmias",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_tachyarrhythmias_d4022223",
+        "guideline_title": "Tachyarrhythmias",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Parents may report increased precordial"
+      },
+      "source_text": "• Parents may report increased precordial"
+    },
+    {
+      "id": "262dd14d64ce80d2f06f3728e371b96873461a8e7ef8db3c42442522ccb5757f",
+      "type": "SUPPORTED_BY",
+      "source_id": "clinicalfinding:unexplained-lethargy",
+      "source_label": "ClinicalFinding",
+      "target_id": "clinicalchunk:be47ba29df351911d11f0230",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_tachyarrhythmias_d4022223",
+      "guideline_title": "Tachyarrhythmias",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_tachyarrhythmias_d4022223",
+        "guideline_title": "Tachyarrhythmias",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Unexplained lethargy"
+      },
+      "source_text": "• Unexplained lethargy"
+    },
+    {
+      "id": "708d97bffbe003cf0fe28d086784842a2a42a7513125968a642a165790379f41",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:be47ba29df351911d11f0230",
+      "source_label": "ClinicalChunk",
+      "target_id": "clinicalfinding:unexplained-lethargy",
+      "target_label": "ClinicalFinding",
+      "document_id": "ICMR_STW_tachyarrhythmias_d4022223",
+      "guideline_title": "Tachyarrhythmias",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_tachyarrhythmias_d4022223",
+        "guideline_title": "Tachyarrhythmias",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Unexplained lethargy"
+      },
+      "source_text": "• Unexplained lethargy"
+    },
+    {
+      "id": "8fda99210f96c0411aee016be65e9e62bfb78b43a0228bef4a32cad89f582266",
+      "type": "HAS_FINDING",
+      "source_id": "disease:tachyarrhythmia",
+      "source_label": "Disease",
+      "target_id": "clinicalfinding:unexplained-lethargy",
+      "target_label": "ClinicalFinding",
+      "document_id": "ICMR_STW_tachyarrhythmias_d4022223",
+      "guideline_title": "Tachyarrhythmias",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_tachyarrhythmias_d4022223",
+        "guideline_title": "Tachyarrhythmias",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Unexplained lethargy"
+      },
+      "source_text": "• Unexplained lethargy"
+    },
+    {
+      "id": "47ab46302743d70d18b18e5233eacd1707b3137fdd17d10580d9ad092f6c9a20",
+      "type": "SUPPORTED_BY",
+      "source_id": "symptom:syncope",
+      "source_label": "Symptom",
+      "target_id": "clinicalchunk:be47ba29df351911d11f0230",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_tachyarrhythmias_d4022223",
+      "guideline_title": "Tachyarrhythmias",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_tachyarrhythmias_d4022223",
+        "guideline_title": "Tachyarrhythmias",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Syncope/presyncope: Relatively rare in"
+      },
+      "source_text": "Syncope/presyncope: Relatively rare in"
+    },
+    {
+      "id": "ebba918b98798be656173399755cd349c82d84df6e417a9d406b12dae5bbe913",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:be47ba29df351911d11f0230",
+      "source_label": "ClinicalChunk",
+      "target_id": "symptom:syncope",
+      "target_label": "Symptom",
+      "document_id": "ICMR_STW_tachyarrhythmias_d4022223",
+      "guideline_title": "Tachyarrhythmias",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_tachyarrhythmias_d4022223",
+        "guideline_title": "Tachyarrhythmias",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Syncope/presyncope: Relatively rare in"
+      },
+      "source_text": "Syncope/presyncope: Relatively rare in"
+    },
+    {
+      "id": "86f26d4e2dd2eb04cb9628f5ca3eed5c72fc88c93c13d94783e9117cee72978d",
+      "type": "HAS_SYMPTOM",
+      "source_id": "disease:tachyarrhythmia",
+      "source_label": "Disease",
+      "target_id": "symptom:syncope",
+      "target_label": "Symptom",
+      "document_id": "ICMR_STW_tachyarrhythmias_d4022223",
+      "guideline_title": "Tachyarrhythmias",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_tachyarrhythmias_d4022223",
+        "guideline_title": "Tachyarrhythmias",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Syncope/presyncope: Relatively rare in"
+      },
+      "source_text": "Syncope/presyncope: Relatively rare in"
+    },
+    {
+      "id": "3d6b815aee4aa0aa87d216ff17a8ff5050f06de1f43ee0ced4e5d487fa5570fa",
+      "type": "SUPPORTED_BY",
+      "source_id": "clinicalfinding:syncope-presyncope-relatively-rare-in",
+      "source_label": "ClinicalFinding",
+      "target_id": "clinicalchunk:be47ba29df351911d11f0230",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_tachyarrhythmias_d4022223",
+      "guideline_title": "Tachyarrhythmias",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_tachyarrhythmias_d4022223",
+        "guideline_title": "Tachyarrhythmias",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Syncope/presyncope: Relatively rare in"
+      },
+      "source_text": "• Syncope/presyncope: Relatively rare in"
+    },
+    {
+      "id": "657f880e894e880934cca702d6e0eb0553c134b73b58f7d58551643ab1073fe8",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:be47ba29df351911d11f0230",
+      "source_label": "ClinicalChunk",
+      "target_id": "clinicalfinding:syncope-presyncope-relatively-rare-in",
+      "target_label": "ClinicalFinding",
+      "document_id": "ICMR_STW_tachyarrhythmias_d4022223",
+      "guideline_title": "Tachyarrhythmias",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_tachyarrhythmias_d4022223",
+        "guideline_title": "Tachyarrhythmias",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Syncope/presyncope: Relatively rare in"
+      },
+      "source_text": "• Syncope/presyncope: Relatively rare in"
+    },
+    {
+      "id": "7bfc43b36e4d65616dc3b655b97e4bf4037eb1fd10aa4d84b8e4abf8057c38d8",
+      "type": "HAS_FINDING",
+      "source_id": "disease:tachyarrhythmia",
+      "source_label": "Disease",
+      "target_id": "clinicalfinding:syncope-presyncope-relatively-rare-in",
+      "target_label": "ClinicalFinding",
+      "document_id": "ICMR_STW_tachyarrhythmias_d4022223",
+      "guideline_title": "Tachyarrhythmias",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_tachyarrhythmias_d4022223",
+        "guideline_title": "Tachyarrhythmias",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Syncope/presyncope: Relatively rare in"
+      },
+      "source_text": "• Syncope/presyncope: Relatively rare in"
+    },
+    {
+      "id": "73a44d61a9634e403235a965e39ad24d26f18e6dc1483e111f029f718a74a1e6",
+      "type": "SUPPORTED_BY",
+      "source_id": "symptom:fever",
+      "source_label": "Symptom",
+      "target_id": "clinicalchunk:be47ba29df351911d11f0230",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_tachyarrhythmias_d4022223",
+      "guideline_title": "Tachyarrhythmias",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_tachyarrhythmias_d4022223",
+        "guideline_title": "Tachyarrhythmias",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "clinical condition (Fever etc.)"
+      },
+      "source_text": "clinical condition (Fever etc.)"
+    },
+    {
+      "id": "b762f90dfe1626a76aefa638c3bfdb7f3496f09e913d5d00ea6fcfd496d9f85b",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:be47ba29df351911d11f0230",
+      "source_label": "ClinicalChunk",
+      "target_id": "symptom:fever",
+      "target_label": "Symptom",
+      "document_id": "ICMR_STW_tachyarrhythmias_d4022223",
+      "guideline_title": "Tachyarrhythmias",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_tachyarrhythmias_d4022223",
+        "guideline_title": "Tachyarrhythmias",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "clinical condition (Fever etc.)"
+      },
+      "source_text": "clinical condition (Fever etc.)"
+    },
+    {
+      "id": "06e3a8942948dcf3395ed85dcbed925e22e3d7dd17431116133b989de24a3a1c",
+      "type": "HAS_SYMPTOM",
+      "source_id": "disease:tachyarrhythmia",
+      "source_label": "Disease",
+      "target_id": "symptom:fever",
+      "target_label": "Symptom",
+      "document_id": "ICMR_STW_tachyarrhythmias_d4022223",
+      "guideline_title": "Tachyarrhythmias",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_tachyarrhythmias_d4022223",
+        "guideline_title": "Tachyarrhythmias",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "clinical condition (Fever etc.)"
+      },
+      "source_text": "clinical condition (Fever etc.)"
+    },
+    {
+      "id": "22e74763f22acb02fbd49ce84ba1373437b855704fe967126b166c8eab45369b",
+      "type": "SUPPORTED_BY",
+      "source_id": "clinicalfinding:tachycardia",
+      "source_label": "ClinicalFinding",
+      "target_id": "clinicalchunk:be47ba29df351911d11f0230",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_tachyarrhythmias_d4022223",
+      "guideline_title": "Tachyarrhythmias",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_tachyarrhythmias_d4022223",
+        "guideline_title": "Tachyarrhythmias",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Tachycardia out of proportion to clinical"
+      },
+      "source_text": "Tachycardia out of proportion to clinical"
+    },
+    {
+      "id": "36c4bda14bf82c7b59dda3a3bcf314fe954c77e83ef96e6e5570f93941107ab1",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:be47ba29df351911d11f0230",
+      "source_label": "ClinicalChunk",
+      "target_id": "clinicalfinding:tachycardia",
+      "target_label": "ClinicalFinding",
+      "document_id": "ICMR_STW_tachyarrhythmias_d4022223",
+      "guideline_title": "Tachyarrhythmias",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_tachyarrhythmias_d4022223",
+        "guideline_title": "Tachyarrhythmias",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Tachycardia out of proportion to clinical"
+      },
+      "source_text": "Tachycardia out of proportion to clinical"
+    },
+    {
+      "id": "592474bb97536e8ff9d40bebe1630f6d8aab4463d15c680f37dff9946a7302cf",
+      "type": "HAS_FINDING",
+      "source_id": "disease:tachyarrhythmia",
+      "source_label": "Disease",
+      "target_id": "clinicalfinding:tachycardia",
+      "target_label": "ClinicalFinding",
+      "document_id": "ICMR_STW_tachyarrhythmias_d4022223",
+      "guideline_title": "Tachyarrhythmias",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_tachyarrhythmias_d4022223",
+        "guideline_title": "Tachyarrhythmias",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Tachycardia out of proportion to clinical"
+      },
+      "source_text": "Tachycardia out of proportion to clinical"
+    },
+    {
+      "id": "57eafe204a7e80b9f82695f5b83e0e036993a877f0ee62f1aa7dfa11a106862c",
+      "type": "SUPPORTED_BY",
+      "source_id": "disease:heart-failure",
+      "source_label": "Disease",
+      "target_id": "clinicalchunk:be47ba29df351911d11f0230",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_tachyarrhythmias_d4022223",
+      "guideline_title": "Tachyarrhythmias",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_tachyarrhythmias_d4022223",
+        "guideline_title": "Tachyarrhythmias",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Unexplained heart failure"
+      },
+      "source_text": "Unexplained heart failure"
+    },
+    {
+      "id": "b47659d094d09d03ca7bd24a10e8917014cc6e568414761525778a1d34b358d8",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:be47ba29df351911d11f0230",
+      "source_label": "ClinicalChunk",
+      "target_id": "disease:heart-failure",
+      "target_label": "Disease",
+      "document_id": "ICMR_STW_tachyarrhythmias_d4022223",
+      "guideline_title": "Tachyarrhythmias",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_tachyarrhythmias_d4022223",
+        "guideline_title": "Tachyarrhythmias",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Unexplained heart failure"
+      },
+      "source_text": "Unexplained heart failure"
+    },
+    {
+      "id": "6c10dbf44b48ea14dd91de5d24055f151bb30b587186b690c766115836faddfe",
+      "type": "SUPPORTED_BY",
+      "source_id": "medication:adenosine",
+      "source_label": "Medication",
+      "target_id": "clinicalchunk:be47ba29df351911d11f0230",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_tachyarrhythmias_d4022223",
+      "guideline_title": "Tachyarrhythmias",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_tachyarrhythmias_d4022223",
+        "guideline_title": "Tachyarrhythmias",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Adenosine"
+      },
+      "source_text": "Adenosine"
+    },
+    {
+      "id": "0404c3a7845bfc500d973b968b7c5fa079bf0f99fb7b0f93f69f45b511e1ef2a",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:be47ba29df351911d11f0230",
+      "source_label": "ClinicalChunk",
+      "target_id": "medication:adenosine",
+      "target_label": "Medication",
+      "document_id": "ICMR_STW_tachyarrhythmias_d4022223",
+      "guideline_title": "Tachyarrhythmias",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_tachyarrhythmias_d4022223",
+        "guideline_title": "Tachyarrhythmias",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Adenosine"
+      },
+      "source_text": "Adenosine"
+    },
+    {
+      "id": "d490a15066d8388b708f529ce0d184283c5296af32551dbe8065e96fa9993e65",
+      "type": "SUPPORTED_BY",
+      "source_id": "diagnostictest:electrocardiogram",
+      "source_label": "DiagnosticTest",
+      "target_id": "clinicalchunk:be47ba29df351911d11f0230",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_tachyarrhythmias_d4022223",
+      "guideline_title": "Tachyarrhythmias",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_tachyarrhythmias_d4022223",
+        "guideline_title": "Tachyarrhythmias",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "12 lead ECG recorded after termination of the tachycardia"
+      },
+      "source_text": "12 lead ECG recorded after termination of the tachycardia"
+    },
+    {
+      "id": "2489fd050f3a3e5cc9a45d2ada813615a1b7549498c6334c42b30d6131288fb8",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:be47ba29df351911d11f0230",
+      "source_label": "ClinicalChunk",
+      "target_id": "diagnostictest:electrocardiogram",
+      "target_label": "DiagnosticTest",
+      "document_id": "ICMR_STW_tachyarrhythmias_d4022223",
+      "guideline_title": "Tachyarrhythmias",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_tachyarrhythmias_d4022223",
+        "guideline_title": "Tachyarrhythmias",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "12 lead ECG recorded after termination of the tachycardia"
+      },
+      "source_text": "12 lead ECG recorded after termination of the tachycardia"
+    },
+    {
+      "id": "0c07444abefc65bd39fa697fe962db2d710990285cacba651266388d254ffb5d",
+      "type": "REQUIRES_TEST",
+      "source_id": "disease:tachyarrhythmia",
+      "source_label": "Disease",
+      "target_id": "diagnostictest:electrocardiogram",
+      "target_label": "DiagnosticTest",
+      "document_id": "ICMR_STW_tachyarrhythmias_d4022223",
+      "guideline_title": "Tachyarrhythmias",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_tachyarrhythmias_d4022223",
+        "guideline_title": "Tachyarrhythmias",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "12 lead ECG recorded after termination of the tachycardia"
+      },
+      "source_text": "12 lead ECG recorded after termination of the tachycardia"
+    },
+    {
+      "id": "7c621d0ddb789b65c334b3f086bc2eb7a426c34dae5296265fa408d13fcc70e3",
+      "type": "SUPPORTED_BY",
+      "source_id": "clinicalfinding:shock",
+      "source_label": "ClinicalFinding",
+      "target_id": "clinicalchunk:f9f9c9018188ae47fac459e7",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_tachyarrhythmias_d4022223",
+      "guideline_title": "Tachyarrhythmias",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_tachyarrhythmias_d4022223",
+        "guideline_title": "Tachyarrhythmias",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Hanash CR, Crosson JE. Emergency diagnosis and management of pediatric arrhythmias. J Emerg Trauma Shock. 2010 Jul;3(3):251-60. doi:"
+      },
+      "source_text": "Hanash CR, Crosson JE. Emergency diagnosis and management of pediatric arrhythmias. J Emerg Trauma Shock. 2010 Jul;3(3):251-60. doi:"
+    },
+    {
+      "id": "4747d5e09b97bbe1d87022d1556047a3c8855c01ee773975b1f6f8a769cf0cba",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:f9f9c9018188ae47fac459e7",
+      "source_label": "ClinicalChunk",
+      "target_id": "clinicalfinding:shock",
+      "target_label": "ClinicalFinding",
+      "document_id": "ICMR_STW_tachyarrhythmias_d4022223",
+      "guideline_title": "Tachyarrhythmias",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_tachyarrhythmias_d4022223",
+        "guideline_title": "Tachyarrhythmias",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Hanash CR, Crosson JE. Emergency diagnosis and management of pediatric arrhythmias. J Emerg Trauma Shock. 2010 Jul;3(3):251-60. doi:"
+      },
+      "source_text": "Hanash CR, Crosson JE. Emergency diagnosis and management of pediatric arrhythmias. J Emerg Trauma Shock. 2010 Jul;3(3):251-60. doi:"
+    },
+    {
+      "id": "22783919d4931b74a2abf8be312477fe7545ba18ebbf06c59e64412f7d7734d4",
+      "type": "HAS_FINDING",
+      "source_id": "disease:tachyarrhythmia",
+      "source_label": "Disease",
+      "target_id": "clinicalfinding:shock",
+      "target_label": "ClinicalFinding",
+      "document_id": "ICMR_STW_tachyarrhythmias_d4022223",
+      "guideline_title": "Tachyarrhythmias",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_tachyarrhythmias_d4022223",
+        "guideline_title": "Tachyarrhythmias",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Hanash CR, Crosson JE. Emergency diagnosis and management of pediatric arrhythmias. J Emerg Trauma Shock. 2010 Jul;3(3):251-60. doi:"
+      },
+      "source_text": "Hanash CR, Crosson JE. Emergency diagnosis and management of pediatric arrhythmias. J Emerg Trauma Shock. 2010 Jul;3(3):251-60. doi:"
+    },
+    {
+      "id": "53c4de5bce55b7251a784d89990825c201eb8aaaacdf536d03eae38e363b36b8",
+      "type": "SUPPORTED_BY",
+      "source_id": "medication:adrenaline",
+      "source_label": "Medication",
+      "target_id": "clinicalchunk:82900a0c691b004d277881b5",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_tachyarrhythmias_d4022223",
+      "guideline_title": "Tachyarrhythmias",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_tachyarrhythmias_d4022223",
+        "guideline_title": "Tachyarrhythmias",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Adrenaline"
+      },
+      "source_text": "Adrenaline"
+    },
+    {
+      "id": "5e0d313f1f2fd5c62830005c0e3adb3ce3512fabfd22e1708f58ae4e6764615e",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:82900a0c691b004d277881b5",
+      "source_label": "ClinicalChunk",
+      "target_id": "medication:adrenaline",
+      "target_label": "Medication",
+      "document_id": "ICMR_STW_tachyarrhythmias_d4022223",
+      "guideline_title": "Tachyarrhythmias",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_tachyarrhythmias_d4022223",
+        "guideline_title": "Tachyarrhythmias",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Adrenaline"
+      },
+      "source_text": "Adrenaline"
+    }
+  ]
+}

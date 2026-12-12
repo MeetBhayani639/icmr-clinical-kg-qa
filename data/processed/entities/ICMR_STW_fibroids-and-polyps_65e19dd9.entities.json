@@ -1,0 +1,2464 @@
+{
+  "document_id": "ICMR_STW_fibroids-and-polyps_65e19dd9",
+  "guideline_title": "Fibroids and polyps",
+  "source_checksum": "acd5994a092635ee873139d3e6774d84a8d37fc367a990b0eb5291487b2ce655",
+  "extraction_method": "rule_nlp_extracted",
+  "node_count": 37,
+  "relationship_count": 81,
+  "nodes": [
+    {
+      "id": "guideline:fibroids-and-polyps",
+      "label": "Guideline",
+      "name": "Fibroids and polyps",
+      "document_id": "ICMR_STW_fibroids-and-polyps_65e19dd9",
+      "guideline_title": "Fibroids and polyps",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_fibroids-and-polyps_65e19dd9",
+          "guideline_title": "Fibroids and polyps",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Fibroids and polyps"
+        }
+      ],
+      "properties": {
+        "source_url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1768382529_updateduterinefibroidsandpolyps.pdf",
+        "original_filename": "ICMR_STW_fibroids-and-polyps_65e19dd9.pdf",
+        "specialty": "Obstetrics & Gynecology"
+      }
+    },
+    {
+      "id": "organization:indian-council-of-medical-research",
+      "label": "Organization",
+      "name": "Indian Council of Medical Research",
+      "document_id": "ICMR_STW_fibroids-and-polyps_65e19dd9",
+      "guideline_title": "Fibroids and polyps",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_fibroids-and-polyps_65e19dd9",
+          "guideline_title": "Fibroids and polyps",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "information: (icmr.gov.in) for more information. ©Indian Council of Medical Research, Ministry of Health & Family Welfare, Government of India"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "organization:department-of-health-research",
+      "label": "Organization",
+      "name": "Department of Health Research",
+      "document_id": "ICMR_STW_fibroids-and-polyps_65e19dd9",
+      "guideline_title": "Fibroids and polyps",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_fibroids-and-polyps_65e19dd9",
+          "guideline_title": "Fibroids and polyps",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Department of Health Research"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "disease:uterine-fibroids-and-polyps",
+      "label": "Disease",
+      "name": "UTERINE FIBROIDS AND POLYPS",
+      "document_id": "ICMR_STW_fibroids-and-polyps_65e19dd9",
+      "guideline_title": "Fibroids and polyps",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_fibroids-and-polyps_65e19dd9",
+          "guideline_title": "Fibroids and polyps",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "UTERINE FIBROIDS AND POLYPS"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "workflow:uterine-fibroids-and-polyps",
+      "label": "Workflow",
+      "name": "UTERINE FIBROIDS AND POLYPS",
+      "document_id": "ICMR_STW_fibroids-and-polyps_65e19dd9",
+      "guideline_title": "Fibroids and polyps",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_fibroids-and-polyps_65e19dd9",
+          "guideline_title": "Fibroids and polyps",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "UTERINE FIBROIDS AND POLYPS"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "section:uterine-fibroids-and-polyps-management",
+      "label": "Section",
+      "name": "UTERINE FIBROIDS AND POLYPS — Management",
+      "document_id": "ICMR_STW_fibroids-and-polyps_65e19dd9",
+      "guideline_title": "Fibroids and polyps",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_fibroids-and-polyps_65e19dd9",
+          "guideline_title": "Fibroids and polyps",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "MANAGEMENT"
+        },
+        {
+          "document_id": "ICMR_STW_fibroids-and-polyps_65e19dd9",
+          "guideline_title": "Fibroids and polyps",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "management"
+        },
+        {
+          "document_id": "ICMR_STW_fibroids-and-polyps_65e19dd9",
+          "guideline_title": "Fibroids and polyps",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Management:"
+        }
+      ],
+      "properties": {
+        "section_type": "Management"
+      }
+    },
+    {
+      "id": "section:uterine-fibroids-and-polyps-symptoms",
+      "label": "Section",
+      "name": "UTERINE FIBROIDS AND POLYPS — Symptoms",
+      "document_id": "ICMR_STW_fibroids-and-polyps_65e19dd9",
+      "guideline_title": "Fibroids and polyps",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_fibroids-and-polyps_65e19dd9",
+          "guideline_title": "Fibroids and polyps",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "SYMPTOMS"
+        }
+      ],
+      "properties": {
+        "section_type": "Symptoms"
+      }
+    },
+    {
+      "id": "section:uterine-fibroids-and-polyps-red-flags",
+      "label": "Section",
+      "name": "UTERINE FIBROIDS AND POLYPS — Red Flags",
+      "document_id": "ICMR_STW_fibroids-and-polyps_65e19dd9",
+      "guideline_title": "Fibroids and polyps",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_fibroids-and-polyps_65e19dd9",
+          "guideline_title": "Fibroids and polyps",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "RED FLAG SIGNS"
+        }
+      ],
+      "properties": {
+        "section_type": "Red Flags"
+      }
+    },
+    {
+      "id": "clinicalchunk:3836082f773f220a67b4c420",
+      "label": "ClinicalChunk",
+      "name": "Standard Treatment Workflow (STW) UTERINE FIBROIDS AND POLYPS ICD-11-2E86.0 & 2D70.Z This STW has been prepared by national experts of India with feasibility considerations for various levels of healthcare system in the country. These broad guidelines are advisory, and are based on expert opinions and available scientific evidence. There may be variations in the management of an individual patient based on his/her specific condition, as decided by the treating physician. There will be no indemnity for direct or indirect consequences. Kindly visit the website of ICMR for more information: (icmr.gov.in) for more information. ©Indian Council of Medical Research, Ministry of Health & Family Welfare, Government of India Department of Health Research Ministry of Health and Family Welfare, Government of India December/ 2025 MANAGEMENT Treatment modality should be individualized to each patient aft",
+      "document_id": "ICMR_STW_fibroids-and-polyps_65e19dd9",
+      "guideline_title": "Fibroids and polyps",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_fibroids-and-polyps_65e19dd9",
+          "guideline_title": "Fibroids and polyps",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Standard Treatment Workﬂow (STW) UTERINE FIBROIDS AND POLYPS ICD-11-2E86.0 & 2D70.Z This STW has been prepared by national experts of India with feasibility considerations for various levels of healthcare system in the country. These broad guidelines are advisory, and are based on expert opinions and available scientiﬁc evidence. There may be variations in the management of an individual patient based on his/her speciﬁc condition, as decided by the treating physician. There will be no indemnity "
+        }
+      ],
+      "properties": {
+        "text": "Standard Treatment Workﬂow (STW) UTERINE FIBROIDS AND POLYPS ICD-11-2E86.0 & 2D70.Z This STW has been prepared by national experts of India with feasibility considerations for various levels of healthcare system in the country. These broad guidelines are advisory, and are based on expert opinions and available scientiﬁc evidence. There may be variations in the management of an individual patient based on his/her speciﬁc condition, as decided by the treating physician. There will be no indemnity for direct or indirect consequences. Kindly visit the website of ICMR for more information: (icmr.gov.in) for more information. ©Indian Council of Medical Research, Ministry of Health & Family Welfare, Government of India Department of Health Research Ministry of Health and Family Welfare, Government of India December/ 2025 MANAGEMENT Treatment modality should be individualized to each patient aft",
+        "status": "extracted"
+      }
+    },
+    {
+      "id": "clinicalchunk:fd542eb9b500a74219b5126c",
+      "label": "ClinicalChunk",
+      "name": "er considering patient’s age, parity, severity of symptoms, need for fertility preservation, presence of other gynecological diseases and any other co-morbidity • Primary and secondary Care Hospitals: Initial Detec- tion and Counselling • Symptom Management: Non-Steroidal Anti-Inflamma- tory Drugs (NSAIDs), iron and folic acid • Basic Medical Therapy: oral contraceptives or progestin for abnormal bleeding. • Referral: Cases requiring definitive diagnosis, special- ized treatment, or surgery Tertiary Care Hospitals Advanced Diagnostics: Transvaginal ultrasound, saline infusion sonography, MRI, and hysteroscopy Therapeutic Surgical Interventions: Myomectomy or hysterectomy Minimally Invasive Procedures: Laproscopic or hysteroscopic myomectomy and polypectomy Specialized non-surgical Management: May be considered in specialised situations eg fibroid with subfertility. Uterine artery embolizati",
+      "document_id": "ICMR_STW_fibroids-and-polyps_65e19dd9",
+      "guideline_title": "Fibroids and polyps",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_fibroids-and-polyps_65e19dd9",
+          "guideline_title": "Fibroids and polyps",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "er considering patient’s age, parity, severity of symptoms, need for fertility preservation, presence of other gynecological diseases and any other co-morbidity • Primary and secondary Care Hospitals: Initial Detec- tion and Counselling • Symptom Management: Non-Steroidal Anti-Inﬂamma- tory Drugs (NSAIDs), iron and folic acid • Basic Medical Therapy: oral contraceptives or progestin for abnormal bleeding. • Referral: Cases requiring deﬁnitive diagnosis, special- ized treatment, or surgery Tertia"
+        }
+      ],
+      "properties": {
+        "text": "er considering patient’s age, parity, severity of symptoms, need for fertility preservation, presence of other gynecological diseases and any other co-morbidity • Primary and secondary Care Hospitals: Initial Detec- tion and Counselling • Symptom Management: Non-Steroidal Anti-Inﬂamma- tory Drugs (NSAIDs), iron and folic acid • Basic Medical Therapy: oral contraceptives or progestin for abnormal bleeding. • Referral: Cases requiring deﬁnitive diagnosis, special- ized treatment, or surgery Tertiary Care Hospitals Advanced Diagnostics: Transvaginal ultrasound, saline infusion sonography, MRI, and hysteroscopy Therapeutic Surgical Interventions: Myomectomy or hysterectomy Minimally Invasive Procedures: Laproscopic or hysteroscopic myomectomy and polypectomy Specialized non-surgical Management: May be considered in specialised situations eg ﬁbroid with subfertility. Uterine artery embolizati",
+        "status": "extracted"
+      }
+    },
+    {
+      "id": "clinicalchunk:c80a6280842e920279619a03",
+      "label": "ClinicalChunk",
+      "name": "on (UAE), radiofrequency ablation (RFA), and MRI-guided focused ultrasound surgery (FUS) may be considered if facilities are available Essential- CBC , Ultrasound Desirable – TFT Optional – HIGHER IMAGING LIKE MRI ASYMPTOMATIC FIBROIDS <5CM DO NOT NEED TO BE TREATED SUPPORTIVE MEASURES MAY BE REQUIRED Indications for alternative management strategies • Patient not desirous of surgery. • During Pre- operative optimization • Short term alternative to surgery in perimenopausal women Counselling + Patient Education Approximately 80 percent of females will have fibroids in their lifetime Fibroids are commonest benign uterine tumours and risk of malignancy is very low Treatments are available for fibroid-related problems like heavy menstrual bleeding, pain or pressure in the pelvis, or problems with pregnancy or infertility There are chances of recurrence in case of conservative surgical or non-",
+      "document_id": "ICMR_STW_fibroids-and-polyps_65e19dd9",
+      "guideline_title": "Fibroids and polyps",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_fibroids-and-polyps_65e19dd9",
+          "guideline_title": "Fibroids and polyps",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "on (UAE), radiofrequency ablation (RFA), and MRI-guided focused ultrasound surgery (FUS) may be considered if facilities are available Essential- CBC , Ultrasound Desirable – TFT Optional – HIGHER IMAGING LIKE MRI ASYMPTOMATIC FIBROIDS <5CM DO NOT NEED TO BE TREATED SUPPORTIVE MEASURES MAY BE REQUIRED Indications for alternative management strategies • Patient not desirous of surgery. • During Pre- operative optimization • Short term alternative to surgery in perimenopausal women Counselling + P"
+        }
+      ],
+      "properties": {
+        "text": "on (UAE), radiofrequency ablation (RFA), and MRI-guided focused ultrasound surgery (FUS) may be considered if facilities are available Essential- CBC , Ultrasound Desirable – TFT Optional – HIGHER IMAGING LIKE MRI ASYMPTOMATIC FIBROIDS <5CM DO NOT NEED TO BE TREATED SUPPORTIVE MEASURES MAY BE REQUIRED Indications for alternative management strategies • Patient not desirous of surgery. • During Pre- operative optimization • Short term alternative to surgery in perimenopausal women Counselling + Patient Education Approximately 80 percent of females will have ﬁbroids in their lifetime Fibroids are commonest benign uterine tumours and risk of malignancy is very low Treatments are available for ﬁbroid-related problems like heavy menstrual bleeding, pain or pressure in the pelvis, or problems with pregnancy or infertility There are chances of recurrence in case of conservative surgical or non-",
+        "status": "extracted"
+      }
+    },
+    {
+      "id": "clinicalchunk:d6281d266429bd0a4cbe5273",
+      "label": "ClinicalChunk",
+      "name": "surgical treatments ABBREVIATIONS REFERENCES 1. Vilos GA, et al. Guideline No. 461: Management of Uterine Leiomyomas (Fibroids). Journal of Obstetrics and Gynaecology Canada (JOGC). 2023;45(6):631-652.DOI: 10.1016/j.- jogc.2023.01.002 2. Lumsden MA, Hamoodi I, Gupta J, et al. Uterine fibroids: current perspectives. International Journal of Women’s Health. 2015;7:95-114. DOI: 10.2147/IJWH.S51083 3. Munro MG, Critchley HOD, et al. (FIGO). FIGO Working Group on Menstrual Disorders: Medical management of fibroids—Best Practice Recommendations.International Journal of Gynecology & Obstetrics. 2022;157(2):215-229. DOI: 10.1002/ijgo.14056 4. Uterine Artery Embolisation in the Management of Fibroids: Clinical Recommendations and Evidence Summary. London: RCOG, 2021. MRI: Magnetic Resonance Imaging TFT: Thyroid Function Test USG: Ultra Sonography Endometrial polyps/sub mucus fibroids Thin pedicle FI",
+      "document_id": "ICMR_STW_fibroids-and-polyps_65e19dd9",
+      "guideline_title": "Fibroids and polyps",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_fibroids-and-polyps_65e19dd9",
+          "guideline_title": "Fibroids and polyps",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "surgical treatments ABBREVIATIONS REFERENCES 1. Vilos GA, et al. Guideline No. 461: Management of Uterine Leiomyomas (Fibroids). Journal of Obstetrics and Gynaecology Canada (JOGC). 2023;45(6):631-652.DOI: 10.1016/j.- jogc.2023.01.002 2. Lumsden MA, Hamoodi I, Gupta J, et al. Uterine ﬁbroids: current perspectives. International Journal of Women’s Health. 2015;7:95-114. DOI: 10.2147/IJWH.S51083 3. Munro MG, Critchley HOD, et al. (FIGO). FIGO Working Group on Menstrual Disorders: Medical managemen"
+        }
+      ],
+      "properties": {
+        "text": "surgical treatments ABBREVIATIONS REFERENCES 1. Vilos GA, et al. Guideline No. 461: Management of Uterine Leiomyomas (Fibroids). Journal of Obstetrics and Gynaecology Canada (JOGC). 2023;45(6):631-652.DOI: 10.1016/j.- jogc.2023.01.002 2. Lumsden MA, Hamoodi I, Gupta J, et al. Uterine ﬁbroids: current perspectives. International Journal of Women’s Health. 2015;7:95-114. DOI: 10.2147/IJWH.S51083 3. Munro MG, Critchley HOD, et al. (FIGO). FIGO Working Group on Menstrual Disorders: Medical management of ﬁbroids—Best Practice Recommendations.International Journal of Gynecology & Obstetrics. 2022;157(2):215-229. DOI: 10.1002/ijgo.14056 4. Uterine Artery Embolisation in the Management of Fibroids: Clinical Recommendations and Evidence Summary. London: RCOG, 2021. MRI: Magnetic Resonance Imaging TFT: Thyroid Function Test USG: Ultra Sonography Endometrial polyps/sub mucus ﬁbroids Thin pedicle FI",
+        "status": "extracted"
+      }
+    },
+    {
+      "id": "clinicalchunk:3c2a4547bbf6a359100189c7",
+      "label": "ClinicalChunk",
+      "name": "BROIDS & POLYPS Small Fibroids (<5cm) Large Fibroids (Uterine size >12 weeks) Thick pedicle Polypectomy Asymptomatic Symptomatic No Relief Observation Non surgical *Norethisterone (max daily dose 40 mg) OR Medroxyprogesterone acetate (max daily dose 40 mg). Any hormone should be given orally daily in divided doses for a duration of three weeks and repeated in a cyclical manner for total of 4-6 cycles of treatment Uterine artery embolization Surgical Myomectomy (younger age &/ or low parity) Hysterectomy (to be avoided in young patients aged <35 years as far as possible) Fibroid Polyps Hysteroscopic removal • Endometrial polyps • Select appropriate patient with submucus fibroids (selection should be based on size and proportion of the fibroid projecting into the uterine cavity) Fibroids • Heavy menstrual bleeding/ Irregular bleeding or spotting • Urinary symptoms • Heaviness in lower abdome",
+      "document_id": "ICMR_STW_fibroids-and-polyps_65e19dd9",
+      "guideline_title": "Fibroids and polyps",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_fibroids-and-polyps_65e19dd9",
+          "guideline_title": "Fibroids and polyps",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "BROIDS & POLYPS Small Fibroids (<5cm) Large Fibroids (Uterine size >12 weeks) Thick pedicle Polypectomy Asymptomatic Symptomatic No Relief Observation Non surgical *Norethisterone (max daily dose 40 mg) OR Medroxyprogesterone acetate (max daily dose 40 mg). Any hormone should be given orally daily in divided doses for a duration of three weeks and repeated in a cyclical manner for total of 4-6 cycles of treatment Uterine artery embolization Surgical Myomectomy (younger age &/ or low parity) Hyst"
+        }
+      ],
+      "properties": {
+        "text": "BROIDS & POLYPS Small Fibroids (<5cm) Large Fibroids (Uterine size >12 weeks) Thick pedicle Polypectomy Asymptomatic Symptomatic No Relief Observation Non surgical *Norethisterone (max daily dose 40 mg) OR Medroxyprogesterone acetate (max daily dose 40 mg). Any hormone should be given orally daily in divided doses for a duration of three weeks and repeated in a cyclical manner for total of 4-6 cycles of treatment Uterine artery embolization Surgical Myomectomy (younger age &/ or low parity) Hysterectomy (to be avoided in young patients aged <35 years as far as possible) Fibroid Polyps Hysteroscopic removal • Endometrial polyps • Select appropriate patient with submucus ﬁbroids (selection should be based on size and proportion of the ﬁbroid projecting into the uterine cavity) Fibroids • Heavy menstrual bleeding/ Irregular bleeding or spotting • Urinary symptoms • Heaviness in lower abdome",
+        "status": "extracted"
+      }
+    },
+    {
+      "id": "clinicalchunk:2efa31d651cadf0353da981c",
+      "label": "ClinicalChunk",
+      "name": "n • Awareness of mass • Pain abdomen, dysmenorrhea • Infertility • Asymptomatic/ USG diagnosis SYMPTOMS RED FLAG SIGNS • Severe Anemia • Severe pain eg due to degeneration, torsion • Excessive bleeding not responding to medical management • Acute retention of urine FIGO CLASSIFICATION Submucosal Group • Type0- Pedunculated , intracavitary • Type1- <50% intramural • Type 2- >50% intramural Other Group • Type3-100% intramural touching endometrium • Type4- Intramural • Type5-subserosal >50% intramural • Type6 -subserosal <50% intramural • Type7-subserosal pedunculated • Type8-Others like cervical, parasitic Individualized management at tertiary centre Medical Management: - Tranexamic acid - Levonorgestrel-releasing intrauterine system (if uterine cavity normal) - Progestogenic agents* ALL THERAPUTIC OPTIONS NEED TO BE EXPLAINED TO THE PATIENT INCLUDING JUST KEEPING THE PATIENT ON OBSERVATIO",
+      "document_id": "ICMR_STW_fibroids-and-polyps_65e19dd9",
+      "guideline_title": "Fibroids and polyps",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_fibroids-and-polyps_65e19dd9",
+          "guideline_title": "Fibroids and polyps",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "n • Awareness of mass • Pain abdomen, dysmenorrhea • Infertility • Asymptomatic/ USG diagnosis SYMPTOMS RED FLAG SIGNS • Severe Anemia • Severe pain eg due to degeneration, torsion • Excessive bleeding not responding to medical management • Acute retention of urine FIGO CLASSIFICATION Submucosal Group • Type0- Pedunculated , intracavitary • Type1- <50% intramural • Type 2- >50% intramural Other Group • Type3-100% intramural touching endometrium • Type4- Intramural • Type5-subserosal >50% intramu"
+        }
+      ],
+      "properties": {
+        "text": "n • Awareness of mass • Pain abdomen, dysmenorrhea • Infertility • Asymptomatic/ USG diagnosis SYMPTOMS RED FLAG SIGNS • Severe Anemia • Severe pain eg due to degeneration, torsion • Excessive bleeding not responding to medical management • Acute retention of urine FIGO CLASSIFICATION Submucosal Group • Type0- Pedunculated , intracavitary • Type1- <50% intramural • Type 2- >50% intramural Other Group • Type3-100% intramural touching endometrium • Type4- Intramural • Type5-subserosal >50% intramural • Type6 -subserosal <50% intramural • Type7-subserosal pedunculated • Type8-Others like cervical, parasitic Individualized management at tertiary centre Medical Management: - Tranexamic acid - Levonorgestrel-releasing intrauterine system (if uterine cavity normal) - Progestogenic agents* ALL THERAPUTIC OPTIONS NEED TO BE EXPLAINED TO THE PATIENT INCLUDING JUST KEEPING THE PATIENT ON OBSERVATIO",
+        "status": "extracted"
+      }
+    },
+    {
+      "id": "clinicalchunk:c7ca5cc0eddac8f3db92327b",
+      "label": "ClinicalChunk",
+      "name": "N. ALL PATIENTS OF FIBROID UTERUS DO NOT NECESSARILY NEED HYSTERECTOMY Discuss treatment option based on age and parity STRUCTURED DECISION MAKING IN MANAGEMENT OF UTERINE FIBROIDS AND POLYPS SHOULD BE THE NORM",
+      "document_id": "ICMR_STW_fibroids-and-polyps_65e19dd9",
+      "guideline_title": "Fibroids and polyps",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_fibroids-and-polyps_65e19dd9",
+          "guideline_title": "Fibroids and polyps",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "N. ALL PATIENTS OF FIBROID UTERUS DO NOT NECESSARILY NEED HYSTERECTOMY Discuss treatment option based on age and parity STRUCTURED DECISION MAKING IN MANAGEMENT OF UTERINE FIBROIDS AND POLYPS SHOULD BE THE NORM"
+        }
+      ],
+      "properties": {
+        "text": "N. ALL PATIENTS OF FIBROID UTERUS DO NOT NECESSARILY NEED HYSTERECTOMY Discuss treatment option based on age and parity STRUCTURED DECISION MAKING IN MANAGEMENT OF UTERINE FIBROIDS AND POLYPS SHOULD BE THE NORM",
+        "status": "extracted"
+      }
+    },
+    {
+      "id": "recommendation:b3b2d5c905a5d724bf00d99c",
+      "label": "Recommendation",
+      "name": "Treatment modality should be individualized to each",
+      "document_id": "ICMR_STW_fibroids-and-polyps_65e19dd9",
+      "guideline_title": "Fibroids and polyps",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_fibroids-and-polyps_65e19dd9",
+          "guideline_title": "Fibroids and polyps",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Treatment modality should be individualized to each"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "treatment:primary-and-secondary-care-hospitals-initial-detec",
+      "label": "Treatment",
+      "name": "Primary and secondary Care Hospitals: Initial Detec",
+      "document_id": "ICMR_STW_fibroids-and-polyps_65e19dd9",
+      "guideline_title": "Fibroids and polyps",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_fibroids-and-polyps_65e19dd9",
+          "guideline_title": "Fibroids and polyps",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "• Primary and secondary Care Hospitals: Initial Detec-"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "treatment:symptom-management-non-steroidal-anti-inflamma",
+      "label": "Treatment",
+      "name": "Symptom Management: Non-Steroidal Anti-Inflamma",
+      "document_id": "ICMR_STW_fibroids-and-polyps_65e19dd9",
+      "guideline_title": "Fibroids and polyps",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_fibroids-and-polyps_65e19dd9",
+          "guideline_title": "Fibroids and polyps",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "• Symptom Management: Non-Steroidal Anti-Inﬂamma-"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "medication:folic-acid",
+      "label": "Medication",
+      "name": "folic acid",
+      "document_id": "ICMR_STW_fibroids-and-polyps_65e19dd9",
+      "guideline_title": "Fibroids and polyps",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_fibroids-and-polyps_65e19dd9",
+          "guideline_title": "Fibroids and polyps",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "tory Drugs (NSAIDs), iron and folic acid"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "treatment:basic-medical-therapy-oral-contraceptives-or-progestin",
+      "label": "Treatment",
+      "name": "Basic Medical Therapy: oral contraceptives or progestin",
+      "document_id": "ICMR_STW_fibroids-and-polyps_65e19dd9",
+      "guideline_title": "Fibroids and polyps",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_fibroids-and-polyps_65e19dd9",
+          "guideline_title": "Fibroids and polyps",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "• Basic Medical Therapy: oral contraceptives or progestin"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "symptom:bleeding",
+      "label": "Symptom",
+      "name": "bleeding",
+      "document_id": "ICMR_STW_fibroids-and-polyps_65e19dd9",
+      "guideline_title": "Fibroids and polyps",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_fibroids-and-polyps_65e19dd9",
+          "guideline_title": "Fibroids and polyps",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "for abnormal bleeding."
+        },
+        {
+          "document_id": "ICMR_STW_fibroids-and-polyps_65e19dd9",
+          "guideline_title": "Fibroids and polyps",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Treatments are available for fibroid-related problems like heavy menstrual bleeding, pain or pressure"
+        },
+        {
+          "document_id": "ICMR_STW_fibroids-and-polyps_65e19dd9",
+          "guideline_title": "Fibroids and polyps",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Heavy menstrual bleeding/"
+        },
+        {
+          "document_id": "ICMR_STW_fibroids-and-polyps_65e19dd9",
+          "guideline_title": "Fibroids and polyps",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Irregular bleeding or spotting"
+        },
+        {
+          "document_id": "ICMR_STW_fibroids-and-polyps_65e19dd9",
+          "guideline_title": "Fibroids and polyps",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Excessive bleeding not responding"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "treatment:referral-cases-requiring-definitive-diagnosis",
+      "label": "Treatment",
+      "name": "Referral: Cases requiring definitive diagnosis",
+      "document_id": "ICMR_STW_fibroids-and-polyps_65e19dd9",
+      "guideline_title": "Fibroids and polyps",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_fibroids-and-polyps_65e19dd9",
+          "guideline_title": "Fibroids and polyps",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "• Referral: Cases requiring deﬁnitive diagnosis, special-"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "treatment:special",
+      "label": "Treatment",
+      "name": "special",
+      "document_id": "ICMR_STW_fibroids-and-polyps_65e19dd9",
+      "guideline_title": "Fibroids and polyps",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_fibroids-and-polyps_65e19dd9",
+          "guideline_title": "Fibroids and polyps",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "• Referral: Cases requiring deﬁnitive diagnosis, special-"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "diagnostictest:ultrasonography",
+      "label": "DiagnosticTest",
+      "name": "ultrasonography",
+      "document_id": "ICMR_STW_fibroids-and-polyps_65e19dd9",
+      "guideline_title": "Fibroids and polyps",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_fibroids-and-polyps_65e19dd9",
+          "guideline_title": "Fibroids and polyps",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Advanced Diagnostics: Transvaginal ultrasound, saline infusion"
+        },
+        {
+          "document_id": "ICMR_STW_fibroids-and-polyps_65e19dd9",
+          "guideline_title": "Fibroids and polyps",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "MRI-guided focused ultrasound surgery (FUS) may be considered"
+        },
+        {
+          "document_id": "ICMR_STW_fibroids-and-polyps_65e19dd9",
+          "guideline_title": "Fibroids and polyps",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Essential- CBC , Ultrasound"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "diagnostictest:magnetic-resonance-imaging",
+      "label": "DiagnosticTest",
+      "name": "magnetic resonance imaging",
+      "document_id": "ICMR_STW_fibroids-and-polyps_65e19dd9",
+      "guideline_title": "Fibroids and polyps",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_fibroids-and-polyps_65e19dd9",
+          "guideline_title": "Fibroids and polyps",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "sonography, MRI, and hysteroscopy"
+        },
+        {
+          "document_id": "ICMR_STW_fibroids-and-polyps_65e19dd9",
+          "guideline_title": "Fibroids and polyps",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "MRI-guided focused ultrasound surgery (FUS) may be considered"
+        },
+        {
+          "document_id": "ICMR_STW_fibroids-and-polyps_65e19dd9",
+          "guideline_title": "Fibroids and polyps",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Optional – HIGHER IMAGING LIKE MRI"
+        },
+        {
+          "document_id": "ICMR_STW_fibroids-and-polyps_65e19dd9",
+          "guideline_title": "Fibroids and polyps",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "MRI: Magnetic Resonance Imaging"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "diagnostictest:complete-blood-count",
+      "label": "DiagnosticTest",
+      "name": "complete blood count",
+      "document_id": "ICMR_STW_fibroids-and-polyps_65e19dd9",
+      "guideline_title": "Fibroids and polyps",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_fibroids-and-polyps_65e19dd9",
+          "guideline_title": "Fibroids and polyps",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Essential- CBC , Ultrasound"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "recommendation:773005323003772a430aa5ca",
+      "label": "Recommendation",
+      "name": "ASYMPTOMATIC FIBROIDS <5CM DO NOT NEED TO BE TREATED",
+      "document_id": "ICMR_STW_fibroids-and-polyps_65e19dd9",
+      "guideline_title": "Fibroids and polyps",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_fibroids-and-polyps_65e19dd9",
+          "guideline_title": "Fibroids and polyps",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "ASYMPTOMATIC FIBROIDS <5CM DO NOT NEED TO BE TREATED"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "clinicalfinding:anaemia",
+      "label": "ClinicalFinding",
+      "name": "anaemia",
+      "document_id": "ICMR_STW_fibroids-and-polyps_65e19dd9",
+      "guideline_title": "Fibroids and polyps",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_fibroids-and-polyps_65e19dd9",
+          "guideline_title": "Fibroids and polyps",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Severe Anemia"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "disease:anemia",
+      "label": "Disease",
+      "name": "anemia",
+      "document_id": "ICMR_STW_fibroids-and-polyps_65e19dd9",
+      "guideline_title": "Fibroids and polyps",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_fibroids-and-polyps_65e19dd9",
+          "guideline_title": "Fibroids and polyps",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Severe Anemia"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "redflag:severe-anemia",
+      "label": "RedFlag",
+      "name": "Severe Anemia",
+      "document_id": "ICMR_STW_fibroids-and-polyps_65e19dd9",
+      "guideline_title": "Fibroids and polyps",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_fibroids-and-polyps_65e19dd9",
+          "guideline_title": "Fibroids and polyps",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "• Severe Anemia"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "redflag:severe-pain-eg-due-to-degeneration",
+      "label": "RedFlag",
+      "name": "Severe pain eg due to degeneration",
+      "document_id": "ICMR_STW_fibroids-and-polyps_65e19dd9",
+      "guideline_title": "Fibroids and polyps",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_fibroids-and-polyps_65e19dd9",
+          "guideline_title": "Fibroids and polyps",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "• Severe pain eg due to degeneration,"
+        },
+        {
+          "document_id": "ICMR_STW_fibroids-and-polyps_65e19dd9",
+          "guideline_title": "Fibroids and polyps",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Severe pain eg due to degeneration,"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "redflag:excessive-bleeding-not-responding",
+      "label": "RedFlag",
+      "name": "Excessive bleeding not responding",
+      "document_id": "ICMR_STW_fibroids-and-polyps_65e19dd9",
+      "guideline_title": "Fibroids and polyps",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_fibroids-and-polyps_65e19dd9",
+          "guideline_title": "Fibroids and polyps",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "• Excessive bleeding not responding"
+        },
+        {
+          "document_id": "ICMR_STW_fibroids-and-polyps_65e19dd9",
+          "guideline_title": "Fibroids and polyps",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Excessive bleeding not responding"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "redflag:acute-retention-of-urine",
+      "label": "RedFlag",
+      "name": "Acute retention of urine",
+      "document_id": "ICMR_STW_fibroids-and-polyps_65e19dd9",
+      "guideline_title": "Fibroids and polyps",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_fibroids-and-polyps_65e19dd9",
+          "guideline_title": "Fibroids and polyps",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "• Acute retention of urine"
+        },
+        {
+          "document_id": "ICMR_STW_fibroids-and-polyps_65e19dd9",
+          "guideline_title": "Fibroids and polyps",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Acute retention of urine"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "medication:tranexamic-acid",
+      "label": "Medication",
+      "name": "tranexamic acid",
+      "document_id": "ICMR_STW_fibroids-and-polyps_65e19dd9",
+      "guideline_title": "Fibroids and polyps",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_fibroids-and-polyps_65e19dd9",
+          "guideline_title": "Fibroids and polyps",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Tranexamic acid"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "treatment:levonorgestrel-releasing-intrauterine",
+      "label": "Treatment",
+      "name": "Levonorgestrel-releasing intrauterine",
+      "document_id": "ICMR_STW_fibroids-and-polyps_65e19dd9",
+      "guideline_title": "Fibroids and polyps",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_fibroids-and-polyps_65e19dd9",
+          "guideline_title": "Fibroids and polyps",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "- Levonorgestrel-releasing intrauterine"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "treatment:progestogenic-agents",
+      "label": "Treatment",
+      "name": "Progestogenic agents",
+      "document_id": "ICMR_STW_fibroids-and-polyps_65e19dd9",
+      "guideline_title": "Fibroids and polyps",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_fibroids-and-polyps_65e19dd9",
+          "guideline_title": "Fibroids and polyps",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "- Progestogenic agents*"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "redflag:to-medical-management",
+      "label": "RedFlag",
+      "name": "to medical management",
+      "document_id": "ICMR_STW_fibroids-and-polyps_65e19dd9",
+      "guideline_title": "Fibroids and polyps",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_fibroids-and-polyps_65e19dd9",
+          "guideline_title": "Fibroids and polyps",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "to medical management"
+        }
+      ],
+      "properties": {}
+    }
+  ],
+  "relationships": [
+    {
+      "id": "e8a1482aaf0d0c63264b440a08050805c44bfaf115377e9c699835cbf62e1c93",
+      "type": "PUBLISHED_BY",
+      "source_id": "guideline:fibroids-and-polyps",
+      "source_label": "Guideline",
+      "target_id": "organization:indian-council-of-medical-research",
+      "target_label": "Organization",
+      "document_id": "ICMR_STW_fibroids-and-polyps_65e19dd9",
+      "guideline_title": "Fibroids and polyps",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_fibroids-and-polyps_65e19dd9",
+        "guideline_title": "Fibroids and polyps",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "information: (icmr.gov.in) for more information. ©Indian Council of Medical Research, Ministry of Health & Family Welfare, Government of India"
+      },
+      "source_text": "information: (icmr.gov.in) for more information. ©Indian Council of Medical Research, Ministry of Health & Family Welfare, Government of India"
+    },
+    {
+      "id": "a35cf5e56d86c009cc11dd60c3492d826bd0bea1f16e0648439ab032abe8f81c",
+      "type": "PUBLISHED_BY",
+      "source_id": "guideline:fibroids-and-polyps",
+      "source_label": "Guideline",
+      "target_id": "organization:department-of-health-research",
+      "target_label": "Organization",
+      "document_id": "ICMR_STW_fibroids-and-polyps_65e19dd9",
+      "guideline_title": "Fibroids and polyps",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_fibroids-and-polyps_65e19dd9",
+        "guideline_title": "Fibroids and polyps",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Department of Health Research"
+      },
+      "source_text": "Department of Health Research"
+    },
+    {
+      "id": "96f5c3266d2d8ede9143d2e9d99ee7d87ea37bc8ffeaf0ce092066cc670e687e",
+      "type": "PART_OF_GUIDELINE",
+      "source_id": "workflow:uterine-fibroids-and-polyps",
+      "source_label": "Workflow",
+      "target_id": "guideline:fibroids-and-polyps",
+      "target_label": "Guideline",
+      "document_id": "ICMR_STW_fibroids-and-polyps_65e19dd9",
+      "guideline_title": "Fibroids and polyps",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_fibroids-and-polyps_65e19dd9",
+        "guideline_title": "Fibroids and polyps",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "UTERINE FIBROIDS AND POLYPS"
+      },
+      "source_text": "UTERINE FIBROIDS AND POLYPS"
+    },
+    {
+      "id": "2542470017dfe655dab010d0e0c60977f404a5465695126e6bcb6c32799b6d83",
+      "type": "MENTIONS",
+      "source_id": "workflow:uterine-fibroids-and-polyps",
+      "source_label": "Workflow",
+      "target_id": "disease:uterine-fibroids-and-polyps",
+      "target_label": "Disease",
+      "document_id": "ICMR_STW_fibroids-and-polyps_65e19dd9",
+      "guideline_title": "Fibroids and polyps",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_fibroids-and-polyps_65e19dd9",
+        "guideline_title": "Fibroids and polyps",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "UTERINE FIBROIDS AND POLYPS"
+      },
+      "source_text": "UTERINE FIBROIDS AND POLYPS"
+    },
+    {
+      "id": "b17fb499c9746ef863fe1f12358d1ff04c856b3c7749666ccb7514dee93a97db",
+      "type": "HAS_SECTION",
+      "source_id": "workflow:uterine-fibroids-and-polyps",
+      "source_label": "Workflow",
+      "target_id": "section:uterine-fibroids-and-polyps-management",
+      "target_label": "Section",
+      "document_id": "ICMR_STW_fibroids-and-polyps_65e19dd9",
+      "guideline_title": "Fibroids and polyps",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_fibroids-and-polyps_65e19dd9",
+        "guideline_title": "Fibroids and polyps",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "MANAGEMENT"
+      },
+      "source_text": "MANAGEMENT"
+    },
+    {
+      "id": "5e1565bc6715379cfa81dbad6a57fbf9e1c14e439d7810e63eaf0baba66da617",
+      "type": "HAS_SECTION",
+      "source_id": "workflow:uterine-fibroids-and-polyps",
+      "source_label": "Workflow",
+      "target_id": "section:uterine-fibroids-and-polyps-symptoms",
+      "target_label": "Section",
+      "document_id": "ICMR_STW_fibroids-and-polyps_65e19dd9",
+      "guideline_title": "Fibroids and polyps",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_fibroids-and-polyps_65e19dd9",
+        "guideline_title": "Fibroids and polyps",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "SYMPTOMS"
+      },
+      "source_text": "SYMPTOMS"
+    },
+    {
+      "id": "47765a75cbe34093852eae89b1ac749acb4f55a7fcbbebd647bf91fc4cc9a27f",
+      "type": "HAS_SECTION",
+      "source_id": "workflow:uterine-fibroids-and-polyps",
+      "source_label": "Workflow",
+      "target_id": "section:uterine-fibroids-and-polyps-red-flags",
+      "target_label": "Section",
+      "document_id": "ICMR_STW_fibroids-and-polyps_65e19dd9",
+      "guideline_title": "Fibroids and polyps",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_fibroids-and-polyps_65e19dd9",
+        "guideline_title": "Fibroids and polyps",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "RED FLAG SIGNS"
+      },
+      "source_text": "RED FLAG SIGNS"
+    },
+    {
+      "id": "817d9ac79b2fe8c6378bcf602667c79fc9078e7bd2feb7b0b3c9f1ad7aaecb15",
+      "type": "HAS_CHUNK",
+      "source_id": "workflow:uterine-fibroids-and-polyps",
+      "source_label": "Workflow",
+      "target_id": "clinicalchunk:3836082f773f220a67b4c420",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_fibroids-and-polyps_65e19dd9",
+      "guideline_title": "Fibroids and polyps",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_fibroids-and-polyps_65e19dd9",
+        "guideline_title": "Fibroids and polyps",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Standard Treatment Workﬂow (STW) UTERINE FIBROIDS AND POLYPS ICD-11-2E86.0 & 2D70.Z This STW has been prepared by national experts of India with feasibility considerations for various levels of healthcare system in the country. These broad guidelines are advisory, and are based on expert opinions and available scientiﬁc evidence. There may be variations in the management of an individual patient based on his/her speciﬁc condition, as decided by the treating physician. There will be no indemnity "
+      },
+      "source_text": "Standard Treatment Workﬂow (STW) UTERINE FIBROIDS AND POLYPS ICD-11-2E86.0 & 2D70.Z This STW has been prepared by national experts of India with feasibility considerations for various levels of healthcare system in the country. These broad guidelines are advisory, and are based on expert opinions and available scientiﬁc evidence. There may be variations in the management of an individual patient based on his/her speciﬁc condition, as decided by the treating physician. There will be no indemnity "
+    },
+    {
+      "id": "386961138d4e8b320bc9666c0c067b5338517e2eb8a943c368a665aa3100ee10",
+      "type": "HAS_CHUNK",
+      "source_id": "section:uterine-fibroids-and-polyps-management",
+      "source_label": "Section",
+      "target_id": "clinicalchunk:3836082f773f220a67b4c420",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_fibroids-and-polyps_65e19dd9",
+      "guideline_title": "Fibroids and polyps",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_fibroids-and-polyps_65e19dd9",
+        "guideline_title": "Fibroids and polyps",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Standard Treatment Workﬂow (STW) UTERINE FIBROIDS AND POLYPS ICD-11-2E86.0 & 2D70.Z This STW has been prepared by national experts of India with feasibility considerations for various levels of healthcare system in the country. These broad guidelines are advisory, and are based on expert opinions and available scientiﬁc evidence. There may be variations in the management of an individual patient based on his/her speciﬁc condition, as decided by the treating physician. There will be no indemnity "
+      },
+      "source_text": "Standard Treatment Workﬂow (STW) UTERINE FIBROIDS AND POLYPS ICD-11-2E86.0 & 2D70.Z This STW has been prepared by national experts of India with feasibility considerations for various levels of healthcare system in the country. These broad guidelines are advisory, and are based on expert opinions and available scientiﬁc evidence. There may be variations in the management of an individual patient based on his/her speciﬁc condition, as decided by the treating physician. There will be no indemnity "
+    },
+    {
+      "id": "294e344d03b626c69d2f641ff61d71cca15be4eb9631f997cd6b7473bab86c67",
+      "type": "HAS_CHUNK",
+      "source_id": "section:uterine-fibroids-and-polyps-management",
+      "source_label": "Section",
+      "target_id": "clinicalchunk:fd542eb9b500a74219b5126c",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_fibroids-and-polyps_65e19dd9",
+      "guideline_title": "Fibroids and polyps",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_fibroids-and-polyps_65e19dd9",
+        "guideline_title": "Fibroids and polyps",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "er considering patient’s age, parity, severity of symptoms, need for fertility preservation, presence of other gynecological diseases and any other co-morbidity • Primary and secondary Care Hospitals: Initial Detec- tion and Counselling • Symptom Management: Non-Steroidal Anti-Inﬂamma- tory Drugs (NSAIDs), iron and folic acid • Basic Medical Therapy: oral contraceptives or progestin for abnormal bleeding. • Referral: Cases requiring deﬁnitive diagnosis, special- ized treatment, or surgery Tertia"
+      },
+      "source_text": "er considering patient’s age, parity, severity of symptoms, need for fertility preservation, presence of other gynecological diseases and any other co-morbidity • Primary and secondary Care Hospitals: Initial Detec- tion and Counselling • Symptom Management: Non-Steroidal Anti-Inﬂamma- tory Drugs (NSAIDs), iron and folic acid • Basic Medical Therapy: oral contraceptives or progestin for abnormal bleeding. • Referral: Cases requiring deﬁnitive diagnosis, special- ized treatment, or surgery Tertia"
+    },
+    {
+      "id": "b2c4118cf90b3ca360cd9e8a160206d092e61f64fbdff6642963144ba00a1937",
+      "type": "HAS_CHUNK",
+      "source_id": "section:uterine-fibroids-and-polyps-management",
+      "source_label": "Section",
+      "target_id": "clinicalchunk:c80a6280842e920279619a03",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_fibroids-and-polyps_65e19dd9",
+      "guideline_title": "Fibroids and polyps",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_fibroids-and-polyps_65e19dd9",
+        "guideline_title": "Fibroids and polyps",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "on (UAE), radiofrequency ablation (RFA), and MRI-guided focused ultrasound surgery (FUS) may be considered if facilities are available Essential- CBC , Ultrasound Desirable – TFT Optional – HIGHER IMAGING LIKE MRI ASYMPTOMATIC FIBROIDS <5CM DO NOT NEED TO BE TREATED SUPPORTIVE MEASURES MAY BE REQUIRED Indications for alternative management strategies • Patient not desirous of surgery. • During Pre- operative optimization • Short term alternative to surgery in perimenopausal women Counselling + P"
+      },
+      "source_text": "on (UAE), radiofrequency ablation (RFA), and MRI-guided focused ultrasound surgery (FUS) may be considered if facilities are available Essential- CBC , Ultrasound Desirable – TFT Optional – HIGHER IMAGING LIKE MRI ASYMPTOMATIC FIBROIDS <5CM DO NOT NEED TO BE TREATED SUPPORTIVE MEASURES MAY BE REQUIRED Indications for alternative management strategies • Patient not desirous of surgery. • During Pre- operative optimization • Short term alternative to surgery in perimenopausal women Counselling + P"
+    },
+    {
+      "id": "20b4a350ba93ed5c52c1659f5bfd8a85e7e5be7fd84c0c6f8b7d9d7e61f0fd90",
+      "type": "HAS_CHUNK",
+      "source_id": "section:uterine-fibroids-and-polyps-management",
+      "source_label": "Section",
+      "target_id": "clinicalchunk:d6281d266429bd0a4cbe5273",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_fibroids-and-polyps_65e19dd9",
+      "guideline_title": "Fibroids and polyps",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_fibroids-and-polyps_65e19dd9",
+        "guideline_title": "Fibroids and polyps",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "surgical treatments ABBREVIATIONS REFERENCES 1. Vilos GA, et al. Guideline No. 461: Management of Uterine Leiomyomas (Fibroids). Journal of Obstetrics and Gynaecology Canada (JOGC). 2023;45(6):631-652.DOI: 10.1016/j.- jogc.2023.01.002 2. Lumsden MA, Hamoodi I, Gupta J, et al. Uterine ﬁbroids: current perspectives. International Journal of Women’s Health. 2015;7:95-114. DOI: 10.2147/IJWH.S51083 3. Munro MG, Critchley HOD, et al. (FIGO). FIGO Working Group on Menstrual Disorders: Medical managemen"
+      },
+      "source_text": "surgical treatments ABBREVIATIONS REFERENCES 1. Vilos GA, et al. Guideline No. 461: Management of Uterine Leiomyomas (Fibroids). Journal of Obstetrics and Gynaecology Canada (JOGC). 2023;45(6):631-652.DOI: 10.1016/j.- jogc.2023.01.002 2. Lumsden MA, Hamoodi I, Gupta J, et al. Uterine ﬁbroids: current perspectives. International Journal of Women’s Health. 2015;7:95-114. DOI: 10.2147/IJWH.S51083 3. Munro MG, Critchley HOD, et al. (FIGO). FIGO Working Group on Menstrual Disorders: Medical managemen"
+    },
+    {
+      "id": "35e7fc53d3830f005beb317f21cebd810686d27c63ec8b461b2e22c85289436c",
+      "type": "HAS_CHUNK",
+      "source_id": "section:uterine-fibroids-and-polyps-management",
+      "source_label": "Section",
+      "target_id": "clinicalchunk:3c2a4547bbf6a359100189c7",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_fibroids-and-polyps_65e19dd9",
+      "guideline_title": "Fibroids and polyps",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_fibroids-and-polyps_65e19dd9",
+        "guideline_title": "Fibroids and polyps",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "BROIDS & POLYPS Small Fibroids (<5cm) Large Fibroids (Uterine size >12 weeks) Thick pedicle Polypectomy Asymptomatic Symptomatic No Relief Observation Non surgical *Norethisterone (max daily dose 40 mg) OR Medroxyprogesterone acetate (max daily dose 40 mg). Any hormone should be given orally daily in divided doses for a duration of three weeks and repeated in a cyclical manner for total of 4-6 cycles of treatment Uterine artery embolization Surgical Myomectomy (younger age &/ or low parity) Hyst"
+      },
+      "source_text": "BROIDS & POLYPS Small Fibroids (<5cm) Large Fibroids (Uterine size >12 weeks) Thick pedicle Polypectomy Asymptomatic Symptomatic No Relief Observation Non surgical *Norethisterone (max daily dose 40 mg) OR Medroxyprogesterone acetate (max daily dose 40 mg). Any hormone should be given orally daily in divided doses for a duration of three weeks and repeated in a cyclical manner for total of 4-6 cycles of treatment Uterine artery embolization Surgical Myomectomy (younger age &/ or low parity) Hyst"
+    },
+    {
+      "id": "d3b27cf4c22d1f8692c02bd473d0eb3e831cd7b2696221b2d986ce8fe45f6c7e",
+      "type": "HAS_CHUNK",
+      "source_id": "section:uterine-fibroids-and-polyps-management",
+      "source_label": "Section",
+      "target_id": "clinicalchunk:2efa31d651cadf0353da981c",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_fibroids-and-polyps_65e19dd9",
+      "guideline_title": "Fibroids and polyps",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_fibroids-and-polyps_65e19dd9",
+        "guideline_title": "Fibroids and polyps",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "n • Awareness of mass • Pain abdomen, dysmenorrhea • Infertility • Asymptomatic/ USG diagnosis SYMPTOMS RED FLAG SIGNS • Severe Anemia • Severe pain eg due to degeneration, torsion • Excessive bleeding not responding to medical management • Acute retention of urine FIGO CLASSIFICATION Submucosal Group • Type0- Pedunculated , intracavitary • Type1- <50% intramural • Type 2- >50% intramural Other Group • Type3-100% intramural touching endometrium • Type4- Intramural • Type5-subserosal >50% intramu"
+      },
+      "source_text": "n • Awareness of mass • Pain abdomen, dysmenorrhea • Infertility • Asymptomatic/ USG diagnosis SYMPTOMS RED FLAG SIGNS • Severe Anemia • Severe pain eg due to degeneration, torsion • Excessive bleeding not responding to medical management • Acute retention of urine FIGO CLASSIFICATION Submucosal Group • Type0- Pedunculated , intracavitary • Type1- <50% intramural • Type 2- >50% intramural Other Group • Type3-100% intramural touching endometrium • Type4- Intramural • Type5-subserosal >50% intramu"
+    },
+    {
+      "id": "0eef9275ed4ebd7610a90791a847d2b4184ede4a9b4e4a0e3499594cccd664c1",
+      "type": "HAS_CHUNK",
+      "source_id": "section:uterine-fibroids-and-polyps-symptoms",
+      "source_label": "Section",
+      "target_id": "clinicalchunk:2efa31d651cadf0353da981c",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_fibroids-and-polyps_65e19dd9",
+      "guideline_title": "Fibroids and polyps",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_fibroids-and-polyps_65e19dd9",
+        "guideline_title": "Fibroids and polyps",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "n • Awareness of mass • Pain abdomen, dysmenorrhea • Infertility • Asymptomatic/ USG diagnosis SYMPTOMS RED FLAG SIGNS • Severe Anemia • Severe pain eg due to degeneration, torsion • Excessive bleeding not responding to medical management • Acute retention of urine FIGO CLASSIFICATION Submucosal Group • Type0- Pedunculated , intracavitary • Type1- <50% intramural • Type 2- >50% intramural Other Group • Type3-100% intramural touching endometrium • Type4- Intramural • Type5-subserosal >50% intramu"
+      },
+      "source_text": "n • Awareness of mass • Pain abdomen, dysmenorrhea • Infertility • Asymptomatic/ USG diagnosis SYMPTOMS RED FLAG SIGNS • Severe Anemia • Severe pain eg due to degeneration, torsion • Excessive bleeding not responding to medical management • Acute retention of urine FIGO CLASSIFICATION Submucosal Group • Type0- Pedunculated , intracavitary • Type1- <50% intramural • Type 2- >50% intramural Other Group • Type3-100% intramural touching endometrium • Type4- Intramural • Type5-subserosal >50% intramu"
+    },
+    {
+      "id": "f21baf03a09acfbce23c50c8a7e38655c76035d4d23f37e929d5becab23f151e",
+      "type": "HAS_CHUNK",
+      "source_id": "section:uterine-fibroids-and-polyps-red-flags",
+      "source_label": "Section",
+      "target_id": "clinicalchunk:2efa31d651cadf0353da981c",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_fibroids-and-polyps_65e19dd9",
+      "guideline_title": "Fibroids and polyps",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_fibroids-and-polyps_65e19dd9",
+        "guideline_title": "Fibroids and polyps",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "n • Awareness of mass • Pain abdomen, dysmenorrhea • Infertility • Asymptomatic/ USG diagnosis SYMPTOMS RED FLAG SIGNS • Severe Anemia • Severe pain eg due to degeneration, torsion • Excessive bleeding not responding to medical management • Acute retention of urine FIGO CLASSIFICATION Submucosal Group • Type0- Pedunculated , intracavitary • Type1- <50% intramural • Type 2- >50% intramural Other Group • Type3-100% intramural touching endometrium • Type4- Intramural • Type5-subserosal >50% intramu"
+      },
+      "source_text": "n • Awareness of mass • Pain abdomen, dysmenorrhea • Infertility • Asymptomatic/ USG diagnosis SYMPTOMS RED FLAG SIGNS • Severe Anemia • Severe pain eg due to degeneration, torsion • Excessive bleeding not responding to medical management • Acute retention of urine FIGO CLASSIFICATION Submucosal Group • Type0- Pedunculated , intracavitary • Type1- <50% intramural • Type 2- >50% intramural Other Group • Type3-100% intramural touching endometrium • Type4- Intramural • Type5-subserosal >50% intramu"
+    },
+    {
+      "id": "db0d220cc59147353ae4e78e90e0b39d1aacb2c70543a827da42553ffb963d3e",
+      "type": "HAS_CHUNK",
+      "source_id": "section:uterine-fibroids-and-polyps-management",
+      "source_label": "Section",
+      "target_id": "clinicalchunk:c7ca5cc0eddac8f3db92327b",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_fibroids-and-polyps_65e19dd9",
+      "guideline_title": "Fibroids and polyps",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_fibroids-and-polyps_65e19dd9",
+        "guideline_title": "Fibroids and polyps",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "N. ALL PATIENTS OF FIBROID UTERUS DO NOT NECESSARILY NEED HYSTERECTOMY Discuss treatment option based on age and parity STRUCTURED DECISION MAKING IN MANAGEMENT OF UTERINE FIBROIDS AND POLYPS SHOULD BE THE NORM"
+      },
+      "source_text": "N. ALL PATIENTS OF FIBROID UTERUS DO NOT NECESSARILY NEED HYSTERECTOMY Discuss treatment option based on age and parity STRUCTURED DECISION MAKING IN MANAGEMENT OF UTERINE FIBROIDS AND POLYPS SHOULD BE THE NORM"
+    },
+    {
+      "id": "8fb951c4d06c127366a850be9bd91fb5feb21296f540e37a6be0adff831d8f33",
+      "type": "HAS_RECOMMENDATION",
+      "source_id": "section:uterine-fibroids-and-polyps-management",
+      "source_label": "Section",
+      "target_id": "recommendation:b3b2d5c905a5d724bf00d99c",
+      "target_label": "Recommendation",
+      "document_id": "ICMR_STW_fibroids-and-polyps_65e19dd9",
+      "guideline_title": "Fibroids and polyps",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_fibroids-and-polyps_65e19dd9",
+        "guideline_title": "Fibroids and polyps",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Treatment modality should be individualized to each"
+      },
+      "source_text": "Treatment modality should be individualized to each"
+    },
+    {
+      "id": "4f084aac96e3cd537ed4f6934adc9a5c1a6e6a17574d4efa107178c76c0feb20",
+      "type": "SUPPORTED_BY",
+      "source_id": "recommendation:b3b2d5c905a5d724bf00d99c",
+      "source_label": "Recommendation",
+      "target_id": "clinicalchunk:3836082f773f220a67b4c420",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_fibroids-and-polyps_65e19dd9",
+      "guideline_title": "Fibroids and polyps",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_fibroids-and-polyps_65e19dd9",
+        "guideline_title": "Fibroids and polyps",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Treatment modality should be individualized to each"
+      },
+      "source_text": "Treatment modality should be individualized to each"
+    },
+    {
+      "id": "cdf92d3d029f6a089bcf0b450366a1255f4847f7a098b2d0ea98847a6bde6cd1",
+      "type": "HAS_RECOMMENDATION",
+      "source_id": "disease:uterine-fibroids-and-polyps",
+      "source_label": "Disease",
+      "target_id": "recommendation:b3b2d5c905a5d724bf00d99c",
+      "target_label": "Recommendation",
+      "document_id": "ICMR_STW_fibroids-and-polyps_65e19dd9",
+      "guideline_title": "Fibroids and polyps",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_fibroids-and-polyps_65e19dd9",
+        "guideline_title": "Fibroids and polyps",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Treatment modality should be individualized to each"
+      },
+      "source_text": "Treatment modality should be individualized to each"
+    },
+    {
+      "id": "2d0718d24595564877e4590421e4b08a8ba05d2775c9d80ad4df9edd3a9e0814",
+      "type": "SUPPORTED_BY",
+      "source_id": "treatment:primary-and-secondary-care-hospitals-initial-detec",
+      "source_label": "Treatment",
+      "target_id": "clinicalchunk:fd542eb9b500a74219b5126c",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_fibroids-and-polyps_65e19dd9",
+      "guideline_title": "Fibroids and polyps",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_fibroids-and-polyps_65e19dd9",
+        "guideline_title": "Fibroids and polyps",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Primary and secondary Care Hospitals: Initial Detec-"
+      },
+      "source_text": "• Primary and secondary Care Hospitals: Initial Detec-"
+    },
+    {
+      "id": "d2a3a3413ea54052e3dbbe049f7ad66d821289854290f81be3de1b4e9207e134",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:fd542eb9b500a74219b5126c",
+      "source_label": "ClinicalChunk",
+      "target_id": "treatment:primary-and-secondary-care-hospitals-initial-detec",
+      "target_label": "Treatment",
+      "document_id": "ICMR_STW_fibroids-and-polyps_65e19dd9",
+      "guideline_title": "Fibroids and polyps",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_fibroids-and-polyps_65e19dd9",
+        "guideline_title": "Fibroids and polyps",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Primary and secondary Care Hospitals: Initial Detec-"
+      },
+      "source_text": "• Primary and secondary Care Hospitals: Initial Detec-"
+    },
+    {
+      "id": "379c92999f0ffec95028b227aaf39d18738de4657a3841d94aa2e1c28c9b6d3d",
+      "type": "TREATED_WITH",
+      "source_id": "disease:uterine-fibroids-and-polyps",
+      "source_label": "Disease",
+      "target_id": "treatment:primary-and-secondary-care-hospitals-initial-detec",
+      "target_label": "Treatment",
+      "document_id": "ICMR_STW_fibroids-and-polyps_65e19dd9",
+      "guideline_title": "Fibroids and polyps",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_fibroids-and-polyps_65e19dd9",
+        "guideline_title": "Fibroids and polyps",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Primary and secondary Care Hospitals: Initial Detec-"
+      },
+      "source_text": "• Primary and secondary Care Hospitals: Initial Detec-"
+    },
+    {
+      "id": "44ff14d2308158a9699a19331acc02616bd67e60aac342711321dd35df6621d5",
+      "type": "SUPPORTED_BY",
+      "source_id": "treatment:symptom-management-non-steroidal-anti-inflamma",
+      "source_label": "Treatment",
+      "target_id": "clinicalchunk:fd542eb9b500a74219b5126c",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_fibroids-and-polyps_65e19dd9",
+      "guideline_title": "Fibroids and polyps",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_fibroids-and-polyps_65e19dd9",
+        "guideline_title": "Fibroids and polyps",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Symptom Management: Non-Steroidal Anti-Inﬂamma-"
+      },
+      "source_text": "• Symptom Management: Non-Steroidal Anti-Inﬂamma-"
+    },
+    {
+      "id": "ef059a39f08e0fa0ebd55c9ddf8626896b0136e98325fe6f3e6b01c8c64d59c4",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:fd542eb9b500a74219b5126c",
+      "source_label": "ClinicalChunk",
+      "target_id": "treatment:symptom-management-non-steroidal-anti-inflamma",
+      "target_label": "Treatment",
+      "document_id": "ICMR_STW_fibroids-and-polyps_65e19dd9",
+      "guideline_title": "Fibroids and polyps",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_fibroids-and-polyps_65e19dd9",
+        "guideline_title": "Fibroids and polyps",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Symptom Management: Non-Steroidal Anti-Inﬂamma-"
+      },
+      "source_text": "• Symptom Management: Non-Steroidal Anti-Inﬂamma-"
+    },
+    {
+      "id": "2c2a86e88c55de321064c4a0520118357d11a1ed2a6d796900004622c35fba05",
+      "type": "TREATED_WITH",
+      "source_id": "disease:uterine-fibroids-and-polyps",
+      "source_label": "Disease",
+      "target_id": "treatment:symptom-management-non-steroidal-anti-inflamma",
+      "target_label": "Treatment",
+      "document_id": "ICMR_STW_fibroids-and-polyps_65e19dd9",
+      "guideline_title": "Fibroids and polyps",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_fibroids-and-polyps_65e19dd9",
+        "guideline_title": "Fibroids and polyps",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Symptom Management: Non-Steroidal Anti-Inﬂamma-"
+      },
+      "source_text": "• Symptom Management: Non-Steroidal Anti-Inﬂamma-"
+    },
+    {
+      "id": "3136df0549a294be69ba7748c4f9852f9295014c2fe16017d29339dee8ac3d72",
+      "type": "SUPPORTED_BY",
+      "source_id": "medication:folic-acid",
+      "source_label": "Medication",
+      "target_id": "clinicalchunk:fd542eb9b500a74219b5126c",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_fibroids-and-polyps_65e19dd9",
+      "guideline_title": "Fibroids and polyps",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_fibroids-and-polyps_65e19dd9",
+        "guideline_title": "Fibroids and polyps",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "tory Drugs (NSAIDs), iron and folic acid"
+      },
+      "source_text": "tory Drugs (NSAIDs), iron and folic acid"
+    },
+    {
+      "id": "6e061770687ae77daa45df1e23da07bc2daf9ad3801eb4a687fb08ae9c13b54d",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:fd542eb9b500a74219b5126c",
+      "source_label": "ClinicalChunk",
+      "target_id": "medication:folic-acid",
+      "target_label": "Medication",
+      "document_id": "ICMR_STW_fibroids-and-polyps_65e19dd9",
+      "guideline_title": "Fibroids and polyps",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_fibroids-and-polyps_65e19dd9",
+        "guideline_title": "Fibroids and polyps",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "tory Drugs (NSAIDs), iron and folic acid"
+      },
+      "source_text": "tory Drugs (NSAIDs), iron and folic acid"
+    },
+    {
+      "id": "fdb2c257f4b6c79c4a174cbe11c75a55653f24d5a2b79070fbc37d63ceeaecff",
+      "type": "TREATED_WITH",
+      "source_id": "disease:uterine-fibroids-and-polyps",
+      "source_label": "Disease",
+      "target_id": "medication:folic-acid",
+      "target_label": "Medication",
+      "document_id": "ICMR_STW_fibroids-and-polyps_65e19dd9",
+      "guideline_title": "Fibroids and polyps",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_fibroids-and-polyps_65e19dd9",
+        "guideline_title": "Fibroids and polyps",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "tory Drugs (NSAIDs), iron and folic acid"
+      },
+      "source_text": "tory Drugs (NSAIDs), iron and folic acid"
+    },
+    {
+      "id": "17ba8f95815280d964a34e2aadf94435f26740ff5d49f09870b6bfd21acd505f",
+      "type": "SUPPORTED_BY",
+      "source_id": "treatment:basic-medical-therapy-oral-contraceptives-or-progestin",
+      "source_label": "Treatment",
+      "target_id": "clinicalchunk:fd542eb9b500a74219b5126c",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_fibroids-and-polyps_65e19dd9",
+      "guideline_title": "Fibroids and polyps",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_fibroids-and-polyps_65e19dd9",
+        "guideline_title": "Fibroids and polyps",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Basic Medical Therapy: oral contraceptives or progestin"
+      },
+      "source_text": "• Basic Medical Therapy: oral contraceptives or progestin"
+    },
+    {
+      "id": "595f68476f8363db1d87dc38f9a0afac14770a53fe4dbf2d94661ec2b19ba41c",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:fd542eb9b500a74219b5126c",
+      "source_label": "ClinicalChunk",
+      "target_id": "treatment:basic-medical-therapy-oral-contraceptives-or-progestin",
+      "target_label": "Treatment",
+      "document_id": "ICMR_STW_fibroids-and-polyps_65e19dd9",
+      "guideline_title": "Fibroids and polyps",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_fibroids-and-polyps_65e19dd9",
+        "guideline_title": "Fibroids and polyps",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Basic Medical Therapy: oral contraceptives or progestin"
+      },
+      "source_text": "• Basic Medical Therapy: oral contraceptives or progestin"
+    },
+    {
+      "id": "11102508a5f2a5407927f60d904740dbeaad55afe3dc88464d9e50ebd6102059",
+      "type": "TREATED_WITH",
+      "source_id": "disease:uterine-fibroids-and-polyps",
+      "source_label": "Disease",
+      "target_id": "treatment:basic-medical-therapy-oral-contraceptives-or-progestin",
+      "target_label": "Treatment",
+      "document_id": "ICMR_STW_fibroids-and-polyps_65e19dd9",
+      "guideline_title": "Fibroids and polyps",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_fibroids-and-polyps_65e19dd9",
+        "guideline_title": "Fibroids and polyps",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Basic Medical Therapy: oral contraceptives or progestin"
+      },
+      "source_text": "• Basic Medical Therapy: oral contraceptives or progestin"
+    },
+    {
+      "id": "971b9a215399ba71eeb05f9dd5304c6c2cd7b13c34079cff16dbd09c95709647",
+      "type": "SUPPORTED_BY",
+      "source_id": "symptom:bleeding",
+      "source_label": "Symptom",
+      "target_id": "clinicalchunk:fd542eb9b500a74219b5126c",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_fibroids-and-polyps_65e19dd9",
+      "guideline_title": "Fibroids and polyps",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_fibroids-and-polyps_65e19dd9",
+        "guideline_title": "Fibroids and polyps",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "for abnormal bleeding."
+      },
+      "source_text": "for abnormal bleeding."
+    },
+    {
+      "id": "9b44ce6de3f56411170037a71c6986191871d288e17c133c61401e150e981bd7",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:fd542eb9b500a74219b5126c",
+      "source_label": "ClinicalChunk",
+      "target_id": "symptom:bleeding",
+      "target_label": "Symptom",
+      "document_id": "ICMR_STW_fibroids-and-polyps_65e19dd9",
+      "guideline_title": "Fibroids and polyps",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_fibroids-and-polyps_65e19dd9",
+        "guideline_title": "Fibroids and polyps",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "for abnormal bleeding."
+      },
+      "source_text": "for abnormal bleeding."
+    },
+    {
+      "id": "29ed4bb6348e05052077d1c31fdae0a451770df4c9e94cf9f06eaf6b5c356d4a",
+      "type": "HAS_SYMPTOM",
+      "source_id": "disease:uterine-fibroids-and-polyps",
+      "source_label": "Disease",
+      "target_id": "symptom:bleeding",
+      "target_label": "Symptom",
+      "document_id": "ICMR_STW_fibroids-and-polyps_65e19dd9",
+      "guideline_title": "Fibroids and polyps",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_fibroids-and-polyps_65e19dd9",
+        "guideline_title": "Fibroids and polyps",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "for abnormal bleeding."
+      },
+      "source_text": "for abnormal bleeding."
+    },
+    {
+      "id": "c57d703df986a14c7c9fc33ba6c9850e16f9877023b1c451aa2e6c89e4702ba8",
+      "type": "SUPPORTED_BY",
+      "source_id": "treatment:referral-cases-requiring-definitive-diagnosis",
+      "source_label": "Treatment",
+      "target_id": "clinicalchunk:fd542eb9b500a74219b5126c",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_fibroids-and-polyps_65e19dd9",
+      "guideline_title": "Fibroids and polyps",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_fibroids-and-polyps_65e19dd9",
+        "guideline_title": "Fibroids and polyps",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Referral: Cases requiring deﬁnitive diagnosis, special-"
+      },
+      "source_text": "• Referral: Cases requiring deﬁnitive diagnosis, special-"
+    },
+    {
+      "id": "1685e8947cc81028109100e42bb5df3ec6ae9f7d1b34772cd9a15610617e5dfc",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:fd542eb9b500a74219b5126c",
+      "source_label": "ClinicalChunk",
+      "target_id": "treatment:referral-cases-requiring-definitive-diagnosis",
+      "target_label": "Treatment",
+      "document_id": "ICMR_STW_fibroids-and-polyps_65e19dd9",
+      "guideline_title": "Fibroids and polyps",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_fibroids-and-polyps_65e19dd9",
+        "guideline_title": "Fibroids and polyps",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Referral: Cases requiring deﬁnitive diagnosis, special-"
+      },
+      "source_text": "• Referral: Cases requiring deﬁnitive diagnosis, special-"
+    },
+    {
+      "id": "d56f62d3f3c6dda3fc923045df542bbc1c185c69d34bd8f0ec5c0e855740d7e0",
+      "type": "TREATED_WITH",
+      "source_id": "disease:uterine-fibroids-and-polyps",
+      "source_label": "Disease",
+      "target_id": "treatment:referral-cases-requiring-definitive-diagnosis",
+      "target_label": "Treatment",
+      "document_id": "ICMR_STW_fibroids-and-polyps_65e19dd9",
+      "guideline_title": "Fibroids and polyps",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_fibroids-and-polyps_65e19dd9",
+        "guideline_title": "Fibroids and polyps",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Referral: Cases requiring deﬁnitive diagnosis, special-"
+      },
+      "source_text": "• Referral: Cases requiring deﬁnitive diagnosis, special-"
+    },
+    {
+      "id": "c05949f8d727e6273d2832b4191d905edd8fce4fb2d659bf0c4a60dfed1a7aa3",
+      "type": "SUPPORTED_BY",
+      "source_id": "treatment:special",
+      "source_label": "Treatment",
+      "target_id": "clinicalchunk:fd542eb9b500a74219b5126c",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_fibroids-and-polyps_65e19dd9",
+      "guideline_title": "Fibroids and polyps",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_fibroids-and-polyps_65e19dd9",
+        "guideline_title": "Fibroids and polyps",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Referral: Cases requiring deﬁnitive diagnosis, special-"
+      },
+      "source_text": "• Referral: Cases requiring deﬁnitive diagnosis, special-"
+    },
+    {
+      "id": "1e0baf982bbccb1b0cf7b445458501bc0b650f12ad64bb5ab3ce378c38b3cc0a",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:fd542eb9b500a74219b5126c",
+      "source_label": "ClinicalChunk",
+      "target_id": "treatment:special",
+      "target_label": "Treatment",
+      "document_id": "ICMR_STW_fibroids-and-polyps_65e19dd9",
+      "guideline_title": "Fibroids and polyps",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_fibroids-and-polyps_65e19dd9",
+        "guideline_title": "Fibroids and polyps",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Referral: Cases requiring deﬁnitive diagnosis, special-"
+      },
+      "source_text": "• Referral: Cases requiring deﬁnitive diagnosis, special-"
+    },
+    {
+      "id": "a523368824f4f19172c5c196dc765c18cef395add4745eac89932c6cbbccf349",
+      "type": "TREATED_WITH",
+      "source_id": "disease:uterine-fibroids-and-polyps",
+      "source_label": "Disease",
+      "target_id": "treatment:special",
+      "target_label": "Treatment",
+      "document_id": "ICMR_STW_fibroids-and-polyps_65e19dd9",
+      "guideline_title": "Fibroids and polyps",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_fibroids-and-polyps_65e19dd9",
+        "guideline_title": "Fibroids and polyps",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Referral: Cases requiring deﬁnitive diagnosis, special-"
+      },
+      "source_text": "• Referral: Cases requiring deﬁnitive diagnosis, special-"
+    },
+    {
+      "id": "5bb58e2441a2dd1ac3f15d1ca48faa59bfd35d1a306c92d1e8121fd5e8613946",
+      "type": "SUPPORTED_BY",
+      "source_id": "diagnostictest:ultrasonography",
+      "source_label": "DiagnosticTest",
+      "target_id": "clinicalchunk:fd542eb9b500a74219b5126c",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_fibroids-and-polyps_65e19dd9",
+      "guideline_title": "Fibroids and polyps",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_fibroids-and-polyps_65e19dd9",
+        "guideline_title": "Fibroids and polyps",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Advanced Diagnostics: Transvaginal ultrasound, saline infusion"
+      },
+      "source_text": "Advanced Diagnostics: Transvaginal ultrasound, saline infusion"
+    },
+    {
+      "id": "3250af3715ce5d23cf9e404335a375e403addc206237667c2b51ba08c602c9bd",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:fd542eb9b500a74219b5126c",
+      "source_label": "ClinicalChunk",
+      "target_id": "diagnostictest:ultrasonography",
+      "target_label": "DiagnosticTest",
+      "document_id": "ICMR_STW_fibroids-and-polyps_65e19dd9",
+      "guideline_title": "Fibroids and polyps",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_fibroids-and-polyps_65e19dd9",
+        "guideline_title": "Fibroids and polyps",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Advanced Diagnostics: Transvaginal ultrasound, saline infusion"
+      },
+      "source_text": "Advanced Diagnostics: Transvaginal ultrasound, saline infusion"
+    },
+    {
+      "id": "acbbdfbfe4445033ba63a308cf960070f7deb04ea043918c468b311552c572b4",
+      "type": "REQUIRES_TEST",
+      "source_id": "disease:uterine-fibroids-and-polyps",
+      "source_label": "Disease",
+      "target_id": "diagnostictest:ultrasonography",
+      "target_label": "DiagnosticTest",
+      "document_id": "ICMR_STW_fibroids-and-polyps_65e19dd9",
+      "guideline_title": "Fibroids and polyps",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_fibroids-and-polyps_65e19dd9",
+        "guideline_title": "Fibroids and polyps",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Advanced Diagnostics: Transvaginal ultrasound, saline infusion"
+      },
+      "source_text": "Advanced Diagnostics: Transvaginal ultrasound, saline infusion"
+    },
+    {
+      "id": "92e9c76189cbcad8def0a52d00205c65344adc785b0a576b247d6cd769a74083",
+      "type": "SUPPORTED_BY",
+      "source_id": "diagnostictest:magnetic-resonance-imaging",
+      "source_label": "DiagnosticTest",
+      "target_id": "clinicalchunk:fd542eb9b500a74219b5126c",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_fibroids-and-polyps_65e19dd9",
+      "guideline_title": "Fibroids and polyps",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_fibroids-and-polyps_65e19dd9",
+        "guideline_title": "Fibroids and polyps",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "sonography, MRI, and hysteroscopy"
+      },
+      "source_text": "sonography, MRI, and hysteroscopy"
+    },
+    {
+      "id": "ad9ceceac4145b636d91c9a6ad8199a404d3362b38db096a515e3e979114b4dc",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:fd542eb9b500a74219b5126c",
+      "source_label": "ClinicalChunk",
+      "target_id": "diagnostictest:magnetic-resonance-imaging",
+      "target_label": "DiagnosticTest",
+      "document_id": "ICMR_STW_fibroids-and-polyps_65e19dd9",
+      "guideline_title": "Fibroids and polyps",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_fibroids-and-polyps_65e19dd9",
+        "guideline_title": "Fibroids and polyps",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "sonography, MRI, and hysteroscopy"
+      },
+      "source_text": "sonography, MRI, and hysteroscopy"
+    },
+    {
+      "id": "d92ac8486a85da022ae48d30a29e449366d4df3858c9d3d13aeca01f81d4a602",
+      "type": "REQUIRES_TEST",
+      "source_id": "disease:uterine-fibroids-and-polyps",
+      "source_label": "Disease",
+      "target_id": "diagnostictest:magnetic-resonance-imaging",
+      "target_label": "DiagnosticTest",
+      "document_id": "ICMR_STW_fibroids-and-polyps_65e19dd9",
+      "guideline_title": "Fibroids and polyps",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_fibroids-and-polyps_65e19dd9",
+        "guideline_title": "Fibroids and polyps",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "sonography, MRI, and hysteroscopy"
+      },
+      "source_text": "sonography, MRI, and hysteroscopy"
+    },
+    {
+      "id": "6b7cb34d18550a60bbab0ae04ef2cc94918559a773ca5b2aeac99fb7e99f2397",
+      "type": "SUPPORTED_BY",
+      "source_id": "diagnostictest:complete-blood-count",
+      "source_label": "DiagnosticTest",
+      "target_id": "clinicalchunk:c80a6280842e920279619a03",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_fibroids-and-polyps_65e19dd9",
+      "guideline_title": "Fibroids and polyps",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_fibroids-and-polyps_65e19dd9",
+        "guideline_title": "Fibroids and polyps",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Essential- CBC , Ultrasound"
+      },
+      "source_text": "Essential- CBC , Ultrasound"
+    },
+    {
+      "id": "8d8810b9407243c71b99a8036080ff5554e2752f0e06a2d796bd46dc378d7b11",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:c80a6280842e920279619a03",
+      "source_label": "ClinicalChunk",
+      "target_id": "diagnostictest:complete-blood-count",
+      "target_label": "DiagnosticTest",
+      "document_id": "ICMR_STW_fibroids-and-polyps_65e19dd9",
+      "guideline_title": "Fibroids and polyps",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_fibroids-and-polyps_65e19dd9",
+        "guideline_title": "Fibroids and polyps",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Essential- CBC , Ultrasound"
+      },
+      "source_text": "Essential- CBC , Ultrasound"
+    },
+    {
+      "id": "73ea256c92b569520e1c81265a70193840b78d3252670d33d1494dab3a1f6287",
+      "type": "REQUIRES_TEST",
+      "source_id": "disease:uterine-fibroids-and-polyps",
+      "source_label": "Disease",
+      "target_id": "diagnostictest:complete-blood-count",
+      "target_label": "DiagnosticTest",
+      "document_id": "ICMR_STW_fibroids-and-polyps_65e19dd9",
+      "guideline_title": "Fibroids and polyps",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_fibroids-and-polyps_65e19dd9",
+        "guideline_title": "Fibroids and polyps",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Essential- CBC , Ultrasound"
+      },
+      "source_text": "Essential- CBC , Ultrasound"
+    },
+    {
+      "id": "eb675cb0c4da2c73944f1fe45afe1d320df9fadf98fa5767578de7871dafef9f",
+      "type": "HAS_RECOMMENDATION",
+      "source_id": "section:uterine-fibroids-and-polyps-management",
+      "source_label": "Section",
+      "target_id": "recommendation:773005323003772a430aa5ca",
+      "target_label": "Recommendation",
+      "document_id": "ICMR_STW_fibroids-and-polyps_65e19dd9",
+      "guideline_title": "Fibroids and polyps",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_fibroids-and-polyps_65e19dd9",
+        "guideline_title": "Fibroids and polyps",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "ASYMPTOMATIC FIBROIDS <5CM DO NOT NEED TO BE TREATED"
+      },
+      "source_text": "ASYMPTOMATIC FIBROIDS <5CM DO NOT NEED TO BE TREATED"
+    },
+    {
+      "id": "14f1cb905309f316e36bc75e024e20bcfc43445a15ca82ccaae239fc24d39c9a",
+      "type": "SUPPORTED_BY",
+      "source_id": "recommendation:773005323003772a430aa5ca",
+      "source_label": "Recommendation",
+      "target_id": "clinicalchunk:c80a6280842e920279619a03",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_fibroids-and-polyps_65e19dd9",
+      "guideline_title": "Fibroids and polyps",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_fibroids-and-polyps_65e19dd9",
+        "guideline_title": "Fibroids and polyps",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "ASYMPTOMATIC FIBROIDS <5CM DO NOT NEED TO BE TREATED"
+      },
+      "source_text": "ASYMPTOMATIC FIBROIDS <5CM DO NOT NEED TO BE TREATED"
+    },
+    {
+      "id": "282441001364345a69c15c105c242e0e743954079d024b453ed285e2ac47c34e",
+      "type": "HAS_RECOMMENDATION",
+      "source_id": "disease:uterine-fibroids-and-polyps",
+      "source_label": "Disease",
+      "target_id": "recommendation:773005323003772a430aa5ca",
+      "target_label": "Recommendation",
+      "document_id": "ICMR_STW_fibroids-and-polyps_65e19dd9",
+      "guideline_title": "Fibroids and polyps",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_fibroids-and-polyps_65e19dd9",
+        "guideline_title": "Fibroids and polyps",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "ASYMPTOMATIC FIBROIDS <5CM DO NOT NEED TO BE TREATED"
+      },
+      "source_text": "ASYMPTOMATIC FIBROIDS <5CM DO NOT NEED TO BE TREATED"
+    },
+    {
+      "id": "ba612b72d89a36a6f5df43b51d6b23789654a7519f2a5bceada67afcc55fd117",
+      "type": "SUPPORTED_BY",
+      "source_id": "clinicalfinding:anaemia",
+      "source_label": "ClinicalFinding",
+      "target_id": "clinicalchunk:2efa31d651cadf0353da981c",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_fibroids-and-polyps_65e19dd9",
+      "guideline_title": "Fibroids and polyps",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_fibroids-and-polyps_65e19dd9",
+        "guideline_title": "Fibroids and polyps",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Severe Anemia"
+      },
+      "source_text": "Severe Anemia"
+    },
+    {
+      "id": "58630e80a8ad342ab725f336425f0fdc6b7e4560b5fef2bd2f108775cc8e916c",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:2efa31d651cadf0353da981c",
+      "source_label": "ClinicalChunk",
+      "target_id": "clinicalfinding:anaemia",
+      "target_label": "ClinicalFinding",
+      "document_id": "ICMR_STW_fibroids-and-polyps_65e19dd9",
+      "guideline_title": "Fibroids and polyps",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_fibroids-and-polyps_65e19dd9",
+        "guideline_title": "Fibroids and polyps",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Severe Anemia"
+      },
+      "source_text": "Severe Anemia"
+    },
+    {
+      "id": "df8f8afaaba61bc2d9d9a495c4f6f90a052e5adef51ae003d805595adf7cfa06",
+      "type": "HAS_FINDING",
+      "source_id": "disease:uterine-fibroids-and-polyps",
+      "source_label": "Disease",
+      "target_id": "clinicalfinding:anaemia",
+      "target_label": "ClinicalFinding",
+      "document_id": "ICMR_STW_fibroids-and-polyps_65e19dd9",
+      "guideline_title": "Fibroids and polyps",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_fibroids-and-polyps_65e19dd9",
+        "guideline_title": "Fibroids and polyps",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Severe Anemia"
+      },
+      "source_text": "Severe Anemia"
+    },
+    {
+      "id": "7a485fba18e6470f50d25283cbdd67c6ab2994afe554b889de5b7d87aeaff81e",
+      "type": "SUPPORTED_BY",
+      "source_id": "disease:anemia",
+      "source_label": "Disease",
+      "target_id": "clinicalchunk:2efa31d651cadf0353da981c",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_fibroids-and-polyps_65e19dd9",
+      "guideline_title": "Fibroids and polyps",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_fibroids-and-polyps_65e19dd9",
+        "guideline_title": "Fibroids and polyps",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Severe Anemia"
+      },
+      "source_text": "Severe Anemia"
+    },
+    {
+      "id": "2ea65eb36e24d386fd461904ae125dbe7305ac530270bf90e6cef4fa95c0ddcb",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:2efa31d651cadf0353da981c",
+      "source_label": "ClinicalChunk",
+      "target_id": "disease:anemia",
+      "target_label": "Disease",
+      "document_id": "ICMR_STW_fibroids-and-polyps_65e19dd9",
+      "guideline_title": "Fibroids and polyps",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_fibroids-and-polyps_65e19dd9",
+        "guideline_title": "Fibroids and polyps",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Severe Anemia"
+      },
+      "source_text": "Severe Anemia"
+    },
+    {
+      "id": "11248ca31bbb5326b91385e6cca79e3e65303b9a8496f7603a88a66547ae35d6",
+      "type": "SUPPORTED_BY",
+      "source_id": "redflag:severe-anemia",
+      "source_label": "RedFlag",
+      "target_id": "clinicalchunk:2efa31d651cadf0353da981c",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_fibroids-and-polyps_65e19dd9",
+      "guideline_title": "Fibroids and polyps",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_fibroids-and-polyps_65e19dd9",
+        "guideline_title": "Fibroids and polyps",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Severe Anemia"
+      },
+      "source_text": "• Severe Anemia"
+    },
+    {
+      "id": "6f95e3c1fe4af8f0524ab8020c446c52dffcad927e32573c9ffd10044646b09a",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:2efa31d651cadf0353da981c",
+      "source_label": "ClinicalChunk",
+      "target_id": "redflag:severe-anemia",
+      "target_label": "RedFlag",
+      "document_id": "ICMR_STW_fibroids-and-polyps_65e19dd9",
+      "guideline_title": "Fibroids and polyps",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_fibroids-and-polyps_65e19dd9",
+        "guideline_title": "Fibroids and polyps",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Severe Anemia"
+      },
+      "source_text": "• Severe Anemia"
+    },
+    {
+      "id": "bcdaf279641d4eb53158f04b8cffd2545046585e890fc43ea07549bb3166bb1a",
+      "type": "HAS_RED_FLAG",
+      "source_id": "disease:uterine-fibroids-and-polyps",
+      "source_label": "Disease",
+      "target_id": "redflag:severe-anemia",
+      "target_label": "RedFlag",
+      "document_id": "ICMR_STW_fibroids-and-polyps_65e19dd9",
+      "guideline_title": "Fibroids and polyps",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_fibroids-and-polyps_65e19dd9",
+        "guideline_title": "Fibroids and polyps",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Severe Anemia"
+      },
+      "source_text": "• Severe Anemia"
+    },
+    {
+      "id": "5edf82c66a0c81f208c5f595a0e1c3f884bb134f64444fcb8e21e1bacbf15b2a",
+      "type": "SUPPORTED_BY",
+      "source_id": "redflag:severe-pain-eg-due-to-degeneration",
+      "source_label": "RedFlag",
+      "target_id": "clinicalchunk:2efa31d651cadf0353da981c",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_fibroids-and-polyps_65e19dd9",
+      "guideline_title": "Fibroids and polyps",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_fibroids-and-polyps_65e19dd9",
+        "guideline_title": "Fibroids and polyps",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Severe pain eg due to degeneration,"
+      },
+      "source_text": "• Severe pain eg due to degeneration,"
+    },
+    {
+      "id": "675d9ca3e581c66904fcb6bd8975f6c1fa416edd42e60792ede31fa3c4d9536d",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:2efa31d651cadf0353da981c",
+      "source_label": "ClinicalChunk",
+      "target_id": "redflag:severe-pain-eg-due-to-degeneration",
+      "target_label": "RedFlag",
+      "document_id": "ICMR_STW_fibroids-and-polyps_65e19dd9",
+      "guideline_title": "Fibroids and polyps",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_fibroids-and-polyps_65e19dd9",
+        "guideline_title": "Fibroids and polyps",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Severe pain eg due to degeneration,"
+      },
+      "source_text": "• Severe pain eg due to degeneration,"
+    },
+    {
+      "id": "2c3b3586dce0e30b87ed8485fbdf328477a968b4fe561641ad740d17dd13378d",
+      "type": "HAS_RED_FLAG",
+      "source_id": "disease:uterine-fibroids-and-polyps",
+      "source_label": "Disease",
+      "target_id": "redflag:severe-pain-eg-due-to-degeneration",
+      "target_label": "RedFlag",
+      "document_id": "ICMR_STW_fibroids-and-polyps_65e19dd9",
+      "guideline_title": "Fibroids and polyps",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_fibroids-and-polyps_65e19dd9",
+        "guideline_title": "Fibroids and polyps",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Severe pain eg due to degeneration,"
+      },
+      "source_text": "• Severe pain eg due to degeneration,"
+    },
+    {
+      "id": "2ea7216b98ab34f4d69c2230ea6387498110217f4b8dc87df635bceaa78451a0",
+      "type": "SUPPORTED_BY",
+      "source_id": "redflag:excessive-bleeding-not-responding",
+      "source_label": "RedFlag",
+      "target_id": "clinicalchunk:2efa31d651cadf0353da981c",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_fibroids-and-polyps_65e19dd9",
+      "guideline_title": "Fibroids and polyps",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_fibroids-and-polyps_65e19dd9",
+        "guideline_title": "Fibroids and polyps",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Excessive bleeding not responding"
+      },
+      "source_text": "• Excessive bleeding not responding"
+    },
+    {
+      "id": "1751fccec08914cd8c30e97c5952e899f5807b3794d683bc196a7f553aeea7eb",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:2efa31d651cadf0353da981c",
+      "source_label": "ClinicalChunk",
+      "target_id": "redflag:excessive-bleeding-not-responding",
+      "target_label": "RedFlag",
+      "document_id": "ICMR_STW_fibroids-and-polyps_65e19dd9",
+      "guideline_title": "Fibroids and polyps",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_fibroids-and-polyps_65e19dd9",
+        "guideline_title": "Fibroids and polyps",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Excessive bleeding not responding"
+      },
+      "source_text": "• Excessive bleeding not responding"
+    },
+    {
+      "id": "fd8610ace0501ddc1dd45a7bf6779b55018f2f1532b87c61698ab4f7d9d5d774",
+      "type": "HAS_RED_FLAG",
+      "source_id": "disease:uterine-fibroids-and-polyps",
+      "source_label": "Disease",
+      "target_id": "redflag:excessive-bleeding-not-responding",
+      "target_label": "RedFlag",
+      "document_id": "ICMR_STW_fibroids-and-polyps_65e19dd9",
+      "guideline_title": "Fibroids and polyps",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_fibroids-and-polyps_65e19dd9",
+        "guideline_title": "Fibroids and polyps",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Excessive bleeding not responding"
+      },
+      "source_text": "• Excessive bleeding not responding"
+    },
+    {
+      "id": "626101e7350d5d1c16351b90dd180a0e7c8b0a5189b3a1c000beb2e8fccd6223",
+      "type": "SUPPORTED_BY",
+      "source_id": "redflag:acute-retention-of-urine",
+      "source_label": "RedFlag",
+      "target_id": "clinicalchunk:2efa31d651cadf0353da981c",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_fibroids-and-polyps_65e19dd9",
+      "guideline_title": "Fibroids and polyps",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_fibroids-and-polyps_65e19dd9",
+        "guideline_title": "Fibroids and polyps",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Acute retention of urine"
+      },
+      "source_text": "• Acute retention of urine"
+    },
+    {
+      "id": "c2c939cc7fbcd6c984058ebd1dd251f155b35f1ca0062e3a22a8d9a8a5b36e2a",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:2efa31d651cadf0353da981c",
+      "source_label": "ClinicalChunk",
+      "target_id": "redflag:acute-retention-of-urine",
+      "target_label": "RedFlag",
+      "document_id": "ICMR_STW_fibroids-and-polyps_65e19dd9",
+      "guideline_title": "Fibroids and polyps",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_fibroids-and-polyps_65e19dd9",
+        "guideline_title": "Fibroids and polyps",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Acute retention of urine"
+      },
+      "source_text": "• Acute retention of urine"
+    },
+    {
+      "id": "8b2563a11abf87436692ea2f6bc37997c5477b96a9638835efe8a3f8a740f741",
+      "type": "HAS_RED_FLAG",
+      "source_id": "disease:uterine-fibroids-and-polyps",
+      "source_label": "Disease",
+      "target_id": "redflag:acute-retention-of-urine",
+      "target_label": "RedFlag",
+      "document_id": "ICMR_STW_fibroids-and-polyps_65e19dd9",
+      "guideline_title": "Fibroids and polyps",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_fibroids-and-polyps_65e19dd9",
+        "guideline_title": "Fibroids and polyps",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Acute retention of urine"
+      },
+      "source_text": "• Acute retention of urine"
+    },
+    {
+      "id": "5300a770068b4ba18272e2aa739665cf11f442c9d61f32ebcb01239a4d2b2431",
+      "type": "SUPPORTED_BY",
+      "source_id": "medication:tranexamic-acid",
+      "source_label": "Medication",
+      "target_id": "clinicalchunk:2efa31d651cadf0353da981c",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_fibroids-and-polyps_65e19dd9",
+      "guideline_title": "Fibroids and polyps",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_fibroids-and-polyps_65e19dd9",
+        "guideline_title": "Fibroids and polyps",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Tranexamic acid"
+      },
+      "source_text": "Tranexamic acid"
+    },
+    {
+      "id": "56f438ec4a314b6f42f3538df699a043de57f7eb092492b3002c597308c57762",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:2efa31d651cadf0353da981c",
+      "source_label": "ClinicalChunk",
+      "target_id": "medication:tranexamic-acid",
+      "target_label": "Medication",
+      "document_id": "ICMR_STW_fibroids-and-polyps_65e19dd9",
+      "guideline_title": "Fibroids and polyps",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_fibroids-and-polyps_65e19dd9",
+        "guideline_title": "Fibroids and polyps",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Tranexamic acid"
+      },
+      "source_text": "Tranexamic acid"
+    },
+    {
+      "id": "174847f432631057c1238f03ea8dce7a256d49eef1176a722b7e96dda331395f",
+      "type": "TREATED_WITH",
+      "source_id": "disease:uterine-fibroids-and-polyps",
+      "source_label": "Disease",
+      "target_id": "medication:tranexamic-acid",
+      "target_label": "Medication",
+      "document_id": "ICMR_STW_fibroids-and-polyps_65e19dd9",
+      "guideline_title": "Fibroids and polyps",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_fibroids-and-polyps_65e19dd9",
+        "guideline_title": "Fibroids and polyps",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Tranexamic acid"
+      },
+      "source_text": "Tranexamic acid"
+    },
+    {
+      "id": "34d41bea2971e33eb219518246e314bdbebe915b74533acbcc39cb6e142fd97b",
+      "type": "SUPPORTED_BY",
+      "source_id": "treatment:levonorgestrel-releasing-intrauterine",
+      "source_label": "Treatment",
+      "target_id": "clinicalchunk:2efa31d651cadf0353da981c",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_fibroids-and-polyps_65e19dd9",
+      "guideline_title": "Fibroids and polyps",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_fibroids-and-polyps_65e19dd9",
+        "guideline_title": "Fibroids and polyps",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "- Levonorgestrel-releasing intrauterine"
+      },
+      "source_text": "- Levonorgestrel-releasing intrauterine"
+    },
+    {
+      "id": "a98d783c76181d479ff000f4ea0986187ccdd2e01b462a2e207a795be51d968e",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:2efa31d651cadf0353da981c",
+      "source_label": "ClinicalChunk",
+      "target_id": "treatment:levonorgestrel-releasing-intrauterine",
+      "target_label": "Treatment",
+      "document_id": "ICMR_STW_fibroids-and-polyps_65e19dd9",
+      "guideline_title": "Fibroids and polyps",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_fibroids-and-polyps_65e19dd9",
+        "guideline_title": "Fibroids and polyps",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "- Levonorgestrel-releasing intrauterine"
+      },
+      "source_text": "- Levonorgestrel-releasing intrauterine"
+    },
+    {
+      "id": "bd1fc8ea79e3c00c3a4d33da5e90c0ffb4dd2c5eb5d159e63186bdb69b71f308",
+      "type": "TREATED_WITH",
+      "source_id": "disease:uterine-fibroids-and-polyps",
+      "source_label": "Disease",
+      "target_id": "treatment:levonorgestrel-releasing-intrauterine",
+      "target_label": "Treatment",
+      "document_id": "ICMR_STW_fibroids-and-polyps_65e19dd9",
+      "guideline_title": "Fibroids and polyps",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_fibroids-and-polyps_65e19dd9",
+        "guideline_title": "Fibroids and polyps",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "- Levonorgestrel-releasing intrauterine"
+      },
+      "source_text": "- Levonorgestrel-releasing intrauterine"
+    },
+    {
+      "id": "3e82ff0fe720102379eff14083c4f02f4309d85ec237a552c97f13305bbef167",
+      "type": "SUPPORTED_BY",
+      "source_id": "treatment:progestogenic-agents",
+      "source_label": "Treatment",
+      "target_id": "clinicalchunk:2efa31d651cadf0353da981c",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_fibroids-and-polyps_65e19dd9",
+      "guideline_title": "Fibroids and polyps",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_fibroids-and-polyps_65e19dd9",
+        "guideline_title": "Fibroids and polyps",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "- Progestogenic agents*"
+      },
+      "source_text": "- Progestogenic agents*"
+    },
+    {
+      "id": "b52a91c76e5e1b971fcc42a8845aff76300c8718af3cd7362f39f04e1e8312a3",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:2efa31d651cadf0353da981c",
+      "source_label": "ClinicalChunk",
+      "target_id": "treatment:progestogenic-agents",
+      "target_label": "Treatment",
+      "document_id": "ICMR_STW_fibroids-and-polyps_65e19dd9",
+      "guideline_title": "Fibroids and polyps",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_fibroids-and-polyps_65e19dd9",
+        "guideline_title": "Fibroids and polyps",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "- Progestogenic agents*"
+      },
+      "source_text": "- Progestogenic agents*"
+    },
+    {
+      "id": "f19865cdb1f8163ad55ec122ada07907270484491bef801184ca3bcfe4af95a7",
+      "type": "TREATED_WITH",
+      "source_id": "disease:uterine-fibroids-and-polyps",
+      "source_label": "Disease",
+      "target_id": "treatment:progestogenic-agents",
+      "target_label": "Treatment",
+      "document_id": "ICMR_STW_fibroids-and-polyps_65e19dd9",
+      "guideline_title": "Fibroids and polyps",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_fibroids-and-polyps_65e19dd9",
+        "guideline_title": "Fibroids and polyps",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "- Progestogenic agents*"
+      },
+      "source_text": "- Progestogenic agents*"
+    },
+    {
+      "id": "1e7aef23320924985a6b8ceb1f71b4880f89b857bfa2f959beab1003756adde4",
+      "type": "SUPPORTED_BY",
+      "source_id": "redflag:to-medical-management",
+      "source_label": "RedFlag",
+      "target_id": "clinicalchunk:2efa31d651cadf0353da981c",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_fibroids-and-polyps_65e19dd9",
+      "guideline_title": "Fibroids and polyps",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_fibroids-and-polyps_65e19dd9",
+        "guideline_title": "Fibroids and polyps",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "to medical management"
+      },
+      "source_text": "to medical management"
+    },
+    {
+      "id": "59fdbdf9102f4d824ae68eebefb79f92dcb5fa11861934d85f876dfb39db017d",
+      "type": "HAS_RED_FLAG",
+      "source_id": "disease:uterine-fibroids-and-polyps",
+      "source_label": "Disease",
+      "target_id": "redflag:to-medical-management",
+      "target_label": "RedFlag",
+      "document_id": "ICMR_STW_fibroids-and-polyps_65e19dd9",
+      "guideline_title": "Fibroids and polyps",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_fibroids-and-polyps_65e19dd9",
+        "guideline_title": "Fibroids and polyps",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "to medical management"
+      },
+      "source_text": "to medical management"
+    }
+  ]
+}

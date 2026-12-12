@@ -1,0 +1,1492 @@
+{
+  "document_id": "ICMR_STW_suspected-brain-tumor_660109c8",
+  "guideline_title": "Suspected Brain Tumor",
+  "source_checksum": "837cfaa23177c52c89805994757db1b64a4eae71a35aff8055a776ff6b718a6d",
+  "extraction_method": "rule_nlp_extracted",
+  "node_count": 24,
+  "relationship_count": 48,
+  "nodes": [
+    {
+      "id": "guideline:suspected-brain-tumor",
+      "label": "Guideline",
+      "name": "Suspected Brain Tumor",
+      "document_id": "ICMR_STW_suspected-brain-tumor_660109c8",
+      "guideline_title": "Suspected Brain Tumor",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_suspected-brain-tumor_660109c8",
+          "guideline_title": "Suspected Brain Tumor",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Suspected Brain Tumor"
+        }
+      ],
+      "properties": {
+        "source_url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1726645069_1_brain_tumors.pdf",
+        "original_filename": "ICMR_STW_suspected-brain-tumor_660109c8.pdf",
+        "specialty": "Neurosurgery"
+      }
+    },
+    {
+      "id": "organization:department-of-health-research",
+      "label": "Organization",
+      "name": "Department of Health Research",
+      "document_id": "ICMR_STW_suspected-brain-tumor_660109c8",
+      "guideline_title": "Suspected Brain Tumor",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_suspected-brain-tumor_660109c8",
+          "guideline_title": "Suspected Brain Tumor",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Department of Health Research"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "disease:suspected-brain-tumors",
+      "label": "Disease",
+      "name": "SUSPECTED BRAIN TUMORS",
+      "document_id": "ICMR_STW_suspected-brain-tumor_660109c8",
+      "guideline_title": "Suspected Brain Tumor",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_suspected-brain-tumor_660109c8",
+          "guideline_title": "Suspected Brain Tumor",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "SUSPECTED BRAIN TUMORS"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "workflow:suspected-brain-tumors",
+      "label": "Workflow",
+      "name": "SUSPECTED BRAIN TUMORS",
+      "document_id": "ICMR_STW_suspected-brain-tumor_660109c8",
+      "guideline_title": "Suspected Brain Tumor",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_suspected-brain-tumor_660109c8",
+          "guideline_title": "Suspected Brain Tumor",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "SUSPECTED BRAIN TUMORS"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "section:suspected-brain-tumors-symptoms",
+      "label": "Section",
+      "name": "SUSPECTED BRAIN TUMORS — Symptoms",
+      "document_id": "ICMR_STW_suspected-brain-tumor_660109c8",
+      "guideline_title": "Suspected Brain Tumor",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_suspected-brain-tumor_660109c8",
+          "guideline_title": "Suspected Brain Tumor",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "SYMPTOMS"
+        }
+      ],
+      "properties": {
+        "section_type": "Symptoms"
+      }
+    },
+    {
+      "id": "section:suspected-brain-tumors-management",
+      "label": "Section",
+      "name": "SUSPECTED BRAIN TUMORS — Management",
+      "document_id": "ICMR_STW_suspected-brain-tumor_660109c8",
+      "guideline_title": "Suspected Brain Tumor",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_suspected-brain-tumor_660109c8",
+          "guideline_title": "Suspected Brain Tumor",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "management"
+        }
+      ],
+      "properties": {
+        "section_type": "Management"
+      }
+    },
+    {
+      "id": "section:suspected-brain-tumors-follow-up",
+      "label": "Section",
+      "name": "SUSPECTED BRAIN TUMORS — Follow-up",
+      "document_id": "ICMR_STW_suspected-brain-tumor_660109c8",
+      "guideline_title": "Suspected Brain Tumor",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_suspected-brain-tumor_660109c8",
+          "guideline_title": "Suspected Brain Tumor",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Follow-up"
+        }
+      ],
+      "properties": {
+        "section_type": "Follow-up"
+      }
+    },
+    {
+      "id": "clinicalchunk:d1b2a1c4fbc6a56f52e41376",
+      "label": "ClinicalChunk",
+      "name": "Standard Treatment Workflow SUSPECTED BRAIN TUMORS KEEP A HIGH THRESHOLD FOR INVASIVE PROCEDURES DEMOGRAPHICS Brain tumors are seen with equal frequency in males and females Astrocytoma is the commonest brain tumor in children followed by embryonal tumor Meningioma is the commonest tumor in adults followed by glioma AT PHC LEVEL CLINICAL PRESENTATION OF BRAIN TUMORS SYMPTOMS Recent onset headache, with or without vomiting Seizures Focal deficit like monoparesis, hemiparesis Gradual vision loss (unilateral/ bilateral) Cranial nerve deficits (eg. hearing loss) Increasing head-size (children with open fontanalle) HIGH INDEX OF SUSPICION FOR BRAIN TUMOR WHEN PATIENT HAS: • Adult onset seizures • Progressive symptoms • Focal neurological deficits • Severe headache • Recurrent vomitings • Blurring of vision • Drowsy or altered sensorium • Recurrent seizures • Pupillary asymmetry – Anisocoria • Abn",
+      "document_id": "ICMR_STW_suspected-brain-tumor_660109c8",
+      "guideline_title": "Suspected Brain Tumor",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_suspected-brain-tumor_660109c8",
+          "guideline_title": "Suspected Brain Tumor",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Standard Treatment Workﬂow SUSPECTED BRAIN TUMORS KEEP A HIGH THRESHOLD FOR INVASIVE PROCEDURES DEMOGRAPHICS Brain tumors are seen with equal frequency in males and females Astrocytoma is the commonest brain tumor in children followed by embryonal tumor Meningioma is the commonest tumor in adults followed by glioma AT PHC LEVEL CLINICAL PRESENTATION OF BRAIN TUMORS SYMPTOMS Recent onset headache, with or without vomiting Seizures Focal deﬁcit like monoparesis, hemiparesis Gradual vision loss (un"
+        }
+      ],
+      "properties": {
+        "text": "Standard Treatment Workﬂow SUSPECTED BRAIN TUMORS KEEP A HIGH THRESHOLD FOR INVASIVE PROCEDURES DEMOGRAPHICS Brain tumors are seen with equal frequency in males and females Astrocytoma is the commonest brain tumor in children followed by embryonal tumor Meningioma is the commonest tumor in adults followed by glioma AT PHC LEVEL CLINICAL PRESENTATION OF BRAIN TUMORS SYMPTOMS Recent onset headache, with or without vomiting Seizures Focal deﬁcit like monoparesis, hemiparesis Gradual vision loss (unilateral/ bilateral) Cranial nerve deﬁcits (eg. hearing loss) Increasing head-size (children with open fontanalle) HIGH INDEX OF SUSPICION FOR BRAIN TUMOR WHEN PATIENT HAS: • Adult onset seizures • Progressive symptoms • Focal neurological deﬁcits • Severe headache • Recurrent vomitings • Blurring of vision • Drowsy or altered sensorium • Recurrent seizures • Pupillary asymmetry – Anisocoria • Abn",
+        "status": "extracted"
+      }
+    },
+    {
+      "id": "clinicalchunk:95cd21c39d28efd80ace496f",
+      "label": "ClinicalChunk",
+      "name": "ormal posturing • Respiratory distress , abnormal breathing patterns • Bradycardia and hypertension IF RED FLAG SIGNS PRESENT • Give Inj Dexa 4mg IV • Loading dose of antiepileptic to prevent seizure • 200ml (to adult patients or as per weight to children) 20% mannitol IV over 30 minutes (only if systolic BP > 90 mmHg) and refer to higher centre immediately after stabilisation of ABC Seizures Headache, vomiting • Focal deficit (monoparesis/ hemiparesis) • Vision loss • Cranial nerve deficit Metabolic workup (including Serum sodium, Blood sugar) • Phenytoinization (if seizures are present), • Airway protection (If patient has altered sensorium) Refer to higher centre for CT Scan Negative Positive Medical management Refer to higher centre for further workup (Medical College / Cancer Hospital, with neurosurgery and MRI Scan facility MRI image of Meningioma MRI image of Glioblastoma No surgery",
+      "document_id": "ICMR_STW_suspected-brain-tumor_660109c8",
+      "guideline_title": "Suspected Brain Tumor",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_suspected-brain-tumor_660109c8",
+          "guideline_title": "Suspected Brain Tumor",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "ormal posturing • Respiratory distress , abnormal breathing patterns • Bradycardia and hypertension IF RED FLAG SIGNS PRESENT • Give Inj Dexa 4mg IV • Loading dose of antiepileptic to prevent seizure • 200ml (to adult patients or as per weight to children) 20% mannitol IV over 30 minutes (only if systolic BP > 90 mmHg) and refer to higher centre immediately after stabilisation of ABC Seizures Headache, vomiting • Focal deﬁcit (monoparesis/ hemiparesis) • Vision loss • Cranial nerve deﬁcit Metabo"
+        }
+      ],
+      "properties": {
+        "text": "ormal posturing • Respiratory distress , abnormal breathing patterns • Bradycardia and hypertension IF RED FLAG SIGNS PRESENT • Give Inj Dexa 4mg IV • Loading dose of antiepileptic to prevent seizure • 200ml (to adult patients or as per weight to children) 20% mannitol IV over 30 minutes (only if systolic BP > 90 mmHg) and refer to higher centre immediately after stabilisation of ABC Seizures Headache, vomiting • Focal deﬁcit (monoparesis/ hemiparesis) • Vision loss • Cranial nerve deﬁcit Metabolic workup (including Serum sodium, Blood sugar) • Phenytoinization (if seizures are present), • Airway protection (If patient has altered sensorium) Refer to higher centre for CT Scan Negative Positive Medical management Refer to higher centre for further workup (Medical College / Cancer Hospital, with neurosurgery and MRI Scan facility MRI image of Meningioma MRI image of Glioblastoma No surgery",
+        "status": "extracted"
+      }
+    },
+    {
+      "id": "clinicalchunk:91699b06b9a8447053d8d53d",
+      "label": "ClinicalChunk",
+      "name": "needed Surgery Radiosurgery Follow-up Possible here Available Not Available Not possible here Higher centre 1. Jaiswal J, Shastry AH, Ramesh A, Chickabasaviah YT, Arimappamagan A, Santosh V. Spectrum of primary intracranial tumors at a tertiary care neurological institute: A hospital-based brain tumor registry. Neurol India. 2016 May-Jun;64(3):494-501. doi: 10.4103/0028-3886.181535. PMID: 27147159. 2.Dasgupta A, Gupta T, Jalali R. Indian data on central nervous tumors: A summary of published work. South Asian J Cancer. 2016 Jul-Sep;5(3):147-53. doi: 10.4103/2278-330X.187589. PMID: 27606302; PMCID: PMC4991137. REFERENCES ICD-C71, D33 MRI SCAN AT CENTRE WITH MRI SCAN FACILITY & NEUROSURGERY GENERAL PRINCIPLES OF MANAGEMENT This STW has been prepared by national experts of India with feasibility considerations for various levels of healthcare system in the country. These broad guidelines a",
+      "document_id": "ICMR_STW_suspected-brain-tumor_660109c8",
+      "guideline_title": "Suspected Brain Tumor",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_suspected-brain-tumor_660109c8",
+          "guideline_title": "Suspected Brain Tumor",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "needed Surgery Radiosurgery Follow-up Possible here Available Not Available Not possible here Higher centre 1. Jaiswal J, Shastry AH, Ramesh A, Chickabasaviah YT, Arimappamagan A, Santosh V. Spectrum of primary intracranial tumors at a tertiary care neurological institute: A hospital-based brain tumor registry. Neurol India. 2016 May-Jun;64(3):494-501. doi: 10.4103/0028-3886.181535. PMID: 27147159. 2.Dasgupta A, Gupta T, Jalali R. Indian data on central nervous tumors: A summary of published wor"
+        }
+      ],
+      "properties": {
+        "text": "needed Surgery Radiosurgery Follow-up Possible here Available Not Available Not possible here Higher centre 1. Jaiswal J, Shastry AH, Ramesh A, Chickabasaviah YT, Arimappamagan A, Santosh V. Spectrum of primary intracranial tumors at a tertiary care neurological institute: A hospital-based brain tumor registry. Neurol India. 2016 May-Jun;64(3):494-501. doi: 10.4103/0028-3886.181535. PMID: 27147159. 2.Dasgupta A, Gupta T, Jalali R. Indian data on central nervous tumors: A summary of published work. South Asian J Cancer. 2016 Jul-Sep;5(3):147-53. doi: 10.4103/2278-330X.187589. PMID: 27606302; PMCID: PMC4991137. REFERENCES ICD-C71, D33 MRI SCAN AT CENTRE WITH MRI SCAN FACILITY & NEUROSURGERY GENERAL PRINCIPLES OF MANAGEMENT This STW has been prepared by national experts of India with feasibility considerations for various levels of healthcare system in the country. These broad guidelines a",
+        "status": "extracted"
+      }
+    },
+    {
+      "id": "clinicalchunk:accdc764ba1c32a17acf6a81",
+      "label": "ClinicalChunk",
+      "name": "re advisory, and are based on expert opinions and available scientific evidence. There may be variations in the management of an individual patient based on his/her specific condition, as decided by the treating physician. There will be no indemnity for direct or indirect consequences. Kindly visit the website of ICMR for more information: (icmr.gov.in) for more information. ©Indian Council of Medical Research, Ministry of Health & Family Welfare, Government of India. July/ 2024 Department of Health Research Ministry of Health and Family Welfare, Government of India MEDICAL COLLEGE/CANCER HOSPITAL WITH NEUROSURGERY AND MRI SCAN FACILITY",
+      "document_id": "ICMR_STW_suspected-brain-tumor_660109c8",
+      "guideline_title": "Suspected Brain Tumor",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_suspected-brain-tumor_660109c8",
+          "guideline_title": "Suspected Brain Tumor",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "re advisory, and are based on expert opinions and available scientiﬁc evidence. There may be variations in the management of an individual patient based on his/her speciﬁc condition, as decided by the treating physician. There will be no indemnity for direct or indirect consequences. Kindly visit the website of ICMR for more information: (icmr.gov.in) for more information. ©Indian Council of Medical Research, Ministry of Health & Family Welfare, Government of India. July/ 2024 Department of Heal"
+        }
+      ],
+      "properties": {
+        "text": "re advisory, and are based on expert opinions and available scientiﬁc evidence. There may be variations in the management of an individual patient based on his/her speciﬁc condition, as decided by the treating physician. There will be no indemnity for direct or indirect consequences. Kindly visit the website of ICMR for more information: (icmr.gov.in) for more information. ©Indian Council of Medical Research, Ministry of Health & Family Welfare, Government of India. July/ 2024 Department of Health Research Ministry of Health and Family Welfare, Government of India MEDICAL COLLEGE/CANCER HOSPITAL WITH NEUROSURGERY AND MRI SCAN FACILITY",
+        "status": "extracted"
+      }
+    },
+    {
+      "id": "symptom:headache",
+      "label": "Symptom",
+      "name": "headache",
+      "document_id": "ICMR_STW_suspected-brain-tumor_660109c8",
+      "guideline_title": "Suspected Brain Tumor",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_suspected-brain-tumor_660109c8",
+          "guideline_title": "Suspected Brain Tumor",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "headache, with or"
+        },
+        {
+          "document_id": "ICMR_STW_suspected-brain-tumor_660109c8",
+          "guideline_title": "Suspected Brain Tumor",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Severe headache"
+        },
+        {
+          "document_id": "ICMR_STW_suspected-brain-tumor_660109c8",
+          "guideline_title": "Suspected Brain Tumor",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Headache, vomiting"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "symptom:vomiting",
+      "label": "Symptom",
+      "name": "vomiting",
+      "document_id": "ICMR_STW_suspected-brain-tumor_660109c8",
+      "guideline_title": "Suspected Brain Tumor",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_suspected-brain-tumor_660109c8",
+          "guideline_title": "Suspected Brain Tumor",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "without vomiting"
+        },
+        {
+          "document_id": "ICMR_STW_suspected-brain-tumor_660109c8",
+          "guideline_title": "Suspected Brain Tumor",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Headache, vomiting"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "clinicalfinding:altered-sensorium",
+      "label": "ClinicalFinding",
+      "name": "altered sensorium",
+      "document_id": "ICMR_STW_suspected-brain-tumor_660109c8",
+      "guideline_title": "Suspected Brain Tumor",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_suspected-brain-tumor_660109c8",
+          "guideline_title": "Suspected Brain Tumor",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Drowsy or altered sensorium"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "clinicalfinding:respiratory-distress",
+      "label": "ClinicalFinding",
+      "name": "respiratory distress",
+      "document_id": "ICMR_STW_suspected-brain-tumor_660109c8",
+      "guideline_title": "Suspected Brain Tumor",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_suspected-brain-tumor_660109c8",
+          "guideline_title": "Suspected Brain Tumor",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Respiratory distress , abnormal breathing patterns"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "clinicalfinding:hypertension",
+      "label": "ClinicalFinding",
+      "name": "hypertension",
+      "document_id": "ICMR_STW_suspected-brain-tumor_660109c8",
+      "guideline_title": "Suspected Brain Tumor",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_suspected-brain-tumor_660109c8",
+          "guideline_title": "Suspected Brain Tumor",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Bradycardia and hypertension"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "clinicalfinding:bradycardia",
+      "label": "ClinicalFinding",
+      "name": "bradycardia",
+      "document_id": "ICMR_STW_suspected-brain-tumor_660109c8",
+      "guideline_title": "Suspected Brain Tumor",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_suspected-brain-tumor_660109c8",
+          "guideline_title": "Suspected Brain Tumor",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Bradycardia and hypertension"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "disease:hypertension",
+      "label": "Disease",
+      "name": "hypertension",
+      "document_id": "ICMR_STW_suspected-brain-tumor_660109c8",
+      "guideline_title": "Suspected Brain Tumor",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_suspected-brain-tumor_660109c8",
+          "guideline_title": "Suspected Brain Tumor",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Bradycardia and hypertension"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "symptom:seizure",
+      "label": "Symptom",
+      "name": "seizure",
+      "document_id": "ICMR_STW_suspected-brain-tumor_660109c8",
+      "guideline_title": "Suspected Brain Tumor",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_suspected-brain-tumor_660109c8",
+          "guideline_title": "Suspected Brain Tumor",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Loading dose of antiepileptic to prevent seizure"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "diagnostictest:computed-tomography",
+      "label": "DiagnosticTest",
+      "name": "computed tomography",
+      "document_id": "ICMR_STW_suspected-brain-tumor_660109c8",
+      "guideline_title": "Suspected Brain Tumor",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_suspected-brain-tumor_660109c8",
+          "guideline_title": "Suspected Brain Tumor",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Refer to higher centre for CT Scan"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "diagnostictest:magnetic-resonance-imaging",
+      "label": "DiagnosticTest",
+      "name": "magnetic resonance imaging",
+      "document_id": "ICMR_STW_suspected-brain-tumor_660109c8",
+      "guideline_title": "Suspected Brain Tumor",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_suspected-brain-tumor_660109c8",
+          "guideline_title": "Suspected Brain Tumor",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "MRI Scan facility"
+        },
+        {
+          "document_id": "ICMR_STW_suspected-brain-tumor_660109c8",
+          "guideline_title": "Suspected Brain Tumor",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "MRI image of Meningioma"
+        },
+        {
+          "document_id": "ICMR_STW_suspected-brain-tumor_660109c8",
+          "guideline_title": "Suspected Brain Tumor",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "MRI image of Glioblastoma"
+        },
+        {
+          "document_id": "ICMR_STW_suspected-brain-tumor_660109c8",
+          "guideline_title": "Suspected Brain Tumor",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "MRI SCAN"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "referralcriteria:systolic-bp-90-mmhg-and-refer-to-higher-centre-immediately-after-stabilisation-of-abc",
+      "label": "ReferralCriteria",
+      "name": "systolic BP > 90 mmHg) and refer to higher centre immediately after stabilisation of ABC",
+      "document_id": "ICMR_STW_suspected-brain-tumor_660109c8",
+      "guideline_title": "Suspected Brain Tumor",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_suspected-brain-tumor_660109c8",
+          "guideline_title": "Suspected Brain Tumor",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "systolic BP > 90 mmHg) and refer to higher centre immediately after stabilisation of ABC"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "referralcriteria:refer-to-higher-centre-for-ct-scan",
+      "label": "ReferralCriteria",
+      "name": "Refer to higher centre for CT Scan",
+      "document_id": "ICMR_STW_suspected-brain-tumor_660109c8",
+      "guideline_title": "Suspected Brain Tumor",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_suspected-brain-tumor_660109c8",
+          "guideline_title": "Suspected Brain Tumor",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Refer to higher centre for CT Scan"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "referralcriteria:refer-to-higher-centre",
+      "label": "ReferralCriteria",
+      "name": "Refer to higher centre",
+      "document_id": "ICMR_STW_suspected-brain-tumor_660109c8",
+      "guideline_title": "Suspected Brain Tumor",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_suspected-brain-tumor_660109c8",
+          "guideline_title": "Suspected Brain Tumor",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Refer to higher centre"
+        }
+      ],
+      "properties": {}
+    }
+  ],
+  "relationships": [
+    {
+      "id": "909241cddae15f56c405b3db9631e9b613a58707d83e08e29ad46ccacf805741",
+      "type": "PUBLISHED_BY",
+      "source_id": "guideline:suspected-brain-tumor",
+      "source_label": "Guideline",
+      "target_id": "organization:department-of-health-research",
+      "target_label": "Organization",
+      "document_id": "ICMR_STW_suspected-brain-tumor_660109c8",
+      "guideline_title": "Suspected Brain Tumor",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_suspected-brain-tumor_660109c8",
+        "guideline_title": "Suspected Brain Tumor",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Department of Health Research"
+      },
+      "source_text": "Department of Health Research"
+    },
+    {
+      "id": "ace856042139771f5059161e1649096ca6b7af88606b8695aaa53533ccfc8331",
+      "type": "PART_OF_GUIDELINE",
+      "source_id": "workflow:suspected-brain-tumors",
+      "source_label": "Workflow",
+      "target_id": "guideline:suspected-brain-tumor",
+      "target_label": "Guideline",
+      "document_id": "ICMR_STW_suspected-brain-tumor_660109c8",
+      "guideline_title": "Suspected Brain Tumor",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_suspected-brain-tumor_660109c8",
+        "guideline_title": "Suspected Brain Tumor",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "SUSPECTED BRAIN TUMORS"
+      },
+      "source_text": "SUSPECTED BRAIN TUMORS"
+    },
+    {
+      "id": "081fff3a78d42bbf43a5bdeaafc23091bd107e62fdd9471ee5f0fce7c6a943d3",
+      "type": "MENTIONS",
+      "source_id": "workflow:suspected-brain-tumors",
+      "source_label": "Workflow",
+      "target_id": "disease:suspected-brain-tumors",
+      "target_label": "Disease",
+      "document_id": "ICMR_STW_suspected-brain-tumor_660109c8",
+      "guideline_title": "Suspected Brain Tumor",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_suspected-brain-tumor_660109c8",
+        "guideline_title": "Suspected Brain Tumor",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "SUSPECTED BRAIN TUMORS"
+      },
+      "source_text": "SUSPECTED BRAIN TUMORS"
+    },
+    {
+      "id": "7208e580d1857370a26c6cc8ed87c7113e7acd36f7928c8d3d1db24d8b31d703",
+      "type": "HAS_SECTION",
+      "source_id": "workflow:suspected-brain-tumors",
+      "source_label": "Workflow",
+      "target_id": "section:suspected-brain-tumors-symptoms",
+      "target_label": "Section",
+      "document_id": "ICMR_STW_suspected-brain-tumor_660109c8",
+      "guideline_title": "Suspected Brain Tumor",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_suspected-brain-tumor_660109c8",
+        "guideline_title": "Suspected Brain Tumor",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "SYMPTOMS"
+      },
+      "source_text": "SYMPTOMS"
+    },
+    {
+      "id": "c80001ec300f44a86b22b31d8a2f3a447fe068ecac86082b19d17589a1fd411c",
+      "type": "HAS_SECTION",
+      "source_id": "workflow:suspected-brain-tumors",
+      "source_label": "Workflow",
+      "target_id": "section:suspected-brain-tumors-management",
+      "target_label": "Section",
+      "document_id": "ICMR_STW_suspected-brain-tumor_660109c8",
+      "guideline_title": "Suspected Brain Tumor",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_suspected-brain-tumor_660109c8",
+        "guideline_title": "Suspected Brain Tumor",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "management"
+      },
+      "source_text": "management"
+    },
+    {
+      "id": "a2a6a9c48f7690faea0e7dddc819e1e83030802bb5a3b82a5322cd2193135617",
+      "type": "HAS_SECTION",
+      "source_id": "workflow:suspected-brain-tumors",
+      "source_label": "Workflow",
+      "target_id": "section:suspected-brain-tumors-follow-up",
+      "target_label": "Section",
+      "document_id": "ICMR_STW_suspected-brain-tumor_660109c8",
+      "guideline_title": "Suspected Brain Tumor",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_suspected-brain-tumor_660109c8",
+        "guideline_title": "Suspected Brain Tumor",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Follow-up"
+      },
+      "source_text": "Follow-up"
+    },
+    {
+      "id": "f7ec1ad0f1ebc79f7204de80f43a467df0bfbf44d94e160277489054e1faaa59",
+      "type": "HAS_CHUNK",
+      "source_id": "workflow:suspected-brain-tumors",
+      "source_label": "Workflow",
+      "target_id": "clinicalchunk:d1b2a1c4fbc6a56f52e41376",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_suspected-brain-tumor_660109c8",
+      "guideline_title": "Suspected Brain Tumor",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_suspected-brain-tumor_660109c8",
+        "guideline_title": "Suspected Brain Tumor",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Standard Treatment Workﬂow SUSPECTED BRAIN TUMORS KEEP A HIGH THRESHOLD FOR INVASIVE PROCEDURES DEMOGRAPHICS Brain tumors are seen with equal frequency in males and females Astrocytoma is the commonest brain tumor in children followed by embryonal tumor Meningioma is the commonest tumor in adults followed by glioma AT PHC LEVEL CLINICAL PRESENTATION OF BRAIN TUMORS SYMPTOMS Recent onset headache, with or without vomiting Seizures Focal deﬁcit like monoparesis, hemiparesis Gradual vision loss (un"
+      },
+      "source_text": "Standard Treatment Workﬂow SUSPECTED BRAIN TUMORS KEEP A HIGH THRESHOLD FOR INVASIVE PROCEDURES DEMOGRAPHICS Brain tumors are seen with equal frequency in males and females Astrocytoma is the commonest brain tumor in children followed by embryonal tumor Meningioma is the commonest tumor in adults followed by glioma AT PHC LEVEL CLINICAL PRESENTATION OF BRAIN TUMORS SYMPTOMS Recent onset headache, with or without vomiting Seizures Focal deﬁcit like monoparesis, hemiparesis Gradual vision loss (un"
+    },
+    {
+      "id": "17a27b2a0e876d0194e5d32a8910687ee62bc8b4e89d77332c16a66a0f535e2c",
+      "type": "HAS_CHUNK",
+      "source_id": "section:suspected-brain-tumors-symptoms",
+      "source_label": "Section",
+      "target_id": "clinicalchunk:d1b2a1c4fbc6a56f52e41376",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_suspected-brain-tumor_660109c8",
+      "guideline_title": "Suspected Brain Tumor",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_suspected-brain-tumor_660109c8",
+        "guideline_title": "Suspected Brain Tumor",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Standard Treatment Workﬂow SUSPECTED BRAIN TUMORS KEEP A HIGH THRESHOLD FOR INVASIVE PROCEDURES DEMOGRAPHICS Brain tumors are seen with equal frequency in males and females Astrocytoma is the commonest brain tumor in children followed by embryonal tumor Meningioma is the commonest tumor in adults followed by glioma AT PHC LEVEL CLINICAL PRESENTATION OF BRAIN TUMORS SYMPTOMS Recent onset headache, with or without vomiting Seizures Focal deﬁcit like monoparesis, hemiparesis Gradual vision loss (un"
+      },
+      "source_text": "Standard Treatment Workﬂow SUSPECTED BRAIN TUMORS KEEP A HIGH THRESHOLD FOR INVASIVE PROCEDURES DEMOGRAPHICS Brain tumors are seen with equal frequency in males and females Astrocytoma is the commonest brain tumor in children followed by embryonal tumor Meningioma is the commonest tumor in adults followed by glioma AT PHC LEVEL CLINICAL PRESENTATION OF BRAIN TUMORS SYMPTOMS Recent onset headache, with or without vomiting Seizures Focal deﬁcit like monoparesis, hemiparesis Gradual vision loss (un"
+    },
+    {
+      "id": "4bf8d8e83504ca2dc9626dcf04722765b29c02052c6d61bc4c66fe3b0d4b41d6",
+      "type": "HAS_CHUNK",
+      "source_id": "section:suspected-brain-tumors-symptoms",
+      "source_label": "Section",
+      "target_id": "clinicalchunk:95cd21c39d28efd80ace496f",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_suspected-brain-tumor_660109c8",
+      "guideline_title": "Suspected Brain Tumor",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_suspected-brain-tumor_660109c8",
+        "guideline_title": "Suspected Brain Tumor",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "ormal posturing • Respiratory distress , abnormal breathing patterns • Bradycardia and hypertension IF RED FLAG SIGNS PRESENT • Give Inj Dexa 4mg IV • Loading dose of antiepileptic to prevent seizure • 200ml (to adult patients or as per weight to children) 20% mannitol IV over 30 minutes (only if systolic BP > 90 mmHg) and refer to higher centre immediately after stabilisation of ABC Seizures Headache, vomiting • Focal deﬁcit (monoparesis/ hemiparesis) • Vision loss • Cranial nerve deﬁcit Metabo"
+      },
+      "source_text": "ormal posturing • Respiratory distress , abnormal breathing patterns • Bradycardia and hypertension IF RED FLAG SIGNS PRESENT • Give Inj Dexa 4mg IV • Loading dose of antiepileptic to prevent seizure • 200ml (to adult patients or as per weight to children) 20% mannitol IV over 30 minutes (only if systolic BP > 90 mmHg) and refer to higher centre immediately after stabilisation of ABC Seizures Headache, vomiting • Focal deﬁcit (monoparesis/ hemiparesis) • Vision loss • Cranial nerve deﬁcit Metabo"
+    },
+    {
+      "id": "e51a19f8030f2d74c8edca55f294dd7457e12a82051535139e6d788e2f85241f",
+      "type": "HAS_CHUNK",
+      "source_id": "section:suspected-brain-tumors-management",
+      "source_label": "Section",
+      "target_id": "clinicalchunk:95cd21c39d28efd80ace496f",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_suspected-brain-tumor_660109c8",
+      "guideline_title": "Suspected Brain Tumor",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_suspected-brain-tumor_660109c8",
+        "guideline_title": "Suspected Brain Tumor",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "ormal posturing • Respiratory distress , abnormal breathing patterns • Bradycardia and hypertension IF RED FLAG SIGNS PRESENT • Give Inj Dexa 4mg IV • Loading dose of antiepileptic to prevent seizure • 200ml (to adult patients or as per weight to children) 20% mannitol IV over 30 minutes (only if systolic BP > 90 mmHg) and refer to higher centre immediately after stabilisation of ABC Seizures Headache, vomiting • Focal deﬁcit (monoparesis/ hemiparesis) • Vision loss • Cranial nerve deﬁcit Metabo"
+      },
+      "source_text": "ormal posturing • Respiratory distress , abnormal breathing patterns • Bradycardia and hypertension IF RED FLAG SIGNS PRESENT • Give Inj Dexa 4mg IV • Loading dose of antiepileptic to prevent seizure • 200ml (to adult patients or as per weight to children) 20% mannitol IV over 30 minutes (only if systolic BP > 90 mmHg) and refer to higher centre immediately after stabilisation of ABC Seizures Headache, vomiting • Focal deﬁcit (monoparesis/ hemiparesis) • Vision loss • Cranial nerve deﬁcit Metabo"
+    },
+    {
+      "id": "99630321d0bbb5f9db4f6b4b32ebe0e41f948d058b60656cbd22b7f471d6a7af",
+      "type": "HAS_CHUNK",
+      "source_id": "section:suspected-brain-tumors-management",
+      "source_label": "Section",
+      "target_id": "clinicalchunk:91699b06b9a8447053d8d53d",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_suspected-brain-tumor_660109c8",
+      "guideline_title": "Suspected Brain Tumor",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_suspected-brain-tumor_660109c8",
+        "guideline_title": "Suspected Brain Tumor",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "needed Surgery Radiosurgery Follow-up Possible here Available Not Available Not possible here Higher centre 1. Jaiswal J, Shastry AH, Ramesh A, Chickabasaviah YT, Arimappamagan A, Santosh V. Spectrum of primary intracranial tumors at a tertiary care neurological institute: A hospital-based brain tumor registry. Neurol India. 2016 May-Jun;64(3):494-501. doi: 10.4103/0028-3886.181535. PMID: 27147159. 2.Dasgupta A, Gupta T, Jalali R. Indian data on central nervous tumors: A summary of published wor"
+      },
+      "source_text": "needed Surgery Radiosurgery Follow-up Possible here Available Not Available Not possible here Higher centre 1. Jaiswal J, Shastry AH, Ramesh A, Chickabasaviah YT, Arimappamagan A, Santosh V. Spectrum of primary intracranial tumors at a tertiary care neurological institute: A hospital-based brain tumor registry. Neurol India. 2016 May-Jun;64(3):494-501. doi: 10.4103/0028-3886.181535. PMID: 27147159. 2.Dasgupta A, Gupta T, Jalali R. Indian data on central nervous tumors: A summary of published wor"
+    },
+    {
+      "id": "b0d085db6e2a3dc7e407bde4ba5bc3e27e533426e4890095732236e9fdd0d5d7",
+      "type": "HAS_CHUNK",
+      "source_id": "section:suspected-brain-tumors-follow-up",
+      "source_label": "Section",
+      "target_id": "clinicalchunk:91699b06b9a8447053d8d53d",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_suspected-brain-tumor_660109c8",
+      "guideline_title": "Suspected Brain Tumor",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_suspected-brain-tumor_660109c8",
+        "guideline_title": "Suspected Brain Tumor",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "needed Surgery Radiosurgery Follow-up Possible here Available Not Available Not possible here Higher centre 1. Jaiswal J, Shastry AH, Ramesh A, Chickabasaviah YT, Arimappamagan A, Santosh V. Spectrum of primary intracranial tumors at a tertiary care neurological institute: A hospital-based brain tumor registry. Neurol India. 2016 May-Jun;64(3):494-501. doi: 10.4103/0028-3886.181535. PMID: 27147159. 2.Dasgupta A, Gupta T, Jalali R. Indian data on central nervous tumors: A summary of published wor"
+      },
+      "source_text": "needed Surgery Radiosurgery Follow-up Possible here Available Not Available Not possible here Higher centre 1. Jaiswal J, Shastry AH, Ramesh A, Chickabasaviah YT, Arimappamagan A, Santosh V. Spectrum of primary intracranial tumors at a tertiary care neurological institute: A hospital-based brain tumor registry. Neurol India. 2016 May-Jun;64(3):494-501. doi: 10.4103/0028-3886.181535. PMID: 27147159. 2.Dasgupta A, Gupta T, Jalali R. Indian data on central nervous tumors: A summary of published wor"
+    },
+    {
+      "id": "41741c984d6852c56f990b30742ad25943f073af366dd4fd425bbdee32888523",
+      "type": "HAS_CHUNK",
+      "source_id": "section:suspected-brain-tumors-follow-up",
+      "source_label": "Section",
+      "target_id": "clinicalchunk:accdc764ba1c32a17acf6a81",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_suspected-brain-tumor_660109c8",
+      "guideline_title": "Suspected Brain Tumor",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_suspected-brain-tumor_660109c8",
+        "guideline_title": "Suspected Brain Tumor",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "re advisory, and are based on expert opinions and available scientiﬁc evidence. There may be variations in the management of an individual patient based on his/her speciﬁc condition, as decided by the treating physician. There will be no indemnity for direct or indirect consequences. Kindly visit the website of ICMR for more information: (icmr.gov.in) for more information. ©Indian Council of Medical Research, Ministry of Health & Family Welfare, Government of India. July/ 2024 Department of Heal"
+      },
+      "source_text": "re advisory, and are based on expert opinions and available scientiﬁc evidence. There may be variations in the management of an individual patient based on his/her speciﬁc condition, as decided by the treating physician. There will be no indemnity for direct or indirect consequences. Kindly visit the website of ICMR for more information: (icmr.gov.in) for more information. ©Indian Council of Medical Research, Ministry of Health & Family Welfare, Government of India. July/ 2024 Department of Heal"
+    },
+    {
+      "id": "8d23f6e8be82c1ae2952958358be0f273e2d283e79a6d8bd05d2c0483a1c742c",
+      "type": "SUPPORTED_BY",
+      "source_id": "symptom:headache",
+      "source_label": "Symptom",
+      "target_id": "clinicalchunk:d1b2a1c4fbc6a56f52e41376",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_suspected-brain-tumor_660109c8",
+      "guideline_title": "Suspected Brain Tumor",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_suspected-brain-tumor_660109c8",
+        "guideline_title": "Suspected Brain Tumor",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "headache, with or"
+      },
+      "source_text": "headache, with or"
+    },
+    {
+      "id": "987655d310f549b1ae29853db6a08b37cabc8ba056499699b9c42dad34cc3e07",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:d1b2a1c4fbc6a56f52e41376",
+      "source_label": "ClinicalChunk",
+      "target_id": "symptom:headache",
+      "target_label": "Symptom",
+      "document_id": "ICMR_STW_suspected-brain-tumor_660109c8",
+      "guideline_title": "Suspected Brain Tumor",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_suspected-brain-tumor_660109c8",
+        "guideline_title": "Suspected Brain Tumor",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "headache, with or"
+      },
+      "source_text": "headache, with or"
+    },
+    {
+      "id": "84a464e893c5e4d48e88c513fb002d48731aa03c07b60a09a38c502638db4999",
+      "type": "HAS_SYMPTOM",
+      "source_id": "disease:suspected-brain-tumors",
+      "source_label": "Disease",
+      "target_id": "symptom:headache",
+      "target_label": "Symptom",
+      "document_id": "ICMR_STW_suspected-brain-tumor_660109c8",
+      "guideline_title": "Suspected Brain Tumor",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_suspected-brain-tumor_660109c8",
+        "guideline_title": "Suspected Brain Tumor",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "headache, with or"
+      },
+      "source_text": "headache, with or"
+    },
+    {
+      "id": "5950e8941338c38b53590b811accf0afd5af55066b451cef6ddc333db71e63b0",
+      "type": "SUPPORTED_BY",
+      "source_id": "symptom:vomiting",
+      "source_label": "Symptom",
+      "target_id": "clinicalchunk:d1b2a1c4fbc6a56f52e41376",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_suspected-brain-tumor_660109c8",
+      "guideline_title": "Suspected Brain Tumor",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_suspected-brain-tumor_660109c8",
+        "guideline_title": "Suspected Brain Tumor",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "without vomiting"
+      },
+      "source_text": "without vomiting"
+    },
+    {
+      "id": "c8f574885b843526718702c499af56b62bd58268d893a1714920c542a140977b",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:d1b2a1c4fbc6a56f52e41376",
+      "source_label": "ClinicalChunk",
+      "target_id": "symptom:vomiting",
+      "target_label": "Symptom",
+      "document_id": "ICMR_STW_suspected-brain-tumor_660109c8",
+      "guideline_title": "Suspected Brain Tumor",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_suspected-brain-tumor_660109c8",
+        "guideline_title": "Suspected Brain Tumor",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "without vomiting"
+      },
+      "source_text": "without vomiting"
+    },
+    {
+      "id": "62d64b86c8938b40267c2390bec874c41ec168d78ce71102d6cb3603405a562e",
+      "type": "HAS_SYMPTOM",
+      "source_id": "disease:suspected-brain-tumors",
+      "source_label": "Disease",
+      "target_id": "symptom:vomiting",
+      "target_label": "Symptom",
+      "document_id": "ICMR_STW_suspected-brain-tumor_660109c8",
+      "guideline_title": "Suspected Brain Tumor",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_suspected-brain-tumor_660109c8",
+        "guideline_title": "Suspected Brain Tumor",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "without vomiting"
+      },
+      "source_text": "without vomiting"
+    },
+    {
+      "id": "a41c4a4f651e88ef57b7243df2127563dea4e6f9812c1d7022ec057e2ed94239",
+      "type": "SUPPORTED_BY",
+      "source_id": "clinicalfinding:altered-sensorium",
+      "source_label": "ClinicalFinding",
+      "target_id": "clinicalchunk:d1b2a1c4fbc6a56f52e41376",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_suspected-brain-tumor_660109c8",
+      "guideline_title": "Suspected Brain Tumor",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_suspected-brain-tumor_660109c8",
+        "guideline_title": "Suspected Brain Tumor",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Drowsy or altered sensorium"
+      },
+      "source_text": "Drowsy or altered sensorium"
+    },
+    {
+      "id": "a1db5fafcacbdfc873584713ad4fbed26d6445a867b902473a64acafebf4d5a4",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:d1b2a1c4fbc6a56f52e41376",
+      "source_label": "ClinicalChunk",
+      "target_id": "clinicalfinding:altered-sensorium",
+      "target_label": "ClinicalFinding",
+      "document_id": "ICMR_STW_suspected-brain-tumor_660109c8",
+      "guideline_title": "Suspected Brain Tumor",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_suspected-brain-tumor_660109c8",
+        "guideline_title": "Suspected Brain Tumor",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Drowsy or altered sensorium"
+      },
+      "source_text": "Drowsy or altered sensorium"
+    },
+    {
+      "id": "f151c767b1d762d9a218610e70a16dabdc6ddaf0f1439cb39cb0ba4d85ec4c60",
+      "type": "HAS_FINDING",
+      "source_id": "disease:suspected-brain-tumors",
+      "source_label": "Disease",
+      "target_id": "clinicalfinding:altered-sensorium",
+      "target_label": "ClinicalFinding",
+      "document_id": "ICMR_STW_suspected-brain-tumor_660109c8",
+      "guideline_title": "Suspected Brain Tumor",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_suspected-brain-tumor_660109c8",
+        "guideline_title": "Suspected Brain Tumor",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Drowsy or altered sensorium"
+      },
+      "source_text": "Drowsy or altered sensorium"
+    },
+    {
+      "id": "e3ffd824bbb05eed25743d32b41e67c63fd0ace00a66c77e2966ab74f5e22980",
+      "type": "SUPPORTED_BY",
+      "source_id": "clinicalfinding:respiratory-distress",
+      "source_label": "ClinicalFinding",
+      "target_id": "clinicalchunk:95cd21c39d28efd80ace496f",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_suspected-brain-tumor_660109c8",
+      "guideline_title": "Suspected Brain Tumor",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_suspected-brain-tumor_660109c8",
+        "guideline_title": "Suspected Brain Tumor",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Respiratory distress , abnormal breathing patterns"
+      },
+      "source_text": "Respiratory distress , abnormal breathing patterns"
+    },
+    {
+      "id": "7070de51a58eea25f3af786e6b62bf478ac72e0cebd0d26364d5bc3be594b866",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:95cd21c39d28efd80ace496f",
+      "source_label": "ClinicalChunk",
+      "target_id": "clinicalfinding:respiratory-distress",
+      "target_label": "ClinicalFinding",
+      "document_id": "ICMR_STW_suspected-brain-tumor_660109c8",
+      "guideline_title": "Suspected Brain Tumor",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_suspected-brain-tumor_660109c8",
+        "guideline_title": "Suspected Brain Tumor",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Respiratory distress , abnormal breathing patterns"
+      },
+      "source_text": "Respiratory distress , abnormal breathing patterns"
+    },
+    {
+      "id": "00e45b550e00ee32226d984294cb4213fcb10e90f6c64edd6a298685bb6e6559",
+      "type": "HAS_FINDING",
+      "source_id": "disease:suspected-brain-tumors",
+      "source_label": "Disease",
+      "target_id": "clinicalfinding:respiratory-distress",
+      "target_label": "ClinicalFinding",
+      "document_id": "ICMR_STW_suspected-brain-tumor_660109c8",
+      "guideline_title": "Suspected Brain Tumor",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_suspected-brain-tumor_660109c8",
+        "guideline_title": "Suspected Brain Tumor",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Respiratory distress , abnormal breathing patterns"
+      },
+      "source_text": "Respiratory distress , abnormal breathing patterns"
+    },
+    {
+      "id": "c49464e10ccbe218f3144eed073e5d4e749d207d36af253f13a124916cf23e16",
+      "type": "SUPPORTED_BY",
+      "source_id": "clinicalfinding:hypertension",
+      "source_label": "ClinicalFinding",
+      "target_id": "clinicalchunk:95cd21c39d28efd80ace496f",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_suspected-brain-tumor_660109c8",
+      "guideline_title": "Suspected Brain Tumor",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_suspected-brain-tumor_660109c8",
+        "guideline_title": "Suspected Brain Tumor",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Bradycardia and hypertension"
+      },
+      "source_text": "Bradycardia and hypertension"
+    },
+    {
+      "id": "4f8ab2fda1b8f9ebd0b46cef1b271c7991d56c6d828e0b80498b6565b62ef330",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:95cd21c39d28efd80ace496f",
+      "source_label": "ClinicalChunk",
+      "target_id": "clinicalfinding:hypertension",
+      "target_label": "ClinicalFinding",
+      "document_id": "ICMR_STW_suspected-brain-tumor_660109c8",
+      "guideline_title": "Suspected Brain Tumor",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_suspected-brain-tumor_660109c8",
+        "guideline_title": "Suspected Brain Tumor",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Bradycardia and hypertension"
+      },
+      "source_text": "Bradycardia and hypertension"
+    },
+    {
+      "id": "f6e7348672bf05307d867f6f47b1b284ce393c5dd9bfc072e425b47fd4e2378b",
+      "type": "HAS_FINDING",
+      "source_id": "disease:suspected-brain-tumors",
+      "source_label": "Disease",
+      "target_id": "clinicalfinding:hypertension",
+      "target_label": "ClinicalFinding",
+      "document_id": "ICMR_STW_suspected-brain-tumor_660109c8",
+      "guideline_title": "Suspected Brain Tumor",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_suspected-brain-tumor_660109c8",
+        "guideline_title": "Suspected Brain Tumor",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Bradycardia and hypertension"
+      },
+      "source_text": "Bradycardia and hypertension"
+    },
+    {
+      "id": "54c61c4e41a9fead53f387d9093c3d3f635fd93c37d6fff84153c5e78a7a5cda",
+      "type": "SUPPORTED_BY",
+      "source_id": "clinicalfinding:bradycardia",
+      "source_label": "ClinicalFinding",
+      "target_id": "clinicalchunk:95cd21c39d28efd80ace496f",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_suspected-brain-tumor_660109c8",
+      "guideline_title": "Suspected Brain Tumor",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_suspected-brain-tumor_660109c8",
+        "guideline_title": "Suspected Brain Tumor",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Bradycardia and hypertension"
+      },
+      "source_text": "Bradycardia and hypertension"
+    },
+    {
+      "id": "b5cadbf0b07cfa1aeb59b1f40d81f8f2b31a41fd58e4d54828300e2218ef9068",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:95cd21c39d28efd80ace496f",
+      "source_label": "ClinicalChunk",
+      "target_id": "clinicalfinding:bradycardia",
+      "target_label": "ClinicalFinding",
+      "document_id": "ICMR_STW_suspected-brain-tumor_660109c8",
+      "guideline_title": "Suspected Brain Tumor",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_suspected-brain-tumor_660109c8",
+        "guideline_title": "Suspected Brain Tumor",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Bradycardia and hypertension"
+      },
+      "source_text": "Bradycardia and hypertension"
+    },
+    {
+      "id": "5af596e2a1275c59e66392805ebcbb5ccf44f019598841d58525e718f859bf48",
+      "type": "HAS_FINDING",
+      "source_id": "disease:suspected-brain-tumors",
+      "source_label": "Disease",
+      "target_id": "clinicalfinding:bradycardia",
+      "target_label": "ClinicalFinding",
+      "document_id": "ICMR_STW_suspected-brain-tumor_660109c8",
+      "guideline_title": "Suspected Brain Tumor",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_suspected-brain-tumor_660109c8",
+        "guideline_title": "Suspected Brain Tumor",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Bradycardia and hypertension"
+      },
+      "source_text": "Bradycardia and hypertension"
+    },
+    {
+      "id": "974b16aeadd939d0c2ec8a2f3cedc193c47ead221467b4a5078970a0ba41ddd4",
+      "type": "SUPPORTED_BY",
+      "source_id": "disease:hypertension",
+      "source_label": "Disease",
+      "target_id": "clinicalchunk:95cd21c39d28efd80ace496f",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_suspected-brain-tumor_660109c8",
+      "guideline_title": "Suspected Brain Tumor",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_suspected-brain-tumor_660109c8",
+        "guideline_title": "Suspected Brain Tumor",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Bradycardia and hypertension"
+      },
+      "source_text": "Bradycardia and hypertension"
+    },
+    {
+      "id": "c1c1b208a50384eef954429285a8da151c75d1664c0528fe8b9eb27d501d48b1",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:95cd21c39d28efd80ace496f",
+      "source_label": "ClinicalChunk",
+      "target_id": "disease:hypertension",
+      "target_label": "Disease",
+      "document_id": "ICMR_STW_suspected-brain-tumor_660109c8",
+      "guideline_title": "Suspected Brain Tumor",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_suspected-brain-tumor_660109c8",
+        "guideline_title": "Suspected Brain Tumor",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Bradycardia and hypertension"
+      },
+      "source_text": "Bradycardia and hypertension"
+    },
+    {
+      "id": "8bfaaeab0330e7cbb2014c79095d11c1d7eef7f6d7ac07b8f244218351f5b794",
+      "type": "SUPPORTED_BY",
+      "source_id": "symptom:seizure",
+      "source_label": "Symptom",
+      "target_id": "clinicalchunk:95cd21c39d28efd80ace496f",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_suspected-brain-tumor_660109c8",
+      "guideline_title": "Suspected Brain Tumor",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_suspected-brain-tumor_660109c8",
+        "guideline_title": "Suspected Brain Tumor",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Loading dose of antiepileptic to prevent seizure"
+      },
+      "source_text": "Loading dose of antiepileptic to prevent seizure"
+    },
+    {
+      "id": "42667bae8e43b8e6f84e38525cf89005543ab1ee33c9bf97aa7340d436485ad7",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:95cd21c39d28efd80ace496f",
+      "source_label": "ClinicalChunk",
+      "target_id": "symptom:seizure",
+      "target_label": "Symptom",
+      "document_id": "ICMR_STW_suspected-brain-tumor_660109c8",
+      "guideline_title": "Suspected Brain Tumor",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_suspected-brain-tumor_660109c8",
+        "guideline_title": "Suspected Brain Tumor",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Loading dose of antiepileptic to prevent seizure"
+      },
+      "source_text": "Loading dose of antiepileptic to prevent seizure"
+    },
+    {
+      "id": "b4b3a693b7e9d9b46dc9fdb11935a22a04cf8af9a894abe525b61abb48d37a62",
+      "type": "HAS_SYMPTOM",
+      "source_id": "disease:suspected-brain-tumors",
+      "source_label": "Disease",
+      "target_id": "symptom:seizure",
+      "target_label": "Symptom",
+      "document_id": "ICMR_STW_suspected-brain-tumor_660109c8",
+      "guideline_title": "Suspected Brain Tumor",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_suspected-brain-tumor_660109c8",
+        "guideline_title": "Suspected Brain Tumor",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Loading dose of antiepileptic to prevent seizure"
+      },
+      "source_text": "Loading dose of antiepileptic to prevent seizure"
+    },
+    {
+      "id": "f12f6ec52ed4777b17fe16e7961d4a5cc0e7d1cab86317bb7d3311d996652bb7",
+      "type": "SUPPORTED_BY",
+      "source_id": "diagnostictest:computed-tomography",
+      "source_label": "DiagnosticTest",
+      "target_id": "clinicalchunk:95cd21c39d28efd80ace496f",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_suspected-brain-tumor_660109c8",
+      "guideline_title": "Suspected Brain Tumor",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_suspected-brain-tumor_660109c8",
+        "guideline_title": "Suspected Brain Tumor",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Refer to higher centre for CT Scan"
+      },
+      "source_text": "Refer to higher centre for CT Scan"
+    },
+    {
+      "id": "22ddfe9cdc4d2fad33427f93c63be59e23b5ae206e764a9ffb61d3c308bcd6f1",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:95cd21c39d28efd80ace496f",
+      "source_label": "ClinicalChunk",
+      "target_id": "diagnostictest:computed-tomography",
+      "target_label": "DiagnosticTest",
+      "document_id": "ICMR_STW_suspected-brain-tumor_660109c8",
+      "guideline_title": "Suspected Brain Tumor",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_suspected-brain-tumor_660109c8",
+        "guideline_title": "Suspected Brain Tumor",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Refer to higher centre for CT Scan"
+      },
+      "source_text": "Refer to higher centre for CT Scan"
+    },
+    {
+      "id": "7f56ecfa250cde28ccbd47876650642589272319e0be4442f3b05c97c9ff98a0",
+      "type": "REQUIRES_TEST",
+      "source_id": "disease:suspected-brain-tumors",
+      "source_label": "Disease",
+      "target_id": "diagnostictest:computed-tomography",
+      "target_label": "DiagnosticTest",
+      "document_id": "ICMR_STW_suspected-brain-tumor_660109c8",
+      "guideline_title": "Suspected Brain Tumor",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_suspected-brain-tumor_660109c8",
+        "guideline_title": "Suspected Brain Tumor",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Refer to higher centre for CT Scan"
+      },
+      "source_text": "Refer to higher centre for CT Scan"
+    },
+    {
+      "id": "a321f3247c992bef4af3aae08d87d3208ad1c3305a6a5c5f2ad8a0c91e7342cb",
+      "type": "SUPPORTED_BY",
+      "source_id": "diagnostictest:magnetic-resonance-imaging",
+      "source_label": "DiagnosticTest",
+      "target_id": "clinicalchunk:95cd21c39d28efd80ace496f",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_suspected-brain-tumor_660109c8",
+      "guideline_title": "Suspected Brain Tumor",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_suspected-brain-tumor_660109c8",
+        "guideline_title": "Suspected Brain Tumor",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "MRI Scan facility"
+      },
+      "source_text": "MRI Scan facility"
+    },
+    {
+      "id": "fb6ee2a7e15fda7e79214ea59c22aebddb84c26f8273ba018e0c076a68f70072",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:95cd21c39d28efd80ace496f",
+      "source_label": "ClinicalChunk",
+      "target_id": "diagnostictest:magnetic-resonance-imaging",
+      "target_label": "DiagnosticTest",
+      "document_id": "ICMR_STW_suspected-brain-tumor_660109c8",
+      "guideline_title": "Suspected Brain Tumor",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_suspected-brain-tumor_660109c8",
+        "guideline_title": "Suspected Brain Tumor",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "MRI Scan facility"
+      },
+      "source_text": "MRI Scan facility"
+    },
+    {
+      "id": "cf645933a38f41f9e275b51d9e689f65a4d89d8d1af9695534657091889b97cc",
+      "type": "REQUIRES_TEST",
+      "source_id": "disease:suspected-brain-tumors",
+      "source_label": "Disease",
+      "target_id": "diagnostictest:magnetic-resonance-imaging",
+      "target_label": "DiagnosticTest",
+      "document_id": "ICMR_STW_suspected-brain-tumor_660109c8",
+      "guideline_title": "Suspected Brain Tumor",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_suspected-brain-tumor_660109c8",
+        "guideline_title": "Suspected Brain Tumor",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "MRI Scan facility"
+      },
+      "source_text": "MRI Scan facility"
+    },
+    {
+      "id": "10df5277c480cbae1fc34b96c59266a3ff1b998d3eec92e3756c7c4ab07d2f2c",
+      "type": "SUPPORTED_BY",
+      "source_id": "referralcriteria:systolic-bp-90-mmhg-and-refer-to-higher-centre-immediately-after-stabilisation-of-abc",
+      "source_label": "ReferralCriteria",
+      "target_id": "clinicalchunk:95cd21c39d28efd80ace496f",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_suspected-brain-tumor_660109c8",
+      "guideline_title": "Suspected Brain Tumor",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_suspected-brain-tumor_660109c8",
+        "guideline_title": "Suspected Brain Tumor",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "systolic BP > 90 mmHg) and refer to higher centre immediately after stabilisation of ABC"
+      },
+      "source_text": "systolic BP > 90 mmHg) and refer to higher centre immediately after stabilisation of ABC"
+    },
+    {
+      "id": "3975f5ac8fc7a9d674b4e5f897d20472e0ef1599b9a56c3636ba9680687bffaf",
+      "type": "REFER_IF",
+      "source_id": "disease:suspected-brain-tumors",
+      "source_label": "Disease",
+      "target_id": "referralcriteria:systolic-bp-90-mmhg-and-refer-to-higher-centre-immediately-after-stabilisation-of-abc",
+      "target_label": "ReferralCriteria",
+      "document_id": "ICMR_STW_suspected-brain-tumor_660109c8",
+      "guideline_title": "Suspected Brain Tumor",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_suspected-brain-tumor_660109c8",
+        "guideline_title": "Suspected Brain Tumor",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "systolic BP > 90 mmHg) and refer to higher centre immediately after stabilisation of ABC"
+      },
+      "source_text": "systolic BP > 90 mmHg) and refer to higher centre immediately after stabilisation of ABC"
+    },
+    {
+      "id": "6063fcb13d8e09859a6f972f183204657ed84c5b2fe2a9ae481ac5cab1fd58b0",
+      "type": "SUPPORTED_BY",
+      "source_id": "referralcriteria:refer-to-higher-centre-for-ct-scan",
+      "source_label": "ReferralCriteria",
+      "target_id": "clinicalchunk:95cd21c39d28efd80ace496f",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_suspected-brain-tumor_660109c8",
+      "guideline_title": "Suspected Brain Tumor",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_suspected-brain-tumor_660109c8",
+        "guideline_title": "Suspected Brain Tumor",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Refer to higher centre for CT Scan"
+      },
+      "source_text": "Refer to higher centre for CT Scan"
+    },
+    {
+      "id": "18e87b4cfe65da4ef9f0a6d1f375cea5170d4268022560991e040ff6f756df90",
+      "type": "REFER_IF",
+      "source_id": "disease:suspected-brain-tumors",
+      "source_label": "Disease",
+      "target_id": "referralcriteria:refer-to-higher-centre-for-ct-scan",
+      "target_label": "ReferralCriteria",
+      "document_id": "ICMR_STW_suspected-brain-tumor_660109c8",
+      "guideline_title": "Suspected Brain Tumor",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_suspected-brain-tumor_660109c8",
+        "guideline_title": "Suspected Brain Tumor",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Refer to higher centre for CT Scan"
+      },
+      "source_text": "Refer to higher centre for CT Scan"
+    },
+    {
+      "id": "e5b75ddc30c7d57633f769f61117d5da809607a6c28ecf6ff9b5c31e2b19ffdc",
+      "type": "SUPPORTED_BY",
+      "source_id": "referralcriteria:refer-to-higher-centre",
+      "source_label": "ReferralCriteria",
+      "target_id": "clinicalchunk:95cd21c39d28efd80ace496f",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_suspected-brain-tumor_660109c8",
+      "guideline_title": "Suspected Brain Tumor",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_suspected-brain-tumor_660109c8",
+        "guideline_title": "Suspected Brain Tumor",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Refer to higher centre"
+      },
+      "source_text": "Refer to higher centre"
+    },
+    {
+      "id": "82841466fcac1ce751e8e1ba2872b1f7d226e686333f9593a78faeba9f387339",
+      "type": "REFER_IF",
+      "source_id": "disease:suspected-brain-tumors",
+      "source_label": "Disease",
+      "target_id": "referralcriteria:refer-to-higher-centre",
+      "target_label": "ReferralCriteria",
+      "document_id": "ICMR_STW_suspected-brain-tumor_660109c8",
+      "guideline_title": "Suspected Brain Tumor",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_suspected-brain-tumor_660109c8",
+        "guideline_title": "Suspected Brain Tumor",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Refer to higher centre"
+      },
+      "source_text": "Refer to higher centre"
+    }
+  ]
+}

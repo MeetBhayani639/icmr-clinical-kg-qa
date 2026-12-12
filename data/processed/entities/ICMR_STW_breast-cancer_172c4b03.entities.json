@@ -1,0 +1,2279 @@
+{
+  "document_id": "ICMR_STW_breast-cancer_172c4b03",
+  "guideline_title": "Breast Cancer",
+  "source_checksum": "87d1be39fc1b6ecc8a97f13b263da083f85ce830f851cfd66e3b53f6a704a3eb",
+  "extraction_method": "rule_nlp_extracted",
+  "node_count": 34,
+  "relationship_count": 74,
+  "nodes": [
+    {
+      "id": "guideline:breast-cancer",
+      "label": "Guideline",
+      "name": "Breast Cancer",
+      "document_id": "ICMR_STW_breast-cancer_172c4b03",
+      "guideline_title": "Breast Cancer",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_breast-cancer_172c4b03",
+          "guideline_title": "Breast Cancer",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Breast Cancer"
+        }
+      ],
+      "properties": {
+        "source_url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1726568905_breast_cancer.pdf",
+        "original_filename": "ICMR_STW_breast-cancer_172c4b03.pdf",
+        "specialty": "Oncology"
+      }
+    },
+    {
+      "id": "organization:department-of-health-research",
+      "label": "Organization",
+      "name": "Department of Health Research",
+      "document_id": "ICMR_STW_breast-cancer_172c4b03",
+      "guideline_title": "Breast Cancer",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_breast-cancer_172c4b03",
+          "guideline_title": "Breast Cancer",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Department of Health Research"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "disease:for",
+      "label": "Disease",
+      "name": "for",
+      "document_id": "ICMR_STW_breast-cancer_172c4b03",
+      "guideline_title": "Breast Cancer",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_breast-cancer_172c4b03",
+          "guideline_title": "Breast Cancer",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "for"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "workflow:for",
+      "label": "Workflow",
+      "name": "for",
+      "document_id": "ICMR_STW_breast-cancer_172c4b03",
+      "guideline_title": "Breast Cancer",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_breast-cancer_172c4b03",
+          "guideline_title": "Breast Cancer",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "for"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "section:for-symptoms",
+      "label": "Section",
+      "name": "for — Symptoms",
+      "document_id": "ICMR_STW_breast-cancer_172c4b03",
+      "guideline_title": "Breast Cancer",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_breast-cancer_172c4b03",
+          "guideline_title": "Breast Cancer",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "SYMPTOMS"
+        }
+      ],
+      "properties": {
+        "section_type": "Symptoms"
+      }
+    },
+    {
+      "id": "section:for-clinical-findings",
+      "label": "Section",
+      "name": "for — Clinical Findings",
+      "document_id": "ICMR_STW_breast-cancer_172c4b03",
+      "guideline_title": "Breast Cancer",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_breast-cancer_172c4b03",
+          "guideline_title": "Breast Cancer",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "SIGNS"
+        }
+      ],
+      "properties": {
+        "section_type": "Clinical Findings"
+      }
+    },
+    {
+      "id": "clinicalchunk:ef32ce89fbcb0a4296db4d73",
+      "label": "ClinicalChunk",
+      "name": "Standard Treatment Workflow (STW) for BREAST CANCER ICD-10-C 50 WORK UP OF A PATIENT WITH SUSPECTED BREAST CANCER- TRIPLE ASSESSMENT KEEP A HIGH THRESHOLD FOR INVASIVE PROCEDURES SYMPTOMS A. Asymmetry of breast or nipple areola or axilla B. Breast lump, bulge, blood vessels prominent C. Colour change of skin or nipple areola D. Deformed breast / nipple areola (nipple retraction), dimpling of skin, Discharge from nipple, Direct spread-skin (satellite nodule, ulcer, skin oedema), chest wall Distant spread - headache, jaundice, dyspnoea, bone pains, ascites CLINICAL BREAST EXAMINATION IMAGING • Bilateral mammogram: for women >30 years • Ultrasound: breast and axilla • MRI breast in selected cases STAGING- T1, T2 N0 N1 Upto Stage 2A no metastatic work up Stage 2B upwards • Chest radiograph • Ultrasound whole abdomen • Bone scan • CECT chest and abdomen • PET-CT (optional) PATHOLOGY • Core nee",
+      "document_id": "ICMR_STW_breast-cancer_172c4b03",
+      "guideline_title": "Breast Cancer",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_breast-cancer_172c4b03",
+          "guideline_title": "Breast Cancer",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Standard Treatment Workﬂow (STW) for BREAST CANCER ICD-10-C 50 WORK UP OF A PATIENT WITH SUSPECTED BREAST CANCER- TRIPLE ASSESSMENT KEEP A HIGH THRESHOLD FOR INVASIVE PROCEDURES SYMPTOMS A. Asymmetry of breast or nipple areola or axilla B. Breast lump, bulge, blood vessels prominent C. Colour change of skin or nipple areola D. Deformed breast / nipple areola (nipple retraction), dimpling of skin, Discharge from nipple, Direct spread-skin (satellite nodule, ulcer, skin oedema), chest wall Distant"
+        }
+      ],
+      "properties": {
+        "text": "Standard Treatment Workﬂow (STW) for BREAST CANCER ICD-10-C 50 WORK UP OF A PATIENT WITH SUSPECTED BREAST CANCER- TRIPLE ASSESSMENT KEEP A HIGH THRESHOLD FOR INVASIVE PROCEDURES SYMPTOMS A. Asymmetry of breast or nipple areola or axilla B. Breast lump, bulge, blood vessels prominent C. Colour change of skin or nipple areola D. Deformed breast / nipple areola (nipple retraction), dimpling of skin, Discharge from nipple, Direct spread-skin (satellite nodule, ulcer, skin oedema), chest wall Distant spread - headache, jaundice, dyspnoea, bone pains, ascites CLINICAL BREAST EXAMINATION IMAGING • Bilateral mammogram: for women >30 years • Ultrasound: breast and axilla • MRI breast in selected cases STAGING- T1, T2 N0 N1 Upto Stage 2A no metastatic work up Stage 2B upwards • Chest radiograph • Ultrasound whole abdomen • Bone scan • CECT chest and abdomen • PET-CT (optional) PATHOLOGY • Core nee",
+        "status": "extracted"
+      }
+    },
+    {
+      "id": "clinicalchunk:106bf7a4a082885c45118fb1",
+      "label": "ClinicalChunk",
+      "name": "dle biopsy (preferred) for type, grade, ER, PR, HER2/neu, Ki-67 • FISH test if HER-2/neu on IHC-2+/ equivocal DO NOT • Ignore any lump or changes in breast & nipple areola complex • Perform excision biopsy for diagnosis • Perform FNAC or core needle biopsy before imaging. Evaluation and management by multidisciplinary team (MDT) of oncology experts SIGNS A Breast changes • Asymmetry in shape/size of breast or nipple areola complex • Breast lump • Nipple retraction/ulcer • Change in skin - puckering, dimpling, thickening, ulcer, redness, edema & satellite nodules • Fixity to underlying muscles or chest wall B Lymph node • lymph node(s) in axilla or supra-clavicular fossa C Systemic changes • Enlarged liver, ascites, bony tenderness, dyspnoea, pleural effusion ADJUVANT THERAPY (AT) Chemotherapy • Consider for all patients with pT > 1 cm or node positive disease based on ER/PR/HER2 /Ki-67 R",
+      "document_id": "ICMR_STW_breast-cancer_172c4b03",
+      "guideline_title": "Breast Cancer",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_breast-cancer_172c4b03",
+          "guideline_title": "Breast Cancer",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "dle biopsy (preferred) for type, grade, ER, PR, HER2/neu, Ki-67 • FISH test if HER-2/neu on IHC-2+/ equivocal DO NOT • Ignore any lump or changes in breast & nipple areola complex • Perform excision biopsy for diagnosis • Perform FNAC or core needle biopsy before imaging. Evaluation and management by multidisciplinary team (MDT) of oncology experts SIGNS A Breast changes • Asymmetry in shape/size of breast or nipple areola complex • Breast lump • Nipple retraction/ulcer • Change in skin - pucker"
+        }
+      ],
+      "properties": {
+        "text": "dle biopsy (preferred) for type, grade, ER, PR, HER2/neu, Ki-67 • FISH test if HER-2/neu on IHC-2+/ equivocal DO NOT • Ignore any lump or changes in breast & nipple areola complex • Perform excision biopsy for diagnosis • Perform FNAC or core needle biopsy before imaging. Evaluation and management by multidisciplinary team (MDT) of oncology experts SIGNS A Breast changes • Asymmetry in shape/size of breast or nipple areola complex • Breast lump • Nipple retraction/ulcer • Change in skin - puckering, dimpling, thickening, ulcer, redness, edema & satellite nodules • Fixity to underlying muscles or chest wall B Lymph node • lymph node(s) in axilla or supra-clavicular fossa C Systemic changes • Enlarged liver, ascites, bony tenderness, dyspnoea, pleural effusion ADJUVANT THERAPY (AT) Chemotherapy • Consider for all patients with pT > 1 cm or node positive disease based on ER/PR/HER2 /Ki-67 R",
+        "status": "extracted"
+      }
+    },
+    {
+      "id": "clinicalchunk:3cb33ba58bce84ff4851af25",
+      "label": "ClinicalChunk",
+      "name": "adiotherapy • After breast conservation surgery • After mastectomy with node-positive disease or pathological T3/T4 Targeted therapy • All HER-2/neu positive (3+) or FISH HER-2 amplified patients should receive trastuzumab for 12 months • Shorter schedules: 9 weeks to 6 months acceptable in some patients Hormone therapy • All ER and /or PR positive cases • For premenopausal women tamoxifen and for post menopausal women tamoxifen or aromatase inhibitors are appropriate • Minimum for 5 years, if high risk of recurrence like node positive, consider for up to 10 years • If AT is used zolendronic acid or other bisphosphonates can be added MANAGEMENT OF BREAST CANCER Triple assessment (CBE, USG breast and axilla, mammography and core biopsy For axilla (clinico-radiological assessment) For breast Node -ve -ve +ve SLNB/axillary sampling ALND No ALND Neoadjuvant systemic therapy Discuss extent of",
+      "document_id": "ICMR_STW_breast-cancer_172c4b03",
+      "guideline_title": "Breast Cancer",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_breast-cancer_172c4b03",
+          "guideline_title": "Breast Cancer",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "adiotherapy • After breast conservation surgery • After mastectomy with node-positive disease or pathological T3/T4 Targeted therapy • All HER-2/neu positive (3+) or FISH HER-2 ampliﬁed patients should receive trastuzumab for 12 months • Shorter schedules: 9 weeks to 6 months acceptable in some patients Hormone therapy • All ER and /or PR positive cases • For premenopausal women tamoxifen and for post menopausal women tamoxifen or aromatase inhibitors are appropriate • Minimum for 5 years, if hi"
+        }
+      ],
+      "properties": {
+        "text": "adiotherapy • After breast conservation surgery • After mastectomy with node-positive disease or pathological T3/T4 Targeted therapy • All HER-2/neu positive (3+) or FISH HER-2 ampliﬁed patients should receive trastuzumab for 12 months • Shorter schedules: 9 weeks to 6 months acceptable in some patients Hormone therapy • All ER and /or PR positive cases • For premenopausal women tamoxifen and for post menopausal women tamoxifen or aromatase inhibitors are appropriate • Minimum for 5 years, if high risk of recurrence like node positive, consider for up to 10 years • If AT is used zolendronic acid or other bisphosphonates can be added MANAGEMENT OF BREAST CANCER Triple assessment (CBE, USG breast and axilla, mammography and core biopsy For axilla (clinico-radiological assessment) For breast Node -ve -ve +ve SLNB/axillary sampling ALND No ALND Neoadjuvant systemic therapy Discuss extent of",
+        "status": "extracted"
+      }
+    },
+    {
+      "id": "clinicalchunk:b2a05511a8950c7279026f10",
+      "label": "ClinicalChunk",
+      "name": "surgery MRM or Breast conservation surgery Adjuvant systemic treatment therapy +RT surgery No metastasis Yes metastasis Locally Advanced Breast Cancer Intent of treatment: curative Metastatic Breast Cancer Intent of treatment: palliative care Consider hormone therapy chemotherapy targeted therapy as clinically indicated ENHANCE AWARENESS AND EARLY DETECTION OF BREAST CANCER BY SCREENING AS PER NATIONAL PROGRAMME MULTIDISCIPLINARY CARE ABBREVIATIONS July/ 2020 Department of Health Research Ministry of Health and Family Welfare, Government of India EARLY BREAST CANCER T1, T2, N0, N1, M0 • Surgery followed by adjuvant therapy • Metastatic work-up usually not indicated ADVANCED BREAST CANCER T3, T4, any N Any T, N2, N3 Node +ve Surgery Surgery Discuss adjuvant therapy in MDT Metastatic work up: Chest X-ray, ultrasound abdomen, bone scan OR CECT thorax abdomen, bone scan OR PET-CECT whole bod",
+      "document_id": "ICMR_STW_breast-cancer_172c4b03",
+      "guideline_title": "Breast Cancer",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_breast-cancer_172c4b03",
+          "guideline_title": "Breast Cancer",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "surgery MRM or Breast conservation surgery Adjuvant systemic treatment therapy +RT surgery No metastasis Yes metastasis Locally Advanced Breast Cancer Intent of treatment: curative Metastatic Breast Cancer Intent of treatment: palliative care Consider hormone therapy chemotherapy targeted therapy as clinically indicated ENHANCE AWARENESS AND EARLY DETECTION OF BREAST CANCER BY SCREENING AS PER NATIONAL PROGRAMME MULTIDISCIPLINARY CARE ABBREVIATIONS July/ 2020 Department of Health Research Minist"
+        }
+      ],
+      "properties": {
+        "text": "surgery MRM or Breast conservation surgery Adjuvant systemic treatment therapy +RT surgery No metastasis Yes metastasis Locally Advanced Breast Cancer Intent of treatment: curative Metastatic Breast Cancer Intent of treatment: palliative care Consider hormone therapy chemotherapy targeted therapy as clinically indicated ENHANCE AWARENESS AND EARLY DETECTION OF BREAST CANCER BY SCREENING AS PER NATIONAL PROGRAMME MULTIDISCIPLINARY CARE ABBREVIATIONS July/ 2020 Department of Health Research Ministry of Health and Family Welfare, Government of India EARLY BREAST CANCER T1, T2, N0, N1, M0 • Surgery followed by adjuvant therapy • Metastatic work-up usually not indicated ADVANCED BREAST CANCER T3, T4, any N Any T, N2, N3 Node +ve Surgery Surgery Discuss adjuvant therapy in MDT Metastatic work up: Chest X-ray, ultrasound abdomen, bone scan OR CECT thorax abdomen, bone scan OR PET-CECT whole bod",
+        "status": "extracted"
+      }
+    },
+    {
+      "id": "clinicalchunk:e3ce47b67160eee0611f5b9d",
+      "label": "ClinicalChunk",
+      "name": "y Treatment of metastatic breast cancer Chemotherapy • Consider - Anthracyclines taxanes, platinum, capecitabine, cyclophosphamide, methotrexate, etc. • Sequential single agents preferred over combinations when possible Hormonal therapy • Consider - tamoxifen, aromatase inhibitors, fulvestrant, megesterol acetate, CDK 4/6 inhibitors, everolimus • Ovarian suppression indicated in premenopausal MBC patients, which can be surgical (bilateral oophorectomy) or radiotherapeutic (ovarian radiation) or medical (GnRH analogues) HER2 targeted therapy • Consider - trastuzumab, lapatinib, pertuzumab, add trastuzumab-emtansine Bone targeted therapy • All patients with bone metastases should receive a bone modifying agent (e.g zoledronic acid) 4-12 weekly Role of surgery • It is indicated only for palliation of local tumour symptoms bleeding, fungation, etc • Insert intercostal drainage tube for malig",
+      "document_id": "ICMR_STW_breast-cancer_172c4b03",
+      "guideline_title": "Breast Cancer",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_breast-cancer_172c4b03",
+          "guideline_title": "Breast Cancer",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "y Treatment of metastatic breast cancer Chemotherapy • Consider - Anthracyclines taxanes, platinum, capecitabine, cyclophosphamide, methotrexate, etc. • Sequential single agents preferred over combinations when possible Hormonal therapy • Consider - tamoxifen, aromatase inhibitors, fulvestrant, megesterol acetate, CDK 4/6 inhibitors, everolimus • Ovarian suppression indicated in premenopausal MBC patients, which can be surgical (bilateral oophorectomy) or radiotherapeutic (ovarian radiation) or "
+        }
+      ],
+      "properties": {
+        "text": "y Treatment of metastatic breast cancer Chemotherapy • Consider - Anthracyclines taxanes, platinum, capecitabine, cyclophosphamide, methotrexate, etc. • Sequential single agents preferred over combinations when possible Hormonal therapy • Consider - tamoxifen, aromatase inhibitors, fulvestrant, megesterol acetate, CDK 4/6 inhibitors, everolimus • Ovarian suppression indicated in premenopausal MBC patients, which can be surgical (bilateral oophorectomy) or radiotherapeutic (ovarian radiation) or medical (GnRH analogues) HER2 targeted therapy • Consider - trastuzumab, lapatinib, pertuzumab, add trastuzumab-emtansine Bone targeted therapy • All patients with bone metastases should receive a bone modifying agent (e.g zoledronic acid) 4-12 weekly Role of surgery • It is indicated only for palliation of local tumour symptoms bleeding, fungation, etc • Insert intercostal drainage tube for malig",
+        "status": "extracted"
+      }
+    },
+    {
+      "id": "clinicalchunk:975aa43bd361b853d060c466",
+      "label": "ClinicalChunk",
+      "name": "nant pleural effusion and chemical pleurodesis with talcum powder or bleomycin Role of radiotherapy • Most effective method for pain relief in bone metastasis • Is routinely used for brain metastasis: Hemostatic RT used for bleeding ulcer Pain control and palliative care This STW has been prepared by national experts of India with feasibility considerations for various levels of healthcare system in the country. These broad guidelines are advisory, and are based on expert opinions and available scientific evidence. There may be variations in the management of an individual patient based on his/her specific condition, as decided by the treating physician. There will be no indemnity for direct or indirect consequences. Kindly visit the website of DHR for more information: (stw.icmr.org.in) for more information. ©Department of Health Research, Ministry of Health & Family Welfare, Government o",
+      "document_id": "ICMR_STW_breast-cancer_172c4b03",
+      "guideline_title": "Breast Cancer",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_breast-cancer_172c4b03",
+          "guideline_title": "Breast Cancer",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "nant pleural effusion and chemical pleurodesis with talcum powder or bleomycin Role of radiotherapy • Most effective method for pain relief in bone metastasis • Is routinely used for brain metastasis: Hemostatic RT used for bleeding ulcer Pain control and palliative care This STW has been prepared by national experts of India with feasibility considerations for various levels of healthcare system in the country. These broad guidelines are advisory, and are based on expert opinions and available "
+        }
+      ],
+      "properties": {
+        "text": "nant pleural effusion and chemical pleurodesis with talcum powder or bleomycin Role of radiotherapy • Most effective method for pain relief in bone metastasis • Is routinely used for brain metastasis: Hemostatic RT used for bleeding ulcer Pain control and palliative care This STW has been prepared by national experts of India with feasibility considerations for various levels of healthcare system in the country. These broad guidelines are advisory, and are based on expert opinions and available scientiﬁc evidence. There may be variations in the management of an individual patient based on his/her speciﬁc condition, as decided by the treating physician. There will be no indemnity for direct or indirect consequences. Kindly visit the website of DHR for more information: (stw.icmr.org.in) for more information. ©Department of Health Research, Ministry of Health & Family Welfare, Government o",
+        "status": "extracted"
+      }
+    },
+    {
+      "id": "clinicalchunk:15701da8cb5b7504451f8387",
+      "label": "ClinicalChunk",
+      "name": "f India. Primary systemic therapy ALND: Axillary lymph node dissection CECT: Contrast-enhanced computed tomography ER/PR: Estrogen receptor/Progesterone receptor FISH: Fluorescence in situ hybridization HER2: Human epidermal growth factor receptor 2 IHC: Immunohistochemistry MBC: Metastatic breast cancer PET-CT: Positron emission tomography- computed tomography scan RT: Radiotherapy SLNB: Sentinel lymph node biopsy",
+      "document_id": "ICMR_STW_breast-cancer_172c4b03",
+      "guideline_title": "Breast Cancer",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_breast-cancer_172c4b03",
+          "guideline_title": "Breast Cancer",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "f India. Primary systemic therapy ALND: Axillary lymph node dissection CECT: Contrast-enhanced computed tomography ER/PR: Estrogen receptor/Progesterone receptor FISH: Fluorescence in situ hybridization HER2: Human epidermal growth factor receptor 2 IHC: Immunohistochemistry MBC: Metastatic breast cancer PET-CT: Positron emission tomography- computed tomography scan RT: Radiotherapy SLNB: Sentinel lymph node biopsy"
+        }
+      ],
+      "properties": {
+        "text": "f India. Primary systemic therapy ALND: Axillary lymph node dissection CECT: Contrast-enhanced computed tomography ER/PR: Estrogen receptor/Progesterone receptor FISH: Fluorescence in situ hybridization HER2: Human epidermal growth factor receptor 2 IHC: Immunohistochemistry MBC: Metastatic breast cancer PET-CT: Positron emission tomography- computed tomography scan RT: Radiotherapy SLNB: Sentinel lymph node biopsy",
+        "status": "extracted"
+      }
+    },
+    {
+      "id": "clinicalfinding:oedema",
+      "label": "ClinicalFinding",
+      "name": "oedema",
+      "document_id": "ICMR_STW_breast-cancer_172c4b03",
+      "guideline_title": "Breast Cancer",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_breast-cancer_172c4b03",
+          "guideline_title": "Breast Cancer",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "oedema), chest wall"
+        },
+        {
+          "document_id": "ICMR_STW_breast-cancer_172c4b03",
+          "guideline_title": "Breast Cancer",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "redness, edema &"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "symptom:headache",
+      "label": "Symptom",
+      "name": "headache",
+      "document_id": "ICMR_STW_breast-cancer_172c4b03",
+      "guideline_title": "Breast Cancer",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_breast-cancer_172c4b03",
+          "guideline_title": "Breast Cancer",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Distant spread - headache,"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "symptom:shortness-of-breath",
+      "label": "Symptom",
+      "name": "shortness of breath",
+      "document_id": "ICMR_STW_breast-cancer_172c4b03",
+      "guideline_title": "Breast Cancer",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_breast-cancer_172c4b03",
+          "guideline_title": "Breast Cancer",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "jaundice, dyspnoea, bone"
+        },
+        {
+          "document_id": "ICMR_STW_breast-cancer_172c4b03",
+          "guideline_title": "Breast Cancer",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "dyspnoea, pleural"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "clinicalfinding:jaundice",
+      "label": "ClinicalFinding",
+      "name": "jaundice",
+      "document_id": "ICMR_STW_breast-cancer_172c4b03",
+      "guideline_title": "Breast Cancer",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_breast-cancer_172c4b03",
+          "guideline_title": "Breast Cancer",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "jaundice, dyspnoea, bone"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "diagnostictest:ultrasonography",
+      "label": "DiagnosticTest",
+      "name": "ultrasonography",
+      "document_id": "ICMR_STW_breast-cancer_172c4b03",
+      "guideline_title": "Breast Cancer",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_breast-cancer_172c4b03",
+          "guideline_title": "Breast Cancer",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Ultrasound: breast and axilla"
+        },
+        {
+          "document_id": "ICMR_STW_breast-cancer_172c4b03",
+          "guideline_title": "Breast Cancer",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Ultrasound whole abdomen"
+        },
+        {
+          "document_id": "ICMR_STW_breast-cancer_172c4b03",
+          "guideline_title": "Breast Cancer",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Metastatic work up: Chest X-ray, ultrasound abdomen, bone"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "diagnostictest:magnetic-resonance-imaging",
+      "label": "DiagnosticTest",
+      "name": "magnetic resonance imaging",
+      "document_id": "ICMR_STW_breast-cancer_172c4b03",
+      "guideline_title": "Breast Cancer",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_breast-cancer_172c4b03",
+          "guideline_title": "Breast Cancer",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "MRI breast in selected cases"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "diagnostictest:chest-x-ray",
+      "label": "DiagnosticTest",
+      "name": "chest x-ray",
+      "document_id": "ICMR_STW_breast-cancer_172c4b03",
+      "guideline_title": "Breast Cancer",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_breast-cancer_172c4b03",
+          "guideline_title": "Breast Cancer",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Chest radiograph"
+        },
+        {
+          "document_id": "ICMR_STW_breast-cancer_172c4b03",
+          "guideline_title": "Breast Cancer",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Metastatic work up: Chest X-ray, ultrasound abdomen, bone"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "diagnostictest:computed-tomography",
+      "label": "DiagnosticTest",
+      "name": "computed tomography",
+      "document_id": "ICMR_STW_breast-cancer_172c4b03",
+      "guideline_title": "Breast Cancer",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_breast-cancer_172c4b03",
+          "guideline_title": "Breast Cancer",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "PET-CT (optional)"
+        },
+        {
+          "document_id": "ICMR_STW_breast-cancer_172c4b03",
+          "guideline_title": "Breast Cancer",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "CECT: Contrast-enhanced computed tomography"
+        },
+        {
+          "document_id": "ICMR_STW_breast-cancer_172c4b03",
+          "guideline_title": "Breast Cancer",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "PET-CT: Positron emission tomography-"
+        },
+        {
+          "document_id": "ICMR_STW_breast-cancer_172c4b03",
+          "guideline_title": "Breast Cancer",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "computed tomography scan"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "diagnostictest:biopsy",
+      "label": "DiagnosticTest",
+      "name": "biopsy",
+      "document_id": "ICMR_STW_breast-cancer_172c4b03",
+      "guideline_title": "Breast Cancer",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_breast-cancer_172c4b03",
+          "guideline_title": "Breast Cancer",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Core needle biopsy (preferred) for type, grade,"
+        },
+        {
+          "document_id": "ICMR_STW_breast-cancer_172c4b03",
+          "guideline_title": "Breast Cancer",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Perform excision biopsy for diagnosis"
+        },
+        {
+          "document_id": "ICMR_STW_breast-cancer_172c4b03",
+          "guideline_title": "Breast Cancer",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Perform FNAC or core needle biopsy before imaging."
+        },
+        {
+          "document_id": "ICMR_STW_breast-cancer_172c4b03",
+          "guideline_title": "Breast Cancer",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Triple assessment (CBE, USG breast and axilla, mammography and core biopsy"
+        },
+        {
+          "document_id": "ICMR_STW_breast-cancer_172c4b03",
+          "guideline_title": "Breast Cancer",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "SLNB: Sentinel lymph node biopsy"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "clinicalfinding:asymmetry-in",
+      "label": "ClinicalFinding",
+      "name": "Asymmetry in",
+      "document_id": "ICMR_STW_breast-cancer_172c4b03",
+      "guideline_title": "Breast Cancer",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_breast-cancer_172c4b03",
+          "guideline_title": "Breast Cancer",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "• Asymmetry in"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "clinicalfinding:breast-lump",
+      "label": "ClinicalFinding",
+      "name": "Breast lump",
+      "document_id": "ICMR_STW_breast-cancer_172c4b03",
+      "guideline_title": "Breast Cancer",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_breast-cancer_172c4b03",
+          "guideline_title": "Breast Cancer",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "• Breast lump"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "clinicalfinding:nipple-retraction-ulcer",
+      "label": "ClinicalFinding",
+      "name": "Nipple retraction/ulcer",
+      "document_id": "ICMR_STW_breast-cancer_172c4b03",
+      "guideline_title": "Breast Cancer",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_breast-cancer_172c4b03",
+          "guideline_title": "Breast Cancer",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "• Nipple retraction/ulcer"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "clinicalfinding:change-in-skin",
+      "label": "ClinicalFinding",
+      "name": "Change in skin",
+      "document_id": "ICMR_STW_breast-cancer_172c4b03",
+      "guideline_title": "Breast Cancer",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_breast-cancer_172c4b03",
+          "guideline_title": "Breast Cancer",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "• Change in skin -"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "clinicalfinding:fixity-to-underlying",
+      "label": "ClinicalFinding",
+      "name": "Fixity to underlying",
+      "document_id": "ICMR_STW_breast-cancer_172c4b03",
+      "guideline_title": "Breast Cancer",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_breast-cancer_172c4b03",
+          "guideline_title": "Breast Cancer",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "• Fixity to underlying"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "clinicalfinding:lymph-node-s-in-axilla",
+      "label": "ClinicalFinding",
+      "name": "lymph node(s) in axilla",
+      "document_id": "ICMR_STW_breast-cancer_172c4b03",
+      "guideline_title": "Breast Cancer",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_breast-cancer_172c4b03",
+          "guideline_title": "Breast Cancer",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "• lymph node(s) in axilla"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "clinicalfinding:enlarged-liver",
+      "label": "ClinicalFinding",
+      "name": "Enlarged liver",
+      "document_id": "ICMR_STW_breast-cancer_172c4b03",
+      "guideline_title": "Breast Cancer",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_breast-cancer_172c4b03",
+          "guideline_title": "Breast Cancer",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "• Enlarged liver, ascites,"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "clinicalfinding:ascites",
+      "label": "ClinicalFinding",
+      "name": "ascites",
+      "document_id": "ICMR_STW_breast-cancer_172c4b03",
+      "guideline_title": "Breast Cancer",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_breast-cancer_172c4b03",
+          "guideline_title": "Breast Cancer",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "• Enlarged liver, ascites,"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "disease:breast-cancer",
+      "label": "Disease",
+      "name": "breast cancer",
+      "document_id": "ICMR_STW_breast-cancer_172c4b03",
+      "guideline_title": "Breast Cancer",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_breast-cancer_172c4b03",
+          "guideline_title": "Breast Cancer",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Locally Advanced Breast Cancer"
+        },
+        {
+          "document_id": "ICMR_STW_breast-cancer_172c4b03",
+          "guideline_title": "Breast Cancer",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Metastatic Breast Cancer"
+        },
+        {
+          "document_id": "ICMR_STW_breast-cancer_172c4b03",
+          "guideline_title": "Breast Cancer",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "breast cancer"
+        },
+        {
+          "document_id": "ICMR_STW_breast-cancer_172c4b03",
+          "guideline_title": "Breast Cancer",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "MBC: Metastatic breast cancer"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "medication:cyclophosphamide",
+      "label": "Medication",
+      "name": "cyclophosphamide",
+      "document_id": "ICMR_STW_breast-cancer_172c4b03",
+      "guideline_title": "Breast Cancer",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_breast-cancer_172c4b03",
+          "guideline_title": "Breast Cancer",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "cyclophosphamide,"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "medication:methotrexate",
+      "label": "Medication",
+      "name": "methotrexate",
+      "document_id": "ICMR_STW_breast-cancer_172c4b03",
+      "guideline_title": "Breast Cancer",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_breast-cancer_172c4b03",
+          "guideline_title": "Breast Cancer",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "methotrexate, etc."
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "symptom:bleeding",
+      "label": "Symptom",
+      "name": "bleeding",
+      "document_id": "ICMR_STW_breast-cancer_172c4b03",
+      "guideline_title": "Breast Cancer",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_breast-cancer_172c4b03",
+          "guideline_title": "Breast Cancer",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "bleeding, fungation, etc"
+        },
+        {
+          "document_id": "ICMR_STW_breast-cancer_172c4b03",
+          "guideline_title": "Breast Cancer",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "bleeding ulcer"
+        }
+      ],
+      "properties": {}
+    }
+  ],
+  "relationships": [
+    {
+      "id": "1923bf3d1da32c324efb46ff7b195c608b849699e78b99f26befbf57e60c1b90",
+      "type": "PUBLISHED_BY",
+      "source_id": "guideline:breast-cancer",
+      "source_label": "Guideline",
+      "target_id": "organization:department-of-health-research",
+      "target_label": "Organization",
+      "document_id": "ICMR_STW_breast-cancer_172c4b03",
+      "guideline_title": "Breast Cancer",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_breast-cancer_172c4b03",
+        "guideline_title": "Breast Cancer",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Department of Health Research"
+      },
+      "source_text": "Department of Health Research"
+    },
+    {
+      "id": "5218611d6a4297b745fff9d7f260fa0e15fc0ca8e88b537da1c9c99b75e2a125",
+      "type": "PART_OF_GUIDELINE",
+      "source_id": "workflow:for",
+      "source_label": "Workflow",
+      "target_id": "guideline:breast-cancer",
+      "target_label": "Guideline",
+      "document_id": "ICMR_STW_breast-cancer_172c4b03",
+      "guideline_title": "Breast Cancer",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_breast-cancer_172c4b03",
+        "guideline_title": "Breast Cancer",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "for"
+      },
+      "source_text": "for"
+    },
+    {
+      "id": "779aaad43b771c7b4753b97223a2031bac8a8c6fee4ba3867198014f88d45d91",
+      "type": "MENTIONS",
+      "source_id": "workflow:for",
+      "source_label": "Workflow",
+      "target_id": "disease:for",
+      "target_label": "Disease",
+      "document_id": "ICMR_STW_breast-cancer_172c4b03",
+      "guideline_title": "Breast Cancer",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_breast-cancer_172c4b03",
+        "guideline_title": "Breast Cancer",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "for"
+      },
+      "source_text": "for"
+    },
+    {
+      "id": "fcf839db6bdb28e6df81fe938edafa37918b9a1b5d8001449ca747b4509c2fb0",
+      "type": "HAS_SECTION",
+      "source_id": "workflow:for",
+      "source_label": "Workflow",
+      "target_id": "section:for-symptoms",
+      "target_label": "Section",
+      "document_id": "ICMR_STW_breast-cancer_172c4b03",
+      "guideline_title": "Breast Cancer",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_breast-cancer_172c4b03",
+        "guideline_title": "Breast Cancer",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "SYMPTOMS"
+      },
+      "source_text": "SYMPTOMS"
+    },
+    {
+      "id": "033d4dfbb9cb0181015c6f85d79ebb9d3727cfe064e523e4b0a74731698e62db",
+      "type": "HAS_SECTION",
+      "source_id": "workflow:for",
+      "source_label": "Workflow",
+      "target_id": "section:for-clinical-findings",
+      "target_label": "Section",
+      "document_id": "ICMR_STW_breast-cancer_172c4b03",
+      "guideline_title": "Breast Cancer",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_breast-cancer_172c4b03",
+        "guideline_title": "Breast Cancer",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "SIGNS"
+      },
+      "source_text": "SIGNS"
+    },
+    {
+      "id": "3dec996e4c896bda60283cb2db6c6ccd59c9d3a6bd3edb7475b9de7dca18147c",
+      "type": "HAS_CHUNK",
+      "source_id": "workflow:for",
+      "source_label": "Workflow",
+      "target_id": "clinicalchunk:ef32ce89fbcb0a4296db4d73",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_breast-cancer_172c4b03",
+      "guideline_title": "Breast Cancer",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_breast-cancer_172c4b03",
+        "guideline_title": "Breast Cancer",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Standard Treatment Workﬂow (STW) for BREAST CANCER ICD-10-C 50 WORK UP OF A PATIENT WITH SUSPECTED BREAST CANCER- TRIPLE ASSESSMENT KEEP A HIGH THRESHOLD FOR INVASIVE PROCEDURES SYMPTOMS A. Asymmetry of breast or nipple areola or axilla B. Breast lump, bulge, blood vessels prominent C. Colour change of skin or nipple areola D. Deformed breast / nipple areola (nipple retraction), dimpling of skin, Discharge from nipple, Direct spread-skin (satellite nodule, ulcer, skin oedema), chest wall Distant"
+      },
+      "source_text": "Standard Treatment Workﬂow (STW) for BREAST CANCER ICD-10-C 50 WORK UP OF A PATIENT WITH SUSPECTED BREAST CANCER- TRIPLE ASSESSMENT KEEP A HIGH THRESHOLD FOR INVASIVE PROCEDURES SYMPTOMS A. Asymmetry of breast or nipple areola or axilla B. Breast lump, bulge, blood vessels prominent C. Colour change of skin or nipple areola D. Deformed breast / nipple areola (nipple retraction), dimpling of skin, Discharge from nipple, Direct spread-skin (satellite nodule, ulcer, skin oedema), chest wall Distant"
+    },
+    {
+      "id": "c2a3e2dd1477961f8e44d2350c9927203ff2e9b148c7d3b0cae0033963037bf5",
+      "type": "HAS_CHUNK",
+      "source_id": "section:for-symptoms",
+      "source_label": "Section",
+      "target_id": "clinicalchunk:ef32ce89fbcb0a4296db4d73",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_breast-cancer_172c4b03",
+      "guideline_title": "Breast Cancer",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_breast-cancer_172c4b03",
+        "guideline_title": "Breast Cancer",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Standard Treatment Workﬂow (STW) for BREAST CANCER ICD-10-C 50 WORK UP OF A PATIENT WITH SUSPECTED BREAST CANCER- TRIPLE ASSESSMENT KEEP A HIGH THRESHOLD FOR INVASIVE PROCEDURES SYMPTOMS A. Asymmetry of breast or nipple areola or axilla B. Breast lump, bulge, blood vessels prominent C. Colour change of skin or nipple areola D. Deformed breast / nipple areola (nipple retraction), dimpling of skin, Discharge from nipple, Direct spread-skin (satellite nodule, ulcer, skin oedema), chest wall Distant"
+      },
+      "source_text": "Standard Treatment Workﬂow (STW) for BREAST CANCER ICD-10-C 50 WORK UP OF A PATIENT WITH SUSPECTED BREAST CANCER- TRIPLE ASSESSMENT KEEP A HIGH THRESHOLD FOR INVASIVE PROCEDURES SYMPTOMS A. Asymmetry of breast or nipple areola or axilla B. Breast lump, bulge, blood vessels prominent C. Colour change of skin or nipple areola D. Deformed breast / nipple areola (nipple retraction), dimpling of skin, Discharge from nipple, Direct spread-skin (satellite nodule, ulcer, skin oedema), chest wall Distant"
+    },
+    {
+      "id": "1787123621a2d6aecd50f055ea39ca400abf5c72d95bced22cf02fb7588dd6d4",
+      "type": "HAS_CHUNK",
+      "source_id": "section:for-symptoms",
+      "source_label": "Section",
+      "target_id": "clinicalchunk:106bf7a4a082885c45118fb1",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_breast-cancer_172c4b03",
+      "guideline_title": "Breast Cancer",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_breast-cancer_172c4b03",
+        "guideline_title": "Breast Cancer",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "dle biopsy (preferred) for type, grade, ER, PR, HER2/neu, Ki-67 • FISH test if HER-2/neu on IHC-2+/ equivocal DO NOT • Ignore any lump or changes in breast & nipple areola complex • Perform excision biopsy for diagnosis • Perform FNAC or core needle biopsy before imaging. Evaluation and management by multidisciplinary team (MDT) of oncology experts SIGNS A Breast changes • Asymmetry in shape/size of breast or nipple areola complex • Breast lump • Nipple retraction/ulcer • Change in skin - pucker"
+      },
+      "source_text": "dle biopsy (preferred) for type, grade, ER, PR, HER2/neu, Ki-67 • FISH test if HER-2/neu on IHC-2+/ equivocal DO NOT • Ignore any lump or changes in breast & nipple areola complex • Perform excision biopsy for diagnosis • Perform FNAC or core needle biopsy before imaging. Evaluation and management by multidisciplinary team (MDT) of oncology experts SIGNS A Breast changes • Asymmetry in shape/size of breast or nipple areola complex • Breast lump • Nipple retraction/ulcer • Change in skin - pucker"
+    },
+    {
+      "id": "0baa4f28d8559993f7e9c67d16922899bdea75c1cdf44a5ba06879be38fd363f",
+      "type": "HAS_CHUNK",
+      "source_id": "section:for-clinical-findings",
+      "source_label": "Section",
+      "target_id": "clinicalchunk:106bf7a4a082885c45118fb1",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_breast-cancer_172c4b03",
+      "guideline_title": "Breast Cancer",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_breast-cancer_172c4b03",
+        "guideline_title": "Breast Cancer",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "dle biopsy (preferred) for type, grade, ER, PR, HER2/neu, Ki-67 • FISH test if HER-2/neu on IHC-2+/ equivocal DO NOT • Ignore any lump or changes in breast & nipple areola complex • Perform excision biopsy for diagnosis • Perform FNAC or core needle biopsy before imaging. Evaluation and management by multidisciplinary team (MDT) of oncology experts SIGNS A Breast changes • Asymmetry in shape/size of breast or nipple areola complex • Breast lump • Nipple retraction/ulcer • Change in skin - pucker"
+      },
+      "source_text": "dle biopsy (preferred) for type, grade, ER, PR, HER2/neu, Ki-67 • FISH test if HER-2/neu on IHC-2+/ equivocal DO NOT • Ignore any lump or changes in breast & nipple areola complex • Perform excision biopsy for diagnosis • Perform FNAC or core needle biopsy before imaging. Evaluation and management by multidisciplinary team (MDT) of oncology experts SIGNS A Breast changes • Asymmetry in shape/size of breast or nipple areola complex • Breast lump • Nipple retraction/ulcer • Change in skin - pucker"
+    },
+    {
+      "id": "d678a56ee823a55b64febd202bebe84c57b7cf644130e64d7c1d495b3591803d",
+      "type": "HAS_CHUNK",
+      "source_id": "section:for-clinical-findings",
+      "source_label": "Section",
+      "target_id": "clinicalchunk:3cb33ba58bce84ff4851af25",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_breast-cancer_172c4b03",
+      "guideline_title": "Breast Cancer",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_breast-cancer_172c4b03",
+        "guideline_title": "Breast Cancer",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "adiotherapy • After breast conservation surgery • After mastectomy with node-positive disease or pathological T3/T4 Targeted therapy • All HER-2/neu positive (3+) or FISH HER-2 ampliﬁed patients should receive trastuzumab for 12 months • Shorter schedules: 9 weeks to 6 months acceptable in some patients Hormone therapy • All ER and /or PR positive cases • For premenopausal women tamoxifen and for post menopausal women tamoxifen or aromatase inhibitors are appropriate • Minimum for 5 years, if hi"
+      },
+      "source_text": "adiotherapy • After breast conservation surgery • After mastectomy with node-positive disease or pathological T3/T4 Targeted therapy • All HER-2/neu positive (3+) or FISH HER-2 ampliﬁed patients should receive trastuzumab for 12 months • Shorter schedules: 9 weeks to 6 months acceptable in some patients Hormone therapy • All ER and /or PR positive cases • For premenopausal women tamoxifen and for post menopausal women tamoxifen or aromatase inhibitors are appropriate • Minimum for 5 years, if hi"
+    },
+    {
+      "id": "90c4a392d3e7c86b937716fca7ef72b28adfd6503e3deea809960dc0b9d48def",
+      "type": "HAS_CHUNK",
+      "source_id": "section:for-clinical-findings",
+      "source_label": "Section",
+      "target_id": "clinicalchunk:b2a05511a8950c7279026f10",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_breast-cancer_172c4b03",
+      "guideline_title": "Breast Cancer",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_breast-cancer_172c4b03",
+        "guideline_title": "Breast Cancer",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "surgery MRM or Breast conservation surgery Adjuvant systemic treatment therapy +RT surgery No metastasis Yes metastasis Locally Advanced Breast Cancer Intent of treatment: curative Metastatic Breast Cancer Intent of treatment: palliative care Consider hormone therapy chemotherapy targeted therapy as clinically indicated ENHANCE AWARENESS AND EARLY DETECTION OF BREAST CANCER BY SCREENING AS PER NATIONAL PROGRAMME MULTIDISCIPLINARY CARE ABBREVIATIONS July/ 2020 Department of Health Research Minist"
+      },
+      "source_text": "surgery MRM or Breast conservation surgery Adjuvant systemic treatment therapy +RT surgery No metastasis Yes metastasis Locally Advanced Breast Cancer Intent of treatment: curative Metastatic Breast Cancer Intent of treatment: palliative care Consider hormone therapy chemotherapy targeted therapy as clinically indicated ENHANCE AWARENESS AND EARLY DETECTION OF BREAST CANCER BY SCREENING AS PER NATIONAL PROGRAMME MULTIDISCIPLINARY CARE ABBREVIATIONS July/ 2020 Department of Health Research Minist"
+    },
+    {
+      "id": "b273f71ceb0e3883fb97f3689d6b798bc43f9c35d68396b55b749114971c46ac",
+      "type": "HAS_CHUNK",
+      "source_id": "section:for-clinical-findings",
+      "source_label": "Section",
+      "target_id": "clinicalchunk:e3ce47b67160eee0611f5b9d",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_breast-cancer_172c4b03",
+      "guideline_title": "Breast Cancer",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_breast-cancer_172c4b03",
+        "guideline_title": "Breast Cancer",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "y Treatment of metastatic breast cancer Chemotherapy • Consider - Anthracyclines taxanes, platinum, capecitabine, cyclophosphamide, methotrexate, etc. • Sequential single agents preferred over combinations when possible Hormonal therapy • Consider - tamoxifen, aromatase inhibitors, fulvestrant, megesterol acetate, CDK 4/6 inhibitors, everolimus • Ovarian suppression indicated in premenopausal MBC patients, which can be surgical (bilateral oophorectomy) or radiotherapeutic (ovarian radiation) or "
+      },
+      "source_text": "y Treatment of metastatic breast cancer Chemotherapy • Consider - Anthracyclines taxanes, platinum, capecitabine, cyclophosphamide, methotrexate, etc. • Sequential single agents preferred over combinations when possible Hormonal therapy • Consider - tamoxifen, aromatase inhibitors, fulvestrant, megesterol acetate, CDK 4/6 inhibitors, everolimus • Ovarian suppression indicated in premenopausal MBC patients, which can be surgical (bilateral oophorectomy) or radiotherapeutic (ovarian radiation) or "
+    },
+    {
+      "id": "07e80ce585be5ab0ccc6423d4b6734246aef7d27a3e77fdb1fd7afc0aeb9c79c",
+      "type": "HAS_CHUNK",
+      "source_id": "section:for-clinical-findings",
+      "source_label": "Section",
+      "target_id": "clinicalchunk:975aa43bd361b853d060c466",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_breast-cancer_172c4b03",
+      "guideline_title": "Breast Cancer",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_breast-cancer_172c4b03",
+        "guideline_title": "Breast Cancer",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "nant pleural effusion and chemical pleurodesis with talcum powder or bleomycin Role of radiotherapy • Most effective method for pain relief in bone metastasis • Is routinely used for brain metastasis: Hemostatic RT used for bleeding ulcer Pain control and palliative care This STW has been prepared by national experts of India with feasibility considerations for various levels of healthcare system in the country. These broad guidelines are advisory, and are based on expert opinions and available "
+      },
+      "source_text": "nant pleural effusion and chemical pleurodesis with talcum powder or bleomycin Role of radiotherapy • Most effective method for pain relief in bone metastasis • Is routinely used for brain metastasis: Hemostatic RT used for bleeding ulcer Pain control and palliative care This STW has been prepared by national experts of India with feasibility considerations for various levels of healthcare system in the country. These broad guidelines are advisory, and are based on expert opinions and available "
+    },
+    {
+      "id": "c1abeeb3444d5d01db7a07306b015a9bcd1bfbc6e6fd3436d84f5d9c090ef2f4",
+      "type": "HAS_CHUNK",
+      "source_id": "section:for-clinical-findings",
+      "source_label": "Section",
+      "target_id": "clinicalchunk:15701da8cb5b7504451f8387",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_breast-cancer_172c4b03",
+      "guideline_title": "Breast Cancer",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_breast-cancer_172c4b03",
+        "guideline_title": "Breast Cancer",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "f India. Primary systemic therapy ALND: Axillary lymph node dissection CECT: Contrast-enhanced computed tomography ER/PR: Estrogen receptor/Progesterone receptor FISH: Fluorescence in situ hybridization HER2: Human epidermal growth factor receptor 2 IHC: Immunohistochemistry MBC: Metastatic breast cancer PET-CT: Positron emission tomography- computed tomography scan RT: Radiotherapy SLNB: Sentinel lymph node biopsy"
+      },
+      "source_text": "f India. Primary systemic therapy ALND: Axillary lymph node dissection CECT: Contrast-enhanced computed tomography ER/PR: Estrogen receptor/Progesterone receptor FISH: Fluorescence in situ hybridization HER2: Human epidermal growth factor receptor 2 IHC: Immunohistochemistry MBC: Metastatic breast cancer PET-CT: Positron emission tomography- computed tomography scan RT: Radiotherapy SLNB: Sentinel lymph node biopsy"
+    },
+    {
+      "id": "df0d09dc9d40711f1f1983ffe5dd0671ebb52c9897926dadd0d7235c1262b03f",
+      "type": "SUPPORTED_BY",
+      "source_id": "clinicalfinding:oedema",
+      "source_label": "ClinicalFinding",
+      "target_id": "clinicalchunk:ef32ce89fbcb0a4296db4d73",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_breast-cancer_172c4b03",
+      "guideline_title": "Breast Cancer",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_breast-cancer_172c4b03",
+        "guideline_title": "Breast Cancer",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "oedema), chest wall"
+      },
+      "source_text": "oedema), chest wall"
+    },
+    {
+      "id": "fab2f9424b84a6573335b6719c8d4242e79aef430cbdfebd4e8dc6e8effcbc81",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:ef32ce89fbcb0a4296db4d73",
+      "source_label": "ClinicalChunk",
+      "target_id": "clinicalfinding:oedema",
+      "target_label": "ClinicalFinding",
+      "document_id": "ICMR_STW_breast-cancer_172c4b03",
+      "guideline_title": "Breast Cancer",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_breast-cancer_172c4b03",
+        "guideline_title": "Breast Cancer",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "oedema), chest wall"
+      },
+      "source_text": "oedema), chest wall"
+    },
+    {
+      "id": "5916659287291064fa582256d7ad13707b999076907b5b38f1908082207136dc",
+      "type": "HAS_FINDING",
+      "source_id": "disease:for",
+      "source_label": "Disease",
+      "target_id": "clinicalfinding:oedema",
+      "target_label": "ClinicalFinding",
+      "document_id": "ICMR_STW_breast-cancer_172c4b03",
+      "guideline_title": "Breast Cancer",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_breast-cancer_172c4b03",
+        "guideline_title": "Breast Cancer",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "oedema), chest wall"
+      },
+      "source_text": "oedema), chest wall"
+    },
+    {
+      "id": "ff977458fd5054e9ae236393c9a3b7c6cebdeb3dfb8f08f92e4aaaf12447dde1",
+      "type": "SUPPORTED_BY",
+      "source_id": "symptom:headache",
+      "source_label": "Symptom",
+      "target_id": "clinicalchunk:ef32ce89fbcb0a4296db4d73",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_breast-cancer_172c4b03",
+      "guideline_title": "Breast Cancer",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_breast-cancer_172c4b03",
+        "guideline_title": "Breast Cancer",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Distant spread - headache,"
+      },
+      "source_text": "Distant spread - headache,"
+    },
+    {
+      "id": "85cbc37510d55528853219a35a945a5b6f4ffbb2ed434d9ce32ff52f56764195",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:ef32ce89fbcb0a4296db4d73",
+      "source_label": "ClinicalChunk",
+      "target_id": "symptom:headache",
+      "target_label": "Symptom",
+      "document_id": "ICMR_STW_breast-cancer_172c4b03",
+      "guideline_title": "Breast Cancer",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_breast-cancer_172c4b03",
+        "guideline_title": "Breast Cancer",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Distant spread - headache,"
+      },
+      "source_text": "Distant spread - headache,"
+    },
+    {
+      "id": "f697073c8e372aed8de7581aca161358501e6ac4b2531cfeb16feb22ca7ba52b",
+      "type": "HAS_SYMPTOM",
+      "source_id": "disease:for",
+      "source_label": "Disease",
+      "target_id": "symptom:headache",
+      "target_label": "Symptom",
+      "document_id": "ICMR_STW_breast-cancer_172c4b03",
+      "guideline_title": "Breast Cancer",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_breast-cancer_172c4b03",
+        "guideline_title": "Breast Cancer",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Distant spread - headache,"
+      },
+      "source_text": "Distant spread - headache,"
+    },
+    {
+      "id": "f77a70443d8b8a4f777b76db3dda877ba1ec47df45924a329101dec1cbc84092",
+      "type": "SUPPORTED_BY",
+      "source_id": "symptom:shortness-of-breath",
+      "source_label": "Symptom",
+      "target_id": "clinicalchunk:ef32ce89fbcb0a4296db4d73",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_breast-cancer_172c4b03",
+      "guideline_title": "Breast Cancer",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_breast-cancer_172c4b03",
+        "guideline_title": "Breast Cancer",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "jaundice, dyspnoea, bone"
+      },
+      "source_text": "jaundice, dyspnoea, bone"
+    },
+    {
+      "id": "9362c17ce5330ce5b884264ef8730f5c1abe48cdb40aeb84f65af4aeb0d2eef9",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:ef32ce89fbcb0a4296db4d73",
+      "source_label": "ClinicalChunk",
+      "target_id": "symptom:shortness-of-breath",
+      "target_label": "Symptom",
+      "document_id": "ICMR_STW_breast-cancer_172c4b03",
+      "guideline_title": "Breast Cancer",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_breast-cancer_172c4b03",
+        "guideline_title": "Breast Cancer",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "jaundice, dyspnoea, bone"
+      },
+      "source_text": "jaundice, dyspnoea, bone"
+    },
+    {
+      "id": "025257d418a908bb9041f05e6f2ddd3854aee05f6dc1bf7b48eaf37f058d2494",
+      "type": "HAS_SYMPTOM",
+      "source_id": "disease:for",
+      "source_label": "Disease",
+      "target_id": "symptom:shortness-of-breath",
+      "target_label": "Symptom",
+      "document_id": "ICMR_STW_breast-cancer_172c4b03",
+      "guideline_title": "Breast Cancer",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_breast-cancer_172c4b03",
+        "guideline_title": "Breast Cancer",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "jaundice, dyspnoea, bone"
+      },
+      "source_text": "jaundice, dyspnoea, bone"
+    },
+    {
+      "id": "2090a6259357db10067b1d2e5b9b06956ffad0571a312439ae8b76f0cc03f0d8",
+      "type": "SUPPORTED_BY",
+      "source_id": "clinicalfinding:jaundice",
+      "source_label": "ClinicalFinding",
+      "target_id": "clinicalchunk:ef32ce89fbcb0a4296db4d73",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_breast-cancer_172c4b03",
+      "guideline_title": "Breast Cancer",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_breast-cancer_172c4b03",
+        "guideline_title": "Breast Cancer",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "jaundice, dyspnoea, bone"
+      },
+      "source_text": "jaundice, dyspnoea, bone"
+    },
+    {
+      "id": "4bc27f32bf46037964cc6de05054602234ac8f81f16db23ab221e66f1d555b0e",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:ef32ce89fbcb0a4296db4d73",
+      "source_label": "ClinicalChunk",
+      "target_id": "clinicalfinding:jaundice",
+      "target_label": "ClinicalFinding",
+      "document_id": "ICMR_STW_breast-cancer_172c4b03",
+      "guideline_title": "Breast Cancer",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_breast-cancer_172c4b03",
+        "guideline_title": "Breast Cancer",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "jaundice, dyspnoea, bone"
+      },
+      "source_text": "jaundice, dyspnoea, bone"
+    },
+    {
+      "id": "17c92e7cee9040f23fb9a1a91e74b83055de9340d2d2154cb3602c258c68c495",
+      "type": "HAS_FINDING",
+      "source_id": "disease:for",
+      "source_label": "Disease",
+      "target_id": "clinicalfinding:jaundice",
+      "target_label": "ClinicalFinding",
+      "document_id": "ICMR_STW_breast-cancer_172c4b03",
+      "guideline_title": "Breast Cancer",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_breast-cancer_172c4b03",
+        "guideline_title": "Breast Cancer",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "jaundice, dyspnoea, bone"
+      },
+      "source_text": "jaundice, dyspnoea, bone"
+    },
+    {
+      "id": "90eebf006099601ab44870c95d084e582e03be967be8f8e521813d81ad691f79",
+      "type": "SUPPORTED_BY",
+      "source_id": "diagnostictest:ultrasonography",
+      "source_label": "DiagnosticTest",
+      "target_id": "clinicalchunk:ef32ce89fbcb0a4296db4d73",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_breast-cancer_172c4b03",
+      "guideline_title": "Breast Cancer",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_breast-cancer_172c4b03",
+        "guideline_title": "Breast Cancer",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Ultrasound: breast and axilla"
+      },
+      "source_text": "Ultrasound: breast and axilla"
+    },
+    {
+      "id": "bc51a19eef25a115095fb5693b113a6572d241a84d66853e6355a7fd3553945b",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:ef32ce89fbcb0a4296db4d73",
+      "source_label": "ClinicalChunk",
+      "target_id": "diagnostictest:ultrasonography",
+      "target_label": "DiagnosticTest",
+      "document_id": "ICMR_STW_breast-cancer_172c4b03",
+      "guideline_title": "Breast Cancer",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_breast-cancer_172c4b03",
+        "guideline_title": "Breast Cancer",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Ultrasound: breast and axilla"
+      },
+      "source_text": "Ultrasound: breast and axilla"
+    },
+    {
+      "id": "4adba1310cc46bbeeed3a3b202119b1e06d48b3217329bf49bb0d4308c6a40d5",
+      "type": "REQUIRES_TEST",
+      "source_id": "disease:for",
+      "source_label": "Disease",
+      "target_id": "diagnostictest:ultrasonography",
+      "target_label": "DiagnosticTest",
+      "document_id": "ICMR_STW_breast-cancer_172c4b03",
+      "guideline_title": "Breast Cancer",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_breast-cancer_172c4b03",
+        "guideline_title": "Breast Cancer",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Ultrasound: breast and axilla"
+      },
+      "source_text": "Ultrasound: breast and axilla"
+    },
+    {
+      "id": "b50bd103c1a2ac63b2d82061d3e36bb2e71f932f00b0b478b210d5d3cdbee894",
+      "type": "SUPPORTED_BY",
+      "source_id": "diagnostictest:magnetic-resonance-imaging",
+      "source_label": "DiagnosticTest",
+      "target_id": "clinicalchunk:ef32ce89fbcb0a4296db4d73",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_breast-cancer_172c4b03",
+      "guideline_title": "Breast Cancer",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_breast-cancer_172c4b03",
+        "guideline_title": "Breast Cancer",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "MRI breast in selected cases"
+      },
+      "source_text": "MRI breast in selected cases"
+    },
+    {
+      "id": "951c9fe3c48c1e01b992b8986646bb150320f617a4b0673b1f21548a7e8c986c",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:ef32ce89fbcb0a4296db4d73",
+      "source_label": "ClinicalChunk",
+      "target_id": "diagnostictest:magnetic-resonance-imaging",
+      "target_label": "DiagnosticTest",
+      "document_id": "ICMR_STW_breast-cancer_172c4b03",
+      "guideline_title": "Breast Cancer",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_breast-cancer_172c4b03",
+        "guideline_title": "Breast Cancer",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "MRI breast in selected cases"
+      },
+      "source_text": "MRI breast in selected cases"
+    },
+    {
+      "id": "397a88776d52614bf570c1ed9a3dc2383448790d65554de33dd675a8ef7ad761",
+      "type": "REQUIRES_TEST",
+      "source_id": "disease:for",
+      "source_label": "Disease",
+      "target_id": "diagnostictest:magnetic-resonance-imaging",
+      "target_label": "DiagnosticTest",
+      "document_id": "ICMR_STW_breast-cancer_172c4b03",
+      "guideline_title": "Breast Cancer",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_breast-cancer_172c4b03",
+        "guideline_title": "Breast Cancer",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "MRI breast in selected cases"
+      },
+      "source_text": "MRI breast in selected cases"
+    },
+    {
+      "id": "d7d468e8d9299c96f069482abe0809dca9e03c8f230d2b4ca4a106483c0b8de7",
+      "type": "SUPPORTED_BY",
+      "source_id": "diagnostictest:chest-x-ray",
+      "source_label": "DiagnosticTest",
+      "target_id": "clinicalchunk:ef32ce89fbcb0a4296db4d73",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_breast-cancer_172c4b03",
+      "guideline_title": "Breast Cancer",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_breast-cancer_172c4b03",
+        "guideline_title": "Breast Cancer",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Chest radiograph"
+      },
+      "source_text": "Chest radiograph"
+    },
+    {
+      "id": "ff9f6cc631fd2d517803941ef98612682a7082851c1a4096b0e264da8de37e0a",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:ef32ce89fbcb0a4296db4d73",
+      "source_label": "ClinicalChunk",
+      "target_id": "diagnostictest:chest-x-ray",
+      "target_label": "DiagnosticTest",
+      "document_id": "ICMR_STW_breast-cancer_172c4b03",
+      "guideline_title": "Breast Cancer",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_breast-cancer_172c4b03",
+        "guideline_title": "Breast Cancer",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Chest radiograph"
+      },
+      "source_text": "Chest radiograph"
+    },
+    {
+      "id": "0b7b408b4512cc93e6124401ba912c295efac0fac846e2a68bcb21a011e402d9",
+      "type": "REQUIRES_TEST",
+      "source_id": "disease:for",
+      "source_label": "Disease",
+      "target_id": "diagnostictest:chest-x-ray",
+      "target_label": "DiagnosticTest",
+      "document_id": "ICMR_STW_breast-cancer_172c4b03",
+      "guideline_title": "Breast Cancer",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_breast-cancer_172c4b03",
+        "guideline_title": "Breast Cancer",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Chest radiograph"
+      },
+      "source_text": "Chest radiograph"
+    },
+    {
+      "id": "e4df29cd4f5568d94c8fe11f8f58c5f73668a15fe9ba5ead2935936a73b5aa42",
+      "type": "SUPPORTED_BY",
+      "source_id": "diagnostictest:computed-tomography",
+      "source_label": "DiagnosticTest",
+      "target_id": "clinicalchunk:ef32ce89fbcb0a4296db4d73",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_breast-cancer_172c4b03",
+      "guideline_title": "Breast Cancer",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_breast-cancer_172c4b03",
+        "guideline_title": "Breast Cancer",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "PET-CT (optional)"
+      },
+      "source_text": "PET-CT (optional)"
+    },
+    {
+      "id": "50fd0908a3938502d0b0253425f8a47a6f0af7eb31f539d69bbbdf92166c93b2",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:ef32ce89fbcb0a4296db4d73",
+      "source_label": "ClinicalChunk",
+      "target_id": "diagnostictest:computed-tomography",
+      "target_label": "DiagnosticTest",
+      "document_id": "ICMR_STW_breast-cancer_172c4b03",
+      "guideline_title": "Breast Cancer",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_breast-cancer_172c4b03",
+        "guideline_title": "Breast Cancer",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "PET-CT (optional)"
+      },
+      "source_text": "PET-CT (optional)"
+    },
+    {
+      "id": "18b739c0095b63cec68ba233fbd6c1c9bd5ade20158c4ae3670a67fe707e2bc8",
+      "type": "REQUIRES_TEST",
+      "source_id": "disease:for",
+      "source_label": "Disease",
+      "target_id": "diagnostictest:computed-tomography",
+      "target_label": "DiagnosticTest",
+      "document_id": "ICMR_STW_breast-cancer_172c4b03",
+      "guideline_title": "Breast Cancer",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_breast-cancer_172c4b03",
+        "guideline_title": "Breast Cancer",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "PET-CT (optional)"
+      },
+      "source_text": "PET-CT (optional)"
+    },
+    {
+      "id": "6f53457221f4d8f1b23e9ce7fc6572ad215b9edb7a05d74aa4da734d067a2522",
+      "type": "SUPPORTED_BY",
+      "source_id": "diagnostictest:biopsy",
+      "source_label": "DiagnosticTest",
+      "target_id": "clinicalchunk:ef32ce89fbcb0a4296db4d73",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_breast-cancer_172c4b03",
+      "guideline_title": "Breast Cancer",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_breast-cancer_172c4b03",
+        "guideline_title": "Breast Cancer",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Core needle biopsy (preferred) for type, grade,"
+      },
+      "source_text": "Core needle biopsy (preferred) for type, grade,"
+    },
+    {
+      "id": "4d411feb6c62eb3aacfc1f6f4a5dc33d33972f8489ec6456237f8a9974625c78",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:ef32ce89fbcb0a4296db4d73",
+      "source_label": "ClinicalChunk",
+      "target_id": "diagnostictest:biopsy",
+      "target_label": "DiagnosticTest",
+      "document_id": "ICMR_STW_breast-cancer_172c4b03",
+      "guideline_title": "Breast Cancer",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_breast-cancer_172c4b03",
+        "guideline_title": "Breast Cancer",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Core needle biopsy (preferred) for type, grade,"
+      },
+      "source_text": "Core needle biopsy (preferred) for type, grade,"
+    },
+    {
+      "id": "7af11fe836a0b92fa8e3dbffc1e423ed8d8f9f0c3de341db303d924b8cfc3f85",
+      "type": "REQUIRES_TEST",
+      "source_id": "disease:for",
+      "source_label": "Disease",
+      "target_id": "diagnostictest:biopsy",
+      "target_label": "DiagnosticTest",
+      "document_id": "ICMR_STW_breast-cancer_172c4b03",
+      "guideline_title": "Breast Cancer",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_breast-cancer_172c4b03",
+        "guideline_title": "Breast Cancer",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Core needle biopsy (preferred) for type, grade,"
+      },
+      "source_text": "Core needle biopsy (preferred) for type, grade,"
+    },
+    {
+      "id": "0b60b0cc278a36f0c3282de32ac58f82c3fdd1b0c45b0f60f100b278f54410cc",
+      "type": "SUPPORTED_BY",
+      "source_id": "clinicalfinding:asymmetry-in",
+      "source_label": "ClinicalFinding",
+      "target_id": "clinicalchunk:106bf7a4a082885c45118fb1",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_breast-cancer_172c4b03",
+      "guideline_title": "Breast Cancer",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_breast-cancer_172c4b03",
+        "guideline_title": "Breast Cancer",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Asymmetry in"
+      },
+      "source_text": "• Asymmetry in"
+    },
+    {
+      "id": "65af54385b6ef5907a2cde0d674f83c8c2e28f32fc4c6e48e601ef5f058394cb",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:106bf7a4a082885c45118fb1",
+      "source_label": "ClinicalChunk",
+      "target_id": "clinicalfinding:asymmetry-in",
+      "target_label": "ClinicalFinding",
+      "document_id": "ICMR_STW_breast-cancer_172c4b03",
+      "guideline_title": "Breast Cancer",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_breast-cancer_172c4b03",
+        "guideline_title": "Breast Cancer",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Asymmetry in"
+      },
+      "source_text": "• Asymmetry in"
+    },
+    {
+      "id": "f98331b98fb13cce10eae4b900279e53fac7ffa311e645e4b5426aef751639a5",
+      "type": "HAS_FINDING",
+      "source_id": "disease:for",
+      "source_label": "Disease",
+      "target_id": "clinicalfinding:asymmetry-in",
+      "target_label": "ClinicalFinding",
+      "document_id": "ICMR_STW_breast-cancer_172c4b03",
+      "guideline_title": "Breast Cancer",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_breast-cancer_172c4b03",
+        "guideline_title": "Breast Cancer",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Asymmetry in"
+      },
+      "source_text": "• Asymmetry in"
+    },
+    {
+      "id": "8ee638108694aa812e5774e15877fb7e3ab5c3914596f69497439991f05b9aa3",
+      "type": "SUPPORTED_BY",
+      "source_id": "clinicalfinding:breast-lump",
+      "source_label": "ClinicalFinding",
+      "target_id": "clinicalchunk:106bf7a4a082885c45118fb1",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_breast-cancer_172c4b03",
+      "guideline_title": "Breast Cancer",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_breast-cancer_172c4b03",
+        "guideline_title": "Breast Cancer",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Breast lump"
+      },
+      "source_text": "• Breast lump"
+    },
+    {
+      "id": "a57165ad059b7ca6edf18af25b7ed24870f42c991be210f03ad5f098ba4276f2",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:106bf7a4a082885c45118fb1",
+      "source_label": "ClinicalChunk",
+      "target_id": "clinicalfinding:breast-lump",
+      "target_label": "ClinicalFinding",
+      "document_id": "ICMR_STW_breast-cancer_172c4b03",
+      "guideline_title": "Breast Cancer",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_breast-cancer_172c4b03",
+        "guideline_title": "Breast Cancer",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Breast lump"
+      },
+      "source_text": "• Breast lump"
+    },
+    {
+      "id": "6e2bcfe89aad2c8be6940461c2a5f04853a5234b03fd0345e69dbb85c4b57446",
+      "type": "HAS_FINDING",
+      "source_id": "disease:for",
+      "source_label": "Disease",
+      "target_id": "clinicalfinding:breast-lump",
+      "target_label": "ClinicalFinding",
+      "document_id": "ICMR_STW_breast-cancer_172c4b03",
+      "guideline_title": "Breast Cancer",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_breast-cancer_172c4b03",
+        "guideline_title": "Breast Cancer",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Breast lump"
+      },
+      "source_text": "• Breast lump"
+    },
+    {
+      "id": "05d2b7efe1bcc3e70befe2638a81ba0eb009fb499ac2e21066bbc8bae65c94dc",
+      "type": "SUPPORTED_BY",
+      "source_id": "clinicalfinding:nipple-retraction-ulcer",
+      "source_label": "ClinicalFinding",
+      "target_id": "clinicalchunk:106bf7a4a082885c45118fb1",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_breast-cancer_172c4b03",
+      "guideline_title": "Breast Cancer",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_breast-cancer_172c4b03",
+        "guideline_title": "Breast Cancer",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Nipple retraction/ulcer"
+      },
+      "source_text": "• Nipple retraction/ulcer"
+    },
+    {
+      "id": "bbc79fee31610acd9b82dd0d089d703fdf1fb90960342a9b18fa2c39ddd73740",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:106bf7a4a082885c45118fb1",
+      "source_label": "ClinicalChunk",
+      "target_id": "clinicalfinding:nipple-retraction-ulcer",
+      "target_label": "ClinicalFinding",
+      "document_id": "ICMR_STW_breast-cancer_172c4b03",
+      "guideline_title": "Breast Cancer",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_breast-cancer_172c4b03",
+        "guideline_title": "Breast Cancer",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Nipple retraction/ulcer"
+      },
+      "source_text": "• Nipple retraction/ulcer"
+    },
+    {
+      "id": "2d60f927402108d06926ad04f56e6adfd9b5b8655bf88e1c0388ddaf8231f170",
+      "type": "HAS_FINDING",
+      "source_id": "disease:for",
+      "source_label": "Disease",
+      "target_id": "clinicalfinding:nipple-retraction-ulcer",
+      "target_label": "ClinicalFinding",
+      "document_id": "ICMR_STW_breast-cancer_172c4b03",
+      "guideline_title": "Breast Cancer",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_breast-cancer_172c4b03",
+        "guideline_title": "Breast Cancer",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Nipple retraction/ulcer"
+      },
+      "source_text": "• Nipple retraction/ulcer"
+    },
+    {
+      "id": "2ba54855fa09a7e92cdc70c0062037dbe2672f524b17065f75a61badac82206d",
+      "type": "SUPPORTED_BY",
+      "source_id": "clinicalfinding:change-in-skin",
+      "source_label": "ClinicalFinding",
+      "target_id": "clinicalchunk:106bf7a4a082885c45118fb1",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_breast-cancer_172c4b03",
+      "guideline_title": "Breast Cancer",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_breast-cancer_172c4b03",
+        "guideline_title": "Breast Cancer",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Change in skin -"
+      },
+      "source_text": "• Change in skin -"
+    },
+    {
+      "id": "16af91bda782e176e1d02934f7b5bb93632c61d8746fed534eb3cfff6db615bc",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:106bf7a4a082885c45118fb1",
+      "source_label": "ClinicalChunk",
+      "target_id": "clinicalfinding:change-in-skin",
+      "target_label": "ClinicalFinding",
+      "document_id": "ICMR_STW_breast-cancer_172c4b03",
+      "guideline_title": "Breast Cancer",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_breast-cancer_172c4b03",
+        "guideline_title": "Breast Cancer",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Change in skin -"
+      },
+      "source_text": "• Change in skin -"
+    },
+    {
+      "id": "a407372e10a5e1a83ffcbd427c6f3baf678e2c20721d290a0db35bba5a8b4ab0",
+      "type": "HAS_FINDING",
+      "source_id": "disease:for",
+      "source_label": "Disease",
+      "target_id": "clinicalfinding:change-in-skin",
+      "target_label": "ClinicalFinding",
+      "document_id": "ICMR_STW_breast-cancer_172c4b03",
+      "guideline_title": "Breast Cancer",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_breast-cancer_172c4b03",
+        "guideline_title": "Breast Cancer",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Change in skin -"
+      },
+      "source_text": "• Change in skin -"
+    },
+    {
+      "id": "b36d80028290930dc1c54979a2bcd5816701e6c71506907ce77b0ea91cf85cae",
+      "type": "SUPPORTED_BY",
+      "source_id": "clinicalfinding:fixity-to-underlying",
+      "source_label": "ClinicalFinding",
+      "target_id": "clinicalchunk:106bf7a4a082885c45118fb1",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_breast-cancer_172c4b03",
+      "guideline_title": "Breast Cancer",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_breast-cancer_172c4b03",
+        "guideline_title": "Breast Cancer",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Fixity to underlying"
+      },
+      "source_text": "• Fixity to underlying"
+    },
+    {
+      "id": "95e37af6ea1b45e4c9210b0e4330a0425f859d194c39e13d00b68f60cc49e3e7",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:106bf7a4a082885c45118fb1",
+      "source_label": "ClinicalChunk",
+      "target_id": "clinicalfinding:fixity-to-underlying",
+      "target_label": "ClinicalFinding",
+      "document_id": "ICMR_STW_breast-cancer_172c4b03",
+      "guideline_title": "Breast Cancer",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_breast-cancer_172c4b03",
+        "guideline_title": "Breast Cancer",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Fixity to underlying"
+      },
+      "source_text": "• Fixity to underlying"
+    },
+    {
+      "id": "b96a1a22dd1482ee038a409a6786484c00b12f2172e9557aaf46cb36788d212a",
+      "type": "HAS_FINDING",
+      "source_id": "disease:for",
+      "source_label": "Disease",
+      "target_id": "clinicalfinding:fixity-to-underlying",
+      "target_label": "ClinicalFinding",
+      "document_id": "ICMR_STW_breast-cancer_172c4b03",
+      "guideline_title": "Breast Cancer",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_breast-cancer_172c4b03",
+        "guideline_title": "Breast Cancer",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Fixity to underlying"
+      },
+      "source_text": "• Fixity to underlying"
+    },
+    {
+      "id": "507fee3d0bc77e4366cc0c54799a2bd60bda4379ded024eafe00442ccc29ff6c",
+      "type": "SUPPORTED_BY",
+      "source_id": "clinicalfinding:lymph-node-s-in-axilla",
+      "source_label": "ClinicalFinding",
+      "target_id": "clinicalchunk:106bf7a4a082885c45118fb1",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_breast-cancer_172c4b03",
+      "guideline_title": "Breast Cancer",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_breast-cancer_172c4b03",
+        "guideline_title": "Breast Cancer",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• lymph node(s) in axilla"
+      },
+      "source_text": "• lymph node(s) in axilla"
+    },
+    {
+      "id": "4bddcbeca5c813c84810fb1836caab3181af9ef91b402a77a6193e6b30716d73",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:106bf7a4a082885c45118fb1",
+      "source_label": "ClinicalChunk",
+      "target_id": "clinicalfinding:lymph-node-s-in-axilla",
+      "target_label": "ClinicalFinding",
+      "document_id": "ICMR_STW_breast-cancer_172c4b03",
+      "guideline_title": "Breast Cancer",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_breast-cancer_172c4b03",
+        "guideline_title": "Breast Cancer",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• lymph node(s) in axilla"
+      },
+      "source_text": "• lymph node(s) in axilla"
+    },
+    {
+      "id": "e3f3029357bf506d0d06c5c448379ba9a4689e93e0108c1e9dd5a4281da28af0",
+      "type": "HAS_FINDING",
+      "source_id": "disease:for",
+      "source_label": "Disease",
+      "target_id": "clinicalfinding:lymph-node-s-in-axilla",
+      "target_label": "ClinicalFinding",
+      "document_id": "ICMR_STW_breast-cancer_172c4b03",
+      "guideline_title": "Breast Cancer",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_breast-cancer_172c4b03",
+        "guideline_title": "Breast Cancer",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• lymph node(s) in axilla"
+      },
+      "source_text": "• lymph node(s) in axilla"
+    },
+    {
+      "id": "2729eee88f1dc1d32b0857fd4fc708c9fd783b8776dfc359987c1dc4a22fdb15",
+      "type": "SUPPORTED_BY",
+      "source_id": "clinicalfinding:enlarged-liver",
+      "source_label": "ClinicalFinding",
+      "target_id": "clinicalchunk:106bf7a4a082885c45118fb1",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_breast-cancer_172c4b03",
+      "guideline_title": "Breast Cancer",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_breast-cancer_172c4b03",
+        "guideline_title": "Breast Cancer",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Enlarged liver, ascites,"
+      },
+      "source_text": "• Enlarged liver, ascites,"
+    },
+    {
+      "id": "1b7804d2587a5a4cac61e08f1c1202db715c98bbd449bd6d031a25f6cf03ec78",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:106bf7a4a082885c45118fb1",
+      "source_label": "ClinicalChunk",
+      "target_id": "clinicalfinding:enlarged-liver",
+      "target_label": "ClinicalFinding",
+      "document_id": "ICMR_STW_breast-cancer_172c4b03",
+      "guideline_title": "Breast Cancer",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_breast-cancer_172c4b03",
+        "guideline_title": "Breast Cancer",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Enlarged liver, ascites,"
+      },
+      "source_text": "• Enlarged liver, ascites,"
+    },
+    {
+      "id": "cecb0a5745c525bc33bd10291f434df78e95dab10018e483d60650f97626082c",
+      "type": "HAS_FINDING",
+      "source_id": "disease:for",
+      "source_label": "Disease",
+      "target_id": "clinicalfinding:enlarged-liver",
+      "target_label": "ClinicalFinding",
+      "document_id": "ICMR_STW_breast-cancer_172c4b03",
+      "guideline_title": "Breast Cancer",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_breast-cancer_172c4b03",
+        "guideline_title": "Breast Cancer",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Enlarged liver, ascites,"
+      },
+      "source_text": "• Enlarged liver, ascites,"
+    },
+    {
+      "id": "d40aafa5b13a07e911929b39c94c95274b2d78b941b9a3fa053156849f1b3dbc",
+      "type": "SUPPORTED_BY",
+      "source_id": "clinicalfinding:ascites",
+      "source_label": "ClinicalFinding",
+      "target_id": "clinicalchunk:106bf7a4a082885c45118fb1",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_breast-cancer_172c4b03",
+      "guideline_title": "Breast Cancer",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_breast-cancer_172c4b03",
+        "guideline_title": "Breast Cancer",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Enlarged liver, ascites,"
+      },
+      "source_text": "• Enlarged liver, ascites,"
+    },
+    {
+      "id": "11dbd4a19eb0ed71c9f1e792c390057b101cc3d9d95c94581cf62d3d9c961aa6",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:106bf7a4a082885c45118fb1",
+      "source_label": "ClinicalChunk",
+      "target_id": "clinicalfinding:ascites",
+      "target_label": "ClinicalFinding",
+      "document_id": "ICMR_STW_breast-cancer_172c4b03",
+      "guideline_title": "Breast Cancer",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_breast-cancer_172c4b03",
+        "guideline_title": "Breast Cancer",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Enlarged liver, ascites,"
+      },
+      "source_text": "• Enlarged liver, ascites,"
+    },
+    {
+      "id": "4c3f96fce32b396c79bc3117064a762390ef4ce6d99e810ea3f46c34fd4daa30",
+      "type": "HAS_FINDING",
+      "source_id": "disease:for",
+      "source_label": "Disease",
+      "target_id": "clinicalfinding:ascites",
+      "target_label": "ClinicalFinding",
+      "document_id": "ICMR_STW_breast-cancer_172c4b03",
+      "guideline_title": "Breast Cancer",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_breast-cancer_172c4b03",
+        "guideline_title": "Breast Cancer",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Enlarged liver, ascites,"
+      },
+      "source_text": "• Enlarged liver, ascites,"
+    },
+    {
+      "id": "7882779759d82dcf4c8b900a8022f8361fa4869ccf59652f50dffdbf74a519ce",
+      "type": "SUPPORTED_BY",
+      "source_id": "disease:breast-cancer",
+      "source_label": "Disease",
+      "target_id": "clinicalchunk:b2a05511a8950c7279026f10",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_breast-cancer_172c4b03",
+      "guideline_title": "Breast Cancer",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_breast-cancer_172c4b03",
+        "guideline_title": "Breast Cancer",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Locally Advanced Breast Cancer"
+      },
+      "source_text": "Locally Advanced Breast Cancer"
+    },
+    {
+      "id": "6b7f7391bbe8089762c9dbdb27807730bc2911045c2c545b3ffe93edb88c65fa",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:b2a05511a8950c7279026f10",
+      "source_label": "ClinicalChunk",
+      "target_id": "disease:breast-cancer",
+      "target_label": "Disease",
+      "document_id": "ICMR_STW_breast-cancer_172c4b03",
+      "guideline_title": "Breast Cancer",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_breast-cancer_172c4b03",
+        "guideline_title": "Breast Cancer",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Locally Advanced Breast Cancer"
+      },
+      "source_text": "Locally Advanced Breast Cancer"
+    },
+    {
+      "id": "59f719bbe19d079df6b7b2f195d49628e8b626585b5e364b227bdda2484919ca",
+      "type": "SUPPORTED_BY",
+      "source_id": "medication:cyclophosphamide",
+      "source_label": "Medication",
+      "target_id": "clinicalchunk:e3ce47b67160eee0611f5b9d",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_breast-cancer_172c4b03",
+      "guideline_title": "Breast Cancer",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_breast-cancer_172c4b03",
+        "guideline_title": "Breast Cancer",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "cyclophosphamide,"
+      },
+      "source_text": "cyclophosphamide,"
+    },
+    {
+      "id": "f35f26b241740579b8b50a8a8647bd278787e586a4e9afacd5d946c718954830",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:e3ce47b67160eee0611f5b9d",
+      "source_label": "ClinicalChunk",
+      "target_id": "medication:cyclophosphamide",
+      "target_label": "Medication",
+      "document_id": "ICMR_STW_breast-cancer_172c4b03",
+      "guideline_title": "Breast Cancer",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_breast-cancer_172c4b03",
+        "guideline_title": "Breast Cancer",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "cyclophosphamide,"
+      },
+      "source_text": "cyclophosphamide,"
+    },
+    {
+      "id": "a9056a61659974f3d2e9854db659671c4cbfd0cd48e0a97c98016a37a5cdd93a",
+      "type": "SUPPORTED_BY",
+      "source_id": "medication:methotrexate",
+      "source_label": "Medication",
+      "target_id": "clinicalchunk:e3ce47b67160eee0611f5b9d",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_breast-cancer_172c4b03",
+      "guideline_title": "Breast Cancer",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_breast-cancer_172c4b03",
+        "guideline_title": "Breast Cancer",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "methotrexate, etc."
+      },
+      "source_text": "methotrexate, etc."
+    },
+    {
+      "id": "3aac26cb06bb4bcbc0e447077ec4db3d600dd1d9992eb6cbc6b391e4627bb08d",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:e3ce47b67160eee0611f5b9d",
+      "source_label": "ClinicalChunk",
+      "target_id": "medication:methotrexate",
+      "target_label": "Medication",
+      "document_id": "ICMR_STW_breast-cancer_172c4b03",
+      "guideline_title": "Breast Cancer",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_breast-cancer_172c4b03",
+        "guideline_title": "Breast Cancer",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "methotrexate, etc."
+      },
+      "source_text": "methotrexate, etc."
+    },
+    {
+      "id": "b841ad115f862a33e27ff4f2c95c1f9561c77330ca227419b39f14a4103a7e14",
+      "type": "SUPPORTED_BY",
+      "source_id": "symptom:bleeding",
+      "source_label": "Symptom",
+      "target_id": "clinicalchunk:e3ce47b67160eee0611f5b9d",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_breast-cancer_172c4b03",
+      "guideline_title": "Breast Cancer",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_breast-cancer_172c4b03",
+        "guideline_title": "Breast Cancer",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "bleeding, fungation, etc"
+      },
+      "source_text": "bleeding, fungation, etc"
+    },
+    {
+      "id": "dfba17243e66a4c328eebfcb93e219473c0edac3dccf4d82bbd9f71eb763f41c",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:e3ce47b67160eee0611f5b9d",
+      "source_label": "ClinicalChunk",
+      "target_id": "symptom:bleeding",
+      "target_label": "Symptom",
+      "document_id": "ICMR_STW_breast-cancer_172c4b03",
+      "guideline_title": "Breast Cancer",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_breast-cancer_172c4b03",
+        "guideline_title": "Breast Cancer",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "bleeding, fungation, etc"
+      },
+      "source_text": "bleeding, fungation, etc"
+    },
+    {
+      "id": "657d478e0d2c8ee093029f96b13e410cff1cdf8d466bb420672924710b1ed410",
+      "type": "HAS_SYMPTOM",
+      "source_id": "disease:for",
+      "source_label": "Disease",
+      "target_id": "symptom:bleeding",
+      "target_label": "Symptom",
+      "document_id": "ICMR_STW_breast-cancer_172c4b03",
+      "guideline_title": "Breast Cancer",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_breast-cancer_172c4b03",
+        "guideline_title": "Breast Cancer",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "bleeding, fungation, etc"
+      },
+      "source_text": "bleeding, fungation, etc"
+    }
+  ]
+}

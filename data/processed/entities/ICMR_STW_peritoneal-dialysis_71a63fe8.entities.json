@@ -1,0 +1,2611 @@
+{
+  "document_id": "ICMR_STW_peritoneal-dialysis_71a63fe8",
+  "guideline_title": "Peritoneal Dialysis",
+  "source_checksum": "86efa158bae4a1adb0e4633c3305180d32e362c0d87e8af4d4364c0aef1b1911",
+  "extraction_method": "rule_nlp_extracted",
+  "node_count": 45,
+  "relationship_count": 83,
+  "nodes": [
+    {
+      "id": "guideline:peritoneal-dialysis",
+      "label": "Guideline",
+      "name": "Peritoneal Dialysis",
+      "document_id": "ICMR_STW_peritoneal-dialysis_71a63fe8",
+      "guideline_title": "Peritoneal Dialysis",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_peritoneal-dialysis_71a63fe8",
+          "guideline_title": "Peritoneal Dialysis",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Peritoneal Dialysis"
+        }
+      ],
+      "properties": {
+        "source_url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1784807341_peritonealdialysis-new1.pdf",
+        "original_filename": "ICMR_STW_peritoneal-dialysis_71a63fe8.pdf",
+        "specialty": "Nephrology"
+      }
+    },
+    {
+      "id": "organization:department-of-health-research",
+      "label": "Organization",
+      "name": "Department of Health Research",
+      "document_id": "ICMR_STW_peritoneal-dialysis_71a63fe8",
+      "guideline_title": "Peritoneal Dialysis",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_peritoneal-dialysis_71a63fe8",
+          "guideline_title": "Peritoneal Dialysis",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Department of Health Research"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "disease:peritoneal-dialysis",
+      "label": "Disease",
+      "name": "PERITONEAL DIALYSIS",
+      "document_id": "ICMR_STW_peritoneal-dialysis_71a63fe8",
+      "guideline_title": "Peritoneal Dialysis",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_peritoneal-dialysis_71a63fe8",
+          "guideline_title": "Peritoneal Dialysis",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "PERITONEAL DIALYSIS"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "workflow:peritoneal-dialysis",
+      "label": "Workflow",
+      "name": "PERITONEAL DIALYSIS",
+      "document_id": "ICMR_STW_peritoneal-dialysis_71a63fe8",
+      "guideline_title": "Peritoneal Dialysis",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_peritoneal-dialysis_71a63fe8",
+          "guideline_title": "Peritoneal Dialysis",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "PERITONEAL DIALYSIS"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "section:peritoneal-dialysis-red-flags",
+      "label": "Section",
+      "name": "PERITONEAL DIALYSIS — Red Flags",
+      "document_id": "ICMR_STW_peritoneal-dialysis_71a63fe8",
+      "guideline_title": "Peritoneal Dialysis",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_peritoneal-dialysis_71a63fe8",
+          "guideline_title": "Peritoneal Dialysis",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "RED FLAGS - ACT & REFER"
+        }
+      ],
+      "properties": {
+        "section_type": "Red Flags"
+      }
+    },
+    {
+      "id": "section:peritoneal-dialysis-monitoring",
+      "label": "Section",
+      "name": "PERITONEAL DIALYSIS — Monitoring",
+      "document_id": "ICMR_STW_peritoneal-dialysis_71a63fe8",
+      "guideline_title": "Peritoneal Dialysis",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_peritoneal-dialysis_71a63fe8",
+          "guideline_title": "Peritoneal Dialysis",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "monitoring"
+        }
+      ],
+      "properties": {
+        "section_type": "Monitoring"
+      }
+    },
+    {
+      "id": "clinicalchunk:f02c59b1e9361c141327cd62",
+      "label": "ClinicalChunk",
+      "name": "Standard Treatment Workflow PERITONEAL DIALYSIS ICD-11-QB94.2 CLEANING YOUR BLOOD, CLEARING THE WAY FOR A BETTER LIFE Department of Health Research Ministry of Health and Family Welfare, Government of India July/ 2026 This STW has been prepared by national experts of India with feasibility considerations for various levels of healthcare system in the country. These broad guidelines are advisory, and are based on expert opinions and available scientific evidence. There may be variations in the management of an individual patient based on his/her specific condition, as decided by the treating physician. There will be no indemnity for direct or indirect consequences. Kindly visit the website of ICMR for more information: (icmr.gov.in) for more information. ©Indian Council of Medical Research, Ministry of Health & Family Welfare, Government of India ABBREVIATIONS CLINICAL PATHWAY MANAGING COMPL",
+      "document_id": "ICMR_STW_peritoneal-dialysis_71a63fe8",
+      "guideline_title": "Peritoneal Dialysis",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_peritoneal-dialysis_71a63fe8",
+          "guideline_title": "Peritoneal Dialysis",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Standard Treatment Workﬂow PERITONEAL DIALYSIS ICD-11-QB94.2 CLEANING YOUR BLOOD, CLEARING THE WAY FOR A BETTER LIFE Department of Health Research Ministry of Health and Family Welfare, Government of India July/ 2026 This STW has been prepared by national experts of India with feasibility considerations for various levels of healthcare system in the country. These broad guidelines are advisory, and are based on expert opinions and available scientiﬁc evidence. There may be variations in the mana"
+        }
+      ],
+      "properties": {
+        "text": "Standard Treatment Workﬂow PERITONEAL DIALYSIS ICD-11-QB94.2 CLEANING YOUR BLOOD, CLEARING THE WAY FOR A BETTER LIFE Department of Health Research Ministry of Health and Family Welfare, Government of India July/ 2026 This STW has been prepared by national experts of India with feasibility considerations for various levels of healthcare system in the country. These broad guidelines are advisory, and are based on expert opinions and available scientiﬁc evidence. There may be variations in the management of an individual patient based on his/her speciﬁc condition, as decided by the treating physician. There will be no indemnity for direct or indirect consequences. Kindly visit the website of ICMR for more information: (icmr.gov.in) for more information. ©Indian Council of Medical Research, Ministry of Health & Family Welfare, Government of India ABBREVIATIONS CLINICAL PATHWAY MANAGING COMPL",
+        "status": "extracted"
+      }
+    },
+    {
+      "id": "clinicalchunk:4749c486357f37e607144725",
+      "label": "ClinicalChunk",
+      "name": "ICATIONS DAILY CARE, INFECTION CONTROL & FOLLOW-UP PATIENT & CAREGIVER EDUCATION REFERENCES AKI: Acute Kidney Injury CKD: Chronic Kidney Disease HD: Haemodialysis IP: Intraperitoneal ISPD: International Society for SELECTION CHECKLIST Assess PD suitability: abdomen, home support, comorbidities Any contraindication to PD? Refer to a centre with an established PD programme for catheter insertion & training Counsel patient & family; take informed consent Consider HD/other KRT, or refer nephrology to re-evaluate No Yes Training is the cornerstone of successful PD. Every patient/caregiver must learn • Hand hygiene before every exchange • Clean exchange technique • Daily exit-site care & dressing Re-train after • Any peritonitis / catheter infection • A long break from therapy • Keep the monitoring sheet • Spot warning signs: cloudy bag, pain, fever, exit redness • Store fluids; know whom to ca",
+      "document_id": "ICMR_STW_peritoneal-dialysis_71a63fe8",
+      "guideline_title": "Peritoneal Dialysis",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_peritoneal-dialysis_71a63fe8",
+          "guideline_title": "Peritoneal Dialysis",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "ICATIONS DAILY CARE, INFECTION CONTROL & FOLLOW-UP PATIENT & CAREGIVER EDUCATION REFERENCES AKI: Acute Kidney Injury CKD: Chronic Kidney Disease HD: Haemodialysis IP: Intraperitoneal ISPD: International Society for SELECTION CHECKLIST Assess PD suitability: abdomen, home support, comorbidities Any contraindication to PD? Refer to a centre with an established PD programme for catheter insertion & training Counsel patient & family; take informed consent Consider HD/other KRT, or refer nephrology t"
+        }
+      ],
+      "properties": {
+        "text": "ICATIONS DAILY CARE, INFECTION CONTROL & FOLLOW-UP PATIENT & CAREGIVER EDUCATION REFERENCES AKI: Acute Kidney Injury CKD: Chronic Kidney Disease HD: Haemodialysis IP: Intraperitoneal ISPD: International Society for SELECTION CHECKLIST Assess PD suitability: abdomen, home support, comorbidities Any contraindication to PD? Refer to a centre with an established PD programme for catheter insertion & training Counsel patient & family; take informed consent Consider HD/other KRT, or refer nephrology to re-evaluate No Yes Training is the cornerstone of successful PD. Every patient/caregiver must learn • Hand hygiene before every exchange • Clean exchange technique • Daily exit-site care & dressing Re-train after • Any peritonitis / catheter infection • A long break from therapy • Keep the monitoring sheet • Spot warning signs: cloudy bag, pain, fever, exit redness • Store ﬂuids; know whom to ca",
+        "status": "extracted"
+      }
+    },
+    {
+      "id": "clinicalchunk:6f988edcf526a119b57b29b6",
+      "label": "ClinicalChunk",
+      "name": "ll • Any change of caregiver • Any technique error seen Suitable for PD if • Wants home therapy / lives far from a unit • Willing, able caregiver or can self-perform • Clean space, water & storage at home • Good residual urine; or HD access exhausted Caution /re-evaluate if • Abdominal wall defect / large hernia / ostomy • Active abdominal sepsis or inflammation • Severely distorted anatomy / many adhesions • No home support & cannot self-perform INDIA Most are relative — discuss with nephrology first. Most CKD here is diabetic (PD usually still fine — watch glucose). Screen/treat abdominal TB before starting; counsel on monthly cost & supply PRE-PROCEDURE PREP Before insertion • Confirm modality & consent • Choose insertion method based on training & skills: Percutaneous (Nephrologist) in naïve abdomen or surgical method (preferred if prior surgery/adhesions/reinsertion) • Chest X-ray befor",
+      "document_id": "ICMR_STW_peritoneal-dialysis_71a63fe8",
+      "guideline_title": "Peritoneal Dialysis",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_peritoneal-dialysis_71a63fe8",
+          "guideline_title": "Peritoneal Dialysis",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "ll • Any change of caregiver • Any technique error seen Suitable for PD if • Wants home therapy / lives far from a unit • Willing, able caregiver or can self-perform • Clean space, water & storage at home • Good residual urine; or HD access exhausted Caution /re-evaluate if • Abdominal wall defect / large hernia / ostomy • Active abdominal sepsis or inﬂammation • Severely distorted anatomy / many adhesions • No home support & cannot self-perform INDIA Most are relative — discuss with nephrology "
+        }
+      ],
+      "properties": {
+        "text": "ll • Any change of caregiver • Any technique error seen Suitable for PD if • Wants home therapy / lives far from a unit • Willing, able caregiver or can self-perform • Clean space, water & storage at home • Good residual urine; or HD access exhausted Caution /re-evaluate if • Abdominal wall defect / large hernia / ostomy • Active abdominal sepsis or inﬂammation • Severely distorted anatomy / many adhesions • No home support & cannot self-perform INDIA Most are relative — discuss with nephrology ﬁrst. Most CKD here is diabetic (PD usually still ﬁne — watch glucose). Screen/treat abdominal TB before starting; counsel on monthly cost & supply PRE-PROCEDURE PREP Before insertion • Conﬁrm modality & consent • Choose insertion method based on training & skills: Percutaneous (Nephrologist) in naïve abdomen or surgical method (preferred if prior surgery/adhesions/reinsertion) • Chest X-ray befor",
+        "status": "extracted"
+      }
+    },
+    {
+      "id": "clinicalchunk:2a98a1e5f1d6b16f1144709b",
+      "label": "ClinicalChunk",
+      "name": "e insertion • Treat constipation; empty bladder; mark exit site At insertion-infection control • Prophylactic IV antibiotic just before/during - e.g. Inj. Vancomycin 1 g IV • Strict aseptic technique throughout Daily catheter care • Hand hygiene before handling the catheter; clean, dry exit-site care. • Report redness, discharge, pain or cloudy effluent early Intercurrent illness/procedures • Do procedures on an empty abdomen (drain PD fluid first). • Prophylactic antibiotics before invasive procedures that breach mucosa (dental, endoscopy) When to switch PD → HD • UF failure not fixable by prescription change; or unfavourable membrane after repeated peritonitis PD IN ACUTE SETTINGS A life-saving skill for AKI/CKD patients who cannot be referred — disasters, conflict, or unfit to transport • A stiff or soft peritoneal dialysis catheter can be placed at the bedside • Use clean technique; start",
+      "document_id": "ICMR_STW_peritoneal-dialysis_71a63fe8",
+      "guideline_title": "Peritoneal Dialysis",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_peritoneal-dialysis_71a63fe8",
+          "guideline_title": "Peritoneal Dialysis",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "e insertion • Treat constipation; empty bladder; mark exit site At insertion-infection control • Prophylactic IV antibiotic just before/during - e.g. Inj. Vancomycin 1 g IV • Strict aseptic technique throughout Daily catheter care • Hand hygiene before handling the catheter; clean, dry exit-site care. • Report redness, discharge, pain or cloudy efﬂuent early Intercurrent illness/procedures • Do procedures on an empty abdomen (drain PD ﬂuid ﬁrst). • Prophylactic antibiotics before invasive proced"
+        }
+      ],
+      "properties": {
+        "text": "e insertion • Treat constipation; empty bladder; mark exit site At insertion-infection control • Prophylactic IV antibiotic just before/during - e.g. Inj. Vancomycin 1 g IV • Strict aseptic technique throughout Daily catheter care • Hand hygiene before handling the catheter; clean, dry exit-site care. • Report redness, discharge, pain or cloudy efﬂuent early Intercurrent illness/procedures • Do procedures on an empty abdomen (drain PD ﬂuid ﬁrst). • Prophylactic antibiotics before invasive procedures that breach mucosa (dental, endoscopy) When to switch PD → HD • UF failure not ﬁxable by prescription change; or unfavourable membrane after repeated peritonitis PD IN ACUTE SETTINGS A life-saving skill for AKI/CKD patients who cannot be referred — disasters, conﬂict, or unﬁt to transport • A stiff or soft peritoneal dialysis catheter can be placed at the bedside • Use clean technique; start",
+        "status": "extracted"
+      }
+    },
+    {
+      "id": "clinicalchunk:ffdf2cf9dfeb0396ee963942",
+      "label": "ClinicalChunk",
+      "name": "low volumes and watch for leak/pain HOME MONITORING SHEET Patient/caregiver records daily — bring to every visit: • Body weight • Ultrafiltration (UF) — fluid removed each exchange • Urine output • Blood pressure & swelling (fluid-overload signs) • Effluent appearance — clear vs cloudy TIP: If a lab is far, teach the family to photograph a cloudy bag and call early — cloudy effluent = suspect peritonitis • PD is as effective as haemodialysis (HD) in properly selected patients. • Prefer PD when the patient still passes good urine (>200-500 mL/day-good residual kidney function). • Often the only maintenance option (besides home HD) when all HD access has failed or for home-bound patients. • Home-based therapy done by patient/caregiver after training-suits long travel, cost and HD slot limitation • Counselling is the key to PD being chosen and continued 1. ISPD Guidelines - International Society",
+      "document_id": "ICMR_STW_peritoneal-dialysis_71a63fe8",
+      "guideline_title": "Peritoneal Dialysis",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_peritoneal-dialysis_71a63fe8",
+          "guideline_title": "Peritoneal Dialysis",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "low volumes and watch for leak/pain HOME MONITORING SHEET Patient/caregiver records daily — bring to every visit: • Body weight • Ultraﬁltration (UF) — ﬂuid removed each exchange • Urine output • Blood pressure & swelling (ﬂuid-overload signs) • Efﬂuent appearance — clear vs cloudy TIP: If a lab is far, teach the family to photograph a cloudy bag and call early — cloudy efﬂuent = suspect peritonitis • PD is as effective as haemodialysis (HD) in properly selected patients. • Prefer PD when the pa"
+        }
+      ],
+      "properties": {
+        "text": "low volumes and watch for leak/pain HOME MONITORING SHEET Patient/caregiver records daily — bring to every visit: • Body weight • Ultraﬁltration (UF) — ﬂuid removed each exchange • Urine output • Blood pressure & swelling (ﬂuid-overload signs) • Efﬂuent appearance — clear vs cloudy TIP: If a lab is far, teach the family to photograph a cloudy bag and call early — cloudy efﬂuent = suspect peritonitis • PD is as effective as haemodialysis (HD) in properly selected patients. • Prefer PD when the patient still passes good urine (>200-500 mL/day-good residual kidney function). • Often the only maintenance option (besides home HD) when all HD access has failed or for home-bound patients. • Home-based therapy done by patient/caregiver after training-suits long travel, cost and HD slot limitation • Counselling is the key to PD being chosen and continued 1. ISPD Guidelines - International Society",
+        "status": "extracted"
+      }
+    },
+    {
+      "id": "clinicalchunk:65928469b4dd4a54dc9e11ea",
+      "label": "ClinicalChunk",
+      "name": "for Peritoneal Dialysis https://ispd.org/guidelines WHY & WHEN TO CONSIDER PD • REFER NOW - treat catheter removal as an EMERGENCY when • Peritonitis not responding by ~5 days • Peritonitis with exit-site / tunnel infection together • Tunnel infection (usually needs catheter removal) • Recurrent / relapsing peritonitis, or culture-negative & not improving (think TB / fungal) Also refer (non-urgent): • Catheter insertion & structured PD training • Poor ultrafiltration / uraemia → prescription change • Mechanical problem or pleuro-peritoneal shunt; decision to switch to HD RED FLAGS - ACT & REFER Cloudy effluent and/or abdominal pain ± fever? Treat constipation first (common cause). Do a quick in/out test — in 10–20 min, out 20–30 min, most fluid returns → obstruction unlikely. Abnormal / suspected → refer Poor UF + new/worsening pleural effusion → diagnose by pleural tap showing very high gl",
+      "document_id": "ICMR_STW_peritoneal-dialysis_71a63fe8",
+      "guideline_title": "Peritoneal Dialysis",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_peritoneal-dialysis_71a63fe8",
+          "guideline_title": "Peritoneal Dialysis",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "for Peritoneal Dialysis https://ispd.org/guidelines WHY & WHEN TO CONSIDER PD • REFER NOW - treat catheter removal as an EMERGENCY when • Peritonitis not responding by ~5 days • Peritonitis with exit-site / tunnel infection together • Tunnel infection (usually needs catheter removal) • Recurrent / relapsing peritonitis, or culture-negative & not improving (think TB / fungal) Also refer (non-urgent): • Catheter insertion & structured PD training • Poor ultraﬁltration / uraemia → prescription chan"
+        }
+      ],
+      "properties": {
+        "text": "for Peritoneal Dialysis https://ispd.org/guidelines WHY & WHEN TO CONSIDER PD • REFER NOW - treat catheter removal as an EMERGENCY when • Peritonitis not responding by ~5 days • Peritonitis with exit-site / tunnel infection together • Tunnel infection (usually needs catheter removal) • Recurrent / relapsing peritonitis, or culture-negative & not improving (think TB / fungal) Also refer (non-urgent): • Catheter insertion & structured PD training • Poor ultraﬁltration / uraemia → prescription change • Mechanical problem or pleuro-peritoneal shunt; decision to switch to HD RED FLAGS - ACT & REFER Cloudy efﬂuent and/or abdominal pain ± fever? Treat constipation ﬁrst (common cause). Do a quick in/out test — in 10–20 min, out 20–30 min, most ﬂuid returns → obstruction unlikely. Abnormal / suspected → refer Poor UF + new/worsening pleural effusion → diagnose by pleural tap showing very high gl",
+        "status": "extracted"
+      }
+    },
+    {
+      "id": "clinicalchunk:dfd984d0d411b69c49c468f4",
+      "label": "ClinicalChunk",
+      "name": "ucose (use diluted samples) → refer Always examine exit site & tunnel at the same time Not better by ~5 days, recurrent, or exit/tunnel also infected? Discharge / redness at exit site → oral antibiotics (e.g. ciprofloxacin). Not settling or tunnel involved → refer. 1. Send effluent for cell count + culture if lab available. 2. Start empirical antibiotics without delay per local protocol - intraperitoneal (IP) preferred; IV if severe sepsis PATIENT SELECTION Kidney failure needing maintenance KRT S P S P S P S P S P S P S P S P S P S T Urgent need & no HD access? (or bloody effluent / adhesion risk) Peri-catheter leak at any time → rest the catheter 2–4 weeks Wait ~2 weeks for exit-site & insertion to heal, then start Early-start PD — low volumes, supine; nephrology-led Yes INSERTION & START PD catheter inserted S T T S T S T S T T Serial clinical + biochemical review. Track weight, urine ou",
+      "document_id": "ICMR_STW_peritoneal-dialysis_71a63fe8",
+      "guideline_title": "Peritoneal Dialysis",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_peritoneal-dialysis_71a63fe8",
+          "guideline_title": "Peritoneal Dialysis",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "ucose (use diluted samples) → refer Always examine exit site & tunnel at the same time Not better by ~5 days, recurrent, or exit/tunnel also infected? Discharge / redness at exit site → oral antibiotics (e.g. ciproﬂoxacin). Not settling or tunnel involved → refer. 1. Send efﬂuent for cell count + culture if lab available. 2. Start empirical antibiotics without delay per local protocol - intraperitoneal (IP) preferred; IV if severe sepsis PATIENT SELECTION Kidney failure needing maintenance KRT S"
+        }
+      ],
+      "properties": {
+        "text": "ucose (use diluted samples) → refer Always examine exit site & tunnel at the same time Not better by ~5 days, recurrent, or exit/tunnel also infected? Discharge / redness at exit site → oral antibiotics (e.g. ciproﬂoxacin). Not settling or tunnel involved → refer. 1. Send efﬂuent for cell count + culture if lab available. 2. Start empirical antibiotics without delay per local protocol - intraperitoneal (IP) preferred; IV if severe sepsis PATIENT SELECTION Kidney failure needing maintenance KRT S P S P S P S P S P S P S P S P S P S T Urgent need & no HD access? (or bloody efﬂuent / adhesion risk) Peri-catheter leak at any time → rest the catheter 2–4 weeks Wait ~2 weeks for exit-site & insertion to heal, then start Early-start PD — low volumes, supine; nephrology-led Yes INSERTION & START PD catheter inserted S T T S T S T S T T Serial clinical + biochemical review. Track weight, urine ou",
+        "status": "extracted"
+      }
+    },
+    {
+      "id": "clinicalchunk:abf97ba68b8b402f12647e56",
+      "label": "ClinicalChunk",
+      "name": "tput, symptoms (optimising may take up to 4 weeks) START & MONITOR Start PD prescription — begin with the lowest dextrose concentration Worsening uraemia or fluid overload (poor UF)? T Refer nephrologist for prescription change Yes Continue current prescription; keep monitoring No S T P No A. Peritonitis — catch early B. Exit-site infection Redness/swelling/tenderness over tunnel → Refer - usually needs catheter removal C. Tunnel infection D. Poor inflow/outflow E. Pleuro-peritoneal shunting Tip wandered out of pelvis or omentum wrapped → common cause of poor flow → usually needs surgery → refer • Removed for infection → re-insert after treatment + 4-week wait (selected treated repeat-peritonitis: same-sitting exchange — nephrology decision). • Removed for mechanical reason → can re-insert in the same sitting F. Catheter malposition/omental wrap Catheter re-insertion after removal S S P Yes",
+      "document_id": "ICMR_STW_peritoneal-dialysis_71a63fe8",
+      "guideline_title": "Peritoneal Dialysis",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_peritoneal-dialysis_71a63fe8",
+          "guideline_title": "Peritoneal Dialysis",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "tput, symptoms (optimising may take up to 4 weeks) START & MONITOR Start PD prescription — begin with the lowest dextrose concentration Worsening uraemia or ﬂuid overload (poor UF)? T Refer nephrologist for prescription change Yes Continue current prescription; keep monitoring No S T P No A. Peritonitis — catch early B. Exit-site infection Redness/swelling/tenderness over tunnel → Refer - usually needs catheter removal C. Tunnel infection D. Poor inﬂow/outﬂow E. Pleuro-peritoneal shunting Tip wa"
+        }
+      ],
+      "properties": {
+        "text": "tput, symptoms (optimising may take up to 4 weeks) START & MONITOR Start PD prescription — begin with the lowest dextrose concentration Worsening uraemia or ﬂuid overload (poor UF)? T Refer nephrologist for prescription change Yes Continue current prescription; keep monitoring No S T P No A. Peritonitis — catch early B. Exit-site infection Redness/swelling/tenderness over tunnel → Refer - usually needs catheter removal C. Tunnel infection D. Poor inﬂow/outﬂow E. Pleuro-peritoneal shunting Tip wandered out of pelvis or omentum wrapped → common cause of poor ﬂow → usually needs surgery → refer • Removed for infection → re-insert after treatment + 4-week wait (selected treated repeat-peritonitis: same-sitting exchange — nephrology decision). • Removed for mechanical reason → can re-insert in the same sitting F. Catheter malposition/omental wrap Catheter re-insertion after removal S S P Yes",
+        "status": "extracted"
+      }
+    },
+    {
+      "id": "clinicalchunk:5ec8e4ee2e68232b4bddb292",
+      "label": "ClinicalChunk",
+      "name": "Complete full antibiotic course; review No S P Peritoneal Dialysis IV: Intravenous KRT: Kidney Replacement Therapy P: Primary PD: Peritoneal Dialysis T Refer — may need catheter removal (EMERGENCY) T T T T S T INDIA Relapsing or culture-negative peritonitis not responding → think tuberculous or fungal peritonitis → refer S: Secondary T: Tertiary TB: Tuberculosis UF: Ultrafiltration",
+      "document_id": "ICMR_STW_peritoneal-dialysis_71a63fe8",
+      "guideline_title": "Peritoneal Dialysis",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_peritoneal-dialysis_71a63fe8",
+          "guideline_title": "Peritoneal Dialysis",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Complete full antibiotic course; review No S P Peritoneal Dialysis IV: Intravenous KRT: Kidney Replacement Therapy P: Primary PD: Peritoneal Dialysis T Refer — may need catheter removal (EMERGENCY) T T T T S T INDIA Relapsing or culture-negative peritonitis not responding → think tuberculous or fungal peritonitis → refer S: Secondary T: Tertiary TB: Tuberculosis UF: Ultraﬁltration"
+        }
+      ],
+      "properties": {
+        "text": "Complete full antibiotic course; review No S P Peritoneal Dialysis IV: Intravenous KRT: Kidney Replacement Therapy P: Primary PD: Peritoneal Dialysis T Refer — may need catheter removal (EMERGENCY) T T T T S T INDIA Relapsing or culture-negative peritonitis not responding → think tuberculous or fungal peritonitis → refer S: Secondary T: Tertiary TB: Tuberculosis UF: Ultraﬁltration",
+        "status": "extracted"
+      }
+    },
+    {
+      "id": "disease:acute-kidney-injury",
+      "label": "Disease",
+      "name": "acute kidney injury",
+      "document_id": "ICMR_STW_peritoneal-dialysis_71a63fe8",
+      "guideline_title": "Peritoneal Dialysis",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_peritoneal-dialysis_71a63fe8",
+          "guideline_title": "Peritoneal Dialysis",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "AKI: Acute Kidney Injury"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "disease:chronic-kidney-disease",
+      "label": "Disease",
+      "name": "chronic kidney disease",
+      "document_id": "ICMR_STW_peritoneal-dialysis_71a63fe8",
+      "guideline_title": "Peritoneal Dialysis",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_peritoneal-dialysis_71a63fe8",
+          "guideline_title": "Peritoneal Dialysis",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "CKD: Chronic Kidney Disease"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "symptom:fever",
+      "label": "Symptom",
+      "name": "fever",
+      "document_id": "ICMR_STW_peritoneal-dialysis_71a63fe8",
+      "guideline_title": "Peritoneal Dialysis",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_peritoneal-dialysis_71a63fe8",
+          "guideline_title": "Peritoneal Dialysis",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "bag, pain, fever, exit redness"
+        },
+        {
+          "document_id": "ICMR_STW_peritoneal-dialysis_71a63fe8",
+          "guideline_title": "Peritoneal Dialysis",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Cloudy effluent and/or abdominal pain ± fever?"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "disease:sepsis",
+      "label": "Disease",
+      "name": "sepsis",
+      "document_id": "ICMR_STW_peritoneal-dialysis_71a63fe8",
+      "guideline_title": "Peritoneal Dialysis",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_peritoneal-dialysis_71a63fe8",
+          "guideline_title": "Peritoneal Dialysis",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Active abdominal sepsis or inflammation"
+        },
+        {
+          "document_id": "ICMR_STW_peritoneal-dialysis_71a63fe8",
+          "guideline_title": "Peritoneal Dialysis",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "preferred; IV if severe sepsis"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "diagnostictest:chest-x-ray",
+      "label": "DiagnosticTest",
+      "name": "chest x-ray",
+      "document_id": "ICMR_STW_peritoneal-dialysis_71a63fe8",
+      "guideline_title": "Peritoneal Dialysis",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_peritoneal-dialysis_71a63fe8",
+          "guideline_title": "Peritoneal Dialysis",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Chest X-ray before insertion"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "medication:vancomycin",
+      "label": "Medication",
+      "name": "vancomycin",
+      "document_id": "ICMR_STW_peritoneal-dialysis_71a63fe8",
+      "guideline_title": "Peritoneal Dialysis",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_peritoneal-dialysis_71a63fe8",
+          "guideline_title": "Peritoneal Dialysis",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "before/during - e.g. Inj. Vancomycin"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "treatment:dialysis",
+      "label": "Treatment",
+      "name": "dialysis",
+      "document_id": "ICMR_STW_peritoneal-dialysis_71a63fe8",
+      "guideline_title": "Peritoneal Dialysis",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_peritoneal-dialysis_71a63fe8",
+          "guideline_title": "Peritoneal Dialysis",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "A stiff or soft peritoneal dialysis"
+        },
+        {
+          "document_id": "ICMR_STW_peritoneal-dialysis_71a63fe8",
+          "guideline_title": "Peritoneal Dialysis",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "ISPD Guidelines - International Society for Peritoneal Dialysis https://ispd.org/guidelines"
+        },
+        {
+          "document_id": "ICMR_STW_peritoneal-dialysis_71a63fe8",
+          "guideline_title": "Peritoneal Dialysis",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Peritoneal Dialysis"
+        },
+        {
+          "document_id": "ICMR_STW_peritoneal-dialysis_71a63fe8",
+          "guideline_title": "Peritoneal Dialysis",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "PD: Peritoneal Dialysis"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "symptom:swelling",
+      "label": "Symptom",
+      "name": "swelling",
+      "document_id": "ICMR_STW_peritoneal-dialysis_71a63fe8",
+      "guideline_title": "Peritoneal Dialysis",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_peritoneal-dialysis_71a63fe8",
+          "guideline_title": "Peritoneal Dialysis",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Blood pressure & swelling"
+        },
+        {
+          "document_id": "ICMR_STW_peritoneal-dialysis_71a63fe8",
+          "guideline_title": "Peritoneal Dialysis",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Redness/swelling/tenderness over tunnel →"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "symptom:abdominal-pain",
+      "label": "Symptom",
+      "name": "abdominal pain",
+      "document_id": "ICMR_STW_peritoneal-dialysis_71a63fe8",
+      "guideline_title": "Peritoneal Dialysis",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_peritoneal-dialysis_71a63fe8",
+          "guideline_title": "Peritoneal Dialysis",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Cloudy effluent and/or abdominal pain ± fever?"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "medication:ciprofloxacin",
+      "label": "Medication",
+      "name": "ciprofloxacin",
+      "document_id": "ICMR_STW_peritoneal-dialysis_71a63fe8",
+      "guideline_title": "Peritoneal Dialysis",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_peritoneal-dialysis_71a63fe8",
+          "guideline_title": "Peritoneal Dialysis",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "ciprofloxacin). Not settling or tunnel involved → refer."
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "redflag:send-effluent-for-cell-count-culture-if-lab",
+      "label": "RedFlag",
+      "name": "Send effluent for cell count + culture if lab",
+      "document_id": "ICMR_STW_peritoneal-dialysis_71a63fe8",
+      "guideline_title": "Peritoneal Dialysis",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_peritoneal-dialysis_71a63fe8",
+          "guideline_title": "Peritoneal Dialysis",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "1. Send efﬂuent for cell count + culture if lab"
+        },
+        {
+          "document_id": "ICMR_STW_peritoneal-dialysis_71a63fe8",
+          "guideline_title": "Peritoneal Dialysis",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Send effluent for cell count + culture if lab"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "disease:tuberculosis",
+      "label": "Disease",
+      "name": "tuberculosis",
+      "document_id": "ICMR_STW_peritoneal-dialysis_71a63fe8",
+      "guideline_title": "Peritoneal Dialysis",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_peritoneal-dialysis_71a63fe8",
+          "guideline_title": "Peritoneal Dialysis",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "TB: Tuberculosis"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "contraindication:any-contraindication-to-pd",
+      "label": "Contraindication",
+      "name": "Any contraindication to PD?",
+      "document_id": "ICMR_STW_peritoneal-dialysis_71a63fe8",
+      "guideline_title": "Peritoneal Dialysis",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_peritoneal-dialysis_71a63fe8",
+          "guideline_title": "Peritoneal Dialysis",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Any contraindication to PD?"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "redflag:cloudy-effluent-and-or-abdominal-pain-fever",
+      "label": "RedFlag",
+      "name": "Cloudy effluent and/or abdominal pain ± fever?",
+      "document_id": "ICMR_STW_peritoneal-dialysis_71a63fe8",
+      "guideline_title": "Peritoneal Dialysis",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_peritoneal-dialysis_71a63fe8",
+          "guideline_title": "Peritoneal Dialysis",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Cloudy effluent and/or abdominal pain ± fever?"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "redflag:treat-constipation-first-common-cause-do-a",
+      "label": "RedFlag",
+      "name": "Treat constipation first (common cause). Do a",
+      "document_id": "ICMR_STW_peritoneal-dialysis_71a63fe8",
+      "guideline_title": "Peritoneal Dialysis",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_peritoneal-dialysis_71a63fe8",
+          "guideline_title": "Peritoneal Dialysis",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Treat constipation first (common cause). Do a"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "redflag:quick-in-out-test-in-1020-min-out-2030",
+      "label": "RedFlag",
+      "name": "quick in/out test — in 10–20 min, out 20–30",
+      "document_id": "ICMR_STW_peritoneal-dialysis_71a63fe8",
+      "guideline_title": "Peritoneal Dialysis",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_peritoneal-dialysis_71a63fe8",
+          "guideline_title": "Peritoneal Dialysis",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "quick in/out test — in 10–20 min, out 20–30"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "redflag:min-most-fluid-returns-obstruction-unlikely",
+      "label": "RedFlag",
+      "name": "min, most fluid returns → obstruction unlikely.",
+      "document_id": "ICMR_STW_peritoneal-dialysis_71a63fe8",
+      "guideline_title": "Peritoneal Dialysis",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_peritoneal-dialysis_71a63fe8",
+          "guideline_title": "Peritoneal Dialysis",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "min, most fluid returns → obstruction unlikely."
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "redflag:abnormal-suspected-refer",
+      "label": "RedFlag",
+      "name": "Abnormal / suspected → refer",
+      "document_id": "ICMR_STW_peritoneal-dialysis_71a63fe8",
+      "guideline_title": "Peritoneal Dialysis",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_peritoneal-dialysis_71a63fe8",
+          "guideline_title": "Peritoneal Dialysis",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Abnormal / suspected → refer"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "redflag:poor-uf-new-worsening-pleural-effusion",
+      "label": "RedFlag",
+      "name": "Poor UF + new/worsening pleural effusion →",
+      "document_id": "ICMR_STW_peritoneal-dialysis_71a63fe8",
+      "guideline_title": "Peritoneal Dialysis",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_peritoneal-dialysis_71a63fe8",
+          "guideline_title": "Peritoneal Dialysis",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Poor UF + new/worsening pleural effusion →"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "redflag:diagnose-by-pleural-tap-showing-very-high",
+      "label": "RedFlag",
+      "name": "diagnose by pleural tap showing very high",
+      "document_id": "ICMR_STW_peritoneal-dialysis_71a63fe8",
+      "guideline_title": "Peritoneal Dialysis",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_peritoneal-dialysis_71a63fe8",
+          "guideline_title": "Peritoneal Dialysis",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "diagnose by pleural tap showing very high"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "redflag:glucose-use-diluted-samples-refer",
+      "label": "RedFlag",
+      "name": "glucose (use diluted samples) → refer",
+      "document_id": "ICMR_STW_peritoneal-dialysis_71a63fe8",
+      "guideline_title": "Peritoneal Dialysis",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_peritoneal-dialysis_71a63fe8",
+          "guideline_title": "Peritoneal Dialysis",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "glucose (use diluted samples) → refer"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "redflag:always-examine-exit-site-tunnel-at-the-same",
+      "label": "RedFlag",
+      "name": "Always examine exit site & tunnel at the same",
+      "document_id": "ICMR_STW_peritoneal-dialysis_71a63fe8",
+      "guideline_title": "Peritoneal Dialysis",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_peritoneal-dialysis_71a63fe8",
+          "guideline_title": "Peritoneal Dialysis",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Always examine exit site & tunnel at the same"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "redflag:not-better-by-5-days-recurrent-or-exit-tunnel",
+      "label": "RedFlag",
+      "name": "Not better by ~5 days, recurrent, or exit/tunnel",
+      "document_id": "ICMR_STW_peritoneal-dialysis_71a63fe8",
+      "guideline_title": "Peritoneal Dialysis",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_peritoneal-dialysis_71a63fe8",
+          "guideline_title": "Peritoneal Dialysis",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Not better by ~5 days, recurrent, or exit/tunnel"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "redflag:discharge-redness-at-exit-site-oral-antibiotics-e-g",
+      "label": "RedFlag",
+      "name": "Discharge / redness at exit site → oral antibiotics (e.g.",
+      "document_id": "ICMR_STW_peritoneal-dialysis_71a63fe8",
+      "guideline_title": "Peritoneal Dialysis",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_peritoneal-dialysis_71a63fe8",
+          "guideline_title": "Peritoneal Dialysis",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Discharge / redness at exit site → oral antibiotics (e.g."
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "redflag:ciprofloxacin-not-settling-or-tunnel-involved-refer",
+      "label": "RedFlag",
+      "name": "ciprofloxacin). Not settling or tunnel involved → refer.",
+      "document_id": "ICMR_STW_peritoneal-dialysis_71a63fe8",
+      "guideline_title": "Peritoneal Dialysis",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_peritoneal-dialysis_71a63fe8",
+          "guideline_title": "Peritoneal Dialysis",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "ciprofloxacin). Not settling or tunnel involved → refer."
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "redflag:available-2-start-empirical-antibiotics-without",
+      "label": "RedFlag",
+      "name": "available. 2. Start empirical antibiotics without",
+      "document_id": "ICMR_STW_peritoneal-dialysis_71a63fe8",
+      "guideline_title": "Peritoneal Dialysis",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_peritoneal-dialysis_71a63fe8",
+          "guideline_title": "Peritoneal Dialysis",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "available. 2. Start empirical antibiotics without"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "redflag:delay-per-local-protocol-intraperitoneal-ip",
+      "label": "RedFlag",
+      "name": "delay per local protocol - intraperitoneal (IP)",
+      "document_id": "ICMR_STW_peritoneal-dialysis_71a63fe8",
+      "guideline_title": "Peritoneal Dialysis",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_peritoneal-dialysis_71a63fe8",
+          "guideline_title": "Peritoneal Dialysis",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "delay per local protocol - intraperitoneal (IP)"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "redflag:preferred-iv-if-severe-sepsis",
+      "label": "RedFlag",
+      "name": "preferred; IV if severe sepsis",
+      "document_id": "ICMR_STW_peritoneal-dialysis_71a63fe8",
+      "guideline_title": "Peritoneal Dialysis",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_peritoneal-dialysis_71a63fe8",
+          "guideline_title": "Peritoneal Dialysis",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "preferred; IV if severe sepsis"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "referralcriteria:refer-to-a-centre-with-an-established-pd",
+      "label": "ReferralCriteria",
+      "name": "Refer to a centre with an established PD",
+      "document_id": "ICMR_STW_peritoneal-dialysis_71a63fe8",
+      "guideline_title": "Peritoneal Dialysis",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_peritoneal-dialysis_71a63fe8",
+          "guideline_title": "Peritoneal Dialysis",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Refer to a centre with an established PD"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "referralcriteria:refer-now-treat-catheter-removal-as-an-emergency-when",
+      "label": "ReferralCriteria",
+      "name": "REFER NOW - treat catheter removal as an EMERGENCY when",
+      "document_id": "ICMR_STW_peritoneal-dialysis_71a63fe8",
+      "guideline_title": "Peritoneal Dialysis",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_peritoneal-dialysis_71a63fe8",
+          "guideline_title": "Peritoneal Dialysis",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "REFER NOW - treat catheter removal as an EMERGENCY when"
+        }
+      ],
+      "properties": {}
+    }
+  ],
+  "relationships": [
+    {
+      "id": "457df76db40628f7954d3563d04a9be8cb5a3726f430df9efccaed226887210d",
+      "type": "PUBLISHED_BY",
+      "source_id": "guideline:peritoneal-dialysis",
+      "source_label": "Guideline",
+      "target_id": "organization:department-of-health-research",
+      "target_label": "Organization",
+      "document_id": "ICMR_STW_peritoneal-dialysis_71a63fe8",
+      "guideline_title": "Peritoneal Dialysis",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_peritoneal-dialysis_71a63fe8",
+        "guideline_title": "Peritoneal Dialysis",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Department of Health Research"
+      },
+      "source_text": "Department of Health Research"
+    },
+    {
+      "id": "5cbdd591722db71a9fb4ef90deb669ee32766f6332d99ae6ce115c8219a4076b",
+      "type": "PART_OF_GUIDELINE",
+      "source_id": "workflow:peritoneal-dialysis",
+      "source_label": "Workflow",
+      "target_id": "guideline:peritoneal-dialysis",
+      "target_label": "Guideline",
+      "document_id": "ICMR_STW_peritoneal-dialysis_71a63fe8",
+      "guideline_title": "Peritoneal Dialysis",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_peritoneal-dialysis_71a63fe8",
+        "guideline_title": "Peritoneal Dialysis",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "PERITONEAL DIALYSIS"
+      },
+      "source_text": "PERITONEAL DIALYSIS"
+    },
+    {
+      "id": "7dcbb69aa289d3671eb49d1f7304053c2f66cc8c106fbe639b6aade897d999ca",
+      "type": "MENTIONS",
+      "source_id": "workflow:peritoneal-dialysis",
+      "source_label": "Workflow",
+      "target_id": "disease:peritoneal-dialysis",
+      "target_label": "Disease",
+      "document_id": "ICMR_STW_peritoneal-dialysis_71a63fe8",
+      "guideline_title": "Peritoneal Dialysis",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_peritoneal-dialysis_71a63fe8",
+        "guideline_title": "Peritoneal Dialysis",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "PERITONEAL DIALYSIS"
+      },
+      "source_text": "PERITONEAL DIALYSIS"
+    },
+    {
+      "id": "79cb6201e05f1f10e5f17e90570b3968b9c45f1534e6b4d13b0d845641d5fbeb",
+      "type": "HAS_SECTION",
+      "source_id": "workflow:peritoneal-dialysis",
+      "source_label": "Workflow",
+      "target_id": "section:peritoneal-dialysis-red-flags",
+      "target_label": "Section",
+      "document_id": "ICMR_STW_peritoneal-dialysis_71a63fe8",
+      "guideline_title": "Peritoneal Dialysis",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_peritoneal-dialysis_71a63fe8",
+        "guideline_title": "Peritoneal Dialysis",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "RED FLAGS - ACT & REFER"
+      },
+      "source_text": "RED FLAGS - ACT & REFER"
+    },
+    {
+      "id": "e21c032c82189d5f78938ad9bf22beab4f970c34cb5d3391f859a2e04e7ca523",
+      "type": "HAS_SECTION",
+      "source_id": "workflow:peritoneal-dialysis",
+      "source_label": "Workflow",
+      "target_id": "section:peritoneal-dialysis-monitoring",
+      "target_label": "Section",
+      "document_id": "ICMR_STW_peritoneal-dialysis_71a63fe8",
+      "guideline_title": "Peritoneal Dialysis",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_peritoneal-dialysis_71a63fe8",
+        "guideline_title": "Peritoneal Dialysis",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "monitoring"
+      },
+      "source_text": "monitoring"
+    },
+    {
+      "id": "4fd2d45a3cc168768ec2cc22527e9b4c460f8a224c003057ba527bf7ba67275c",
+      "type": "HAS_CHUNK",
+      "source_id": "workflow:peritoneal-dialysis",
+      "source_label": "Workflow",
+      "target_id": "clinicalchunk:f02c59b1e9361c141327cd62",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_peritoneal-dialysis_71a63fe8",
+      "guideline_title": "Peritoneal Dialysis",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_peritoneal-dialysis_71a63fe8",
+        "guideline_title": "Peritoneal Dialysis",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Standard Treatment Workﬂow PERITONEAL DIALYSIS ICD-11-QB94.2 CLEANING YOUR BLOOD, CLEARING THE WAY FOR A BETTER LIFE Department of Health Research Ministry of Health and Family Welfare, Government of India July/ 2026 This STW has been prepared by national experts of India with feasibility considerations for various levels of healthcare system in the country. These broad guidelines are advisory, and are based on expert opinions and available scientiﬁc evidence. There may be variations in the mana"
+      },
+      "source_text": "Standard Treatment Workﬂow PERITONEAL DIALYSIS ICD-11-QB94.2 CLEANING YOUR BLOOD, CLEARING THE WAY FOR A BETTER LIFE Department of Health Research Ministry of Health and Family Welfare, Government of India July/ 2026 This STW has been prepared by national experts of India with feasibility considerations for various levels of healthcare system in the country. These broad guidelines are advisory, and are based on expert opinions and available scientiﬁc evidence. There may be variations in the mana"
+    },
+    {
+      "id": "674a28f0d194a071dacc22417d908acf3b640de17a4f701d9db78afc7e317b4e",
+      "type": "HAS_CHUNK",
+      "source_id": "workflow:peritoneal-dialysis",
+      "source_label": "Workflow",
+      "target_id": "clinicalchunk:4749c486357f37e607144725",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_peritoneal-dialysis_71a63fe8",
+      "guideline_title": "Peritoneal Dialysis",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_peritoneal-dialysis_71a63fe8",
+        "guideline_title": "Peritoneal Dialysis",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "ICATIONS DAILY CARE, INFECTION CONTROL & FOLLOW-UP PATIENT & CAREGIVER EDUCATION REFERENCES AKI: Acute Kidney Injury CKD: Chronic Kidney Disease HD: Haemodialysis IP: Intraperitoneal ISPD: International Society for SELECTION CHECKLIST Assess PD suitability: abdomen, home support, comorbidities Any contraindication to PD? Refer to a centre with an established PD programme for catheter insertion & training Counsel patient & family; take informed consent Consider HD/other KRT, or refer nephrology t"
+      },
+      "source_text": "ICATIONS DAILY CARE, INFECTION CONTROL & FOLLOW-UP PATIENT & CAREGIVER EDUCATION REFERENCES AKI: Acute Kidney Injury CKD: Chronic Kidney Disease HD: Haemodialysis IP: Intraperitoneal ISPD: International Society for SELECTION CHECKLIST Assess PD suitability: abdomen, home support, comorbidities Any contraindication to PD? Refer to a centre with an established PD programme for catheter insertion & training Counsel patient & family; take informed consent Consider HD/other KRT, or refer nephrology t"
+    },
+    {
+      "id": "5f1cb68974147da1d4c3c6b500467f1788bac750c1253f9dad8dfe78625bb31f",
+      "type": "HAS_CHUNK",
+      "source_id": "workflow:peritoneal-dialysis",
+      "source_label": "Workflow",
+      "target_id": "clinicalchunk:6f988edcf526a119b57b29b6",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_peritoneal-dialysis_71a63fe8",
+      "guideline_title": "Peritoneal Dialysis",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_peritoneal-dialysis_71a63fe8",
+        "guideline_title": "Peritoneal Dialysis",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "ll • Any change of caregiver • Any technique error seen Suitable for PD if • Wants home therapy / lives far from a unit • Willing, able caregiver or can self-perform • Clean space, water & storage at home • Good residual urine; or HD access exhausted Caution /re-evaluate if • Abdominal wall defect / large hernia / ostomy • Active abdominal sepsis or inﬂammation • Severely distorted anatomy / many adhesions • No home support & cannot self-perform INDIA Most are relative — discuss with nephrology "
+      },
+      "source_text": "ll • Any change of caregiver • Any technique error seen Suitable for PD if • Wants home therapy / lives far from a unit • Willing, able caregiver or can self-perform • Clean space, water & storage at home • Good residual urine; or HD access exhausted Caution /re-evaluate if • Abdominal wall defect / large hernia / ostomy • Active abdominal sepsis or inﬂammation • Severely distorted anatomy / many adhesions • No home support & cannot self-perform INDIA Most are relative — discuss with nephrology "
+    },
+    {
+      "id": "4a752c507d563598e8c5983ae1fc4582e25162a140fff677e3b1cacf5ac58dcc",
+      "type": "HAS_CHUNK",
+      "source_id": "workflow:peritoneal-dialysis",
+      "source_label": "Workflow",
+      "target_id": "clinicalchunk:2a98a1e5f1d6b16f1144709b",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_peritoneal-dialysis_71a63fe8",
+      "guideline_title": "Peritoneal Dialysis",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_peritoneal-dialysis_71a63fe8",
+        "guideline_title": "Peritoneal Dialysis",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "e insertion • Treat constipation; empty bladder; mark exit site At insertion-infection control • Prophylactic IV antibiotic just before/during - e.g. Inj. Vancomycin 1 g IV • Strict aseptic technique throughout Daily catheter care • Hand hygiene before handling the catheter; clean, dry exit-site care. • Report redness, discharge, pain or cloudy efﬂuent early Intercurrent illness/procedures • Do procedures on an empty abdomen (drain PD ﬂuid ﬁrst). • Prophylactic antibiotics before invasive proced"
+      },
+      "source_text": "e insertion • Treat constipation; empty bladder; mark exit site At insertion-infection control • Prophylactic IV antibiotic just before/during - e.g. Inj. Vancomycin 1 g IV • Strict aseptic technique throughout Daily catheter care • Hand hygiene before handling the catheter; clean, dry exit-site care. • Report redness, discharge, pain or cloudy efﬂuent early Intercurrent illness/procedures • Do procedures on an empty abdomen (drain PD ﬂuid ﬁrst). • Prophylactic antibiotics before invasive proced"
+    },
+    {
+      "id": "5cc14fa941f60d25ff5c775d428016b874a2dc4074145c0982e9c280c7c18e35",
+      "type": "HAS_CHUNK",
+      "source_id": "workflow:peritoneal-dialysis",
+      "source_label": "Workflow",
+      "target_id": "clinicalchunk:ffdf2cf9dfeb0396ee963942",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_peritoneal-dialysis_71a63fe8",
+      "guideline_title": "Peritoneal Dialysis",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_peritoneal-dialysis_71a63fe8",
+        "guideline_title": "Peritoneal Dialysis",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "low volumes and watch for leak/pain HOME MONITORING SHEET Patient/caregiver records daily — bring to every visit: • Body weight • Ultraﬁltration (UF) — ﬂuid removed each exchange • Urine output • Blood pressure & swelling (ﬂuid-overload signs) • Efﬂuent appearance — clear vs cloudy TIP: If a lab is far, teach the family to photograph a cloudy bag and call early — cloudy efﬂuent = suspect peritonitis • PD is as effective as haemodialysis (HD) in properly selected patients. • Prefer PD when the pa"
+      },
+      "source_text": "low volumes and watch for leak/pain HOME MONITORING SHEET Patient/caregiver records daily — bring to every visit: • Body weight • Ultraﬁltration (UF) — ﬂuid removed each exchange • Urine output • Blood pressure & swelling (ﬂuid-overload signs) • Efﬂuent appearance — clear vs cloudy TIP: If a lab is far, teach the family to photograph a cloudy bag and call early — cloudy efﬂuent = suspect peritonitis • PD is as effective as haemodialysis (HD) in properly selected patients. • Prefer PD when the pa"
+    },
+    {
+      "id": "ce82f7e532b732d127eb89b03616eb1514ff5d4864192eb98128ffc8994cc433",
+      "type": "HAS_CHUNK",
+      "source_id": "workflow:peritoneal-dialysis",
+      "source_label": "Workflow",
+      "target_id": "clinicalchunk:65928469b4dd4a54dc9e11ea",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_peritoneal-dialysis_71a63fe8",
+      "guideline_title": "Peritoneal Dialysis",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_peritoneal-dialysis_71a63fe8",
+        "guideline_title": "Peritoneal Dialysis",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "for Peritoneal Dialysis https://ispd.org/guidelines WHY & WHEN TO CONSIDER PD • REFER NOW - treat catheter removal as an EMERGENCY when • Peritonitis not responding by ~5 days • Peritonitis with exit-site / tunnel infection together • Tunnel infection (usually needs catheter removal) • Recurrent / relapsing peritonitis, or culture-negative & not improving (think TB / fungal) Also refer (non-urgent): • Catheter insertion & structured PD training • Poor ultraﬁltration / uraemia → prescription chan"
+      },
+      "source_text": "for Peritoneal Dialysis https://ispd.org/guidelines WHY & WHEN TO CONSIDER PD • REFER NOW - treat catheter removal as an EMERGENCY when • Peritonitis not responding by ~5 days • Peritonitis with exit-site / tunnel infection together • Tunnel infection (usually needs catheter removal) • Recurrent / relapsing peritonitis, or culture-negative & not improving (think TB / fungal) Also refer (non-urgent): • Catheter insertion & structured PD training • Poor ultraﬁltration / uraemia → prescription chan"
+    },
+    {
+      "id": "49b11046660da9f1f23146e9dc8aac49492cee42d8fda8d8eabf90226217af3a",
+      "type": "HAS_CHUNK",
+      "source_id": "section:peritoneal-dialysis-red-flags",
+      "source_label": "Section",
+      "target_id": "clinicalchunk:65928469b4dd4a54dc9e11ea",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_peritoneal-dialysis_71a63fe8",
+      "guideline_title": "Peritoneal Dialysis",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_peritoneal-dialysis_71a63fe8",
+        "guideline_title": "Peritoneal Dialysis",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "for Peritoneal Dialysis https://ispd.org/guidelines WHY & WHEN TO CONSIDER PD • REFER NOW - treat catheter removal as an EMERGENCY when • Peritonitis not responding by ~5 days • Peritonitis with exit-site / tunnel infection together • Tunnel infection (usually needs catheter removal) • Recurrent / relapsing peritonitis, or culture-negative & not improving (think TB / fungal) Also refer (non-urgent): • Catheter insertion & structured PD training • Poor ultraﬁltration / uraemia → prescription chan"
+      },
+      "source_text": "for Peritoneal Dialysis https://ispd.org/guidelines WHY & WHEN TO CONSIDER PD • REFER NOW - treat catheter removal as an EMERGENCY when • Peritonitis not responding by ~5 days • Peritonitis with exit-site / tunnel infection together • Tunnel infection (usually needs catheter removal) • Recurrent / relapsing peritonitis, or culture-negative & not improving (think TB / fungal) Also refer (non-urgent): • Catheter insertion & structured PD training • Poor ultraﬁltration / uraemia → prescription chan"
+    },
+    {
+      "id": "4f197684ba960955dea36c3ae6bd211ceafadcd945f7d01dfd099d7ba33cabe8",
+      "type": "HAS_CHUNK",
+      "source_id": "section:peritoneal-dialysis-red-flags",
+      "source_label": "Section",
+      "target_id": "clinicalchunk:dfd984d0d411b69c49c468f4",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_peritoneal-dialysis_71a63fe8",
+      "guideline_title": "Peritoneal Dialysis",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_peritoneal-dialysis_71a63fe8",
+        "guideline_title": "Peritoneal Dialysis",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "ucose (use diluted samples) → refer Always examine exit site & tunnel at the same time Not better by ~5 days, recurrent, or exit/tunnel also infected? Discharge / redness at exit site → oral antibiotics (e.g. ciproﬂoxacin). Not settling or tunnel involved → refer. 1. Send efﬂuent for cell count + culture if lab available. 2. Start empirical antibiotics without delay per local protocol - intraperitoneal (IP) preferred; IV if severe sepsis PATIENT SELECTION Kidney failure needing maintenance KRT S"
+      },
+      "source_text": "ucose (use diluted samples) → refer Always examine exit site & tunnel at the same time Not better by ~5 days, recurrent, or exit/tunnel also infected? Discharge / redness at exit site → oral antibiotics (e.g. ciproﬂoxacin). Not settling or tunnel involved → refer. 1. Send efﬂuent for cell count + culture if lab available. 2. Start empirical antibiotics without delay per local protocol - intraperitoneal (IP) preferred; IV if severe sepsis PATIENT SELECTION Kidney failure needing maintenance KRT S"
+    },
+    {
+      "id": "8ba40aa361b9f5d584cbdc36b117b080bc34b775fb6b37c4c6a74f440f1de5f7",
+      "type": "HAS_CHUNK",
+      "source_id": "section:peritoneal-dialysis-red-flags",
+      "source_label": "Section",
+      "target_id": "clinicalchunk:abf97ba68b8b402f12647e56",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_peritoneal-dialysis_71a63fe8",
+      "guideline_title": "Peritoneal Dialysis",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_peritoneal-dialysis_71a63fe8",
+        "guideline_title": "Peritoneal Dialysis",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "tput, symptoms (optimising may take up to 4 weeks) START & MONITOR Start PD prescription — begin with the lowest dextrose concentration Worsening uraemia or ﬂuid overload (poor UF)? T Refer nephrologist for prescription change Yes Continue current prescription; keep monitoring No S T P No A. Peritonitis — catch early B. Exit-site infection Redness/swelling/tenderness over tunnel → Refer - usually needs catheter removal C. Tunnel infection D. Poor inﬂow/outﬂow E. Pleuro-peritoneal shunting Tip wa"
+      },
+      "source_text": "tput, symptoms (optimising may take up to 4 weeks) START & MONITOR Start PD prescription — begin with the lowest dextrose concentration Worsening uraemia or ﬂuid overload (poor UF)? T Refer nephrologist for prescription change Yes Continue current prescription; keep monitoring No S T P No A. Peritonitis — catch early B. Exit-site infection Redness/swelling/tenderness over tunnel → Refer - usually needs catheter removal C. Tunnel infection D. Poor inﬂow/outﬂow E. Pleuro-peritoneal shunting Tip wa"
+    },
+    {
+      "id": "22858d0665f21de789d27aedac8d8727435420417294779795ac3e196e88f3dd",
+      "type": "HAS_CHUNK",
+      "source_id": "section:peritoneal-dialysis-monitoring",
+      "source_label": "Section",
+      "target_id": "clinicalchunk:abf97ba68b8b402f12647e56",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_peritoneal-dialysis_71a63fe8",
+      "guideline_title": "Peritoneal Dialysis",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_peritoneal-dialysis_71a63fe8",
+        "guideline_title": "Peritoneal Dialysis",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "tput, symptoms (optimising may take up to 4 weeks) START & MONITOR Start PD prescription — begin with the lowest dextrose concentration Worsening uraemia or ﬂuid overload (poor UF)? T Refer nephrologist for prescription change Yes Continue current prescription; keep monitoring No S T P No A. Peritonitis — catch early B. Exit-site infection Redness/swelling/tenderness over tunnel → Refer - usually needs catheter removal C. Tunnel infection D. Poor inﬂow/outﬂow E. Pleuro-peritoneal shunting Tip wa"
+      },
+      "source_text": "tput, symptoms (optimising may take up to 4 weeks) START & MONITOR Start PD prescription — begin with the lowest dextrose concentration Worsening uraemia or ﬂuid overload (poor UF)? T Refer nephrologist for prescription change Yes Continue current prescription; keep monitoring No S T P No A. Peritonitis — catch early B. Exit-site infection Redness/swelling/tenderness over tunnel → Refer - usually needs catheter removal C. Tunnel infection D. Poor inﬂow/outﬂow E. Pleuro-peritoneal shunting Tip wa"
+    },
+    {
+      "id": "a1623a2a81ca3ca0bf8297e8e070a8de9ebda98c78abaadbbdd89f1ba1b027e2",
+      "type": "HAS_CHUNK",
+      "source_id": "section:peritoneal-dialysis-monitoring",
+      "source_label": "Section",
+      "target_id": "clinicalchunk:5ec8e4ee2e68232b4bddb292",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_peritoneal-dialysis_71a63fe8",
+      "guideline_title": "Peritoneal Dialysis",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_peritoneal-dialysis_71a63fe8",
+        "guideline_title": "Peritoneal Dialysis",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Complete full antibiotic course; review No S P Peritoneal Dialysis IV: Intravenous KRT: Kidney Replacement Therapy P: Primary PD: Peritoneal Dialysis T Refer — may need catheter removal (EMERGENCY) T T T T S T INDIA Relapsing or culture-negative peritonitis not responding → think tuberculous or fungal peritonitis → refer S: Secondary T: Tertiary TB: Tuberculosis UF: Ultraﬁltration"
+      },
+      "source_text": "Complete full antibiotic course; review No S P Peritoneal Dialysis IV: Intravenous KRT: Kidney Replacement Therapy P: Primary PD: Peritoneal Dialysis T Refer — may need catheter removal (EMERGENCY) T T T T S T INDIA Relapsing or culture-negative peritonitis not responding → think tuberculous or fungal peritonitis → refer S: Secondary T: Tertiary TB: Tuberculosis UF: Ultraﬁltration"
+    },
+    {
+      "id": "7026e24612eb9376c455fb41cf278c9fd340551d19a6ea423e9fc27826d1a3df",
+      "type": "SUPPORTED_BY",
+      "source_id": "disease:acute-kidney-injury",
+      "source_label": "Disease",
+      "target_id": "clinicalchunk:4749c486357f37e607144725",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_peritoneal-dialysis_71a63fe8",
+      "guideline_title": "Peritoneal Dialysis",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_peritoneal-dialysis_71a63fe8",
+        "guideline_title": "Peritoneal Dialysis",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "AKI: Acute Kidney Injury"
+      },
+      "source_text": "AKI: Acute Kidney Injury"
+    },
+    {
+      "id": "99bb989b1167a8bf56f8358c1f80f5a9cebeec69f7701fd49794b737c98b1ce6",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:4749c486357f37e607144725",
+      "source_label": "ClinicalChunk",
+      "target_id": "disease:acute-kidney-injury",
+      "target_label": "Disease",
+      "document_id": "ICMR_STW_peritoneal-dialysis_71a63fe8",
+      "guideline_title": "Peritoneal Dialysis",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_peritoneal-dialysis_71a63fe8",
+        "guideline_title": "Peritoneal Dialysis",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "AKI: Acute Kidney Injury"
+      },
+      "source_text": "AKI: Acute Kidney Injury"
+    },
+    {
+      "id": "0cda911417318063dff26a06938e0bccb3ba8a52a51d2ad2268a718c2c8a962e",
+      "type": "SUPPORTED_BY",
+      "source_id": "disease:chronic-kidney-disease",
+      "source_label": "Disease",
+      "target_id": "clinicalchunk:4749c486357f37e607144725",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_peritoneal-dialysis_71a63fe8",
+      "guideline_title": "Peritoneal Dialysis",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_peritoneal-dialysis_71a63fe8",
+        "guideline_title": "Peritoneal Dialysis",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "CKD: Chronic Kidney Disease"
+      },
+      "source_text": "CKD: Chronic Kidney Disease"
+    },
+    {
+      "id": "d0b7cf0430e58492255322127461aaf4437653fafebc5235fe4532bd522af5bb",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:4749c486357f37e607144725",
+      "source_label": "ClinicalChunk",
+      "target_id": "disease:chronic-kidney-disease",
+      "target_label": "Disease",
+      "document_id": "ICMR_STW_peritoneal-dialysis_71a63fe8",
+      "guideline_title": "Peritoneal Dialysis",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_peritoneal-dialysis_71a63fe8",
+        "guideline_title": "Peritoneal Dialysis",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "CKD: Chronic Kidney Disease"
+      },
+      "source_text": "CKD: Chronic Kidney Disease"
+    },
+    {
+      "id": "fc5b966f93f8ec458ee90d4ffee53fa92f8151aee5be5e317d1fba92b09d4382",
+      "type": "SUPPORTED_BY",
+      "source_id": "symptom:fever",
+      "source_label": "Symptom",
+      "target_id": "clinicalchunk:4749c486357f37e607144725",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_peritoneal-dialysis_71a63fe8",
+      "guideline_title": "Peritoneal Dialysis",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_peritoneal-dialysis_71a63fe8",
+        "guideline_title": "Peritoneal Dialysis",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "bag, pain, fever, exit redness"
+      },
+      "source_text": "bag, pain, fever, exit redness"
+    },
+    {
+      "id": "d1722b3d004a4260a850556d5ce654d0950f94b2f3e5e81f608a815d78967b2f",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:4749c486357f37e607144725",
+      "source_label": "ClinicalChunk",
+      "target_id": "symptom:fever",
+      "target_label": "Symptom",
+      "document_id": "ICMR_STW_peritoneal-dialysis_71a63fe8",
+      "guideline_title": "Peritoneal Dialysis",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_peritoneal-dialysis_71a63fe8",
+        "guideline_title": "Peritoneal Dialysis",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "bag, pain, fever, exit redness"
+      },
+      "source_text": "bag, pain, fever, exit redness"
+    },
+    {
+      "id": "3aed4aced404b0c666e6fe64f1d637647c41df81f59d9bb8b633c1e829e86952",
+      "type": "HAS_SYMPTOM",
+      "source_id": "disease:peritoneal-dialysis",
+      "source_label": "Disease",
+      "target_id": "symptom:fever",
+      "target_label": "Symptom",
+      "document_id": "ICMR_STW_peritoneal-dialysis_71a63fe8",
+      "guideline_title": "Peritoneal Dialysis",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_peritoneal-dialysis_71a63fe8",
+        "guideline_title": "Peritoneal Dialysis",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "bag, pain, fever, exit redness"
+      },
+      "source_text": "bag, pain, fever, exit redness"
+    },
+    {
+      "id": "26d9068066cb2011bfb9a784e499188eead51e6364d07111b91bd9d864cf8117",
+      "type": "SUPPORTED_BY",
+      "source_id": "disease:sepsis",
+      "source_label": "Disease",
+      "target_id": "clinicalchunk:6f988edcf526a119b57b29b6",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_peritoneal-dialysis_71a63fe8",
+      "guideline_title": "Peritoneal Dialysis",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_peritoneal-dialysis_71a63fe8",
+        "guideline_title": "Peritoneal Dialysis",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Active abdominal sepsis or inflammation"
+      },
+      "source_text": "Active abdominal sepsis or inflammation"
+    },
+    {
+      "id": "6045fffc1d65dd3af4a39df258d4e08916b9b6ee0bded746da215f38f1e04056",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:6f988edcf526a119b57b29b6",
+      "source_label": "ClinicalChunk",
+      "target_id": "disease:sepsis",
+      "target_label": "Disease",
+      "document_id": "ICMR_STW_peritoneal-dialysis_71a63fe8",
+      "guideline_title": "Peritoneal Dialysis",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_peritoneal-dialysis_71a63fe8",
+        "guideline_title": "Peritoneal Dialysis",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Active abdominal sepsis or inflammation"
+      },
+      "source_text": "Active abdominal sepsis or inflammation"
+    },
+    {
+      "id": "7a4593d04ac992c18de960fc2ec8060ab64f541c8d65adbcee45ed83d593e080",
+      "type": "SUPPORTED_BY",
+      "source_id": "diagnostictest:chest-x-ray",
+      "source_label": "DiagnosticTest",
+      "target_id": "clinicalchunk:f02c59b1e9361c141327cd62",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_peritoneal-dialysis_71a63fe8",
+      "guideline_title": "Peritoneal Dialysis",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_peritoneal-dialysis_71a63fe8",
+        "guideline_title": "Peritoneal Dialysis",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Chest X-ray before insertion"
+      },
+      "source_text": "Chest X-ray before insertion"
+    },
+    {
+      "id": "4cc5852e960ff915d77e2e03e9fde8b59ac2c65204f021a0ea228349ed874bd8",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:f02c59b1e9361c141327cd62",
+      "source_label": "ClinicalChunk",
+      "target_id": "diagnostictest:chest-x-ray",
+      "target_label": "DiagnosticTest",
+      "document_id": "ICMR_STW_peritoneal-dialysis_71a63fe8",
+      "guideline_title": "Peritoneal Dialysis",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_peritoneal-dialysis_71a63fe8",
+        "guideline_title": "Peritoneal Dialysis",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Chest X-ray before insertion"
+      },
+      "source_text": "Chest X-ray before insertion"
+    },
+    {
+      "id": "371a2207dacb31261ed4cdede719e4b21eac7d2bb53a7ffd7d75e3576486a4a4",
+      "type": "REQUIRES_TEST",
+      "source_id": "disease:peritoneal-dialysis",
+      "source_label": "Disease",
+      "target_id": "diagnostictest:chest-x-ray",
+      "target_label": "DiagnosticTest",
+      "document_id": "ICMR_STW_peritoneal-dialysis_71a63fe8",
+      "guideline_title": "Peritoneal Dialysis",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_peritoneal-dialysis_71a63fe8",
+        "guideline_title": "Peritoneal Dialysis",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Chest X-ray before insertion"
+      },
+      "source_text": "Chest X-ray before insertion"
+    },
+    {
+      "id": "e84a4d369ca85863ff418bc9dee0711b5a998972aaaa567f3b02a25009e6b723",
+      "type": "SUPPORTED_BY",
+      "source_id": "medication:vancomycin",
+      "source_label": "Medication",
+      "target_id": "clinicalchunk:2a98a1e5f1d6b16f1144709b",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_peritoneal-dialysis_71a63fe8",
+      "guideline_title": "Peritoneal Dialysis",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_peritoneal-dialysis_71a63fe8",
+        "guideline_title": "Peritoneal Dialysis",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "before/during - e.g. Inj. Vancomycin"
+      },
+      "source_text": "before/during - e.g. Inj. Vancomycin"
+    },
+    {
+      "id": "60bfbaad8f7292602ead4f02bb4bd5cb0b9b57e811cc1ca0112fcf206df9ed56",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:2a98a1e5f1d6b16f1144709b",
+      "source_label": "ClinicalChunk",
+      "target_id": "medication:vancomycin",
+      "target_label": "Medication",
+      "document_id": "ICMR_STW_peritoneal-dialysis_71a63fe8",
+      "guideline_title": "Peritoneal Dialysis",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_peritoneal-dialysis_71a63fe8",
+        "guideline_title": "Peritoneal Dialysis",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "before/during - e.g. Inj. Vancomycin"
+      },
+      "source_text": "before/during - e.g. Inj. Vancomycin"
+    },
+    {
+      "id": "7155e384f25ce5e4565f28550609f0149329dd58eff2cd56ec32c56de2ecff90",
+      "type": "SUPPORTED_BY",
+      "source_id": "treatment:dialysis",
+      "source_label": "Treatment",
+      "target_id": "clinicalchunk:2a98a1e5f1d6b16f1144709b",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_peritoneal-dialysis_71a63fe8",
+      "guideline_title": "Peritoneal Dialysis",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_peritoneal-dialysis_71a63fe8",
+        "guideline_title": "Peritoneal Dialysis",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "A stiff or soft peritoneal dialysis"
+      },
+      "source_text": "A stiff or soft peritoneal dialysis"
+    },
+    {
+      "id": "15ce73334cea143836e79741e9019492b1a751d6af516a39b0bfc9e4c990aa36",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:2a98a1e5f1d6b16f1144709b",
+      "source_label": "ClinicalChunk",
+      "target_id": "treatment:dialysis",
+      "target_label": "Treatment",
+      "document_id": "ICMR_STW_peritoneal-dialysis_71a63fe8",
+      "guideline_title": "Peritoneal Dialysis",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_peritoneal-dialysis_71a63fe8",
+        "guideline_title": "Peritoneal Dialysis",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "A stiff or soft peritoneal dialysis"
+      },
+      "source_text": "A stiff or soft peritoneal dialysis"
+    },
+    {
+      "id": "97df364c91a5bc4bc1182fb11e4c3383bc2435c2ea9e8ce8bee4e9ecb8f67854",
+      "type": "SUPPORTED_BY",
+      "source_id": "symptom:swelling",
+      "source_label": "Symptom",
+      "target_id": "clinicalchunk:ffdf2cf9dfeb0396ee963942",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_peritoneal-dialysis_71a63fe8",
+      "guideline_title": "Peritoneal Dialysis",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_peritoneal-dialysis_71a63fe8",
+        "guideline_title": "Peritoneal Dialysis",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Blood pressure & swelling"
+      },
+      "source_text": "Blood pressure & swelling"
+    },
+    {
+      "id": "caab0e8fd6cf43a94c3fbf58c0a2c79db81dac597ff6e343f54221c22359786c",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:ffdf2cf9dfeb0396ee963942",
+      "source_label": "ClinicalChunk",
+      "target_id": "symptom:swelling",
+      "target_label": "Symptom",
+      "document_id": "ICMR_STW_peritoneal-dialysis_71a63fe8",
+      "guideline_title": "Peritoneal Dialysis",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_peritoneal-dialysis_71a63fe8",
+        "guideline_title": "Peritoneal Dialysis",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Blood pressure & swelling"
+      },
+      "source_text": "Blood pressure & swelling"
+    },
+    {
+      "id": "515b779617f83a813126077ba760b4598ced22abeafdb521fba0f01fa7e2235f",
+      "type": "HAS_SYMPTOM",
+      "source_id": "disease:peritoneal-dialysis",
+      "source_label": "Disease",
+      "target_id": "symptom:swelling",
+      "target_label": "Symptom",
+      "document_id": "ICMR_STW_peritoneal-dialysis_71a63fe8",
+      "guideline_title": "Peritoneal Dialysis",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_peritoneal-dialysis_71a63fe8",
+        "guideline_title": "Peritoneal Dialysis",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Blood pressure & swelling"
+      },
+      "source_text": "Blood pressure & swelling"
+    },
+    {
+      "id": "2ddc4e064e97aa898d877c2628758de2a2561e6fdb855bc0e5836bbe79b487d3",
+      "type": "SUPPORTED_BY",
+      "source_id": "symptom:abdominal-pain",
+      "source_label": "Symptom",
+      "target_id": "clinicalchunk:65928469b4dd4a54dc9e11ea",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_peritoneal-dialysis_71a63fe8",
+      "guideline_title": "Peritoneal Dialysis",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_peritoneal-dialysis_71a63fe8",
+        "guideline_title": "Peritoneal Dialysis",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Cloudy effluent and/or abdominal pain ± fever?"
+      },
+      "source_text": "Cloudy effluent and/or abdominal pain ± fever?"
+    },
+    {
+      "id": "e87359d919c35a855e97f2c184d0cc6e675c8e40278fa3478e9fe2ce5d26ec0a",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:65928469b4dd4a54dc9e11ea",
+      "source_label": "ClinicalChunk",
+      "target_id": "symptom:abdominal-pain",
+      "target_label": "Symptom",
+      "document_id": "ICMR_STW_peritoneal-dialysis_71a63fe8",
+      "guideline_title": "Peritoneal Dialysis",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_peritoneal-dialysis_71a63fe8",
+        "guideline_title": "Peritoneal Dialysis",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Cloudy effluent and/or abdominal pain ± fever?"
+      },
+      "source_text": "Cloudy effluent and/or abdominal pain ± fever?"
+    },
+    {
+      "id": "054401b8cef44d7e0ed9ef0b92c36aafbde04c055138e3bc70e7d70970b131bb",
+      "type": "HAS_SYMPTOM",
+      "source_id": "disease:peritoneal-dialysis",
+      "source_label": "Disease",
+      "target_id": "symptom:abdominal-pain",
+      "target_label": "Symptom",
+      "document_id": "ICMR_STW_peritoneal-dialysis_71a63fe8",
+      "guideline_title": "Peritoneal Dialysis",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_peritoneal-dialysis_71a63fe8",
+        "guideline_title": "Peritoneal Dialysis",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Cloudy effluent and/or abdominal pain ± fever?"
+      },
+      "source_text": "Cloudy effluent and/or abdominal pain ± fever?"
+    },
+    {
+      "id": "226927ed15aad0fe4ec7367c32bc8d41108fff56fee7d972064e26b2dcbc7ada",
+      "type": "SUPPORTED_BY",
+      "source_id": "medication:ciprofloxacin",
+      "source_label": "Medication",
+      "target_id": "clinicalchunk:dfd984d0d411b69c49c468f4",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_peritoneal-dialysis_71a63fe8",
+      "guideline_title": "Peritoneal Dialysis",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_peritoneal-dialysis_71a63fe8",
+        "guideline_title": "Peritoneal Dialysis",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "ciprofloxacin). Not settling or tunnel involved → refer."
+      },
+      "source_text": "ciprofloxacin). Not settling or tunnel involved → refer."
+    },
+    {
+      "id": "d22cb6e1380f852ae2f9fb921b1f33dee8996f92911518c4d4be237b9514113c",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:dfd984d0d411b69c49c468f4",
+      "source_label": "ClinicalChunk",
+      "target_id": "medication:ciprofloxacin",
+      "target_label": "Medication",
+      "document_id": "ICMR_STW_peritoneal-dialysis_71a63fe8",
+      "guideline_title": "Peritoneal Dialysis",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_peritoneal-dialysis_71a63fe8",
+        "guideline_title": "Peritoneal Dialysis",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "ciprofloxacin). Not settling or tunnel involved → refer."
+      },
+      "source_text": "ciprofloxacin). Not settling or tunnel involved → refer."
+    },
+    {
+      "id": "c0768f69beceedbc912b5679ad842eb2e318c7124d161c7b80b5e0d57e1c8a7c",
+      "type": "SUPPORTED_BY",
+      "source_id": "redflag:send-effluent-for-cell-count-culture-if-lab",
+      "source_label": "RedFlag",
+      "target_id": "clinicalchunk:dfd984d0d411b69c49c468f4",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_peritoneal-dialysis_71a63fe8",
+      "guideline_title": "Peritoneal Dialysis",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_peritoneal-dialysis_71a63fe8",
+        "guideline_title": "Peritoneal Dialysis",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "1. Send efﬂuent for cell count + culture if lab"
+      },
+      "source_text": "1. Send efﬂuent for cell count + culture if lab"
+    },
+    {
+      "id": "798bf87bfccd87a8a2306dd70a7a4f46001f03c542fce0c4e91532d244f353c6",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:dfd984d0d411b69c49c468f4",
+      "source_label": "ClinicalChunk",
+      "target_id": "redflag:send-effluent-for-cell-count-culture-if-lab",
+      "target_label": "RedFlag",
+      "document_id": "ICMR_STW_peritoneal-dialysis_71a63fe8",
+      "guideline_title": "Peritoneal Dialysis",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_peritoneal-dialysis_71a63fe8",
+        "guideline_title": "Peritoneal Dialysis",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "1. Send efﬂuent for cell count + culture if lab"
+      },
+      "source_text": "1. Send efﬂuent for cell count + culture if lab"
+    },
+    {
+      "id": "e29dca7af19be2dc4278db80551f34ad8a84dd1c791ca0b24dabcefc6e3170f4",
+      "type": "HAS_RED_FLAG",
+      "source_id": "disease:peritoneal-dialysis",
+      "source_label": "Disease",
+      "target_id": "redflag:send-effluent-for-cell-count-culture-if-lab",
+      "target_label": "RedFlag",
+      "document_id": "ICMR_STW_peritoneal-dialysis_71a63fe8",
+      "guideline_title": "Peritoneal Dialysis",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_peritoneal-dialysis_71a63fe8",
+        "guideline_title": "Peritoneal Dialysis",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "1. Send efﬂuent for cell count + culture if lab"
+      },
+      "source_text": "1. Send efﬂuent for cell count + culture if lab"
+    },
+    {
+      "id": "59f8b5502ce12ae08d564e32a2fb4512a9d9fa4e0c399a5259937c2e8b4794cf",
+      "type": "SUPPORTED_BY",
+      "source_id": "disease:tuberculosis",
+      "source_label": "Disease",
+      "target_id": "clinicalchunk:5ec8e4ee2e68232b4bddb292",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_peritoneal-dialysis_71a63fe8",
+      "guideline_title": "Peritoneal Dialysis",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_peritoneal-dialysis_71a63fe8",
+        "guideline_title": "Peritoneal Dialysis",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "TB: Tuberculosis"
+      },
+      "source_text": "TB: Tuberculosis"
+    },
+    {
+      "id": "06a497e77554d3401fb2fcc908c3fd2faf7aef823630ba99a0cf9c50b283e2c1",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:5ec8e4ee2e68232b4bddb292",
+      "source_label": "ClinicalChunk",
+      "target_id": "disease:tuberculosis",
+      "target_label": "Disease",
+      "document_id": "ICMR_STW_peritoneal-dialysis_71a63fe8",
+      "guideline_title": "Peritoneal Dialysis",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_peritoneal-dialysis_71a63fe8",
+        "guideline_title": "Peritoneal Dialysis",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "TB: Tuberculosis"
+      },
+      "source_text": "TB: Tuberculosis"
+    },
+    {
+      "id": "928c6a94d639b770fb82b0c3aae6c05c916e6dff7c10a209478b17160021610f",
+      "type": "SUPPORTED_BY",
+      "source_id": "contraindication:any-contraindication-to-pd",
+      "source_label": "Contraindication",
+      "target_id": "clinicalchunk:4749c486357f37e607144725",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_peritoneal-dialysis_71a63fe8",
+      "guideline_title": "Peritoneal Dialysis",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_peritoneal-dialysis_71a63fe8",
+        "guideline_title": "Peritoneal Dialysis",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Any contraindication to PD?"
+      },
+      "source_text": "Any contraindication to PD?"
+    },
+    {
+      "id": "fc7f8df79e745684ec7cb92d44106c73d13bcbe62e505cf88552ba74284855bd",
+      "type": "CONTRAINDICATED_IN",
+      "source_id": "disease:peritoneal-dialysis",
+      "source_label": "Disease",
+      "target_id": "contraindication:any-contraindication-to-pd",
+      "target_label": "Contraindication",
+      "document_id": "ICMR_STW_peritoneal-dialysis_71a63fe8",
+      "guideline_title": "Peritoneal Dialysis",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_peritoneal-dialysis_71a63fe8",
+        "guideline_title": "Peritoneal Dialysis",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Any contraindication to PD?"
+      },
+      "source_text": "Any contraindication to PD?"
+    },
+    {
+      "id": "5e94d9411c653504cca228a934f4a0be44e956e1c89147ba79ac6e1189683c4b",
+      "type": "SUPPORTED_BY",
+      "source_id": "redflag:cloudy-effluent-and-or-abdominal-pain-fever",
+      "source_label": "RedFlag",
+      "target_id": "clinicalchunk:65928469b4dd4a54dc9e11ea",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_peritoneal-dialysis_71a63fe8",
+      "guideline_title": "Peritoneal Dialysis",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_peritoneal-dialysis_71a63fe8",
+        "guideline_title": "Peritoneal Dialysis",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Cloudy effluent and/or abdominal pain ± fever?"
+      },
+      "source_text": "Cloudy effluent and/or abdominal pain ± fever?"
+    },
+    {
+      "id": "a58bd0012eaca0e0c29ac23664d20b260b3dc87b3cb90b24b2843dc89d5d095e",
+      "type": "HAS_RED_FLAG",
+      "source_id": "disease:peritoneal-dialysis",
+      "source_label": "Disease",
+      "target_id": "redflag:cloudy-effluent-and-or-abdominal-pain-fever",
+      "target_label": "RedFlag",
+      "document_id": "ICMR_STW_peritoneal-dialysis_71a63fe8",
+      "guideline_title": "Peritoneal Dialysis",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_peritoneal-dialysis_71a63fe8",
+        "guideline_title": "Peritoneal Dialysis",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Cloudy effluent and/or abdominal pain ± fever?"
+      },
+      "source_text": "Cloudy effluent and/or abdominal pain ± fever?"
+    },
+    {
+      "id": "917066785a547f6ba022df6d4e8135a4aeadbcb78f302eec6c83366f2c0270da",
+      "type": "SUPPORTED_BY",
+      "source_id": "redflag:treat-constipation-first-common-cause-do-a",
+      "source_label": "RedFlag",
+      "target_id": "clinicalchunk:65928469b4dd4a54dc9e11ea",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_peritoneal-dialysis_71a63fe8",
+      "guideline_title": "Peritoneal Dialysis",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_peritoneal-dialysis_71a63fe8",
+        "guideline_title": "Peritoneal Dialysis",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Treat constipation first (common cause). Do a"
+      },
+      "source_text": "Treat constipation first (common cause). Do a"
+    },
+    {
+      "id": "ef50fb888d98a2f5d3c43e65f4237f0d99e9ea18e46ffafe6b7fd2f3401cc479",
+      "type": "HAS_RED_FLAG",
+      "source_id": "disease:peritoneal-dialysis",
+      "source_label": "Disease",
+      "target_id": "redflag:treat-constipation-first-common-cause-do-a",
+      "target_label": "RedFlag",
+      "document_id": "ICMR_STW_peritoneal-dialysis_71a63fe8",
+      "guideline_title": "Peritoneal Dialysis",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_peritoneal-dialysis_71a63fe8",
+        "guideline_title": "Peritoneal Dialysis",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Treat constipation first (common cause). Do a"
+      },
+      "source_text": "Treat constipation first (common cause). Do a"
+    },
+    {
+      "id": "1f3706877a252ce03b9c44f59bd71c4aa5388ea46d6cbb46e5f03d9bd8d15b31",
+      "type": "SUPPORTED_BY",
+      "source_id": "redflag:quick-in-out-test-in-1020-min-out-2030",
+      "source_label": "RedFlag",
+      "target_id": "clinicalchunk:65928469b4dd4a54dc9e11ea",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_peritoneal-dialysis_71a63fe8",
+      "guideline_title": "Peritoneal Dialysis",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_peritoneal-dialysis_71a63fe8",
+        "guideline_title": "Peritoneal Dialysis",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "quick in/out test — in 10–20 min, out 20–30"
+      },
+      "source_text": "quick in/out test — in 10–20 min, out 20–30"
+    },
+    {
+      "id": "f24c18bdbf377f09149da8173ff4aa70ccc71d8cf6133fda56db518b3ff49166",
+      "type": "HAS_RED_FLAG",
+      "source_id": "disease:peritoneal-dialysis",
+      "source_label": "Disease",
+      "target_id": "redflag:quick-in-out-test-in-1020-min-out-2030",
+      "target_label": "RedFlag",
+      "document_id": "ICMR_STW_peritoneal-dialysis_71a63fe8",
+      "guideline_title": "Peritoneal Dialysis",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_peritoneal-dialysis_71a63fe8",
+        "guideline_title": "Peritoneal Dialysis",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "quick in/out test — in 10–20 min, out 20–30"
+      },
+      "source_text": "quick in/out test — in 10–20 min, out 20–30"
+    },
+    {
+      "id": "b0cbd5e0da5e475ebe224e7bb37dc9e8e588d7648a4f2bde2ce1a61eef16efda",
+      "type": "SUPPORTED_BY",
+      "source_id": "redflag:min-most-fluid-returns-obstruction-unlikely",
+      "source_label": "RedFlag",
+      "target_id": "clinicalchunk:65928469b4dd4a54dc9e11ea",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_peritoneal-dialysis_71a63fe8",
+      "guideline_title": "Peritoneal Dialysis",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_peritoneal-dialysis_71a63fe8",
+        "guideline_title": "Peritoneal Dialysis",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "min, most fluid returns → obstruction unlikely."
+      },
+      "source_text": "min, most fluid returns → obstruction unlikely."
+    },
+    {
+      "id": "18dbfcc3a6e8e73a6d03b693b7510a28ec5c8873e8cdbf56426721e931c22b58",
+      "type": "HAS_RED_FLAG",
+      "source_id": "disease:peritoneal-dialysis",
+      "source_label": "Disease",
+      "target_id": "redflag:min-most-fluid-returns-obstruction-unlikely",
+      "target_label": "RedFlag",
+      "document_id": "ICMR_STW_peritoneal-dialysis_71a63fe8",
+      "guideline_title": "Peritoneal Dialysis",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_peritoneal-dialysis_71a63fe8",
+        "guideline_title": "Peritoneal Dialysis",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "min, most fluid returns → obstruction unlikely."
+      },
+      "source_text": "min, most fluid returns → obstruction unlikely."
+    },
+    {
+      "id": "70cd1d10d5413459929563eb0c5287d3f42ab02cbfefdc94615deaa1dd70eda1",
+      "type": "SUPPORTED_BY",
+      "source_id": "redflag:abnormal-suspected-refer",
+      "source_label": "RedFlag",
+      "target_id": "clinicalchunk:65928469b4dd4a54dc9e11ea",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_peritoneal-dialysis_71a63fe8",
+      "guideline_title": "Peritoneal Dialysis",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_peritoneal-dialysis_71a63fe8",
+        "guideline_title": "Peritoneal Dialysis",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Abnormal / suspected → refer"
+      },
+      "source_text": "Abnormal / suspected → refer"
+    },
+    {
+      "id": "90587370ba1c5d36e6aa4a09f666fc68af1034ed57f51e116b0a6c550133bb1f",
+      "type": "HAS_RED_FLAG",
+      "source_id": "disease:peritoneal-dialysis",
+      "source_label": "Disease",
+      "target_id": "redflag:abnormal-suspected-refer",
+      "target_label": "RedFlag",
+      "document_id": "ICMR_STW_peritoneal-dialysis_71a63fe8",
+      "guideline_title": "Peritoneal Dialysis",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_peritoneal-dialysis_71a63fe8",
+        "guideline_title": "Peritoneal Dialysis",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Abnormal / suspected → refer"
+      },
+      "source_text": "Abnormal / suspected → refer"
+    },
+    {
+      "id": "57d98f7591161b53784b7789fb817baeb0a44ae0979bb2b16ab6f2a4cf93d829",
+      "type": "SUPPORTED_BY",
+      "source_id": "redflag:poor-uf-new-worsening-pleural-effusion",
+      "source_label": "RedFlag",
+      "target_id": "clinicalchunk:65928469b4dd4a54dc9e11ea",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_peritoneal-dialysis_71a63fe8",
+      "guideline_title": "Peritoneal Dialysis",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_peritoneal-dialysis_71a63fe8",
+        "guideline_title": "Peritoneal Dialysis",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Poor UF + new/worsening pleural effusion →"
+      },
+      "source_text": "Poor UF + new/worsening pleural effusion →"
+    },
+    {
+      "id": "2d4d6a939450cd2c2250f52412e606888511df9dd407eac7ed5b2ba669cadf70",
+      "type": "HAS_RED_FLAG",
+      "source_id": "disease:peritoneal-dialysis",
+      "source_label": "Disease",
+      "target_id": "redflag:poor-uf-new-worsening-pleural-effusion",
+      "target_label": "RedFlag",
+      "document_id": "ICMR_STW_peritoneal-dialysis_71a63fe8",
+      "guideline_title": "Peritoneal Dialysis",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_peritoneal-dialysis_71a63fe8",
+        "guideline_title": "Peritoneal Dialysis",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Poor UF + new/worsening pleural effusion →"
+      },
+      "source_text": "Poor UF + new/worsening pleural effusion →"
+    },
+    {
+      "id": "ecc97d83271d58e621a8ba37d5e1219abd72e30e977b0c317972e58c129841f8",
+      "type": "SUPPORTED_BY",
+      "source_id": "redflag:diagnose-by-pleural-tap-showing-very-high",
+      "source_label": "RedFlag",
+      "target_id": "clinicalchunk:65928469b4dd4a54dc9e11ea",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_peritoneal-dialysis_71a63fe8",
+      "guideline_title": "Peritoneal Dialysis",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_peritoneal-dialysis_71a63fe8",
+        "guideline_title": "Peritoneal Dialysis",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "diagnose by pleural tap showing very high"
+      },
+      "source_text": "diagnose by pleural tap showing very high"
+    },
+    {
+      "id": "eed2b66aed69c40fcb13dd65df4df4de145d7b3ec15b6d5273b40a03ab422f63",
+      "type": "HAS_RED_FLAG",
+      "source_id": "disease:peritoneal-dialysis",
+      "source_label": "Disease",
+      "target_id": "redflag:diagnose-by-pleural-tap-showing-very-high",
+      "target_label": "RedFlag",
+      "document_id": "ICMR_STW_peritoneal-dialysis_71a63fe8",
+      "guideline_title": "Peritoneal Dialysis",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_peritoneal-dialysis_71a63fe8",
+        "guideline_title": "Peritoneal Dialysis",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "diagnose by pleural tap showing very high"
+      },
+      "source_text": "diagnose by pleural tap showing very high"
+    },
+    {
+      "id": "8f7471c141945f2627b6b73e0c73881ce0731f4070d90eaee1a5e3a010d04abc",
+      "type": "SUPPORTED_BY",
+      "source_id": "redflag:glucose-use-diluted-samples-refer",
+      "source_label": "RedFlag",
+      "target_id": "clinicalchunk:f02c59b1e9361c141327cd62",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_peritoneal-dialysis_71a63fe8",
+      "guideline_title": "Peritoneal Dialysis",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_peritoneal-dialysis_71a63fe8",
+        "guideline_title": "Peritoneal Dialysis",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "glucose (use diluted samples) → refer"
+      },
+      "source_text": "glucose (use diluted samples) → refer"
+    },
+    {
+      "id": "b18b40bd5dea0db7672d6973881e537ea37ef6eed8ab8e775ee80c457f79108b",
+      "type": "HAS_RED_FLAG",
+      "source_id": "disease:peritoneal-dialysis",
+      "source_label": "Disease",
+      "target_id": "redflag:glucose-use-diluted-samples-refer",
+      "target_label": "RedFlag",
+      "document_id": "ICMR_STW_peritoneal-dialysis_71a63fe8",
+      "guideline_title": "Peritoneal Dialysis",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_peritoneal-dialysis_71a63fe8",
+        "guideline_title": "Peritoneal Dialysis",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "glucose (use diluted samples) → refer"
+      },
+      "source_text": "glucose (use diluted samples) → refer"
+    },
+    {
+      "id": "f576a08cb38b719e8c885c02e0afaccaed7a3e32e41641414f6a446fd557908d",
+      "type": "SUPPORTED_BY",
+      "source_id": "redflag:always-examine-exit-site-tunnel-at-the-same",
+      "source_label": "RedFlag",
+      "target_id": "clinicalchunk:dfd984d0d411b69c49c468f4",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_peritoneal-dialysis_71a63fe8",
+      "guideline_title": "Peritoneal Dialysis",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_peritoneal-dialysis_71a63fe8",
+        "guideline_title": "Peritoneal Dialysis",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Always examine exit site & tunnel at the same"
+      },
+      "source_text": "Always examine exit site & tunnel at the same"
+    },
+    {
+      "id": "edd0d8b358c8df650186492530fef3fe489c11225f54d85968475201157d537a",
+      "type": "HAS_RED_FLAG",
+      "source_id": "disease:peritoneal-dialysis",
+      "source_label": "Disease",
+      "target_id": "redflag:always-examine-exit-site-tunnel-at-the-same",
+      "target_label": "RedFlag",
+      "document_id": "ICMR_STW_peritoneal-dialysis_71a63fe8",
+      "guideline_title": "Peritoneal Dialysis",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_peritoneal-dialysis_71a63fe8",
+        "guideline_title": "Peritoneal Dialysis",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Always examine exit site & tunnel at the same"
+      },
+      "source_text": "Always examine exit site & tunnel at the same"
+    },
+    {
+      "id": "2a4d2d90719874338f77647cf267dffa293da2a08128a8199b6540c75655d97f",
+      "type": "SUPPORTED_BY",
+      "source_id": "redflag:not-better-by-5-days-recurrent-or-exit-tunnel",
+      "source_label": "RedFlag",
+      "target_id": "clinicalchunk:dfd984d0d411b69c49c468f4",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_peritoneal-dialysis_71a63fe8",
+      "guideline_title": "Peritoneal Dialysis",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_peritoneal-dialysis_71a63fe8",
+        "guideline_title": "Peritoneal Dialysis",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Not better by ~5 days, recurrent, or exit/tunnel"
+      },
+      "source_text": "Not better by ~5 days, recurrent, or exit/tunnel"
+    },
+    {
+      "id": "ab24474a879a18155e79fec58fe0cb7e2d59bf8f5e4f37585a1b1490078f795b",
+      "type": "HAS_RED_FLAG",
+      "source_id": "disease:peritoneal-dialysis",
+      "source_label": "Disease",
+      "target_id": "redflag:not-better-by-5-days-recurrent-or-exit-tunnel",
+      "target_label": "RedFlag",
+      "document_id": "ICMR_STW_peritoneal-dialysis_71a63fe8",
+      "guideline_title": "Peritoneal Dialysis",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_peritoneal-dialysis_71a63fe8",
+        "guideline_title": "Peritoneal Dialysis",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Not better by ~5 days, recurrent, or exit/tunnel"
+      },
+      "source_text": "Not better by ~5 days, recurrent, or exit/tunnel"
+    },
+    {
+      "id": "71e9bc9623f2fb93c51717c28e2ed3f663c9216b7eee99cfd3ba488518a349b3",
+      "type": "SUPPORTED_BY",
+      "source_id": "redflag:discharge-redness-at-exit-site-oral-antibiotics-e-g",
+      "source_label": "RedFlag",
+      "target_id": "clinicalchunk:dfd984d0d411b69c49c468f4",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_peritoneal-dialysis_71a63fe8",
+      "guideline_title": "Peritoneal Dialysis",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_peritoneal-dialysis_71a63fe8",
+        "guideline_title": "Peritoneal Dialysis",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Discharge / redness at exit site → oral antibiotics (e.g."
+      },
+      "source_text": "Discharge / redness at exit site → oral antibiotics (e.g."
+    },
+    {
+      "id": "1fbbed19c3c6a4d5c0530784dab447b25e279111dee6c0442019742b86c3a772",
+      "type": "HAS_RED_FLAG",
+      "source_id": "disease:peritoneal-dialysis",
+      "source_label": "Disease",
+      "target_id": "redflag:discharge-redness-at-exit-site-oral-antibiotics-e-g",
+      "target_label": "RedFlag",
+      "document_id": "ICMR_STW_peritoneal-dialysis_71a63fe8",
+      "guideline_title": "Peritoneal Dialysis",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_peritoneal-dialysis_71a63fe8",
+        "guideline_title": "Peritoneal Dialysis",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Discharge / redness at exit site → oral antibiotics (e.g."
+      },
+      "source_text": "Discharge / redness at exit site → oral antibiotics (e.g."
+    },
+    {
+      "id": "1e3c1acfa3b51e96373ee94a2edba4a97b7354a4c95006e447b8c308e1c5c5fa",
+      "type": "SUPPORTED_BY",
+      "source_id": "redflag:ciprofloxacin-not-settling-or-tunnel-involved-refer",
+      "source_label": "RedFlag",
+      "target_id": "clinicalchunk:dfd984d0d411b69c49c468f4",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_peritoneal-dialysis_71a63fe8",
+      "guideline_title": "Peritoneal Dialysis",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_peritoneal-dialysis_71a63fe8",
+        "guideline_title": "Peritoneal Dialysis",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "ciprofloxacin). Not settling or tunnel involved → refer."
+      },
+      "source_text": "ciprofloxacin). Not settling or tunnel involved → refer."
+    },
+    {
+      "id": "ffd32124718a55a83c2701d3d58b8e48ede20e2d6ec91a71af0cf969b3a2af42",
+      "type": "HAS_RED_FLAG",
+      "source_id": "disease:peritoneal-dialysis",
+      "source_label": "Disease",
+      "target_id": "redflag:ciprofloxacin-not-settling-or-tunnel-involved-refer",
+      "target_label": "RedFlag",
+      "document_id": "ICMR_STW_peritoneal-dialysis_71a63fe8",
+      "guideline_title": "Peritoneal Dialysis",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_peritoneal-dialysis_71a63fe8",
+        "guideline_title": "Peritoneal Dialysis",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "ciprofloxacin). Not settling or tunnel involved → refer."
+      },
+      "source_text": "ciprofloxacin). Not settling or tunnel involved → refer."
+    },
+    {
+      "id": "1635f9d0b09ed95194d6ebd83d8f934bc19a8dc771ea283be204340af81c3b8b",
+      "type": "SUPPORTED_BY",
+      "source_id": "redflag:send-effluent-for-cell-count-culture-if-lab",
+      "source_label": "RedFlag",
+      "target_id": "clinicalchunk:dfd984d0d411b69c49c468f4",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_peritoneal-dialysis_71a63fe8",
+      "guideline_title": "Peritoneal Dialysis",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_peritoneal-dialysis_71a63fe8",
+        "guideline_title": "Peritoneal Dialysis",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Send effluent for cell count + culture if lab"
+      },
+      "source_text": "Send effluent for cell count + culture if lab"
+    },
+    {
+      "id": "fd53f4e7fbcdab88caff949f772d923ae6dd2c2d0ee5003c22c6bc4bbcfd0e3b",
+      "type": "HAS_RED_FLAG",
+      "source_id": "disease:peritoneal-dialysis",
+      "source_label": "Disease",
+      "target_id": "redflag:send-effluent-for-cell-count-culture-if-lab",
+      "target_label": "RedFlag",
+      "document_id": "ICMR_STW_peritoneal-dialysis_71a63fe8",
+      "guideline_title": "Peritoneal Dialysis",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_peritoneal-dialysis_71a63fe8",
+        "guideline_title": "Peritoneal Dialysis",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Send effluent for cell count + culture if lab"
+      },
+      "source_text": "Send effluent for cell count + culture if lab"
+    },
+    {
+      "id": "b9e5818e1cd9159ecf06f41409861fb4826f9ffdb48d2efb11da29d0ce9b7218",
+      "type": "SUPPORTED_BY",
+      "source_id": "redflag:available-2-start-empirical-antibiotics-without",
+      "source_label": "RedFlag",
+      "target_id": "clinicalchunk:dfd984d0d411b69c49c468f4",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_peritoneal-dialysis_71a63fe8",
+      "guideline_title": "Peritoneal Dialysis",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_peritoneal-dialysis_71a63fe8",
+        "guideline_title": "Peritoneal Dialysis",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "available. 2. Start empirical antibiotics without"
+      },
+      "source_text": "available. 2. Start empirical antibiotics without"
+    },
+    {
+      "id": "25b2cf7b51c5120e8497b78809734fe79be181909c42ef02ef4c00882e06a606",
+      "type": "HAS_RED_FLAG",
+      "source_id": "disease:peritoneal-dialysis",
+      "source_label": "Disease",
+      "target_id": "redflag:available-2-start-empirical-antibiotics-without",
+      "target_label": "RedFlag",
+      "document_id": "ICMR_STW_peritoneal-dialysis_71a63fe8",
+      "guideline_title": "Peritoneal Dialysis",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_peritoneal-dialysis_71a63fe8",
+        "guideline_title": "Peritoneal Dialysis",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "available. 2. Start empirical antibiotics without"
+      },
+      "source_text": "available. 2. Start empirical antibiotics without"
+    },
+    {
+      "id": "748c03512da404afa8800e6859c24f0e4f56e2ad6c7f0f4784ab5aa6b47e8115",
+      "type": "SUPPORTED_BY",
+      "source_id": "redflag:delay-per-local-protocol-intraperitoneal-ip",
+      "source_label": "RedFlag",
+      "target_id": "clinicalchunk:dfd984d0d411b69c49c468f4",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_peritoneal-dialysis_71a63fe8",
+      "guideline_title": "Peritoneal Dialysis",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_peritoneal-dialysis_71a63fe8",
+        "guideline_title": "Peritoneal Dialysis",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "delay per local protocol - intraperitoneal (IP)"
+      },
+      "source_text": "delay per local protocol - intraperitoneal (IP)"
+    },
+    {
+      "id": "76c3dd55a124f5bca493af6a0543f7b0c03013b6ef6e5e735d599657ee026b0b",
+      "type": "HAS_RED_FLAG",
+      "source_id": "disease:peritoneal-dialysis",
+      "source_label": "Disease",
+      "target_id": "redflag:delay-per-local-protocol-intraperitoneal-ip",
+      "target_label": "RedFlag",
+      "document_id": "ICMR_STW_peritoneal-dialysis_71a63fe8",
+      "guideline_title": "Peritoneal Dialysis",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_peritoneal-dialysis_71a63fe8",
+        "guideline_title": "Peritoneal Dialysis",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "delay per local protocol - intraperitoneal (IP)"
+      },
+      "source_text": "delay per local protocol - intraperitoneal (IP)"
+    },
+    {
+      "id": "e792383138a557e20fce2e66e7e31dabaa75924446391baf80de6f79b262a156",
+      "type": "SUPPORTED_BY",
+      "source_id": "redflag:preferred-iv-if-severe-sepsis",
+      "source_label": "RedFlag",
+      "target_id": "clinicalchunk:dfd984d0d411b69c49c468f4",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_peritoneal-dialysis_71a63fe8",
+      "guideline_title": "Peritoneal Dialysis",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_peritoneal-dialysis_71a63fe8",
+        "guideline_title": "Peritoneal Dialysis",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "preferred; IV if severe sepsis"
+      },
+      "source_text": "preferred; IV if severe sepsis"
+    },
+    {
+      "id": "199edf5b4c715fe09b6cb46ae22dcbe501de49785f8484f1ab2fd37e07a4b64d",
+      "type": "HAS_RED_FLAG",
+      "source_id": "disease:peritoneal-dialysis",
+      "source_label": "Disease",
+      "target_id": "redflag:preferred-iv-if-severe-sepsis",
+      "target_label": "RedFlag",
+      "document_id": "ICMR_STW_peritoneal-dialysis_71a63fe8",
+      "guideline_title": "Peritoneal Dialysis",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_peritoneal-dialysis_71a63fe8",
+        "guideline_title": "Peritoneal Dialysis",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "preferred; IV if severe sepsis"
+      },
+      "source_text": "preferred; IV if severe sepsis"
+    },
+    {
+      "id": "d9a22e8cbc21b431db3af75ea98edf409b367bc21367141e8c7ea900cec127a7",
+      "type": "SUPPORTED_BY",
+      "source_id": "referralcriteria:refer-to-a-centre-with-an-established-pd",
+      "source_label": "ReferralCriteria",
+      "target_id": "clinicalchunk:4749c486357f37e607144725",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_peritoneal-dialysis_71a63fe8",
+      "guideline_title": "Peritoneal Dialysis",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_peritoneal-dialysis_71a63fe8",
+        "guideline_title": "Peritoneal Dialysis",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Refer to a centre with an established PD"
+      },
+      "source_text": "Refer to a centre with an established PD"
+    },
+    {
+      "id": "780fe98fc20a9dcda9d5da87e1e09181665d1c6f5aeb78f9cbb5f1cade393425",
+      "type": "REFER_IF",
+      "source_id": "disease:peritoneal-dialysis",
+      "source_label": "Disease",
+      "target_id": "referralcriteria:refer-to-a-centre-with-an-established-pd",
+      "target_label": "ReferralCriteria",
+      "document_id": "ICMR_STW_peritoneal-dialysis_71a63fe8",
+      "guideline_title": "Peritoneal Dialysis",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_peritoneal-dialysis_71a63fe8",
+        "guideline_title": "Peritoneal Dialysis",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Refer to a centre with an established PD"
+      },
+      "source_text": "Refer to a centre with an established PD"
+    },
+    {
+      "id": "6ab758be69ce8613a81079be06b8585c49eecdc82a69522c90a73becfbe4a74d",
+      "type": "SUPPORTED_BY",
+      "source_id": "referralcriteria:refer-now-treat-catheter-removal-as-an-emergency-when",
+      "source_label": "ReferralCriteria",
+      "target_id": "clinicalchunk:65928469b4dd4a54dc9e11ea",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_peritoneal-dialysis_71a63fe8",
+      "guideline_title": "Peritoneal Dialysis",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_peritoneal-dialysis_71a63fe8",
+        "guideline_title": "Peritoneal Dialysis",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "REFER NOW - treat catheter removal as an EMERGENCY when"
+      },
+      "source_text": "REFER NOW - treat catheter removal as an EMERGENCY when"
+    },
+    {
+      "id": "e2c896c9e395735a4c19b3964d9dce9a5200e698b62913c0a8778623a055d4f9",
+      "type": "REFER_IF",
+      "source_id": "disease:peritoneal-dialysis",
+      "source_label": "Disease",
+      "target_id": "referralcriteria:refer-now-treat-catheter-removal-as-an-emergency-when",
+      "target_label": "ReferralCriteria",
+      "document_id": "ICMR_STW_peritoneal-dialysis_71a63fe8",
+      "guideline_title": "Peritoneal Dialysis",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_peritoneal-dialysis_71a63fe8",
+        "guideline_title": "Peritoneal Dialysis",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "REFER NOW - treat catheter removal as an EMERGENCY when"
+      },
+      "source_text": "REFER NOW - treat catheter removal as an EMERGENCY when"
+    }
+  ]
+}

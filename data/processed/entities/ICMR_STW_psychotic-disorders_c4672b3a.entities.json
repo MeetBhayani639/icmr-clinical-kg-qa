@@ -1,0 +1,3615 @@
+{
+  "document_id": "ICMR_STW_psychotic-disorders_c4672b3a",
+  "guideline_title": "Psychotic Disorders",
+  "source_checksum": "e0183c36092fc3290dd8c1ad6c2f718ebf4796d3bb9369e9d6480912a420e08a",
+  "extraction_method": "rule_nlp_extracted",
+  "node_count": 55,
+  "relationship_count": 123,
+  "nodes": [
+    {
+      "id": "guideline:psychotic-disorders",
+      "label": "Guideline",
+      "name": "Psychotic Disorders",
+      "document_id": "ICMR_STW_psychotic-disorders_c4672b3a",
+      "guideline_title": "Psychotic Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_psychotic-disorders_c4672b3a",
+          "guideline_title": "Psychotic Disorders",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Psychotic Disorders"
+        }
+      ],
+      "properties": {
+        "source_url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1725952331_psychiatry_psychosis.pdf",
+        "original_filename": "ICMR_STW_psychotic-disorders_c4672b3a.pdf",
+        "specialty": "Psychiatry"
+      }
+    },
+    {
+      "id": "organization:indian-council-of-medical-research",
+      "label": "Organization",
+      "name": "Indian Council of Medical Research",
+      "document_id": "ICMR_STW_psychotic-disorders_c4672b3a",
+      "guideline_title": "Psychotic Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_psychotic-disorders_c4672b3a",
+          "guideline_title": "Psychotic Disorders",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "© Indian Council of Medical Research and Department of Health Research, Ministry of Health & Family Welfare, Government of India."
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "organization:department-of-health-research",
+      "label": "Organization",
+      "name": "Department of Health Research",
+      "document_id": "ICMR_STW_psychotic-disorders_c4672b3a",
+      "guideline_title": "Psychotic Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_psychotic-disorders_c4672b3a",
+          "guideline_title": "Psychotic Disorders",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "© Indian Council of Medical Research and Department of Health Research, Ministry of Health & Family Welfare, Government of India."
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "disease:psychosis",
+      "label": "Disease",
+      "name": "PSYCHOSIS",
+      "document_id": "ICMR_STW_psychotic-disorders_c4672b3a",
+      "guideline_title": "Psychotic Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_psychotic-disorders_c4672b3a",
+          "guideline_title": "Psychotic Disorders",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "PSYCHOSIS"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "workflow:psychosis",
+      "label": "Workflow",
+      "name": "PSYCHOSIS",
+      "document_id": "ICMR_STW_psychotic-disorders_c4672b3a",
+      "guideline_title": "Psychotic Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_psychotic-disorders_c4672b3a",
+          "guideline_title": "Psychotic Disorders",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "PSYCHOSIS"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "section:psychosis-primary-care",
+      "label": "Section",
+      "name": "PSYCHOSIS — Primary Care",
+      "document_id": "ICMR_STW_psychotic-disorders_c4672b3a",
+      "guideline_title": "Psychotic Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_psychotic-disorders_c4672b3a",
+          "guideline_title": "Psychotic Disorders",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "primary care"
+        },
+        {
+          "document_id": "ICMR_STW_psychotic-disorders_c4672b3a",
+          "guideline_title": "Psychotic Disorders",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "PRIMARY CARE LEVEL"
+        }
+      ],
+      "properties": {
+        "section_type": "Primary Care"
+      }
+    },
+    {
+      "id": "section:psychosis-referral-criteria",
+      "label": "Section",
+      "name": "PSYCHOSIS — Referral Criteria",
+      "document_id": "ICMR_STW_psychotic-disorders_c4672b3a",
+      "guideline_title": "Psychotic Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_psychotic-disorders_c4672b3a",
+          "guideline_title": "Psychotic Disorders",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "referral issues"
+        },
+        {
+          "document_id": "ICMR_STW_psychotic-disorders_c4672b3a",
+          "guideline_title": "Psychotic Disorders",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Referral to tertiary care if"
+        }
+      ],
+      "properties": {
+        "section_type": "Referral Criteria"
+      }
+    },
+    {
+      "id": "section:psychosis-follow-up",
+      "label": "Section",
+      "name": "PSYCHOSIS — Follow-up",
+      "document_id": "ICMR_STW_psychotic-disorders_c4672b3a",
+      "guideline_title": "Psychotic Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_psychotic-disorders_c4672b3a",
+          "guideline_title": "Psychotic Disorders",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "FOLLOW UP:"
+        },
+        {
+          "document_id": "ICMR_STW_psychotic-disorders_c4672b3a",
+          "guideline_title": "Psychotic Disorders",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "follow up"
+        }
+      ],
+      "properties": {
+        "section_type": "Follow-up"
+      }
+    },
+    {
+      "id": "section:psychosis-dosages",
+      "label": "Section",
+      "name": "PSYCHOSIS — Dosages",
+      "document_id": "ICMR_STW_psychotic-disorders_c4672b3a",
+      "guideline_title": "Psychotic Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_psychotic-disorders_c4672b3a",
+          "guideline_title": "Psychotic Disorders",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "medications"
+        }
+      ],
+      "properties": {
+        "section_type": "Dosages"
+      }
+    },
+    {
+      "id": "section:psychosis-diagnosis",
+      "label": "Section",
+      "name": "PSYCHOSIS — Diagnosis",
+      "document_id": "ICMR_STW_psychotic-disorders_c4672b3a",
+      "guideline_title": "Psychotic Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_psychotic-disorders_c4672b3a",
+          "guideline_title": "Psychotic Disorders",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "DIAGNOSIS"
+        }
+      ],
+      "properties": {
+        "section_type": "Diagnosis"
+      }
+    },
+    {
+      "id": "section:psychosis-management",
+      "label": "Section",
+      "name": "PSYCHOSIS — Management",
+      "document_id": "ICMR_STW_psychotic-disorders_c4672b3a",
+      "guideline_title": "Psychotic Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_psychotic-disorders_c4672b3a",
+          "guideline_title": "Psychotic Disorders",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "MANAGEMENT"
+        },
+        {
+          "document_id": "ICMR_STW_psychotic-disorders_c4672b3a",
+          "guideline_title": "Psychotic Disorders",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "management"
+        }
+      ],
+      "properties": {
+        "section_type": "Management"
+      }
+    },
+    {
+      "id": "section:psychosis-treatment",
+      "label": "Section",
+      "name": "PSYCHOSIS — Treatment",
+      "document_id": "ICMR_STW_psychotic-disorders_c4672b3a",
+      "guideline_title": "Psychotic Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_psychotic-disorders_c4672b3a",
+          "guideline_title": "Psychotic Disorders",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "treatment"
+        }
+      ],
+      "properties": {
+        "section_type": "Treatment"
+      }
+    },
+    {
+      "id": "clinicalchunk:0f97ec30accdcb4c0e204474",
+      "label": "ClinicalChunk",
+      "name": "Standard Treatment Workflow (STW) for the Management of PSYCHOSIS ICD10-F20-29 #Encourage follow up in primary care after addressing referral issues * Watch for adverse effects as SSRIs may increase serum levels of antipsychotics Identify, educate and refer to PHC If immediate threat to self/ others, refer to Taluk / District center FOLLOW-UP AND REHABILITATION: • Monitor & manage challenges in treatment continuation • If unsatisfactory outcome despite regular treatment: - Liaise with higher centers for optimal outcome - Liaise with social welfare department for disability certification & welfare benefits if continued poor outcomes FOLLOW UP: • 2 weeks after initial contact: Check for changes in symptoms and adverse effects (excess sleep, extrapyramidal symptoms (EPS), tiredness) adjust the dose of risperidone and THP accordingly; address questions if any; advise gradual return to work/scho",
+      "document_id": "ICMR_STW_psychotic-disorders_c4672b3a",
+      "guideline_title": "Psychotic Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_psychotic-disorders_c4672b3a",
+          "guideline_title": "Psychotic Disorders",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Standard Treatment Workﬂow (STW) for the Management of PSYCHOSIS ICD10-F20-29 #Encourage follow up in primary care after addressing referral issues * Watch for adverse effects as SSRIs may increase serum levels of antipsychotics Identify, educate and refer to PHC If immediate threat to self/ others, refer to Taluk / District center FOLLOW-UP AND REHABILITATION: • Monitor & manage challenges in treatment continuation • If unsatisfactory outcome despite regular treatment: - Liaise with higher cent"
+        }
+      ],
+      "properties": {
+        "text": "Standard Treatment Workﬂow (STW) for the Management of PSYCHOSIS ICD10-F20-29 #Encourage follow up in primary care after addressing referral issues * Watch for adverse effects as SSRIs may increase serum levels of antipsychotics Identify, educate and refer to PHC If immediate threat to self/ others, refer to Taluk / District center FOLLOW-UP AND REHABILITATION: • Monitor & manage challenges in treatment continuation • If unsatisfactory outcome despite regular treatment: - Liaise with higher centers for optimal outcome - Liaise with social welfare department for disability certiﬁcation & welfare beneﬁts if continued poor outcomes FOLLOW UP: • 2 weeks after initial contact: Check for changes in symptoms and adverse effects (excess sleep, extrapyramidal symptoms (EPS), tiredness) adjust the dose of risperidone and THP accordingly; address questions if any; advise gradual return to work/scho",
+        "status": "extracted"
+      }
+    },
+    {
+      "id": "clinicalchunk:10bb97c9c6d020f92d7fd7d1",
+      "label": "ClinicalChunk",
+      "name": "ol; give specific follow-up date; liaise with wellness center for ensuring continuity of care • Once in 1 – 2 months: Check for symptoms, functioning and adverse effects (EPS, weight-gain, menstrual/sexual dysfunction); adjust the dose of Risperidone (range: 2 – 8 mg/day) and THP (range 2 – 6 mg/day); liaise with wellness center for ensuring continuity of care REASONS FOR REFERRAL TO TALUK / DISTRICT LEVEL: • Diagnostic confusion / suspicion of organic condition • Substantial risk of harm to self or others and catatonic symptoms • Comorbid substance use, depression/anxiety, intellectual disability • Poor symptom-control or functioning despite regular treatment or poor treatment adherence • Significant adverse effects: weight-gain, metabolic adverse effects, tardive dyskinesia • Questions regarding marriage, pregnancy, sexual dysfunction INITIATE TREATMENT: • T. Risperidone 2mg HSx1 week f/",
+      "document_id": "ICMR_STW_psychotic-disorders_c4672b3a",
+      "guideline_title": "Psychotic Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_psychotic-disorders_c4672b3a",
+          "guideline_title": "Psychotic Disorders",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "ol; give speciﬁc follow-up date; liaise with wellness center for ensuring continuity of care • Once in 1 – 2 months: Check for symptoms, functioning and adverse effects (EPS, weight-gain, menstrual/sexual dysfunction); adjust the dose of Risperidone (range: 2 – 8 mg/day) and THP (range 2 – 6 mg/day); liaise with wellness center for ensuring continuity of care REASONS FOR REFERRAL TO TALUK / DISTRICT LEVEL: • Diagnostic confusion / suspicion of organic condition • Substantial risk of harm to self"
+        }
+      ],
+      "properties": {
+        "text": "ol; give speciﬁc follow-up date; liaise with wellness center for ensuring continuity of care • Once in 1 – 2 months: Check for symptoms, functioning and adverse effects (EPS, weight-gain, menstrual/sexual dysfunction); adjust the dose of Risperidone (range: 2 – 8 mg/day) and THP (range 2 – 6 mg/day); liaise with wellness center for ensuring continuity of care REASONS FOR REFERRAL TO TALUK / DISTRICT LEVEL: • Diagnostic confusion / suspicion of organic condition • Substantial risk of harm to self or others and catatonic symptoms • Comorbid substance use, depression/anxiety, intellectual disability • Poor symptom-control or functioning despite regular treatment or poor treatment adherence • Signiﬁcant adverse effects: weight-gain, metabolic adverse effects, tardive dyskinesia • Questions regarding marriage, pregnancy, sexual dysfunction INITIATE TREATMENT: • T. Risperidone 2mg HSx1 week f/",
+        "status": "extracted"
+      }
+    },
+    {
+      "id": "clinicalchunk:918c43bda2af6470bdbfbc46",
+      "label": "ClinicalChunk",
+      "name": "b 3 – 4 mg HS + Trihexyphenidyl (THP) 2mg(morning) • Psychoeducation: - medical model of psychosis - address misconceptions & build hope - inform about possible adverse effects of medications DIAGNOSIS Social and occupational dysfunction Referral to tertiary care if Hallucinations (talking, smiling or laughing to self) Disorganized behaviour & poor self-care WELLNESS CENTERS MANAGEMENT PHC PRIMARY CARE LEVEL SECONDARY CARE (TALUK/DISTRICT HOSPITALS) # TERTIARY CARE CENTERS ALGORITHM FOR CHOOSING ANTIPSYCHOTIC MEDICATION (AP) FOR TREATMENT OF SCHIZOPHRENIA This STW has been prepared by national experts of India with feasibility considerations for various levels of healthcare system in the country. These broad guidelines are advisory, and are based on expert opinions and available scientific evidence. There may be variations in the management of an individual patient based on his/her specifi",
+      "document_id": "ICMR_STW_psychotic-disorders_c4672b3a",
+      "guideline_title": "Psychotic Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_psychotic-disorders_c4672b3a",
+          "guideline_title": "Psychotic Disorders",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "b 3 – 4 mg HS + Trihexyphenidyl (THP) 2mg(morning) • Psychoeducation: - medical model of psychosis - address misconceptions & build hope - inform about possible adverse effects of medications DIAGNOSIS Social and occupational dysfunction Referral to tertiary care if Hallucinations (talking, smiling or laughing to self) Disorganized behaviour & poor self-care WELLNESS CENTERS MANAGEMENT PHC PRIMARY CARE LEVEL SECONDARY CARE (TALUK/DISTRICT HOSPITALS) # TERTIARY CARE CENTERS ALGORITHM FOR CHOOSING"
+        }
+      ],
+      "properties": {
+        "text": "b 3 – 4 mg HS + Trihexyphenidyl (THP) 2mg(morning) • Psychoeducation: - medical model of psychosis - address misconceptions & build hope - inform about possible adverse effects of medications DIAGNOSIS Social and occupational dysfunction Referral to tertiary care if Hallucinations (talking, smiling or laughing to self) Disorganized behaviour & poor self-care WELLNESS CENTERS MANAGEMENT PHC PRIMARY CARE LEVEL SECONDARY CARE (TALUK/DISTRICT HOSPITALS) # TERTIARY CARE CENTERS ALGORITHM FOR CHOOSING ANTIPSYCHOTIC MEDICATION (AP) FOR TREATMENT OF SCHIZOPHRENIA This STW has been prepared by national experts of India with feasibility considerations for various levels of healthcare system in the country. These broad guidelines are advisory, and are based on expert opinions and available scientiﬁc evidence. There may be variations in the management of an individual patient based on his/her speciﬁ",
+        "status": "extracted"
+      }
+    },
+    {
+      "id": "clinicalchunk:dc314d36f505f4d7bfc4ffbf",
+      "label": "ClinicalChunk",
+      "name": "c condition, as decided by the treating physician. There will be no indemnity for direct or indirect consequences. Kindly visit our web portal (stw.icmr.org.in) for more information. © Indian Council of Medical Research and Department of Health Research, Ministry of Health & Family Welfare, Government of India. KEEP A HIGH THRESHOLD FOR INVASIVE PROCEDURES Clarify diagnosis; neuroimaging if organicity is suspected Positive symptoms: Follow algorithm Negative symptoms: • Rule out or manage depression/ anxiety and extrapyramidal symptoms; • Family counseling if understimulated/ over-protected • Consider less-sedating antipsychotics and adding SSRIs* Follow algorithm • Assessment of factors causing poor adherence & specific manage- ment • Consider depot anti- psychotics • Liaise with primary care for assertive follow up • Depression/ anxiety: Brief psychological intervention; consider SSRIs*",
+      "document_id": "ICMR_STW_psychotic-disorders_c4672b3a",
+      "guideline_title": "Psychotic Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_psychotic-disorders_c4672b3a",
+          "guideline_title": "Psychotic Disorders",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "c condition, as decided by the treating physician. There will be no indemnity for direct or indirect consequences. Kindly visit our web portal (stw.icmr.org.in) for more information. © Indian Council of Medical Research and Department of Health Research, Ministry of Health & Family Welfare, Government of India. KEEP A HIGH THRESHOLD FOR INVASIVE PROCEDURES Clarify diagnosis; neuroimaging if organicity is suspected Positive symptoms: Follow algorithm Negative symptoms: • Rule out or manage depres"
+        }
+      ],
+      "properties": {
+        "text": "c condition, as decided by the treating physician. There will be no indemnity for direct or indirect consequences. Kindly visit our web portal (stw.icmr.org.in) for more information. © Indian Council of Medical Research and Department of Health Research, Ministry of Health & Family Welfare, Government of India. KEEP A HIGH THRESHOLD FOR INVASIVE PROCEDURES Clarify diagnosis; neuroimaging if organicity is suspected Positive symptoms: Follow algorithm Negative symptoms: • Rule out or manage depression/ anxiety and extrapyramidal symptoms; • Family counseling if understimulated/ over-protected • Consider less-sedating antipsychotics and adding SSRIs* Follow algorithm • Assessment of factors causing poor adherence & speciﬁc manage- ment • Consider depot anti- psychotics • Liaise with primary care for assertive follow up • Depression/ anxiety: Brief psychological intervention; consider SSRIs*",
+        "status": "extracted"
+      }
+    },
+    {
+      "id": "clinicalchunk:e2cd5c9c6f61ac34a19c8b39",
+      "label": "ClinicalChunk",
+      "name": "• Substance use: Detoxification and brief interventions (see SUD module) • Developmental disabilities: Behavioral assessment & management • Suicidality: -Inpatient care, -Crisis management, -Management of comorbidity; -Consider ECT • Violence: -Verbal de-escalation -IV sedation, -Brief inpatient care • Assess disability & counsel about welfare benefits • Rehabilitation counseling - Family intervention for expressed emotions and attitudes & behaviors interfering with functioning - Brief interventions for cognitive & social-skill deficits - Address vocational/ educational challenges involving governmental/ non-governmental agencies • Proactively address sexual and endocrine problems when relevant • Educate about risk of obstetric outcomes, risk of relapse & risk of psychosis in the offspring INDICATION FOR REFERRAL FROM PHC Diagnostic confusion Poor response to Risperidone Intolerance to Ris",
+      "document_id": "ICMR_STW_psychotic-disorders_c4672b3a",
+      "guideline_title": "Psychotic Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_psychotic-disorders_c4672b3a",
+          "guideline_title": "Psychotic Disorders",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "• Substance use: Detoxiﬁcation and brief interventions (see SUD module) • Developmental disabilities: Behavioral assessment & management • Suicidality: -Inpatient care, -Crisis management, -Management of comorbidity; -Consider ECT • Violence: -Verbal de-escalation -IV sedation, -Brief inpatient care • Assess disability & counsel about welfare beneﬁts • Rehabilitation counseling - Family intervention for expressed emotions and attitudes & behaviors interfering with functioning - Brief interventio"
+        }
+      ],
+      "properties": {
+        "text": "• Substance use: Detoxiﬁcation and brief interventions (see SUD module) • Developmental disabilities: Behavioral assessment & management • Suicidality: -Inpatient care, -Crisis management, -Management of comorbidity; -Consider ECT • Violence: -Verbal de-escalation -IV sedation, -Brief inpatient care • Assess disability & counsel about welfare beneﬁts • Rehabilitation counseling - Family intervention for expressed emotions and attitudes & behaviors interfering with functioning - Brief interventions for cognitive & social-skill deﬁcits - Address vocational/ educational challenges involving governmental/ non-governmental agencies • Proactively address sexual and endocrine problems when relevant • Educate about risk of obstetric outcomes, risk of relapse & risk of psychosis in the offspring INDICATION FOR REFERRAL FROM PHC Diagnostic confusion Poor response to Risperidone Intolerance to Ris",
+        "status": "extracted"
+      }
+    },
+    {
+      "id": "clinicalchunk:a84b04f63fde718a38d94921",
+      "label": "ClinicalChunk",
+      "name": "peridone Poor adherence to treatment Comorbid conditions Challenging situations Rehabilitation needs Pregnancy 1. Diagnostic confusion: Inpatient observation for clarification of history, thorough neurological / mental status examination, diagnostic psychometry, brain CT Scan or MRI, neurology consultation and urine toxicology screen 2. Poor outcome: +Following psychosocial interventions may be offered in isolation or in combination depending on the context in inpatient, outpatient or day-boarding settings INTERVENTION CONTEXT IN WHICH USEFUL Poor adherence; high family expressed emotions Psychoeducation Family therapy Cognitive remediation Cognitive behavior therapy Social skills training Vocational rehabilitation and supported education Day care with interventions including vocational training, recreational activities, living-skill training, etc. Interventions for substance-use High fam",
+      "document_id": "ICMR_STW_psychotic-disorders_c4672b3a",
+      "guideline_title": "Psychotic Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_psychotic-disorders_c4672b3a",
+          "guideline_title": "Psychotic Disorders",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "peridone Poor adherence to treatment Comorbid conditions Challenging situations Rehabilitation needs Pregnancy 1. Diagnostic confusion: Inpatient observation for clariﬁcation of history, thorough neurological / mental status examination, diagnostic psychometry, brain CT Scan or MRI, neurology consultation and urine toxicology screen 2. Poor outcome: +Following psychosocial interventions may be offered in isolation or in combination depending on the context in inpatient, outpatient or day-boardin"
+        }
+      ],
+      "properties": {
+        "text": "peridone Poor adherence to treatment Comorbid conditions Challenging situations Rehabilitation needs Pregnancy 1. Diagnostic confusion: Inpatient observation for clariﬁcation of history, thorough neurological / mental status examination, diagnostic psychometry, brain CT Scan or MRI, neurology consultation and urine toxicology screen 2. Poor outcome: +Following psychosocial interventions may be offered in isolation or in combination depending on the context in inpatient, outpatient or day-boarding settings INTERVENTION CONTEXT IN WHICH USEFUL Poor adherence; high family expressed emotions Psychoeducation Family therapy Cognitive remediation Cognitive behavior therapy Social skills training Vocational rehabilitation and supported education Day care with interventions including vocational training, recreational activities, living-skill training, etc. Interventions for substance-use High fam",
+        "status": "extracted"
+      }
+    },
+    {
+      "id": "clinicalchunk:a0135feb5212f195f5329edd",
+      "label": "ClinicalChunk",
+      "name": "ily expressed emotions; family discord Poor neuro and social cognitive functions Depression, anxiety, obsessions, persistent psychotic symptoms Poor social skills Poor occupational functioning, challenges in studying or getting / pursuing gainful occupation Negative symptoms, poor socio-occupational functioning, combination of other symptoms listed in the table Hazardous use of substance or substance use disorder Pregnancy – puerperium services Pre-pregnancy, pregnancy and post-partum advise and interventions Pre-pregnancy, pregnancy and post-partum advise and interventions Presence of delusions (suspiciousness and fear without obvious explanation) Risperidone* Stabilization phase: For 6 months: same dose of AP; Maintenance phase: Attempt to reduce dose to minimum possible dose. 1st episode: About 2 years. 1+ episodes: indefinite period Investigate for medical/ neurological causes of non-",
+      "document_id": "ICMR_STW_psychotic-disorders_c4672b3a",
+      "guideline_title": "Psychotic Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_psychotic-disorders_c4672b3a",
+          "guideline_title": "Psychotic Disorders",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "ily expressed emotions; family discord Poor neuro and social cognitive functions Depression, anxiety, obsessions, persistent psychotic symptoms Poor social skills Poor occupational functioning, challenges in studying or getting / pursuing gainful occupation Negative symptoms, poor socio-occupational functioning, combination of other symptoms listed in the table Hazardous use of substance or substance use disorder Pregnancy – puerperium services Pre-pregnancy, pregnancy and post-partum advise and"
+        }
+      ],
+      "properties": {
+        "text": "ily expressed emotions; family discord Poor neuro and social cognitive functions Depression, anxiety, obsessions, persistent psychotic symptoms Poor social skills Poor occupational functioning, challenges in studying or getting / pursuing gainful occupation Negative symptoms, poor socio-occupational functioning, combination of other symptoms listed in the table Hazardous use of substance or substance use disorder Pregnancy – puerperium services Pre-pregnancy, pregnancy and post-partum advise and interventions Pre-pregnancy, pregnancy and post-partum advise and interventions Presence of delusions (suspiciousness and fear without obvious explanation) Risperidone* Stabilization phase: For 6 months: same dose of AP; Maintenance phase: Attempt to reduce dose to minimum possible dose. 1st episode: About 2 years. 1+ episodes: indeﬁnite period Investigate for medical/ neurological causes of non-",
+        "status": "extracted"
+      }
+    },
+    {
+      "id": "clinicalchunk:bedded06343b03ae122dfeb3",
+      "label": "ClinicalChunk",
+      "name": "response and treat them No cause found or poor response despite treatment of the cause Good response without intolerable side effects Intolerable side effects or inadequate effect Intolerable side effects or inadequate effect Inadequate effect for 2+ APs Choose different AP*#^ CLOZAPINE At any point, consider electroconvulsive therapy if: 1. Serious suicidal risk 2. Catatonia not responding to Lorazepam 3. Refusal of food / fluids 4. Severe aggression / violence 5. Refractory / intolerance to clozapine * Treat with adequate dose as shown in table-1 for 6 – 8 weeks to assess efficacy #While choosing alternative AP, consider adverse effect profile and cost ^ At any point, if there is medication non-adherence, consider long-acting preparations in addition to other measures for managing non-adherence ? Department of Health Research Ministry of Health and Family Welfare, Government of India Octob",
+      "document_id": "ICMR_STW_psychotic-disorders_c4672b3a",
+      "guideline_title": "Psychotic Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_psychotic-disorders_c4672b3a",
+          "guideline_title": "Psychotic Disorders",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "response and treat them No cause found or poor response despite treatment of the cause Good response without intolerable side effects Intolerable side effects or inadequate effect Intolerable side effects or inadequate effect Inadequate effect for 2+ APs Choose different AP*#^ CLOZAPINE At any point, consider electroconvulsive therapy if: 1. Serious suicidal risk 2. Catatonia not responding to Lorazepam 3. Refusal of food / ﬂuids 4. Severe aggression / violence 5. Refractory / intolerance to clo"
+        }
+      ],
+      "properties": {
+        "text": "response and treat them No cause found or poor response despite treatment of the cause Good response without intolerable side effects Intolerable side effects or inadequate effect Intolerable side effects or inadequate effect Inadequate effect for 2+ APs Choose different AP*#^ CLOZAPINE At any point, consider electroconvulsive therapy if: 1. Serious suicidal risk 2. Catatonia not responding to Lorazepam 3. Refusal of food / ﬂuids 4. Severe aggression / violence 5. Refractory / intolerance to clozapine * Treat with adequate dose as shown in table-1 for 6 – 8 weeks to assess eﬃcacy #While choosing alternative AP, consider adverse effect proﬁle and cost ^ At any point, if there is medication non-adherence, consider long-acting preparations in addition to other measures for managing non-adherence ? Department of Health Research Ministry of Health and Family Welfare, Government of India Octob",
+        "status": "extracted"
+      }
+    },
+    {
+      "id": "icd10code:f20",
+      "label": "ICD10Code",
+      "name": "F20",
+      "document_id": "ICMR_STW_psychotic-disorders_c4672b3a",
+      "guideline_title": "Psychotic Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_psychotic-disorders_c4672b3a",
+          "guideline_title": "Psychotic Disorders",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "ICD10-F20-29"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "referralcriteria:watch-for",
+      "label": "ReferralCriteria",
+      "name": "Watch for",
+      "document_id": "ICMR_STW_psychotic-disorders_c4672b3a",
+      "guideline_title": "Psychotic Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_psychotic-disorders_c4672b3a",
+          "guideline_title": "Psychotic Disorders",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "* Watch for"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "referralcriteria:monitor-manage-challenges-in",
+      "label": "ReferralCriteria",
+      "name": "Monitor & manage challenges in",
+      "document_id": "ICMR_STW_psychotic-disorders_c4672b3a",
+      "guideline_title": "Psychotic Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_psychotic-disorders_c4672b3a",
+          "guideline_title": "Psychotic Disorders",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "• Monitor & manage challenges in"
+        },
+        {
+          "document_id": "ICMR_STW_psychotic-disorders_c4672b3a",
+          "guideline_title": "Psychotic Disorders",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Monitor & manage challenges in"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "referralcriteria:if-unsatisfactory-outcome-despite",
+      "label": "ReferralCriteria",
+      "name": "If unsatisfactory outcome despite",
+      "document_id": "ICMR_STW_psychotic-disorders_c4672b3a",
+      "guideline_title": "Psychotic Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_psychotic-disorders_c4672b3a",
+          "guideline_title": "Psychotic Disorders",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "• If unsatisfactory outcome despite"
+        },
+        {
+          "document_id": "ICMR_STW_psychotic-disorders_c4672b3a",
+          "guideline_title": "Psychotic Disorders",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "If unsatisfactory outcome despite"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "referralcriteria:liaise-with-higher-centers-for",
+      "label": "ReferralCriteria",
+      "name": "Liaise with higher centers for",
+      "document_id": "ICMR_STW_psychotic-disorders_c4672b3a",
+      "guideline_title": "Psychotic Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_psychotic-disorders_c4672b3a",
+          "guideline_title": "Psychotic Disorders",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "- Liaise with higher centers for"
+        },
+        {
+          "document_id": "ICMR_STW_psychotic-disorders_c4672b3a",
+          "guideline_title": "Psychotic Disorders",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Liaise with higher centers for"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "referralcriteria:liaise-with-social-welfare",
+      "label": "ReferralCriteria",
+      "name": "Liaise with social welfare",
+      "document_id": "ICMR_STW_psychotic-disorders_c4672b3a",
+      "guideline_title": "Psychotic Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_psychotic-disorders_c4672b3a",
+          "guideline_title": "Psychotic Disorders",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "- Liaise with social welfare"
+        },
+        {
+          "document_id": "ICMR_STW_psychotic-disorders_c4672b3a",
+          "guideline_title": "Psychotic Disorders",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Liaise with social welfare"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "treatment:suicidality",
+      "label": "Treatment",
+      "name": "Suicidality",
+      "document_id": "ICMR_STW_psychotic-disorders_c4672b3a",
+      "guideline_title": "Psychotic Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_psychotic-disorders_c4672b3a",
+          "guideline_title": "Psychotic Disorders",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "• Suicidality:"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "treatment:violence",
+      "label": "Treatment",
+      "name": "Violence",
+      "document_id": "ICMR_STW_psychotic-disorders_c4672b3a",
+      "guideline_title": "Psychotic Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_psychotic-disorders_c4672b3a",
+          "guideline_title": "Psychotic Disorders",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "• Violence:"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "treatment:assess-disability-counsel",
+      "label": "Treatment",
+      "name": "Assess disability & counsel",
+      "document_id": "ICMR_STW_psychotic-disorders_c4672b3a",
+      "guideline_title": "Psychotic Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_psychotic-disorders_c4672b3a",
+          "guideline_title": "Psychotic Disorders",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "• Assess disability & counsel"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "recommendation:f542319cc764c79f500df48c",
+      "label": "Recommendation",
+      "name": "Assess disability & counsel",
+      "document_id": "ICMR_STW_psychotic-disorders_c4672b3a",
+      "guideline_title": "Psychotic Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_psychotic-disorders_c4672b3a",
+          "guideline_title": "Psychotic Disorders",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "• Assess disability & counsel"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "treatment:rehabilitation-counseling",
+      "label": "Treatment",
+      "name": "Rehabilitation counseling",
+      "document_id": "ICMR_STW_psychotic-disorders_c4672b3a",
+      "guideline_title": "Psychotic Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_psychotic-disorders_c4672b3a",
+          "guideline_title": "Psychotic Disorders",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "• Rehabilitation counseling"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "treatment:family-intervention-for",
+      "label": "Treatment",
+      "name": "Family intervention for",
+      "document_id": "ICMR_STW_psychotic-disorders_c4672b3a",
+      "guideline_title": "Psychotic Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_psychotic-disorders_c4672b3a",
+          "guideline_title": "Psychotic Disorders",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "- Family intervention for"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "treatment:brief-interventions-for",
+      "label": "Treatment",
+      "name": "Brief interventions for",
+      "document_id": "ICMR_STW_psychotic-disorders_c4672b3a",
+      "guideline_title": "Psychotic Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_psychotic-disorders_c4672b3a",
+          "guideline_title": "Psychotic Disorders",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "- Brief interventions for"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "treatment:address-vocational",
+      "label": "Treatment",
+      "name": "Address vocational/",
+      "document_id": "ICMR_STW_psychotic-disorders_c4672b3a",
+      "guideline_title": "Psychotic Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_psychotic-disorders_c4672b3a",
+          "guideline_title": "Psychotic Disorders",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "- Address vocational/"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "treatment:proactively",
+      "label": "Treatment",
+      "name": "Proactively",
+      "document_id": "ICMR_STW_psychotic-disorders_c4672b3a",
+      "guideline_title": "Psychotic Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_psychotic-disorders_c4672b3a",
+          "guideline_title": "Psychotic Disorders",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "• Proactively"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "treatment:educate",
+      "label": "Treatment",
+      "name": "Educate",
+      "document_id": "ICMR_STW_psychotic-disorders_c4672b3a",
+      "guideline_title": "Psychotic Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_psychotic-disorders_c4672b3a",
+          "guideline_title": "Psychotic Disorders",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "• Educate"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "treatment:diagnostic-confusion",
+      "label": "Treatment",
+      "name": "Diagnostic confusion",
+      "document_id": "ICMR_STW_psychotic-disorders_c4672b3a",
+      "guideline_title": "Psychotic Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_psychotic-disorders_c4672b3a",
+          "guideline_title": "Psychotic Disorders",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "1. Diagnostic confusion:"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "diagnostictest:computed-tomography",
+      "label": "DiagnosticTest",
+      "name": "computed tomography",
+      "document_id": "ICMR_STW_psychotic-disorders_c4672b3a",
+      "guideline_title": "Psychotic Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_psychotic-disorders_c4672b3a",
+          "guideline_title": "Psychotic Disorders",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "psychometry, brain CT Scan or MRI,"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "diagnostictest:magnetic-resonance-imaging",
+      "label": "DiagnosticTest",
+      "name": "magnetic resonance imaging",
+      "document_id": "ICMR_STW_psychotic-disorders_c4672b3a",
+      "guideline_title": "Psychotic Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_psychotic-disorders_c4672b3a",
+          "guideline_title": "Psychotic Disorders",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "psychometry, brain CT Scan or MRI,"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "treatment:poor-outcome",
+      "label": "Treatment",
+      "name": "Poor outcome",
+      "document_id": "ICMR_STW_psychotic-disorders_c4672b3a",
+      "guideline_title": "Psychotic Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_psychotic-disorders_c4672b3a",
+          "guideline_title": "Psychotic Disorders",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "2. Poor outcome:"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "medication:lorazepam",
+      "label": "Medication",
+      "name": "lorazepam",
+      "document_id": "ICMR_STW_psychotic-disorders_c4672b3a",
+      "guideline_title": "Psychotic Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_psychotic-disorders_c4672b3a",
+          "guideline_title": "Psychotic Disorders",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Lorazepam"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "diagnostictest:primary",
+      "label": "DiagnosticTest",
+      "name": "PRIMARY",
+      "document_id": "ICMR_STW_psychotic-disorders_c4672b3a",
+      "guideline_title": "Psychotic Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_psychotic-disorders_c4672b3a",
+          "guideline_title": "Psychotic Disorders",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "PRIMARY | CARE | LEVEL"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "treatment:risperidone-intolerable-side-effects-or-inadequate-effect-choose-different-ap",
+      "label": "Treatment",
+      "name": "Risperidone* Intolerable side effects or inadequate effect Choose different AP*#^",
+      "document_id": "ICMR_STW_psychotic-disorders_c4672b3a",
+      "guideline_title": "Psychotic Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_psychotic-disorders_c4672b3a",
+          "guideline_title": "Psychotic Disorders",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Risperidone* Intolerable side effects or inadequate effect Choose different AP*#^ | Stabilization phase: For 6 months: same dose of AP; Maintenance phase: Attempt to reduce dose to minimum possible dose. 1st episode: About 2 years. 1+ episodes: indefinite period Investigate for No cause"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "treatment:intolerable-side-effects-or-inadequate-effect",
+      "label": "Treatment",
+      "name": "Intolerable side effects or inadequate effect",
+      "document_id": "ICMR_STW_psychotic-disorders_c4672b3a",
+      "guideline_title": "Psychotic Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_psychotic-disorders_c4672b3a",
+          "guideline_title": "Psychotic Disorders",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Intolerable side effects or inadequate effect | Inadequate effect for 2+ APs | medical/ found or poor neurological response causes of despite non-response and treatment of treat them the cause"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "treatment:clozapine",
+      "label": "Treatment",
+      "name": "CLOZAPINE",
+      "document_id": "ICMR_STW_psychotic-disorders_c4672b3a",
+      "guideline_title": "Psychotic Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_psychotic-disorders_c4672b3a",
+          "guideline_title": "Psychotic Disorders",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "CLOZAPINE"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "referralcriteria:identify-educate-and-refer-to-phc",
+      "label": "ReferralCriteria",
+      "name": "Identify, educate and refer to PHC",
+      "document_id": "ICMR_STW_psychotic-disorders_c4672b3a",
+      "guideline_title": "Psychotic Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_psychotic-disorders_c4672b3a",
+          "guideline_title": "Psychotic Disorders",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Identify, educate and refer to PHC"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "referralcriteria:if-immediate-threat-to-self-others",
+      "label": "ReferralCriteria",
+      "name": "If immediate threat to self/ others,",
+      "document_id": "ICMR_STW_psychotic-disorders_c4672b3a",
+      "guideline_title": "Psychotic Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_psychotic-disorders_c4672b3a",
+          "guideline_title": "Psychotic Disorders",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "If immediate threat to self/ others,"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "referralcriteria:refer-to-taluk-district-center",
+      "label": "ReferralCriteria",
+      "name": "refer to Taluk / District center",
+      "document_id": "ICMR_STW_psychotic-disorders_c4672b3a",
+      "guideline_title": "Psychotic Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_psychotic-disorders_c4672b3a",
+          "guideline_title": "Psychotic Disorders",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "refer to Taluk / District center"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "referralcriteria:follow-up-and-rehabilitation",
+      "label": "ReferralCriteria",
+      "name": "FOLLOW-UP AND REHABILITATION:",
+      "document_id": "ICMR_STW_psychotic-disorders_c4672b3a",
+      "guideline_title": "Psychotic Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_psychotic-disorders_c4672b3a",
+          "guideline_title": "Psychotic Disorders",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "FOLLOW-UP AND REHABILITATION:"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "referralcriteria:treatment-continuation",
+      "label": "ReferralCriteria",
+      "name": "treatment continuation",
+      "document_id": "ICMR_STW_psychotic-disorders_c4672b3a",
+      "guideline_title": "Psychotic Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_psychotic-disorders_c4672b3a",
+          "guideline_title": "Psychotic Disorders",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "treatment continuation"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "referralcriteria:regular-treatment",
+      "label": "ReferralCriteria",
+      "name": "regular treatment:",
+      "document_id": "ICMR_STW_psychotic-disorders_c4672b3a",
+      "guideline_title": "Psychotic Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_psychotic-disorders_c4672b3a",
+          "guideline_title": "Psychotic Disorders",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "regular treatment:"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "referralcriteria:optimal-outcome",
+      "label": "ReferralCriteria",
+      "name": "optimal outcome",
+      "document_id": "ICMR_STW_psychotic-disorders_c4672b3a",
+      "guideline_title": "Psychotic Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_psychotic-disorders_c4672b3a",
+          "guideline_title": "Psychotic Disorders",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "optimal outcome"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "referralcriteria:department-for-disability",
+      "label": "ReferralCriteria",
+      "name": "department for disability",
+      "document_id": "ICMR_STW_psychotic-disorders_c4672b3a",
+      "guideline_title": "Psychotic Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_psychotic-disorders_c4672b3a",
+          "guideline_title": "Psychotic Disorders",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "department for disability"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "referralcriteria:certification-welfare-benefits-if",
+      "label": "ReferralCriteria",
+      "name": "certification & welfare benefits if",
+      "document_id": "ICMR_STW_psychotic-disorders_c4672b3a",
+      "guideline_title": "Psychotic Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_psychotic-disorders_c4672b3a",
+          "guideline_title": "Psychotic Disorders",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "certification & welfare benefits if"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "referralcriteria:continued-poor-outcomes",
+      "label": "ReferralCriteria",
+      "name": "continued poor outcomes",
+      "document_id": "ICMR_STW_psychotic-disorders_c4672b3a",
+      "guideline_title": "Psychotic Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_psychotic-disorders_c4672b3a",
+          "guideline_title": "Psychotic Disorders",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "continued poor outcomes"
+        }
+      ],
+      "properties": {}
+    }
+  ],
+  "relationships": [
+    {
+      "id": "cdc588f35eb05d6879e6ced267908e25b2cb891f26812b90b491f273f6047563",
+      "type": "PUBLISHED_BY",
+      "source_id": "guideline:psychotic-disorders",
+      "source_label": "Guideline",
+      "target_id": "organization:indian-council-of-medical-research",
+      "target_label": "Organization",
+      "document_id": "ICMR_STW_psychotic-disorders_c4672b3a",
+      "guideline_title": "Psychotic Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_psychotic-disorders_c4672b3a",
+        "guideline_title": "Psychotic Disorders",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "© Indian Council of Medical Research and Department of Health Research, Ministry of Health & Family Welfare, Government of India."
+      },
+      "source_text": "© Indian Council of Medical Research and Department of Health Research, Ministry of Health & Family Welfare, Government of India."
+    },
+    {
+      "id": "48f8728b6652fbf729a90bb6b53272e7c80b861a0e41bbac74abdf876d11e378",
+      "type": "PUBLISHED_BY",
+      "source_id": "guideline:psychotic-disorders",
+      "source_label": "Guideline",
+      "target_id": "organization:department-of-health-research",
+      "target_label": "Organization",
+      "document_id": "ICMR_STW_psychotic-disorders_c4672b3a",
+      "guideline_title": "Psychotic Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_psychotic-disorders_c4672b3a",
+        "guideline_title": "Psychotic Disorders",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "© Indian Council of Medical Research and Department of Health Research, Ministry of Health & Family Welfare, Government of India."
+      },
+      "source_text": "© Indian Council of Medical Research and Department of Health Research, Ministry of Health & Family Welfare, Government of India."
+    },
+    {
+      "id": "a601ddbf91a888da769da8b999aa7f64f5225ab4357f3bdf9fef3ea636d23182",
+      "type": "PART_OF_GUIDELINE",
+      "source_id": "workflow:psychosis",
+      "source_label": "Workflow",
+      "target_id": "guideline:psychotic-disorders",
+      "target_label": "Guideline",
+      "document_id": "ICMR_STW_psychotic-disorders_c4672b3a",
+      "guideline_title": "Psychotic Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_psychotic-disorders_c4672b3a",
+        "guideline_title": "Psychotic Disorders",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "PSYCHOSIS"
+      },
+      "source_text": "PSYCHOSIS"
+    },
+    {
+      "id": "bec29b49c45916842c56f9e05bc0a5fa003826fd30d0ca71ed8af43c05d00bf4",
+      "type": "MENTIONS",
+      "source_id": "workflow:psychosis",
+      "source_label": "Workflow",
+      "target_id": "disease:psychosis",
+      "target_label": "Disease",
+      "document_id": "ICMR_STW_psychotic-disorders_c4672b3a",
+      "guideline_title": "Psychotic Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_psychotic-disorders_c4672b3a",
+        "guideline_title": "Psychotic Disorders",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "PSYCHOSIS"
+      },
+      "source_text": "PSYCHOSIS"
+    },
+    {
+      "id": "5a2b00575a8fc04e8e52dc0de9e6e90b7839ea13f401d2bf86a610518f1d927f",
+      "type": "HAS_SECTION",
+      "source_id": "workflow:psychosis",
+      "source_label": "Workflow",
+      "target_id": "section:psychosis-primary-care",
+      "target_label": "Section",
+      "document_id": "ICMR_STW_psychotic-disorders_c4672b3a",
+      "guideline_title": "Psychotic Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_psychotic-disorders_c4672b3a",
+        "guideline_title": "Psychotic Disorders",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "primary care"
+      },
+      "source_text": "primary care"
+    },
+    {
+      "id": "64dbfcf7eb57ac25656493d5ca58942caaf267dc9a5d102d5e47ae579e11064a",
+      "type": "HAS_SECTION",
+      "source_id": "workflow:psychosis",
+      "source_label": "Workflow",
+      "target_id": "section:psychosis-referral-criteria",
+      "target_label": "Section",
+      "document_id": "ICMR_STW_psychotic-disorders_c4672b3a",
+      "guideline_title": "Psychotic Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_psychotic-disorders_c4672b3a",
+        "guideline_title": "Psychotic Disorders",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "referral issues"
+      },
+      "source_text": "referral issues"
+    },
+    {
+      "id": "0d6c68ac371780f7a0fd6beaef49d5f0e1af317cf0d7a5da556f6114a87b001a",
+      "type": "HAS_SECTION",
+      "source_id": "workflow:psychosis",
+      "source_label": "Workflow",
+      "target_id": "section:psychosis-follow-up",
+      "target_label": "Section",
+      "document_id": "ICMR_STW_psychotic-disorders_c4672b3a",
+      "guideline_title": "Psychotic Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_psychotic-disorders_c4672b3a",
+        "guideline_title": "Psychotic Disorders",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "FOLLOW UP:"
+      },
+      "source_text": "FOLLOW UP:"
+    },
+    {
+      "id": "d433b1ec1b8ece76dc4026e7f258777202f26b1c1deb5dc38a7ff681f6f3f330",
+      "type": "HAS_SECTION",
+      "source_id": "workflow:psychosis",
+      "source_label": "Workflow",
+      "target_id": "section:psychosis-dosages",
+      "target_label": "Section",
+      "document_id": "ICMR_STW_psychotic-disorders_c4672b3a",
+      "guideline_title": "Psychotic Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_psychotic-disorders_c4672b3a",
+        "guideline_title": "Psychotic Disorders",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "medications"
+      },
+      "source_text": "medications"
+    },
+    {
+      "id": "de762c7972d46ca1c959117db12dd02f666515bc40653395901f94557c01b28b",
+      "type": "HAS_SECTION",
+      "source_id": "workflow:psychosis",
+      "source_label": "Workflow",
+      "target_id": "section:psychosis-diagnosis",
+      "target_label": "Section",
+      "document_id": "ICMR_STW_psychotic-disorders_c4672b3a",
+      "guideline_title": "Psychotic Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_psychotic-disorders_c4672b3a",
+        "guideline_title": "Psychotic Disorders",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "DIAGNOSIS"
+      },
+      "source_text": "DIAGNOSIS"
+    },
+    {
+      "id": "af126d8a6020dd1dcd0599b7687b01c563bc53547fbe6039bb5721f2add18c23",
+      "type": "HAS_SECTION",
+      "source_id": "workflow:psychosis",
+      "source_label": "Workflow",
+      "target_id": "section:psychosis-referral-criteria",
+      "target_label": "Section",
+      "document_id": "ICMR_STW_psychotic-disorders_c4672b3a",
+      "guideline_title": "Psychotic Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_psychotic-disorders_c4672b3a",
+        "guideline_title": "Psychotic Disorders",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Referral to tertiary care if"
+      },
+      "source_text": "Referral to tertiary care if"
+    },
+    {
+      "id": "cf6c4f5b5643cb57e37a9d64e2001f37f04fe5a197d19a5a1bfcef43c1ac0e7e",
+      "type": "HAS_SECTION",
+      "source_id": "workflow:psychosis",
+      "source_label": "Workflow",
+      "target_id": "section:psychosis-management",
+      "target_label": "Section",
+      "document_id": "ICMR_STW_psychotic-disorders_c4672b3a",
+      "guideline_title": "Psychotic Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_psychotic-disorders_c4672b3a",
+        "guideline_title": "Psychotic Disorders",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "MANAGEMENT"
+      },
+      "source_text": "MANAGEMENT"
+    },
+    {
+      "id": "8a682d610560d70f7f3c61c51d213ed5c576f44d1217cc5c2b5353a6ff78171f",
+      "type": "HAS_SECTION",
+      "source_id": "workflow:psychosis",
+      "source_label": "Workflow",
+      "target_id": "section:psychosis-primary-care",
+      "target_label": "Section",
+      "document_id": "ICMR_STW_psychotic-disorders_c4672b3a",
+      "guideline_title": "Psychotic Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_psychotic-disorders_c4672b3a",
+        "guideline_title": "Psychotic Disorders",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "PRIMARY CARE LEVEL"
+      },
+      "source_text": "PRIMARY CARE LEVEL"
+    },
+    {
+      "id": "4e81b3114ecc3ca76873083f1c8d0d97ae8e63b63e087fda6da5719b144a2d4f",
+      "type": "HAS_SECTION",
+      "source_id": "workflow:psychosis",
+      "source_label": "Workflow",
+      "target_id": "section:psychosis-treatment",
+      "target_label": "Section",
+      "document_id": "ICMR_STW_psychotic-disorders_c4672b3a",
+      "guideline_title": "Psychotic Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_psychotic-disorders_c4672b3a",
+        "guideline_title": "Psychotic Disorders",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "treatment"
+      },
+      "source_text": "treatment"
+    },
+    {
+      "id": "850bfd5992ba003b0202ac17b3730befa3ebca6512c851f30d8fec958d009201",
+      "type": "HAS_CHUNK",
+      "source_id": "workflow:psychosis",
+      "source_label": "Workflow",
+      "target_id": "clinicalchunk:0f97ec30accdcb4c0e204474",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_psychotic-disorders_c4672b3a",
+      "guideline_title": "Psychotic Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_psychotic-disorders_c4672b3a",
+        "guideline_title": "Psychotic Disorders",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Standard Treatment Workﬂow (STW) for the Management of PSYCHOSIS ICD10-F20-29 #Encourage follow up in primary care after addressing referral issues * Watch for adverse effects as SSRIs may increase serum levels of antipsychotics Identify, educate and refer to PHC If immediate threat to self/ others, refer to Taluk / District center FOLLOW-UP AND REHABILITATION: • Monitor & manage challenges in treatment continuation • If unsatisfactory outcome despite regular treatment: - Liaise with higher cent"
+      },
+      "source_text": "Standard Treatment Workﬂow (STW) for the Management of PSYCHOSIS ICD10-F20-29 #Encourage follow up in primary care after addressing referral issues * Watch for adverse effects as SSRIs may increase serum levels of antipsychotics Identify, educate and refer to PHC If immediate threat to self/ others, refer to Taluk / District center FOLLOW-UP AND REHABILITATION: • Monitor & manage challenges in treatment continuation • If unsatisfactory outcome despite regular treatment: - Liaise with higher cent"
+    },
+    {
+      "id": "b930b4ffad2b428d04a76dd72db5bb35fa4d851e67f3aeb724ea3fffc7f8bea9",
+      "type": "HAS_CHUNK",
+      "source_id": "section:psychosis-primary-care",
+      "source_label": "Section",
+      "target_id": "clinicalchunk:0f97ec30accdcb4c0e204474",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_psychotic-disorders_c4672b3a",
+      "guideline_title": "Psychotic Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_psychotic-disorders_c4672b3a",
+        "guideline_title": "Psychotic Disorders",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Standard Treatment Workﬂow (STW) for the Management of PSYCHOSIS ICD10-F20-29 #Encourage follow up in primary care after addressing referral issues * Watch for adverse effects as SSRIs may increase serum levels of antipsychotics Identify, educate and refer to PHC If immediate threat to self/ others, refer to Taluk / District center FOLLOW-UP AND REHABILITATION: • Monitor & manage challenges in treatment continuation • If unsatisfactory outcome despite regular treatment: - Liaise with higher cent"
+      },
+      "source_text": "Standard Treatment Workﬂow (STW) for the Management of PSYCHOSIS ICD10-F20-29 #Encourage follow up in primary care after addressing referral issues * Watch for adverse effects as SSRIs may increase serum levels of antipsychotics Identify, educate and refer to PHC If immediate threat to self/ others, refer to Taluk / District center FOLLOW-UP AND REHABILITATION: • Monitor & manage challenges in treatment continuation • If unsatisfactory outcome despite regular treatment: - Liaise with higher cent"
+    },
+    {
+      "id": "d06877a627bcb10ec53ce7bf3c9d4762c2204d28a10ea2e78e8b1d39f5072f34",
+      "type": "HAS_CHUNK",
+      "source_id": "section:psychosis-referral-criteria",
+      "source_label": "Section",
+      "target_id": "clinicalchunk:0f97ec30accdcb4c0e204474",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_psychotic-disorders_c4672b3a",
+      "guideline_title": "Psychotic Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_psychotic-disorders_c4672b3a",
+        "guideline_title": "Psychotic Disorders",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Standard Treatment Workﬂow (STW) for the Management of PSYCHOSIS ICD10-F20-29 #Encourage follow up in primary care after addressing referral issues * Watch for adverse effects as SSRIs may increase serum levels of antipsychotics Identify, educate and refer to PHC If immediate threat to self/ others, refer to Taluk / District center FOLLOW-UP AND REHABILITATION: • Monitor & manage challenges in treatment continuation • If unsatisfactory outcome despite regular treatment: - Liaise with higher cent"
+      },
+      "source_text": "Standard Treatment Workﬂow (STW) for the Management of PSYCHOSIS ICD10-F20-29 #Encourage follow up in primary care after addressing referral issues * Watch for adverse effects as SSRIs may increase serum levels of antipsychotics Identify, educate and refer to PHC If immediate threat to self/ others, refer to Taluk / District center FOLLOW-UP AND REHABILITATION: • Monitor & manage challenges in treatment continuation • If unsatisfactory outcome despite regular treatment: - Liaise with higher cent"
+    },
+    {
+      "id": "8cb9627b02c639ce4bc8dddecc0da61ab89524826ff3f1c1d29d1471cebfe727",
+      "type": "HAS_CHUNK",
+      "source_id": "section:psychosis-follow-up",
+      "source_label": "Section",
+      "target_id": "clinicalchunk:0f97ec30accdcb4c0e204474",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_psychotic-disorders_c4672b3a",
+      "guideline_title": "Psychotic Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_psychotic-disorders_c4672b3a",
+        "guideline_title": "Psychotic Disorders",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Standard Treatment Workﬂow (STW) for the Management of PSYCHOSIS ICD10-F20-29 #Encourage follow up in primary care after addressing referral issues * Watch for adverse effects as SSRIs may increase serum levels of antipsychotics Identify, educate and refer to PHC If immediate threat to self/ others, refer to Taluk / District center FOLLOW-UP AND REHABILITATION: • Monitor & manage challenges in treatment continuation • If unsatisfactory outcome despite regular treatment: - Liaise with higher cent"
+      },
+      "source_text": "Standard Treatment Workﬂow (STW) for the Management of PSYCHOSIS ICD10-F20-29 #Encourage follow up in primary care after addressing referral issues * Watch for adverse effects as SSRIs may increase serum levels of antipsychotics Identify, educate and refer to PHC If immediate threat to self/ others, refer to Taluk / District center FOLLOW-UP AND REHABILITATION: • Monitor & manage challenges in treatment continuation • If unsatisfactory outcome despite regular treatment: - Liaise with higher cent"
+    },
+    {
+      "id": "f8f774d095187bc406e399312a508745b9b40f676813f610a0c30033f04e4c74",
+      "type": "HAS_CHUNK",
+      "source_id": "section:psychosis-follow-up",
+      "source_label": "Section",
+      "target_id": "clinicalchunk:10bb97c9c6d020f92d7fd7d1",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_psychotic-disorders_c4672b3a",
+      "guideline_title": "Psychotic Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_psychotic-disorders_c4672b3a",
+        "guideline_title": "Psychotic Disorders",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "ol; give speciﬁc follow-up date; liaise with wellness center for ensuring continuity of care • Once in 1 – 2 months: Check for symptoms, functioning and adverse effects (EPS, weight-gain, menstrual/sexual dysfunction); adjust the dose of Risperidone (range: 2 – 8 mg/day) and THP (range 2 – 6 mg/day); liaise with wellness center for ensuring continuity of care REASONS FOR REFERRAL TO TALUK / DISTRICT LEVEL: • Diagnostic confusion / suspicion of organic condition • Substantial risk of harm to self"
+      },
+      "source_text": "ol; give speciﬁc follow-up date; liaise with wellness center for ensuring continuity of care • Once in 1 – 2 months: Check for symptoms, functioning and adverse effects (EPS, weight-gain, menstrual/sexual dysfunction); adjust the dose of Risperidone (range: 2 – 8 mg/day) and THP (range 2 – 6 mg/day); liaise with wellness center for ensuring continuity of care REASONS FOR REFERRAL TO TALUK / DISTRICT LEVEL: • Diagnostic confusion / suspicion of organic condition • Substantial risk of harm to self"
+    },
+    {
+      "id": "9a891d162820d3021f80757071779e6e307cf8b43a34dc6626d65ec217bc401d",
+      "type": "HAS_CHUNK",
+      "source_id": "section:psychosis-follow-up",
+      "source_label": "Section",
+      "target_id": "clinicalchunk:918c43bda2af6470bdbfbc46",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_psychotic-disorders_c4672b3a",
+      "guideline_title": "Psychotic Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_psychotic-disorders_c4672b3a",
+        "guideline_title": "Psychotic Disorders",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "b 3 – 4 mg HS + Trihexyphenidyl (THP) 2mg(morning) • Psychoeducation: - medical model of psychosis - address misconceptions & build hope - inform about possible adverse effects of medications DIAGNOSIS Social and occupational dysfunction Referral to tertiary care if Hallucinations (talking, smiling or laughing to self) Disorganized behaviour & poor self-care WELLNESS CENTERS MANAGEMENT PHC PRIMARY CARE LEVEL SECONDARY CARE (TALUK/DISTRICT HOSPITALS) # TERTIARY CARE CENTERS ALGORITHM FOR CHOOSING"
+      },
+      "source_text": "b 3 – 4 mg HS + Trihexyphenidyl (THP) 2mg(morning) • Psychoeducation: - medical model of psychosis - address misconceptions & build hope - inform about possible adverse effects of medications DIAGNOSIS Social and occupational dysfunction Referral to tertiary care if Hallucinations (talking, smiling or laughing to self) Disorganized behaviour & poor self-care WELLNESS CENTERS MANAGEMENT PHC PRIMARY CARE LEVEL SECONDARY CARE (TALUK/DISTRICT HOSPITALS) # TERTIARY CARE CENTERS ALGORITHM FOR CHOOSING"
+    },
+    {
+      "id": "fbde0609491b63ec840fdcfc0e10cf45978ee3be60ca4997878f6d515d9606c1",
+      "type": "HAS_CHUNK",
+      "source_id": "section:psychosis-dosages",
+      "source_label": "Section",
+      "target_id": "clinicalchunk:918c43bda2af6470bdbfbc46",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_psychotic-disorders_c4672b3a",
+      "guideline_title": "Psychotic Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_psychotic-disorders_c4672b3a",
+        "guideline_title": "Psychotic Disorders",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "b 3 – 4 mg HS + Trihexyphenidyl (THP) 2mg(morning) • Psychoeducation: - medical model of psychosis - address misconceptions & build hope - inform about possible adverse effects of medications DIAGNOSIS Social and occupational dysfunction Referral to tertiary care if Hallucinations (talking, smiling or laughing to self) Disorganized behaviour & poor self-care WELLNESS CENTERS MANAGEMENT PHC PRIMARY CARE LEVEL SECONDARY CARE (TALUK/DISTRICT HOSPITALS) # TERTIARY CARE CENTERS ALGORITHM FOR CHOOSING"
+      },
+      "source_text": "b 3 – 4 mg HS + Trihexyphenidyl (THP) 2mg(morning) • Psychoeducation: - medical model of psychosis - address misconceptions & build hope - inform about possible adverse effects of medications DIAGNOSIS Social and occupational dysfunction Referral to tertiary care if Hallucinations (talking, smiling or laughing to self) Disorganized behaviour & poor self-care WELLNESS CENTERS MANAGEMENT PHC PRIMARY CARE LEVEL SECONDARY CARE (TALUK/DISTRICT HOSPITALS) # TERTIARY CARE CENTERS ALGORITHM FOR CHOOSING"
+    },
+    {
+      "id": "632d0ba9b830abf41d13d1a2f79ab6423a092606f38530889beeee4c71db8dec",
+      "type": "HAS_CHUNK",
+      "source_id": "section:psychosis-diagnosis",
+      "source_label": "Section",
+      "target_id": "clinicalchunk:918c43bda2af6470bdbfbc46",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_psychotic-disorders_c4672b3a",
+      "guideline_title": "Psychotic Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_psychotic-disorders_c4672b3a",
+        "guideline_title": "Psychotic Disorders",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "b 3 – 4 mg HS + Trihexyphenidyl (THP) 2mg(morning) • Psychoeducation: - medical model of psychosis - address misconceptions & build hope - inform about possible adverse effects of medications DIAGNOSIS Social and occupational dysfunction Referral to tertiary care if Hallucinations (talking, smiling or laughing to self) Disorganized behaviour & poor self-care WELLNESS CENTERS MANAGEMENT PHC PRIMARY CARE LEVEL SECONDARY CARE (TALUK/DISTRICT HOSPITALS) # TERTIARY CARE CENTERS ALGORITHM FOR CHOOSING"
+      },
+      "source_text": "b 3 – 4 mg HS + Trihexyphenidyl (THP) 2mg(morning) • Psychoeducation: - medical model of psychosis - address misconceptions & build hope - inform about possible adverse effects of medications DIAGNOSIS Social and occupational dysfunction Referral to tertiary care if Hallucinations (talking, smiling or laughing to self) Disorganized behaviour & poor self-care WELLNESS CENTERS MANAGEMENT PHC PRIMARY CARE LEVEL SECONDARY CARE (TALUK/DISTRICT HOSPITALS) # TERTIARY CARE CENTERS ALGORITHM FOR CHOOSING"
+    },
+    {
+      "id": "9c351844533d38de5b1131d5b3f3cc41214eacb666eae70e2cc80ecb5e3e241b",
+      "type": "HAS_CHUNK",
+      "source_id": "section:psychosis-referral-criteria",
+      "source_label": "Section",
+      "target_id": "clinicalchunk:918c43bda2af6470bdbfbc46",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_psychotic-disorders_c4672b3a",
+      "guideline_title": "Psychotic Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_psychotic-disorders_c4672b3a",
+        "guideline_title": "Psychotic Disorders",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "b 3 – 4 mg HS + Trihexyphenidyl (THP) 2mg(morning) • Psychoeducation: - medical model of psychosis - address misconceptions & build hope - inform about possible adverse effects of medications DIAGNOSIS Social and occupational dysfunction Referral to tertiary care if Hallucinations (talking, smiling or laughing to self) Disorganized behaviour & poor self-care WELLNESS CENTERS MANAGEMENT PHC PRIMARY CARE LEVEL SECONDARY CARE (TALUK/DISTRICT HOSPITALS) # TERTIARY CARE CENTERS ALGORITHM FOR CHOOSING"
+      },
+      "source_text": "b 3 – 4 mg HS + Trihexyphenidyl (THP) 2mg(morning) • Psychoeducation: - medical model of psychosis - address misconceptions & build hope - inform about possible adverse effects of medications DIAGNOSIS Social and occupational dysfunction Referral to tertiary care if Hallucinations (talking, smiling or laughing to self) Disorganized behaviour & poor self-care WELLNESS CENTERS MANAGEMENT PHC PRIMARY CARE LEVEL SECONDARY CARE (TALUK/DISTRICT HOSPITALS) # TERTIARY CARE CENTERS ALGORITHM FOR CHOOSING"
+    },
+    {
+      "id": "bbb9073debe7ff3742dff5ecaa44a2249fcac10b564723e8e0b79810fad91de0",
+      "type": "HAS_CHUNK",
+      "source_id": "section:psychosis-management",
+      "source_label": "Section",
+      "target_id": "clinicalchunk:918c43bda2af6470bdbfbc46",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_psychotic-disorders_c4672b3a",
+      "guideline_title": "Psychotic Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_psychotic-disorders_c4672b3a",
+        "guideline_title": "Psychotic Disorders",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "b 3 – 4 mg HS + Trihexyphenidyl (THP) 2mg(morning) • Psychoeducation: - medical model of psychosis - address misconceptions & build hope - inform about possible adverse effects of medications DIAGNOSIS Social and occupational dysfunction Referral to tertiary care if Hallucinations (talking, smiling or laughing to self) Disorganized behaviour & poor self-care WELLNESS CENTERS MANAGEMENT PHC PRIMARY CARE LEVEL SECONDARY CARE (TALUK/DISTRICT HOSPITALS) # TERTIARY CARE CENTERS ALGORITHM FOR CHOOSING"
+      },
+      "source_text": "b 3 – 4 mg HS + Trihexyphenidyl (THP) 2mg(morning) • Psychoeducation: - medical model of psychosis - address misconceptions & build hope - inform about possible adverse effects of medications DIAGNOSIS Social and occupational dysfunction Referral to tertiary care if Hallucinations (talking, smiling or laughing to self) Disorganized behaviour & poor self-care WELLNESS CENTERS MANAGEMENT PHC PRIMARY CARE LEVEL SECONDARY CARE (TALUK/DISTRICT HOSPITALS) # TERTIARY CARE CENTERS ALGORITHM FOR CHOOSING"
+    },
+    {
+      "id": "bcd22f034f5e3b82f0535190fca3f679bc390961ec79e8e8b2bf0a82f52aae4f",
+      "type": "HAS_CHUNK",
+      "source_id": "section:psychosis-primary-care",
+      "source_label": "Section",
+      "target_id": "clinicalchunk:918c43bda2af6470bdbfbc46",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_psychotic-disorders_c4672b3a",
+      "guideline_title": "Psychotic Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_psychotic-disorders_c4672b3a",
+        "guideline_title": "Psychotic Disorders",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "b 3 – 4 mg HS + Trihexyphenidyl (THP) 2mg(morning) • Psychoeducation: - medical model of psychosis - address misconceptions & build hope - inform about possible adverse effects of medications DIAGNOSIS Social and occupational dysfunction Referral to tertiary care if Hallucinations (talking, smiling or laughing to self) Disorganized behaviour & poor self-care WELLNESS CENTERS MANAGEMENT PHC PRIMARY CARE LEVEL SECONDARY CARE (TALUK/DISTRICT HOSPITALS) # TERTIARY CARE CENTERS ALGORITHM FOR CHOOSING"
+      },
+      "source_text": "b 3 – 4 mg HS + Trihexyphenidyl (THP) 2mg(morning) • Psychoeducation: - medical model of psychosis - address misconceptions & build hope - inform about possible adverse effects of medications DIAGNOSIS Social and occupational dysfunction Referral to tertiary care if Hallucinations (talking, smiling or laughing to self) Disorganized behaviour & poor self-care WELLNESS CENTERS MANAGEMENT PHC PRIMARY CARE LEVEL SECONDARY CARE (TALUK/DISTRICT HOSPITALS) # TERTIARY CARE CENTERS ALGORITHM FOR CHOOSING"
+    },
+    {
+      "id": "ad1630d72cdc9092d2bb8051f95b49039bfa7363705d24368df8d56cb37e23f7",
+      "type": "HAS_CHUNK",
+      "source_id": "section:psychosis-primary-care",
+      "source_label": "Section",
+      "target_id": "clinicalchunk:dc314d36f505f4d7bfc4ffbf",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_psychotic-disorders_c4672b3a",
+      "guideline_title": "Psychotic Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_psychotic-disorders_c4672b3a",
+        "guideline_title": "Psychotic Disorders",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "c condition, as decided by the treating physician. There will be no indemnity for direct or indirect consequences. Kindly visit our web portal (stw.icmr.org.in) for more information. © Indian Council of Medical Research and Department of Health Research, Ministry of Health & Family Welfare, Government of India. KEEP A HIGH THRESHOLD FOR INVASIVE PROCEDURES Clarify diagnosis; neuroimaging if organicity is suspected Positive symptoms: Follow algorithm Negative symptoms: • Rule out or manage depres"
+      },
+      "source_text": "c condition, as decided by the treating physician. There will be no indemnity for direct or indirect consequences. Kindly visit our web portal (stw.icmr.org.in) for more information. © Indian Council of Medical Research and Department of Health Research, Ministry of Health & Family Welfare, Government of India. KEEP A HIGH THRESHOLD FOR INVASIVE PROCEDURES Clarify diagnosis; neuroimaging if organicity is suspected Positive symptoms: Follow algorithm Negative symptoms: • Rule out or manage depres"
+    },
+    {
+      "id": "6c6adf944041762caff325e324650ffd0ff17c3e82d15aa66cc6e94561416272",
+      "type": "HAS_CHUNK",
+      "source_id": "section:psychosis-follow-up",
+      "source_label": "Section",
+      "target_id": "clinicalchunk:dc314d36f505f4d7bfc4ffbf",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_psychotic-disorders_c4672b3a",
+      "guideline_title": "Psychotic Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_psychotic-disorders_c4672b3a",
+        "guideline_title": "Psychotic Disorders",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "c condition, as decided by the treating physician. There will be no indemnity for direct or indirect consequences. Kindly visit our web portal (stw.icmr.org.in) for more information. © Indian Council of Medical Research and Department of Health Research, Ministry of Health & Family Welfare, Government of India. KEEP A HIGH THRESHOLD FOR INVASIVE PROCEDURES Clarify diagnosis; neuroimaging if organicity is suspected Positive symptoms: Follow algorithm Negative symptoms: • Rule out or manage depres"
+      },
+      "source_text": "c condition, as decided by the treating physician. There will be no indemnity for direct or indirect consequences. Kindly visit our web portal (stw.icmr.org.in) for more information. © Indian Council of Medical Research and Department of Health Research, Ministry of Health & Family Welfare, Government of India. KEEP A HIGH THRESHOLD FOR INVASIVE PROCEDURES Clarify diagnosis; neuroimaging if organicity is suspected Positive symptoms: Follow algorithm Negative symptoms: • Rule out or manage depres"
+    },
+    {
+      "id": "f1da4b92b5da0daeb984727b6f3c6005d0a2b40f0b32c718a49112e2d3bf97ec",
+      "type": "HAS_CHUNK",
+      "source_id": "section:psychosis-follow-up",
+      "source_label": "Section",
+      "target_id": "clinicalchunk:e2cd5c9c6f61ac34a19c8b39",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_psychotic-disorders_c4672b3a",
+      "guideline_title": "Psychotic Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_psychotic-disorders_c4672b3a",
+        "guideline_title": "Psychotic Disorders",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Substance use: Detoxiﬁcation and brief interventions (see SUD module) • Developmental disabilities: Behavioral assessment & management • Suicidality: -Inpatient care, -Crisis management, -Management of comorbidity; -Consider ECT • Violence: -Verbal de-escalation -IV sedation, -Brief inpatient care • Assess disability & counsel about welfare beneﬁts • Rehabilitation counseling - Family intervention for expressed emotions and attitudes & behaviors interfering with functioning - Brief interventio"
+      },
+      "source_text": "• Substance use: Detoxiﬁcation and brief interventions (see SUD module) • Developmental disabilities: Behavioral assessment & management • Suicidality: -Inpatient care, -Crisis management, -Management of comorbidity; -Consider ECT • Violence: -Verbal de-escalation -IV sedation, -Brief inpatient care • Assess disability & counsel about welfare beneﬁts • Rehabilitation counseling - Family intervention for expressed emotions and attitudes & behaviors interfering with functioning - Brief interventio"
+    },
+    {
+      "id": "3ea4517d38fc9b738a43bb8b854cebc589b19492896a0f1be7070fa88e3a22f6",
+      "type": "HAS_CHUNK",
+      "source_id": "section:psychosis-management",
+      "source_label": "Section",
+      "target_id": "clinicalchunk:e2cd5c9c6f61ac34a19c8b39",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_psychotic-disorders_c4672b3a",
+      "guideline_title": "Psychotic Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_psychotic-disorders_c4672b3a",
+        "guideline_title": "Psychotic Disorders",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Substance use: Detoxiﬁcation and brief interventions (see SUD module) • Developmental disabilities: Behavioral assessment & management • Suicidality: -Inpatient care, -Crisis management, -Management of comorbidity; -Consider ECT • Violence: -Verbal de-escalation -IV sedation, -Brief inpatient care • Assess disability & counsel about welfare beneﬁts • Rehabilitation counseling - Family intervention for expressed emotions and attitudes & behaviors interfering with functioning - Brief interventio"
+      },
+      "source_text": "• Substance use: Detoxiﬁcation and brief interventions (see SUD module) • Developmental disabilities: Behavioral assessment & management • Suicidality: -Inpatient care, -Crisis management, -Management of comorbidity; -Consider ECT • Violence: -Verbal de-escalation -IV sedation, -Brief inpatient care • Assess disability & counsel about welfare beneﬁts • Rehabilitation counseling - Family intervention for expressed emotions and attitudes & behaviors interfering with functioning - Brief interventio"
+    },
+    {
+      "id": "f4d95f40e94beaaccdcffedfb985422501571c1b3333925654e7bee8af34a597",
+      "type": "HAS_CHUNK",
+      "source_id": "section:psychosis-management",
+      "source_label": "Section",
+      "target_id": "clinicalchunk:a84b04f63fde718a38d94921",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_psychotic-disorders_c4672b3a",
+      "guideline_title": "Psychotic Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_psychotic-disorders_c4672b3a",
+        "guideline_title": "Psychotic Disorders",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "peridone Poor adherence to treatment Comorbid conditions Challenging situations Rehabilitation needs Pregnancy 1. Diagnostic confusion: Inpatient observation for clariﬁcation of history, thorough neurological / mental status examination, diagnostic psychometry, brain CT Scan or MRI, neurology consultation and urine toxicology screen 2. Poor outcome: +Following psychosocial interventions may be offered in isolation or in combination depending on the context in inpatient, outpatient or day-boardin"
+      },
+      "source_text": "peridone Poor adherence to treatment Comorbid conditions Challenging situations Rehabilitation needs Pregnancy 1. Diagnostic confusion: Inpatient observation for clariﬁcation of history, thorough neurological / mental status examination, diagnostic psychometry, brain CT Scan or MRI, neurology consultation and urine toxicology screen 2. Poor outcome: +Following psychosocial interventions may be offered in isolation or in combination depending on the context in inpatient, outpatient or day-boardin"
+    },
+    {
+      "id": "b544322203c23c955835f8ee6bf587b4a47193975700d87a3acf1ba5748c8fc0",
+      "type": "HAS_CHUNK",
+      "source_id": "section:psychosis-treatment",
+      "source_label": "Section",
+      "target_id": "clinicalchunk:a84b04f63fde718a38d94921",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_psychotic-disorders_c4672b3a",
+      "guideline_title": "Psychotic Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_psychotic-disorders_c4672b3a",
+        "guideline_title": "Psychotic Disorders",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "peridone Poor adherence to treatment Comorbid conditions Challenging situations Rehabilitation needs Pregnancy 1. Diagnostic confusion: Inpatient observation for clariﬁcation of history, thorough neurological / mental status examination, diagnostic psychometry, brain CT Scan or MRI, neurology consultation and urine toxicology screen 2. Poor outcome: +Following psychosocial interventions may be offered in isolation or in combination depending on the context in inpatient, outpatient or day-boardin"
+      },
+      "source_text": "peridone Poor adherence to treatment Comorbid conditions Challenging situations Rehabilitation needs Pregnancy 1. Diagnostic confusion: Inpatient observation for clariﬁcation of history, thorough neurological / mental status examination, diagnostic psychometry, brain CT Scan or MRI, neurology consultation and urine toxicology screen 2. Poor outcome: +Following psychosocial interventions may be offered in isolation or in combination depending on the context in inpatient, outpatient or day-boardin"
+    },
+    {
+      "id": "a26217eac29fa943f936a82aa64d266b2de68f144866f5ca070d8810c9deca12",
+      "type": "HAS_CHUNK",
+      "source_id": "section:psychosis-treatment",
+      "source_label": "Section",
+      "target_id": "clinicalchunk:a0135feb5212f195f5329edd",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_psychotic-disorders_c4672b3a",
+      "guideline_title": "Psychotic Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_psychotic-disorders_c4672b3a",
+        "guideline_title": "Psychotic Disorders",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "ily expressed emotions; family discord Poor neuro and social cognitive functions Depression, anxiety, obsessions, persistent psychotic symptoms Poor social skills Poor occupational functioning, challenges in studying or getting / pursuing gainful occupation Negative symptoms, poor socio-occupational functioning, combination of other symptoms listed in the table Hazardous use of substance or substance use disorder Pregnancy – puerperium services Pre-pregnancy, pregnancy and post-partum advise and"
+      },
+      "source_text": "ily expressed emotions; family discord Poor neuro and social cognitive functions Depression, anxiety, obsessions, persistent psychotic symptoms Poor social skills Poor occupational functioning, challenges in studying or getting / pursuing gainful occupation Negative symptoms, poor socio-occupational functioning, combination of other symptoms listed in the table Hazardous use of substance or substance use disorder Pregnancy – puerperium services Pre-pregnancy, pregnancy and post-partum advise and"
+    },
+    {
+      "id": "85611c84121f9e7821123dc89f5b441f1464be749fa7c599c9e9cf16b09d02fb",
+      "type": "HAS_CHUNK",
+      "source_id": "section:psychosis-treatment",
+      "source_label": "Section",
+      "target_id": "clinicalchunk:bedded06343b03ae122dfeb3",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_psychotic-disorders_c4672b3a",
+      "guideline_title": "Psychotic Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_psychotic-disorders_c4672b3a",
+        "guideline_title": "Psychotic Disorders",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "response and treat them No cause found or poor response despite treatment of the cause Good response without intolerable side effects Intolerable side effects or inadequate effect Intolerable side effects or inadequate effect Inadequate effect for 2+ APs Choose different AP*#^ CLOZAPINE At any point, consider electroconvulsive therapy if: 1. Serious suicidal risk 2. Catatonia not responding to Lorazepam 3. Refusal of food / ﬂuids 4. Severe aggression / violence 5. Refractory / intolerance to clo"
+      },
+      "source_text": "response and treat them No cause found or poor response despite treatment of the cause Good response without intolerable side effects Intolerable side effects or inadequate effect Intolerable side effects or inadequate effect Inadequate effect for 2+ APs Choose different AP*#^ CLOZAPINE At any point, consider electroconvulsive therapy if: 1. Serious suicidal risk 2. Catatonia not responding to Lorazepam 3. Refusal of food / ﬂuids 4. Severe aggression / violence 5. Refractory / intolerance to clo"
+    },
+    {
+      "id": "9d4adff1a7fcd6930746eb281be7e02250cad8739fa77dec14d2a02995eeb458",
+      "type": "SUPPORTED_BY",
+      "source_id": "icd10code:f20",
+      "source_label": "ICD10Code",
+      "target_id": "clinicalchunk:0f97ec30accdcb4c0e204474",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_psychotic-disorders_c4672b3a",
+      "guideline_title": "Psychotic Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_psychotic-disorders_c4672b3a",
+        "guideline_title": "Psychotic Disorders",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "ICD10-F20-29"
+      },
+      "source_text": "ICD10-F20-29"
+    },
+    {
+      "id": "1726db311d8d7e22c931fe865dbb313c67e2900f280642eaac228abd0b358987",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:0f97ec30accdcb4c0e204474",
+      "source_label": "ClinicalChunk",
+      "target_id": "icd10code:f20",
+      "target_label": "ICD10Code",
+      "document_id": "ICMR_STW_psychotic-disorders_c4672b3a",
+      "guideline_title": "Psychotic Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_psychotic-disorders_c4672b3a",
+        "guideline_title": "Psychotic Disorders",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "ICD10-F20-29"
+      },
+      "source_text": "ICD10-F20-29"
+    },
+    {
+      "id": "3a3843a2205080c487e6115563c54b4b114bf1a52f3ed27f47667f9b95772fcf",
+      "type": "MENTIONS",
+      "source_id": "disease:psychosis",
+      "source_label": "Disease",
+      "target_id": "icd10code:f20",
+      "target_label": "ICD10Code",
+      "document_id": "ICMR_STW_psychotic-disorders_c4672b3a",
+      "guideline_title": "Psychotic Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_psychotic-disorders_c4672b3a",
+        "guideline_title": "Psychotic Disorders",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "ICD10-F20-29"
+      },
+      "source_text": "ICD10-F20-29"
+    },
+    {
+      "id": "b5c01c3ba50129293feafd734dfbb77a8137c1fc577e0fafa3c50d504b30a247",
+      "type": "SUPPORTED_BY",
+      "source_id": "referralcriteria:watch-for",
+      "source_label": "ReferralCriteria",
+      "target_id": "clinicalchunk:0f97ec30accdcb4c0e204474",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_psychotic-disorders_c4672b3a",
+      "guideline_title": "Psychotic Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_psychotic-disorders_c4672b3a",
+        "guideline_title": "Psychotic Disorders",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "* Watch for"
+      },
+      "source_text": "* Watch for"
+    },
+    {
+      "id": "d56b58546a756c8512ffd7e69b0304ed7632118ca6bbab88f9a5ed605c95cea8",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:0f97ec30accdcb4c0e204474",
+      "source_label": "ClinicalChunk",
+      "target_id": "referralcriteria:watch-for",
+      "target_label": "ReferralCriteria",
+      "document_id": "ICMR_STW_psychotic-disorders_c4672b3a",
+      "guideline_title": "Psychotic Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_psychotic-disorders_c4672b3a",
+        "guideline_title": "Psychotic Disorders",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "* Watch for"
+      },
+      "source_text": "* Watch for"
+    },
+    {
+      "id": "d3bb55f99c430aff47814d2dfe50b23280bb93232c891a0aabe2b28b3c3d2820",
+      "type": "REFER_IF",
+      "source_id": "disease:psychosis",
+      "source_label": "Disease",
+      "target_id": "referralcriteria:watch-for",
+      "target_label": "ReferralCriteria",
+      "document_id": "ICMR_STW_psychotic-disorders_c4672b3a",
+      "guideline_title": "Psychotic Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_psychotic-disorders_c4672b3a",
+        "guideline_title": "Psychotic Disorders",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "* Watch for"
+      },
+      "source_text": "* Watch for"
+    },
+    {
+      "id": "e8d15c8dacd06177df9655a49bbf263d5104dc3cbcbc6ba3398cf23fad77a318",
+      "type": "SUPPORTED_BY",
+      "source_id": "referralcriteria:monitor-manage-challenges-in",
+      "source_label": "ReferralCriteria",
+      "target_id": "clinicalchunk:0f97ec30accdcb4c0e204474",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_psychotic-disorders_c4672b3a",
+      "guideline_title": "Psychotic Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_psychotic-disorders_c4672b3a",
+        "guideline_title": "Psychotic Disorders",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Monitor & manage challenges in"
+      },
+      "source_text": "• Monitor & manage challenges in"
+    },
+    {
+      "id": "65133c118f26fee606cb572efb41aceb2d2a6f1c5ddc1e6f38381b7d894a4116",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:0f97ec30accdcb4c0e204474",
+      "source_label": "ClinicalChunk",
+      "target_id": "referralcriteria:monitor-manage-challenges-in",
+      "target_label": "ReferralCriteria",
+      "document_id": "ICMR_STW_psychotic-disorders_c4672b3a",
+      "guideline_title": "Psychotic Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_psychotic-disorders_c4672b3a",
+        "guideline_title": "Psychotic Disorders",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Monitor & manage challenges in"
+      },
+      "source_text": "• Monitor & manage challenges in"
+    },
+    {
+      "id": "e7ca94d3a0df439768d1e31a7cd02fb327be6851e8c775f54fa0364a3123b32d",
+      "type": "REFER_IF",
+      "source_id": "disease:psychosis",
+      "source_label": "Disease",
+      "target_id": "referralcriteria:monitor-manage-challenges-in",
+      "target_label": "ReferralCriteria",
+      "document_id": "ICMR_STW_psychotic-disorders_c4672b3a",
+      "guideline_title": "Psychotic Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_psychotic-disorders_c4672b3a",
+        "guideline_title": "Psychotic Disorders",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Monitor & manage challenges in"
+      },
+      "source_text": "• Monitor & manage challenges in"
+    },
+    {
+      "id": "6eeded46457e00962f5b109567ef2f68bc391622a42002795a2f69af2d1dffd1",
+      "type": "SUPPORTED_BY",
+      "source_id": "referralcriteria:if-unsatisfactory-outcome-despite",
+      "source_label": "ReferralCriteria",
+      "target_id": "clinicalchunk:0f97ec30accdcb4c0e204474",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_psychotic-disorders_c4672b3a",
+      "guideline_title": "Psychotic Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_psychotic-disorders_c4672b3a",
+        "guideline_title": "Psychotic Disorders",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• If unsatisfactory outcome despite"
+      },
+      "source_text": "• If unsatisfactory outcome despite"
+    },
+    {
+      "id": "d4aed021473845ee987088bd44486c437e456b765741e2aa02da6057724777c2",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:0f97ec30accdcb4c0e204474",
+      "source_label": "ClinicalChunk",
+      "target_id": "referralcriteria:if-unsatisfactory-outcome-despite",
+      "target_label": "ReferralCriteria",
+      "document_id": "ICMR_STW_psychotic-disorders_c4672b3a",
+      "guideline_title": "Psychotic Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_psychotic-disorders_c4672b3a",
+        "guideline_title": "Psychotic Disorders",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• If unsatisfactory outcome despite"
+      },
+      "source_text": "• If unsatisfactory outcome despite"
+    },
+    {
+      "id": "ad9ef9fe6661b383f956e6e75d36efc392052f276eea47f08538111fbe257ab2",
+      "type": "REFER_IF",
+      "source_id": "disease:psychosis",
+      "source_label": "Disease",
+      "target_id": "referralcriteria:if-unsatisfactory-outcome-despite",
+      "target_label": "ReferralCriteria",
+      "document_id": "ICMR_STW_psychotic-disorders_c4672b3a",
+      "guideline_title": "Psychotic Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_psychotic-disorders_c4672b3a",
+        "guideline_title": "Psychotic Disorders",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• If unsatisfactory outcome despite"
+      },
+      "source_text": "• If unsatisfactory outcome despite"
+    },
+    {
+      "id": "5cd500c9416390fd820448f3a3a039447e2d953a7fc945a306a76dc3a37165ab",
+      "type": "SUPPORTED_BY",
+      "source_id": "referralcriteria:liaise-with-higher-centers-for",
+      "source_label": "ReferralCriteria",
+      "target_id": "clinicalchunk:0f97ec30accdcb4c0e204474",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_psychotic-disorders_c4672b3a",
+      "guideline_title": "Psychotic Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_psychotic-disorders_c4672b3a",
+        "guideline_title": "Psychotic Disorders",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "- Liaise with higher centers for"
+      },
+      "source_text": "- Liaise with higher centers for"
+    },
+    {
+      "id": "999b7fbc90b65470f32afd9f2be9b8acfc3551fcf87d0179dc74bb4543d522cd",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:0f97ec30accdcb4c0e204474",
+      "source_label": "ClinicalChunk",
+      "target_id": "referralcriteria:liaise-with-higher-centers-for",
+      "target_label": "ReferralCriteria",
+      "document_id": "ICMR_STW_psychotic-disorders_c4672b3a",
+      "guideline_title": "Psychotic Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_psychotic-disorders_c4672b3a",
+        "guideline_title": "Psychotic Disorders",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "- Liaise with higher centers for"
+      },
+      "source_text": "- Liaise with higher centers for"
+    },
+    {
+      "id": "34c585cb985d27859dcc66230ac10f1a7d8bb5f6d4a00826b42b131a045928c6",
+      "type": "REFER_IF",
+      "source_id": "disease:psychosis",
+      "source_label": "Disease",
+      "target_id": "referralcriteria:liaise-with-higher-centers-for",
+      "target_label": "ReferralCriteria",
+      "document_id": "ICMR_STW_psychotic-disorders_c4672b3a",
+      "guideline_title": "Psychotic Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_psychotic-disorders_c4672b3a",
+        "guideline_title": "Psychotic Disorders",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "- Liaise with higher centers for"
+      },
+      "source_text": "- Liaise with higher centers for"
+    },
+    {
+      "id": "d6710b56d9783d9c9163fae8b92505f7a1553d87c8bb7ff7434bc4d3816d9cc5",
+      "type": "SUPPORTED_BY",
+      "source_id": "referralcriteria:liaise-with-social-welfare",
+      "source_label": "ReferralCriteria",
+      "target_id": "clinicalchunk:0f97ec30accdcb4c0e204474",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_psychotic-disorders_c4672b3a",
+      "guideline_title": "Psychotic Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_psychotic-disorders_c4672b3a",
+        "guideline_title": "Psychotic Disorders",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "- Liaise with social welfare"
+      },
+      "source_text": "- Liaise with social welfare"
+    },
+    {
+      "id": "59b8a8deaf77623ef8f41fc021ea04ec5ff6bf07388c677a9e5f7d271387ab9d",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:0f97ec30accdcb4c0e204474",
+      "source_label": "ClinicalChunk",
+      "target_id": "referralcriteria:liaise-with-social-welfare",
+      "target_label": "ReferralCriteria",
+      "document_id": "ICMR_STW_psychotic-disorders_c4672b3a",
+      "guideline_title": "Psychotic Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_psychotic-disorders_c4672b3a",
+        "guideline_title": "Psychotic Disorders",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "- Liaise with social welfare"
+      },
+      "source_text": "- Liaise with social welfare"
+    },
+    {
+      "id": "039dff19f51654d65a2f393394f46d4ce99cf1287d2a0cc436236cb13c38d4ca",
+      "type": "REFER_IF",
+      "source_id": "disease:psychosis",
+      "source_label": "Disease",
+      "target_id": "referralcriteria:liaise-with-social-welfare",
+      "target_label": "ReferralCriteria",
+      "document_id": "ICMR_STW_psychotic-disorders_c4672b3a",
+      "guideline_title": "Psychotic Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_psychotic-disorders_c4672b3a",
+        "guideline_title": "Psychotic Disorders",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "- Liaise with social welfare"
+      },
+      "source_text": "- Liaise with social welfare"
+    },
+    {
+      "id": "0768e3a62cecf5ff0b9ad202a58f898d6a91d55a76518429d1a25fb1ed307743",
+      "type": "SUPPORTED_BY",
+      "source_id": "treatment:suicidality",
+      "source_label": "Treatment",
+      "target_id": "clinicalchunk:e2cd5c9c6f61ac34a19c8b39",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_psychotic-disorders_c4672b3a",
+      "guideline_title": "Psychotic Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_psychotic-disorders_c4672b3a",
+        "guideline_title": "Psychotic Disorders",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Suicidality:"
+      },
+      "source_text": "• Suicidality:"
+    },
+    {
+      "id": "a6132603b8ca69912334f4e66273336cea32d7e8ad004a1a9e77edaccd10d504",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:e2cd5c9c6f61ac34a19c8b39",
+      "source_label": "ClinicalChunk",
+      "target_id": "treatment:suicidality",
+      "target_label": "Treatment",
+      "document_id": "ICMR_STW_psychotic-disorders_c4672b3a",
+      "guideline_title": "Psychotic Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_psychotic-disorders_c4672b3a",
+        "guideline_title": "Psychotic Disorders",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Suicidality:"
+      },
+      "source_text": "• Suicidality:"
+    },
+    {
+      "id": "afe252f4ee0ebcf93319e87dd87345b6bd1b1c7b3549a50ef9304e14b2a420c3",
+      "type": "TREATED_WITH",
+      "source_id": "disease:psychosis",
+      "source_label": "Disease",
+      "target_id": "treatment:suicidality",
+      "target_label": "Treatment",
+      "document_id": "ICMR_STW_psychotic-disorders_c4672b3a",
+      "guideline_title": "Psychotic Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_psychotic-disorders_c4672b3a",
+        "guideline_title": "Psychotic Disorders",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Suicidality:"
+      },
+      "source_text": "• Suicidality:"
+    },
+    {
+      "id": "56adce4a6707f7e16ec6ff7b896a39dc7dd3b099e220d50a5e926c69b229eb36",
+      "type": "SUPPORTED_BY",
+      "source_id": "treatment:violence",
+      "source_label": "Treatment",
+      "target_id": "clinicalchunk:e2cd5c9c6f61ac34a19c8b39",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_psychotic-disorders_c4672b3a",
+      "guideline_title": "Psychotic Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_psychotic-disorders_c4672b3a",
+        "guideline_title": "Psychotic Disorders",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Violence:"
+      },
+      "source_text": "• Violence:"
+    },
+    {
+      "id": "8784a19d3d62d8b9169952615564b7ba5a5c5fda775eeac44d6004d6de99708c",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:e2cd5c9c6f61ac34a19c8b39",
+      "source_label": "ClinicalChunk",
+      "target_id": "treatment:violence",
+      "target_label": "Treatment",
+      "document_id": "ICMR_STW_psychotic-disorders_c4672b3a",
+      "guideline_title": "Psychotic Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_psychotic-disorders_c4672b3a",
+        "guideline_title": "Psychotic Disorders",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Violence:"
+      },
+      "source_text": "• Violence:"
+    },
+    {
+      "id": "2c1d438f49f4112a18c0e3effac9e67e66544869221ad47803404b45becd6945",
+      "type": "TREATED_WITH",
+      "source_id": "disease:psychosis",
+      "source_label": "Disease",
+      "target_id": "treatment:violence",
+      "target_label": "Treatment",
+      "document_id": "ICMR_STW_psychotic-disorders_c4672b3a",
+      "guideline_title": "Psychotic Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_psychotic-disorders_c4672b3a",
+        "guideline_title": "Psychotic Disorders",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Violence:"
+      },
+      "source_text": "• Violence:"
+    },
+    {
+      "id": "c8b6dab6b786fd9fcbf3e187566e1baeb56c6c766349b05208d5d53b53129c42",
+      "type": "SUPPORTED_BY",
+      "source_id": "treatment:assess-disability-counsel",
+      "source_label": "Treatment",
+      "target_id": "clinicalchunk:e2cd5c9c6f61ac34a19c8b39",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_psychotic-disorders_c4672b3a",
+      "guideline_title": "Psychotic Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_psychotic-disorders_c4672b3a",
+        "guideline_title": "Psychotic Disorders",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Assess disability & counsel"
+      },
+      "source_text": "• Assess disability & counsel"
+    },
+    {
+      "id": "b14b95eb4405db504e9811e667b3ce378412ed6b72bc97629ebee06142fa2564",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:e2cd5c9c6f61ac34a19c8b39",
+      "source_label": "ClinicalChunk",
+      "target_id": "treatment:assess-disability-counsel",
+      "target_label": "Treatment",
+      "document_id": "ICMR_STW_psychotic-disorders_c4672b3a",
+      "guideline_title": "Psychotic Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_psychotic-disorders_c4672b3a",
+        "guideline_title": "Psychotic Disorders",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Assess disability & counsel"
+      },
+      "source_text": "• Assess disability & counsel"
+    },
+    {
+      "id": "9d04b1f4384c0cb50005707669cc782c3c5ccc90b1fe1a9644cc8d5f62911aa6",
+      "type": "TREATED_WITH",
+      "source_id": "disease:psychosis",
+      "source_label": "Disease",
+      "target_id": "treatment:assess-disability-counsel",
+      "target_label": "Treatment",
+      "document_id": "ICMR_STW_psychotic-disorders_c4672b3a",
+      "guideline_title": "Psychotic Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_psychotic-disorders_c4672b3a",
+        "guideline_title": "Psychotic Disorders",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Assess disability & counsel"
+      },
+      "source_text": "• Assess disability & counsel"
+    },
+    {
+      "id": "a1835f30d518403adeedcbe4b23e64f7a709809f26698995dcd9653c12266e66",
+      "type": "HAS_RECOMMENDATION",
+      "source_id": "section:psychosis-management",
+      "source_label": "Section",
+      "target_id": "recommendation:f542319cc764c79f500df48c",
+      "target_label": "Recommendation",
+      "document_id": "ICMR_STW_psychotic-disorders_c4672b3a",
+      "guideline_title": "Psychotic Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_psychotic-disorders_c4672b3a",
+        "guideline_title": "Psychotic Disorders",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Assess disability & counsel"
+      },
+      "source_text": "• Assess disability & counsel"
+    },
+    {
+      "id": "df0355df62269753c7d6a7ce1777517567fcf2d970fbe20abb8b70fc52453f97",
+      "type": "SUPPORTED_BY",
+      "source_id": "recommendation:f542319cc764c79f500df48c",
+      "source_label": "Recommendation",
+      "target_id": "clinicalchunk:e2cd5c9c6f61ac34a19c8b39",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_psychotic-disorders_c4672b3a",
+      "guideline_title": "Psychotic Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_psychotic-disorders_c4672b3a",
+        "guideline_title": "Psychotic Disorders",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Assess disability & counsel"
+      },
+      "source_text": "• Assess disability & counsel"
+    },
+    {
+      "id": "f1b3c648870d9be8db12137fecec1b458a4a1a985596c1ff0756c5c6d9e01c8e",
+      "type": "HAS_RECOMMENDATION",
+      "source_id": "disease:psychosis",
+      "source_label": "Disease",
+      "target_id": "recommendation:f542319cc764c79f500df48c",
+      "target_label": "Recommendation",
+      "document_id": "ICMR_STW_psychotic-disorders_c4672b3a",
+      "guideline_title": "Psychotic Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_psychotic-disorders_c4672b3a",
+        "guideline_title": "Psychotic Disorders",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Assess disability & counsel"
+      },
+      "source_text": "• Assess disability & counsel"
+    },
+    {
+      "id": "0cd5ae5f5c47c0466695d1e19494725401640134ee47dddea23d03e206bb360f",
+      "type": "SUPPORTED_BY",
+      "source_id": "treatment:rehabilitation-counseling",
+      "source_label": "Treatment",
+      "target_id": "clinicalchunk:e2cd5c9c6f61ac34a19c8b39",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_psychotic-disorders_c4672b3a",
+      "guideline_title": "Psychotic Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_psychotic-disorders_c4672b3a",
+        "guideline_title": "Psychotic Disorders",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Rehabilitation counseling"
+      },
+      "source_text": "• Rehabilitation counseling"
+    },
+    {
+      "id": "f6432aac79d5c2fd567b085fbdbccd4a1ed3cc9e1327a0026a21c87be0026a0a",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:e2cd5c9c6f61ac34a19c8b39",
+      "source_label": "ClinicalChunk",
+      "target_id": "treatment:rehabilitation-counseling",
+      "target_label": "Treatment",
+      "document_id": "ICMR_STW_psychotic-disorders_c4672b3a",
+      "guideline_title": "Psychotic Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_psychotic-disorders_c4672b3a",
+        "guideline_title": "Psychotic Disorders",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Rehabilitation counseling"
+      },
+      "source_text": "• Rehabilitation counseling"
+    },
+    {
+      "id": "967436bf72f0c11f018eb34428fe6d169905dfe43aab6065211687678e545bb7",
+      "type": "TREATED_WITH",
+      "source_id": "disease:psychosis",
+      "source_label": "Disease",
+      "target_id": "treatment:rehabilitation-counseling",
+      "target_label": "Treatment",
+      "document_id": "ICMR_STW_psychotic-disorders_c4672b3a",
+      "guideline_title": "Psychotic Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_psychotic-disorders_c4672b3a",
+        "guideline_title": "Psychotic Disorders",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Rehabilitation counseling"
+      },
+      "source_text": "• Rehabilitation counseling"
+    },
+    {
+      "id": "6707dbdb0d76688c573ae058f28fa5110977a8f00e3f3bf48a46b90ed39eea7b",
+      "type": "SUPPORTED_BY",
+      "source_id": "treatment:family-intervention-for",
+      "source_label": "Treatment",
+      "target_id": "clinicalchunk:e2cd5c9c6f61ac34a19c8b39",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_psychotic-disorders_c4672b3a",
+      "guideline_title": "Psychotic Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_psychotic-disorders_c4672b3a",
+        "guideline_title": "Psychotic Disorders",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "- Family intervention for"
+      },
+      "source_text": "- Family intervention for"
+    },
+    {
+      "id": "0aa7d11ce3fc596431a0d31ab0895d848394ed0e20178c7749a5bb7a10d7dbb9",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:e2cd5c9c6f61ac34a19c8b39",
+      "source_label": "ClinicalChunk",
+      "target_id": "treatment:family-intervention-for",
+      "target_label": "Treatment",
+      "document_id": "ICMR_STW_psychotic-disorders_c4672b3a",
+      "guideline_title": "Psychotic Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_psychotic-disorders_c4672b3a",
+        "guideline_title": "Psychotic Disorders",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "- Family intervention for"
+      },
+      "source_text": "- Family intervention for"
+    },
+    {
+      "id": "be8639f0629c1b7da4af1d01c4f59c77dd7e0b2f8676441cb3cdd959b4375b47",
+      "type": "TREATED_WITH",
+      "source_id": "disease:psychosis",
+      "source_label": "Disease",
+      "target_id": "treatment:family-intervention-for",
+      "target_label": "Treatment",
+      "document_id": "ICMR_STW_psychotic-disorders_c4672b3a",
+      "guideline_title": "Psychotic Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_psychotic-disorders_c4672b3a",
+        "guideline_title": "Psychotic Disorders",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "- Family intervention for"
+      },
+      "source_text": "- Family intervention for"
+    },
+    {
+      "id": "7db9194a1f0addfbeb12db9f947ec4b6de7b257b06598ac567a9aa73da038a12",
+      "type": "SUPPORTED_BY",
+      "source_id": "treatment:brief-interventions-for",
+      "source_label": "Treatment",
+      "target_id": "clinicalchunk:e2cd5c9c6f61ac34a19c8b39",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_psychotic-disorders_c4672b3a",
+      "guideline_title": "Psychotic Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_psychotic-disorders_c4672b3a",
+        "guideline_title": "Psychotic Disorders",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "- Brief interventions for"
+      },
+      "source_text": "- Brief interventions for"
+    },
+    {
+      "id": "4ca49c7829f3c9eb52db8462ad69663b036b0fa2dec8ca658e31946ff29babc3",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:e2cd5c9c6f61ac34a19c8b39",
+      "source_label": "ClinicalChunk",
+      "target_id": "treatment:brief-interventions-for",
+      "target_label": "Treatment",
+      "document_id": "ICMR_STW_psychotic-disorders_c4672b3a",
+      "guideline_title": "Psychotic Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_psychotic-disorders_c4672b3a",
+        "guideline_title": "Psychotic Disorders",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "- Brief interventions for"
+      },
+      "source_text": "- Brief interventions for"
+    },
+    {
+      "id": "8d5134f7a81de1d331f9ed0ecc649123ff4c0ee35eebd8561fe22db1eefe9cb7",
+      "type": "TREATED_WITH",
+      "source_id": "disease:psychosis",
+      "source_label": "Disease",
+      "target_id": "treatment:brief-interventions-for",
+      "target_label": "Treatment",
+      "document_id": "ICMR_STW_psychotic-disorders_c4672b3a",
+      "guideline_title": "Psychotic Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_psychotic-disorders_c4672b3a",
+        "guideline_title": "Psychotic Disorders",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "- Brief interventions for"
+      },
+      "source_text": "- Brief interventions for"
+    },
+    {
+      "id": "2d14c8d08af3f0f8ccfd708e383dd839430c6d621939e0d3bbb3393ddb2e7edb",
+      "type": "SUPPORTED_BY",
+      "source_id": "treatment:address-vocational",
+      "source_label": "Treatment",
+      "target_id": "clinicalchunk:e2cd5c9c6f61ac34a19c8b39",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_psychotic-disorders_c4672b3a",
+      "guideline_title": "Psychotic Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_psychotic-disorders_c4672b3a",
+        "guideline_title": "Psychotic Disorders",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "- Address vocational/"
+      },
+      "source_text": "- Address vocational/"
+    },
+    {
+      "id": "0da53b1d8c97a3136a65523135ccae86c6ac06c3c240c2ba68b140c9483646c8",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:e2cd5c9c6f61ac34a19c8b39",
+      "source_label": "ClinicalChunk",
+      "target_id": "treatment:address-vocational",
+      "target_label": "Treatment",
+      "document_id": "ICMR_STW_psychotic-disorders_c4672b3a",
+      "guideline_title": "Psychotic Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_psychotic-disorders_c4672b3a",
+        "guideline_title": "Psychotic Disorders",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "- Address vocational/"
+      },
+      "source_text": "- Address vocational/"
+    },
+    {
+      "id": "b1334e0a8d928408afb12da1aa84e9952518a520362c561ce79e8d6caecca3b5",
+      "type": "TREATED_WITH",
+      "source_id": "disease:psychosis",
+      "source_label": "Disease",
+      "target_id": "treatment:address-vocational",
+      "target_label": "Treatment",
+      "document_id": "ICMR_STW_psychotic-disorders_c4672b3a",
+      "guideline_title": "Psychotic Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_psychotic-disorders_c4672b3a",
+        "guideline_title": "Psychotic Disorders",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "- Address vocational/"
+      },
+      "source_text": "- Address vocational/"
+    },
+    {
+      "id": "9a3b1442b192aa5c95754b21a91c71cb7cf6f0f3d62477ef644d6152c18977b6",
+      "type": "SUPPORTED_BY",
+      "source_id": "treatment:proactively",
+      "source_label": "Treatment",
+      "target_id": "clinicalchunk:e2cd5c9c6f61ac34a19c8b39",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_psychotic-disorders_c4672b3a",
+      "guideline_title": "Psychotic Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_psychotic-disorders_c4672b3a",
+        "guideline_title": "Psychotic Disorders",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Proactively"
+      },
+      "source_text": "• Proactively"
+    },
+    {
+      "id": "52d88e233c9acdd45843ee0e4b3bad6dc556196591c75ecb9e19873002824fbc",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:e2cd5c9c6f61ac34a19c8b39",
+      "source_label": "ClinicalChunk",
+      "target_id": "treatment:proactively",
+      "target_label": "Treatment",
+      "document_id": "ICMR_STW_psychotic-disorders_c4672b3a",
+      "guideline_title": "Psychotic Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_psychotic-disorders_c4672b3a",
+        "guideline_title": "Psychotic Disorders",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Proactively"
+      },
+      "source_text": "• Proactively"
+    },
+    {
+      "id": "0f7bd293571bf9f6b8a00f19a69a44ad0255f72a691bf5bf6cdea37d2bb37ca0",
+      "type": "TREATED_WITH",
+      "source_id": "disease:psychosis",
+      "source_label": "Disease",
+      "target_id": "treatment:proactively",
+      "target_label": "Treatment",
+      "document_id": "ICMR_STW_psychotic-disorders_c4672b3a",
+      "guideline_title": "Psychotic Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_psychotic-disorders_c4672b3a",
+        "guideline_title": "Psychotic Disorders",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Proactively"
+      },
+      "source_text": "• Proactively"
+    },
+    {
+      "id": "8ceed0700456c0de45db62d7b624e076693026e068be70065876f3e4e8e3456e",
+      "type": "SUPPORTED_BY",
+      "source_id": "treatment:educate",
+      "source_label": "Treatment",
+      "target_id": "clinicalchunk:e2cd5c9c6f61ac34a19c8b39",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_psychotic-disorders_c4672b3a",
+      "guideline_title": "Psychotic Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_psychotic-disorders_c4672b3a",
+        "guideline_title": "Psychotic Disorders",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Educate"
+      },
+      "source_text": "• Educate"
+    },
+    {
+      "id": "cef9674e09dc74f7ca8ca35d9971fabd58496badd40355a03844ba090f8083fe",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:e2cd5c9c6f61ac34a19c8b39",
+      "source_label": "ClinicalChunk",
+      "target_id": "treatment:educate",
+      "target_label": "Treatment",
+      "document_id": "ICMR_STW_psychotic-disorders_c4672b3a",
+      "guideline_title": "Psychotic Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_psychotic-disorders_c4672b3a",
+        "guideline_title": "Psychotic Disorders",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Educate"
+      },
+      "source_text": "• Educate"
+    },
+    {
+      "id": "d51545b51af83087d6c98c6c6c464e90d73c2c397aaa4dc9a41826338c0b4ec0",
+      "type": "TREATED_WITH",
+      "source_id": "disease:psychosis",
+      "source_label": "Disease",
+      "target_id": "treatment:educate",
+      "target_label": "Treatment",
+      "document_id": "ICMR_STW_psychotic-disorders_c4672b3a",
+      "guideline_title": "Psychotic Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_psychotic-disorders_c4672b3a",
+        "guideline_title": "Psychotic Disorders",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Educate"
+      },
+      "source_text": "• Educate"
+    },
+    {
+      "id": "b9fa3e018c5473cbac578948fea2f66e86a4c97ff96dae09a5e5a581adcc1d48",
+      "type": "SUPPORTED_BY",
+      "source_id": "treatment:diagnostic-confusion",
+      "source_label": "Treatment",
+      "target_id": "clinicalchunk:a84b04f63fde718a38d94921",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_psychotic-disorders_c4672b3a",
+      "guideline_title": "Psychotic Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_psychotic-disorders_c4672b3a",
+        "guideline_title": "Psychotic Disorders",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "1. Diagnostic confusion:"
+      },
+      "source_text": "1. Diagnostic confusion:"
+    },
+    {
+      "id": "3720e27f3957c994e89cc1e9885e9ef4d4eb142fdda29022a7319a43653bebd2",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:a84b04f63fde718a38d94921",
+      "source_label": "ClinicalChunk",
+      "target_id": "treatment:diagnostic-confusion",
+      "target_label": "Treatment",
+      "document_id": "ICMR_STW_psychotic-disorders_c4672b3a",
+      "guideline_title": "Psychotic Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_psychotic-disorders_c4672b3a",
+        "guideline_title": "Psychotic Disorders",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "1. Diagnostic confusion:"
+      },
+      "source_text": "1. Diagnostic confusion:"
+    },
+    {
+      "id": "6a2766e271179ec44a3a42e71d83f7af4f3f9b57005da180a116a3523232c951",
+      "type": "TREATED_WITH",
+      "source_id": "disease:psychosis",
+      "source_label": "Disease",
+      "target_id": "treatment:diagnostic-confusion",
+      "target_label": "Treatment",
+      "document_id": "ICMR_STW_psychotic-disorders_c4672b3a",
+      "guideline_title": "Psychotic Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_psychotic-disorders_c4672b3a",
+        "guideline_title": "Psychotic Disorders",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "1. Diagnostic confusion:"
+      },
+      "source_text": "1. Diagnostic confusion:"
+    },
+    {
+      "id": "c6b1c5eab8763e7c816f88baa24e07f28a93338dc4cf8b6fac37cd59cece8906",
+      "type": "SUPPORTED_BY",
+      "source_id": "diagnostictest:computed-tomography",
+      "source_label": "DiagnosticTest",
+      "target_id": "clinicalchunk:a84b04f63fde718a38d94921",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_psychotic-disorders_c4672b3a",
+      "guideline_title": "Psychotic Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_psychotic-disorders_c4672b3a",
+        "guideline_title": "Psychotic Disorders",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "psychometry, brain CT Scan or MRI,"
+      },
+      "source_text": "psychometry, brain CT Scan or MRI,"
+    },
+    {
+      "id": "f7b3b915e9421b145e23ad084a04eba4e78ed53765f69ed90d790d302ba2610e",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:a84b04f63fde718a38d94921",
+      "source_label": "ClinicalChunk",
+      "target_id": "diagnostictest:computed-tomography",
+      "target_label": "DiagnosticTest",
+      "document_id": "ICMR_STW_psychotic-disorders_c4672b3a",
+      "guideline_title": "Psychotic Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_psychotic-disorders_c4672b3a",
+        "guideline_title": "Psychotic Disorders",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "psychometry, brain CT Scan or MRI,"
+      },
+      "source_text": "psychometry, brain CT Scan or MRI,"
+    },
+    {
+      "id": "076da934d7f50f29a1d6f3ea39d0c7514b8f675a16c559b519e447a3e9988f72",
+      "type": "REQUIRES_TEST",
+      "source_id": "disease:psychosis",
+      "source_label": "Disease",
+      "target_id": "diagnostictest:computed-tomography",
+      "target_label": "DiagnosticTest",
+      "document_id": "ICMR_STW_psychotic-disorders_c4672b3a",
+      "guideline_title": "Psychotic Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_psychotic-disorders_c4672b3a",
+        "guideline_title": "Psychotic Disorders",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "psychometry, brain CT Scan or MRI,"
+      },
+      "source_text": "psychometry, brain CT Scan or MRI,"
+    },
+    {
+      "id": "92afca8a9e1ef41e029d38416d4e7bbff567939a2056a363e3ccf6b69ff82bc9",
+      "type": "SUPPORTED_BY",
+      "source_id": "diagnostictest:magnetic-resonance-imaging",
+      "source_label": "DiagnosticTest",
+      "target_id": "clinicalchunk:a84b04f63fde718a38d94921",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_psychotic-disorders_c4672b3a",
+      "guideline_title": "Psychotic Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_psychotic-disorders_c4672b3a",
+        "guideline_title": "Psychotic Disorders",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "psychometry, brain CT Scan or MRI,"
+      },
+      "source_text": "psychometry, brain CT Scan or MRI,"
+    },
+    {
+      "id": "1727e6c4b450ef60e1da1cf90ba2f5c6a05b22eca8ff266a806629e3d53808c1",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:a84b04f63fde718a38d94921",
+      "source_label": "ClinicalChunk",
+      "target_id": "diagnostictest:magnetic-resonance-imaging",
+      "target_label": "DiagnosticTest",
+      "document_id": "ICMR_STW_psychotic-disorders_c4672b3a",
+      "guideline_title": "Psychotic Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_psychotic-disorders_c4672b3a",
+        "guideline_title": "Psychotic Disorders",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "psychometry, brain CT Scan or MRI,"
+      },
+      "source_text": "psychometry, brain CT Scan or MRI,"
+    },
+    {
+      "id": "287000f223951a4f8b5ec8bd495e831d292af942dcba6a68f546727f11fb353d",
+      "type": "REQUIRES_TEST",
+      "source_id": "disease:psychosis",
+      "source_label": "Disease",
+      "target_id": "diagnostictest:magnetic-resonance-imaging",
+      "target_label": "DiagnosticTest",
+      "document_id": "ICMR_STW_psychotic-disorders_c4672b3a",
+      "guideline_title": "Psychotic Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_psychotic-disorders_c4672b3a",
+        "guideline_title": "Psychotic Disorders",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "psychometry, brain CT Scan or MRI,"
+      },
+      "source_text": "psychometry, brain CT Scan or MRI,"
+    },
+    {
+      "id": "85dd38ee104356d1b675556245802f3b86bb09c7dd2017007c03ded8cdbf8181",
+      "type": "SUPPORTED_BY",
+      "source_id": "treatment:poor-outcome",
+      "source_label": "Treatment",
+      "target_id": "clinicalchunk:a84b04f63fde718a38d94921",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_psychotic-disorders_c4672b3a",
+      "guideline_title": "Psychotic Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_psychotic-disorders_c4672b3a",
+        "guideline_title": "Psychotic Disorders",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "2. Poor outcome:"
+      },
+      "source_text": "2. Poor outcome:"
+    },
+    {
+      "id": "a50d782180d072c7ec5428899bde46b95b933fa18121cdbc75d55f86de491cbc",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:a84b04f63fde718a38d94921",
+      "source_label": "ClinicalChunk",
+      "target_id": "treatment:poor-outcome",
+      "target_label": "Treatment",
+      "document_id": "ICMR_STW_psychotic-disorders_c4672b3a",
+      "guideline_title": "Psychotic Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_psychotic-disorders_c4672b3a",
+        "guideline_title": "Psychotic Disorders",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "2. Poor outcome:"
+      },
+      "source_text": "2. Poor outcome:"
+    },
+    {
+      "id": "e256772bc18ee06498acd102fa4273fa4aebe7a2ff2a0e04fda51d0e66292be5",
+      "type": "TREATED_WITH",
+      "source_id": "disease:psychosis",
+      "source_label": "Disease",
+      "target_id": "treatment:poor-outcome",
+      "target_label": "Treatment",
+      "document_id": "ICMR_STW_psychotic-disorders_c4672b3a",
+      "guideline_title": "Psychotic Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_psychotic-disorders_c4672b3a",
+        "guideline_title": "Psychotic Disorders",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "2. Poor outcome:"
+      },
+      "source_text": "2. Poor outcome:"
+    },
+    {
+      "id": "517a8e0d05432568656d776fa4b0f1e1ac24113e8f5b0be5e905d5b4a907a0c4",
+      "type": "SUPPORTED_BY",
+      "source_id": "medication:lorazepam",
+      "source_label": "Medication",
+      "target_id": "clinicalchunk:bedded06343b03ae122dfeb3",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_psychotic-disorders_c4672b3a",
+      "guideline_title": "Psychotic Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_psychotic-disorders_c4672b3a",
+        "guideline_title": "Psychotic Disorders",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Lorazepam"
+      },
+      "source_text": "Lorazepam"
+    },
+    {
+      "id": "59560f5d44db412a227a1f38f0453a242d5733c4a5ee507716319e02e966ae54",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:bedded06343b03ae122dfeb3",
+      "source_label": "ClinicalChunk",
+      "target_id": "medication:lorazepam",
+      "target_label": "Medication",
+      "document_id": "ICMR_STW_psychotic-disorders_c4672b3a",
+      "guideline_title": "Psychotic Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_psychotic-disorders_c4672b3a",
+        "guideline_title": "Psychotic Disorders",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Lorazepam"
+      },
+      "source_text": "Lorazepam"
+    },
+    {
+      "id": "426af9ce337acff593078d488b225a6ab8c90bd2986c5f9c38bb58ad186fb74f",
+      "type": "SUPPORTED_BY",
+      "source_id": "diagnostictest:primary",
+      "source_label": "DiagnosticTest",
+      "target_id": "clinicalchunk:0f97ec30accdcb4c0e204474",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_psychotic-disorders_c4672b3a",
+      "guideline_title": "Psychotic Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_psychotic-disorders_c4672b3a",
+        "guideline_title": "Psychotic Disorders",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "PRIMARY | CARE | LEVEL"
+      },
+      "source_text": "PRIMARY | CARE | LEVEL"
+    },
+    {
+      "id": "ad24f85b13355d4222f88ea19724d1814d00cef5110f784067bbe6dfec937ea5",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:0f97ec30accdcb4c0e204474",
+      "source_label": "ClinicalChunk",
+      "target_id": "diagnostictest:primary",
+      "target_label": "DiagnosticTest",
+      "document_id": "ICMR_STW_psychotic-disorders_c4672b3a",
+      "guideline_title": "Psychotic Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_psychotic-disorders_c4672b3a",
+        "guideline_title": "Psychotic Disorders",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "PRIMARY | CARE | LEVEL"
+      },
+      "source_text": "PRIMARY | CARE | LEVEL"
+    },
+    {
+      "id": "9e6efde008ae63f29ce17f6b38ac346b31592ee6a3ca5245d72f6ade384d1364",
+      "type": "REQUIRES_TEST",
+      "source_id": "disease:psychosis",
+      "source_label": "Disease",
+      "target_id": "diagnostictest:primary",
+      "target_label": "DiagnosticTest",
+      "document_id": "ICMR_STW_psychotic-disorders_c4672b3a",
+      "guideline_title": "Psychotic Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_psychotic-disorders_c4672b3a",
+        "guideline_title": "Psychotic Disorders",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "PRIMARY | CARE | LEVEL"
+      },
+      "source_text": "PRIMARY | CARE | LEVEL"
+    },
+    {
+      "id": "991166d7fa2aaf1cd0c1bcbc7c38ae6b34628834dec95347bdce254091d41bbd",
+      "type": "SUPPORTED_BY",
+      "source_id": "treatment:risperidone-intolerable-side-effects-or-inadequate-effect-choose-different-ap",
+      "source_label": "Treatment",
+      "target_id": "clinicalchunk:0f97ec30accdcb4c0e204474",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_psychotic-disorders_c4672b3a",
+      "guideline_title": "Psychotic Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_psychotic-disorders_c4672b3a",
+        "guideline_title": "Psychotic Disorders",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Risperidone* Intolerable side effects or inadequate effect Choose different AP*#^ | Stabilization phase: For 6 months: same dose of AP; Maintenance phase: Attempt to reduce dose to minimum possible dose. 1st episode: About 2 years. 1+ episodes: indefinite period Investigate for No cause"
+      },
+      "source_text": "Risperidone* Intolerable side effects or inadequate effect Choose different AP*#^ | Stabilization phase: For 6 months: same dose of AP; Maintenance phase: Attempt to reduce dose to minimum possible dose. 1st episode: About 2 years. 1+ episodes: indefinite period Investigate for No cause"
+    },
+    {
+      "id": "51210a32ccb204948ed2a18a7c630ac1cf61ff5901b34558311f320b21547565",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:0f97ec30accdcb4c0e204474",
+      "source_label": "ClinicalChunk",
+      "target_id": "treatment:risperidone-intolerable-side-effects-or-inadequate-effect-choose-different-ap",
+      "target_label": "Treatment",
+      "document_id": "ICMR_STW_psychotic-disorders_c4672b3a",
+      "guideline_title": "Psychotic Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_psychotic-disorders_c4672b3a",
+        "guideline_title": "Psychotic Disorders",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Risperidone* Intolerable side effects or inadequate effect Choose different AP*#^ | Stabilization phase: For 6 months: same dose of AP; Maintenance phase: Attempt to reduce dose to minimum possible dose. 1st episode: About 2 years. 1+ episodes: indefinite period Investigate for No cause"
+      },
+      "source_text": "Risperidone* Intolerable side effects or inadequate effect Choose different AP*#^ | Stabilization phase: For 6 months: same dose of AP; Maintenance phase: Attempt to reduce dose to minimum possible dose. 1st episode: About 2 years. 1+ episodes: indefinite period Investigate for No cause"
+    },
+    {
+      "id": "172099f9a2934707792482047136655c6e1681d88d612d75ae5c86ef07c72f0c",
+      "type": "SUPPORTED_BY",
+      "source_id": "treatment:intolerable-side-effects-or-inadequate-effect",
+      "source_label": "Treatment",
+      "target_id": "clinicalchunk:0f97ec30accdcb4c0e204474",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_psychotic-disorders_c4672b3a",
+      "guideline_title": "Psychotic Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_psychotic-disorders_c4672b3a",
+        "guideline_title": "Psychotic Disorders",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Intolerable side effects or inadequate effect | Inadequate effect for 2+ APs | medical/ found or poor neurological response causes of despite non-response and treatment of treat them the cause"
+      },
+      "source_text": "Intolerable side effects or inadequate effect | Inadequate effect for 2+ APs | medical/ found or poor neurological response causes of despite non-response and treatment of treat them the cause"
+    },
+    {
+      "id": "0760d7b948756344b605da31a36414106cfa37acb72a46d901e93f58875e0e71",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:0f97ec30accdcb4c0e204474",
+      "source_label": "ClinicalChunk",
+      "target_id": "treatment:intolerable-side-effects-or-inadequate-effect",
+      "target_label": "Treatment",
+      "document_id": "ICMR_STW_psychotic-disorders_c4672b3a",
+      "guideline_title": "Psychotic Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_psychotic-disorders_c4672b3a",
+        "guideline_title": "Psychotic Disorders",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Intolerable side effects or inadequate effect | Inadequate effect for 2+ APs | medical/ found or poor neurological response causes of despite non-response and treatment of treat them the cause"
+      },
+      "source_text": "Intolerable side effects or inadequate effect | Inadequate effect for 2+ APs | medical/ found or poor neurological response causes of despite non-response and treatment of treat them the cause"
+    },
+    {
+      "id": "5c48be38abb34942d331737deee1087252f74959a36e146134aecc34a5a1ae9f",
+      "type": "SUPPORTED_BY",
+      "source_id": "treatment:clozapine",
+      "source_label": "Treatment",
+      "target_id": "clinicalchunk:bedded06343b03ae122dfeb3",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_psychotic-disorders_c4672b3a",
+      "guideline_title": "Psychotic Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_psychotic-disorders_c4672b3a",
+        "guideline_title": "Psychotic Disorders",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "CLOZAPINE"
+      },
+      "source_text": "CLOZAPINE"
+    },
+    {
+      "id": "6ea58677d8625a9a73517b707cff9d6334448534a215e9df1b32bc43a5a7119e",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:bedded06343b03ae122dfeb3",
+      "source_label": "ClinicalChunk",
+      "target_id": "treatment:clozapine",
+      "target_label": "Treatment",
+      "document_id": "ICMR_STW_psychotic-disorders_c4672b3a",
+      "guideline_title": "Psychotic Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_psychotic-disorders_c4672b3a",
+        "guideline_title": "Psychotic Disorders",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "CLOZAPINE"
+      },
+      "source_text": "CLOZAPINE"
+    },
+    {
+      "id": "9f2b7128181c86943d76300ba6dc234836685f539ecae10f8768b53a11af7769",
+      "type": "SUPPORTED_BY",
+      "source_id": "referralcriteria:identify-educate-and-refer-to-phc",
+      "source_label": "ReferralCriteria",
+      "target_id": "clinicalchunk:0f97ec30accdcb4c0e204474",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_psychotic-disorders_c4672b3a",
+      "guideline_title": "Psychotic Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_psychotic-disorders_c4672b3a",
+        "guideline_title": "Psychotic Disorders",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Identify, educate and refer to PHC"
+      },
+      "source_text": "Identify, educate and refer to PHC"
+    },
+    {
+      "id": "2ca890df732370470954d99c7aca2595fb7b61a8efc016da3be815258763112c",
+      "type": "REFER_IF",
+      "source_id": "disease:psychosis",
+      "source_label": "Disease",
+      "target_id": "referralcriteria:identify-educate-and-refer-to-phc",
+      "target_label": "ReferralCriteria",
+      "document_id": "ICMR_STW_psychotic-disorders_c4672b3a",
+      "guideline_title": "Psychotic Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_psychotic-disorders_c4672b3a",
+        "guideline_title": "Psychotic Disorders",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Identify, educate and refer to PHC"
+      },
+      "source_text": "Identify, educate and refer to PHC"
+    },
+    {
+      "id": "168c38bd1b2a09f22fbd8125d492cec09e337903ed02be9ab263e30f8f4c73ec",
+      "type": "SUPPORTED_BY",
+      "source_id": "referralcriteria:if-immediate-threat-to-self-others",
+      "source_label": "ReferralCriteria",
+      "target_id": "clinicalchunk:0f97ec30accdcb4c0e204474",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_psychotic-disorders_c4672b3a",
+      "guideline_title": "Psychotic Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_psychotic-disorders_c4672b3a",
+        "guideline_title": "Psychotic Disorders",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "If immediate threat to self/ others,"
+      },
+      "source_text": "If immediate threat to self/ others,"
+    },
+    {
+      "id": "2634bf4af76f7c2ba5c13a8a168290d2d3dbff18aedc7cf3820414932be63c5d",
+      "type": "REFER_IF",
+      "source_id": "disease:psychosis",
+      "source_label": "Disease",
+      "target_id": "referralcriteria:if-immediate-threat-to-self-others",
+      "target_label": "ReferralCriteria",
+      "document_id": "ICMR_STW_psychotic-disorders_c4672b3a",
+      "guideline_title": "Psychotic Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_psychotic-disorders_c4672b3a",
+        "guideline_title": "Psychotic Disorders",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "If immediate threat to self/ others,"
+      },
+      "source_text": "If immediate threat to self/ others,"
+    },
+    {
+      "id": "a5ea54ed52dde57ec6d2589b4a525a5f8c89f90133467d780f8efe7e4e1b6b3a",
+      "type": "SUPPORTED_BY",
+      "source_id": "referralcriteria:refer-to-taluk-district-center",
+      "source_label": "ReferralCriteria",
+      "target_id": "clinicalchunk:0f97ec30accdcb4c0e204474",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_psychotic-disorders_c4672b3a",
+      "guideline_title": "Psychotic Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_psychotic-disorders_c4672b3a",
+        "guideline_title": "Psychotic Disorders",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "refer to Taluk / District center"
+      },
+      "source_text": "refer to Taluk / District center"
+    },
+    {
+      "id": "127cba5122f8201f7573831e9c6b446eb5a3b84f4f5c66d755a3deb99abc178d",
+      "type": "REFER_IF",
+      "source_id": "disease:psychosis",
+      "source_label": "Disease",
+      "target_id": "referralcriteria:refer-to-taluk-district-center",
+      "target_label": "ReferralCriteria",
+      "document_id": "ICMR_STW_psychotic-disorders_c4672b3a",
+      "guideline_title": "Psychotic Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_psychotic-disorders_c4672b3a",
+        "guideline_title": "Psychotic Disorders",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "refer to Taluk / District center"
+      },
+      "source_text": "refer to Taluk / District center"
+    },
+    {
+      "id": "1b3cb064b05b5b4c2d4a184f440dd9896ee0900a1fd5626e92c80c089c2f3686",
+      "type": "SUPPORTED_BY",
+      "source_id": "referralcriteria:follow-up-and-rehabilitation",
+      "source_label": "ReferralCriteria",
+      "target_id": "clinicalchunk:0f97ec30accdcb4c0e204474",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_psychotic-disorders_c4672b3a",
+      "guideline_title": "Psychotic Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_psychotic-disorders_c4672b3a",
+        "guideline_title": "Psychotic Disorders",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "FOLLOW-UP AND REHABILITATION:"
+      },
+      "source_text": "FOLLOW-UP AND REHABILITATION:"
+    },
+    {
+      "id": "4d2af512fd77ffbbfdf9aaf0961681d8a8c341765ce397ac5b25b2070804499f",
+      "type": "REFER_IF",
+      "source_id": "disease:psychosis",
+      "source_label": "Disease",
+      "target_id": "referralcriteria:follow-up-and-rehabilitation",
+      "target_label": "ReferralCriteria",
+      "document_id": "ICMR_STW_psychotic-disorders_c4672b3a",
+      "guideline_title": "Psychotic Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_psychotic-disorders_c4672b3a",
+        "guideline_title": "Psychotic Disorders",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "FOLLOW-UP AND REHABILITATION:"
+      },
+      "source_text": "FOLLOW-UP AND REHABILITATION:"
+    },
+    {
+      "id": "b09baa50592270742e39da79a946aa7a2c3f1867c6361cd938a118fc988c4dd9",
+      "type": "SUPPORTED_BY",
+      "source_id": "referralcriteria:treatment-continuation",
+      "source_label": "ReferralCriteria",
+      "target_id": "clinicalchunk:0f97ec30accdcb4c0e204474",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_psychotic-disorders_c4672b3a",
+      "guideline_title": "Psychotic Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_psychotic-disorders_c4672b3a",
+        "guideline_title": "Psychotic Disorders",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "treatment continuation"
+      },
+      "source_text": "treatment continuation"
+    },
+    {
+      "id": "8ce239f20b97db8ec497fe21e95fd7dfe3d302988d988cc4e844d064f474dd6d",
+      "type": "REFER_IF",
+      "source_id": "disease:psychosis",
+      "source_label": "Disease",
+      "target_id": "referralcriteria:treatment-continuation",
+      "target_label": "ReferralCriteria",
+      "document_id": "ICMR_STW_psychotic-disorders_c4672b3a",
+      "guideline_title": "Psychotic Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_psychotic-disorders_c4672b3a",
+        "guideline_title": "Psychotic Disorders",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "treatment continuation"
+      },
+      "source_text": "treatment continuation"
+    },
+    {
+      "id": "2d1c235584d4625b9d4da3d59c5657c22d58cf275ef45acd968b7312e72f3351",
+      "type": "SUPPORTED_BY",
+      "source_id": "referralcriteria:regular-treatment",
+      "source_label": "ReferralCriteria",
+      "target_id": "clinicalchunk:0f97ec30accdcb4c0e204474",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_psychotic-disorders_c4672b3a",
+      "guideline_title": "Psychotic Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_psychotic-disorders_c4672b3a",
+        "guideline_title": "Psychotic Disorders",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "regular treatment:"
+      },
+      "source_text": "regular treatment:"
+    },
+    {
+      "id": "c9f47264f208e778a9b3196ef832943635364a59070463e412d4afcd67ed61f3",
+      "type": "REFER_IF",
+      "source_id": "disease:psychosis",
+      "source_label": "Disease",
+      "target_id": "referralcriteria:regular-treatment",
+      "target_label": "ReferralCriteria",
+      "document_id": "ICMR_STW_psychotic-disorders_c4672b3a",
+      "guideline_title": "Psychotic Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_psychotic-disorders_c4672b3a",
+        "guideline_title": "Psychotic Disorders",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "regular treatment:"
+      },
+      "source_text": "regular treatment:"
+    },
+    {
+      "id": "d62afdf5f86ac09735c7670bd1b3c5182868b88bfd8faa4eaff5bd33b7fa885d",
+      "type": "SUPPORTED_BY",
+      "source_id": "referralcriteria:optimal-outcome",
+      "source_label": "ReferralCriteria",
+      "target_id": "clinicalchunk:0f97ec30accdcb4c0e204474",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_psychotic-disorders_c4672b3a",
+      "guideline_title": "Psychotic Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_psychotic-disorders_c4672b3a",
+        "guideline_title": "Psychotic Disorders",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "optimal outcome"
+      },
+      "source_text": "optimal outcome"
+    },
+    {
+      "id": "fc42302c5052460382cdbbaca8c718d54582792aa27d2c0eb973038435f9358a",
+      "type": "REFER_IF",
+      "source_id": "disease:psychosis",
+      "source_label": "Disease",
+      "target_id": "referralcriteria:optimal-outcome",
+      "target_label": "ReferralCriteria",
+      "document_id": "ICMR_STW_psychotic-disorders_c4672b3a",
+      "guideline_title": "Psychotic Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_psychotic-disorders_c4672b3a",
+        "guideline_title": "Psychotic Disorders",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "optimal outcome"
+      },
+      "source_text": "optimal outcome"
+    },
+    {
+      "id": "bb55b76237638d08b0f54455392344827092f7936e775b344bdfdd6e8cc3b637",
+      "type": "SUPPORTED_BY",
+      "source_id": "referralcriteria:department-for-disability",
+      "source_label": "ReferralCriteria",
+      "target_id": "clinicalchunk:0f97ec30accdcb4c0e204474",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_psychotic-disorders_c4672b3a",
+      "guideline_title": "Psychotic Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_psychotic-disorders_c4672b3a",
+        "guideline_title": "Psychotic Disorders",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "department for disability"
+      },
+      "source_text": "department for disability"
+    },
+    {
+      "id": "c1227bface8080ba5708b3a1df429a4581894e04de1a59950bc6b00a4649a6de",
+      "type": "REFER_IF",
+      "source_id": "disease:psychosis",
+      "source_label": "Disease",
+      "target_id": "referralcriteria:department-for-disability",
+      "target_label": "ReferralCriteria",
+      "document_id": "ICMR_STW_psychotic-disorders_c4672b3a",
+      "guideline_title": "Psychotic Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_psychotic-disorders_c4672b3a",
+        "guideline_title": "Psychotic Disorders",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "department for disability"
+      },
+      "source_text": "department for disability"
+    },
+    {
+      "id": "3b13c175a05d3e3883f1cf80255aa5f894903e091bb429eab03a4a6aec4df579",
+      "type": "SUPPORTED_BY",
+      "source_id": "referralcriteria:certification-welfare-benefits-if",
+      "source_label": "ReferralCriteria",
+      "target_id": "clinicalchunk:0f97ec30accdcb4c0e204474",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_psychotic-disorders_c4672b3a",
+      "guideline_title": "Psychotic Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_psychotic-disorders_c4672b3a",
+        "guideline_title": "Psychotic Disorders",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "certification & welfare benefits if"
+      },
+      "source_text": "certification & welfare benefits if"
+    },
+    {
+      "id": "2c4a4e140516a99ff59e4bb1e681395a7f59ecd8377eb8e7b048614c6bd09f80",
+      "type": "REFER_IF",
+      "source_id": "disease:psychosis",
+      "source_label": "Disease",
+      "target_id": "referralcriteria:certification-welfare-benefits-if",
+      "target_label": "ReferralCriteria",
+      "document_id": "ICMR_STW_psychotic-disorders_c4672b3a",
+      "guideline_title": "Psychotic Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_psychotic-disorders_c4672b3a",
+        "guideline_title": "Psychotic Disorders",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "certification & welfare benefits if"
+      },
+      "source_text": "certification & welfare benefits if"
+    },
+    {
+      "id": "fdb0d9892ec42673c9ed09769b0a914b1ae386b58e3f4be07fdb557193a87951",
+      "type": "SUPPORTED_BY",
+      "source_id": "referralcriteria:continued-poor-outcomes",
+      "source_label": "ReferralCriteria",
+      "target_id": "clinicalchunk:0f97ec30accdcb4c0e204474",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_psychotic-disorders_c4672b3a",
+      "guideline_title": "Psychotic Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_psychotic-disorders_c4672b3a",
+        "guideline_title": "Psychotic Disorders",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "continued poor outcomes"
+      },
+      "source_text": "continued poor outcomes"
+    },
+    {
+      "id": "36ffe1febdb0f39476177a54fe97bfcbca67e4b36f90699177f9ac9e06df4ef0",
+      "type": "REFER_IF",
+      "source_id": "disease:psychosis",
+      "source_label": "Disease",
+      "target_id": "referralcriteria:continued-poor-outcomes",
+      "target_label": "ReferralCriteria",
+      "document_id": "ICMR_STW_psychotic-disorders_c4672b3a",
+      "guideline_title": "Psychotic Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_psychotic-disorders_c4672b3a",
+        "guideline_title": "Psychotic Disorders",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "continued poor outcomes"
+      },
+      "source_text": "continued poor outcomes"
+    }
+  ]
+}

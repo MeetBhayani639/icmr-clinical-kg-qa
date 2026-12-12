@@ -1,0 +1,2799 @@
+{
+  "document_id": "ICMR_STW_ventral-hernia_9cbf6a35",
+  "guideline_title": "Ventral Hernia",
+  "source_checksum": "beedaeb285879f4c02eca4322018ca84d06b4fcb408e6715f030cee7e11728f5",
+  "extraction_method": "rule_nlp_extracted",
+  "node_count": 41,
+  "relationship_count": 98,
+  "nodes": [
+    {
+      "id": "guideline:ventral-hernia",
+      "label": "Guideline",
+      "name": "Ventral Hernia",
+      "document_id": "ICMR_STW_ventral-hernia_9cbf6a35",
+      "guideline_title": "Ventral Hernia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_ventral-hernia_9cbf6a35",
+          "guideline_title": "Ventral Hernia",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Ventral Hernia"
+        }
+      ],
+      "properties": {
+        "source_url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1726567741_ventral_hernia.pdf",
+        "original_filename": "ICMR_STW_ventral-hernia_9cbf6a35.pdf",
+        "specialty": "General Surgery"
+      }
+    },
+    {
+      "id": "organization:department-of-health-research",
+      "label": "Organization",
+      "name": "Department of Health Research",
+      "document_id": "ICMR_STW_ventral-hernia_9cbf6a35",
+      "guideline_title": "Ventral Hernia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_ventral-hernia_9cbf6a35",
+          "guideline_title": "Ventral Hernia",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "©Department of Health Research, Ministry of Health & Family Welfare, Government of India."
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "disease:incisional-ventral-hernia",
+      "label": "Disease",
+      "name": "INCISIONAL/ VENTRAL HERNIA",
+      "document_id": "ICMR_STW_ventral-hernia_9cbf6a35",
+      "guideline_title": "Ventral Hernia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_ventral-hernia_9cbf6a35",
+          "guideline_title": "Ventral Hernia",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "INCISIONAL/ VENTRAL HERNIA"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "workflow:incisional-ventral-hernia",
+      "label": "Workflow",
+      "name": "INCISIONAL/ VENTRAL HERNIA",
+      "document_id": "ICMR_STW_ventral-hernia_9cbf6a35",
+      "guideline_title": "Ventral Hernia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_ventral-hernia_9cbf6a35",
+          "guideline_title": "Ventral Hernia",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "INCISIONAL/ VENTRAL HERNIA"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "section:incisional-ventral-hernia-symptoms",
+      "label": "Section",
+      "name": "INCISIONAL/ VENTRAL HERNIA — Symptoms",
+      "document_id": "ICMR_STW_ventral-hernia_9cbf6a35",
+      "guideline_title": "Ventral Hernia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_ventral-hernia_9cbf6a35",
+          "guideline_title": "Ventral Hernia",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Symptoms :"
+        }
+      ],
+      "properties": {
+        "section_type": "Symptoms"
+      }
+    },
+    {
+      "id": "section:incisional-ventral-hernia-complications",
+      "label": "Section",
+      "name": "INCISIONAL/ VENTRAL HERNIA — Complications",
+      "document_id": "ICMR_STW_ventral-hernia_9cbf6a35",
+      "guideline_title": "Ventral Hernia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_ventral-hernia_9cbf6a35",
+          "guideline_title": "Ventral Hernia",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "complications"
+        }
+      ],
+      "properties": {
+        "section_type": "Complications"
+      }
+    },
+    {
+      "id": "section:incisional-ventral-hernia-management",
+      "label": "Section",
+      "name": "INCISIONAL/ VENTRAL HERNIA — Management",
+      "document_id": "ICMR_STW_ventral-hernia_9cbf6a35",
+      "guideline_title": "Ventral Hernia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_ventral-hernia_9cbf6a35",
+          "guideline_title": "Ventral Hernia",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "MANAGEMENT"
+        }
+      ],
+      "properties": {
+        "section_type": "Management"
+      }
+    },
+    {
+      "id": "section:incisional-ventral-hernia-red-flags",
+      "label": "Section",
+      "name": "INCISIONAL/ VENTRAL HERNIA — Red Flags",
+      "document_id": "ICMR_STW_ventral-hernia_9cbf6a35",
+      "guideline_title": "Ventral Hernia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_ventral-hernia_9cbf6a35",
+          "guideline_title": "Ventral Hernia",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "RED FLAG SIGNS NEEDING REFERRAL TO HIGHER CENTRE"
+        }
+      ],
+      "properties": {
+        "section_type": "Red Flags"
+      }
+    },
+    {
+      "id": "clinicalchunk:a6348d25ea7112079541847a",
+      "label": "ClinicalChunk",
+      "name": "KEEP A HIGH THRESHOLD FOR INVASIVE KEEP A HIGH THRESHOLD FOR INVASIVE PROCEDURES Standard Treatment Workflow (STW) INCISIONAL/ VENTRAL HERNIA ICD-10-K43.9 Symptoms : 1) Swelling on anterior abdominal wall 2) Cough impulse 3) Reduces on lying down (especially during early phase) • Refer to higher centre • if defect size > 6 cms as it might need component separation • uncommon site, eg subxiphoid, suprapubic, large lateral hernias • loss of domain • Laparoscopic hernia repair suitable for • defect size <6 cms • absence of skin complications Parastomal hernia DEFECT SIZE < 2cm 2-4 cm 4-8 cm More than 8 cm Subxiphoid hernias Suprapubic hernias If stoma can be closed, then perform delayed repair, In case of permanent stoma, a ‘Sugarbaker’ technique is generally advisable Mesh should extend behind pubic bones in case of extraperitoneal repair. IPOM should be done after dividing peritoneum so th",
+      "document_id": "ICMR_STW_ventral-hernia_9cbf6a35",
+      "guideline_title": "Ventral Hernia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_ventral-hernia_9cbf6a35",
+          "guideline_title": "Ventral Hernia",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "KEEP A HIGH THRESHOLD FOR INVASIVE KEEP A HIGH THRESHOLD FOR INVASIVE PROCEDURES Standard Treatment Workﬂow (STW) INCISIONAL/ VENTRAL HERNIA ICD-10-K43.9 Symptoms : 1) Swelling on anterior abdominal wall 2) Cough impulse 3) Reduces on lying down (especially during early phase) • Refer to higher centre • if defect size > 6 cms as it might need component separation • uncommon site, eg subxiphoid, suprapubic, large lateral hernias • loss of domain • Laparoscopic hernia repair suitable for • defect "
+        }
+      ],
+      "properties": {
+        "text": "KEEP A HIGH THRESHOLD FOR INVASIVE KEEP A HIGH THRESHOLD FOR INVASIVE PROCEDURES Standard Treatment Workﬂow (STW) INCISIONAL/ VENTRAL HERNIA ICD-10-K43.9 Symptoms : 1) Swelling on anterior abdominal wall 2) Cough impulse 3) Reduces on lying down (especially during early phase) • Refer to higher centre • if defect size > 6 cms as it might need component separation • uncommon site, eg subxiphoid, suprapubic, large lateral hernias • loss of domain • Laparoscopic hernia repair suitable for • defect size <6 cms • absence of skin complications Parastomal hernia DEFECT SIZE < 2cm 2-4 cm 4-8 cm More than 8 cm Subxiphoid hernias Suprapubic hernias If stoma can be closed, then perform delayed repair, In case of permanent stoma, a ‘Sugarbaker’ technique is generally advisable Mesh should extend behind pubic bones in case of extraperitoneal repair. IPOM should be done after dividing peritoneum so th",
+        "status": "extracted"
+      }
+    },
+    {
+      "id": "clinicalchunk:79ae4700605aaa5f829f6fb3",
+      "label": "ClinicalChunk",
+      "name": "at lower end of mesh is in retropubic space Mesh overlap will extend below diaphragm in case of IPOM or extraperitoneal repairs Component separation will be required. Can be anterior component separation or posterior component separation, depending on available expertise. Botox can be used as an adjunct in case of loss of domain IPOM plus, open sublay repair, pnlay repair IPOM, open sublay repair, onlay repair Anatomical repair, IPOM (Open Intraperitoneal onlay mesh) PROCEDURE • In general, ventral hernias should be repaired, as untreated hernias are at risk of life threatening complications. • Exceptions: untreated ascites especially with portal hypertension, severe comorbidities precluding safe surgery, large hernias where repair may cause more morbidity such as bowel injury. • Small midline primary hernias less than 2cm diameter may be closed primarily (anatomical repair). Larger hern",
+      "document_id": "ICMR_STW_ventral-hernia_9cbf6a35",
+      "guideline_title": "Ventral Hernia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_ventral-hernia_9cbf6a35",
+          "guideline_title": "Ventral Hernia",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "at lower end of mesh is in retropubic space Mesh overlap will extend below diaphragm in case of IPOM or extraperitoneal repairs Component separation will be required. Can be anterior component separation or posterior component separation, depending on available expertise. Botox can be used as an adjunct in case of loss of domain IPOM plus, open sublay repair, pnlay repair IPOM, open sublay repair, onlay repair Anatomical repair, IPOM (Open Intraperitoneal onlay mesh) PROCEDURE • In general, vent"
+        }
+      ],
+      "properties": {
+        "text": "at lower end of mesh is in retropubic space Mesh overlap will extend below diaphragm in case of IPOM or extraperitoneal repairs Component separation will be required. Can be anterior component separation or posterior component separation, depending on available expertise. Botox can be used as an adjunct in case of loss of domain IPOM plus, open sublay repair, pnlay repair IPOM, open sublay repair, onlay repair Anatomical repair, IPOM (Open Intraperitoneal onlay mesh) PROCEDURE • In general, ventral hernias should be repaired, as untreated hernias are at risk of life threatening complications. • Exceptions: untreated ascites especially with portal hypertension, severe comorbidities precluding safe surgery, large hernias where repair may cause more morbidity such as bowel injury. • Small midline primary hernias less than 2cm diameter may be closed primarily (anatomical repair). Larger hern",
+        "status": "extracted"
+      }
+    },
+    {
+      "id": "clinicalchunk:9a2334516322d4219ef77b68",
+      "label": "ClinicalChunk",
+      "name": "ias and all incisional hernias should undergo mesh reinforcement MANAGEMENT CLINICAL EVALUATION 1. Swelling on anterior abdominal wall 2. Cough impulse + 3. Reduces on lying down 4. Severe local pain or generalized colicky pain or fever: generally sign of complications • Colicky abdominal pain and irreducible hernia: intestinal obstruction. Immediate surgery for relief of obstruction. Hernia repair may or may not be done at same time • Local redness and severe pain with fever: strangulation. Immediate surgery is needed, and the hernia repair should be deferred for a later date 5. Rule out other diseases or complications on history, particularly related to respiratory system (as raised intra-abdominal pressure can worsen the respiratory condition) 6. Features of swelling: Reducibility of hernia, size and number of defects CHOICE OF REPAIR 1) 2) 3) 4) 5) RED FLAG SIGNS NEEDING REFERRAL TO",
+      "document_id": "ICMR_STW_ventral-hernia_9cbf6a35",
+      "guideline_title": "Ventral Hernia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_ventral-hernia_9cbf6a35",
+          "guideline_title": "Ventral Hernia",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "ias and all incisional hernias should undergo mesh reinforcement MANAGEMENT CLINICAL EVALUATION 1. Swelling on anterior abdominal wall 2. Cough impulse + 3. Reduces on lying down 4. Severe local pain or generalized colicky pain or fever: generally sign of complications • Colicky abdominal pain and irreducible hernia: intestinal obstruction. Immediate surgery for relief of obstruction. Hernia repair may or may not be done at same time • Local redness and severe pain with fever: strangulation. Imm"
+        }
+      ],
+      "properties": {
+        "text": "ias and all incisional hernias should undergo mesh reinforcement MANAGEMENT CLINICAL EVALUATION 1. Swelling on anterior abdominal wall 2. Cough impulse + 3. Reduces on lying down 4. Severe local pain or generalized colicky pain or fever: generally sign of complications • Colicky abdominal pain and irreducible hernia: intestinal obstruction. Immediate surgery for relief of obstruction. Hernia repair may or may not be done at same time • Local redness and severe pain with fever: strangulation. Immediate surgery is needed, and the hernia repair should be deferred for a later date 5. Rule out other diseases or complications on history, particularly related to respiratory system (as raised intra-abdominal pressure can worsen the respiratory condition) 6. Features of swelling: Reducibility of hernia, size and number of defects CHOICE OF REPAIR 1) 2) 3) 4) 5) RED FLAG SIGNS NEEDING REFERRAL TO",
+        "status": "extracted"
+      }
+    },
+    {
+      "id": "clinicalchunk:2e40e98a78fe5365d52898f4",
+      "label": "ClinicalChunk",
+      "name": "HIGHER CENTRE POST OP COMPLICATIONS Seroma Infection, including mesh infection Loss of domain Non availability of mesh, for hernias >2cm in size - to be checked Recurrence Large hernias (>8-10cm), requiring component separation Parastomal hernias Comorbidities Skin necrosis Mesh placement: sublay manner preferred. Drains recommended History of surgery at same site Severe local pain or generalized colicky pain No • Primary Ventral hernia • Epigastric hernia • Umblical hernia • Paraumblical hernia Yes • Incisional Hernia Generally indicative of complications: • Obstruction • Incarceration • Strangulation Surgical emergency USG/ CT scan to determine accurate number and size of defects Investigate if: doubtful diagnosis Mesh hernioplasty Defect size > 2 cm Defect size < 2 cm Mesh hernioplasty Primary anatomical closure This STW has been prepared by national experts of India with feasibility",
+      "document_id": "ICMR_STW_ventral-hernia_9cbf6a35",
+      "guideline_title": "Ventral Hernia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_ventral-hernia_9cbf6a35",
+          "guideline_title": "Ventral Hernia",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "HIGHER CENTRE POST OP COMPLICATIONS Seroma Infection, including mesh infection Loss of domain Non availability of mesh, for hernias >2cm in size - to be checked Recurrence Large hernias (>8-10cm), requiring component separation Parastomal hernias Comorbidities Skin necrosis Mesh placement: sublay manner preferred. Drains recommended History of surgery at same site Severe local pain or generalized colicky pain No • Primary Ventral hernia • Epigastric hernia • Umblical hernia • Paraumblical hernia"
+        }
+      ],
+      "properties": {
+        "text": "HIGHER CENTRE POST OP COMPLICATIONS Seroma Infection, including mesh infection Loss of domain Non availability of mesh, for hernias >2cm in size - to be checked Recurrence Large hernias (>8-10cm), requiring component separation Parastomal hernias Comorbidities Skin necrosis Mesh placement: sublay manner preferred. Drains recommended History of surgery at same site Severe local pain or generalized colicky pain No • Primary Ventral hernia • Epigastric hernia • Umblical hernia • Paraumblical hernia Yes • Incisional Hernia Generally indicative of complications: • Obstruction • Incarceration • Strangulation Surgical emergency USG/ CT scan to determine accurate number and size of defects Investigate if: doubtful diagnosis Mesh hernioplasty Defect size > 2 cm Defect size < 2 cm Mesh hernioplasty Primary anatomical closure This STW has been prepared by national experts of India with feasibility",
+        "status": "extracted"
+      }
+    },
+    {
+      "id": "clinicalchunk:102971d3dbd3694c1988024a",
+      "label": "ClinicalChunk",
+      "name": "considerations for various levels of healthcare system in the country. These broad guidelines are advisory, and are based on expert opinions and available scientific evidence. There may be variations in the management of an individual patient based on his/her specific condition, as decided by the treating physician. There will be no indemnity for direct or indirect consequences. Kindly visit the website of DHR for more information: (stw.icmr.org.in) for more information. ©Department of Health Research, Ministry of Health & Family Welfare, Government of India. Department of Health Research Ministry of Health and Family Welfare, Government of India July/ 2022",
+      "document_id": "ICMR_STW_ventral-hernia_9cbf6a35",
+      "guideline_title": "Ventral Hernia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_ventral-hernia_9cbf6a35",
+          "guideline_title": "Ventral Hernia",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "considerations for various levels of healthcare system in the country. These broad guidelines are advisory, and are based on expert opinions and available scientiﬁc evidence. There may be variations in the management of an individual patient based on his/her speciﬁc condition, as decided by the treating physician. There will be no indemnity for direct or indirect consequences. Kindly visit the website of DHR for more information: (stw.icmr.org.in) for more information. ©Department of Health Rese"
+        }
+      ],
+      "properties": {
+        "text": "considerations for various levels of healthcare system in the country. These broad guidelines are advisory, and are based on expert opinions and available scientiﬁc evidence. There may be variations in the management of an individual patient based on his/her speciﬁc condition, as decided by the treating physician. There will be no indemnity for direct or indirect consequences. Kindly visit the website of DHR for more information: (stw.icmr.org.in) for more information. ©Department of Health Research, Ministry of Health & Family Welfare, Government of India. Department of Health Research Ministry of Health and Family Welfare, Government of India July/ 2022",
+        "status": "extracted"
+      }
+    },
+    {
+      "id": "icd10code:k43-9",
+      "label": "ICD10Code",
+      "name": "K43.9",
+      "document_id": "ICMR_STW_ventral-hernia_9cbf6a35",
+      "guideline_title": "Ventral Hernia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_ventral-hernia_9cbf6a35",
+          "guideline_title": "Ventral Hernia",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "ICD-10-K43.9"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "symptom:swelling",
+      "label": "Symptom",
+      "name": "swelling",
+      "document_id": "ICMR_STW_ventral-hernia_9cbf6a35",
+      "guideline_title": "Ventral Hernia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_ventral-hernia_9cbf6a35",
+          "guideline_title": "Ventral Hernia",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Swelling on anterior abdominal wall"
+        },
+        {
+          "document_id": "ICMR_STW_ventral-hernia_9cbf6a35",
+          "guideline_title": "Ventral Hernia",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Features of swelling: Reducibility of hernia, size and number of defects"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "symptom:swelling-on-anterior-abdominal-wall",
+      "label": "Symptom",
+      "name": "Swelling on anterior abdominal wall",
+      "document_id": "ICMR_STW_ventral-hernia_9cbf6a35",
+      "guideline_title": "Ventral Hernia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_ventral-hernia_9cbf6a35",
+          "guideline_title": "Ventral Hernia",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "1)  Swelling on anterior abdominal wall"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "symptom:cough",
+      "label": "Symptom",
+      "name": "cough",
+      "document_id": "ICMR_STW_ventral-hernia_9cbf6a35",
+      "guideline_title": "Ventral Hernia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_ventral-hernia_9cbf6a35",
+          "guideline_title": "Ventral Hernia",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Cough impulse"
+        },
+        {
+          "document_id": "ICMR_STW_ventral-hernia_9cbf6a35",
+          "guideline_title": "Ventral Hernia",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Cough impulse +"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "symptom:cough-impulse",
+      "label": "Symptom",
+      "name": "Cough impulse",
+      "document_id": "ICMR_STW_ventral-hernia_9cbf6a35",
+      "guideline_title": "Ventral Hernia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_ventral-hernia_9cbf6a35",
+          "guideline_title": "Ventral Hernia",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "2) Cough impulse"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "symptom:reduces-on-lying-down-especially-during-early-phase",
+      "label": "Symptom",
+      "name": "Reduces on lying down (especially during early phase)",
+      "document_id": "ICMR_STW_ventral-hernia_9cbf6a35",
+      "guideline_title": "Ventral Hernia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_ventral-hernia_9cbf6a35",
+          "guideline_title": "Ventral Hernia",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "3) Reduces on lying down (especially during early phase)"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "symptom:refer-to-higher-centre",
+      "label": "Symptom",
+      "name": "Refer to higher centre",
+      "document_id": "ICMR_STW_ventral-hernia_9cbf6a35",
+      "guideline_title": "Ventral Hernia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_ventral-hernia_9cbf6a35",
+          "guideline_title": "Ventral Hernia",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "• Refer to higher centre"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "symptom:if-defect-size-6",
+      "label": "Symptom",
+      "name": "if defect size > 6",
+      "document_id": "ICMR_STW_ventral-hernia_9cbf6a35",
+      "guideline_title": "Ventral Hernia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_ventral-hernia_9cbf6a35",
+          "guideline_title": "Ventral Hernia",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "• if defect size > 6"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "symptom:uncommon-site",
+      "label": "Symptom",
+      "name": "uncommon site",
+      "document_id": "ICMR_STW_ventral-hernia_9cbf6a35",
+      "guideline_title": "Ventral Hernia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_ventral-hernia_9cbf6a35",
+          "guideline_title": "Ventral Hernia",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "• uncommon site,"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "symptom:loss-of-domain",
+      "label": "Symptom",
+      "name": "loss of domain",
+      "document_id": "ICMR_STW_ventral-hernia_9cbf6a35",
+      "guideline_title": "Ventral Hernia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_ventral-hernia_9cbf6a35",
+          "guideline_title": "Ventral Hernia",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "• loss of domain"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "symptom:laparoscopic-hernia",
+      "label": "Symptom",
+      "name": "Laparoscopic hernia",
+      "document_id": "ICMR_STW_ventral-hernia_9cbf6a35",
+      "guideline_title": "Ventral Hernia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_ventral-hernia_9cbf6a35",
+          "guideline_title": "Ventral Hernia",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "• Laparoscopic hernia"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "symptom:defect-size-6-cms",
+      "label": "Symptom",
+      "name": "defect size <6 cms",
+      "document_id": "ICMR_STW_ventral-hernia_9cbf6a35",
+      "guideline_title": "Ventral Hernia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_ventral-hernia_9cbf6a35",
+          "guideline_title": "Ventral Hernia",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "•  defect size <6 cms"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "symptom:absence-of-skin",
+      "label": "Symptom",
+      "name": "absence of skin",
+      "document_id": "ICMR_STW_ventral-hernia_9cbf6a35",
+      "guideline_title": "Ventral Hernia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_ventral-hernia_9cbf6a35",
+          "guideline_title": "Ventral Hernia",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "•  absence of skin"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "clinicalfinding:hypertension",
+      "label": "ClinicalFinding",
+      "name": "hypertension",
+      "document_id": "ICMR_STW_ventral-hernia_9cbf6a35",
+      "guideline_title": "Ventral Hernia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_ventral-hernia_9cbf6a35",
+          "guideline_title": "Ventral Hernia",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Exceptions: untreated ascites especially with portal hypertension, severe comorbidities precluding safe surgery, large hernias where"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "disease:hypertension",
+      "label": "Disease",
+      "name": "hypertension",
+      "document_id": "ICMR_STW_ventral-hernia_9cbf6a35",
+      "guideline_title": "Ventral Hernia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_ventral-hernia_9cbf6a35",
+          "guideline_title": "Ventral Hernia",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Exceptions: untreated ascites especially with portal hypertension, severe comorbidities precluding safe surgery, large hernias where"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "symptom:fever",
+      "label": "Symptom",
+      "name": "fever",
+      "document_id": "ICMR_STW_ventral-hernia_9cbf6a35",
+      "guideline_title": "Ventral Hernia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_ventral-hernia_9cbf6a35",
+          "guideline_title": "Ventral Hernia",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Severe local pain or generalized colicky pain or fever: generally sign of complications"
+        },
+        {
+          "document_id": "ICMR_STW_ventral-hernia_9cbf6a35",
+          "guideline_title": "Ventral Hernia",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Local redness and severe pain with fever: strangulation. Immediate surgery is needed, and the hernia repair should be deferred"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "symptom:abdominal-pain",
+      "label": "Symptom",
+      "name": "abdominal pain",
+      "document_id": "ICMR_STW_ventral-hernia_9cbf6a35",
+      "guideline_title": "Ventral Hernia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_ventral-hernia_9cbf6a35",
+          "guideline_title": "Ventral Hernia",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Colicky abdominal pain and irreducible hernia: intestinal obstruction. Immediate surgery for relief of obstruction. Hernia repair"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "diagnostictest:computed-tomography",
+      "label": "DiagnosticTest",
+      "name": "computed tomography",
+      "document_id": "ICMR_STW_ventral-hernia_9cbf6a35",
+      "guideline_title": "Ventral Hernia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_ventral-hernia_9cbf6a35",
+          "guideline_title": "Ventral Hernia",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "USG/ CT scan"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "redflag:choice-of-repair",
+      "label": "RedFlag",
+      "name": "CHOICE OF REPAIR",
+      "document_id": "ICMR_STW_ventral-hernia_9cbf6a35",
+      "guideline_title": "Ventral Hernia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_ventral-hernia_9cbf6a35",
+          "guideline_title": "Ventral Hernia",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "CHOICE OF REPAIR"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "redflag:defect-size",
+      "label": "RedFlag",
+      "name": "DEFECT SIZE",
+      "document_id": "ICMR_STW_ventral-hernia_9cbf6a35",
+      "guideline_title": "Ventral Hernia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_ventral-hernia_9cbf6a35",
+          "guideline_title": "Ventral Hernia",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "DEFECT SIZE | PROCEDURE"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "redflag:2cm",
+      "label": "RedFlag",
+      "name": "< 2cm",
+      "document_id": "ICMR_STW_ventral-hernia_9cbf6a35",
+      "guideline_title": "Ventral Hernia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_ventral-hernia_9cbf6a35",
+          "guideline_title": "Ventral Hernia",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "< 2cm | Anatomical repair, IPOM (Open Intraperitoneal onlay mesh)"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "redflag:2-4-cm",
+      "label": "RedFlag",
+      "name": "2-4 cm",
+      "document_id": "ICMR_STW_ventral-hernia_9cbf6a35",
+      "guideline_title": "Ventral Hernia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_ventral-hernia_9cbf6a35",
+          "guideline_title": "Ventral Hernia",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "2-4 cm | IPOM, open sublay repair, onlay repair"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "redflag:4-8-cm",
+      "label": "RedFlag",
+      "name": "4-8 cm",
+      "document_id": "ICMR_STW_ventral-hernia_9cbf6a35",
+      "guideline_title": "Ventral Hernia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_ventral-hernia_9cbf6a35",
+          "guideline_title": "Ventral Hernia",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "4-8 cm | IPOM plus, open sublay repair, pnlay repair"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "redflag:more-than-8-cm",
+      "label": "RedFlag",
+      "name": "More than 8 cm",
+      "document_id": "ICMR_STW_ventral-hernia_9cbf6a35",
+      "guideline_title": "Ventral Hernia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_ventral-hernia_9cbf6a35",
+          "guideline_title": "Ventral Hernia",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "More than 8 cm | Component separation will be required. Can be anterior componen separation or posterior component separation, depending on availab expertise. Botox can be used as an adjunct in case of loss of domai"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "redflag:subxiphoid-hernias",
+      "label": "RedFlag",
+      "name": "Subxiphoid hernias",
+      "document_id": "ICMR_STW_ventral-hernia_9cbf6a35",
+      "guideline_title": "Ventral Hernia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_ventral-hernia_9cbf6a35",
+          "guideline_title": "Ventral Hernia",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Subxiphoid hernias | Mesh overlap will extend below diaphragm in case of IPOM or extraperitoneal repairs"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "redflag:suprapubic-hernias",
+      "label": "RedFlag",
+      "name": "Suprapubic hernias",
+      "document_id": "ICMR_STW_ventral-hernia_9cbf6a35",
+      "guideline_title": "Ventral Hernia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_ventral-hernia_9cbf6a35",
+          "guideline_title": "Ventral Hernia",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Suprapubic hernias | Mesh should extend behind pubic bones in case of extraperitoneal re IPOM should be done after dividing peritoneum so that lower end mesh is in retropubic space"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "redflag:parastomal-hernia",
+      "label": "RedFlag",
+      "name": "Parastomal hernia",
+      "document_id": "ICMR_STW_ventral-hernia_9cbf6a35",
+      "guideline_title": "Ventral Hernia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_ventral-hernia_9cbf6a35",
+          "guideline_title": "Ventral Hernia",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Parastomal hernia | If stoma can be closed, then perform delayed repair, In case of permanent stoma, a ‘Sugarbaker’ technique is generally advi"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "referralcriteria:refer-to-higher-centre",
+      "label": "ReferralCriteria",
+      "name": "Refer to higher centre",
+      "document_id": "ICMR_STW_ventral-hernia_9cbf6a35",
+      "guideline_title": "Ventral Hernia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_ventral-hernia_9cbf6a35",
+          "guideline_title": "Ventral Hernia",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Refer to higher centre"
+        }
+      ],
+      "properties": {}
+    }
+  ],
+  "relationships": [
+    {
+      "id": "1be891537f638a354a78d01048673feaa0cabaee8b3a707e90c2f3b46d3b5a5f",
+      "type": "PUBLISHED_BY",
+      "source_id": "guideline:ventral-hernia",
+      "source_label": "Guideline",
+      "target_id": "organization:department-of-health-research",
+      "target_label": "Organization",
+      "document_id": "ICMR_STW_ventral-hernia_9cbf6a35",
+      "guideline_title": "Ventral Hernia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_ventral-hernia_9cbf6a35",
+        "guideline_title": "Ventral Hernia",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "©Department of Health Research, Ministry of Health & Family Welfare, Government of India."
+      },
+      "source_text": "©Department of Health Research, Ministry of Health & Family Welfare, Government of India."
+    },
+    {
+      "id": "375834e38142a0f9abe2508b9234303b4cd9de26ea3280d424e3a9cb7463bd57",
+      "type": "PART_OF_GUIDELINE",
+      "source_id": "workflow:incisional-ventral-hernia",
+      "source_label": "Workflow",
+      "target_id": "guideline:ventral-hernia",
+      "target_label": "Guideline",
+      "document_id": "ICMR_STW_ventral-hernia_9cbf6a35",
+      "guideline_title": "Ventral Hernia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_ventral-hernia_9cbf6a35",
+        "guideline_title": "Ventral Hernia",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "INCISIONAL/ VENTRAL HERNIA"
+      },
+      "source_text": "INCISIONAL/ VENTRAL HERNIA"
+    },
+    {
+      "id": "e07a88f7215860d73b60726e7ba22861e28b75c3108f231983d00c749a74f1c1",
+      "type": "MENTIONS",
+      "source_id": "workflow:incisional-ventral-hernia",
+      "source_label": "Workflow",
+      "target_id": "disease:incisional-ventral-hernia",
+      "target_label": "Disease",
+      "document_id": "ICMR_STW_ventral-hernia_9cbf6a35",
+      "guideline_title": "Ventral Hernia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_ventral-hernia_9cbf6a35",
+        "guideline_title": "Ventral Hernia",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "INCISIONAL/ VENTRAL HERNIA"
+      },
+      "source_text": "INCISIONAL/ VENTRAL HERNIA"
+    },
+    {
+      "id": "e54f5181af3d3994e2d81e7fbcb1a4881279ac3a8be364edeb991c159c09c70b",
+      "type": "HAS_SECTION",
+      "source_id": "workflow:incisional-ventral-hernia",
+      "source_label": "Workflow",
+      "target_id": "section:incisional-ventral-hernia-symptoms",
+      "target_label": "Section",
+      "document_id": "ICMR_STW_ventral-hernia_9cbf6a35",
+      "guideline_title": "Ventral Hernia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_ventral-hernia_9cbf6a35",
+        "guideline_title": "Ventral Hernia",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Symptoms :"
+      },
+      "source_text": "Symptoms :"
+    },
+    {
+      "id": "2db56b8ed9ad247bc15335fec5e994c2cb64cd0c2a0fa28ef6fc1a087319de27",
+      "type": "HAS_SECTION",
+      "source_id": "workflow:incisional-ventral-hernia",
+      "source_label": "Workflow",
+      "target_id": "section:incisional-ventral-hernia-complications",
+      "target_label": "Section",
+      "document_id": "ICMR_STW_ventral-hernia_9cbf6a35",
+      "guideline_title": "Ventral Hernia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_ventral-hernia_9cbf6a35",
+        "guideline_title": "Ventral Hernia",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "complications"
+      },
+      "source_text": "complications"
+    },
+    {
+      "id": "6bbe1edd90f158ad167c89f2c6491f121decb73ca59439d88484b1a5acb4cfab",
+      "type": "HAS_SECTION",
+      "source_id": "workflow:incisional-ventral-hernia",
+      "source_label": "Workflow",
+      "target_id": "section:incisional-ventral-hernia-management",
+      "target_label": "Section",
+      "document_id": "ICMR_STW_ventral-hernia_9cbf6a35",
+      "guideline_title": "Ventral Hernia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_ventral-hernia_9cbf6a35",
+        "guideline_title": "Ventral Hernia",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "MANAGEMENT"
+      },
+      "source_text": "MANAGEMENT"
+    },
+    {
+      "id": "7319c4356ee33ea7972d9921124617869a2c01b0b9259478a314bb87c178156e",
+      "type": "HAS_SECTION",
+      "source_id": "workflow:incisional-ventral-hernia",
+      "source_label": "Workflow",
+      "target_id": "section:incisional-ventral-hernia-red-flags",
+      "target_label": "Section",
+      "document_id": "ICMR_STW_ventral-hernia_9cbf6a35",
+      "guideline_title": "Ventral Hernia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_ventral-hernia_9cbf6a35",
+        "guideline_title": "Ventral Hernia",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "RED FLAG SIGNS NEEDING REFERRAL TO HIGHER CENTRE"
+      },
+      "source_text": "RED FLAG SIGNS NEEDING REFERRAL TO HIGHER CENTRE"
+    },
+    {
+      "id": "21d60ab8e2934cb3cb68be07beed22ceeaeeca9d3a8950e66e8a9f813012d04e",
+      "type": "HAS_CHUNK",
+      "source_id": "workflow:incisional-ventral-hernia",
+      "source_label": "Workflow",
+      "target_id": "clinicalchunk:a6348d25ea7112079541847a",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_ventral-hernia_9cbf6a35",
+      "guideline_title": "Ventral Hernia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_ventral-hernia_9cbf6a35",
+        "guideline_title": "Ventral Hernia",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "KEEP A HIGH THRESHOLD FOR INVASIVE KEEP A HIGH THRESHOLD FOR INVASIVE PROCEDURES Standard Treatment Workﬂow (STW) INCISIONAL/ VENTRAL HERNIA ICD-10-K43.9 Symptoms : 1) Swelling on anterior abdominal wall 2) Cough impulse 3) Reduces on lying down (especially during early phase) • Refer to higher centre • if defect size > 6 cms as it might need component separation • uncommon site, eg subxiphoid, suprapubic, large lateral hernias • loss of domain • Laparoscopic hernia repair suitable for • defect "
+      },
+      "source_text": "KEEP A HIGH THRESHOLD FOR INVASIVE KEEP A HIGH THRESHOLD FOR INVASIVE PROCEDURES Standard Treatment Workﬂow (STW) INCISIONAL/ VENTRAL HERNIA ICD-10-K43.9 Symptoms : 1) Swelling on anterior abdominal wall 2) Cough impulse 3) Reduces on lying down (especially during early phase) • Refer to higher centre • if defect size > 6 cms as it might need component separation • uncommon site, eg subxiphoid, suprapubic, large lateral hernias • loss of domain • Laparoscopic hernia repair suitable for • defect "
+    },
+    {
+      "id": "63f6f9b3ffe9f4292135b03b3ad5c13cd7f052fae79b237a98afddb601e642ec",
+      "type": "HAS_CHUNK",
+      "source_id": "section:incisional-ventral-hernia-symptoms",
+      "source_label": "Section",
+      "target_id": "clinicalchunk:a6348d25ea7112079541847a",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_ventral-hernia_9cbf6a35",
+      "guideline_title": "Ventral Hernia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_ventral-hernia_9cbf6a35",
+        "guideline_title": "Ventral Hernia",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "KEEP A HIGH THRESHOLD FOR INVASIVE KEEP A HIGH THRESHOLD FOR INVASIVE PROCEDURES Standard Treatment Workﬂow (STW) INCISIONAL/ VENTRAL HERNIA ICD-10-K43.9 Symptoms : 1) Swelling on anterior abdominal wall 2) Cough impulse 3) Reduces on lying down (especially during early phase) • Refer to higher centre • if defect size > 6 cms as it might need component separation • uncommon site, eg subxiphoid, suprapubic, large lateral hernias • loss of domain • Laparoscopic hernia repair suitable for • defect "
+      },
+      "source_text": "KEEP A HIGH THRESHOLD FOR INVASIVE KEEP A HIGH THRESHOLD FOR INVASIVE PROCEDURES Standard Treatment Workﬂow (STW) INCISIONAL/ VENTRAL HERNIA ICD-10-K43.9 Symptoms : 1) Swelling on anterior abdominal wall 2) Cough impulse 3) Reduces on lying down (especially during early phase) • Refer to higher centre • if defect size > 6 cms as it might need component separation • uncommon site, eg subxiphoid, suprapubic, large lateral hernias • loss of domain • Laparoscopic hernia repair suitable for • defect "
+    },
+    {
+      "id": "53f480820a3a3e5e1ab02fda8872cfdc1e90d055890287e2202d7f860f9d4f21",
+      "type": "HAS_CHUNK",
+      "source_id": "section:incisional-ventral-hernia-complications",
+      "source_label": "Section",
+      "target_id": "clinicalchunk:a6348d25ea7112079541847a",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_ventral-hernia_9cbf6a35",
+      "guideline_title": "Ventral Hernia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_ventral-hernia_9cbf6a35",
+        "guideline_title": "Ventral Hernia",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "KEEP A HIGH THRESHOLD FOR INVASIVE KEEP A HIGH THRESHOLD FOR INVASIVE PROCEDURES Standard Treatment Workﬂow (STW) INCISIONAL/ VENTRAL HERNIA ICD-10-K43.9 Symptoms : 1) Swelling on anterior abdominal wall 2) Cough impulse 3) Reduces on lying down (especially during early phase) • Refer to higher centre • if defect size > 6 cms as it might need component separation • uncommon site, eg subxiphoid, suprapubic, large lateral hernias • loss of domain • Laparoscopic hernia repair suitable for • defect "
+      },
+      "source_text": "KEEP A HIGH THRESHOLD FOR INVASIVE KEEP A HIGH THRESHOLD FOR INVASIVE PROCEDURES Standard Treatment Workﬂow (STW) INCISIONAL/ VENTRAL HERNIA ICD-10-K43.9 Symptoms : 1) Swelling on anterior abdominal wall 2) Cough impulse 3) Reduces on lying down (especially during early phase) • Refer to higher centre • if defect size > 6 cms as it might need component separation • uncommon site, eg subxiphoid, suprapubic, large lateral hernias • loss of domain • Laparoscopic hernia repair suitable for • defect "
+    },
+    {
+      "id": "e4d01395ec322c28e4d22703980821d0bfb3bb8178609bd73496a72ed43d5e3e",
+      "type": "HAS_CHUNK",
+      "source_id": "section:incisional-ventral-hernia-complications",
+      "source_label": "Section",
+      "target_id": "clinicalchunk:79ae4700605aaa5f829f6fb3",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_ventral-hernia_9cbf6a35",
+      "guideline_title": "Ventral Hernia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_ventral-hernia_9cbf6a35",
+        "guideline_title": "Ventral Hernia",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "at lower end of mesh is in retropubic space Mesh overlap will extend below diaphragm in case of IPOM or extraperitoneal repairs Component separation will be required. Can be anterior component separation or posterior component separation, depending on available expertise. Botox can be used as an adjunct in case of loss of domain IPOM plus, open sublay repair, pnlay repair IPOM, open sublay repair, onlay repair Anatomical repair, IPOM (Open Intraperitoneal onlay mesh) PROCEDURE • In general, vent"
+      },
+      "source_text": "at lower end of mesh is in retropubic space Mesh overlap will extend below diaphragm in case of IPOM or extraperitoneal repairs Component separation will be required. Can be anterior component separation or posterior component separation, depending on available expertise. Botox can be used as an adjunct in case of loss of domain IPOM plus, open sublay repair, pnlay repair IPOM, open sublay repair, onlay repair Anatomical repair, IPOM (Open Intraperitoneal onlay mesh) PROCEDURE • In general, vent"
+    },
+    {
+      "id": "2e4f0d04a4223f598f4090b49e4169b44c1727aef01e07afd488d907338608be",
+      "type": "HAS_CHUNK",
+      "source_id": "section:incisional-ventral-hernia-complications",
+      "source_label": "Section",
+      "target_id": "clinicalchunk:9a2334516322d4219ef77b68",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_ventral-hernia_9cbf6a35",
+      "guideline_title": "Ventral Hernia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_ventral-hernia_9cbf6a35",
+        "guideline_title": "Ventral Hernia",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "ias and all incisional hernias should undergo mesh reinforcement MANAGEMENT CLINICAL EVALUATION 1. Swelling on anterior abdominal wall 2. Cough impulse + 3. Reduces on lying down 4. Severe local pain or generalized colicky pain or fever: generally sign of complications • Colicky abdominal pain and irreducible hernia: intestinal obstruction. Immediate surgery for relief of obstruction. Hernia repair may or may not be done at same time • Local redness and severe pain with fever: strangulation. Imm"
+      },
+      "source_text": "ias and all incisional hernias should undergo mesh reinforcement MANAGEMENT CLINICAL EVALUATION 1. Swelling on anterior abdominal wall 2. Cough impulse + 3. Reduces on lying down 4. Severe local pain or generalized colicky pain or fever: generally sign of complications • Colicky abdominal pain and irreducible hernia: intestinal obstruction. Immediate surgery for relief of obstruction. Hernia repair may or may not be done at same time • Local redness and severe pain with fever: strangulation. Imm"
+    },
+    {
+      "id": "7edb3ba1099e6c84a72b15db1bb92e7ff4fb4643b9761545914fb5e3c36efc3f",
+      "type": "HAS_CHUNK",
+      "source_id": "section:incisional-ventral-hernia-management",
+      "source_label": "Section",
+      "target_id": "clinicalchunk:9a2334516322d4219ef77b68",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_ventral-hernia_9cbf6a35",
+      "guideline_title": "Ventral Hernia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_ventral-hernia_9cbf6a35",
+        "guideline_title": "Ventral Hernia",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "ias and all incisional hernias should undergo mesh reinforcement MANAGEMENT CLINICAL EVALUATION 1. Swelling on anterior abdominal wall 2. Cough impulse + 3. Reduces on lying down 4. Severe local pain or generalized colicky pain or fever: generally sign of complications • Colicky abdominal pain and irreducible hernia: intestinal obstruction. Immediate surgery for relief of obstruction. Hernia repair may or may not be done at same time • Local redness and severe pain with fever: strangulation. Imm"
+      },
+      "source_text": "ias and all incisional hernias should undergo mesh reinforcement MANAGEMENT CLINICAL EVALUATION 1. Swelling on anterior abdominal wall 2. Cough impulse + 3. Reduces on lying down 4. Severe local pain or generalized colicky pain or fever: generally sign of complications • Colicky abdominal pain and irreducible hernia: intestinal obstruction. Immediate surgery for relief of obstruction. Hernia repair may or may not be done at same time • Local redness and severe pain with fever: strangulation. Imm"
+    },
+    {
+      "id": "b6b5d16f52a8621f9f4ec5cdb87498b56b5c6d3ec498baabfb9acb2db7f6d168",
+      "type": "HAS_CHUNK",
+      "source_id": "section:incisional-ventral-hernia-red-flags",
+      "source_label": "Section",
+      "target_id": "clinicalchunk:9a2334516322d4219ef77b68",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_ventral-hernia_9cbf6a35",
+      "guideline_title": "Ventral Hernia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_ventral-hernia_9cbf6a35",
+        "guideline_title": "Ventral Hernia",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "ias and all incisional hernias should undergo mesh reinforcement MANAGEMENT CLINICAL EVALUATION 1. Swelling on anterior abdominal wall 2. Cough impulse + 3. Reduces on lying down 4. Severe local pain or generalized colicky pain or fever: generally sign of complications • Colicky abdominal pain and irreducible hernia: intestinal obstruction. Immediate surgery for relief of obstruction. Hernia repair may or may not be done at same time • Local redness and severe pain with fever: strangulation. Imm"
+      },
+      "source_text": "ias and all incisional hernias should undergo mesh reinforcement MANAGEMENT CLINICAL EVALUATION 1. Swelling on anterior abdominal wall 2. Cough impulse + 3. Reduces on lying down 4. Severe local pain or generalized colicky pain or fever: generally sign of complications • Colicky abdominal pain and irreducible hernia: intestinal obstruction. Immediate surgery for relief of obstruction. Hernia repair may or may not be done at same time • Local redness and severe pain with fever: strangulation. Imm"
+    },
+    {
+      "id": "3102541b08d442c5ebe3113354eb6820c063226c7221d667cb5737019e6e7ff7",
+      "type": "HAS_CHUNK",
+      "source_id": "section:incisional-ventral-hernia-red-flags",
+      "source_label": "Section",
+      "target_id": "clinicalchunk:2e40e98a78fe5365d52898f4",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_ventral-hernia_9cbf6a35",
+      "guideline_title": "Ventral Hernia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_ventral-hernia_9cbf6a35",
+        "guideline_title": "Ventral Hernia",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "HIGHER CENTRE POST OP COMPLICATIONS Seroma Infection, including mesh infection Loss of domain Non availability of mesh, for hernias >2cm in size - to be checked Recurrence Large hernias (>8-10cm), requiring component separation Parastomal hernias Comorbidities Skin necrosis Mesh placement: sublay manner preferred. Drains recommended History of surgery at same site Severe local pain or generalized colicky pain No • Primary Ventral hernia • Epigastric hernia • Umblical hernia • Paraumblical hernia"
+      },
+      "source_text": "HIGHER CENTRE POST OP COMPLICATIONS Seroma Infection, including mesh infection Loss of domain Non availability of mesh, for hernias >2cm in size - to be checked Recurrence Large hernias (>8-10cm), requiring component separation Parastomal hernias Comorbidities Skin necrosis Mesh placement: sublay manner preferred. Drains recommended History of surgery at same site Severe local pain or generalized colicky pain No • Primary Ventral hernia • Epigastric hernia • Umblical hernia • Paraumblical hernia"
+    },
+    {
+      "id": "eeb83b71d6a8bf4e22f906f66382737f66c6cc7b9f27b670306e32627420eb88",
+      "type": "HAS_CHUNK",
+      "source_id": "section:incisional-ventral-hernia-red-flags",
+      "source_label": "Section",
+      "target_id": "clinicalchunk:102971d3dbd3694c1988024a",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_ventral-hernia_9cbf6a35",
+      "guideline_title": "Ventral Hernia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_ventral-hernia_9cbf6a35",
+        "guideline_title": "Ventral Hernia",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "considerations for various levels of healthcare system in the country. These broad guidelines are advisory, and are based on expert opinions and available scientiﬁc evidence. There may be variations in the management of an individual patient based on his/her speciﬁc condition, as decided by the treating physician. There will be no indemnity for direct or indirect consequences. Kindly visit the website of DHR for more information: (stw.icmr.org.in) for more information. ©Department of Health Rese"
+      },
+      "source_text": "considerations for various levels of healthcare system in the country. These broad guidelines are advisory, and are based on expert opinions and available scientiﬁc evidence. There may be variations in the management of an individual patient based on his/her speciﬁc condition, as decided by the treating physician. There will be no indemnity for direct or indirect consequences. Kindly visit the website of DHR for more information: (stw.icmr.org.in) for more information. ©Department of Health Rese"
+    },
+    {
+      "id": "b8e7c8795d9f945e8f6d92cf7ca23e85e8981e2073e750e74c3f2f0fc0a841dd",
+      "type": "SUPPORTED_BY",
+      "source_id": "icd10code:k43-9",
+      "source_label": "ICD10Code",
+      "target_id": "clinicalchunk:a6348d25ea7112079541847a",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_ventral-hernia_9cbf6a35",
+      "guideline_title": "Ventral Hernia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_ventral-hernia_9cbf6a35",
+        "guideline_title": "Ventral Hernia",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "ICD-10-K43.9"
+      },
+      "source_text": "ICD-10-K43.9"
+    },
+    {
+      "id": "26e75ae3a912a3c19b3fdede36ac3cf4ece9ad9403658e42f83edcf89d8083e2",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:a6348d25ea7112079541847a",
+      "source_label": "ClinicalChunk",
+      "target_id": "icd10code:k43-9",
+      "target_label": "ICD10Code",
+      "document_id": "ICMR_STW_ventral-hernia_9cbf6a35",
+      "guideline_title": "Ventral Hernia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_ventral-hernia_9cbf6a35",
+        "guideline_title": "Ventral Hernia",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "ICD-10-K43.9"
+      },
+      "source_text": "ICD-10-K43.9"
+    },
+    {
+      "id": "af43f09f8b80c62039341e68cbcf583808b5cf81e6ea0764fa6fbcf522d136c2",
+      "type": "MENTIONS",
+      "source_id": "disease:incisional-ventral-hernia",
+      "source_label": "Disease",
+      "target_id": "icd10code:k43-9",
+      "target_label": "ICD10Code",
+      "document_id": "ICMR_STW_ventral-hernia_9cbf6a35",
+      "guideline_title": "Ventral Hernia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_ventral-hernia_9cbf6a35",
+        "guideline_title": "Ventral Hernia",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "ICD-10-K43.9"
+      },
+      "source_text": "ICD-10-K43.9"
+    },
+    {
+      "id": "550eef7d53b641404135aee9b1e961b6f20d9207c60a2125e1a30fa418b98da5",
+      "type": "SUPPORTED_BY",
+      "source_id": "symptom:swelling",
+      "source_label": "Symptom",
+      "target_id": "clinicalchunk:a6348d25ea7112079541847a",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_ventral-hernia_9cbf6a35",
+      "guideline_title": "Ventral Hernia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_ventral-hernia_9cbf6a35",
+        "guideline_title": "Ventral Hernia",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Swelling on anterior abdominal wall"
+      },
+      "source_text": "Swelling on anterior abdominal wall"
+    },
+    {
+      "id": "27d6b73dda87aa00d6633bc0cdf7fe7e8f9c63488ae684b00e0ef36228e1eedd",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:a6348d25ea7112079541847a",
+      "source_label": "ClinicalChunk",
+      "target_id": "symptom:swelling",
+      "target_label": "Symptom",
+      "document_id": "ICMR_STW_ventral-hernia_9cbf6a35",
+      "guideline_title": "Ventral Hernia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_ventral-hernia_9cbf6a35",
+        "guideline_title": "Ventral Hernia",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Swelling on anterior abdominal wall"
+      },
+      "source_text": "Swelling on anterior abdominal wall"
+    },
+    {
+      "id": "163ebc13ef0393ede714a6dbe79e5943309733d66e477c8ba551dc680ad64a52",
+      "type": "HAS_SYMPTOM",
+      "source_id": "disease:incisional-ventral-hernia",
+      "source_label": "Disease",
+      "target_id": "symptom:swelling",
+      "target_label": "Symptom",
+      "document_id": "ICMR_STW_ventral-hernia_9cbf6a35",
+      "guideline_title": "Ventral Hernia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_ventral-hernia_9cbf6a35",
+        "guideline_title": "Ventral Hernia",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Swelling on anterior abdominal wall"
+      },
+      "source_text": "Swelling on anterior abdominal wall"
+    },
+    {
+      "id": "9f4bff1c4e46c7329602890bba7dc66132f858c379db46d64eaa22a59c5586c1",
+      "type": "SUPPORTED_BY",
+      "source_id": "symptom:swelling-on-anterior-abdominal-wall",
+      "source_label": "Symptom",
+      "target_id": "clinicalchunk:a6348d25ea7112079541847a",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_ventral-hernia_9cbf6a35",
+      "guideline_title": "Ventral Hernia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_ventral-hernia_9cbf6a35",
+        "guideline_title": "Ventral Hernia",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "1)  Swelling on anterior abdominal wall"
+      },
+      "source_text": "1)  Swelling on anterior abdominal wall"
+    },
+    {
+      "id": "8adc8b6474daae3897a4924368bb23a0915f74c4b46501eb89deb91e24349571",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:a6348d25ea7112079541847a",
+      "source_label": "ClinicalChunk",
+      "target_id": "symptom:swelling-on-anterior-abdominal-wall",
+      "target_label": "Symptom",
+      "document_id": "ICMR_STW_ventral-hernia_9cbf6a35",
+      "guideline_title": "Ventral Hernia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_ventral-hernia_9cbf6a35",
+        "guideline_title": "Ventral Hernia",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "1)  Swelling on anterior abdominal wall"
+      },
+      "source_text": "1)  Swelling on anterior abdominal wall"
+    },
+    {
+      "id": "020f228bf0124075598c5e56ba8805e99730176a8a0fd773235074b8a0693426",
+      "type": "HAS_SYMPTOM",
+      "source_id": "disease:incisional-ventral-hernia",
+      "source_label": "Disease",
+      "target_id": "symptom:swelling-on-anterior-abdominal-wall",
+      "target_label": "Symptom",
+      "document_id": "ICMR_STW_ventral-hernia_9cbf6a35",
+      "guideline_title": "Ventral Hernia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_ventral-hernia_9cbf6a35",
+        "guideline_title": "Ventral Hernia",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "1)  Swelling on anterior abdominal wall"
+      },
+      "source_text": "1)  Swelling on anterior abdominal wall"
+    },
+    {
+      "id": "496cca3d1917810a3f01feadae525d3bb300016489d85cc9156347f987ab7357",
+      "type": "SUPPORTED_BY",
+      "source_id": "symptom:cough",
+      "source_label": "Symptom",
+      "target_id": "clinicalchunk:a6348d25ea7112079541847a",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_ventral-hernia_9cbf6a35",
+      "guideline_title": "Ventral Hernia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_ventral-hernia_9cbf6a35",
+        "guideline_title": "Ventral Hernia",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Cough impulse"
+      },
+      "source_text": "Cough impulse"
+    },
+    {
+      "id": "dc64e28e24a6b77f488b35d5f6366cc975da4f060e26761d3f9f97ee175cc47f",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:a6348d25ea7112079541847a",
+      "source_label": "ClinicalChunk",
+      "target_id": "symptom:cough",
+      "target_label": "Symptom",
+      "document_id": "ICMR_STW_ventral-hernia_9cbf6a35",
+      "guideline_title": "Ventral Hernia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_ventral-hernia_9cbf6a35",
+        "guideline_title": "Ventral Hernia",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Cough impulse"
+      },
+      "source_text": "Cough impulse"
+    },
+    {
+      "id": "d338fbf3b2d861ab30059ebd6224d575eadd5380e378f73c0d75e868af7683de",
+      "type": "HAS_SYMPTOM",
+      "source_id": "disease:incisional-ventral-hernia",
+      "source_label": "Disease",
+      "target_id": "symptom:cough",
+      "target_label": "Symptom",
+      "document_id": "ICMR_STW_ventral-hernia_9cbf6a35",
+      "guideline_title": "Ventral Hernia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_ventral-hernia_9cbf6a35",
+        "guideline_title": "Ventral Hernia",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Cough impulse"
+      },
+      "source_text": "Cough impulse"
+    },
+    {
+      "id": "88590ca50e96d20ed3f08ebc98d74f4d33789218bb2f24c59a1ce29f56e4d29c",
+      "type": "SUPPORTED_BY",
+      "source_id": "symptom:cough-impulse",
+      "source_label": "Symptom",
+      "target_id": "clinicalchunk:a6348d25ea7112079541847a",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_ventral-hernia_9cbf6a35",
+      "guideline_title": "Ventral Hernia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_ventral-hernia_9cbf6a35",
+        "guideline_title": "Ventral Hernia",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "2) Cough impulse"
+      },
+      "source_text": "2) Cough impulse"
+    },
+    {
+      "id": "92d75337b07437c8228ed26c93c24a14695df2e581e4d5882a1d63800fbecbd4",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:a6348d25ea7112079541847a",
+      "source_label": "ClinicalChunk",
+      "target_id": "symptom:cough-impulse",
+      "target_label": "Symptom",
+      "document_id": "ICMR_STW_ventral-hernia_9cbf6a35",
+      "guideline_title": "Ventral Hernia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_ventral-hernia_9cbf6a35",
+        "guideline_title": "Ventral Hernia",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "2) Cough impulse"
+      },
+      "source_text": "2) Cough impulse"
+    },
+    {
+      "id": "cb55568fdac8c184c00917e048966a79f9c9bb5a515c53bcb97b713896574d62",
+      "type": "HAS_SYMPTOM",
+      "source_id": "disease:incisional-ventral-hernia",
+      "source_label": "Disease",
+      "target_id": "symptom:cough-impulse",
+      "target_label": "Symptom",
+      "document_id": "ICMR_STW_ventral-hernia_9cbf6a35",
+      "guideline_title": "Ventral Hernia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_ventral-hernia_9cbf6a35",
+        "guideline_title": "Ventral Hernia",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "2) Cough impulse"
+      },
+      "source_text": "2) Cough impulse"
+    },
+    {
+      "id": "034d0ccaab2afc9087693ad5b4d06a5e730dc87261101cbf373a4b2327a38540",
+      "type": "SUPPORTED_BY",
+      "source_id": "symptom:reduces-on-lying-down-especially-during-early-phase",
+      "source_label": "Symptom",
+      "target_id": "clinicalchunk:a6348d25ea7112079541847a",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_ventral-hernia_9cbf6a35",
+      "guideline_title": "Ventral Hernia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_ventral-hernia_9cbf6a35",
+        "guideline_title": "Ventral Hernia",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "3) Reduces on lying down (especially during early phase)"
+      },
+      "source_text": "3) Reduces on lying down (especially during early phase)"
+    },
+    {
+      "id": "d0824af2d21f0a104c59d9e2f0bcfd62a2fdc5a6476ed100f140d778f1367dcd",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:a6348d25ea7112079541847a",
+      "source_label": "ClinicalChunk",
+      "target_id": "symptom:reduces-on-lying-down-especially-during-early-phase",
+      "target_label": "Symptom",
+      "document_id": "ICMR_STW_ventral-hernia_9cbf6a35",
+      "guideline_title": "Ventral Hernia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_ventral-hernia_9cbf6a35",
+        "guideline_title": "Ventral Hernia",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "3) Reduces on lying down (especially during early phase)"
+      },
+      "source_text": "3) Reduces on lying down (especially during early phase)"
+    },
+    {
+      "id": "7d9eaa9fabd7b4d4672d634e7e3a4adb320ee34c5ecf83d42ceb0598db8667ae",
+      "type": "HAS_SYMPTOM",
+      "source_id": "disease:incisional-ventral-hernia",
+      "source_label": "Disease",
+      "target_id": "symptom:reduces-on-lying-down-especially-during-early-phase",
+      "target_label": "Symptom",
+      "document_id": "ICMR_STW_ventral-hernia_9cbf6a35",
+      "guideline_title": "Ventral Hernia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_ventral-hernia_9cbf6a35",
+        "guideline_title": "Ventral Hernia",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "3) Reduces on lying down (especially during early phase)"
+      },
+      "source_text": "3) Reduces on lying down (especially during early phase)"
+    },
+    {
+      "id": "fc827517a93ec52274cbf1c451d84a084249a4d7e4afe3a73d266d085cf894cd",
+      "type": "SUPPORTED_BY",
+      "source_id": "symptom:refer-to-higher-centre",
+      "source_label": "Symptom",
+      "target_id": "clinicalchunk:a6348d25ea7112079541847a",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_ventral-hernia_9cbf6a35",
+      "guideline_title": "Ventral Hernia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_ventral-hernia_9cbf6a35",
+        "guideline_title": "Ventral Hernia",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Refer to higher centre"
+      },
+      "source_text": "• Refer to higher centre"
+    },
+    {
+      "id": "a5c2c66087c560f613e947d738dabddf00c8e1b18a6c9e50a557881a8e764487",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:a6348d25ea7112079541847a",
+      "source_label": "ClinicalChunk",
+      "target_id": "symptom:refer-to-higher-centre",
+      "target_label": "Symptom",
+      "document_id": "ICMR_STW_ventral-hernia_9cbf6a35",
+      "guideline_title": "Ventral Hernia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_ventral-hernia_9cbf6a35",
+        "guideline_title": "Ventral Hernia",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Refer to higher centre"
+      },
+      "source_text": "• Refer to higher centre"
+    },
+    {
+      "id": "86961149ab08398ca1915d1e181920c7b69c2b05cb2f215c4e8286e04b6763ab",
+      "type": "HAS_SYMPTOM",
+      "source_id": "disease:incisional-ventral-hernia",
+      "source_label": "Disease",
+      "target_id": "symptom:refer-to-higher-centre",
+      "target_label": "Symptom",
+      "document_id": "ICMR_STW_ventral-hernia_9cbf6a35",
+      "guideline_title": "Ventral Hernia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_ventral-hernia_9cbf6a35",
+        "guideline_title": "Ventral Hernia",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Refer to higher centre"
+      },
+      "source_text": "• Refer to higher centre"
+    },
+    {
+      "id": "3f48baa8a43c09cb2d927ada96724df2c70cb55a80cf2f9f851e1832117b28d7",
+      "type": "SUPPORTED_BY",
+      "source_id": "symptom:if-defect-size-6",
+      "source_label": "Symptom",
+      "target_id": "clinicalchunk:a6348d25ea7112079541847a",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_ventral-hernia_9cbf6a35",
+      "guideline_title": "Ventral Hernia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_ventral-hernia_9cbf6a35",
+        "guideline_title": "Ventral Hernia",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• if defect size > 6"
+      },
+      "source_text": "• if defect size > 6"
+    },
+    {
+      "id": "72ea7707d523489a5a4d8e7405c63048aade65f19915214e3b19ba5de576de18",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:a6348d25ea7112079541847a",
+      "source_label": "ClinicalChunk",
+      "target_id": "symptom:if-defect-size-6",
+      "target_label": "Symptom",
+      "document_id": "ICMR_STW_ventral-hernia_9cbf6a35",
+      "guideline_title": "Ventral Hernia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_ventral-hernia_9cbf6a35",
+        "guideline_title": "Ventral Hernia",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• if defect size > 6"
+      },
+      "source_text": "• if defect size > 6"
+    },
+    {
+      "id": "8eed6205cebbdc8e4ab074d2f8fb76849118d790cb7c4ec7e9b0183cde1e866e",
+      "type": "HAS_SYMPTOM",
+      "source_id": "disease:incisional-ventral-hernia",
+      "source_label": "Disease",
+      "target_id": "symptom:if-defect-size-6",
+      "target_label": "Symptom",
+      "document_id": "ICMR_STW_ventral-hernia_9cbf6a35",
+      "guideline_title": "Ventral Hernia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_ventral-hernia_9cbf6a35",
+        "guideline_title": "Ventral Hernia",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• if defect size > 6"
+      },
+      "source_text": "• if defect size > 6"
+    },
+    {
+      "id": "8ab1f79764b668a5cbc5270878c740208905552d4030fc64851ffb4ff581d161",
+      "type": "SUPPORTED_BY",
+      "source_id": "symptom:uncommon-site",
+      "source_label": "Symptom",
+      "target_id": "clinicalchunk:a6348d25ea7112079541847a",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_ventral-hernia_9cbf6a35",
+      "guideline_title": "Ventral Hernia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_ventral-hernia_9cbf6a35",
+        "guideline_title": "Ventral Hernia",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• uncommon site,"
+      },
+      "source_text": "• uncommon site,"
+    },
+    {
+      "id": "d15142e10e5c38163d7fc2a8abc56c049e5b391565ddef62257eb256e37908da",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:a6348d25ea7112079541847a",
+      "source_label": "ClinicalChunk",
+      "target_id": "symptom:uncommon-site",
+      "target_label": "Symptom",
+      "document_id": "ICMR_STW_ventral-hernia_9cbf6a35",
+      "guideline_title": "Ventral Hernia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_ventral-hernia_9cbf6a35",
+        "guideline_title": "Ventral Hernia",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• uncommon site,"
+      },
+      "source_text": "• uncommon site,"
+    },
+    {
+      "id": "657d6a6c3e6fa253c6b2e4a7f8bf60fd2cad934d4910e38baaad4b30ffc30523",
+      "type": "HAS_SYMPTOM",
+      "source_id": "disease:incisional-ventral-hernia",
+      "source_label": "Disease",
+      "target_id": "symptom:uncommon-site",
+      "target_label": "Symptom",
+      "document_id": "ICMR_STW_ventral-hernia_9cbf6a35",
+      "guideline_title": "Ventral Hernia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_ventral-hernia_9cbf6a35",
+        "guideline_title": "Ventral Hernia",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• uncommon site,"
+      },
+      "source_text": "• uncommon site,"
+    },
+    {
+      "id": "9dfc517ecb219bbfc9ecd9075c2a40c574061437c43fde2f30889884dbcacb1d",
+      "type": "SUPPORTED_BY",
+      "source_id": "symptom:loss-of-domain",
+      "source_label": "Symptom",
+      "target_id": "clinicalchunk:a6348d25ea7112079541847a",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_ventral-hernia_9cbf6a35",
+      "guideline_title": "Ventral Hernia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_ventral-hernia_9cbf6a35",
+        "guideline_title": "Ventral Hernia",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• loss of domain"
+      },
+      "source_text": "• loss of domain"
+    },
+    {
+      "id": "78db2951a62a648ec15a93ab5dfb13b4325a4221cc6d2c2d3fdff85d8196bddd",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:a6348d25ea7112079541847a",
+      "source_label": "ClinicalChunk",
+      "target_id": "symptom:loss-of-domain",
+      "target_label": "Symptom",
+      "document_id": "ICMR_STW_ventral-hernia_9cbf6a35",
+      "guideline_title": "Ventral Hernia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_ventral-hernia_9cbf6a35",
+        "guideline_title": "Ventral Hernia",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• loss of domain"
+      },
+      "source_text": "• loss of domain"
+    },
+    {
+      "id": "1132184466cae8cb227cbce941bacbc3c0eaade1c6dccbd447a0de7138df90e1",
+      "type": "HAS_SYMPTOM",
+      "source_id": "disease:incisional-ventral-hernia",
+      "source_label": "Disease",
+      "target_id": "symptom:loss-of-domain",
+      "target_label": "Symptom",
+      "document_id": "ICMR_STW_ventral-hernia_9cbf6a35",
+      "guideline_title": "Ventral Hernia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_ventral-hernia_9cbf6a35",
+        "guideline_title": "Ventral Hernia",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• loss of domain"
+      },
+      "source_text": "• loss of domain"
+    },
+    {
+      "id": "0f1dbd3e1e721a3c5ff134c592998d28dd9d8fbb8d345ad762d78a13aaf0248d",
+      "type": "SUPPORTED_BY",
+      "source_id": "symptom:laparoscopic-hernia",
+      "source_label": "Symptom",
+      "target_id": "clinicalchunk:a6348d25ea7112079541847a",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_ventral-hernia_9cbf6a35",
+      "guideline_title": "Ventral Hernia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_ventral-hernia_9cbf6a35",
+        "guideline_title": "Ventral Hernia",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Laparoscopic hernia"
+      },
+      "source_text": "• Laparoscopic hernia"
+    },
+    {
+      "id": "c50fafd0775e714349fd9f52982ed89183baa1cae6b0b6b5ca98365a3b20d978",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:a6348d25ea7112079541847a",
+      "source_label": "ClinicalChunk",
+      "target_id": "symptom:laparoscopic-hernia",
+      "target_label": "Symptom",
+      "document_id": "ICMR_STW_ventral-hernia_9cbf6a35",
+      "guideline_title": "Ventral Hernia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_ventral-hernia_9cbf6a35",
+        "guideline_title": "Ventral Hernia",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Laparoscopic hernia"
+      },
+      "source_text": "• Laparoscopic hernia"
+    },
+    {
+      "id": "461bc929ba351673586448074dd4d882be224d8dafe125bc54188517b29f1356",
+      "type": "HAS_SYMPTOM",
+      "source_id": "disease:incisional-ventral-hernia",
+      "source_label": "Disease",
+      "target_id": "symptom:laparoscopic-hernia",
+      "target_label": "Symptom",
+      "document_id": "ICMR_STW_ventral-hernia_9cbf6a35",
+      "guideline_title": "Ventral Hernia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_ventral-hernia_9cbf6a35",
+        "guideline_title": "Ventral Hernia",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Laparoscopic hernia"
+      },
+      "source_text": "• Laparoscopic hernia"
+    },
+    {
+      "id": "d0f009ada11e1fc7accd8e6f1547646d3d8026ce36648e2d64596bee2153a899",
+      "type": "SUPPORTED_BY",
+      "source_id": "symptom:defect-size-6-cms",
+      "source_label": "Symptom",
+      "target_id": "clinicalchunk:a6348d25ea7112079541847a",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_ventral-hernia_9cbf6a35",
+      "guideline_title": "Ventral Hernia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_ventral-hernia_9cbf6a35",
+        "guideline_title": "Ventral Hernia",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "•  defect size <6 cms"
+      },
+      "source_text": "•  defect size <6 cms"
+    },
+    {
+      "id": "0d1bfd07a398cd10ec247b9d8b2ffaf459b7e598cc0ffb11ea36edc75dc71281",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:a6348d25ea7112079541847a",
+      "source_label": "ClinicalChunk",
+      "target_id": "symptom:defect-size-6-cms",
+      "target_label": "Symptom",
+      "document_id": "ICMR_STW_ventral-hernia_9cbf6a35",
+      "guideline_title": "Ventral Hernia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_ventral-hernia_9cbf6a35",
+        "guideline_title": "Ventral Hernia",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "•  defect size <6 cms"
+      },
+      "source_text": "•  defect size <6 cms"
+    },
+    {
+      "id": "228416537b0a074c664a0e7d29b487a70c55b6f7695ed633b6dd48d80e1cba81",
+      "type": "HAS_SYMPTOM",
+      "source_id": "disease:incisional-ventral-hernia",
+      "source_label": "Disease",
+      "target_id": "symptom:defect-size-6-cms",
+      "target_label": "Symptom",
+      "document_id": "ICMR_STW_ventral-hernia_9cbf6a35",
+      "guideline_title": "Ventral Hernia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_ventral-hernia_9cbf6a35",
+        "guideline_title": "Ventral Hernia",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "•  defect size <6 cms"
+      },
+      "source_text": "•  defect size <6 cms"
+    },
+    {
+      "id": "b68f1d1b7de37d713ab7576289d1e57801585d1323a017290becc2c62adf54dc",
+      "type": "SUPPORTED_BY",
+      "source_id": "symptom:absence-of-skin",
+      "source_label": "Symptom",
+      "target_id": "clinicalchunk:a6348d25ea7112079541847a",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_ventral-hernia_9cbf6a35",
+      "guideline_title": "Ventral Hernia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_ventral-hernia_9cbf6a35",
+        "guideline_title": "Ventral Hernia",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "•  absence of skin"
+      },
+      "source_text": "•  absence of skin"
+    },
+    {
+      "id": "3a822215fd75e6b591a9de377eefadb3f6a2168fb6eec5668a6042b2e8679332",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:a6348d25ea7112079541847a",
+      "source_label": "ClinicalChunk",
+      "target_id": "symptom:absence-of-skin",
+      "target_label": "Symptom",
+      "document_id": "ICMR_STW_ventral-hernia_9cbf6a35",
+      "guideline_title": "Ventral Hernia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_ventral-hernia_9cbf6a35",
+        "guideline_title": "Ventral Hernia",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "•  absence of skin"
+      },
+      "source_text": "•  absence of skin"
+    },
+    {
+      "id": "1c4c8617f64d14897d321f4e39ec85c2fa552490193350066f4c783b57a961a9",
+      "type": "HAS_SYMPTOM",
+      "source_id": "disease:incisional-ventral-hernia",
+      "source_label": "Disease",
+      "target_id": "symptom:absence-of-skin",
+      "target_label": "Symptom",
+      "document_id": "ICMR_STW_ventral-hernia_9cbf6a35",
+      "guideline_title": "Ventral Hernia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_ventral-hernia_9cbf6a35",
+        "guideline_title": "Ventral Hernia",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "•  absence of skin"
+      },
+      "source_text": "•  absence of skin"
+    },
+    {
+      "id": "9614847f40757d45ab7c32f4e0d46b135fe2164c355957179fba7026e3f3d452",
+      "type": "SUPPORTED_BY",
+      "source_id": "clinicalfinding:hypertension",
+      "source_label": "ClinicalFinding",
+      "target_id": "clinicalchunk:79ae4700605aaa5f829f6fb3",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_ventral-hernia_9cbf6a35",
+      "guideline_title": "Ventral Hernia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_ventral-hernia_9cbf6a35",
+        "guideline_title": "Ventral Hernia",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Exceptions: untreated ascites especially with portal hypertension, severe comorbidities precluding safe surgery, large hernias where"
+      },
+      "source_text": "Exceptions: untreated ascites especially with portal hypertension, severe comorbidities precluding safe surgery, large hernias where"
+    },
+    {
+      "id": "ad74e5ec84fc130eb6c9d91d79a3a48756d0b35e00e3c4364b8626c7c8aa82b2",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:79ae4700605aaa5f829f6fb3",
+      "source_label": "ClinicalChunk",
+      "target_id": "clinicalfinding:hypertension",
+      "target_label": "ClinicalFinding",
+      "document_id": "ICMR_STW_ventral-hernia_9cbf6a35",
+      "guideline_title": "Ventral Hernia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_ventral-hernia_9cbf6a35",
+        "guideline_title": "Ventral Hernia",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Exceptions: untreated ascites especially with portal hypertension, severe comorbidities precluding safe surgery, large hernias where"
+      },
+      "source_text": "Exceptions: untreated ascites especially with portal hypertension, severe comorbidities precluding safe surgery, large hernias where"
+    },
+    {
+      "id": "9391cba91bcdd5dd5f26d8635a1644056de5adb5b78bf4b77dac7a07cf72dbb1",
+      "type": "HAS_FINDING",
+      "source_id": "disease:incisional-ventral-hernia",
+      "source_label": "Disease",
+      "target_id": "clinicalfinding:hypertension",
+      "target_label": "ClinicalFinding",
+      "document_id": "ICMR_STW_ventral-hernia_9cbf6a35",
+      "guideline_title": "Ventral Hernia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_ventral-hernia_9cbf6a35",
+        "guideline_title": "Ventral Hernia",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Exceptions: untreated ascites especially with portal hypertension, severe comorbidities precluding safe surgery, large hernias where"
+      },
+      "source_text": "Exceptions: untreated ascites especially with portal hypertension, severe comorbidities precluding safe surgery, large hernias where"
+    },
+    {
+      "id": "7aca425696b7cd3b7a2f04fad78f90054afa396a3392b93d5239b4b399593c95",
+      "type": "SUPPORTED_BY",
+      "source_id": "disease:hypertension",
+      "source_label": "Disease",
+      "target_id": "clinicalchunk:79ae4700605aaa5f829f6fb3",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_ventral-hernia_9cbf6a35",
+      "guideline_title": "Ventral Hernia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_ventral-hernia_9cbf6a35",
+        "guideline_title": "Ventral Hernia",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Exceptions: untreated ascites especially with portal hypertension, severe comorbidities precluding safe surgery, large hernias where"
+      },
+      "source_text": "Exceptions: untreated ascites especially with portal hypertension, severe comorbidities precluding safe surgery, large hernias where"
+    },
+    {
+      "id": "f566dab3571241c3777f73e2740ffa41647205fa6de97e3d027f4c9a2773dadd",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:79ae4700605aaa5f829f6fb3",
+      "source_label": "ClinicalChunk",
+      "target_id": "disease:hypertension",
+      "target_label": "Disease",
+      "document_id": "ICMR_STW_ventral-hernia_9cbf6a35",
+      "guideline_title": "Ventral Hernia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_ventral-hernia_9cbf6a35",
+        "guideline_title": "Ventral Hernia",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Exceptions: untreated ascites especially with portal hypertension, severe comorbidities precluding safe surgery, large hernias where"
+      },
+      "source_text": "Exceptions: untreated ascites especially with portal hypertension, severe comorbidities precluding safe surgery, large hernias where"
+    },
+    {
+      "id": "9933b49a1c8cf503d064d01c2fba097db8b466bed84d8fcb4f49169c34aaea3f",
+      "type": "SUPPORTED_BY",
+      "source_id": "symptom:fever",
+      "source_label": "Symptom",
+      "target_id": "clinicalchunk:9a2334516322d4219ef77b68",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_ventral-hernia_9cbf6a35",
+      "guideline_title": "Ventral Hernia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_ventral-hernia_9cbf6a35",
+        "guideline_title": "Ventral Hernia",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Severe local pain or generalized colicky pain or fever: generally sign of complications"
+      },
+      "source_text": "Severe local pain or generalized colicky pain or fever: generally sign of complications"
+    },
+    {
+      "id": "842983b05a8f460729780f6b355aa5d3c08dd2f32c35e23412a3d1bb96552eac",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:9a2334516322d4219ef77b68",
+      "source_label": "ClinicalChunk",
+      "target_id": "symptom:fever",
+      "target_label": "Symptom",
+      "document_id": "ICMR_STW_ventral-hernia_9cbf6a35",
+      "guideline_title": "Ventral Hernia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_ventral-hernia_9cbf6a35",
+        "guideline_title": "Ventral Hernia",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Severe local pain or generalized colicky pain or fever: generally sign of complications"
+      },
+      "source_text": "Severe local pain or generalized colicky pain or fever: generally sign of complications"
+    },
+    {
+      "id": "0443fa060643f6faa1cd23aef431992702ae79a912ca8eac660bc9993e76e117",
+      "type": "HAS_SYMPTOM",
+      "source_id": "disease:incisional-ventral-hernia",
+      "source_label": "Disease",
+      "target_id": "symptom:fever",
+      "target_label": "Symptom",
+      "document_id": "ICMR_STW_ventral-hernia_9cbf6a35",
+      "guideline_title": "Ventral Hernia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_ventral-hernia_9cbf6a35",
+        "guideline_title": "Ventral Hernia",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Severe local pain or generalized colicky pain or fever: generally sign of complications"
+      },
+      "source_text": "Severe local pain or generalized colicky pain or fever: generally sign of complications"
+    },
+    {
+      "id": "8f22f74f0bd7a6d87bffc33fe5cf44ee60e46d0944ab131ffb64188d812f5265",
+      "type": "SUPPORTED_BY",
+      "source_id": "symptom:abdominal-pain",
+      "source_label": "Symptom",
+      "target_id": "clinicalchunk:9a2334516322d4219ef77b68",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_ventral-hernia_9cbf6a35",
+      "guideline_title": "Ventral Hernia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_ventral-hernia_9cbf6a35",
+        "guideline_title": "Ventral Hernia",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Colicky abdominal pain and irreducible hernia: intestinal obstruction. Immediate surgery for relief of obstruction. Hernia repair"
+      },
+      "source_text": "Colicky abdominal pain and irreducible hernia: intestinal obstruction. Immediate surgery for relief of obstruction. Hernia repair"
+    },
+    {
+      "id": "4bd50705ba6dc41177ebace15609439286a06ddba021d73b2548f91cc0ab1471",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:9a2334516322d4219ef77b68",
+      "source_label": "ClinicalChunk",
+      "target_id": "symptom:abdominal-pain",
+      "target_label": "Symptom",
+      "document_id": "ICMR_STW_ventral-hernia_9cbf6a35",
+      "guideline_title": "Ventral Hernia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_ventral-hernia_9cbf6a35",
+        "guideline_title": "Ventral Hernia",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Colicky abdominal pain and irreducible hernia: intestinal obstruction. Immediate surgery for relief of obstruction. Hernia repair"
+      },
+      "source_text": "Colicky abdominal pain and irreducible hernia: intestinal obstruction. Immediate surgery for relief of obstruction. Hernia repair"
+    },
+    {
+      "id": "7e857834a0fce7618be310b41c7f1e7830079f4ae4a1a3ad4b1e583b02af14a5",
+      "type": "HAS_SYMPTOM",
+      "source_id": "disease:incisional-ventral-hernia",
+      "source_label": "Disease",
+      "target_id": "symptom:abdominal-pain",
+      "target_label": "Symptom",
+      "document_id": "ICMR_STW_ventral-hernia_9cbf6a35",
+      "guideline_title": "Ventral Hernia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_ventral-hernia_9cbf6a35",
+        "guideline_title": "Ventral Hernia",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Colicky abdominal pain and irreducible hernia: intestinal obstruction. Immediate surgery for relief of obstruction. Hernia repair"
+      },
+      "source_text": "Colicky abdominal pain and irreducible hernia: intestinal obstruction. Immediate surgery for relief of obstruction. Hernia repair"
+    },
+    {
+      "id": "386568a8bb51567f4ce21d51a60aad5049d21b06fa0db31cf26d3cb010b5598b",
+      "type": "SUPPORTED_BY",
+      "source_id": "diagnostictest:computed-tomography",
+      "source_label": "DiagnosticTest",
+      "target_id": "clinicalchunk:2e40e98a78fe5365d52898f4",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_ventral-hernia_9cbf6a35",
+      "guideline_title": "Ventral Hernia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_ventral-hernia_9cbf6a35",
+        "guideline_title": "Ventral Hernia",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "USG/ CT scan"
+      },
+      "source_text": "USG/ CT scan"
+    },
+    {
+      "id": "8941434095709d4e03b88374daa6596016dd59a24f7bac6d55f41ce2e110f32c",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:2e40e98a78fe5365d52898f4",
+      "source_label": "ClinicalChunk",
+      "target_id": "diagnostictest:computed-tomography",
+      "target_label": "DiagnosticTest",
+      "document_id": "ICMR_STW_ventral-hernia_9cbf6a35",
+      "guideline_title": "Ventral Hernia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_ventral-hernia_9cbf6a35",
+        "guideline_title": "Ventral Hernia",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "USG/ CT scan"
+      },
+      "source_text": "USG/ CT scan"
+    },
+    {
+      "id": "5acf2ffc48d83cc3d2ba053034375f7e7d40c64240429f81392174d1a20bb347",
+      "type": "REQUIRES_TEST",
+      "source_id": "disease:incisional-ventral-hernia",
+      "source_label": "Disease",
+      "target_id": "diagnostictest:computed-tomography",
+      "target_label": "DiagnosticTest",
+      "document_id": "ICMR_STW_ventral-hernia_9cbf6a35",
+      "guideline_title": "Ventral Hernia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_ventral-hernia_9cbf6a35",
+        "guideline_title": "Ventral Hernia",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "USG/ CT scan"
+      },
+      "source_text": "USG/ CT scan"
+    },
+    {
+      "id": "09c9eba27003b30b073fab7955680d111cd1da46b980bfd09b82a1913f1ce25e",
+      "type": "SUPPORTED_BY",
+      "source_id": "redflag:choice-of-repair",
+      "source_label": "RedFlag",
+      "target_id": "clinicalchunk:9a2334516322d4219ef77b68",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_ventral-hernia_9cbf6a35",
+      "guideline_title": "Ventral Hernia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_ventral-hernia_9cbf6a35",
+        "guideline_title": "Ventral Hernia",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "CHOICE OF REPAIR"
+      },
+      "source_text": "CHOICE OF REPAIR"
+    },
+    {
+      "id": "1e211ae0cb148e0a272e1fb2186f4c32185aac2ec510064fe8e96724f6f763cf",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:9a2334516322d4219ef77b68",
+      "source_label": "ClinicalChunk",
+      "target_id": "redflag:choice-of-repair",
+      "target_label": "RedFlag",
+      "document_id": "ICMR_STW_ventral-hernia_9cbf6a35",
+      "guideline_title": "Ventral Hernia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_ventral-hernia_9cbf6a35",
+        "guideline_title": "Ventral Hernia",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "CHOICE OF REPAIR"
+      },
+      "source_text": "CHOICE OF REPAIR"
+    },
+    {
+      "id": "7bfa9df354d6d71969ba119c53dd722d89d931f6284d4d00d593974ffec859e6",
+      "type": "HAS_RED_FLAG",
+      "source_id": "disease:incisional-ventral-hernia",
+      "source_label": "Disease",
+      "target_id": "redflag:choice-of-repair",
+      "target_label": "RedFlag",
+      "document_id": "ICMR_STW_ventral-hernia_9cbf6a35",
+      "guideline_title": "Ventral Hernia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_ventral-hernia_9cbf6a35",
+        "guideline_title": "Ventral Hernia",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "CHOICE OF REPAIR"
+      },
+      "source_text": "CHOICE OF REPAIR"
+    },
+    {
+      "id": "5969db94e85e48c1b5db9c8a336bed84f6671e05a760bc03b3d57b731a002d9b",
+      "type": "SUPPORTED_BY",
+      "source_id": "redflag:defect-size",
+      "source_label": "RedFlag",
+      "target_id": "clinicalchunk:a6348d25ea7112079541847a",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_ventral-hernia_9cbf6a35",
+      "guideline_title": "Ventral Hernia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_ventral-hernia_9cbf6a35",
+        "guideline_title": "Ventral Hernia",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "DEFECT SIZE | PROCEDURE"
+      },
+      "source_text": "DEFECT SIZE | PROCEDURE"
+    },
+    {
+      "id": "3cbee291342e113efcccc17a4acd897fef9f6ad63c6696b1f783c50dd2b493e0",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:a6348d25ea7112079541847a",
+      "source_label": "ClinicalChunk",
+      "target_id": "redflag:defect-size",
+      "target_label": "RedFlag",
+      "document_id": "ICMR_STW_ventral-hernia_9cbf6a35",
+      "guideline_title": "Ventral Hernia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_ventral-hernia_9cbf6a35",
+        "guideline_title": "Ventral Hernia",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "DEFECT SIZE | PROCEDURE"
+      },
+      "source_text": "DEFECT SIZE | PROCEDURE"
+    },
+    {
+      "id": "528af55431561ac871b24497b8ad39434f0eff1a2123363bd0dae664d8512ee9",
+      "type": "HAS_RED_FLAG",
+      "source_id": "disease:incisional-ventral-hernia",
+      "source_label": "Disease",
+      "target_id": "redflag:defect-size",
+      "target_label": "RedFlag",
+      "document_id": "ICMR_STW_ventral-hernia_9cbf6a35",
+      "guideline_title": "Ventral Hernia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_ventral-hernia_9cbf6a35",
+        "guideline_title": "Ventral Hernia",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "DEFECT SIZE | PROCEDURE"
+      },
+      "source_text": "DEFECT SIZE | PROCEDURE"
+    },
+    {
+      "id": "111f0de8ead49f96f55a6b84c31e6332e7586d4af2b669cf855bebf2061509d2",
+      "type": "SUPPORTED_BY",
+      "source_id": "redflag:2cm",
+      "source_label": "RedFlag",
+      "target_id": "clinicalchunk:a6348d25ea7112079541847a",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_ventral-hernia_9cbf6a35",
+      "guideline_title": "Ventral Hernia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_ventral-hernia_9cbf6a35",
+        "guideline_title": "Ventral Hernia",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "< 2cm | Anatomical repair, IPOM (Open Intraperitoneal onlay mesh)"
+      },
+      "source_text": "< 2cm | Anatomical repair, IPOM (Open Intraperitoneal onlay mesh)"
+    },
+    {
+      "id": "74930c6459711a04a6b32989c6d53c0a39fc18c9bf902379f1515966f5a428a8",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:a6348d25ea7112079541847a",
+      "source_label": "ClinicalChunk",
+      "target_id": "redflag:2cm",
+      "target_label": "RedFlag",
+      "document_id": "ICMR_STW_ventral-hernia_9cbf6a35",
+      "guideline_title": "Ventral Hernia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_ventral-hernia_9cbf6a35",
+        "guideline_title": "Ventral Hernia",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "< 2cm | Anatomical repair, IPOM (Open Intraperitoneal onlay mesh)"
+      },
+      "source_text": "< 2cm | Anatomical repair, IPOM (Open Intraperitoneal onlay mesh)"
+    },
+    {
+      "id": "27bd40d3776595e9f0cf9c913c677e2cc39508d3b31e1a1d3afc8bad666edff2",
+      "type": "HAS_RED_FLAG",
+      "source_id": "disease:incisional-ventral-hernia",
+      "source_label": "Disease",
+      "target_id": "redflag:2cm",
+      "target_label": "RedFlag",
+      "document_id": "ICMR_STW_ventral-hernia_9cbf6a35",
+      "guideline_title": "Ventral Hernia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_ventral-hernia_9cbf6a35",
+        "guideline_title": "Ventral Hernia",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "< 2cm | Anatomical repair, IPOM (Open Intraperitoneal onlay mesh)"
+      },
+      "source_text": "< 2cm | Anatomical repair, IPOM (Open Intraperitoneal onlay mesh)"
+    },
+    {
+      "id": "6752e2f4510e12c9067dac21f7698b9e76976c39f19687f31d1b6371445dbaca",
+      "type": "SUPPORTED_BY",
+      "source_id": "redflag:2-4-cm",
+      "source_label": "RedFlag",
+      "target_id": "clinicalchunk:a6348d25ea7112079541847a",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_ventral-hernia_9cbf6a35",
+      "guideline_title": "Ventral Hernia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_ventral-hernia_9cbf6a35",
+        "guideline_title": "Ventral Hernia",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "2-4 cm | IPOM, open sublay repair, onlay repair"
+      },
+      "source_text": "2-4 cm | IPOM, open sublay repair, onlay repair"
+    },
+    {
+      "id": "d58212a74395633188159483ea0dd65d23cea13b954a714619585dc89c392220",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:a6348d25ea7112079541847a",
+      "source_label": "ClinicalChunk",
+      "target_id": "redflag:2-4-cm",
+      "target_label": "RedFlag",
+      "document_id": "ICMR_STW_ventral-hernia_9cbf6a35",
+      "guideline_title": "Ventral Hernia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_ventral-hernia_9cbf6a35",
+        "guideline_title": "Ventral Hernia",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "2-4 cm | IPOM, open sublay repair, onlay repair"
+      },
+      "source_text": "2-4 cm | IPOM, open sublay repair, onlay repair"
+    },
+    {
+      "id": "f79e529231e47ccc854c9fb9af8a4931146e22db3c5969ed48ace652b62bc828",
+      "type": "HAS_RED_FLAG",
+      "source_id": "disease:incisional-ventral-hernia",
+      "source_label": "Disease",
+      "target_id": "redflag:2-4-cm",
+      "target_label": "RedFlag",
+      "document_id": "ICMR_STW_ventral-hernia_9cbf6a35",
+      "guideline_title": "Ventral Hernia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_ventral-hernia_9cbf6a35",
+        "guideline_title": "Ventral Hernia",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "2-4 cm | IPOM, open sublay repair, onlay repair"
+      },
+      "source_text": "2-4 cm | IPOM, open sublay repair, onlay repair"
+    },
+    {
+      "id": "e27d9c2d58dc43c92d29a678446341737814dc198fce1e34eba8b0411c9c5870",
+      "type": "SUPPORTED_BY",
+      "source_id": "redflag:4-8-cm",
+      "source_label": "RedFlag",
+      "target_id": "clinicalchunk:a6348d25ea7112079541847a",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_ventral-hernia_9cbf6a35",
+      "guideline_title": "Ventral Hernia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_ventral-hernia_9cbf6a35",
+        "guideline_title": "Ventral Hernia",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "4-8 cm | IPOM plus, open sublay repair, pnlay repair"
+      },
+      "source_text": "4-8 cm | IPOM plus, open sublay repair, pnlay repair"
+    },
+    {
+      "id": "4cba0411673b8f29a8ab17cee5bb8f4e15d30b7604c17acb50bfb5eeda8c8160",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:a6348d25ea7112079541847a",
+      "source_label": "ClinicalChunk",
+      "target_id": "redflag:4-8-cm",
+      "target_label": "RedFlag",
+      "document_id": "ICMR_STW_ventral-hernia_9cbf6a35",
+      "guideline_title": "Ventral Hernia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_ventral-hernia_9cbf6a35",
+        "guideline_title": "Ventral Hernia",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "4-8 cm | IPOM plus, open sublay repair, pnlay repair"
+      },
+      "source_text": "4-8 cm | IPOM plus, open sublay repair, pnlay repair"
+    },
+    {
+      "id": "601d0dc3a03870934ef75d9645d582ff604a5e6c63d42d43b8057a07508c5c28",
+      "type": "HAS_RED_FLAG",
+      "source_id": "disease:incisional-ventral-hernia",
+      "source_label": "Disease",
+      "target_id": "redflag:4-8-cm",
+      "target_label": "RedFlag",
+      "document_id": "ICMR_STW_ventral-hernia_9cbf6a35",
+      "guideline_title": "Ventral Hernia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_ventral-hernia_9cbf6a35",
+        "guideline_title": "Ventral Hernia",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "4-8 cm | IPOM plus, open sublay repair, pnlay repair"
+      },
+      "source_text": "4-8 cm | IPOM plus, open sublay repair, pnlay repair"
+    },
+    {
+      "id": "3ea14900d8e33ec104ddb48c7f22c5e09792ee759af1671df648a949cc56d75f",
+      "type": "SUPPORTED_BY",
+      "source_id": "redflag:more-than-8-cm",
+      "source_label": "RedFlag",
+      "target_id": "clinicalchunk:a6348d25ea7112079541847a",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_ventral-hernia_9cbf6a35",
+      "guideline_title": "Ventral Hernia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_ventral-hernia_9cbf6a35",
+        "guideline_title": "Ventral Hernia",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "More than 8 cm | Component separation will be required. Can be anterior componen separation or posterior component separation, depending on availab expertise. Botox can be used as an adjunct in case of loss of domai"
+      },
+      "source_text": "More than 8 cm | Component separation will be required. Can be anterior componen separation or posterior component separation, depending on availab expertise. Botox can be used as an adjunct in case of loss of domai"
+    },
+    {
+      "id": "5bc224f6a71b394ba7ac1225db7684520c58c5932a19dad62b45ce708a5b2ea9",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:a6348d25ea7112079541847a",
+      "source_label": "ClinicalChunk",
+      "target_id": "redflag:more-than-8-cm",
+      "target_label": "RedFlag",
+      "document_id": "ICMR_STW_ventral-hernia_9cbf6a35",
+      "guideline_title": "Ventral Hernia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_ventral-hernia_9cbf6a35",
+        "guideline_title": "Ventral Hernia",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "More than 8 cm | Component separation will be required. Can be anterior componen separation or posterior component separation, depending on availab expertise. Botox can be used as an adjunct in case of loss of domai"
+      },
+      "source_text": "More than 8 cm | Component separation will be required. Can be anterior componen separation or posterior component separation, depending on availab expertise. Botox can be used as an adjunct in case of loss of domai"
+    },
+    {
+      "id": "8c4c46a09e4033b51c75dc30874a150bbc277168a24a37289b06f39930a9f52f",
+      "type": "HAS_RED_FLAG",
+      "source_id": "disease:incisional-ventral-hernia",
+      "source_label": "Disease",
+      "target_id": "redflag:more-than-8-cm",
+      "target_label": "RedFlag",
+      "document_id": "ICMR_STW_ventral-hernia_9cbf6a35",
+      "guideline_title": "Ventral Hernia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_ventral-hernia_9cbf6a35",
+        "guideline_title": "Ventral Hernia",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "More than 8 cm | Component separation will be required. Can be anterior componen separation or posterior component separation, depending on availab expertise. Botox can be used as an adjunct in case of loss of domai"
+      },
+      "source_text": "More than 8 cm | Component separation will be required. Can be anterior componen separation or posterior component separation, depending on availab expertise. Botox can be used as an adjunct in case of loss of domai"
+    },
+    {
+      "id": "cd19390af83e8139283b46fb1187683670cba490780c57007140e035149b75ad",
+      "type": "SUPPORTED_BY",
+      "source_id": "redflag:subxiphoid-hernias",
+      "source_label": "RedFlag",
+      "target_id": "clinicalchunk:a6348d25ea7112079541847a",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_ventral-hernia_9cbf6a35",
+      "guideline_title": "Ventral Hernia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_ventral-hernia_9cbf6a35",
+        "guideline_title": "Ventral Hernia",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Subxiphoid hernias | Mesh overlap will extend below diaphragm in case of IPOM or extraperitoneal repairs"
+      },
+      "source_text": "Subxiphoid hernias | Mesh overlap will extend below diaphragm in case of IPOM or extraperitoneal repairs"
+    },
+    {
+      "id": "7912080e1079b69fe4c3838ac2644f9cc2126258eb81f22a3b1e67ca66ceb091",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:a6348d25ea7112079541847a",
+      "source_label": "ClinicalChunk",
+      "target_id": "redflag:subxiphoid-hernias",
+      "target_label": "RedFlag",
+      "document_id": "ICMR_STW_ventral-hernia_9cbf6a35",
+      "guideline_title": "Ventral Hernia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_ventral-hernia_9cbf6a35",
+        "guideline_title": "Ventral Hernia",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Subxiphoid hernias | Mesh overlap will extend below diaphragm in case of IPOM or extraperitoneal repairs"
+      },
+      "source_text": "Subxiphoid hernias | Mesh overlap will extend below diaphragm in case of IPOM or extraperitoneal repairs"
+    },
+    {
+      "id": "f3208c291a8c95082e6d91387cd31bbe6fa15dc30eac40e4050a535ebba2c7c1",
+      "type": "HAS_RED_FLAG",
+      "source_id": "disease:incisional-ventral-hernia",
+      "source_label": "Disease",
+      "target_id": "redflag:subxiphoid-hernias",
+      "target_label": "RedFlag",
+      "document_id": "ICMR_STW_ventral-hernia_9cbf6a35",
+      "guideline_title": "Ventral Hernia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_ventral-hernia_9cbf6a35",
+        "guideline_title": "Ventral Hernia",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Subxiphoid hernias | Mesh overlap will extend below diaphragm in case of IPOM or extraperitoneal repairs"
+      },
+      "source_text": "Subxiphoid hernias | Mesh overlap will extend below diaphragm in case of IPOM or extraperitoneal repairs"
+    },
+    {
+      "id": "ebad88514091d88b867b91b125007705bc95f04b1e3bfbed50cc29353022fc8f",
+      "type": "SUPPORTED_BY",
+      "source_id": "redflag:suprapubic-hernias",
+      "source_label": "RedFlag",
+      "target_id": "clinicalchunk:a6348d25ea7112079541847a",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_ventral-hernia_9cbf6a35",
+      "guideline_title": "Ventral Hernia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_ventral-hernia_9cbf6a35",
+        "guideline_title": "Ventral Hernia",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Suprapubic hernias | Mesh should extend behind pubic bones in case of extraperitoneal re IPOM should be done after dividing peritoneum so that lower end mesh is in retropubic space"
+      },
+      "source_text": "Suprapubic hernias | Mesh should extend behind pubic bones in case of extraperitoneal re IPOM should be done after dividing peritoneum so that lower end mesh is in retropubic space"
+    },
+    {
+      "id": "5bdb72e87f4dca7e25cc4c139e78a8810109defc4f7bc917c965a421ec06aa77",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:a6348d25ea7112079541847a",
+      "source_label": "ClinicalChunk",
+      "target_id": "redflag:suprapubic-hernias",
+      "target_label": "RedFlag",
+      "document_id": "ICMR_STW_ventral-hernia_9cbf6a35",
+      "guideline_title": "Ventral Hernia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_ventral-hernia_9cbf6a35",
+        "guideline_title": "Ventral Hernia",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Suprapubic hernias | Mesh should extend behind pubic bones in case of extraperitoneal re IPOM should be done after dividing peritoneum so that lower end mesh is in retropubic space"
+      },
+      "source_text": "Suprapubic hernias | Mesh should extend behind pubic bones in case of extraperitoneal re IPOM should be done after dividing peritoneum so that lower end mesh is in retropubic space"
+    },
+    {
+      "id": "8c2e45ad5f8f1a10c2d645d4c050509c678a0aa9343e35876fdf6a0c165055a1",
+      "type": "HAS_RED_FLAG",
+      "source_id": "disease:incisional-ventral-hernia",
+      "source_label": "Disease",
+      "target_id": "redflag:suprapubic-hernias",
+      "target_label": "RedFlag",
+      "document_id": "ICMR_STW_ventral-hernia_9cbf6a35",
+      "guideline_title": "Ventral Hernia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_ventral-hernia_9cbf6a35",
+        "guideline_title": "Ventral Hernia",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Suprapubic hernias | Mesh should extend behind pubic bones in case of extraperitoneal re IPOM should be done after dividing peritoneum so that lower end mesh is in retropubic space"
+      },
+      "source_text": "Suprapubic hernias | Mesh should extend behind pubic bones in case of extraperitoneal re IPOM should be done after dividing peritoneum so that lower end mesh is in retropubic space"
+    },
+    {
+      "id": "fbeb4e49697b41c174a6520d5af5125ddd5bb6631d24f1b82fc0b6217cfe42cf",
+      "type": "SUPPORTED_BY",
+      "source_id": "redflag:parastomal-hernia",
+      "source_label": "RedFlag",
+      "target_id": "clinicalchunk:a6348d25ea7112079541847a",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_ventral-hernia_9cbf6a35",
+      "guideline_title": "Ventral Hernia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_ventral-hernia_9cbf6a35",
+        "guideline_title": "Ventral Hernia",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Parastomal hernia | If stoma can be closed, then perform delayed repair, In case of permanent stoma, a ‘Sugarbaker’ technique is generally advi"
+      },
+      "source_text": "Parastomal hernia | If stoma can be closed, then perform delayed repair, In case of permanent stoma, a ‘Sugarbaker’ technique is generally advi"
+    },
+    {
+      "id": "9ae1b001f40a60a1d127a3f1c73d2eca438dcd3c2ecb48528521733c1844cf14",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:a6348d25ea7112079541847a",
+      "source_label": "ClinicalChunk",
+      "target_id": "redflag:parastomal-hernia",
+      "target_label": "RedFlag",
+      "document_id": "ICMR_STW_ventral-hernia_9cbf6a35",
+      "guideline_title": "Ventral Hernia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_ventral-hernia_9cbf6a35",
+        "guideline_title": "Ventral Hernia",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Parastomal hernia | If stoma can be closed, then perform delayed repair, In case of permanent stoma, a ‘Sugarbaker’ technique is generally advi"
+      },
+      "source_text": "Parastomal hernia | If stoma can be closed, then perform delayed repair, In case of permanent stoma, a ‘Sugarbaker’ technique is generally advi"
+    },
+    {
+      "id": "cfc4d0a26e894b7101757c8ff83d22db5cd59087ea8e7c052c61e757ef13a80e",
+      "type": "HAS_RED_FLAG",
+      "source_id": "disease:incisional-ventral-hernia",
+      "source_label": "Disease",
+      "target_id": "redflag:parastomal-hernia",
+      "target_label": "RedFlag",
+      "document_id": "ICMR_STW_ventral-hernia_9cbf6a35",
+      "guideline_title": "Ventral Hernia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_ventral-hernia_9cbf6a35",
+        "guideline_title": "Ventral Hernia",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Parastomal hernia | If stoma can be closed, then perform delayed repair, In case of permanent stoma, a ‘Sugarbaker’ technique is generally advi"
+      },
+      "source_text": "Parastomal hernia | If stoma can be closed, then perform delayed repair, In case of permanent stoma, a ‘Sugarbaker’ technique is generally advi"
+    },
+    {
+      "id": "55a9126804c5079809e0a8551c94fecd304b06599835ec6df311a47d3e0401e4",
+      "type": "SUPPORTED_BY",
+      "source_id": "referralcriteria:refer-to-higher-centre",
+      "source_label": "ReferralCriteria",
+      "target_id": "clinicalchunk:a6348d25ea7112079541847a",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_ventral-hernia_9cbf6a35",
+      "guideline_title": "Ventral Hernia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_ventral-hernia_9cbf6a35",
+        "guideline_title": "Ventral Hernia",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Refer to higher centre"
+      },
+      "source_text": "Refer to higher centre"
+    },
+    {
+      "id": "ddffa03dec4b52300a03e1796e47a09161e72f4c8dfb7d988247919f4c21786c",
+      "type": "REFER_IF",
+      "source_id": "disease:incisional-ventral-hernia",
+      "source_label": "Disease",
+      "target_id": "referralcriteria:refer-to-higher-centre",
+      "target_label": "ReferralCriteria",
+      "document_id": "ICMR_STW_ventral-hernia_9cbf6a35",
+      "guideline_title": "Ventral Hernia",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_ventral-hernia_9cbf6a35",
+        "guideline_title": "Ventral Hernia",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Refer to higher centre"
+      },
+      "source_text": "Refer to higher centre"
+    }
+  ]
+}

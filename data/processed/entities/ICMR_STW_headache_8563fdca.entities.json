@@ -1,0 +1,3371 @@
+{
+  "document_id": "ICMR_STW_headache_8563fdca",
+  "guideline_title": "Headache",
+  "source_checksum": "4c390a218df0dd29782444a37441647a392015e50e001c5234d2430ba3ec2dcc",
+  "extraction_method": "rule_nlp_extracted",
+  "node_count": 49,
+  "relationship_count": 104,
+  "nodes": [
+    {
+      "id": "guideline:headache",
+      "label": "Guideline",
+      "name": "Headache",
+      "document_id": "ICMR_STW_headache_8563fdca",
+      "guideline_title": "Headache",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_headache_8563fdca",
+          "guideline_title": "Headache",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Headache"
+        }
+      ],
+      "properties": {
+        "source_url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1725952344_neurology_headache.pdf",
+        "original_filename": "ICMR_STW_headache_8563fdca.pdf",
+        "specialty": "Neurology"
+      }
+    },
+    {
+      "id": "organization:indian-council-of-medical-research",
+      "label": "Organization",
+      "name": "Indian Council of Medical Research",
+      "document_id": "ICMR_STW_headache_8563fdca",
+      "guideline_title": "Headache",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_headache_8563fdca",
+          "guideline_title": "Headache",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "© Indian Council of Medical Research and Department of Health Research, Ministry of Health & Family Welfare, Government of India."
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "organization:department-of-health-research",
+      "label": "Organization",
+      "name": "Department of Health Research",
+      "document_id": "ICMR_STW_headache_8563fdca",
+      "guideline_title": "Headache",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_headache_8563fdca",
+          "guideline_title": "Headache",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Department of Health Research"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "disease:headache",
+      "label": "Disease",
+      "name": "HEADACHE",
+      "document_id": "ICMR_STW_headache_8563fdca",
+      "guideline_title": "Headache",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_headache_8563fdca",
+          "guideline_title": "Headache",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "HEADACHE"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "workflow:headache",
+      "label": "Workflow",
+      "name": "HEADACHE",
+      "document_id": "ICMR_STW_headache_8563fdca",
+      "guideline_title": "Headache",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_headache_8563fdca",
+          "guideline_title": "Headache",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "HEADACHE"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "section:headache-referral-criteria",
+      "label": "Section",
+      "name": "HEADACHE — Referral Criteria",
+      "document_id": "ICMR_STW_headache_8563fdca",
+      "guideline_title": "Headache",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_headache_8563fdca",
+          "guideline_title": "Headache",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "REASONS FOR REFERRAL"
+        }
+      ],
+      "properties": {
+        "section_type": "Referral Criteria"
+      }
+    },
+    {
+      "id": "section:headache-symptoms",
+      "label": "Section",
+      "name": "HEADACHE — Symptoms",
+      "document_id": "ICMR_STW_headache_8563fdca",
+      "guideline_title": "Headache",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_headache_8563fdca",
+          "guideline_title": "Headache",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "symptoms"
+        }
+      ],
+      "properties": {
+        "section_type": "Symptoms"
+      }
+    },
+    {
+      "id": "section:headache-tertiary-care",
+      "label": "Section",
+      "name": "HEADACHE — Tertiary Care",
+      "document_id": "ICMR_STW_headache_8563fdca",
+      "guideline_title": "Headache",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_headache_8563fdca",
+          "guideline_title": "Headache",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "tertiary care"
+        }
+      ],
+      "properties": {
+        "section_type": "Tertiary Care"
+      }
+    },
+    {
+      "id": "section:headache-management",
+      "label": "Section",
+      "name": "HEADACHE — Management",
+      "document_id": "ICMR_STW_headache_8563fdca",
+      "guideline_title": "Headache",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_headache_8563fdca",
+          "guideline_title": "Headache",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Management"
+        }
+      ],
+      "properties": {
+        "section_type": "Management"
+      }
+    },
+    {
+      "id": "section:headache-red-flags",
+      "label": "Section",
+      "name": "HEADACHE — Red Flags",
+      "document_id": "ICMR_STW_headache_8563fdca",
+      "guideline_title": "Headache",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_headache_8563fdca",
+          "guideline_title": "Headache",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "RED FLAG SIGNS"
+        }
+      ],
+      "properties": {
+        "section_type": "Red Flags"
+      }
+    },
+    {
+      "id": "clinicalchunk:e241716ba88ca6033b92f0f8",
+      "label": "ClinicalChunk",
+      "name": "TREATMENT OF MAJOR CATASTROPHIC HEADACHES AT TERTIARY CENTRE REFERENCES 1. Hainer BL, Matheson EM. Approach to acute headache in adults. American family physician. 2013 May 15;87(10). 2. https://www.uptodate.com/contents/evaluation-of-headache-in-adults ABBREVIATIONS CSF: Cerobrospinal Fluid, UFH: Unfractionated Heparin, LMWH: Low Molecular Weight Heparin KEEP A HIGH THRESHOLD FOR INVASIVE PROCEDURES REASONS FOR REFERRAL • Non responding headaches • Headaches with danger signs should be immediately referred and investigated for potentially dangerous conditions FOLLOW UP OF HEADACHE PATIENTS Intra cerebral hemorrhage Seizures Cerebral venous sinus thrombosis Migraine CAUSES OF HEADACHE Good control of blood pressure Antiepileptic medications Follow up of anticoagulation Give prophylaxis for adequate duration of time and taper after remission TREATMENT OF HEADACHE Standard Treatment Workflo",
+      "document_id": "ICMR_STW_headache_8563fdca",
+      "guideline_title": "Headache",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_headache_8563fdca",
+          "guideline_title": "Headache",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "TREATMENT OF MAJOR CATASTROPHIC HEADACHES AT TERTIARY CENTRE REFERENCES 1. Hainer BL, Matheson EM. Approach to acute headache in adults. American family physician. 2013 May 15;87(10). 2. https://www.uptodate.com/contents/evaluation-of-headache-in-adults ABBREVIATIONS CSF: Cerobrospinal Fluid, UFH: Unfractionated Heparin, LMWH: Low Molecular Weight Heparin KEEP A HIGH THRESHOLD FOR INVASIVE PROCEDURES REASONS FOR REFERRAL • Non responding headaches • Headaches with danger signs should be immediat"
+        }
+      ],
+      "properties": {
+        "text": "TREATMENT OF MAJOR CATASTROPHIC HEADACHES AT TERTIARY CENTRE REFERENCES 1. Hainer BL, Matheson EM. Approach to acute headache in adults. American family physician. 2013 May 15;87(10). 2. https://www.uptodate.com/contents/evaluation-of-headache-in-adults ABBREVIATIONS CSF: Cerobrospinal Fluid, UFH: Unfractionated Heparin, LMWH: Low Molecular Weight Heparin KEEP A HIGH THRESHOLD FOR INVASIVE PROCEDURES REASONS FOR REFERRAL • Non responding headaches • Headaches with danger signs should be immediately referred and investigated for potentially dangerous conditions FOLLOW UP OF HEADACHE PATIENTS Intra cerebral hemorrhage Seizures Cerebral venous sinus thrombosis Migraine CAUSES OF HEADACHE Good control of blood pressure Antiepileptic medications Follow up of anticoagulation Give prophylaxis for adequate duration of time and taper after remission TREATMENT OF HEADACHE Standard Treatment Workﬂo",
+        "status": "extracted"
+      }
+    },
+    {
+      "id": "clinicalchunk:d874ec76aad7b0f2c12bce97",
+      "label": "ClinicalChunk",
+      "name": "w (STW) for the Management of HEADACHE ICD-10-G43-44 CONTINUOUS HEADACHES • Progressive headache of acute or subacute onset persisting more than 1 week • Possibilities: Cerebral Venous Thrombosis, Intra Cranial Space Occupying Lesion, Meningitis, Brain abscess • CT with CT Angiogram/ MRI with MR angiogram • Lumbar puncture • Refer to tertiary care centre Referred to higher centre Progressive headache MR venogram CEREBRAL VENOUS THROMBOSIS Intravenous UFH / subcutaneous heparin/LMWH Sudden Severe headache, First or Worst headache of life CT with CT Angiogram/ MRI with MR angiogram SUBARACHNOID HEMORRHAGE INTRACEREBRAL HEMORRHAGE Angiogram, clipping/ coiling of aneurysm (to prevent rebleed) Stroke unit admission and neurosurgery for cortical hemorrhages or large hemorrhage with herniation Progressive headache with seizure or focal deficit CT/MRI with contrast BRAIN TUMORS Surgery, radiation",
+      "document_id": "ICMR_STW_headache_8563fdca",
+      "guideline_title": "Headache",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_headache_8563fdca",
+          "guideline_title": "Headache",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "w (STW) for the Management of HEADACHE ICD-10-G43-44 CONTINUOUS HEADACHES • Progressive headache of acute or subacute onset persisting more than 1 week • Possibilities: Cerebral Venous Thrombosis, Intra Cranial Space Occupying Lesion, Meningitis, Brain abscess • CT with CT Angiogram/ MRI with MR angiogram • Lumbar puncture • Refer to tertiary care centre Referred to higher centre Progressive headache MR venogram CEREBRAL VENOUS THROMBOSIS Intravenous UFH / subcutaneous heparin/LMWH Sudden Severe"
+        }
+      ],
+      "properties": {
+        "text": "w (STW) for the Management of HEADACHE ICD-10-G43-44 CONTINUOUS HEADACHES • Progressive headache of acute or subacute onset persisting more than 1 week • Possibilities: Cerebral Venous Thrombosis, Intra Cranial Space Occupying Lesion, Meningitis, Brain abscess • CT with CT Angiogram/ MRI with MR angiogram • Lumbar puncture • Refer to tertiary care centre Referred to higher centre Progressive headache MR venogram CEREBRAL VENOUS THROMBOSIS Intravenous UFH / subcutaneous heparin/LMWH Sudden Severe headache, First or Worst headache of life CT with CT Angiogram/ MRI with MR angiogram SUBARACHNOID HEMORRHAGE INTRACEREBRAL HEMORRHAGE Angiogram, clipping/ coiling of aneurysm (to prevent rebleed) Stroke unit admission and neurosurgery for cortical hemorrhages or large hemorrhage with herniation Progressive headache with seizure or focal deﬁcit CT/MRI with contrast BRAIN TUMORS Surgery, radiation",
+        "status": "extracted"
+      }
+    },
+    {
+      "id": "clinicalchunk:3694d314a83f59dafc26fdcb",
+      "label": "ClinicalChunk",
+      "name": ", chemotherapy Headache with fever, personality change, altered sensorium, neck stifffness CT scan followed by CSF study MENINGIOENCEPHALITIS Antibiotics/ antivirals MIGRAINE Side alternating, associated visual aura, photo-phono phobia, nausea, relieved by sleep or analgesics ATYPICAL MIGRAINE Hemiplegia, visual impairment, vertigo Frequency > 2 /month - Start prophylaxis trial for 2 months • Propranolol 40 mg OD • Flunarizine 10 mg OD Acute management • Analgesics( Paracetamol 650 mg, or Indomethacin 50 mg) and • Antiemetics ( Prochlorperazine 10mg). Life style changes • Good sleep at least 6 hrs, food habit modification, avoiding triggers of migraine. Brain imaging if there are atypical symptoms Analgesics for pain Refer to higher centre with imaging facility • CT/ MRI with MR angiogram or CT angiogram if required • Migraine prophylaxis after ruling out stroke and other diseases Start A",
+      "document_id": "ICMR_STW_headache_8563fdca",
+      "guideline_title": "Headache",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_headache_8563fdca",
+          "guideline_title": "Headache",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": ", chemotherapy Headache with fever, personality change, altered sensorium, neck stifffness CT scan followed by CSF study MENINGIOENCEPHALITIS Antibiotics/ antivirals MIGRAINE Side alternating, associated visual aura, photo-phono phobia, nausea, relieved by sleep or analgesics ATYPICAL MIGRAINE Hemiplegia, visual impairment, vertigo Frequency > 2 /month - Start prophylaxis trial for 2 months • Propranolol 40 mg OD • Flunarizine 10 mg OD Acute management • Analgesics( Paracetamol 650 mg, or Indome"
+        }
+      ],
+      "properties": {
+        "text": ", chemotherapy Headache with fever, personality change, altered sensorium, neck stifffness CT scan followed by CSF study MENINGIOENCEPHALITIS Antibiotics/ antivirals MIGRAINE Side alternating, associated visual aura, photo-phono phobia, nausea, relieved by sleep or analgesics ATYPICAL MIGRAINE Hemiplegia, visual impairment, vertigo Frequency > 2 /month - Start prophylaxis trial for 2 months • Propranolol 40 mg OD • Flunarizine 10 mg OD Acute management • Analgesics( Paracetamol 650 mg, or Indomethacin 50 mg) and • Antiemetics ( Prochlorperazine 10mg). Life style changes • Good sleep at least 6 hrs, food habit modiﬁcation, avoiding triggers of migraine. Brain imaging if there are atypical symptoms Analgesics for pain Refer to higher centre with imaging facility • CT/ MRI with MR angiogram or CT angiogram if required • Migraine prophylaxis after ruling out stroke and other diseases Start A",
+        "status": "extracted"
+      }
+    },
+    {
+      "id": "clinicalchunk:967589acb17f967dbab7a974",
+      "label": "ClinicalChunk",
+      "name": "mitriptyline (10mg HS) and advice on lifestyle Brain imaging if atypical features exist CHRONIC TENSION HEADACHE Continuous bilateral headache for many years with significant insomnia and psychosomatic complaints. Indomethacin (25mg TID) for 7 days Refer to tertiary care centre TRIGEMINAL AUTONOMIC CEPHALGIAS Rapid onset peri orbital and temporal pain with autonomic features CLUSTER HEADACHE, PAROXYSMAL HEMICRANIAS, SHORT LASTING UNILATERAL NEURALGIFORM PAIN WITH CONJUNCTIVAL INJECTION AND TEARING SYNDOME (SUNCT) Refer to tertiary care centre Refer to tertiary care centre Type of Headache Management at PHC Management at district hospital TREATMENT FLOWCHART LEGEND/ INDEX/ KEY • Headache with fever, change in personality, mental status, level of consciousness • Fever, neck stiffness or meningism • New onset of severe headache in pregnancy or postpartum or while on hormone treatment • Rapid",
+      "document_id": "ICMR_STW_headache_8563fdca",
+      "guideline_title": "Headache",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_headache_8563fdca",
+          "guideline_title": "Headache",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "mitriptyline (10mg HS) and advice on lifestyle Brain imaging if atypical features exist CHRONIC TENSION HEADACHE Continuous bilateral headache for many years with signiﬁcant insomnia and psychosomatic complaints. Indomethacin (25mg TID) for 7 days Refer to tertiary care centre TRIGEMINAL AUTONOMIC CEPHALGIAS Rapid onset peri orbital and temporal pain with autonomic features CLUSTER HEADACHE, PAROXYSMAL HEMICRANIAS, SHORT LASTING UNILATERAL NEURALGIFORM PAIN WITH CONJUNCTIVAL INJECTION AND TEARIN"
+        }
+      ],
+      "properties": {
+        "text": "mitriptyline (10mg HS) and advice on lifestyle Brain imaging if atypical features exist CHRONIC TENSION HEADACHE Continuous bilateral headache for many years with signiﬁcant insomnia and psychosomatic complaints. Indomethacin (25mg TID) for 7 days Refer to tertiary care centre TRIGEMINAL AUTONOMIC CEPHALGIAS Rapid onset peri orbital and temporal pain with autonomic features CLUSTER HEADACHE, PAROXYSMAL HEMICRANIAS, SHORT LASTING UNILATERAL NEURALGIFORM PAIN WITH CONJUNCTIVAL INJECTION AND TEARING SYNDOME (SUNCT) Refer to tertiary care centre Refer to tertiary care centre Type of Headache Management at PHC Management at district hospital TREATMENT FLOWCHART LEGEND/ INDEX/ KEY • Headache with fever, change in personality, mental status, level of consciousness • Fever, neck stiffness or meningism • New onset of severe headache in pregnancy or postpartum or while on hormone treatment • Rapid",
+        "status": "extracted"
+      }
+    },
+    {
+      "id": "clinicalchunk:209b336af3b1cb64b80a6466",
+      "label": "ClinicalChunk",
+      "name": "onset with strenuous exercise • Sudden onset (maximal intensity occurs within seconds to minutes, thunderclap headache) • New headache type in a patient with malignancy or immunosuppression • First or worst headache of the patient’s life • Focal neurologic signs (not typical aura) • Severe headache awakening from sleep RED FLAG SIGNS INDICATIONS FOR ADMISSION • Patient with unrelenting headache • Immunosuppressed patients with continuous headache, • First ever headache with worsening intensity, • Progressive headache with other systemic disease • Severe symptomatic primary headache disorders • Primary headache disorders- symptomatically improved severe episode of headache due to primary headache disorder can be discharged • Secondary headache disorders- secondary headache disorders with essential work up, diagnosis and treatment as per individual case can be discharged CRITERIA FOR DISC",
+      "document_id": "ICMR_STW_headache_8563fdca",
+      "guideline_title": "Headache",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_headache_8563fdca",
+          "guideline_title": "Headache",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "onset with strenuous exercise • Sudden onset (maximal intensity occurs within seconds to minutes, thunderclap headache) • New headache type in a patient with malignancy or immunosuppression • First or worst headache of the patient’s life • Focal neurologic signs (not typical aura) • Severe headache awakening from sleep RED FLAG SIGNS INDICATIONS FOR ADMISSION • Patient with unrelenting headache • Immunosuppressed patients with continuous headache, • First ever headache with worsening intensity, "
+        }
+      ],
+      "properties": {
+        "text": "onset with strenuous exercise • Sudden onset (maximal intensity occurs within seconds to minutes, thunderclap headache) • New headache type in a patient with malignancy or immunosuppression • First or worst headache of the patient’s life • Focal neurologic signs (not typical aura) • Severe headache awakening from sleep RED FLAG SIGNS INDICATIONS FOR ADMISSION • Patient with unrelenting headache • Immunosuppressed patients with continuous headache, • First ever headache with worsening intensity, • Progressive headache with other systemic disease • Severe symptomatic primary headache disorders • Primary headache disorders- symptomatically improved severe episode of headache due to primary headache disorder can be discharged • Secondary headache disorders- secondary headache disorders with essential work up, diagnosis and treatment as per individual case can be discharged CRITERIA FOR DISC",
+        "status": "extracted"
+      }
+    },
+    {
+      "id": "clinicalchunk:619b10c76f01f466ed7f2326",
+      "label": "ClinicalChunk",
+      "name": "HARGE Department of Health Research Ministry of Health and Family Welfare, Government of India October/ 2019 This STW has been prepared by national experts of India with feasibility considerations for various levels of healthcare system in the country. These broad guidelines are advisory, and are based on expert opinions and available scientific evidence. There may be variations in the management of an individual patient based on his/her specific condition, as decided by the treating physician. There will be no indemnity for direct or indirect consequences. Kindly visit our web portal (stw.icmr.org.in) for more information. © Indian Council of Medical Research and Department of Health Research, Ministry of Health & Family Welfare, Government of India. stw.icmr.org.in",
+      "document_id": "ICMR_STW_headache_8563fdca",
+      "guideline_title": "Headache",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_headache_8563fdca",
+          "guideline_title": "Headache",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "HARGE Department of Health Research Ministry of Health and Family Welfare, Government of India October/ 2019 This STW has been prepared by national experts of India with feasibility considerations for various levels of healthcare system in the country. These broad guidelines are advisory, and are based on expert opinions and available scientiﬁc evidence. There may be variations in the management of an individual patient based on his/her speciﬁc condition, as decided by the treating physician. Th"
+        }
+      ],
+      "properties": {
+        "text": "HARGE Department of Health Research Ministry of Health and Family Welfare, Government of India October/ 2019 This STW has been prepared by national experts of India with feasibility considerations for various levels of healthcare system in the country. These broad guidelines are advisory, and are based on expert opinions and available scientiﬁc evidence. There may be variations in the management of an individual patient based on his/her speciﬁc condition, as decided by the treating physician. There will be no indemnity for direct or indirect consequences. Kindly visit our web portal (stw.icmr.org.in) for more information. © Indian Council of Medical Research and Department of Health Research, Ministry of Health & Family Welfare, Government of India. stw.icmr.org.in",
+        "status": "extracted"
+      }
+    },
+    {
+      "id": "symptom:headache",
+      "label": "Symptom",
+      "name": "headache",
+      "document_id": "ICMR_STW_headache_8563fdca",
+      "guideline_title": "Headache",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_headache_8563fdca",
+          "guideline_title": "Headache",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Hainer BL, Matheson EM. Approach to acute headache in adults. American family physician. 2013 May 15;87(10)."
+        },
+        {
+          "document_id": "ICMR_STW_headache_8563fdca",
+          "guideline_title": "Headache",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "https://www.uptodate.com/contents/evaluation-of-headache-in-adults"
+        },
+        {
+          "document_id": "ICMR_STW_headache_8563fdca",
+          "guideline_title": "Headache",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "FOLLOW UP OF HEADACHE PATIENTS"
+        },
+        {
+          "document_id": "ICMR_STW_headache_8563fdca",
+          "guideline_title": "Headache",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "HEADACHE"
+        },
+        {
+          "document_id": "ICMR_STW_headache_8563fdca",
+          "guideline_title": "Headache",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Progressive headache of acute or subacute"
+        },
+        {
+          "document_id": "ICMR_STW_headache_8563fdca",
+          "guideline_title": "Headache",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "headache"
+        },
+        {
+          "document_id": "ICMR_STW_headache_8563fdca",
+          "guideline_title": "Headache",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Sudden Severe headache,"
+        },
+        {
+          "document_id": "ICMR_STW_headache_8563fdca",
+          "guideline_title": "Headache",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "First or Worst headache of life"
+        },
+        {
+          "document_id": "ICMR_STW_headache_8563fdca",
+          "guideline_title": "Headache",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "headache with"
+        },
+        {
+          "document_id": "ICMR_STW_headache_8563fdca",
+          "guideline_title": "Headache",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Headache with fever,"
+        },
+        {
+          "document_id": "ICMR_STW_headache_8563fdca",
+          "guideline_title": "Headache",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Continuous bilateral headache for many years with"
+        },
+        {
+          "document_id": "ICMR_STW_headache_8563fdca",
+          "guideline_title": "Headache",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Headache"
+        },
+        {
+          "document_id": "ICMR_STW_headache_8563fdca",
+          "guideline_title": "Headache",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Headache with fever, change in"
+        },
+        {
+          "document_id": "ICMR_STW_headache_8563fdca",
+          "guideline_title": "Headache",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "New onset of severe headache in"
+        },
+        {
+          "document_id": "ICMR_STW_headache_8563fdca",
+          "guideline_title": "Headache",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "thunderclap headache)"
+        },
+        {
+          "document_id": "ICMR_STW_headache_8563fdca",
+          "guideline_title": "Headache",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "New headache type in a patient"
+        },
+        {
+          "document_id": "ICMR_STW_headache_8563fdca",
+          "guideline_title": "Headache",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "headache of the"
+        },
+        {
+          "document_id": "ICMR_STW_headache_8563fdca",
+          "guideline_title": "Headache",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Severe headache"
+        },
+        {
+          "document_id": "ICMR_STW_headache_8563fdca",
+          "guideline_title": "Headache",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "with continuous headache,"
+        },
+        {
+          "document_id": "ICMR_STW_headache_8563fdca",
+          "guideline_title": "Headache",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "First ever headache with"
+        },
+        {
+          "document_id": "ICMR_STW_headache_8563fdca",
+          "guideline_title": "Headache",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Progressive headache with"
+        },
+        {
+          "document_id": "ICMR_STW_headache_8563fdca",
+          "guideline_title": "Headache",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "headache disorders"
+        },
+        {
+          "document_id": "ICMR_STW_headache_8563fdca",
+          "guideline_title": "Headache",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Primary headache disorders-"
+        },
+        {
+          "document_id": "ICMR_STW_headache_8563fdca",
+          "guideline_title": "Headache",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "episode of headache due to primary"
+        },
+        {
+          "document_id": "ICMR_STW_headache_8563fdca",
+          "guideline_title": "Headache",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "headache disorder can be discharged"
+        },
+        {
+          "document_id": "ICMR_STW_headache_8563fdca",
+          "guideline_title": "Headache",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Secondary headache disorders-"
+        },
+        {
+          "document_id": "ICMR_STW_headache_8563fdca",
+          "guideline_title": "Headache",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "secondary headache disorders with"
+        },
+        {
+          "document_id": "ICMR_STW_headache_8563fdca",
+          "guideline_title": "Headache",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "• Patient with unrelenting | • Primary headache disorders- | CAUSES OF HEADACHE | TREATMENT OF HEADACHE"
+        },
+        {
+          "document_id": "ICMR_STW_headache_8563fdca",
+          "guideline_title": "Headache",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "headache • Immunosuppressed patients | symptomatically improved severe episode of headache due to primary | Intra cerebral hemorrhage | Good control of blood pressure"
+        },
+        {
+          "document_id": "ICMR_STW_headache_8563fdca",
+          "guideline_title": "Headache",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "with continuous headache, • First ever headache with | headache disorder can be discharged | Seizures | Antiepileptic medications"
+        },
+        {
+          "document_id": "ICMR_STW_headache_8563fdca",
+          "guideline_title": "Headache",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "worsening intensity, • Progressive headache with | • Secondary headache disorders- secondary headache disorders with | Cerebral venous sinus thrombosis | Follow up of anticoagulation"
+        },
+        {
+          "document_id": "ICMR_STW_headache_8563fdca",
+          "guideline_title": "Headache",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "other systemic disease • Severe symptomatic primary headache disorders | essential work up, diagnosis and treatment as per individual case can be discharged | Migraine | Give prophylaxis for adequate duration of time and taper after remission"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "medication:heparin",
+      "label": "Medication",
+      "name": "heparin",
+      "document_id": "ICMR_STW_headache_8563fdca",
+      "guideline_title": "Headache",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_headache_8563fdca",
+          "guideline_title": "Headache",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "CSF: Cerobrospinal Fluid, UFH: Unfractionated Heparin, LMWH: Low Molecular Weight Heparin"
+        },
+        {
+          "document_id": "ICMR_STW_headache_8563fdca",
+          "guideline_title": "Headache",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "heparin/LMWH"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "referralcriteria:non-responding",
+      "label": "ReferralCriteria",
+      "name": "Non responding",
+      "document_id": "ICMR_STW_headache_8563fdca",
+      "guideline_title": "Headache",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_headache_8563fdca",
+          "guideline_title": "Headache",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "• Non responding"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "referralcriteria:headaches-with-danger",
+      "label": "ReferralCriteria",
+      "name": "Headaches with danger",
+      "document_id": "ICMR_STW_headache_8563fdca",
+      "guideline_title": "Headache",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_headache_8563fdca",
+          "guideline_title": "Headache",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "• Headaches with danger"
+        },
+        {
+          "document_id": "ICMR_STW_headache_8563fdca",
+          "guideline_title": "Headache",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Headaches with danger"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "treatment:anticoagulation",
+      "label": "Treatment",
+      "name": "anticoagulation",
+      "document_id": "ICMR_STW_headache_8563fdca",
+      "guideline_title": "Headache",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_headache_8563fdca",
+          "guideline_title": "Headache",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Follow up of anticoagulation"
+        },
+        {
+          "document_id": "ICMR_STW_headache_8563fdca",
+          "guideline_title": "Headache",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "worsening intensity, • Progressive headache with | • Secondary headache disorders- secondary headache disorders with | Cerebral venous sinus thrombosis | Follow up of anticoagulation"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "icd10code:g43",
+      "label": "ICD10Code",
+      "name": "G43",
+      "document_id": "ICMR_STW_headache_8563fdca",
+      "guideline_title": "Headache",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_headache_8563fdca",
+          "guideline_title": "Headache",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "ICD-10-G43-44"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "disease:meningitis",
+      "label": "Disease",
+      "name": "meningitis",
+      "document_id": "ICMR_STW_headache_8563fdca",
+      "guideline_title": "Headache",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_headache_8563fdca",
+          "guideline_title": "Headache",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Meningitis, Brain abscess"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "diagnostictest:computed-tomography",
+      "label": "DiagnosticTest",
+      "name": "computed tomography",
+      "document_id": "ICMR_STW_headache_8563fdca",
+      "guideline_title": "Headache",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_headache_8563fdca",
+          "guideline_title": "Headache",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "CT with CT"
+        },
+        {
+          "document_id": "ICMR_STW_headache_8563fdca",
+          "guideline_title": "Headache",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "CT with CT Angiogram/"
+        },
+        {
+          "document_id": "ICMR_STW_headache_8563fdca",
+          "guideline_title": "Headache",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "CT/MRI with"
+        },
+        {
+          "document_id": "ICMR_STW_headache_8563fdca",
+          "guideline_title": "Headache",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "CT scan followed"
+        },
+        {
+          "document_id": "ICMR_STW_headache_8563fdca",
+          "guideline_title": "Headache",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "CT/ MRI with MR angiogram or CT"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "diagnostictest:magnetic-resonance-imaging",
+      "label": "DiagnosticTest",
+      "name": "magnetic resonance imaging",
+      "document_id": "ICMR_STW_headache_8563fdca",
+      "guideline_title": "Headache",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_headache_8563fdca",
+          "guideline_title": "Headache",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Angiogram/ MRI"
+        },
+        {
+          "document_id": "ICMR_STW_headache_8563fdca",
+          "guideline_title": "Headache",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "MRI with MR angiogram"
+        },
+        {
+          "document_id": "ICMR_STW_headache_8563fdca",
+          "guideline_title": "Headache",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "CT/MRI with"
+        },
+        {
+          "document_id": "ICMR_STW_headache_8563fdca",
+          "guideline_title": "Headache",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "CT/ MRI with MR angiogram or CT"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "disease:stroke",
+      "label": "Disease",
+      "name": "stroke",
+      "document_id": "ICMR_STW_headache_8563fdca",
+      "guideline_title": "Headache",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_headache_8563fdca",
+          "guideline_title": "Headache",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Stroke unit"
+        },
+        {
+          "document_id": "ICMR_STW_headache_8563fdca",
+          "guideline_title": "Headache",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "stroke and other diseases"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "symptom:seizure",
+      "label": "Symptom",
+      "name": "seizure",
+      "document_id": "ICMR_STW_headache_8563fdca",
+      "guideline_title": "Headache",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_headache_8563fdca",
+          "guideline_title": "Headache",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "seizure or focal"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "symptom:fever",
+      "label": "Symptom",
+      "name": "fever",
+      "document_id": "ICMR_STW_headache_8563fdca",
+      "guideline_title": "Headache",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_headache_8563fdca",
+          "guideline_title": "Headache",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Headache with fever,"
+        },
+        {
+          "document_id": "ICMR_STW_headache_8563fdca",
+          "guideline_title": "Headache",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Headache with fever, change in"
+        },
+        {
+          "document_id": "ICMR_STW_headache_8563fdca",
+          "guideline_title": "Headache",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Fever, neck stiffness or meningism"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "clinicalfinding:altered-sensorium",
+      "label": "ClinicalFinding",
+      "name": "altered sensorium",
+      "document_id": "ICMR_STW_headache_8563fdca",
+      "guideline_title": "Headache",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_headache_8563fdca",
+          "guideline_title": "Headache",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "altered sensorium,"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "symptom:nausea",
+      "label": "Symptom",
+      "name": "nausea",
+      "document_id": "ICMR_STW_headache_8563fdca",
+      "guideline_title": "Headache",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_headache_8563fdca",
+          "guideline_title": "Headache",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "nausea,"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "medication:propranolol",
+      "label": "Medication",
+      "name": "propranolol",
+      "document_id": "ICMR_STW_headache_8563fdca",
+      "guideline_title": "Headache",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_headache_8563fdca",
+          "guideline_title": "Headache",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Propranolol 40 mg OD"
+        }
+      ],
+      "properties": {
+        "dosage_mentions": [
+          "40 mg OD"
+        ]
+      }
+    },
+    {
+      "id": "medication:paracetamol",
+      "label": "Medication",
+      "name": "paracetamol",
+      "document_id": "ICMR_STW_headache_8563fdca",
+      "guideline_title": "Headache",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_headache_8563fdca",
+          "guideline_title": "Headache",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Analgesics( Paracetamol 650 mg, or"
+        }
+      ],
+      "properties": {
+        "dosage_mentions": [
+          "650 mg"
+        ]
+      }
+    },
+    {
+      "id": "symptom:ct-mri-with-mr-angiogram-or-ct",
+      "label": "Symptom",
+      "name": "CT/ MRI with MR angiogram or CT",
+      "document_id": "ICMR_STW_headache_8563fdca",
+      "guideline_title": "Headache",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_headache_8563fdca",
+          "guideline_title": "Headache",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "• CT/ MRI with MR angiogram or CT"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "symptom:migraine-prophylaxis-after-ruling-out",
+      "label": "Symptom",
+      "name": "Migraine prophylaxis after ruling out",
+      "document_id": "ICMR_STW_headache_8563fdca",
+      "guideline_title": "Headache",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_headache_8563fdca",
+          "guideline_title": "Headache",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "• Migraine prophylaxis after ruling out"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "redflag:patient-with-unrelenting",
+      "label": "RedFlag",
+      "name": "• Patient with unrelenting",
+      "document_id": "ICMR_STW_headache_8563fdca",
+      "guideline_title": "Headache",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_headache_8563fdca",
+          "guideline_title": "Headache",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "• Patient with unrelenting | • Primary headache disorders- | CAUSES OF HEADACHE | TREATMENT OF HEADACHE"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "redflag:headache-immunosuppressed-patients",
+      "label": "RedFlag",
+      "name": "headache • Immunosuppressed patients",
+      "document_id": "ICMR_STW_headache_8563fdca",
+      "guideline_title": "Headache",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_headache_8563fdca",
+          "guideline_title": "Headache",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "headache • Immunosuppressed patients | symptomatically improved severe episode of headache due to primary | Intra cerebral hemorrhage | Good control of blood pressure"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "redflag:with-continuous-headache-first-ever-headache-with",
+      "label": "RedFlag",
+      "name": "with continuous headache, • First ever headache with",
+      "document_id": "ICMR_STW_headache_8563fdca",
+      "guideline_title": "Headache",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_headache_8563fdca",
+          "guideline_title": "Headache",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "with continuous headache, • First ever headache with | headache disorder can be discharged | Seizures | Antiepileptic medications"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "redflag:worsening-intensity-progressive-headache-with",
+      "label": "RedFlag",
+      "name": "worsening intensity, • Progressive headache with",
+      "document_id": "ICMR_STW_headache_8563fdca",
+      "guideline_title": "Headache",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_headache_8563fdca",
+          "guideline_title": "Headache",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "worsening intensity, • Progressive headache with | • Secondary headache disorders- secondary headache disorders with | Cerebral venous sinus thrombosis | Follow up of anticoagulation"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "redflag:other-systemic-disease-severe-symptomatic-primary-headache-disorders",
+      "label": "RedFlag",
+      "name": "other systemic disease • Severe symptomatic primary headache disorders",
+      "document_id": "ICMR_STW_headache_8563fdca",
+      "guideline_title": "Headache",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_headache_8563fdca",
+          "guideline_title": "Headache",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "other systemic disease • Severe symptomatic primary headache disorders | essential work up, diagnosis and treatment as per individual case can be discharged | Migraine | Give prophylaxis for adequate duration of time and taper after remission"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "redflag:keep-a-high-threshold-for-invasive-procedures",
+      "label": "RedFlag",
+      "name": "KEEP A HIGH THRESHOLD FOR INVASIVE PROCEDURES",
+      "document_id": "ICMR_STW_headache_8563fdca",
+      "guideline_title": "Headache",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_headache_8563fdca",
+          "guideline_title": "Headache",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "KEEP A HIGH THRESHOLD FOR INVASIVE PROCEDURES"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "referralcriteria:signs-should-be",
+      "label": "ReferralCriteria",
+      "name": "signs should be",
+      "document_id": "ICMR_STW_headache_8563fdca",
+      "guideline_title": "Headache",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_headache_8563fdca",
+          "guideline_title": "Headache",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "signs should be"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "referralcriteria:immediately-referred-and",
+      "label": "ReferralCriteria",
+      "name": "immediately referred and",
+      "document_id": "ICMR_STW_headache_8563fdca",
+      "guideline_title": "Headache",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_headache_8563fdca",
+          "guideline_title": "Headache",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "immediately referred and"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "referralcriteria:investigated-for",
+      "label": "ReferralCriteria",
+      "name": "investigated for",
+      "document_id": "ICMR_STW_headache_8563fdca",
+      "guideline_title": "Headache",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_headache_8563fdca",
+          "guideline_title": "Headache",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "investigated for"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "referralcriteria:potentially-dangerous",
+      "label": "ReferralCriteria",
+      "name": "potentially dangerous",
+      "document_id": "ICMR_STW_headache_8563fdca",
+      "guideline_title": "Headache",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_headache_8563fdca",
+          "guideline_title": "Headache",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "potentially dangerous"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "referralcriteria:follow-up-of-headache-patients",
+      "label": "ReferralCriteria",
+      "name": "FOLLOW UP OF HEADACHE PATIENTS",
+      "document_id": "ICMR_STW_headache_8563fdca",
+      "guideline_title": "Headache",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_headache_8563fdca",
+          "guideline_title": "Headache",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "FOLLOW UP OF HEADACHE PATIENTS"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "referralcriteria:intra-cerebral-hemorrhage",
+      "label": "ReferralCriteria",
+      "name": "Intra cerebral hemorrhage",
+      "document_id": "ICMR_STW_headache_8563fdca",
+      "guideline_title": "Headache",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_headache_8563fdca",
+          "guideline_title": "Headache",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Intra cerebral hemorrhage"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "referralcriteria:cerebral-venous-sinus-thrombosis",
+      "label": "ReferralCriteria",
+      "name": "Cerebral venous sinus thrombosis",
+      "document_id": "ICMR_STW_headache_8563fdca",
+      "guideline_title": "Headache",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_headache_8563fdca",
+          "guideline_title": "Headache",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Cerebral venous sinus thrombosis"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "referralcriteria:refer-to-tertiary-care",
+      "label": "ReferralCriteria",
+      "name": "Refer to tertiary care",
+      "document_id": "ICMR_STW_headache_8563fdca",
+      "guideline_title": "Headache",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_headache_8563fdca",
+          "guideline_title": "Headache",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Refer to tertiary care"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "referralcriteria:refer-to-higher",
+      "label": "ReferralCriteria",
+      "name": "Refer to higher",
+      "document_id": "ICMR_STW_headache_8563fdca",
+      "guideline_title": "Headache",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_headache_8563fdca",
+          "guideline_title": "Headache",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Refer to higher"
+        }
+      ],
+      "properties": {}
+    }
+  ],
+  "relationships": [
+    {
+      "id": "ee56fe6323b1b9e98147f3465ac75d1b03666b1608a30383fcbfb7bcada81e8c",
+      "type": "PUBLISHED_BY",
+      "source_id": "guideline:headache",
+      "source_label": "Guideline",
+      "target_id": "organization:indian-council-of-medical-research",
+      "target_label": "Organization",
+      "document_id": "ICMR_STW_headache_8563fdca",
+      "guideline_title": "Headache",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_headache_8563fdca",
+        "guideline_title": "Headache",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "© Indian Council of Medical Research and Department of Health Research, Ministry of Health & Family Welfare, Government of India."
+      },
+      "source_text": "© Indian Council of Medical Research and Department of Health Research, Ministry of Health & Family Welfare, Government of India."
+    },
+    {
+      "id": "74e32a7fa4fd733301dfc316e9e4c6c857e92aa2af41444388c893ed41504a15",
+      "type": "PUBLISHED_BY",
+      "source_id": "guideline:headache",
+      "source_label": "Guideline",
+      "target_id": "organization:department-of-health-research",
+      "target_label": "Organization",
+      "document_id": "ICMR_STW_headache_8563fdca",
+      "guideline_title": "Headache",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_headache_8563fdca",
+        "guideline_title": "Headache",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Department of Health Research"
+      },
+      "source_text": "Department of Health Research"
+    },
+    {
+      "id": "6c90b5c55c778031d71c7a7ea72bb9746614fb4cbea9150cd0f8a5f640584f87",
+      "type": "PART_OF_GUIDELINE",
+      "source_id": "workflow:headache",
+      "source_label": "Workflow",
+      "target_id": "guideline:headache",
+      "target_label": "Guideline",
+      "document_id": "ICMR_STW_headache_8563fdca",
+      "guideline_title": "Headache",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_headache_8563fdca",
+        "guideline_title": "Headache",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "HEADACHE"
+      },
+      "source_text": "HEADACHE"
+    },
+    {
+      "id": "a6b6d898cc9722a59bb75a45aded7d75d1b58f5683e3869a1a475efbe27df003",
+      "type": "MENTIONS",
+      "source_id": "workflow:headache",
+      "source_label": "Workflow",
+      "target_id": "disease:headache",
+      "target_label": "Disease",
+      "document_id": "ICMR_STW_headache_8563fdca",
+      "guideline_title": "Headache",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_headache_8563fdca",
+        "guideline_title": "Headache",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "HEADACHE"
+      },
+      "source_text": "HEADACHE"
+    },
+    {
+      "id": "841feb3c4dff30b4ef7f7a204b1dcf3a2a29692ee703b258051a335d5f56fef8",
+      "type": "HAS_SECTION",
+      "source_id": "workflow:headache",
+      "source_label": "Workflow",
+      "target_id": "section:headache-referral-criteria",
+      "target_label": "Section",
+      "document_id": "ICMR_STW_headache_8563fdca",
+      "guideline_title": "Headache",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_headache_8563fdca",
+        "guideline_title": "Headache",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "REASONS FOR REFERRAL"
+      },
+      "source_text": "REASONS FOR REFERRAL"
+    },
+    {
+      "id": "0a8352713cf7b143e84a11318542c8bd82a033f5e5fe9928ceadda1b5eea8d30",
+      "type": "HAS_SECTION",
+      "source_id": "workflow:headache",
+      "source_label": "Workflow",
+      "target_id": "section:headache-symptoms",
+      "target_label": "Section",
+      "document_id": "ICMR_STW_headache_8563fdca",
+      "guideline_title": "Headache",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_headache_8563fdca",
+        "guideline_title": "Headache",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "symptoms"
+      },
+      "source_text": "symptoms"
+    },
+    {
+      "id": "4b453ae8cbd488d5e023b2f6d1a70ba42edb4d304e24d7b17e9a2dda374fa5be",
+      "type": "HAS_SECTION",
+      "source_id": "workflow:headache",
+      "source_label": "Workflow",
+      "target_id": "section:headache-tertiary-care",
+      "target_label": "Section",
+      "document_id": "ICMR_STW_headache_8563fdca",
+      "guideline_title": "Headache",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_headache_8563fdca",
+        "guideline_title": "Headache",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "tertiary care"
+      },
+      "source_text": "tertiary care"
+    },
+    {
+      "id": "347ef03d0c6a38358b4a06a730547544c2ad0a615078ba9eb4f24b58bf4ca6d2",
+      "type": "HAS_SECTION",
+      "source_id": "workflow:headache",
+      "source_label": "Workflow",
+      "target_id": "section:headache-management",
+      "target_label": "Section",
+      "document_id": "ICMR_STW_headache_8563fdca",
+      "guideline_title": "Headache",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_headache_8563fdca",
+        "guideline_title": "Headache",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Management"
+      },
+      "source_text": "Management"
+    },
+    {
+      "id": "4fdccac47c37fd575928a864f57d2e59accbcc0b953e95f29394a730f4be81d9",
+      "type": "HAS_SECTION",
+      "source_id": "workflow:headache",
+      "source_label": "Workflow",
+      "target_id": "section:headache-red-flags",
+      "target_label": "Section",
+      "document_id": "ICMR_STW_headache_8563fdca",
+      "guideline_title": "Headache",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_headache_8563fdca",
+        "guideline_title": "Headache",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "RED FLAG SIGNS"
+      },
+      "source_text": "RED FLAG SIGNS"
+    },
+    {
+      "id": "1a5851211de181220bbcd06c28a447b520cc23c5c752298455a99150c86a0b66",
+      "type": "HAS_CHUNK",
+      "source_id": "workflow:headache",
+      "source_label": "Workflow",
+      "target_id": "clinicalchunk:e241716ba88ca6033b92f0f8",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_headache_8563fdca",
+      "guideline_title": "Headache",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_headache_8563fdca",
+        "guideline_title": "Headache",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "TREATMENT OF MAJOR CATASTROPHIC HEADACHES AT TERTIARY CENTRE REFERENCES 1. Hainer BL, Matheson EM. Approach to acute headache in adults. American family physician. 2013 May 15;87(10). 2. https://www.uptodate.com/contents/evaluation-of-headache-in-adults ABBREVIATIONS CSF: Cerobrospinal Fluid, UFH: Unfractionated Heparin, LMWH: Low Molecular Weight Heparin KEEP A HIGH THRESHOLD FOR INVASIVE PROCEDURES REASONS FOR REFERRAL • Non responding headaches • Headaches with danger signs should be immediat"
+      },
+      "source_text": "TREATMENT OF MAJOR CATASTROPHIC HEADACHES AT TERTIARY CENTRE REFERENCES 1. Hainer BL, Matheson EM. Approach to acute headache in adults. American family physician. 2013 May 15;87(10). 2. https://www.uptodate.com/contents/evaluation-of-headache-in-adults ABBREVIATIONS CSF: Cerobrospinal Fluid, UFH: Unfractionated Heparin, LMWH: Low Molecular Weight Heparin KEEP A HIGH THRESHOLD FOR INVASIVE PROCEDURES REASONS FOR REFERRAL • Non responding headaches • Headaches with danger signs should be immediat"
+    },
+    {
+      "id": "bcc3626fa3f2bd630e32b9188f4d6bff5ce0974ebacd5e5c1dfe1d37bc90ced8",
+      "type": "HAS_CHUNK",
+      "source_id": "section:headache-referral-criteria",
+      "source_label": "Section",
+      "target_id": "clinicalchunk:e241716ba88ca6033b92f0f8",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_headache_8563fdca",
+      "guideline_title": "Headache",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_headache_8563fdca",
+        "guideline_title": "Headache",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "TREATMENT OF MAJOR CATASTROPHIC HEADACHES AT TERTIARY CENTRE REFERENCES 1. Hainer BL, Matheson EM. Approach to acute headache in adults. American family physician. 2013 May 15;87(10). 2. https://www.uptodate.com/contents/evaluation-of-headache-in-adults ABBREVIATIONS CSF: Cerobrospinal Fluid, UFH: Unfractionated Heparin, LMWH: Low Molecular Weight Heparin KEEP A HIGH THRESHOLD FOR INVASIVE PROCEDURES REASONS FOR REFERRAL • Non responding headaches • Headaches with danger signs should be immediat"
+      },
+      "source_text": "TREATMENT OF MAJOR CATASTROPHIC HEADACHES AT TERTIARY CENTRE REFERENCES 1. Hainer BL, Matheson EM. Approach to acute headache in adults. American family physician. 2013 May 15;87(10). 2. https://www.uptodate.com/contents/evaluation-of-headache-in-adults ABBREVIATIONS CSF: Cerobrospinal Fluid, UFH: Unfractionated Heparin, LMWH: Low Molecular Weight Heparin KEEP A HIGH THRESHOLD FOR INVASIVE PROCEDURES REASONS FOR REFERRAL • Non responding headaches • Headaches with danger signs should be immediat"
+    },
+    {
+      "id": "22026b566dcdc744b552adb245e2a1f12380d1d776b3d30a709ad6bae4ad480e",
+      "type": "HAS_CHUNK",
+      "source_id": "section:headache-referral-criteria",
+      "source_label": "Section",
+      "target_id": "clinicalchunk:d874ec76aad7b0f2c12bce97",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_headache_8563fdca",
+      "guideline_title": "Headache",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_headache_8563fdca",
+        "guideline_title": "Headache",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "w (STW) for the Management of HEADACHE ICD-10-G43-44 CONTINUOUS HEADACHES • Progressive headache of acute or subacute onset persisting more than 1 week • Possibilities: Cerebral Venous Thrombosis, Intra Cranial Space Occupying Lesion, Meningitis, Brain abscess • CT with CT Angiogram/ MRI with MR angiogram • Lumbar puncture • Refer to tertiary care centre Referred to higher centre Progressive headache MR venogram CEREBRAL VENOUS THROMBOSIS Intravenous UFH / subcutaneous heparin/LMWH Sudden Severe"
+      },
+      "source_text": "w (STW) for the Management of HEADACHE ICD-10-G43-44 CONTINUOUS HEADACHES • Progressive headache of acute or subacute onset persisting more than 1 week • Possibilities: Cerebral Venous Thrombosis, Intra Cranial Space Occupying Lesion, Meningitis, Brain abscess • CT with CT Angiogram/ MRI with MR angiogram • Lumbar puncture • Refer to tertiary care centre Referred to higher centre Progressive headache MR venogram CEREBRAL VENOUS THROMBOSIS Intravenous UFH / subcutaneous heparin/LMWH Sudden Severe"
+    },
+    {
+      "id": "6e52f6e0015280202afed7078012ae5039257b1e05c91867568e961b926528cb",
+      "type": "HAS_CHUNK",
+      "source_id": "section:headache-referral-criteria",
+      "source_label": "Section",
+      "target_id": "clinicalchunk:3694d314a83f59dafc26fdcb",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_headache_8563fdca",
+      "guideline_title": "Headache",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_headache_8563fdca",
+        "guideline_title": "Headache",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": ", chemotherapy Headache with fever, personality change, altered sensorium, neck stifffness CT scan followed by CSF study MENINGIOENCEPHALITIS Antibiotics/ antivirals MIGRAINE Side alternating, associated visual aura, photo-phono phobia, nausea, relieved by sleep or analgesics ATYPICAL MIGRAINE Hemiplegia, visual impairment, vertigo Frequency > 2 /month - Start prophylaxis trial for 2 months • Propranolol 40 mg OD • Flunarizine 10 mg OD Acute management • Analgesics( Paracetamol 650 mg, or Indome"
+      },
+      "source_text": ", chemotherapy Headache with fever, personality change, altered sensorium, neck stifffness CT scan followed by CSF study MENINGIOENCEPHALITIS Antibiotics/ antivirals MIGRAINE Side alternating, associated visual aura, photo-phono phobia, nausea, relieved by sleep or analgesics ATYPICAL MIGRAINE Hemiplegia, visual impairment, vertigo Frequency > 2 /month - Start prophylaxis trial for 2 months • Propranolol 40 mg OD • Flunarizine 10 mg OD Acute management • Analgesics( Paracetamol 650 mg, or Indome"
+    },
+    {
+      "id": "87ae86a14abe28f0c50f3def0bf5ef3d5c557902a767c2784b1b888640576505",
+      "type": "HAS_CHUNK",
+      "source_id": "section:headache-symptoms",
+      "source_label": "Section",
+      "target_id": "clinicalchunk:3694d314a83f59dafc26fdcb",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_headache_8563fdca",
+      "guideline_title": "Headache",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_headache_8563fdca",
+        "guideline_title": "Headache",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": ", chemotherapy Headache with fever, personality change, altered sensorium, neck stifffness CT scan followed by CSF study MENINGIOENCEPHALITIS Antibiotics/ antivirals MIGRAINE Side alternating, associated visual aura, photo-phono phobia, nausea, relieved by sleep or analgesics ATYPICAL MIGRAINE Hemiplegia, visual impairment, vertigo Frequency > 2 /month - Start prophylaxis trial for 2 months • Propranolol 40 mg OD • Flunarizine 10 mg OD Acute management • Analgesics( Paracetamol 650 mg, or Indome"
+      },
+      "source_text": ", chemotherapy Headache with fever, personality change, altered sensorium, neck stifffness CT scan followed by CSF study MENINGIOENCEPHALITIS Antibiotics/ antivirals MIGRAINE Side alternating, associated visual aura, photo-phono phobia, nausea, relieved by sleep or analgesics ATYPICAL MIGRAINE Hemiplegia, visual impairment, vertigo Frequency > 2 /month - Start prophylaxis trial for 2 months • Propranolol 40 mg OD • Flunarizine 10 mg OD Acute management • Analgesics( Paracetamol 650 mg, or Indome"
+    },
+    {
+      "id": "15aea496c5f22b0bac84e991ca4496f6a7f9938f68e68effdee1fb944f6457f9",
+      "type": "HAS_CHUNK",
+      "source_id": "section:headache-symptoms",
+      "source_label": "Section",
+      "target_id": "clinicalchunk:967589acb17f967dbab7a974",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_headache_8563fdca",
+      "guideline_title": "Headache",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_headache_8563fdca",
+        "guideline_title": "Headache",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "mitriptyline (10mg HS) and advice on lifestyle Brain imaging if atypical features exist CHRONIC TENSION HEADACHE Continuous bilateral headache for many years with signiﬁcant insomnia and psychosomatic complaints. Indomethacin (25mg TID) for 7 days Refer to tertiary care centre TRIGEMINAL AUTONOMIC CEPHALGIAS Rapid onset peri orbital and temporal pain with autonomic features CLUSTER HEADACHE, PAROXYSMAL HEMICRANIAS, SHORT LASTING UNILATERAL NEURALGIFORM PAIN WITH CONJUNCTIVAL INJECTION AND TEARIN"
+      },
+      "source_text": "mitriptyline (10mg HS) and advice on lifestyle Brain imaging if atypical features exist CHRONIC TENSION HEADACHE Continuous bilateral headache for many years with signiﬁcant insomnia and psychosomatic complaints. Indomethacin (25mg TID) for 7 days Refer to tertiary care centre TRIGEMINAL AUTONOMIC CEPHALGIAS Rapid onset peri orbital and temporal pain with autonomic features CLUSTER HEADACHE, PAROXYSMAL HEMICRANIAS, SHORT LASTING UNILATERAL NEURALGIFORM PAIN WITH CONJUNCTIVAL INJECTION AND TEARIN"
+    },
+    {
+      "id": "42253bb5278cb10ae02ab98d86c6578e2c3cc651a217fd085ea631b153a98468",
+      "type": "HAS_CHUNK",
+      "source_id": "section:headache-tertiary-care",
+      "source_label": "Section",
+      "target_id": "clinicalchunk:967589acb17f967dbab7a974",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_headache_8563fdca",
+      "guideline_title": "Headache",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_headache_8563fdca",
+        "guideline_title": "Headache",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "mitriptyline (10mg HS) and advice on lifestyle Brain imaging if atypical features exist CHRONIC TENSION HEADACHE Continuous bilateral headache for many years with signiﬁcant insomnia and psychosomatic complaints. Indomethacin (25mg TID) for 7 days Refer to tertiary care centre TRIGEMINAL AUTONOMIC CEPHALGIAS Rapid onset peri orbital and temporal pain with autonomic features CLUSTER HEADACHE, PAROXYSMAL HEMICRANIAS, SHORT LASTING UNILATERAL NEURALGIFORM PAIN WITH CONJUNCTIVAL INJECTION AND TEARIN"
+      },
+      "source_text": "mitriptyline (10mg HS) and advice on lifestyle Brain imaging if atypical features exist CHRONIC TENSION HEADACHE Continuous bilateral headache for many years with signiﬁcant insomnia and psychosomatic complaints. Indomethacin (25mg TID) for 7 days Refer to tertiary care centre TRIGEMINAL AUTONOMIC CEPHALGIAS Rapid onset peri orbital and temporal pain with autonomic features CLUSTER HEADACHE, PAROXYSMAL HEMICRANIAS, SHORT LASTING UNILATERAL NEURALGIFORM PAIN WITH CONJUNCTIVAL INJECTION AND TEARIN"
+    },
+    {
+      "id": "57432dee6935a4c1119c1c0017ad635050ddc94608dd01d944887078d8d7b4f7",
+      "type": "HAS_CHUNK",
+      "source_id": "section:headache-management",
+      "source_label": "Section",
+      "target_id": "clinicalchunk:967589acb17f967dbab7a974",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_headache_8563fdca",
+      "guideline_title": "Headache",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_headache_8563fdca",
+        "guideline_title": "Headache",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "mitriptyline (10mg HS) and advice on lifestyle Brain imaging if atypical features exist CHRONIC TENSION HEADACHE Continuous bilateral headache for many years with signiﬁcant insomnia and psychosomatic complaints. Indomethacin (25mg TID) for 7 days Refer to tertiary care centre TRIGEMINAL AUTONOMIC CEPHALGIAS Rapid onset peri orbital and temporal pain with autonomic features CLUSTER HEADACHE, PAROXYSMAL HEMICRANIAS, SHORT LASTING UNILATERAL NEURALGIFORM PAIN WITH CONJUNCTIVAL INJECTION AND TEARIN"
+      },
+      "source_text": "mitriptyline (10mg HS) and advice on lifestyle Brain imaging if atypical features exist CHRONIC TENSION HEADACHE Continuous bilateral headache for many years with signiﬁcant insomnia and psychosomatic complaints. Indomethacin (25mg TID) for 7 days Refer to tertiary care centre TRIGEMINAL AUTONOMIC CEPHALGIAS Rapid onset peri orbital and temporal pain with autonomic features CLUSTER HEADACHE, PAROXYSMAL HEMICRANIAS, SHORT LASTING UNILATERAL NEURALGIFORM PAIN WITH CONJUNCTIVAL INJECTION AND TEARIN"
+    },
+    {
+      "id": "b5804bb558bde3758e5e438f4a7ebd9b7fd8a0ae7317c06626d833f783c0ae98",
+      "type": "HAS_CHUNK",
+      "source_id": "section:headache-management",
+      "source_label": "Section",
+      "target_id": "clinicalchunk:209b336af3b1cb64b80a6466",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_headache_8563fdca",
+      "guideline_title": "Headache",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_headache_8563fdca",
+        "guideline_title": "Headache",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "onset with strenuous exercise • Sudden onset (maximal intensity occurs within seconds to minutes, thunderclap headache) • New headache type in a patient with malignancy or immunosuppression • First or worst headache of the patient’s life • Focal neurologic signs (not typical aura) • Severe headache awakening from sleep RED FLAG SIGNS INDICATIONS FOR ADMISSION • Patient with unrelenting headache • Immunosuppressed patients with continuous headache, • First ever headache with worsening intensity, "
+      },
+      "source_text": "onset with strenuous exercise • Sudden onset (maximal intensity occurs within seconds to minutes, thunderclap headache) • New headache type in a patient with malignancy or immunosuppression • First or worst headache of the patient’s life • Focal neurologic signs (not typical aura) • Severe headache awakening from sleep RED FLAG SIGNS INDICATIONS FOR ADMISSION • Patient with unrelenting headache • Immunosuppressed patients with continuous headache, • First ever headache with worsening intensity, "
+    },
+    {
+      "id": "fb6081694c856528c662f8d80a22ad24c36dd61abe6fd4326c2449e59571c3d2",
+      "type": "HAS_CHUNK",
+      "source_id": "section:headache-red-flags",
+      "source_label": "Section",
+      "target_id": "clinicalchunk:209b336af3b1cb64b80a6466",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_headache_8563fdca",
+      "guideline_title": "Headache",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_headache_8563fdca",
+        "guideline_title": "Headache",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "onset with strenuous exercise • Sudden onset (maximal intensity occurs within seconds to minutes, thunderclap headache) • New headache type in a patient with malignancy or immunosuppression • First or worst headache of the patient’s life • Focal neurologic signs (not typical aura) • Severe headache awakening from sleep RED FLAG SIGNS INDICATIONS FOR ADMISSION • Patient with unrelenting headache • Immunosuppressed patients with continuous headache, • First ever headache with worsening intensity, "
+      },
+      "source_text": "onset with strenuous exercise • Sudden onset (maximal intensity occurs within seconds to minutes, thunderclap headache) • New headache type in a patient with malignancy or immunosuppression • First or worst headache of the patient’s life • Focal neurologic signs (not typical aura) • Severe headache awakening from sleep RED FLAG SIGNS INDICATIONS FOR ADMISSION • Patient with unrelenting headache • Immunosuppressed patients with continuous headache, • First ever headache with worsening intensity, "
+    },
+    {
+      "id": "c37d9d8d060155a3a1fd1c5c0614c6d4c55249953eae468925ee9097e17e0282",
+      "type": "HAS_CHUNK",
+      "source_id": "section:headache-red-flags",
+      "source_label": "Section",
+      "target_id": "clinicalchunk:619b10c76f01f466ed7f2326",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_headache_8563fdca",
+      "guideline_title": "Headache",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_headache_8563fdca",
+        "guideline_title": "Headache",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "HARGE Department of Health Research Ministry of Health and Family Welfare, Government of India October/ 2019 This STW has been prepared by national experts of India with feasibility considerations for various levels of healthcare system in the country. These broad guidelines are advisory, and are based on expert opinions and available scientiﬁc evidence. There may be variations in the management of an individual patient based on his/her speciﬁc condition, as decided by the treating physician. Th"
+      },
+      "source_text": "HARGE Department of Health Research Ministry of Health and Family Welfare, Government of India October/ 2019 This STW has been prepared by national experts of India with feasibility considerations for various levels of healthcare system in the country. These broad guidelines are advisory, and are based on expert opinions and available scientiﬁc evidence. There may be variations in the management of an individual patient based on his/her speciﬁc condition, as decided by the treating physician. Th"
+    },
+    {
+      "id": "43c52f81a85a8f8033177e00b926e4136d2a714f35dcdcff49e91156a4cb9b4f",
+      "type": "SUPPORTED_BY",
+      "source_id": "symptom:headache",
+      "source_label": "Symptom",
+      "target_id": "clinicalchunk:e241716ba88ca6033b92f0f8",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_headache_8563fdca",
+      "guideline_title": "Headache",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_headache_8563fdca",
+        "guideline_title": "Headache",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Hainer BL, Matheson EM. Approach to acute headache in adults. American family physician. 2013 May 15;87(10)."
+      },
+      "source_text": "Hainer BL, Matheson EM. Approach to acute headache in adults. American family physician. 2013 May 15;87(10)."
+    },
+    {
+      "id": "5912ccba305f6debd7df3ed3ad6e71b979cb92c488d0dac48b87d13dbe051e2a",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:e241716ba88ca6033b92f0f8",
+      "source_label": "ClinicalChunk",
+      "target_id": "symptom:headache",
+      "target_label": "Symptom",
+      "document_id": "ICMR_STW_headache_8563fdca",
+      "guideline_title": "Headache",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_headache_8563fdca",
+        "guideline_title": "Headache",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Hainer BL, Matheson EM. Approach to acute headache in adults. American family physician. 2013 May 15;87(10)."
+      },
+      "source_text": "Hainer BL, Matheson EM. Approach to acute headache in adults. American family physician. 2013 May 15;87(10)."
+    },
+    {
+      "id": "a21d512d2a08027002867bd2eed13a0d3107653466f829b5b3d97fb275075607",
+      "type": "HAS_SYMPTOM",
+      "source_id": "disease:headache",
+      "source_label": "Disease",
+      "target_id": "symptom:headache",
+      "target_label": "Symptom",
+      "document_id": "ICMR_STW_headache_8563fdca",
+      "guideline_title": "Headache",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_headache_8563fdca",
+        "guideline_title": "Headache",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Hainer BL, Matheson EM. Approach to acute headache in adults. American family physician. 2013 May 15;87(10)."
+      },
+      "source_text": "Hainer BL, Matheson EM. Approach to acute headache in adults. American family physician. 2013 May 15;87(10)."
+    },
+    {
+      "id": "1ed8cc5b792f4bac9c2e6aeebe23fdbb9e66dc75cabffdff42fbbf344449de57",
+      "type": "SUPPORTED_BY",
+      "source_id": "medication:heparin",
+      "source_label": "Medication",
+      "target_id": "clinicalchunk:e241716ba88ca6033b92f0f8",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_headache_8563fdca",
+      "guideline_title": "Headache",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_headache_8563fdca",
+        "guideline_title": "Headache",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "CSF: Cerobrospinal Fluid, UFH: Unfractionated Heparin, LMWH: Low Molecular Weight Heparin"
+      },
+      "source_text": "CSF: Cerobrospinal Fluid, UFH: Unfractionated Heparin, LMWH: Low Molecular Weight Heparin"
+    },
+    {
+      "id": "e1dab69d9f5b3374ebbfed95111cc4b6ab392e0921be9ebfee845ddaef4330e9",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:e241716ba88ca6033b92f0f8",
+      "source_label": "ClinicalChunk",
+      "target_id": "medication:heparin",
+      "target_label": "Medication",
+      "document_id": "ICMR_STW_headache_8563fdca",
+      "guideline_title": "Headache",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_headache_8563fdca",
+        "guideline_title": "Headache",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "CSF: Cerobrospinal Fluid, UFH: Unfractionated Heparin, LMWH: Low Molecular Weight Heparin"
+      },
+      "source_text": "CSF: Cerobrospinal Fluid, UFH: Unfractionated Heparin, LMWH: Low Molecular Weight Heparin"
+    },
+    {
+      "id": "b86b7871d327babd19fd1a27ade7bb7d00dd67546589439f96ba8f706c24be09",
+      "type": "SUPPORTED_BY",
+      "source_id": "referralcriteria:non-responding",
+      "source_label": "ReferralCriteria",
+      "target_id": "clinicalchunk:e241716ba88ca6033b92f0f8",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_headache_8563fdca",
+      "guideline_title": "Headache",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_headache_8563fdca",
+        "guideline_title": "Headache",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Non responding"
+      },
+      "source_text": "• Non responding"
+    },
+    {
+      "id": "1a1c3596789c123a67bbf336207e9ead5235edadf8c41c2302cc9a5be5d410bc",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:e241716ba88ca6033b92f0f8",
+      "source_label": "ClinicalChunk",
+      "target_id": "referralcriteria:non-responding",
+      "target_label": "ReferralCriteria",
+      "document_id": "ICMR_STW_headache_8563fdca",
+      "guideline_title": "Headache",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_headache_8563fdca",
+        "guideline_title": "Headache",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Non responding"
+      },
+      "source_text": "• Non responding"
+    },
+    {
+      "id": "b1fdf120be37885f85e9c9accf3353622aa506ff5ee65028f39bc82705c04897",
+      "type": "REFER_IF",
+      "source_id": "disease:headache",
+      "source_label": "Disease",
+      "target_id": "referralcriteria:non-responding",
+      "target_label": "ReferralCriteria",
+      "document_id": "ICMR_STW_headache_8563fdca",
+      "guideline_title": "Headache",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_headache_8563fdca",
+        "guideline_title": "Headache",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Non responding"
+      },
+      "source_text": "• Non responding"
+    },
+    {
+      "id": "7f97bc2b41dfc4a9d57c30a3e26463f0365015992cb8139feaa7839e8cda2dcd",
+      "type": "SUPPORTED_BY",
+      "source_id": "referralcriteria:headaches-with-danger",
+      "source_label": "ReferralCriteria",
+      "target_id": "clinicalchunk:e241716ba88ca6033b92f0f8",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_headache_8563fdca",
+      "guideline_title": "Headache",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_headache_8563fdca",
+        "guideline_title": "Headache",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Headaches with danger"
+      },
+      "source_text": "• Headaches with danger"
+    },
+    {
+      "id": "3e5d96d4d314ae28163fd0b7ebccb798e361407f9f5f48a2be8e85d508ddd623",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:e241716ba88ca6033b92f0f8",
+      "source_label": "ClinicalChunk",
+      "target_id": "referralcriteria:headaches-with-danger",
+      "target_label": "ReferralCriteria",
+      "document_id": "ICMR_STW_headache_8563fdca",
+      "guideline_title": "Headache",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_headache_8563fdca",
+        "guideline_title": "Headache",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Headaches with danger"
+      },
+      "source_text": "• Headaches with danger"
+    },
+    {
+      "id": "9fb6cc357c6da48ffaecafc5d289f44be8f558f7cde8f4804705a576553d6102",
+      "type": "REFER_IF",
+      "source_id": "disease:headache",
+      "source_label": "Disease",
+      "target_id": "referralcriteria:headaches-with-danger",
+      "target_label": "ReferralCriteria",
+      "document_id": "ICMR_STW_headache_8563fdca",
+      "guideline_title": "Headache",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_headache_8563fdca",
+        "guideline_title": "Headache",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Headaches with danger"
+      },
+      "source_text": "• Headaches with danger"
+    },
+    {
+      "id": "7efda86251cc0669731580009faf667398eded7532f1503e9cf2b217707d8d8c",
+      "type": "SUPPORTED_BY",
+      "source_id": "treatment:anticoagulation",
+      "source_label": "Treatment",
+      "target_id": "clinicalchunk:e241716ba88ca6033b92f0f8",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_headache_8563fdca",
+      "guideline_title": "Headache",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_headache_8563fdca",
+        "guideline_title": "Headache",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Follow up of anticoagulation"
+      },
+      "source_text": "Follow up of anticoagulation"
+    },
+    {
+      "id": "8c7011a6875d25e2bd4534f27ea64d7ecd9fd592579d97fc6870d20661b7f869",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:e241716ba88ca6033b92f0f8",
+      "source_label": "ClinicalChunk",
+      "target_id": "treatment:anticoagulation",
+      "target_label": "Treatment",
+      "document_id": "ICMR_STW_headache_8563fdca",
+      "guideline_title": "Headache",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_headache_8563fdca",
+        "guideline_title": "Headache",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Follow up of anticoagulation"
+      },
+      "source_text": "Follow up of anticoagulation"
+    },
+    {
+      "id": "275984cee412466a291006d03bb6365bc537fa2f73cd34a2ea8ca5c4caeeeae4",
+      "type": "SUPPORTED_BY",
+      "source_id": "icd10code:g43",
+      "source_label": "ICD10Code",
+      "target_id": "clinicalchunk:d874ec76aad7b0f2c12bce97",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_headache_8563fdca",
+      "guideline_title": "Headache",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_headache_8563fdca",
+        "guideline_title": "Headache",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "ICD-10-G43-44"
+      },
+      "source_text": "ICD-10-G43-44"
+    },
+    {
+      "id": "06cd669f97f558ebe2a68bf7ceab8a81ad3278f063d635a607b3b9eaeeac9a7f",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:d874ec76aad7b0f2c12bce97",
+      "source_label": "ClinicalChunk",
+      "target_id": "icd10code:g43",
+      "target_label": "ICD10Code",
+      "document_id": "ICMR_STW_headache_8563fdca",
+      "guideline_title": "Headache",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_headache_8563fdca",
+        "guideline_title": "Headache",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "ICD-10-G43-44"
+      },
+      "source_text": "ICD-10-G43-44"
+    },
+    {
+      "id": "ac95a13139747b5542e91d9afb852d3c914dbc01c37b9035d52750f4799d3c6d",
+      "type": "MENTIONS",
+      "source_id": "disease:headache",
+      "source_label": "Disease",
+      "target_id": "icd10code:g43",
+      "target_label": "ICD10Code",
+      "document_id": "ICMR_STW_headache_8563fdca",
+      "guideline_title": "Headache",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_headache_8563fdca",
+        "guideline_title": "Headache",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "ICD-10-G43-44"
+      },
+      "source_text": "ICD-10-G43-44"
+    },
+    {
+      "id": "2e28debd705f369b22555366e818778eeb738620fc77542701024b6bcd61f4da",
+      "type": "SUPPORTED_BY",
+      "source_id": "disease:meningitis",
+      "source_label": "Disease",
+      "target_id": "clinicalchunk:d874ec76aad7b0f2c12bce97",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_headache_8563fdca",
+      "guideline_title": "Headache",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_headache_8563fdca",
+        "guideline_title": "Headache",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Meningitis, Brain abscess"
+      },
+      "source_text": "Meningitis, Brain abscess"
+    },
+    {
+      "id": "2602ffb08b673500de358a261015b57e2b77f1340d4af615446a5277975aeacf",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:d874ec76aad7b0f2c12bce97",
+      "source_label": "ClinicalChunk",
+      "target_id": "disease:meningitis",
+      "target_label": "Disease",
+      "document_id": "ICMR_STW_headache_8563fdca",
+      "guideline_title": "Headache",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_headache_8563fdca",
+        "guideline_title": "Headache",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Meningitis, Brain abscess"
+      },
+      "source_text": "Meningitis, Brain abscess"
+    },
+    {
+      "id": "a5a742d5bc75f459e4af4146311f96439aa6f603183b60c31c3b0aecf3f720fb",
+      "type": "SUPPORTED_BY",
+      "source_id": "diagnostictest:computed-tomography",
+      "source_label": "DiagnosticTest",
+      "target_id": "clinicalchunk:d874ec76aad7b0f2c12bce97",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_headache_8563fdca",
+      "guideline_title": "Headache",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_headache_8563fdca",
+        "guideline_title": "Headache",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "CT with CT"
+      },
+      "source_text": "CT with CT"
+    },
+    {
+      "id": "56344d07dddf78069f8ae800e2ec3c4cb2b4bbfa6529e546068157e5b9596549",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:d874ec76aad7b0f2c12bce97",
+      "source_label": "ClinicalChunk",
+      "target_id": "diagnostictest:computed-tomography",
+      "target_label": "DiagnosticTest",
+      "document_id": "ICMR_STW_headache_8563fdca",
+      "guideline_title": "Headache",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_headache_8563fdca",
+        "guideline_title": "Headache",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "CT with CT"
+      },
+      "source_text": "CT with CT"
+    },
+    {
+      "id": "5005ec2ea619017c8f667cc90810a82b5fbbf6915ec4ec3ad891434dfd34a368",
+      "type": "REQUIRES_TEST",
+      "source_id": "disease:headache",
+      "source_label": "Disease",
+      "target_id": "diagnostictest:computed-tomography",
+      "target_label": "DiagnosticTest",
+      "document_id": "ICMR_STW_headache_8563fdca",
+      "guideline_title": "Headache",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_headache_8563fdca",
+        "guideline_title": "Headache",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "CT with CT"
+      },
+      "source_text": "CT with CT"
+    },
+    {
+      "id": "f4ede4e8738b3585ee2c705362e894ff570ecc4b017afddef8bf7045a5940982",
+      "type": "SUPPORTED_BY",
+      "source_id": "diagnostictest:magnetic-resonance-imaging",
+      "source_label": "DiagnosticTest",
+      "target_id": "clinicalchunk:d874ec76aad7b0f2c12bce97",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_headache_8563fdca",
+      "guideline_title": "Headache",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_headache_8563fdca",
+        "guideline_title": "Headache",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Angiogram/ MRI"
+      },
+      "source_text": "Angiogram/ MRI"
+    },
+    {
+      "id": "4ee6b562cad16fadd5ec3310eb7eb0eba9dce97d209fa442b825c2c0cd2a2876",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:d874ec76aad7b0f2c12bce97",
+      "source_label": "ClinicalChunk",
+      "target_id": "diagnostictest:magnetic-resonance-imaging",
+      "target_label": "DiagnosticTest",
+      "document_id": "ICMR_STW_headache_8563fdca",
+      "guideline_title": "Headache",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_headache_8563fdca",
+        "guideline_title": "Headache",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Angiogram/ MRI"
+      },
+      "source_text": "Angiogram/ MRI"
+    },
+    {
+      "id": "b38d70ed9dc2fae7039bdaf3f9d411e11fe41e269cad222450654f265ee57fc0",
+      "type": "REQUIRES_TEST",
+      "source_id": "disease:headache",
+      "source_label": "Disease",
+      "target_id": "diagnostictest:magnetic-resonance-imaging",
+      "target_label": "DiagnosticTest",
+      "document_id": "ICMR_STW_headache_8563fdca",
+      "guideline_title": "Headache",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_headache_8563fdca",
+        "guideline_title": "Headache",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Angiogram/ MRI"
+      },
+      "source_text": "Angiogram/ MRI"
+    },
+    {
+      "id": "cda4c00db1da6aa99b0c79122ae9d4548d94d7f4eafb5be6667ad5d87e98fc9a",
+      "type": "SUPPORTED_BY",
+      "source_id": "disease:stroke",
+      "source_label": "Disease",
+      "target_id": "clinicalchunk:d874ec76aad7b0f2c12bce97",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_headache_8563fdca",
+      "guideline_title": "Headache",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_headache_8563fdca",
+        "guideline_title": "Headache",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Stroke unit"
+      },
+      "source_text": "Stroke unit"
+    },
+    {
+      "id": "4e320fbb49f6939c880902f73a185a3dbd2644e05c00e99db98a2cab4b748fb5",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:d874ec76aad7b0f2c12bce97",
+      "source_label": "ClinicalChunk",
+      "target_id": "disease:stroke",
+      "target_label": "Disease",
+      "document_id": "ICMR_STW_headache_8563fdca",
+      "guideline_title": "Headache",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_headache_8563fdca",
+        "guideline_title": "Headache",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Stroke unit"
+      },
+      "source_text": "Stroke unit"
+    },
+    {
+      "id": "abf6a255ef3641203b817b8d4e8f413a2682be6a5e2d27c4052a61836851bb5c",
+      "type": "SUPPORTED_BY",
+      "source_id": "symptom:seizure",
+      "source_label": "Symptom",
+      "target_id": "clinicalchunk:d874ec76aad7b0f2c12bce97",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_headache_8563fdca",
+      "guideline_title": "Headache",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_headache_8563fdca",
+        "guideline_title": "Headache",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "seizure or focal"
+      },
+      "source_text": "seizure or focal"
+    },
+    {
+      "id": "75682748c764286062c7cdd2c9f6a58336153c879d4087ebfbacefb4ba204c0c",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:d874ec76aad7b0f2c12bce97",
+      "source_label": "ClinicalChunk",
+      "target_id": "symptom:seizure",
+      "target_label": "Symptom",
+      "document_id": "ICMR_STW_headache_8563fdca",
+      "guideline_title": "Headache",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_headache_8563fdca",
+        "guideline_title": "Headache",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "seizure or focal"
+      },
+      "source_text": "seizure or focal"
+    },
+    {
+      "id": "277a8075a38b623f8da60aefff63f3d6b5008f3b816961f7731d8937335461a3",
+      "type": "HAS_SYMPTOM",
+      "source_id": "disease:headache",
+      "source_label": "Disease",
+      "target_id": "symptom:seizure",
+      "target_label": "Symptom",
+      "document_id": "ICMR_STW_headache_8563fdca",
+      "guideline_title": "Headache",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_headache_8563fdca",
+        "guideline_title": "Headache",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "seizure or focal"
+      },
+      "source_text": "seizure or focal"
+    },
+    {
+      "id": "042e95a58f889f4adb75eda145fe943a6ddbec4889cc2f89e1076a107128b2fc",
+      "type": "SUPPORTED_BY",
+      "source_id": "symptom:fever",
+      "source_label": "Symptom",
+      "target_id": "clinicalchunk:3694d314a83f59dafc26fdcb",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_headache_8563fdca",
+      "guideline_title": "Headache",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_headache_8563fdca",
+        "guideline_title": "Headache",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Headache with fever,"
+      },
+      "source_text": "Headache with fever,"
+    },
+    {
+      "id": "e137972503dc493de94ca99c5b78c343d34ff08789830c633db0fa95c44bde44",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:3694d314a83f59dafc26fdcb",
+      "source_label": "ClinicalChunk",
+      "target_id": "symptom:fever",
+      "target_label": "Symptom",
+      "document_id": "ICMR_STW_headache_8563fdca",
+      "guideline_title": "Headache",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_headache_8563fdca",
+        "guideline_title": "Headache",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Headache with fever,"
+      },
+      "source_text": "Headache with fever,"
+    },
+    {
+      "id": "ab3ab7de5e916b65d7f2dc0d727c7ec879cfc9fa9aee57142d57f731565d0e1d",
+      "type": "HAS_SYMPTOM",
+      "source_id": "disease:headache",
+      "source_label": "Disease",
+      "target_id": "symptom:fever",
+      "target_label": "Symptom",
+      "document_id": "ICMR_STW_headache_8563fdca",
+      "guideline_title": "Headache",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_headache_8563fdca",
+        "guideline_title": "Headache",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Headache with fever,"
+      },
+      "source_text": "Headache with fever,"
+    },
+    {
+      "id": "d832b4b026b7b0b2ee7c0f518382f076af1a9ecb0e0437e9651120b6eb19406e",
+      "type": "SUPPORTED_BY",
+      "source_id": "clinicalfinding:altered-sensorium",
+      "source_label": "ClinicalFinding",
+      "target_id": "clinicalchunk:3694d314a83f59dafc26fdcb",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_headache_8563fdca",
+      "guideline_title": "Headache",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_headache_8563fdca",
+        "guideline_title": "Headache",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "altered sensorium,"
+      },
+      "source_text": "altered sensorium,"
+    },
+    {
+      "id": "a2e2e589544f9c4595d2d028a687b0d6859e8e5a16273ba4e188f54ed07f8c0d",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:3694d314a83f59dafc26fdcb",
+      "source_label": "ClinicalChunk",
+      "target_id": "clinicalfinding:altered-sensorium",
+      "target_label": "ClinicalFinding",
+      "document_id": "ICMR_STW_headache_8563fdca",
+      "guideline_title": "Headache",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_headache_8563fdca",
+        "guideline_title": "Headache",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "altered sensorium,"
+      },
+      "source_text": "altered sensorium,"
+    },
+    {
+      "id": "d443984f631bb6e6625f735356bc548e6ae32975e67648144d4d722b75e66d6a",
+      "type": "HAS_FINDING",
+      "source_id": "disease:headache",
+      "source_label": "Disease",
+      "target_id": "clinicalfinding:altered-sensorium",
+      "target_label": "ClinicalFinding",
+      "document_id": "ICMR_STW_headache_8563fdca",
+      "guideline_title": "Headache",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_headache_8563fdca",
+        "guideline_title": "Headache",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "altered sensorium,"
+      },
+      "source_text": "altered sensorium,"
+    },
+    {
+      "id": "2addd58e060468b47a2f787fb8df690dfe0fab50011b5af5e83a8c0ac71a4b11",
+      "type": "SUPPORTED_BY",
+      "source_id": "symptom:nausea",
+      "source_label": "Symptom",
+      "target_id": "clinicalchunk:3694d314a83f59dafc26fdcb",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_headache_8563fdca",
+      "guideline_title": "Headache",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_headache_8563fdca",
+        "guideline_title": "Headache",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "nausea,"
+      },
+      "source_text": "nausea,"
+    },
+    {
+      "id": "0174877e8c056eac02212ceb068e3da5900a368317a972c412da7a150bb742b1",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:3694d314a83f59dafc26fdcb",
+      "source_label": "ClinicalChunk",
+      "target_id": "symptom:nausea",
+      "target_label": "Symptom",
+      "document_id": "ICMR_STW_headache_8563fdca",
+      "guideline_title": "Headache",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_headache_8563fdca",
+        "guideline_title": "Headache",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "nausea,"
+      },
+      "source_text": "nausea,"
+    },
+    {
+      "id": "86634445c38a33f72c0b57a1fe3160dc7a7b38072f96f525c4262d0f07516f04",
+      "type": "HAS_SYMPTOM",
+      "source_id": "disease:headache",
+      "source_label": "Disease",
+      "target_id": "symptom:nausea",
+      "target_label": "Symptom",
+      "document_id": "ICMR_STW_headache_8563fdca",
+      "guideline_title": "Headache",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_headache_8563fdca",
+        "guideline_title": "Headache",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "nausea,"
+      },
+      "source_text": "nausea,"
+    },
+    {
+      "id": "7f07c8abd49d5174493de1d3dbb1ad4377fbb66787181b929e11660e0879aa8d",
+      "type": "SUPPORTED_BY",
+      "source_id": "medication:propranolol",
+      "source_label": "Medication",
+      "target_id": "clinicalchunk:3694d314a83f59dafc26fdcb",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_headache_8563fdca",
+      "guideline_title": "Headache",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_headache_8563fdca",
+        "guideline_title": "Headache",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Propranolol 40 mg OD"
+      },
+      "source_text": "Propranolol 40 mg OD"
+    },
+    {
+      "id": "66895077aa0e2fe4dbcaee6fd147f184ab1277c646ecdf86b29209ef3332d226",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:3694d314a83f59dafc26fdcb",
+      "source_label": "ClinicalChunk",
+      "target_id": "medication:propranolol",
+      "target_label": "Medication",
+      "document_id": "ICMR_STW_headache_8563fdca",
+      "guideline_title": "Headache",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_headache_8563fdca",
+        "guideline_title": "Headache",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Propranolol 40 mg OD"
+      },
+      "source_text": "Propranolol 40 mg OD"
+    },
+    {
+      "id": "4d5fb0537008b2cab3251d9a381cbad446dcd6014e7f42fedd4d9362ab9a4076",
+      "type": "SUPPORTED_BY",
+      "source_id": "medication:paracetamol",
+      "source_label": "Medication",
+      "target_id": "clinicalchunk:3694d314a83f59dafc26fdcb",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_headache_8563fdca",
+      "guideline_title": "Headache",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_headache_8563fdca",
+        "guideline_title": "Headache",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Analgesics( Paracetamol 650 mg, or"
+      },
+      "source_text": "Analgesics( Paracetamol 650 mg, or"
+    },
+    {
+      "id": "ed199406231deebe8dceca4a5328bb3f047ab289a8cf0bc42e43206b66c58007",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:3694d314a83f59dafc26fdcb",
+      "source_label": "ClinicalChunk",
+      "target_id": "medication:paracetamol",
+      "target_label": "Medication",
+      "document_id": "ICMR_STW_headache_8563fdca",
+      "guideline_title": "Headache",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_headache_8563fdca",
+        "guideline_title": "Headache",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Analgesics( Paracetamol 650 mg, or"
+      },
+      "source_text": "Analgesics( Paracetamol 650 mg, or"
+    },
+    {
+      "id": "5b95a5e4b64171bdb4aea846da5a73b8f4eeb0e2f67e726887f8653d1d1f32f0",
+      "type": "SUPPORTED_BY",
+      "source_id": "symptom:ct-mri-with-mr-angiogram-or-ct",
+      "source_label": "Symptom",
+      "target_id": "clinicalchunk:3694d314a83f59dafc26fdcb",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_headache_8563fdca",
+      "guideline_title": "Headache",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_headache_8563fdca",
+        "guideline_title": "Headache",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• CT/ MRI with MR angiogram or CT"
+      },
+      "source_text": "• CT/ MRI with MR angiogram or CT"
+    },
+    {
+      "id": "eda65fe2a4d43c459c495cbc1454497772b5887d65063696f6e23116a417ef6d",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:3694d314a83f59dafc26fdcb",
+      "source_label": "ClinicalChunk",
+      "target_id": "symptom:ct-mri-with-mr-angiogram-or-ct",
+      "target_label": "Symptom",
+      "document_id": "ICMR_STW_headache_8563fdca",
+      "guideline_title": "Headache",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_headache_8563fdca",
+        "guideline_title": "Headache",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• CT/ MRI with MR angiogram or CT"
+      },
+      "source_text": "• CT/ MRI with MR angiogram or CT"
+    },
+    {
+      "id": "35e391c698f5e568c67b4e30c2c29d8312eb637bc95d0a99a7815fb48239d002",
+      "type": "HAS_SYMPTOM",
+      "source_id": "disease:headache",
+      "source_label": "Disease",
+      "target_id": "symptom:ct-mri-with-mr-angiogram-or-ct",
+      "target_label": "Symptom",
+      "document_id": "ICMR_STW_headache_8563fdca",
+      "guideline_title": "Headache",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_headache_8563fdca",
+        "guideline_title": "Headache",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• CT/ MRI with MR angiogram or CT"
+      },
+      "source_text": "• CT/ MRI with MR angiogram or CT"
+    },
+    {
+      "id": "45d7fdd1ef307bd1ede6d807e1b0627f654409eae1545623d9715ed60d516cfc",
+      "type": "SUPPORTED_BY",
+      "source_id": "symptom:migraine-prophylaxis-after-ruling-out",
+      "source_label": "Symptom",
+      "target_id": "clinicalchunk:3694d314a83f59dafc26fdcb",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_headache_8563fdca",
+      "guideline_title": "Headache",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_headache_8563fdca",
+        "guideline_title": "Headache",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Migraine prophylaxis after ruling out"
+      },
+      "source_text": "• Migraine prophylaxis after ruling out"
+    },
+    {
+      "id": "dd8a179aa6003bf9baed4c578b8bded79f04ddd82985c05fd389939bc6542267",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:3694d314a83f59dafc26fdcb",
+      "source_label": "ClinicalChunk",
+      "target_id": "symptom:migraine-prophylaxis-after-ruling-out",
+      "target_label": "Symptom",
+      "document_id": "ICMR_STW_headache_8563fdca",
+      "guideline_title": "Headache",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_headache_8563fdca",
+        "guideline_title": "Headache",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Migraine prophylaxis after ruling out"
+      },
+      "source_text": "• Migraine prophylaxis after ruling out"
+    },
+    {
+      "id": "864367cc567e46bc5c25c66990ea7a83dbcee1c15fb896487d900af0b5c5f75d",
+      "type": "HAS_SYMPTOM",
+      "source_id": "disease:headache",
+      "source_label": "Disease",
+      "target_id": "symptom:migraine-prophylaxis-after-ruling-out",
+      "target_label": "Symptom",
+      "document_id": "ICMR_STW_headache_8563fdca",
+      "guideline_title": "Headache",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_headache_8563fdca",
+        "guideline_title": "Headache",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Migraine prophylaxis after ruling out"
+      },
+      "source_text": "• Migraine prophylaxis after ruling out"
+    },
+    {
+      "id": "6b3317f62a4ea214ee10e9902553beb0ea51ccd6c6148b3a16c70d8136930275",
+      "type": "SUPPORTED_BY",
+      "source_id": "redflag:patient-with-unrelenting",
+      "source_label": "RedFlag",
+      "target_id": "clinicalchunk:e241716ba88ca6033b92f0f8",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_headache_8563fdca",
+      "guideline_title": "Headache",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_headache_8563fdca",
+        "guideline_title": "Headache",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Patient with unrelenting | • Primary headache disorders- | CAUSES OF HEADACHE | TREATMENT OF HEADACHE"
+      },
+      "source_text": "• Patient with unrelenting | • Primary headache disorders- | CAUSES OF HEADACHE | TREATMENT OF HEADACHE"
+    },
+    {
+      "id": "912c15fb79fad1991fbc836c351ebd3b75b8dcf43820694a20d2023cab03f98e",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:e241716ba88ca6033b92f0f8",
+      "source_label": "ClinicalChunk",
+      "target_id": "redflag:patient-with-unrelenting",
+      "target_label": "RedFlag",
+      "document_id": "ICMR_STW_headache_8563fdca",
+      "guideline_title": "Headache",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_headache_8563fdca",
+        "guideline_title": "Headache",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Patient with unrelenting | • Primary headache disorders- | CAUSES OF HEADACHE | TREATMENT OF HEADACHE"
+      },
+      "source_text": "• Patient with unrelenting | • Primary headache disorders- | CAUSES OF HEADACHE | TREATMENT OF HEADACHE"
+    },
+    {
+      "id": "8e546c86a95d4691fb59fa6a3e02d808c29400e070e5f64a3f9d985719685431",
+      "type": "HAS_RED_FLAG",
+      "source_id": "disease:headache",
+      "source_label": "Disease",
+      "target_id": "redflag:patient-with-unrelenting",
+      "target_label": "RedFlag",
+      "document_id": "ICMR_STW_headache_8563fdca",
+      "guideline_title": "Headache",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_headache_8563fdca",
+        "guideline_title": "Headache",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Patient with unrelenting | • Primary headache disorders- | CAUSES OF HEADACHE | TREATMENT OF HEADACHE"
+      },
+      "source_text": "• Patient with unrelenting | • Primary headache disorders- | CAUSES OF HEADACHE | TREATMENT OF HEADACHE"
+    },
+    {
+      "id": "487c2db811516e382459d83c7faa73805e57d738f6bdb36bd84f0a7545c95090",
+      "type": "SUPPORTED_BY",
+      "source_id": "redflag:headache-immunosuppressed-patients",
+      "source_label": "RedFlag",
+      "target_id": "clinicalchunk:e241716ba88ca6033b92f0f8",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_headache_8563fdca",
+      "guideline_title": "Headache",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_headache_8563fdca",
+        "guideline_title": "Headache",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "headache • Immunosuppressed patients | symptomatically improved severe episode of headache due to primary | Intra cerebral hemorrhage | Good control of blood pressure"
+      },
+      "source_text": "headache • Immunosuppressed patients | symptomatically improved severe episode of headache due to primary | Intra cerebral hemorrhage | Good control of blood pressure"
+    },
+    {
+      "id": "83ac491ae90f558bc8e652288dedc3f60edbbb7a1646536e3ccecb7c8d9acdb2",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:e241716ba88ca6033b92f0f8",
+      "source_label": "ClinicalChunk",
+      "target_id": "redflag:headache-immunosuppressed-patients",
+      "target_label": "RedFlag",
+      "document_id": "ICMR_STW_headache_8563fdca",
+      "guideline_title": "Headache",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_headache_8563fdca",
+        "guideline_title": "Headache",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "headache • Immunosuppressed patients | symptomatically improved severe episode of headache due to primary | Intra cerebral hemorrhage | Good control of blood pressure"
+      },
+      "source_text": "headache • Immunosuppressed patients | symptomatically improved severe episode of headache due to primary | Intra cerebral hemorrhage | Good control of blood pressure"
+    },
+    {
+      "id": "de6e2fc4930de0f458e9c79edd872ec2d3bea57207c845e17c560eb4b0d6a7d7",
+      "type": "HAS_RED_FLAG",
+      "source_id": "disease:headache",
+      "source_label": "Disease",
+      "target_id": "redflag:headache-immunosuppressed-patients",
+      "target_label": "RedFlag",
+      "document_id": "ICMR_STW_headache_8563fdca",
+      "guideline_title": "Headache",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_headache_8563fdca",
+        "guideline_title": "Headache",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "headache • Immunosuppressed patients | symptomatically improved severe episode of headache due to primary | Intra cerebral hemorrhage | Good control of blood pressure"
+      },
+      "source_text": "headache • Immunosuppressed patients | symptomatically improved severe episode of headache due to primary | Intra cerebral hemorrhage | Good control of blood pressure"
+    },
+    {
+      "id": "e964ca96230a4ef48efc59b0067a5fb9b8768b34a6e8a9a31884f1ffcf8588b0",
+      "type": "SUPPORTED_BY",
+      "source_id": "redflag:with-continuous-headache-first-ever-headache-with",
+      "source_label": "RedFlag",
+      "target_id": "clinicalchunk:e241716ba88ca6033b92f0f8",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_headache_8563fdca",
+      "guideline_title": "Headache",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_headache_8563fdca",
+        "guideline_title": "Headache",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "with continuous headache, • First ever headache with | headache disorder can be discharged | Seizures | Antiepileptic medications"
+      },
+      "source_text": "with continuous headache, • First ever headache with | headache disorder can be discharged | Seizures | Antiepileptic medications"
+    },
+    {
+      "id": "4c8dba1fab9fc6f56f46de9dfc28e7c16a1ccd14755bae35e196c3c13726ae94",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:e241716ba88ca6033b92f0f8",
+      "source_label": "ClinicalChunk",
+      "target_id": "redflag:with-continuous-headache-first-ever-headache-with",
+      "target_label": "RedFlag",
+      "document_id": "ICMR_STW_headache_8563fdca",
+      "guideline_title": "Headache",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_headache_8563fdca",
+        "guideline_title": "Headache",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "with continuous headache, • First ever headache with | headache disorder can be discharged | Seizures | Antiepileptic medications"
+      },
+      "source_text": "with continuous headache, • First ever headache with | headache disorder can be discharged | Seizures | Antiepileptic medications"
+    },
+    {
+      "id": "0b64c085475e6b6da3c162a1d33b57fc6c82d72e2545f35a2d17978322766326",
+      "type": "HAS_RED_FLAG",
+      "source_id": "disease:headache",
+      "source_label": "Disease",
+      "target_id": "redflag:with-continuous-headache-first-ever-headache-with",
+      "target_label": "RedFlag",
+      "document_id": "ICMR_STW_headache_8563fdca",
+      "guideline_title": "Headache",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_headache_8563fdca",
+        "guideline_title": "Headache",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "with continuous headache, • First ever headache with | headache disorder can be discharged | Seizures | Antiepileptic medications"
+      },
+      "source_text": "with continuous headache, • First ever headache with | headache disorder can be discharged | Seizures | Antiepileptic medications"
+    },
+    {
+      "id": "0844577b36d63c9a63bc204741814a2fde1a3be2ccc29f5c84bc05532b71dd00",
+      "type": "SUPPORTED_BY",
+      "source_id": "redflag:worsening-intensity-progressive-headache-with",
+      "source_label": "RedFlag",
+      "target_id": "clinicalchunk:e241716ba88ca6033b92f0f8",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_headache_8563fdca",
+      "guideline_title": "Headache",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_headache_8563fdca",
+        "guideline_title": "Headache",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "worsening intensity, • Progressive headache with | • Secondary headache disorders- secondary headache disorders with | Cerebral venous sinus thrombosis | Follow up of anticoagulation"
+      },
+      "source_text": "worsening intensity, • Progressive headache with | • Secondary headache disorders- secondary headache disorders with | Cerebral venous sinus thrombosis | Follow up of anticoagulation"
+    },
+    {
+      "id": "8cd52bd6def44ac34bb989bb03a9e797df712f090c67e40ffd17db202a33b07f",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:e241716ba88ca6033b92f0f8",
+      "source_label": "ClinicalChunk",
+      "target_id": "redflag:worsening-intensity-progressive-headache-with",
+      "target_label": "RedFlag",
+      "document_id": "ICMR_STW_headache_8563fdca",
+      "guideline_title": "Headache",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_headache_8563fdca",
+        "guideline_title": "Headache",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "worsening intensity, • Progressive headache with | • Secondary headache disorders- secondary headache disorders with | Cerebral venous sinus thrombosis | Follow up of anticoagulation"
+      },
+      "source_text": "worsening intensity, • Progressive headache with | • Secondary headache disorders- secondary headache disorders with | Cerebral venous sinus thrombosis | Follow up of anticoagulation"
+    },
+    {
+      "id": "fb996193a7df86789647f8a9704b6867357576d7df534c9d3a6263a9f7518a45",
+      "type": "HAS_RED_FLAG",
+      "source_id": "disease:headache",
+      "source_label": "Disease",
+      "target_id": "redflag:worsening-intensity-progressive-headache-with",
+      "target_label": "RedFlag",
+      "document_id": "ICMR_STW_headache_8563fdca",
+      "guideline_title": "Headache",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_headache_8563fdca",
+        "guideline_title": "Headache",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "worsening intensity, • Progressive headache with | • Secondary headache disorders- secondary headache disorders with | Cerebral venous sinus thrombosis | Follow up of anticoagulation"
+      },
+      "source_text": "worsening intensity, • Progressive headache with | • Secondary headache disorders- secondary headache disorders with | Cerebral venous sinus thrombosis | Follow up of anticoagulation"
+    },
+    {
+      "id": "defe135ec589b29c13a6dad255c59e79b745ea2658a0c9dfd9462298fe8cf627",
+      "type": "SUPPORTED_BY",
+      "source_id": "redflag:other-systemic-disease-severe-symptomatic-primary-headache-disorders",
+      "source_label": "RedFlag",
+      "target_id": "clinicalchunk:e241716ba88ca6033b92f0f8",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_headache_8563fdca",
+      "guideline_title": "Headache",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_headache_8563fdca",
+        "guideline_title": "Headache",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "other systemic disease • Severe symptomatic primary headache disorders | essential work up, diagnosis and treatment as per individual case can be discharged | Migraine | Give prophylaxis for adequate duration of time and taper after remission"
+      },
+      "source_text": "other systemic disease • Severe symptomatic primary headache disorders | essential work up, diagnosis and treatment as per individual case can be discharged | Migraine | Give prophylaxis for adequate duration of time and taper after remission"
+    },
+    {
+      "id": "6fc0d1aad55d6877077a72a3346687fde46c45aa63a39fe98a64559f79fadc85",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:e241716ba88ca6033b92f0f8",
+      "source_label": "ClinicalChunk",
+      "target_id": "redflag:other-systemic-disease-severe-symptomatic-primary-headache-disorders",
+      "target_label": "RedFlag",
+      "document_id": "ICMR_STW_headache_8563fdca",
+      "guideline_title": "Headache",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_headache_8563fdca",
+        "guideline_title": "Headache",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "other systemic disease • Severe symptomatic primary headache disorders | essential work up, diagnosis and treatment as per individual case can be discharged | Migraine | Give prophylaxis for adequate duration of time and taper after remission"
+      },
+      "source_text": "other systemic disease • Severe symptomatic primary headache disorders | essential work up, diagnosis and treatment as per individual case can be discharged | Migraine | Give prophylaxis for adequate duration of time and taper after remission"
+    },
+    {
+      "id": "d695444519f5cbfc9ade0dc6ecccd16d4d35a5e2f315081da774240a7cd7af36",
+      "type": "HAS_RED_FLAG",
+      "source_id": "disease:headache",
+      "source_label": "Disease",
+      "target_id": "redflag:other-systemic-disease-severe-symptomatic-primary-headache-disorders",
+      "target_label": "RedFlag",
+      "document_id": "ICMR_STW_headache_8563fdca",
+      "guideline_title": "Headache",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_headache_8563fdca",
+        "guideline_title": "Headache",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "other systemic disease • Severe symptomatic primary headache disorders | essential work up, diagnosis and treatment as per individual case can be discharged | Migraine | Give prophylaxis for adequate duration of time and taper after remission"
+      },
+      "source_text": "other systemic disease • Severe symptomatic primary headache disorders | essential work up, diagnosis and treatment as per individual case can be discharged | Migraine | Give prophylaxis for adequate duration of time and taper after remission"
+    },
+    {
+      "id": "b7aabbe9fc0870b15ce7e6e36dd1ff86bbb5b8d99790a3b2d80d2eb660bb76f6",
+      "type": "SUPPORTED_BY",
+      "source_id": "redflag:keep-a-high-threshold-for-invasive-procedures",
+      "source_label": "RedFlag",
+      "target_id": "clinicalchunk:e241716ba88ca6033b92f0f8",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_headache_8563fdca",
+      "guideline_title": "Headache",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_headache_8563fdca",
+        "guideline_title": "Headache",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "KEEP A HIGH THRESHOLD FOR INVASIVE PROCEDURES"
+      },
+      "source_text": "KEEP A HIGH THRESHOLD FOR INVASIVE PROCEDURES"
+    },
+    {
+      "id": "bf81a11e0717ad2c47f68e5c6d5aded885bdbfeeb20c341958bd495e7484e6e3",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:e241716ba88ca6033b92f0f8",
+      "source_label": "ClinicalChunk",
+      "target_id": "redflag:keep-a-high-threshold-for-invasive-procedures",
+      "target_label": "RedFlag",
+      "document_id": "ICMR_STW_headache_8563fdca",
+      "guideline_title": "Headache",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_headache_8563fdca",
+        "guideline_title": "Headache",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "KEEP A HIGH THRESHOLD FOR INVASIVE PROCEDURES"
+      },
+      "source_text": "KEEP A HIGH THRESHOLD FOR INVASIVE PROCEDURES"
+    },
+    {
+      "id": "c6537086bbc744db036bb1219fa60796fe372da1f23398be1335c522a8202520",
+      "type": "HAS_RED_FLAG",
+      "source_id": "disease:headache",
+      "source_label": "Disease",
+      "target_id": "redflag:keep-a-high-threshold-for-invasive-procedures",
+      "target_label": "RedFlag",
+      "document_id": "ICMR_STW_headache_8563fdca",
+      "guideline_title": "Headache",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_headache_8563fdca",
+        "guideline_title": "Headache",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "KEEP A HIGH THRESHOLD FOR INVASIVE PROCEDURES"
+      },
+      "source_text": "KEEP A HIGH THRESHOLD FOR INVASIVE PROCEDURES"
+    },
+    {
+      "id": "213c4f5b878bbfdfc698417b8f6e264e319cef9fc672d677649acc832a74e68c",
+      "type": "SUPPORTED_BY",
+      "source_id": "referralcriteria:signs-should-be",
+      "source_label": "ReferralCriteria",
+      "target_id": "clinicalchunk:e241716ba88ca6033b92f0f8",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_headache_8563fdca",
+      "guideline_title": "Headache",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_headache_8563fdca",
+        "guideline_title": "Headache",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "signs should be"
+      },
+      "source_text": "signs should be"
+    },
+    {
+      "id": "6c5cdf791eb6bf0fbd9c2d73db855b75f55c7a3c37cb8180d35334d2cc706eb1",
+      "type": "REFER_IF",
+      "source_id": "disease:headache",
+      "source_label": "Disease",
+      "target_id": "referralcriteria:signs-should-be",
+      "target_label": "ReferralCriteria",
+      "document_id": "ICMR_STW_headache_8563fdca",
+      "guideline_title": "Headache",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_headache_8563fdca",
+        "guideline_title": "Headache",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "signs should be"
+      },
+      "source_text": "signs should be"
+    },
+    {
+      "id": "60c058e9ec43875fd4d05cdf86d6d21e3a6d354afed5e01ca14cd543c2f5f995",
+      "type": "SUPPORTED_BY",
+      "source_id": "referralcriteria:immediately-referred-and",
+      "source_label": "ReferralCriteria",
+      "target_id": "clinicalchunk:e241716ba88ca6033b92f0f8",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_headache_8563fdca",
+      "guideline_title": "Headache",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_headache_8563fdca",
+        "guideline_title": "Headache",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "immediately referred and"
+      },
+      "source_text": "immediately referred and"
+    },
+    {
+      "id": "46d84e39d2d23b8ee7f9988243a66ddc4179e53c7909e91c45080753da686b28",
+      "type": "REFER_IF",
+      "source_id": "disease:headache",
+      "source_label": "Disease",
+      "target_id": "referralcriteria:immediately-referred-and",
+      "target_label": "ReferralCriteria",
+      "document_id": "ICMR_STW_headache_8563fdca",
+      "guideline_title": "Headache",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_headache_8563fdca",
+        "guideline_title": "Headache",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "immediately referred and"
+      },
+      "source_text": "immediately referred and"
+    },
+    {
+      "id": "3c902be7d6415e94a1ac8d93634081c35b634d9388237cf3dce19010d13e4fce",
+      "type": "SUPPORTED_BY",
+      "source_id": "referralcriteria:investigated-for",
+      "source_label": "ReferralCriteria",
+      "target_id": "clinicalchunk:e241716ba88ca6033b92f0f8",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_headache_8563fdca",
+      "guideline_title": "Headache",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_headache_8563fdca",
+        "guideline_title": "Headache",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "investigated for"
+      },
+      "source_text": "investigated for"
+    },
+    {
+      "id": "ebc9c5822050427a5e2d6d381d805141a4dc281ac92dad0e0f2acd96d05dec5e",
+      "type": "REFER_IF",
+      "source_id": "disease:headache",
+      "source_label": "Disease",
+      "target_id": "referralcriteria:investigated-for",
+      "target_label": "ReferralCriteria",
+      "document_id": "ICMR_STW_headache_8563fdca",
+      "guideline_title": "Headache",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_headache_8563fdca",
+        "guideline_title": "Headache",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "investigated for"
+      },
+      "source_text": "investigated for"
+    },
+    {
+      "id": "f062267f3974d63e35c1da6ba02a845b3713eba9387350d7a0e6a5af7b9f50e0",
+      "type": "SUPPORTED_BY",
+      "source_id": "referralcriteria:potentially-dangerous",
+      "source_label": "ReferralCriteria",
+      "target_id": "clinicalchunk:e241716ba88ca6033b92f0f8",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_headache_8563fdca",
+      "guideline_title": "Headache",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_headache_8563fdca",
+        "guideline_title": "Headache",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "potentially dangerous"
+      },
+      "source_text": "potentially dangerous"
+    },
+    {
+      "id": "30fe6335115d0ae0c42a7ef737bc1b1e38b04b80f2af3cf8c896c12a9f943001",
+      "type": "REFER_IF",
+      "source_id": "disease:headache",
+      "source_label": "Disease",
+      "target_id": "referralcriteria:potentially-dangerous",
+      "target_label": "ReferralCriteria",
+      "document_id": "ICMR_STW_headache_8563fdca",
+      "guideline_title": "Headache",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_headache_8563fdca",
+        "guideline_title": "Headache",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "potentially dangerous"
+      },
+      "source_text": "potentially dangerous"
+    },
+    {
+      "id": "e1009ec141c460b384bbfd68c684368f022f38f0c1ff3595bb31306fc7734f55",
+      "type": "SUPPORTED_BY",
+      "source_id": "referralcriteria:follow-up-of-headache-patients",
+      "source_label": "ReferralCriteria",
+      "target_id": "clinicalchunk:e241716ba88ca6033b92f0f8",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_headache_8563fdca",
+      "guideline_title": "Headache",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_headache_8563fdca",
+        "guideline_title": "Headache",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "FOLLOW UP OF HEADACHE PATIENTS"
+      },
+      "source_text": "FOLLOW UP OF HEADACHE PATIENTS"
+    },
+    {
+      "id": "1afa2085e0fbaa189d1562f76fea79389331313c4a0dec99a18e15fdd9fe9869",
+      "type": "REFER_IF",
+      "source_id": "disease:headache",
+      "source_label": "Disease",
+      "target_id": "referralcriteria:follow-up-of-headache-patients",
+      "target_label": "ReferralCriteria",
+      "document_id": "ICMR_STW_headache_8563fdca",
+      "guideline_title": "Headache",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_headache_8563fdca",
+        "guideline_title": "Headache",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "FOLLOW UP OF HEADACHE PATIENTS"
+      },
+      "source_text": "FOLLOW UP OF HEADACHE PATIENTS"
+    },
+    {
+      "id": "5e3212db344baa009cd182b021f18cb6f65d1df67b9ff2b5497b4f1a7db48e23",
+      "type": "SUPPORTED_BY",
+      "source_id": "referralcriteria:intra-cerebral-hemorrhage",
+      "source_label": "ReferralCriteria",
+      "target_id": "clinicalchunk:e241716ba88ca6033b92f0f8",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_headache_8563fdca",
+      "guideline_title": "Headache",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_headache_8563fdca",
+        "guideline_title": "Headache",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Intra cerebral hemorrhage"
+      },
+      "source_text": "Intra cerebral hemorrhage"
+    },
+    {
+      "id": "dde8dba48cfaae7a562f4bfa85cd681e6c58414683befa053f3ab89debf8a72e",
+      "type": "REFER_IF",
+      "source_id": "disease:headache",
+      "source_label": "Disease",
+      "target_id": "referralcriteria:intra-cerebral-hemorrhage",
+      "target_label": "ReferralCriteria",
+      "document_id": "ICMR_STW_headache_8563fdca",
+      "guideline_title": "Headache",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_headache_8563fdca",
+        "guideline_title": "Headache",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Intra cerebral hemorrhage"
+      },
+      "source_text": "Intra cerebral hemorrhage"
+    },
+    {
+      "id": "a2b6d21bd048ed3a53671d793390e7565612dc7376dd97659e0083fe1009832f",
+      "type": "SUPPORTED_BY",
+      "source_id": "referralcriteria:cerebral-venous-sinus-thrombosis",
+      "source_label": "ReferralCriteria",
+      "target_id": "clinicalchunk:e241716ba88ca6033b92f0f8",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_headache_8563fdca",
+      "guideline_title": "Headache",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_headache_8563fdca",
+        "guideline_title": "Headache",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Cerebral venous sinus thrombosis"
+      },
+      "source_text": "Cerebral venous sinus thrombosis"
+    },
+    {
+      "id": "e1701dc942260490a9d0720878f9affd2a73ff8117b166311120c0ae73e59a19",
+      "type": "REFER_IF",
+      "source_id": "disease:headache",
+      "source_label": "Disease",
+      "target_id": "referralcriteria:cerebral-venous-sinus-thrombosis",
+      "target_label": "ReferralCriteria",
+      "document_id": "ICMR_STW_headache_8563fdca",
+      "guideline_title": "Headache",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_headache_8563fdca",
+        "guideline_title": "Headache",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Cerebral venous sinus thrombosis"
+      },
+      "source_text": "Cerebral venous sinus thrombosis"
+    },
+    {
+      "id": "89257282bf11a69c79ae56744f41b1e970e088bde76bfcc05bf9518abfbd8116",
+      "type": "SUPPORTED_BY",
+      "source_id": "referralcriteria:refer-to-tertiary-care",
+      "source_label": "ReferralCriteria",
+      "target_id": "clinicalchunk:d874ec76aad7b0f2c12bce97",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_headache_8563fdca",
+      "guideline_title": "Headache",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_headache_8563fdca",
+        "guideline_title": "Headache",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Refer to tertiary care"
+      },
+      "source_text": "Refer to tertiary care"
+    },
+    {
+      "id": "fb24ea169a0073c39eb7f1feb755a801778e94862069752b5f50ebe449e7046e",
+      "type": "REFER_IF",
+      "source_id": "disease:headache",
+      "source_label": "Disease",
+      "target_id": "referralcriteria:refer-to-tertiary-care",
+      "target_label": "ReferralCriteria",
+      "document_id": "ICMR_STW_headache_8563fdca",
+      "guideline_title": "Headache",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_headache_8563fdca",
+        "guideline_title": "Headache",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Refer to tertiary care"
+      },
+      "source_text": "Refer to tertiary care"
+    },
+    {
+      "id": "1ebe45f05d1e99a4c65ffce0c8070c88ff7741eeae484c682ca52d390260f1b2",
+      "type": "SUPPORTED_BY",
+      "source_id": "referralcriteria:refer-to-higher",
+      "source_label": "ReferralCriteria",
+      "target_id": "clinicalchunk:3694d314a83f59dafc26fdcb",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_headache_8563fdca",
+      "guideline_title": "Headache",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_headache_8563fdca",
+        "guideline_title": "Headache",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Refer to higher"
+      },
+      "source_text": "Refer to higher"
+    },
+    {
+      "id": "0565d16b54bfea90df89d0a132b02e5cf33354bf666f918c30f79a9a54191a25",
+      "type": "REFER_IF",
+      "source_id": "disease:headache",
+      "source_label": "Disease",
+      "target_id": "referralcriteria:refer-to-higher",
+      "target_label": "ReferralCriteria",
+      "document_id": "ICMR_STW_headache_8563fdca",
+      "guideline_title": "Headache",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_headache_8563fdca",
+        "guideline_title": "Headache",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Refer to higher"
+      },
+      "source_text": "Refer to higher"
+    }
+  ]
+}

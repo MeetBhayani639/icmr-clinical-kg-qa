@@ -1,0 +1,1913 @@
+{
+  "document_id": "ICMR_STW_bradyarrythmias_24935cb6",
+  "guideline_title": "Bradyarrythmias",
+  "source_checksum": "02aa8512bb92c158e055152b6218b88dc9b935c61fad1eae6b93d0ab3ed1c6b2",
+  "extraction_method": "rule_nlp_extracted",
+  "node_count": 30,
+  "relationship_count": 62,
+  "nodes": [
+    {
+      "id": "guideline:bradyarrythmias",
+      "label": "Guideline",
+      "name": "Bradyarrythmias",
+      "document_id": "ICMR_STW_bradyarrythmias_24935cb6",
+      "guideline_title": "Bradyarrythmias",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_bradyarrythmias_24935cb6",
+          "guideline_title": "Bradyarrythmias",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Bradyarrythmias"
+        }
+      ],
+      "properties": {
+        "source_url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1771492063_bradyarrthymia13_2_2.pdf",
+        "original_filename": "ICMR_STW_bradyarrythmias_24935cb6.pdf",
+        "specialty": "Cardiology"
+      }
+    },
+    {
+      "id": "organization:indian-council-of-medical-research",
+      "label": "Organization",
+      "name": "Indian Council of Medical Research",
+      "document_id": "ICMR_STW_bradyarrythmias_24935cb6",
+      "guideline_title": "Bradyarrythmias",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_bradyarrythmias_24935cb6",
+          "guideline_title": "Bradyarrythmias",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "© Indian Council of Medical Research and Department of Health Research, Ministry of Health & Family Welfare, Government of India."
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "organization:department-of-health-research",
+      "label": "Organization",
+      "name": "Department of Health Research",
+      "document_id": "ICMR_STW_bradyarrythmias_24935cb6",
+      "guideline_title": "Bradyarrythmias",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_bradyarrythmias_24935cb6",
+          "guideline_title": "Bradyarrythmias",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "© Indian Council of Medical Research and Department of Health Research, Ministry of Health & Family Welfare, Government of India."
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "disease:bradyarrthymias-in-symptomatic-patients",
+      "label": "Disease",
+      "name": "BRADYARRTHYMIAS IN SYMPTOMATIC PATIENTS",
+      "document_id": "ICMR_STW_bradyarrythmias_24935cb6",
+      "guideline_title": "Bradyarrythmias",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_bradyarrythmias_24935cb6",
+          "guideline_title": "Bradyarrythmias",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "BRADYARRTHYMIAS IN SYMPTOMATIC PATIENTS"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "workflow:bradyarrthymias-in-symptomatic-patients",
+      "label": "Workflow",
+      "name": "BRADYARRTHYMIAS IN SYMPTOMATIC PATIENTS",
+      "document_id": "ICMR_STW_bradyarrythmias_24935cb6",
+      "guideline_title": "Bradyarrythmias",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_bradyarrythmias_24935cb6",
+          "guideline_title": "Bradyarrythmias",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "BRADYARRTHYMIAS IN SYMPTOMATIC PATIENTS"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "section:bradyarrthymias-in-symptomatic-patients-clinical-findings",
+      "label": "Section",
+      "name": "BRADYARRTHYMIAS IN SYMPTOMATIC PATIENTS — Clinical Findings",
+      "document_id": "ICMR_STW_bradyarrythmias_24935cb6",
+      "guideline_title": "Bradyarrythmias",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_bradyarrythmias_24935cb6",
+          "guideline_title": "Bradyarrythmias",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "EXAMINATION"
+        }
+      ],
+      "properties": {
+        "section_type": "Clinical Findings"
+      }
+    },
+    {
+      "id": "clinicalchunk:025dfa51301ca8b387923cb8",
+      "label": "ClinicalChunk",
+      "name": "Standard Treatment Workflow (STW) BRADYARRTHYMIAS IN SYMPTOMATIC PATIENTS ICD-11-MC81.1 WHEN TO SUSPECT Patient with any of the following symptoms, AND a pulse rate < 50bpm: (persis- tent) Syncope/ presyncope/ dizziness Lethargy/ fatigue EVALUATION AND MANAGEMENT OF STABLE PATIENTS EVALUATION AND TREATMENT OF UNSTABLE PATIENTS BASIC EVALUATION • Syncope/presyncope: frequency, associated fall/ injury/incontinence • Exertional angina or known coronary artery diseas • Look for reversible cause like drugs ( Beta-blockers, Calcium Channel Blockers or digoxin) • Known hypothyroidism or kidney disease .. Sleep aponea • Patient with an implanted pacemaker or other device • Drowsiness/ impaired consciousness • Pulse, BP Patient presenting to PHC/CHC: • 12-lead ECG • Blood urea, serum creatinine • Electrolytes • Blood sugar • TSH HISTORY EXAMINATION TESTS TO BE DONE • Hypotension (SBP <90 mmHg), im",
+      "document_id": "ICMR_STW_bradyarrythmias_24935cb6",
+      "guideline_title": "Bradyarrythmias",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_bradyarrythmias_24935cb6",
+          "guideline_title": "Bradyarrythmias",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Standard Treatment Workﬂow (STW) BRADYARRTHYMIAS IN SYMPTOMATIC PATIENTS ICD-11-MC81.1 WHEN TO SUSPECT Patient with any of the following symptoms, AND a pulse rate < 50bpm: (persis- tent) Syncope/ presyncope/ dizziness Lethargy/ fatigue EVALUATION AND MANAGEMENT OF STABLE PATIENTS EVALUATION AND TREATMENT OF UNSTABLE PATIENTS BASIC EVALUATION • Syncope/presyncope: frequency, associated fall/ injury/incontinence • Exertional angina or known coronary artery diseas • Look for reversible cause like "
+        }
+      ],
+      "properties": {
+        "text": "Standard Treatment Workﬂow (STW) BRADYARRTHYMIAS IN SYMPTOMATIC PATIENTS ICD-11-MC81.1 WHEN TO SUSPECT Patient with any of the following symptoms, AND a pulse rate < 50bpm: (persis- tent) Syncope/ presyncope/ dizziness Lethargy/ fatigue EVALUATION AND MANAGEMENT OF STABLE PATIENTS EVALUATION AND TREATMENT OF UNSTABLE PATIENTS BASIC EVALUATION • Syncope/presyncope: frequency, associated fall/ injury/incontinence • Exertional angina or known coronary artery diseas • Look for reversible cause like drugs ( Beta-blockers, Calcium Channel Blockers or digoxin) • Known hypothyroidism or kidney disease .. Sleep aponea • Patient with an implanted pacemaker or other device • Drowsiness/ impaired consciousness • Pulse, BP Patient presenting to PHC/CHC: • 12-lead ECG • Blood urea, serum creatinine • Electrolytes • Blood sugar • TSH HISTORY EXAMINATION TESTS TO BE DONE • Hypotension (SBP <90 mmHg), im",
+        "status": "extracted"
+      }
+    },
+    {
+      "id": "clinicalchunk:9269d645ddd9394bc3cc608a",
+      "label": "ClinicalChunk",
+      "name": "paired consciousness or ongoing chest pain • Recurrent or ongoing syncope/presyncope • Associated headache with or without neurologic deficit (suspect intracranial event) • Patient with a pre-existing device • If ECG available, evidence of any of the following - Complete heart block - Sinus node disease with pauses >3 s long - Bradycardia (HR < 50 bpm) 1. TREATMENT OF ASSOCIATED CONDITIONS - Suspected drug (BB or CCB) overdose: • Withhold the drug - Hyperkalemia(serum K+>6meq/l orwith ECG chages of hyperkalemia) 1. Stop exogenous potassium, K sparing diuretics, NSAID, RAAS inhibitors 2. 10 ml of 10% calcium gluconate over 10 mins 3. IV insulin with glucose 4. IV sodabicarb 5. Salbutamol inhalation/ loop diuretics/ potassium binders 2. TEMPORARY PACEMAKER INSERTION (iv dopamine or isopranaline may be given till the time TPI can be placed) Findings on 12-lead ECG • Atrioventricular block •",
+      "document_id": "ICMR_STW_bradyarrythmias_24935cb6",
+      "guideline_title": "Bradyarrythmias",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_bradyarrythmias_24935cb6",
+          "guideline_title": "Bradyarrythmias",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "paired consciousness or ongoing chest pain • Recurrent or ongoing syncope/presyncope • Associated headache with or without neurologic deﬁcit (suspect intracranial event) • Patient with a pre-existing device • If ECG available, evidence of any of the following - Complete heart block - Sinus node disease with pauses >3 s long - Bradycardia (HR < 50 bpm) 1. TREATMENT OF ASSOCIATED CONDITIONS - Suspected drug (BB or CCB) overdose: • Withhold the drug - Hyperkalemia(serum K+>6meq/l orwith ECG chages "
+        }
+      ],
+      "properties": {
+        "text": "paired consciousness or ongoing chest pain • Recurrent or ongoing syncope/presyncope • Associated headache with or without neurologic deﬁcit (suspect intracranial event) • Patient with a pre-existing device • If ECG available, evidence of any of the following - Complete heart block - Sinus node disease with pauses >3 s long - Bradycardia (HR < 50 bpm) 1. TREATMENT OF ASSOCIATED CONDITIONS - Suspected drug (BB or CCB) overdose: • Withhold the drug - Hyperkalemia(serum K+>6meq/l orwith ECG chages of hyperkalemia) 1. Stop exogenous potassium, K sparing diuretics, NSAID, RAAS inhibitors 2. 10 ml of 10% calcium gluconate over 10 mins 3. IV insulin with glucose 4. IV sodabicarb 5. Salbutamol inhalation/ loop diuretics/ potassium binders 2. TEMPORARY PACEMAKER INSERTION (iv dopamine or isopranaline may be given till the time TPI can be placed) Findings on 12-lead ECG • Atrioventricular block •",
+        "status": "extracted"
+      }
+    },
+    {
+      "id": "clinicalchunk:949736ec82a880b13787343c",
+      "label": "ClinicalChunk",
+      "name": "Sinus node dysfunction • Bundle branch blocks, tri-fascicular blocks • AF with CHB INDICATIONS FOR URGENT TREATMENT/REFERRAL GENERAL APPROACH TO PATIENTS WITH SYMPTOMATIC BRADYCARDIA INDICATIONS FOR PERMANENT PACING 1. Rule out associated conditions Drug toxicity (BB, CCB, clonidine, Lithium) Renal dysfunction, hyperkalemia Sleep apnea 2. Transthoracic echocardiography AV CONDUCTION DISEASE • Complete heart block, advanced AV block, or Mobitz Type II block • Associated neuromuscular disease SINUS NODE DYSFUNCTION • Symptomatic patients with sinus pauses > 3s long with symptom correlation or heart rate <40/min during awake hours OTHER CONDUCTION DISORDERS WITH 1:1 AV CONDUCTION • Unexplained syncope in a patient with BBB or documented transient high grade AV block with no reversible cause identified • Others (alternating BBB, infiltrative/ neuromuscular disease) 1. Advanced imaging (cMRI) m",
+      "document_id": "ICMR_STW_bradyarrythmias_24935cb6",
+      "guideline_title": "Bradyarrythmias",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_bradyarrythmias_24935cb6",
+          "guideline_title": "Bradyarrythmias",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Sinus node dysfunction • Bundle branch blocks, tri-fascicular blocks • AF with CHB INDICATIONS FOR URGENT TREATMENT/REFERRAL GENERAL APPROACH TO PATIENTS WITH SYMPTOMATIC BRADYCARDIA INDICATIONS FOR PERMANENT PACING 1. Rule out associated conditions Drug toxicity (BB, CCB, clonidine, Lithium) Renal dysfunction, hyperkalemia Sleep apnea 2. Transthoracic echocardiography AV CONDUCTION DISEASE • Complete heart block, advanced AV block, or Mobitz Type II block • Associated neuromuscular disease SINU"
+        }
+      ],
+      "properties": {
+        "text": "Sinus node dysfunction • Bundle branch blocks, tri-fascicular blocks • AF with CHB INDICATIONS FOR URGENT TREATMENT/REFERRAL GENERAL APPROACH TO PATIENTS WITH SYMPTOMATIC BRADYCARDIA INDICATIONS FOR PERMANENT PACING 1. Rule out associated conditions Drug toxicity (BB, CCB, clonidine, Lithium) Renal dysfunction, hyperkalemia Sleep apnea 2. Transthoracic echocardiography AV CONDUCTION DISEASE • Complete heart block, advanced AV block, or Mobitz Type II block • Associated neuromuscular disease SINUS NODE DYSFUNCTION • Symptomatic patients with sinus pauses > 3s long with symptom correlation or heart rate <40/min during awake hours OTHER CONDUCTION DISORDERS WITH 1:1 AV CONDUCTION • Unexplained syncope in a patient with BBB or documented transient high grade AV block with no reversible cause identiﬁed • Others (alternating BBB, inﬁltrative/ neuromuscular disease) 1. Advanced imaging (cMRI) m",
+        "status": "extracted"
+      }
+    },
+    {
+      "id": "clinicalchunk:c8087bf51b8ace86f3183c4e",
+      "label": "ClinicalChunk",
+      "name": "ay be needed if infiltrative disease is suspected 2. Ambulatory ECG may be needed - In patients with first or second degree AV block for symptom correlation - In patients with suspected sinus node disease for detection of pauses and symptom correlation - In symptomatic patients with LBBB or bifascicular block 3. Implantable Loop Recorder and EPS (consult published society guidelines) ADDITIONAL TESTING 1. SND with intact AV conduction - Atrial-based single or dual chamber pacing - VVI pacing is reasonable if symptoms are infrequent 2. AV Conduction disease - VVI/Dual chamber pacing in patients with LVEF >50% - CRT/LBBA pacing system pacing in patients with LVEF <40% RECOMMENDED PACING MODES Breathlessness/ chest pain on exertion This STW has been prepared by national experts of India with feasibility considerations for various levels of healthcare system in the country. These broad guideli",
+      "document_id": "ICMR_STW_bradyarrythmias_24935cb6",
+      "guideline_title": "Bradyarrythmias",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_bradyarrythmias_24935cb6",
+          "guideline_title": "Bradyarrythmias",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "ay be needed if inﬁltrative disease is suspected 2. Ambulatory ECG may be needed - In patients with ﬁrst or second degree AV block for symptom correlation - In patients with suspected sinus node disease for detection of pauses and symptom correlation - In symptomatic patients with LBBB or bifascicular block 3. Implantable Loop Recorder and EPS (consult published society guidelines) ADDITIONAL TESTING 1. SND with intact AV conduction - Atrial-based single or dual chamber pacing - VVI pacing is re"
+        }
+      ],
+      "properties": {
+        "text": "ay be needed if inﬁltrative disease is suspected 2. Ambulatory ECG may be needed - In patients with ﬁrst or second degree AV block for symptom correlation - In patients with suspected sinus node disease for detection of pauses and symptom correlation - In symptomatic patients with LBBB or bifascicular block 3. Implantable Loop Recorder and EPS (consult published society guidelines) ADDITIONAL TESTING 1. SND with intact AV conduction - Atrial-based single or dual chamber pacing - VVI pacing is reasonable if symptoms are infrequent 2. AV Conduction disease - VVI/Dual chamber pacing in patients with LVEF >50% - CRT/LBBA pacing system pacing in patients with LVEF <40% RECOMMENDED PACING MODES Breathlessness/ chest pain on exertion This STW has been prepared by national experts of India with feasibility considerations for various levels of healthcare system in the country. These broad guideli",
+        "status": "extracted"
+      }
+    },
+    {
+      "id": "clinicalchunk:ba155f2fb2ab07072a25eb21",
+      "label": "ClinicalChunk",
+      "name": "nes are advisory, and are based on expert opinions and available scientific evidence. There may be variations in the management of an individual patient based on his/her specific condition, as decided by the treating physician. There will be no indemnity for direct or indirect consequences. Kindly visit our web portal (stw.icmr.org.in) for more information. © Indian Council of Medical Research and Department of Health Research, Ministry of Health & Family Welfare, Government of India. Department of Health Research Ministry of Health and Family Welfare, Government of India January/ 2025 ECG: SINUS BRADYCARDIA ECG: THIRD DEGREE HEART BLOCK BRADYARRHYTHMIA MANAGEMENT: RESTORING LIFE'S NATURAL RHYTHM REFERENCES ABBREVIATIONS 1. Kusumoto FM et al. 2018 ACC/AHA/HRS guidelines on evaluation and management of patients with bradycardia & cardiac conduction delay. J Am Coll Cardiol(2019)74,e51-156 2",
+      "document_id": "ICMR_STW_bradyarrythmias_24935cb6",
+      "guideline_title": "Bradyarrythmias",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_bradyarrythmias_24935cb6",
+          "guideline_title": "Bradyarrythmias",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "nes are advisory, and are based on expert opinions and available scientiﬁc evidence. There may be variations in the management of an individual patient based on his/her speciﬁc condition, as decided by the treating physician. There will be no indemnity for direct or indirect consequences. Kindly visit our web portal (stw.icmr.org.in) for more information. © Indian Council of Medical Research and Department of Health Research, Ministry of Health & Family Welfare, Government of India. Department o"
+        }
+      ],
+      "properties": {
+        "text": "nes are advisory, and are based on expert opinions and available scientiﬁc evidence. There may be variations in the management of an individual patient based on his/her speciﬁc condition, as decided by the treating physician. There will be no indemnity for direct or indirect consequences. Kindly visit our web portal (stw.icmr.org.in) for more information. © Indian Council of Medical Research and Department of Health Research, Ministry of Health & Family Welfare, Government of India. Department of Health Research Ministry of Health and Family Welfare, Government of India January/ 2025 ECG: SINUS BRADYCARDIA ECG: THIRD DEGREE HEART BLOCK BRADYARRHYTHMIA MANAGEMENT: RESTORING LIFE'S NATURAL RHYTHM REFERENCES ABBREVIATIONS 1. Kusumoto FM et al. 2018 ACC/AHA/HRS guidelines on evaluation and management of patients with bradycardia & cardiac conduction delay. J Am Coll Cardiol(2019)74,e51-156 2",
+        "status": "extracted"
+      }
+    },
+    {
+      "id": "clinicalchunk:b1cb4ab3ffa450d24b0fefca",
+      "label": "ClinicalChunk",
+      "name": ". Glikson M et al. 2021 ESC guidelines on cardiac pacing and cardiac resynchronization therapy. European Heart J (2021)00,1-94 BB: Beta Blocker CCB: Calcium Channel Blockers CMRI: Cardiac Magnetic Resonance Imaging CRT: Cardiac Resynchronization Therapy ECG: Electrocardiogram LVEF: Left Ventricular Ejection Fraction VVI: Velocity Vector Imaging LBBA: Left Bundle Branch Area",
+      "document_id": "ICMR_STW_bradyarrythmias_24935cb6",
+      "guideline_title": "Bradyarrythmias",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_bradyarrythmias_24935cb6",
+          "guideline_title": "Bradyarrythmias",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": ". Glikson M et al. 2021 ESC guidelines on cardiac pacing and cardiac resynchronization therapy. European Heart J (2021)00,1-94 BB: Beta Blocker CCB: Calcium Channel Blockers CMRI: Cardiac Magnetic Resonance Imaging CRT: Cardiac Resynchronization Therapy ECG: Electrocardiogram LVEF: Left Ventricular Ejection Fraction VVI: Velocity Vector Imaging LBBA: Left Bundle Branch Area"
+        }
+      ],
+      "properties": {
+        "text": ". Glikson M et al. 2021 ESC guidelines on cardiac pacing and cardiac resynchronization therapy. European Heart J (2021)00,1-94 BB: Beta Blocker CCB: Calcium Channel Blockers CMRI: Cardiac Magnetic Resonance Imaging CRT: Cardiac Resynchronization Therapy ECG: Electrocardiogram LVEF: Left Ventricular Ejection Fraction VVI: Velocity Vector Imaging LBBA: Left Bundle Branch Area",
+        "status": "extracted"
+      }
+    },
+    {
+      "id": "symptom:dizziness",
+      "label": "Symptom",
+      "name": "dizziness",
+      "document_id": "ICMR_STW_bradyarrythmias_24935cb6",
+      "guideline_title": "Bradyarrythmias",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_bradyarrythmias_24935cb6",
+          "guideline_title": "Bradyarrythmias",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Syncope/ presyncope/ dizziness"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "symptom:syncope",
+      "label": "Symptom",
+      "name": "syncope",
+      "document_id": "ICMR_STW_bradyarrythmias_24935cb6",
+      "guideline_title": "Bradyarrythmias",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_bradyarrythmias_24935cb6",
+          "guideline_title": "Bradyarrythmias",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Syncope/ presyncope/ dizziness"
+        },
+        {
+          "document_id": "ICMR_STW_bradyarrythmias_24935cb6",
+          "guideline_title": "Bradyarrythmias",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Syncope/presyncope: frequency, associated fall/ injury/incontinence"
+        },
+        {
+          "document_id": "ICMR_STW_bradyarrythmias_24935cb6",
+          "guideline_title": "Bradyarrythmias",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Recurrent or ongoing syncope/presyncope"
+        },
+        {
+          "document_id": "ICMR_STW_bradyarrythmias_24935cb6",
+          "guideline_title": "Bradyarrythmias",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Unexplained syncope in a patient with BBB or"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "symptom:fatigue",
+      "label": "Symptom",
+      "name": "fatigue",
+      "document_id": "ICMR_STW_bradyarrythmias_24935cb6",
+      "guideline_title": "Bradyarrythmias",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_bradyarrythmias_24935cb6",
+          "guideline_title": "Bradyarrythmias",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Lethargy/ fatigue"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "diagnostictest:electrocardiogram",
+      "label": "DiagnosticTest",
+      "name": "electrocardiogram",
+      "document_id": "ICMR_STW_bradyarrythmias_24935cb6",
+      "guideline_title": "Bradyarrythmias",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_bradyarrythmias_24935cb6",
+          "guideline_title": "Bradyarrythmias",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "12-lead ECG"
+        },
+        {
+          "document_id": "ICMR_STW_bradyarrythmias_24935cb6",
+          "guideline_title": "Bradyarrythmias",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "If ECG available, evidence of any of the following"
+        },
+        {
+          "document_id": "ICMR_STW_bradyarrythmias_24935cb6",
+          "guideline_title": "Bradyarrythmias",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Hyperkalemia(serum K+>6meq/l orwith ECG chages of hyperkalemia)"
+        },
+        {
+          "document_id": "ICMR_STW_bradyarrythmias_24935cb6",
+          "guideline_title": "Bradyarrythmias",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Findings on 12-lead ECG"
+        },
+        {
+          "document_id": "ICMR_STW_bradyarrythmias_24935cb6",
+          "guideline_title": "Bradyarrythmias",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Ambulatory ECG may be needed"
+        },
+        {
+          "document_id": "ICMR_STW_bradyarrythmias_24935cb6",
+          "guideline_title": "Bradyarrythmias",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "ECG: Electrocardiogram"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "diagnostictest:serum-creatinine",
+      "label": "DiagnosticTest",
+      "name": "serum creatinine",
+      "document_id": "ICMR_STW_bradyarrythmias_24935cb6",
+      "guideline_title": "Bradyarrythmias",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_bradyarrythmias_24935cb6",
+          "guideline_title": "Bradyarrythmias",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Blood urea, serum creatinine"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "diagnostictest:blood-urea",
+      "label": "DiagnosticTest",
+      "name": "blood urea",
+      "document_id": "ICMR_STW_bradyarrythmias_24935cb6",
+      "guideline_title": "Bradyarrythmias",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_bradyarrythmias_24935cb6",
+          "guideline_title": "Bradyarrythmias",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Blood urea, serum creatinine"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "diagnostictest:blood-glucose",
+      "label": "DiagnosticTest",
+      "name": "blood glucose",
+      "document_id": "ICMR_STW_bradyarrythmias_24935cb6",
+      "guideline_title": "Bradyarrythmias",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_bradyarrythmias_24935cb6",
+          "guideline_title": "Bradyarrythmias",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Blood sugar"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "clinicalfinding:hypotension",
+      "label": "ClinicalFinding",
+      "name": "hypotension",
+      "document_id": "ICMR_STW_bradyarrythmias_24935cb6",
+      "guideline_title": "Bradyarrythmias",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_bradyarrythmias_24935cb6",
+          "guideline_title": "Bradyarrythmias",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Hypotension (SBP <90 mmHg), impaired consciousness or ongoing chest"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "symptom:headache",
+      "label": "Symptom",
+      "name": "headache",
+      "document_id": "ICMR_STW_bradyarrythmias_24935cb6",
+      "guideline_title": "Bradyarrythmias",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_bradyarrythmias_24935cb6",
+          "guideline_title": "Bradyarrythmias",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Associated headache with or without neurologic deficit (suspect"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "clinicalfinding:bradycardia",
+      "label": "ClinicalFinding",
+      "name": "bradycardia",
+      "document_id": "ICMR_STW_bradyarrythmias_24935cb6",
+      "guideline_title": "Bradyarrythmias",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_bradyarrythmias_24935cb6",
+          "guideline_title": "Bradyarrythmias",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Bradycardia (HR < 50 bpm)"
+        },
+        {
+          "document_id": "ICMR_STW_bradyarrythmias_24935cb6",
+          "guideline_title": "Bradyarrythmias",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Kusumoto FM et al. 2018 ACC/AHA/HRS guidelines on evaluation and management of patients with bradycardia & cardiac conduction"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "medication:calcium-gluconate",
+      "label": "Medication",
+      "name": "calcium gluconate",
+      "document_id": "ICMR_STW_bradyarrythmias_24935cb6",
+      "guideline_title": "Bradyarrythmias",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_bradyarrythmias_24935cb6",
+          "guideline_title": "Bradyarrythmias",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "10 ml of 10% calcium gluconate over 10 mins"
+        }
+      ],
+      "properties": {
+        "dosage_mentions": [
+          "10 ml"
+        ]
+      }
+    },
+    {
+      "id": "medication:insulin",
+      "label": "Medication",
+      "name": "insulin",
+      "document_id": "ICMR_STW_bradyarrythmias_24935cb6",
+      "guideline_title": "Bradyarrythmias",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_bradyarrythmias_24935cb6",
+          "guideline_title": "Bradyarrythmias",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "IV insulin with glucose"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "medication:salbutamol",
+      "label": "Medication",
+      "name": "salbutamol",
+      "document_id": "ICMR_STW_bradyarrythmias_24935cb6",
+      "guideline_title": "Bradyarrythmias",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_bradyarrythmias_24935cb6",
+          "guideline_title": "Bradyarrythmias",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Salbutamol inhalation/ loop diuretics/ potassium binders"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "medication:dopamine",
+      "label": "Medication",
+      "name": "dopamine",
+      "document_id": "ICMR_STW_bradyarrythmias_24935cb6",
+      "guideline_title": "Bradyarrythmias",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_bradyarrythmias_24935cb6",
+          "guideline_title": "Bradyarrythmias",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "(iv dopamine or isopranaline may be given till the time TPI can be placed)"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "diagnostictest:echocardiography",
+      "label": "DiagnosticTest",
+      "name": "echocardiography",
+      "document_id": "ICMR_STW_bradyarrythmias_24935cb6",
+      "guideline_title": "Bradyarrythmias",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_bradyarrythmias_24935cb6",
+          "guideline_title": "Bradyarrythmias",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Transthoracic echocardiography"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "symptom:chest-pain",
+      "label": "Symptom",
+      "name": "chest pain",
+      "document_id": "ICMR_STW_bradyarrythmias_24935cb6",
+      "guideline_title": "Bradyarrythmias",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_bradyarrythmias_24935cb6",
+          "guideline_title": "Bradyarrythmias",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Breathlessness/ chest pain on exertion"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "symptom:shortness-of-breath",
+      "label": "Symptom",
+      "name": "shortness of breath",
+      "document_id": "ICMR_STW_bradyarrythmias_24935cb6",
+      "guideline_title": "Bradyarrythmias",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_bradyarrythmias_24935cb6",
+          "guideline_title": "Bradyarrythmias",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Breathlessness/ chest pain on exertion"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "diagnostictest:magnetic-resonance-imaging",
+      "label": "DiagnosticTest",
+      "name": "magnetic resonance imaging",
+      "document_id": "ICMR_STW_bradyarrythmias_24935cb6",
+      "guideline_title": "Bradyarrythmias",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_bradyarrythmias_24935cb6",
+          "guideline_title": "Bradyarrythmias",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "CMRI: Cardiac Magnetic Resonance Imaging"
+        }
+      ],
+      "properties": {}
+    }
+  ],
+  "relationships": [
+    {
+      "id": "266ded283e8c3399547705883625d05d4a933007eb3b528a83b4799129dc13bd",
+      "type": "PUBLISHED_BY",
+      "source_id": "guideline:bradyarrythmias",
+      "source_label": "Guideline",
+      "target_id": "organization:indian-council-of-medical-research",
+      "target_label": "Organization",
+      "document_id": "ICMR_STW_bradyarrythmias_24935cb6",
+      "guideline_title": "Bradyarrythmias",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_bradyarrythmias_24935cb6",
+        "guideline_title": "Bradyarrythmias",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "© Indian Council of Medical Research and Department of Health Research, Ministry of Health & Family Welfare, Government of India."
+      },
+      "source_text": "© Indian Council of Medical Research and Department of Health Research, Ministry of Health & Family Welfare, Government of India."
+    },
+    {
+      "id": "410271538d1bdfbd079de9eaa6cbba79e1e01364b8115021423accc09397f3d4",
+      "type": "PUBLISHED_BY",
+      "source_id": "guideline:bradyarrythmias",
+      "source_label": "Guideline",
+      "target_id": "organization:department-of-health-research",
+      "target_label": "Organization",
+      "document_id": "ICMR_STW_bradyarrythmias_24935cb6",
+      "guideline_title": "Bradyarrythmias",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_bradyarrythmias_24935cb6",
+        "guideline_title": "Bradyarrythmias",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "© Indian Council of Medical Research and Department of Health Research, Ministry of Health & Family Welfare, Government of India."
+      },
+      "source_text": "© Indian Council of Medical Research and Department of Health Research, Ministry of Health & Family Welfare, Government of India."
+    },
+    {
+      "id": "9ae9bc58b0ba5912388f0171ae6715b4670076f7a7b5ad93bd485aa3f9d855a4",
+      "type": "PART_OF_GUIDELINE",
+      "source_id": "workflow:bradyarrthymias-in-symptomatic-patients",
+      "source_label": "Workflow",
+      "target_id": "guideline:bradyarrythmias",
+      "target_label": "Guideline",
+      "document_id": "ICMR_STW_bradyarrythmias_24935cb6",
+      "guideline_title": "Bradyarrythmias",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_bradyarrythmias_24935cb6",
+        "guideline_title": "Bradyarrythmias",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "BRADYARRTHYMIAS IN SYMPTOMATIC PATIENTS"
+      },
+      "source_text": "BRADYARRTHYMIAS IN SYMPTOMATIC PATIENTS"
+    },
+    {
+      "id": "34e00f0b6bc3ae11303810dfbf87900eeafb53fbbf41fd121c6e80535481c524",
+      "type": "MENTIONS",
+      "source_id": "workflow:bradyarrthymias-in-symptomatic-patients",
+      "source_label": "Workflow",
+      "target_id": "disease:bradyarrthymias-in-symptomatic-patients",
+      "target_label": "Disease",
+      "document_id": "ICMR_STW_bradyarrythmias_24935cb6",
+      "guideline_title": "Bradyarrythmias",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_bradyarrythmias_24935cb6",
+        "guideline_title": "Bradyarrythmias",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "BRADYARRTHYMIAS IN SYMPTOMATIC PATIENTS"
+      },
+      "source_text": "BRADYARRTHYMIAS IN SYMPTOMATIC PATIENTS"
+    },
+    {
+      "id": "40ac514cb025524816c3d0fffa9445e1ee0349085b233b148d9ac538ae01fe2f",
+      "type": "HAS_SECTION",
+      "source_id": "workflow:bradyarrthymias-in-symptomatic-patients",
+      "source_label": "Workflow",
+      "target_id": "section:bradyarrthymias-in-symptomatic-patients-clinical-findings",
+      "target_label": "Section",
+      "document_id": "ICMR_STW_bradyarrythmias_24935cb6",
+      "guideline_title": "Bradyarrythmias",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_bradyarrythmias_24935cb6",
+        "guideline_title": "Bradyarrythmias",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "EXAMINATION"
+      },
+      "source_text": "EXAMINATION"
+    },
+    {
+      "id": "1a419e72f429b9afac62a52392f373c0f3e49560cdbac8a30fbaa7f75627b123",
+      "type": "HAS_CHUNK",
+      "source_id": "workflow:bradyarrthymias-in-symptomatic-patients",
+      "source_label": "Workflow",
+      "target_id": "clinicalchunk:025dfa51301ca8b387923cb8",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_bradyarrythmias_24935cb6",
+      "guideline_title": "Bradyarrythmias",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_bradyarrythmias_24935cb6",
+        "guideline_title": "Bradyarrythmias",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Standard Treatment Workﬂow (STW) BRADYARRTHYMIAS IN SYMPTOMATIC PATIENTS ICD-11-MC81.1 WHEN TO SUSPECT Patient with any of the following symptoms, AND a pulse rate < 50bpm: (persis- tent) Syncope/ presyncope/ dizziness Lethargy/ fatigue EVALUATION AND MANAGEMENT OF STABLE PATIENTS EVALUATION AND TREATMENT OF UNSTABLE PATIENTS BASIC EVALUATION • Syncope/presyncope: frequency, associated fall/ injury/incontinence • Exertional angina or known coronary artery diseas • Look for reversible cause like "
+      },
+      "source_text": "Standard Treatment Workﬂow (STW) BRADYARRTHYMIAS IN SYMPTOMATIC PATIENTS ICD-11-MC81.1 WHEN TO SUSPECT Patient with any of the following symptoms, AND a pulse rate < 50bpm: (persis- tent) Syncope/ presyncope/ dizziness Lethargy/ fatigue EVALUATION AND MANAGEMENT OF STABLE PATIENTS EVALUATION AND TREATMENT OF UNSTABLE PATIENTS BASIC EVALUATION • Syncope/presyncope: frequency, associated fall/ injury/incontinence • Exertional angina or known coronary artery diseas • Look for reversible cause like "
+    },
+    {
+      "id": "20d680af180947e20439580df596bd70df313ebfebbd52c1c55c79204176123d",
+      "type": "HAS_CHUNK",
+      "source_id": "section:bradyarrthymias-in-symptomatic-patients-clinical-findings",
+      "source_label": "Section",
+      "target_id": "clinicalchunk:025dfa51301ca8b387923cb8",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_bradyarrythmias_24935cb6",
+      "guideline_title": "Bradyarrythmias",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_bradyarrythmias_24935cb6",
+        "guideline_title": "Bradyarrythmias",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Standard Treatment Workﬂow (STW) BRADYARRTHYMIAS IN SYMPTOMATIC PATIENTS ICD-11-MC81.1 WHEN TO SUSPECT Patient with any of the following symptoms, AND a pulse rate < 50bpm: (persis- tent) Syncope/ presyncope/ dizziness Lethargy/ fatigue EVALUATION AND MANAGEMENT OF STABLE PATIENTS EVALUATION AND TREATMENT OF UNSTABLE PATIENTS BASIC EVALUATION • Syncope/presyncope: frequency, associated fall/ injury/incontinence • Exertional angina or known coronary artery diseas • Look for reversible cause like "
+      },
+      "source_text": "Standard Treatment Workﬂow (STW) BRADYARRTHYMIAS IN SYMPTOMATIC PATIENTS ICD-11-MC81.1 WHEN TO SUSPECT Patient with any of the following symptoms, AND a pulse rate < 50bpm: (persis- tent) Syncope/ presyncope/ dizziness Lethargy/ fatigue EVALUATION AND MANAGEMENT OF STABLE PATIENTS EVALUATION AND TREATMENT OF UNSTABLE PATIENTS BASIC EVALUATION • Syncope/presyncope: frequency, associated fall/ injury/incontinence • Exertional angina or known coronary artery diseas • Look for reversible cause like "
+    },
+    {
+      "id": "333d9cf49391b129052c9519b2d150d5b3da038ed598e95a3f9cce3957d6cc57",
+      "type": "HAS_CHUNK",
+      "source_id": "section:bradyarrthymias-in-symptomatic-patients-clinical-findings",
+      "source_label": "Section",
+      "target_id": "clinicalchunk:9269d645ddd9394bc3cc608a",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_bradyarrythmias_24935cb6",
+      "guideline_title": "Bradyarrythmias",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_bradyarrythmias_24935cb6",
+        "guideline_title": "Bradyarrythmias",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "paired consciousness or ongoing chest pain • Recurrent or ongoing syncope/presyncope • Associated headache with or without neurologic deﬁcit (suspect intracranial event) • Patient with a pre-existing device • If ECG available, evidence of any of the following - Complete heart block - Sinus node disease with pauses >3 s long - Bradycardia (HR < 50 bpm) 1. TREATMENT OF ASSOCIATED CONDITIONS - Suspected drug (BB or CCB) overdose: • Withhold the drug - Hyperkalemia(serum K+>6meq/l orwith ECG chages "
+      },
+      "source_text": "paired consciousness or ongoing chest pain • Recurrent or ongoing syncope/presyncope • Associated headache with or without neurologic deﬁcit (suspect intracranial event) • Patient with a pre-existing device • If ECG available, evidence of any of the following - Complete heart block - Sinus node disease with pauses >3 s long - Bradycardia (HR < 50 bpm) 1. TREATMENT OF ASSOCIATED CONDITIONS - Suspected drug (BB or CCB) overdose: • Withhold the drug - Hyperkalemia(serum K+>6meq/l orwith ECG chages "
+    },
+    {
+      "id": "5c7562fc8474942dbb4467fb8516bdf865a0121a13e53cd8ed52945784a2f279",
+      "type": "HAS_CHUNK",
+      "source_id": "section:bradyarrthymias-in-symptomatic-patients-clinical-findings",
+      "source_label": "Section",
+      "target_id": "clinicalchunk:949736ec82a880b13787343c",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_bradyarrythmias_24935cb6",
+      "guideline_title": "Bradyarrythmias",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_bradyarrythmias_24935cb6",
+        "guideline_title": "Bradyarrythmias",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Sinus node dysfunction • Bundle branch blocks, tri-fascicular blocks • AF with CHB INDICATIONS FOR URGENT TREATMENT/REFERRAL GENERAL APPROACH TO PATIENTS WITH SYMPTOMATIC BRADYCARDIA INDICATIONS FOR PERMANENT PACING 1. Rule out associated conditions Drug toxicity (BB, CCB, clonidine, Lithium) Renal dysfunction, hyperkalemia Sleep apnea 2. Transthoracic echocardiography AV CONDUCTION DISEASE • Complete heart block, advanced AV block, or Mobitz Type II block • Associated neuromuscular disease SINU"
+      },
+      "source_text": "Sinus node dysfunction • Bundle branch blocks, tri-fascicular blocks • AF with CHB INDICATIONS FOR URGENT TREATMENT/REFERRAL GENERAL APPROACH TO PATIENTS WITH SYMPTOMATIC BRADYCARDIA INDICATIONS FOR PERMANENT PACING 1. Rule out associated conditions Drug toxicity (BB, CCB, clonidine, Lithium) Renal dysfunction, hyperkalemia Sleep apnea 2. Transthoracic echocardiography AV CONDUCTION DISEASE • Complete heart block, advanced AV block, or Mobitz Type II block • Associated neuromuscular disease SINU"
+    },
+    {
+      "id": "7a35aef8222d113fc62be316d6a454c856610f795b7603d6c7a58c8f6a7afee9",
+      "type": "HAS_CHUNK",
+      "source_id": "section:bradyarrthymias-in-symptomatic-patients-clinical-findings",
+      "source_label": "Section",
+      "target_id": "clinicalchunk:c8087bf51b8ace86f3183c4e",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_bradyarrythmias_24935cb6",
+      "guideline_title": "Bradyarrythmias",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_bradyarrythmias_24935cb6",
+        "guideline_title": "Bradyarrythmias",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "ay be needed if inﬁltrative disease is suspected 2. Ambulatory ECG may be needed - In patients with ﬁrst or second degree AV block for symptom correlation - In patients with suspected sinus node disease for detection of pauses and symptom correlation - In symptomatic patients with LBBB or bifascicular block 3. Implantable Loop Recorder and EPS (consult published society guidelines) ADDITIONAL TESTING 1. SND with intact AV conduction - Atrial-based single or dual chamber pacing - VVI pacing is re"
+      },
+      "source_text": "ay be needed if inﬁltrative disease is suspected 2. Ambulatory ECG may be needed - In patients with ﬁrst or second degree AV block for symptom correlation - In patients with suspected sinus node disease for detection of pauses and symptom correlation - In symptomatic patients with LBBB or bifascicular block 3. Implantable Loop Recorder and EPS (consult published society guidelines) ADDITIONAL TESTING 1. SND with intact AV conduction - Atrial-based single or dual chamber pacing - VVI pacing is re"
+    },
+    {
+      "id": "e78ce2206c68114747d701364931a5f2661cb31e42113b9d3cae24bdd68f822f",
+      "type": "HAS_CHUNK",
+      "source_id": "section:bradyarrthymias-in-symptomatic-patients-clinical-findings",
+      "source_label": "Section",
+      "target_id": "clinicalchunk:ba155f2fb2ab07072a25eb21",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_bradyarrythmias_24935cb6",
+      "guideline_title": "Bradyarrythmias",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_bradyarrythmias_24935cb6",
+        "guideline_title": "Bradyarrythmias",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "nes are advisory, and are based on expert opinions and available scientiﬁc evidence. There may be variations in the management of an individual patient based on his/her speciﬁc condition, as decided by the treating physician. There will be no indemnity for direct or indirect consequences. Kindly visit our web portal (stw.icmr.org.in) for more information. © Indian Council of Medical Research and Department of Health Research, Ministry of Health & Family Welfare, Government of India. Department o"
+      },
+      "source_text": "nes are advisory, and are based on expert opinions and available scientiﬁc evidence. There may be variations in the management of an individual patient based on his/her speciﬁc condition, as decided by the treating physician. There will be no indemnity for direct or indirect consequences. Kindly visit our web portal (stw.icmr.org.in) for more information. © Indian Council of Medical Research and Department of Health Research, Ministry of Health & Family Welfare, Government of India. Department o"
+    },
+    {
+      "id": "d6f7627ae65c9527b4e4b0186acba86b872a87237f302f1f7997e40f4a550838",
+      "type": "HAS_CHUNK",
+      "source_id": "section:bradyarrthymias-in-symptomatic-patients-clinical-findings",
+      "source_label": "Section",
+      "target_id": "clinicalchunk:b1cb4ab3ffa450d24b0fefca",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_bradyarrythmias_24935cb6",
+      "guideline_title": "Bradyarrythmias",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_bradyarrythmias_24935cb6",
+        "guideline_title": "Bradyarrythmias",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": ". Glikson M et al. 2021 ESC guidelines on cardiac pacing and cardiac resynchronization therapy. European Heart J (2021)00,1-94 BB: Beta Blocker CCB: Calcium Channel Blockers CMRI: Cardiac Magnetic Resonance Imaging CRT: Cardiac Resynchronization Therapy ECG: Electrocardiogram LVEF: Left Ventricular Ejection Fraction VVI: Velocity Vector Imaging LBBA: Left Bundle Branch Area"
+      },
+      "source_text": ". Glikson M et al. 2021 ESC guidelines on cardiac pacing and cardiac resynchronization therapy. European Heart J (2021)00,1-94 BB: Beta Blocker CCB: Calcium Channel Blockers CMRI: Cardiac Magnetic Resonance Imaging CRT: Cardiac Resynchronization Therapy ECG: Electrocardiogram LVEF: Left Ventricular Ejection Fraction VVI: Velocity Vector Imaging LBBA: Left Bundle Branch Area"
+    },
+    {
+      "id": "861e66d47178c6d0ed976df3da3802648f6183590c76204841eaee7dee8b9d0e",
+      "type": "SUPPORTED_BY",
+      "source_id": "symptom:dizziness",
+      "source_label": "Symptom",
+      "target_id": "clinicalchunk:025dfa51301ca8b387923cb8",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_bradyarrythmias_24935cb6",
+      "guideline_title": "Bradyarrythmias",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_bradyarrythmias_24935cb6",
+        "guideline_title": "Bradyarrythmias",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Syncope/ presyncope/ dizziness"
+      },
+      "source_text": "Syncope/ presyncope/ dizziness"
+    },
+    {
+      "id": "0285298ffa23423a282e2fff93b745deb8882173bf83a2d05e22340de4301afc",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:025dfa51301ca8b387923cb8",
+      "source_label": "ClinicalChunk",
+      "target_id": "symptom:dizziness",
+      "target_label": "Symptom",
+      "document_id": "ICMR_STW_bradyarrythmias_24935cb6",
+      "guideline_title": "Bradyarrythmias",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_bradyarrythmias_24935cb6",
+        "guideline_title": "Bradyarrythmias",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Syncope/ presyncope/ dizziness"
+      },
+      "source_text": "Syncope/ presyncope/ dizziness"
+    },
+    {
+      "id": "b4cb09bbc4aca793e9a95f818136f753a32df3668118211c7a193f6ce63653c2",
+      "type": "HAS_SYMPTOM",
+      "source_id": "disease:bradyarrthymias-in-symptomatic-patients",
+      "source_label": "Disease",
+      "target_id": "symptom:dizziness",
+      "target_label": "Symptom",
+      "document_id": "ICMR_STW_bradyarrythmias_24935cb6",
+      "guideline_title": "Bradyarrythmias",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_bradyarrythmias_24935cb6",
+        "guideline_title": "Bradyarrythmias",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Syncope/ presyncope/ dizziness"
+      },
+      "source_text": "Syncope/ presyncope/ dizziness"
+    },
+    {
+      "id": "43b9f66a447447c031d85f1f400f42cab2717317fc3a331661495faf1807738c",
+      "type": "SUPPORTED_BY",
+      "source_id": "symptom:syncope",
+      "source_label": "Symptom",
+      "target_id": "clinicalchunk:025dfa51301ca8b387923cb8",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_bradyarrythmias_24935cb6",
+      "guideline_title": "Bradyarrythmias",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_bradyarrythmias_24935cb6",
+        "guideline_title": "Bradyarrythmias",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Syncope/ presyncope/ dizziness"
+      },
+      "source_text": "Syncope/ presyncope/ dizziness"
+    },
+    {
+      "id": "bc2c11cafd7cb89cd442fc162dbce804bb5542beacec50fb11b066ac5d89be51",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:025dfa51301ca8b387923cb8",
+      "source_label": "ClinicalChunk",
+      "target_id": "symptom:syncope",
+      "target_label": "Symptom",
+      "document_id": "ICMR_STW_bradyarrythmias_24935cb6",
+      "guideline_title": "Bradyarrythmias",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_bradyarrythmias_24935cb6",
+        "guideline_title": "Bradyarrythmias",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Syncope/ presyncope/ dizziness"
+      },
+      "source_text": "Syncope/ presyncope/ dizziness"
+    },
+    {
+      "id": "2cf5637b17917f60263ef7d9dac0b1ff8a7133cf67233d24b5f3f9f70f1dbdf2",
+      "type": "HAS_SYMPTOM",
+      "source_id": "disease:bradyarrthymias-in-symptomatic-patients",
+      "source_label": "Disease",
+      "target_id": "symptom:syncope",
+      "target_label": "Symptom",
+      "document_id": "ICMR_STW_bradyarrythmias_24935cb6",
+      "guideline_title": "Bradyarrythmias",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_bradyarrythmias_24935cb6",
+        "guideline_title": "Bradyarrythmias",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Syncope/ presyncope/ dizziness"
+      },
+      "source_text": "Syncope/ presyncope/ dizziness"
+    },
+    {
+      "id": "eedf9ac90d853102cd6a897b63725973ae2aa847f426d36f445e7e0ff91c0dc0",
+      "type": "SUPPORTED_BY",
+      "source_id": "symptom:fatigue",
+      "source_label": "Symptom",
+      "target_id": "clinicalchunk:025dfa51301ca8b387923cb8",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_bradyarrythmias_24935cb6",
+      "guideline_title": "Bradyarrythmias",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_bradyarrythmias_24935cb6",
+        "guideline_title": "Bradyarrythmias",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Lethargy/ fatigue"
+      },
+      "source_text": "Lethargy/ fatigue"
+    },
+    {
+      "id": "b06100d5159b4838158f671b78c9e28d780a2e33d65d2efa92eea0712d085903",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:025dfa51301ca8b387923cb8",
+      "source_label": "ClinicalChunk",
+      "target_id": "symptom:fatigue",
+      "target_label": "Symptom",
+      "document_id": "ICMR_STW_bradyarrythmias_24935cb6",
+      "guideline_title": "Bradyarrythmias",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_bradyarrythmias_24935cb6",
+        "guideline_title": "Bradyarrythmias",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Lethargy/ fatigue"
+      },
+      "source_text": "Lethargy/ fatigue"
+    },
+    {
+      "id": "88bd072e610b86d812508597296f36f2f72ccefdbcd2b9834c484498cbd3fa99",
+      "type": "HAS_SYMPTOM",
+      "source_id": "disease:bradyarrthymias-in-symptomatic-patients",
+      "source_label": "Disease",
+      "target_id": "symptom:fatigue",
+      "target_label": "Symptom",
+      "document_id": "ICMR_STW_bradyarrythmias_24935cb6",
+      "guideline_title": "Bradyarrythmias",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_bradyarrythmias_24935cb6",
+        "guideline_title": "Bradyarrythmias",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Lethargy/ fatigue"
+      },
+      "source_text": "Lethargy/ fatigue"
+    },
+    {
+      "id": "cd7c0507c21c3a1415618ff63e0717bd4072335b09a4440f0bec911c1b20d30d",
+      "type": "SUPPORTED_BY",
+      "source_id": "diagnostictest:electrocardiogram",
+      "source_label": "DiagnosticTest",
+      "target_id": "clinicalchunk:025dfa51301ca8b387923cb8",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_bradyarrythmias_24935cb6",
+      "guideline_title": "Bradyarrythmias",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_bradyarrythmias_24935cb6",
+        "guideline_title": "Bradyarrythmias",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "12-lead ECG"
+      },
+      "source_text": "12-lead ECG"
+    },
+    {
+      "id": "6340d23493ecd0088be80aa52b458ac4605618627de759af2db5ccb98763d13a",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:025dfa51301ca8b387923cb8",
+      "source_label": "ClinicalChunk",
+      "target_id": "diagnostictest:electrocardiogram",
+      "target_label": "DiagnosticTest",
+      "document_id": "ICMR_STW_bradyarrythmias_24935cb6",
+      "guideline_title": "Bradyarrythmias",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_bradyarrythmias_24935cb6",
+        "guideline_title": "Bradyarrythmias",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "12-lead ECG"
+      },
+      "source_text": "12-lead ECG"
+    },
+    {
+      "id": "d24067f25fea07f3237d0f578181458ca42adcba81bb5b7c601c9fc74de8f951",
+      "type": "REQUIRES_TEST",
+      "source_id": "disease:bradyarrthymias-in-symptomatic-patients",
+      "source_label": "Disease",
+      "target_id": "diagnostictest:electrocardiogram",
+      "target_label": "DiagnosticTest",
+      "document_id": "ICMR_STW_bradyarrythmias_24935cb6",
+      "guideline_title": "Bradyarrythmias",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_bradyarrythmias_24935cb6",
+        "guideline_title": "Bradyarrythmias",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "12-lead ECG"
+      },
+      "source_text": "12-lead ECG"
+    },
+    {
+      "id": "cbf389b5d97d825687e683bebb43425c3972d408e73227bfd3017208fd686c22",
+      "type": "SUPPORTED_BY",
+      "source_id": "diagnostictest:serum-creatinine",
+      "source_label": "DiagnosticTest",
+      "target_id": "clinicalchunk:025dfa51301ca8b387923cb8",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_bradyarrythmias_24935cb6",
+      "guideline_title": "Bradyarrythmias",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_bradyarrythmias_24935cb6",
+        "guideline_title": "Bradyarrythmias",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Blood urea, serum creatinine"
+      },
+      "source_text": "Blood urea, serum creatinine"
+    },
+    {
+      "id": "91fc9efea7c971cd752a974673bf39dc6ec2a3ee28b7fa3132cad847829ebe91",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:025dfa51301ca8b387923cb8",
+      "source_label": "ClinicalChunk",
+      "target_id": "diagnostictest:serum-creatinine",
+      "target_label": "DiagnosticTest",
+      "document_id": "ICMR_STW_bradyarrythmias_24935cb6",
+      "guideline_title": "Bradyarrythmias",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_bradyarrythmias_24935cb6",
+        "guideline_title": "Bradyarrythmias",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Blood urea, serum creatinine"
+      },
+      "source_text": "Blood urea, serum creatinine"
+    },
+    {
+      "id": "c791008021d87332da3ecdacf32c7b55bd06cf72b46ee527edd4172f42706915",
+      "type": "REQUIRES_TEST",
+      "source_id": "disease:bradyarrthymias-in-symptomatic-patients",
+      "source_label": "Disease",
+      "target_id": "diagnostictest:serum-creatinine",
+      "target_label": "DiagnosticTest",
+      "document_id": "ICMR_STW_bradyarrythmias_24935cb6",
+      "guideline_title": "Bradyarrythmias",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_bradyarrythmias_24935cb6",
+        "guideline_title": "Bradyarrythmias",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Blood urea, serum creatinine"
+      },
+      "source_text": "Blood urea, serum creatinine"
+    },
+    {
+      "id": "d464127a7f1fd7134ef3545b0c91a2721d8c41e02e19bb9531be8b0824f3b6b2",
+      "type": "SUPPORTED_BY",
+      "source_id": "diagnostictest:blood-urea",
+      "source_label": "DiagnosticTest",
+      "target_id": "clinicalchunk:025dfa51301ca8b387923cb8",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_bradyarrythmias_24935cb6",
+      "guideline_title": "Bradyarrythmias",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_bradyarrythmias_24935cb6",
+        "guideline_title": "Bradyarrythmias",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Blood urea, serum creatinine"
+      },
+      "source_text": "Blood urea, serum creatinine"
+    },
+    {
+      "id": "93c750668d7404dbe4249e44a45bb5729517afafa3a7b62937c0f37f95c39f8e",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:025dfa51301ca8b387923cb8",
+      "source_label": "ClinicalChunk",
+      "target_id": "diagnostictest:blood-urea",
+      "target_label": "DiagnosticTest",
+      "document_id": "ICMR_STW_bradyarrythmias_24935cb6",
+      "guideline_title": "Bradyarrythmias",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_bradyarrythmias_24935cb6",
+        "guideline_title": "Bradyarrythmias",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Blood urea, serum creatinine"
+      },
+      "source_text": "Blood urea, serum creatinine"
+    },
+    {
+      "id": "25db05c2e09540e28cf15f891d2a63e52adc657937c42b93aa2154d13487d506",
+      "type": "REQUIRES_TEST",
+      "source_id": "disease:bradyarrthymias-in-symptomatic-patients",
+      "source_label": "Disease",
+      "target_id": "diagnostictest:blood-urea",
+      "target_label": "DiagnosticTest",
+      "document_id": "ICMR_STW_bradyarrythmias_24935cb6",
+      "guideline_title": "Bradyarrythmias",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_bradyarrythmias_24935cb6",
+        "guideline_title": "Bradyarrythmias",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Blood urea, serum creatinine"
+      },
+      "source_text": "Blood urea, serum creatinine"
+    },
+    {
+      "id": "bafcb69b13ac08d90005896ab5078eb5ed54e6bd7167c7927bb8c3dc91512af4",
+      "type": "SUPPORTED_BY",
+      "source_id": "diagnostictest:blood-glucose",
+      "source_label": "DiagnosticTest",
+      "target_id": "clinicalchunk:025dfa51301ca8b387923cb8",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_bradyarrythmias_24935cb6",
+      "guideline_title": "Bradyarrythmias",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_bradyarrythmias_24935cb6",
+        "guideline_title": "Bradyarrythmias",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Blood sugar"
+      },
+      "source_text": "Blood sugar"
+    },
+    {
+      "id": "dd97f292a043e682e788f6a60f92e73d0a81afa52dd7b1eafb6b05b67fddcf76",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:025dfa51301ca8b387923cb8",
+      "source_label": "ClinicalChunk",
+      "target_id": "diagnostictest:blood-glucose",
+      "target_label": "DiagnosticTest",
+      "document_id": "ICMR_STW_bradyarrythmias_24935cb6",
+      "guideline_title": "Bradyarrythmias",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_bradyarrythmias_24935cb6",
+        "guideline_title": "Bradyarrythmias",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Blood sugar"
+      },
+      "source_text": "Blood sugar"
+    },
+    {
+      "id": "ea5961bd7373dd955d81f422a6b04af7cf05930def27cc05e6787f1a27bf09e8",
+      "type": "REQUIRES_TEST",
+      "source_id": "disease:bradyarrthymias-in-symptomatic-patients",
+      "source_label": "Disease",
+      "target_id": "diagnostictest:blood-glucose",
+      "target_label": "DiagnosticTest",
+      "document_id": "ICMR_STW_bradyarrythmias_24935cb6",
+      "guideline_title": "Bradyarrythmias",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_bradyarrythmias_24935cb6",
+        "guideline_title": "Bradyarrythmias",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Blood sugar"
+      },
+      "source_text": "Blood sugar"
+    },
+    {
+      "id": "fda71ab4f4d4ea0d003822f31eda85fee1ae413a465b287976971f4e8ff2abc0",
+      "type": "SUPPORTED_BY",
+      "source_id": "clinicalfinding:hypotension",
+      "source_label": "ClinicalFinding",
+      "target_id": "clinicalchunk:025dfa51301ca8b387923cb8",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_bradyarrythmias_24935cb6",
+      "guideline_title": "Bradyarrythmias",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_bradyarrythmias_24935cb6",
+        "guideline_title": "Bradyarrythmias",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Hypotension (SBP <90 mmHg), impaired consciousness or ongoing chest"
+      },
+      "source_text": "Hypotension (SBP <90 mmHg), impaired consciousness or ongoing chest"
+    },
+    {
+      "id": "d0398de0ad391f1669cca0236919a2459c0266f1d4eaa4392d819b98aacaa607",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:025dfa51301ca8b387923cb8",
+      "source_label": "ClinicalChunk",
+      "target_id": "clinicalfinding:hypotension",
+      "target_label": "ClinicalFinding",
+      "document_id": "ICMR_STW_bradyarrythmias_24935cb6",
+      "guideline_title": "Bradyarrythmias",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_bradyarrythmias_24935cb6",
+        "guideline_title": "Bradyarrythmias",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Hypotension (SBP <90 mmHg), impaired consciousness or ongoing chest"
+      },
+      "source_text": "Hypotension (SBP <90 mmHg), impaired consciousness or ongoing chest"
+    },
+    {
+      "id": "9cd38ce7b08a1480c33cbdd5551aa299c921a9642a4de37fd155c5d782a7e72d",
+      "type": "HAS_FINDING",
+      "source_id": "disease:bradyarrthymias-in-symptomatic-patients",
+      "source_label": "Disease",
+      "target_id": "clinicalfinding:hypotension",
+      "target_label": "ClinicalFinding",
+      "document_id": "ICMR_STW_bradyarrythmias_24935cb6",
+      "guideline_title": "Bradyarrythmias",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_bradyarrythmias_24935cb6",
+        "guideline_title": "Bradyarrythmias",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Hypotension (SBP <90 mmHg), impaired consciousness or ongoing chest"
+      },
+      "source_text": "Hypotension (SBP <90 mmHg), impaired consciousness or ongoing chest"
+    },
+    {
+      "id": "993ec8c725a2a36ee557d736ca9e2df708008e604b3bf21bab056572481ba569",
+      "type": "SUPPORTED_BY",
+      "source_id": "symptom:headache",
+      "source_label": "Symptom",
+      "target_id": "clinicalchunk:9269d645ddd9394bc3cc608a",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_bradyarrythmias_24935cb6",
+      "guideline_title": "Bradyarrythmias",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_bradyarrythmias_24935cb6",
+        "guideline_title": "Bradyarrythmias",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Associated headache with or without neurologic deficit (suspect"
+      },
+      "source_text": "Associated headache with or without neurologic deficit (suspect"
+    },
+    {
+      "id": "b92cc3c5e89eab291c2c1edc3890c66945a55dd7f7f90f1dfcf6e0350de5a9bf",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:9269d645ddd9394bc3cc608a",
+      "source_label": "ClinicalChunk",
+      "target_id": "symptom:headache",
+      "target_label": "Symptom",
+      "document_id": "ICMR_STW_bradyarrythmias_24935cb6",
+      "guideline_title": "Bradyarrythmias",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_bradyarrythmias_24935cb6",
+        "guideline_title": "Bradyarrythmias",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Associated headache with or without neurologic deficit (suspect"
+      },
+      "source_text": "Associated headache with or without neurologic deficit (suspect"
+    },
+    {
+      "id": "8a99bf37506fa8eadcea884f891c4283e0533a56eb724857bf8b75c5a3e131c3",
+      "type": "HAS_SYMPTOM",
+      "source_id": "disease:bradyarrthymias-in-symptomatic-patients",
+      "source_label": "Disease",
+      "target_id": "symptom:headache",
+      "target_label": "Symptom",
+      "document_id": "ICMR_STW_bradyarrythmias_24935cb6",
+      "guideline_title": "Bradyarrythmias",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_bradyarrythmias_24935cb6",
+        "guideline_title": "Bradyarrythmias",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Associated headache with or without neurologic deficit (suspect"
+      },
+      "source_text": "Associated headache with or without neurologic deficit (suspect"
+    },
+    {
+      "id": "cfb74206b7ed18202606f5137c8bf6fa1a0098b446f72945bfe3f9466f584303",
+      "type": "SUPPORTED_BY",
+      "source_id": "clinicalfinding:bradycardia",
+      "source_label": "ClinicalFinding",
+      "target_id": "clinicalchunk:9269d645ddd9394bc3cc608a",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_bradyarrythmias_24935cb6",
+      "guideline_title": "Bradyarrythmias",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_bradyarrythmias_24935cb6",
+        "guideline_title": "Bradyarrythmias",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Bradycardia (HR < 50 bpm)"
+      },
+      "source_text": "Bradycardia (HR < 50 bpm)"
+    },
+    {
+      "id": "d5c6d075c4cbf505f7d2f30beb2cd6348c3c7aa7c415ac9076c9b43ccae3baff",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:9269d645ddd9394bc3cc608a",
+      "source_label": "ClinicalChunk",
+      "target_id": "clinicalfinding:bradycardia",
+      "target_label": "ClinicalFinding",
+      "document_id": "ICMR_STW_bradyarrythmias_24935cb6",
+      "guideline_title": "Bradyarrythmias",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_bradyarrythmias_24935cb6",
+        "guideline_title": "Bradyarrythmias",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Bradycardia (HR < 50 bpm)"
+      },
+      "source_text": "Bradycardia (HR < 50 bpm)"
+    },
+    {
+      "id": "ac440060054f58f54360dfac2eae67f24145a0098eec29962780efe81cfc11c2",
+      "type": "HAS_FINDING",
+      "source_id": "disease:bradyarrthymias-in-symptomatic-patients",
+      "source_label": "Disease",
+      "target_id": "clinicalfinding:bradycardia",
+      "target_label": "ClinicalFinding",
+      "document_id": "ICMR_STW_bradyarrythmias_24935cb6",
+      "guideline_title": "Bradyarrythmias",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_bradyarrythmias_24935cb6",
+        "guideline_title": "Bradyarrythmias",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Bradycardia (HR < 50 bpm)"
+      },
+      "source_text": "Bradycardia (HR < 50 bpm)"
+    },
+    {
+      "id": "0091a711aba308b4310592906348056fc930732a0fc05a49125863a3497bd366",
+      "type": "SUPPORTED_BY",
+      "source_id": "medication:calcium-gluconate",
+      "source_label": "Medication",
+      "target_id": "clinicalchunk:9269d645ddd9394bc3cc608a",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_bradyarrythmias_24935cb6",
+      "guideline_title": "Bradyarrythmias",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_bradyarrythmias_24935cb6",
+        "guideline_title": "Bradyarrythmias",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "10 ml of 10% calcium gluconate over 10 mins"
+      },
+      "source_text": "10 ml of 10% calcium gluconate over 10 mins"
+    },
+    {
+      "id": "75ce4e77d2b472ad532078c0a7c0040419751d912f4058a2299d7e21f90d1ace",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:9269d645ddd9394bc3cc608a",
+      "source_label": "ClinicalChunk",
+      "target_id": "medication:calcium-gluconate",
+      "target_label": "Medication",
+      "document_id": "ICMR_STW_bradyarrythmias_24935cb6",
+      "guideline_title": "Bradyarrythmias",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_bradyarrythmias_24935cb6",
+        "guideline_title": "Bradyarrythmias",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "10 ml of 10% calcium gluconate over 10 mins"
+      },
+      "source_text": "10 ml of 10% calcium gluconate over 10 mins"
+    },
+    {
+      "id": "e74e8836b9c2b238f0ab9b2cdccaa610f93494f86a3d5b36b1bae63a585d627f",
+      "type": "SUPPORTED_BY",
+      "source_id": "medication:insulin",
+      "source_label": "Medication",
+      "target_id": "clinicalchunk:9269d645ddd9394bc3cc608a",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_bradyarrythmias_24935cb6",
+      "guideline_title": "Bradyarrythmias",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_bradyarrythmias_24935cb6",
+        "guideline_title": "Bradyarrythmias",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "IV insulin with glucose"
+      },
+      "source_text": "IV insulin with glucose"
+    },
+    {
+      "id": "a44d8c766032b4f4002e9d2e41f3f497e226505f7232ac20cac943e716428c21",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:9269d645ddd9394bc3cc608a",
+      "source_label": "ClinicalChunk",
+      "target_id": "medication:insulin",
+      "target_label": "Medication",
+      "document_id": "ICMR_STW_bradyarrythmias_24935cb6",
+      "guideline_title": "Bradyarrythmias",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_bradyarrythmias_24935cb6",
+        "guideline_title": "Bradyarrythmias",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "IV insulin with glucose"
+      },
+      "source_text": "IV insulin with glucose"
+    },
+    {
+      "id": "9a605b2b5e714b8f7fea1c5c8779b36592eb310124ba11ffac94be663b238dd2",
+      "type": "SUPPORTED_BY",
+      "source_id": "medication:salbutamol",
+      "source_label": "Medication",
+      "target_id": "clinicalchunk:9269d645ddd9394bc3cc608a",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_bradyarrythmias_24935cb6",
+      "guideline_title": "Bradyarrythmias",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_bradyarrythmias_24935cb6",
+        "guideline_title": "Bradyarrythmias",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Salbutamol inhalation/ loop diuretics/ potassium binders"
+      },
+      "source_text": "Salbutamol inhalation/ loop diuretics/ potassium binders"
+    },
+    {
+      "id": "f1e009b529163908980d128b4212db88428fd76ea3db07f17287f24e4335e193",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:9269d645ddd9394bc3cc608a",
+      "source_label": "ClinicalChunk",
+      "target_id": "medication:salbutamol",
+      "target_label": "Medication",
+      "document_id": "ICMR_STW_bradyarrythmias_24935cb6",
+      "guideline_title": "Bradyarrythmias",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_bradyarrythmias_24935cb6",
+        "guideline_title": "Bradyarrythmias",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Salbutamol inhalation/ loop diuretics/ potassium binders"
+      },
+      "source_text": "Salbutamol inhalation/ loop diuretics/ potassium binders"
+    },
+    {
+      "id": "371203f4992302c6b08ba99c935d343f981294b4dfefb586ba9d5a973935c195",
+      "type": "SUPPORTED_BY",
+      "source_id": "medication:dopamine",
+      "source_label": "Medication",
+      "target_id": "clinicalchunk:9269d645ddd9394bc3cc608a",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_bradyarrythmias_24935cb6",
+      "guideline_title": "Bradyarrythmias",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_bradyarrythmias_24935cb6",
+        "guideline_title": "Bradyarrythmias",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "(iv dopamine or isopranaline may be given till the time TPI can be placed)"
+      },
+      "source_text": "(iv dopamine or isopranaline may be given till the time TPI can be placed)"
+    },
+    {
+      "id": "9254c14c15095f2b70b9ba77fa761f78b157c12be931247d7e9b6df7d5e2fc44",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:9269d645ddd9394bc3cc608a",
+      "source_label": "ClinicalChunk",
+      "target_id": "medication:dopamine",
+      "target_label": "Medication",
+      "document_id": "ICMR_STW_bradyarrythmias_24935cb6",
+      "guideline_title": "Bradyarrythmias",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_bradyarrythmias_24935cb6",
+        "guideline_title": "Bradyarrythmias",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "(iv dopamine or isopranaline may be given till the time TPI can be placed)"
+      },
+      "source_text": "(iv dopamine or isopranaline may be given till the time TPI can be placed)"
+    },
+    {
+      "id": "b212fc3b157ebdd380dc8f738f3f3b4ab4f8b803af62ed3038e061d1cb27e781",
+      "type": "SUPPORTED_BY",
+      "source_id": "diagnostictest:echocardiography",
+      "source_label": "DiagnosticTest",
+      "target_id": "clinicalchunk:949736ec82a880b13787343c",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_bradyarrythmias_24935cb6",
+      "guideline_title": "Bradyarrythmias",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_bradyarrythmias_24935cb6",
+        "guideline_title": "Bradyarrythmias",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Transthoracic echocardiography"
+      },
+      "source_text": "Transthoracic echocardiography"
+    },
+    {
+      "id": "230d837598e095cfc32ab775f1a6fbbfc38c00f6d76d440b05b038e6c6139042",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:949736ec82a880b13787343c",
+      "source_label": "ClinicalChunk",
+      "target_id": "diagnostictest:echocardiography",
+      "target_label": "DiagnosticTest",
+      "document_id": "ICMR_STW_bradyarrythmias_24935cb6",
+      "guideline_title": "Bradyarrythmias",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_bradyarrythmias_24935cb6",
+        "guideline_title": "Bradyarrythmias",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Transthoracic echocardiography"
+      },
+      "source_text": "Transthoracic echocardiography"
+    },
+    {
+      "id": "8f8e181e591db71f25e24a6b7cc01339d1b59beb2e2ce51c66d46c23be2825f1",
+      "type": "REQUIRES_TEST",
+      "source_id": "disease:bradyarrthymias-in-symptomatic-patients",
+      "source_label": "Disease",
+      "target_id": "diagnostictest:echocardiography",
+      "target_label": "DiagnosticTest",
+      "document_id": "ICMR_STW_bradyarrythmias_24935cb6",
+      "guideline_title": "Bradyarrythmias",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_bradyarrythmias_24935cb6",
+        "guideline_title": "Bradyarrythmias",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Transthoracic echocardiography"
+      },
+      "source_text": "Transthoracic echocardiography"
+    },
+    {
+      "id": "07f8f8627ceb7309d8bb54f2e946bf61738a26031c09c827cb5d814b0ad7540d",
+      "type": "SUPPORTED_BY",
+      "source_id": "symptom:chest-pain",
+      "source_label": "Symptom",
+      "target_id": "clinicalchunk:c8087bf51b8ace86f3183c4e",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_bradyarrythmias_24935cb6",
+      "guideline_title": "Bradyarrythmias",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_bradyarrythmias_24935cb6",
+        "guideline_title": "Bradyarrythmias",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Breathlessness/ chest pain on exertion"
+      },
+      "source_text": "Breathlessness/ chest pain on exertion"
+    },
+    {
+      "id": "33da19c6aa829996a1781e86b9a17c90d6ce96417027175265b29c9373eb12d3",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:c8087bf51b8ace86f3183c4e",
+      "source_label": "ClinicalChunk",
+      "target_id": "symptom:chest-pain",
+      "target_label": "Symptom",
+      "document_id": "ICMR_STW_bradyarrythmias_24935cb6",
+      "guideline_title": "Bradyarrythmias",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_bradyarrythmias_24935cb6",
+        "guideline_title": "Bradyarrythmias",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Breathlessness/ chest pain on exertion"
+      },
+      "source_text": "Breathlessness/ chest pain on exertion"
+    },
+    {
+      "id": "8d22fcfd9090433a0e732a02c5ec368cc583ef52f8ea09c1bcde916464bade28",
+      "type": "HAS_SYMPTOM",
+      "source_id": "disease:bradyarrthymias-in-symptomatic-patients",
+      "source_label": "Disease",
+      "target_id": "symptom:chest-pain",
+      "target_label": "Symptom",
+      "document_id": "ICMR_STW_bradyarrythmias_24935cb6",
+      "guideline_title": "Bradyarrythmias",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_bradyarrythmias_24935cb6",
+        "guideline_title": "Bradyarrythmias",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Breathlessness/ chest pain on exertion"
+      },
+      "source_text": "Breathlessness/ chest pain on exertion"
+    },
+    {
+      "id": "8c5d67b0d09033c64f5fe348ca9f0cda4652ab9d5bea8f6e01de28ae1a0e79d7",
+      "type": "SUPPORTED_BY",
+      "source_id": "symptom:shortness-of-breath",
+      "source_label": "Symptom",
+      "target_id": "clinicalchunk:c8087bf51b8ace86f3183c4e",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_bradyarrythmias_24935cb6",
+      "guideline_title": "Bradyarrythmias",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_bradyarrythmias_24935cb6",
+        "guideline_title": "Bradyarrythmias",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Breathlessness/ chest pain on exertion"
+      },
+      "source_text": "Breathlessness/ chest pain on exertion"
+    },
+    {
+      "id": "1303e4735f55f78cec23db367f8e7704456841c3e25855a4d9207557c701351b",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:c8087bf51b8ace86f3183c4e",
+      "source_label": "ClinicalChunk",
+      "target_id": "symptom:shortness-of-breath",
+      "target_label": "Symptom",
+      "document_id": "ICMR_STW_bradyarrythmias_24935cb6",
+      "guideline_title": "Bradyarrythmias",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_bradyarrythmias_24935cb6",
+        "guideline_title": "Bradyarrythmias",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Breathlessness/ chest pain on exertion"
+      },
+      "source_text": "Breathlessness/ chest pain on exertion"
+    },
+    {
+      "id": "388ac423227f9de58b71457cb0866fb42bb1528b188a96f9cf0dd229d4a43f30",
+      "type": "HAS_SYMPTOM",
+      "source_id": "disease:bradyarrthymias-in-symptomatic-patients",
+      "source_label": "Disease",
+      "target_id": "symptom:shortness-of-breath",
+      "target_label": "Symptom",
+      "document_id": "ICMR_STW_bradyarrythmias_24935cb6",
+      "guideline_title": "Bradyarrythmias",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_bradyarrythmias_24935cb6",
+        "guideline_title": "Bradyarrythmias",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Breathlessness/ chest pain on exertion"
+      },
+      "source_text": "Breathlessness/ chest pain on exertion"
+    },
+    {
+      "id": "296454d947f0e3d96d0cd19bde67c5799dc7a482662857a4b159a0a7e8bf96d7",
+      "type": "SUPPORTED_BY",
+      "source_id": "diagnostictest:magnetic-resonance-imaging",
+      "source_label": "DiagnosticTest",
+      "target_id": "clinicalchunk:b1cb4ab3ffa450d24b0fefca",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_bradyarrythmias_24935cb6",
+      "guideline_title": "Bradyarrythmias",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_bradyarrythmias_24935cb6",
+        "guideline_title": "Bradyarrythmias",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "CMRI: Cardiac Magnetic Resonance Imaging"
+      },
+      "source_text": "CMRI: Cardiac Magnetic Resonance Imaging"
+    },
+    {
+      "id": "5e501ee61c5d25c1a9f7b4f817499ec5ec555319dcbd3e5aa4422a93cfe8781d",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:b1cb4ab3ffa450d24b0fefca",
+      "source_label": "ClinicalChunk",
+      "target_id": "diagnostictest:magnetic-resonance-imaging",
+      "target_label": "DiagnosticTest",
+      "document_id": "ICMR_STW_bradyarrythmias_24935cb6",
+      "guideline_title": "Bradyarrythmias",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_bradyarrythmias_24935cb6",
+        "guideline_title": "Bradyarrythmias",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "CMRI: Cardiac Magnetic Resonance Imaging"
+      },
+      "source_text": "CMRI: Cardiac Magnetic Resonance Imaging"
+    },
+    {
+      "id": "05632c3bb5b65ea31ca079ecb7e222201befe51ec8c5f719d8ca9215b41517fc",
+      "type": "REQUIRES_TEST",
+      "source_id": "disease:bradyarrthymias-in-symptomatic-patients",
+      "source_label": "Disease",
+      "target_id": "diagnostictest:magnetic-resonance-imaging",
+      "target_label": "DiagnosticTest",
+      "document_id": "ICMR_STW_bradyarrythmias_24935cb6",
+      "guideline_title": "Bradyarrythmias",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_bradyarrythmias_24935cb6",
+        "guideline_title": "Bradyarrythmias",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "CMRI: Cardiac Magnetic Resonance Imaging"
+      },
+      "source_text": "CMRI: Cardiac Magnetic Resonance Imaging"
+    }
+  ]
+}

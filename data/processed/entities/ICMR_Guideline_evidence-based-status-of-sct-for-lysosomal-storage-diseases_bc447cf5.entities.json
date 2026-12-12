@@ -1,0 +1,1724 @@
+{
+  "document_id": "ICMR_Guideline_evidence-based-status-of-sct-for-lysosomal-storage-diseases_bc447cf5",
+  "guideline_title": "Evidence Based Status of SCT for Lysosomal Storage Diseases",
+  "source_checksum": "7c428fe28d84c6241ab52151463f32fc8f3c236de73e3cf2f19bb46e8dcf36cf",
+  "extraction_method": "rule_nlp_extracted",
+  "node_count": 40,
+  "relationship_count": 42,
+  "nodes": [
+    {
+      "id": "guideline:evidence-based-status-of-sct-for-lysosomal-storage-diseases",
+      "label": "Guideline",
+      "name": "Evidence Based Status of SCT for Lysosomal Storage Diseases",
+      "document_id": "ICMR_Guideline_evidence-based-status-of-sct-for-lysosomal-storage-diseases_bc447cf5",
+      "guideline_title": "Evidence Based Status of SCT for Lysosomal Storage Diseases",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_Guideline_evidence-based-status-of-sct-for-lysosomal-storage-diseases_bc447cf5",
+          "guideline_title": "Evidence Based Status of SCT for Lysosomal Storage Diseases",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Evidence Based Status of SCT for Lysosomal Storage Diseases"
+        }
+      ],
+      "properties": {
+        "source_url": "https://www.icmr.gov.in/icmrobject/custom_data/pdf/resource-guidelines/Evidence_Based_Status_of_SCT_for_Lysosomal_Storage_Diseases.pdf",
+        "original_filename": "ICMR_Guideline_evidence-based-status-of-sct-for-lysosomal-storage-diseases_bc447cf5.pdf",
+        "specialty": "Evidence Based Status of SCT"
+      }
+    },
+    {
+      "id": "clinicalchunk:2ddc992a88af23f8f8155fd1",
+      "label": "ClinicalChunk",
+      "name": "Evidence Based Status of Stem Cell Therapy for Human Diseases - 2021 1 Introduction Stem cells and their unique properties: Stem cells are special cells which not only have the ability of self-renewal but can also be a lifelong source of specialised functional cells of different human organs. Development of a human embryo into a healthy new-born child is possible because of the unique ability of embryonic stem cells to form different tissues and organs. Most adult human tissues and organs also have stem cells that can produce their functional specialised cells as and when required. The self-renewal ability of stem cells ensures that stem cells are not depleted and enough stem cells remain to produce sufficient number of specialized cells of that organ during the long human lifespan, until aging starts affecting stem cells. Stem cells in Regenerative Medicine and human diseases: When a di",
+      "document_id": "ICMR_Guideline_evidence-based-status-of-sct-for-lysosomal-storage-diseases_bc447cf5",
+      "guideline_title": "Evidence Based Status of SCT for Lysosomal Storage Diseases",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_Guideline_evidence-based-status-of-sct-for-lysosomal-storage-diseases_bc447cf5",
+          "guideline_title": "Evidence Based Status of SCT for Lysosomal Storage Diseases",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Evidence Based Status of Stem Cell Therapy for Human Diseases - 2021 1 Introduction Stem cells and their unique properties: Stem cells are special cells which not only have the ability of self-renewal but can also be a lifelong source of specialised functional cells of different human organs. Development of a human embryo into a healthy new-born child is possible because of the unique ability of embryonic stem cells to form different tissues and organs. Most adult human tissues and organs also h"
+        }
+      ],
+      "properties": {
+        "text": "Evidence Based Status of Stem Cell Therapy for Human Diseases - 2021 1 Introduction Stem cells and their unique properties: Stem cells are special cells which not only have the ability of self-renewal but can also be a lifelong source of specialised functional cells of different human organs. Development of a human embryo into a healthy new-born child is possible because of the unique ability of embryonic stem cells to form different tissues and organs. Most adult human tissues and organs also have stem cells that can produce their functional specialised cells as and when required. The self-renewal ability of stem cells ensures that stem cells are not depleted and enough stem cells remain to produce sufficient number of specialized cells of that organ during the long human lifespan, until aging starts affecting stem cells. Stem cells in Regenerative Medicine and human diseases: When a di",
+        "status": "extracted"
+      }
+    },
+    {
+      "id": "clinicalchunk:ec43e09dcb7e3ad18c733c18",
+      "label": "ClinicalChunk",
+      "name": "sease or injury causes severe depletion of the functional cells of a human organ or system, the function of that organ or organ system is lost. In the natural healing process, some organs such as skin, blood, liver etc. can often regenerate its form and function by producing sufficient numbers of new functional cells from the stem cells present in them. However, specialized cells of some organs like the nerve cells in the brain, spinal cord, eyes and muscles have limited or no capacity to regenerate and restore full function. In the last two decades, medical science has undertaken extensive research to explore the potential of stem cells from the same organ or tissue type (homologous use) or from a different organ or tissue type (non-homologous use) to restore some lost bodily function. These stem cells may be from the same person (autologous source) or from another person (allogeneic so",
+      "document_id": "ICMR_Guideline_evidence-based-status-of-sct-for-lysosomal-storage-diseases_bc447cf5",
+      "guideline_title": "Evidence Based Status of SCT for Lysosomal Storage Diseases",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_Guideline_evidence-based-status-of-sct-for-lysosomal-storage-diseases_bc447cf5",
+          "guideline_title": "Evidence Based Status of SCT for Lysosomal Storage Diseases",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "sease or injury causes severe depletion of the functional cells of a human organ or system, the function of that organ or organ system is lost. In the natural healing process, some organs such as skin, blood, liver etc. can often regenerate its form and function by producing sufficient numbers of new functional cells from the stem cells present in them. However, specialized cells of some organs like the nerve cells in the brain, spinal cord, eyes and muscles have limited or no capacity to regene"
+        }
+      ],
+      "properties": {
+        "text": "sease or injury causes severe depletion of the functional cells of a human organ or system, the function of that organ or organ system is lost. In the natural healing process, some organs such as skin, blood, liver etc. can often regenerate its form and function by producing sufficient numbers of new functional cells from the stem cells present in them. However, specialized cells of some organs like the nerve cells in the brain, spinal cord, eyes and muscles have limited or no capacity to regenerate and restore full function. In the last two decades, medical science has undertaken extensive research to explore the potential of stem cells from the same organ or tissue type (homologous use) or from a different organ or tissue type (non-homologous use) to restore some lost bodily function. These stem cells may be from the same person (autologous source) or from another person (allogeneic so",
+        "status": "extracted"
+      }
+    },
+    {
+      "id": "clinicalchunk:af84a686e468385a60119b8a",
+      "label": "ClinicalChunk",
+      "name": "urce). Research to regenerate the form and function of a human organ or organ system from stem cells or tissue engineering is called ‘Regenerative Medicine’. Status of Stem cells in Regenerative Medicine and human diseases: Unfortunately, the promise of Regenerative Medicine in general, and stem cells in particular, is yet to be realized due to several technical, biological, ethical and medical challenges. To produce sufficient number of specialised cells for restoring a lost body function with just a small number of stem cells or by using stem cells from one organ to restore cells and function of a different organ (such as mesenchymal stem cells in bone marrow or fat tissue to restore nerve or muscle function) has proven to be far more difficult in humans than what was thought based on animal experiments. As a result, the inherent appeal of stem cells has remained largely unfulfilled in",
+      "document_id": "ICMR_Guideline_evidence-based-status-of-sct-for-lysosomal-storage-diseases_bc447cf5",
+      "guideline_title": "Evidence Based Status of SCT for Lysosomal Storage Diseases",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_Guideline_evidence-based-status-of-sct-for-lysosomal-storage-diseases_bc447cf5",
+          "guideline_title": "Evidence Based Status of SCT for Lysosomal Storage Diseases",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "urce). Research to regenerate the form and function of a human organ or organ system from stem cells or tissue engineering is called ‘Regenerative Medicine’. Status of Stem cells in Regenerative Medicine and human diseases: Unfortunately, the promise of Regenerative Medicine in general, and stem cells in particular, is yet to be realized due to several technical, biological, ethical and medical challenges. To produce sufficient number of specialised cells for restoring a lost body function with "
+        }
+      ],
+      "properties": {
+        "text": "urce). Research to regenerate the form and function of a human organ or organ system from stem cells or tissue engineering is called ‘Regenerative Medicine’. Status of Stem cells in Regenerative Medicine and human diseases: Unfortunately, the promise of Regenerative Medicine in general, and stem cells in particular, is yet to be realized due to several technical, biological, ethical and medical challenges. To produce sufficient number of specialised cells for restoring a lost body function with just a small number of stem cells or by using stem cells from one organ to restore cells and function of a different organ (such as mesenchymal stem cells in bone marrow or fat tissue to restore nerve or muscle function) has proven to be far more difficult in humans than what was thought based on animal experiments. As a result, the inherent appeal of stem cells has remained largely unfulfilled in",
+        "status": "extracted"
+      }
+    },
+    {
+      "id": "clinicalchunk:65c6a95acee828db47708d6a",
+      "label": "ClinicalChunk",
+      "name": "human diseases. The exception is however the use of “Haematopoietic Stem Cells” for reconstituting or regenerating the bone marrow in order to start producing blood and immune cells. Transplantation of enough number of “Haematopoietic Stem Cell” in a procedure called",
+      "document_id": "ICMR_Guideline_evidence-based-status-of-sct-for-lysosomal-storage-diseases_bc447cf5",
+      "guideline_title": "Evidence Based Status of SCT for Lysosomal Storage Diseases",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_Guideline_evidence-based-status-of-sct-for-lysosomal-storage-diseases_bc447cf5",
+          "guideline_title": "Evidence Based Status of SCT for Lysosomal Storage Diseases",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "human diseases. The exception is however the use of “Haematopoietic Stem Cells” for reconstituting or regenerating the bone marrow in order to start producing blood and immune cells. Transplantation of enough number of “Haematopoietic Stem Cell” in a procedure called"
+        }
+      ],
+      "properties": {
+        "text": "human diseases. The exception is however the use of “Haematopoietic Stem Cells” for reconstituting or regenerating the bone marrow in order to start producing blood and immune cells. Transplantation of enough number of “Haematopoietic Stem Cell” in a procedure called",
+        "status": "extracted"
+      }
+    },
+    {
+      "id": "clinicalchunk:dc2d998a452bc88824b040df",
+      "label": "ClinicalChunk",
+      "name": "Evidence Based Status of Stem Cell Therapy for Human Diseases - 2021 2 Bone Marrow Transplantation or Haematopoietic Stem Cell Transplantation from the same person (autologous) or from another human donor (allogenic) is a recognized medical indication of stem cell use for benign and malignant life threatening haemato-lymphoid diseases or few immune related diseases. Haematopoetic stem cells are also progenitors for other cells like osteoclasts and have successfully used in osteopetrosis and some inborn errors of metabolism like Gaucher disease, mucopolysaccharidosis. Use of other types of stem cells and even the bone marrow derived stem cells to restore function of other organs remains experimental and is subject of ongoing controlled clinical trials. Not only the efficacy of these experimental stem cell use is uncertain, the process of taking out stem cells, culturing or growing them, s",
+      "document_id": "ICMR_Guideline_evidence-based-status-of-sct-for-lysosomal-storage-diseases_bc447cf5",
+      "guideline_title": "Evidence Based Status of SCT for Lysosomal Storage Diseases",
+      "page_number": 2,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_Guideline_evidence-based-status-of-sct-for-lysosomal-storage-diseases_bc447cf5",
+          "guideline_title": "Evidence Based Status of SCT for Lysosomal Storage Diseases",
+          "page_number": 2,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Evidence Based Status of Stem Cell Therapy for Human Diseases - 2021 2 Bone Marrow Transplantation or Haematopoietic Stem Cell Transplantation from the same person (autologous) or from another human donor (allogenic) is a recognized medical indication of stem cell use for benign and malignant life threatening haemato-lymphoid diseases or few immune related diseases. Haematopoetic stem cells are also progenitors for other cells like osteoclasts and have successfully used in osteopetrosis and some"
+        }
+      ],
+      "properties": {
+        "text": "Evidence Based Status of Stem Cell Therapy for Human Diseases - 2021 2 Bone Marrow Transplantation or Haematopoietic Stem Cell Transplantation from the same person (autologous) or from another human donor (allogenic) is a recognized medical indication of stem cell use for benign and malignant life threatening haemato-lymphoid diseases or few immune related diseases. Haematopoetic stem cells are also progenitors for other cells like osteoclasts and have successfully used in osteopetrosis and some inborn errors of metabolism like Gaucher disease, mucopolysaccharidosis. Use of other types of stem cells and even the bone marrow derived stem cells to restore function of other organs remains experimental and is subject of ongoing controlled clinical trials. Not only the efficacy of these experimental stem cell use is uncertain, the process of taking out stem cells, culturing or growing them, s",
+        "status": "extracted"
+      }
+    },
+    {
+      "id": "clinicalchunk:73c31a5cc710f4540fb29095",
+      "label": "ClinicalChunk",
+      "name": "toring them and putting them back can cause changes in these cells and sometimes serious side effects, including some reported cases of cancers. Why Stem cells continue to be used for debilitating or incurable conditions outside controlled research studies: A large number of controlled prospective research studies (phase I, II and III clinical trials) investigating the safety and efficacy of stem cells for different diseases have been completed or are ongoing in Europe, USA, Korea and Japan. A small number of such research studies are also being conducted in other countries, including India. All developed countries have taken a very cautious and stringent regulatory approach regarding how different types of stem cells can be procured, processed, stored and used for preclinical or clinical research or as stem cell therapy outside research studies. Participants of regulated interventional",
+      "document_id": "ICMR_Guideline_evidence-based-status-of-sct-for-lysosomal-storage-diseases_bc447cf5",
+      "guideline_title": "Evidence Based Status of SCT for Lysosomal Storage Diseases",
+      "page_number": 2,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_Guideline_evidence-based-status-of-sct-for-lysosomal-storage-diseases_bc447cf5",
+          "guideline_title": "Evidence Based Status of SCT for Lysosomal Storage Diseases",
+          "page_number": 2,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "toring them and putting them back can cause changes in these cells and sometimes serious side effects, including some reported cases of cancers. Why Stem cells continue to be used for debilitating or incurable conditions outside controlled research studies: A large number of controlled prospective research studies (phase I, II and III clinical trials) investigating the safety and efficacy of stem cells for different diseases have been completed or are ongoing in Europe, USA, Korea and Japan. A s"
+        }
+      ],
+      "properties": {
+        "text": "toring them and putting them back can cause changes in these cells and sometimes serious side effects, including some reported cases of cancers. Why Stem cells continue to be used for debilitating or incurable conditions outside controlled research studies: A large number of controlled prospective research studies (phase I, II and III clinical trials) investigating the safety and efficacy of stem cells for different diseases have been completed or are ongoing in Europe, USA, Korea and Japan. A small number of such research studies are also being conducted in other countries, including India. All developed countries have taken a very cautious and stringent regulatory approach regarding how different types of stem cells can be procured, processed, stored and used for preclinical or clinical research or as stem cell therapy outside research studies. Participants of regulated interventional",
+        "status": "extracted"
+      }
+    },
+    {
+      "id": "clinicalchunk:e01613f8d9c0c5524982785d",
+      "label": "ClinicalChunk",
+      "name": "research in any field, including stem cells, are made aware through a detailed written informed consent process about the experimental nature of the therapy, unproven efficacy and uncertainty regarding the benefits and risks of stem cells, the natural history of the disease, current standard therapy for that disease and any alternative treatments. It is the duty of the research sponsors to provide free of cost medical tests and treatments done as part of stem cell clinical trial and research, including the cost of procuring, storing and using stem cells. Circumventing the route of rigorous research studies to establish the safety and efficacy of a particular type of stem cells for a specific disease or aging condition, some unlicensed or even licenced and registered medical practitioners engage in unethical practices of selling unproven stem cell therapy as a magical remedy to desperate",
+      "document_id": "ICMR_Guideline_evidence-based-status-of-sct-for-lysosomal-storage-diseases_bc447cf5",
+      "guideline_title": "Evidence Based Status of SCT for Lysosomal Storage Diseases",
+      "page_number": 2,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_Guideline_evidence-based-status-of-sct-for-lysosomal-storage-diseases_bc447cf5",
+          "guideline_title": "Evidence Based Status of SCT for Lysosomal Storage Diseases",
+          "page_number": 2,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "research in any field, including stem cells, are made aware through a detailed written informed consent process about the experimental nature of the therapy, unproven efficacy and uncertainty regarding the benefits and risks of stem cells, the natural history of the disease, current standard therapy for that disease and any alternative treatments. It is the duty of the research sponsors to provide free of cost medical tests and treatments done as part of stem cell clinical trial and research, in"
+        }
+      ],
+      "properties": {
+        "text": "research in any field, including stem cells, are made aware through a detailed written informed consent process about the experimental nature of the therapy, unproven efficacy and uncertainty regarding the benefits and risks of stem cells, the natural history of the disease, current standard therapy for that disease and any alternative treatments. It is the duty of the research sponsors to provide free of cost medical tests and treatments done as part of stem cell clinical trial and research, including the cost of procuring, storing and using stem cells. Circumventing the route of rigorous research studies to establish the safety and efficacy of a particular type of stem cells for a specific disease or aging condition, some unlicensed or even licenced and registered medical practitioners engage in unethical practices of selling unproven stem cell therapy as a magical remedy to desperate",
+        "status": "extracted"
+      }
+    },
+    {
+      "id": "clinicalchunk:baba55a521d21d4b3f712313",
+      "label": "ClinicalChunk",
+      "name": "families with incurable and potentially fatal diseases with little or no hope of cure from other methods. Desperate patients from around the world including USA and Europe with stricter enforcement of regulations for stem cell use outside clinical trials get lured to stem cell clinics in South America, China, Russia and India. The US FDA and European Medical Agency has warned against this practice through several such advisories. https://www.fda.gov/consumers/consumer-updates/fda-warns-about-stem-cell-therapies https://www.fda.gov/news-events/press-announcements/statement-stem-cell-clinic- permanent-injunction-and-fdas-ongoing-efforts-protect-patients-risks",
+      "document_id": "ICMR_Guideline_evidence-based-status-of-sct-for-lysosomal-storage-diseases_bc447cf5",
+      "guideline_title": "Evidence Based Status of SCT for Lysosomal Storage Diseases",
+      "page_number": 2,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_Guideline_evidence-based-status-of-sct-for-lysosomal-storage-diseases_bc447cf5",
+          "guideline_title": "Evidence Based Status of SCT for Lysosomal Storage Diseases",
+          "page_number": 2,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "families with incurable and potentially fatal diseases with little or no hope of cure from other methods. Desperate patients from around the world including USA and Europe with stricter enforcement of regulations for stem cell use outside clinical trials get lured to stem cell clinics in South America, China, Russia and India. The US FDA and European Medical Agency has warned against this practice through several such advisories. https://www.fda.gov/consumers/consumer-updates/fda-warns-about-ste"
+        }
+      ],
+      "properties": {
+        "text": "families with incurable and potentially fatal diseases with little or no hope of cure from other methods. Desperate patients from around the world including USA and Europe with stricter enforcement of regulations for stem cell use outside clinical trials get lured to stem cell clinics in South America, China, Russia and India. The US FDA and European Medical Agency has warned against this practice through several such advisories. https://www.fda.gov/consumers/consumer-updates/fda-warns-about-stem-cell-therapies https://www.fda.gov/news-events/press-announcements/statement-stem-cell-clinic- permanent-injunction-and-fdas-ongoing-efforts-protect-patients-risks",
+        "status": "extracted"
+      }
+    },
+    {
+      "id": "clinicalchunk:836dbf21e0f74422300a97cd",
+      "label": "ClinicalChunk",
+      "name": "Evidence Based Status of Stem Cell Therapy for Human Diseases - 2021 3 https://www.fda.gov/news-events/press-announcements/federal-court-issues-decision- holding-us-stem-cell-clinics-and-owner-adulterated-and-misbranded-stem Is Stem cell research permitted or encouraged by the governmental agencies? The unethical and unregulated use of stem cells as, often promoted as a magical remedy is not allowed by the government in the developed world and many Low and Middle Income Countries (LMIC) including India. However, considering the incurable nature of many diseases, and the acknowledged potential of stem cells, most countries, including India, encourage and fund scientific, ethical and regulated research in the field of stem cells. The purpose of such research is to obtain safety and efficacy data with the use of a particular type of stem cell in a particular condition. To provide guidance a",
+      "document_id": "ICMR_Guideline_evidence-based-status-of-sct-for-lysosomal-storage-diseases_bc447cf5",
+      "guideline_title": "Evidence Based Status of SCT for Lysosomal Storage Diseases",
+      "page_number": 3,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_Guideline_evidence-based-status-of-sct-for-lysosomal-storage-diseases_bc447cf5",
+          "guideline_title": "Evidence Based Status of SCT for Lysosomal Storage Diseases",
+          "page_number": 3,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Evidence Based Status of Stem Cell Therapy for Human Diseases - 2021 3 https://www.fda.gov/news-events/press-announcements/federal-court-issues-decision- holding-us-stem-cell-clinics-and-owner-adulterated-and-misbranded-stem Is Stem cell research permitted or encouraged by the governmental agencies? The unethical and unregulated use of stem cells as, often promoted as a magical remedy is not allowed by the government in the developed world and many Low and Middle Income Countries (LMIC) includin"
+        }
+      ],
+      "properties": {
+        "text": "Evidence Based Status of Stem Cell Therapy for Human Diseases - 2021 3 https://www.fda.gov/news-events/press-announcements/federal-court-issues-decision- holding-us-stem-cell-clinics-and-owner-adulterated-and-misbranded-stem Is Stem cell research permitted or encouraged by the governmental agencies? The unethical and unregulated use of stem cells as, often promoted as a magical remedy is not allowed by the government in the developed world and many Low and Middle Income Countries (LMIC) including India. However, considering the incurable nature of many diseases, and the acknowledged potential of stem cells, most countries, including India, encourage and fund scientific, ethical and regulated research in the field of stem cells. The purpose of such research is to obtain safety and efficacy data with the use of a particular type of stem cell in a particular condition. To provide guidance a",
+        "status": "extracted"
+      }
+    },
+    {
+      "id": "clinicalchunk:5363b3e363a82cd5f9f8bf41",
+      "label": "ClinicalChunk",
+      "name": "nd to facilitate human research in stem cells, while curbing exploitation of vulnerable patients, the Indian government through the Indian Council of Medical Research (ICMR) has come out with successive National Guidelines in this field since 2007. The most recent National Guidelines for Stem Cell Research with inputs from all stakeholders including various government agencies and regulators, patients, medical and scientific experts and the industry, was released in 2017. These guidelines are revised at regular intervals to incorporate any new evidence for the safety or efficacy of stem cells. https://www.icmr.nic.in/sites/default/files/guidelines/Guidelines_for_stem_cell_research_201 7.pdf Need for National Guidelines for evidence-based use of Stem cells as a routine or standard treatment option: In many countries including India, there is a lack of clarity among patients, and to some e",
+      "document_id": "ICMR_Guideline_evidence-based-status-of-sct-for-lysosomal-storage-diseases_bc447cf5",
+      "guideline_title": "Evidence Based Status of SCT for Lysosomal Storage Diseases",
+      "page_number": 3,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_Guideline_evidence-based-status-of-sct-for-lysosomal-storage-diseases_bc447cf5",
+          "guideline_title": "Evidence Based Status of SCT for Lysosomal Storage Diseases",
+          "page_number": 3,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "nd to facilitate human research in stem cells, while curbing exploitation of vulnerable patients, the Indian government through the Indian Council of Medical Research (ICMR) has come out with successive National Guidelines in this field since 2007. The most recent National Guidelines for Stem Cell Research with inputs from all stakeholders including various government agencies and regulators, patients, medical and scientific experts and the industry, was released in 2017. These guidelines are re"
+        }
+      ],
+      "properties": {
+        "text": "nd to facilitate human research in stem cells, while curbing exploitation of vulnerable patients, the Indian government through the Indian Council of Medical Research (ICMR) has come out with successive National Guidelines in this field since 2007. The most recent National Guidelines for Stem Cell Research with inputs from all stakeholders including various government agencies and regulators, patients, medical and scientific experts and the industry, was released in 2017. These guidelines are revised at regular intervals to incorporate any new evidence for the safety or efficacy of stem cells. https://www.icmr.nic.in/sites/default/files/guidelines/Guidelines_for_stem_cell_research_201 7.pdf Need for National Guidelines for evidence-based use of Stem cells as a routine or standard treatment option: In many countries including India, there is a lack of clarity among patients, and to some e",
+        "status": "extracted"
+      }
+    },
+    {
+      "id": "clinicalchunk:790557d422ab04f5c5be0c38",
+      "label": "ClinicalChunk",
+      "name": "xtent among the medical community, whether stem cell therapy can be considered as a standard treatment option for a specific medical condition or should remain as an unproven experimental approach. There are several reports of increasing use of stem cells therapy for a wide range of diseases, often with little or no scientific evidence of efficacy or cure. Unethical promotions with false claims and misleading advertisements have been widely used to promote unscientific stem cell therapy. Several instances of public exploitation and grievances from members of the public have been received by the ICMR and other government agencies from aggrieved patients describing how they were lured into unproven stem cell therapies. Often the complainants demanded actions to be taken by the regulatory agencies and professional bodies to curb such practices. With this background, the Govt. of India has e",
+      "document_id": "ICMR_Guideline_evidence-based-status-of-sct-for-lysosomal-storage-diseases_bc447cf5",
+      "guideline_title": "Evidence Based Status of SCT for Lysosomal Storage Diseases",
+      "page_number": 3,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_Guideline_evidence-based-status-of-sct-for-lysosomal-storage-diseases_bc447cf5",
+          "guideline_title": "Evidence Based Status of SCT for Lysosomal Storage Diseases",
+          "page_number": 3,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "xtent among the medical community, whether stem cell therapy can be considered as a standard treatment option for a specific medical condition or should remain as an unproven experimental approach. There are several reports of increasing use of stem cells therapy for a wide range of diseases, often with little or no scientific evidence of efficacy or cure. Unethical promotions with false claims and misleading advertisements have been widely used to promote unscientific stem cell therapy. Several"
+        }
+      ],
+      "properties": {
+        "text": "xtent among the medical community, whether stem cell therapy can be considered as a standard treatment option for a specific medical condition or should remain as an unproven experimental approach. There are several reports of increasing use of stem cells therapy for a wide range of diseases, often with little or no scientific evidence of efficacy or cure. Unethical promotions with false claims and misleading advertisements have been widely used to promote unscientific stem cell therapy. Several instances of public exploitation and grievances from members of the public have been received by the ICMR and other government agencies from aggrieved patients describing how they were lured into unproven stem cell therapies. Often the complainants demanded actions to be taken by the regulatory agencies and professional bodies to curb such practices. With this background, the Govt. of India has e",
+        "status": "extracted"
+      }
+    },
+    {
+      "id": "clinicalchunk:dabb6fb2977766d0315e1fab",
+      "label": "ClinicalChunk",
+      "name": "ntrusted the ICMR to frame guidelines on stem cell therapy. In order to develop a scientific and unbiased guideline for evidence based use of stem cell as a routine or standard treatment option in India, the ICMR has solicited opinion from expert clinicians, professional medical societies and through its website from any clinician or member of public to submit level I or level II scientific evidence for clinical efficacy of stem cells in any",
+      "document_id": "ICMR_Guideline_evidence-based-status-of-sct-for-lysosomal-storage-diseases_bc447cf5",
+      "guideline_title": "Evidence Based Status of SCT for Lysosomal Storage Diseases",
+      "page_number": 3,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_Guideline_evidence-based-status-of-sct-for-lysosomal-storage-diseases_bc447cf5",
+          "guideline_title": "Evidence Based Status of SCT for Lysosomal Storage Diseases",
+          "page_number": 3,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "ntrusted the ICMR to frame guidelines on stem cell therapy. In order to develop a scientific and unbiased guideline for evidence based use of stem cell as a routine or standard treatment option in India, the ICMR has solicited opinion from expert clinicians, professional medical societies and through its website from any clinician or member of public to submit level I or level II scientific evidence for clinical efficacy of stem cells in any"
+        }
+      ],
+      "properties": {
+        "text": "ntrusted the ICMR to frame guidelines on stem cell therapy. In order to develop a scientific and unbiased guideline for evidence based use of stem cell as a routine or standard treatment option in India, the ICMR has solicited opinion from expert clinicians, professional medical societies and through its website from any clinician or member of public to submit level I or level II scientific evidence for clinical efficacy of stem cells in any",
+        "status": "extracted"
+      }
+    },
+    {
+      "id": "clinicalchunk:2c5561ab5953301433911ea0",
+      "label": "ClinicalChunk",
+      "name": "Evidence Based Status of Stem Cell Therapy for Human Diseases - 2021 4 disease indications with reference for such evidence from peer reviewed Pubmed indexed medical and scientific journals. https://icmr.nic.in/content/icmr-inviting-level-i-or-level-ii-scientific-evidence-and-grade-or-b- recommendation-use-stem A critical review of the comments and evidence provided by medical experts and their professional societies or any member of the public and the scientific literature was done to draft guidelines and statements for evidence-based use of stem cell therapy. Statements have been prepared for individual diseases or groups of diseases or conditions on the “EVIDENCE BASED STATUS FOR THE USE OF STEM CELLS IN (Disease condition)”. In these statements the first section is for the public and patients using layman terms while the second section is for doctors, scientists and allied healthcare",
+      "document_id": "ICMR_Guideline_evidence-based-status-of-sct-for-lysosomal-storage-diseases_bc447cf5",
+      "guideline_title": "Evidence Based Status of SCT for Lysosomal Storage Diseases",
+      "page_number": 4,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_Guideline_evidence-based-status-of-sct-for-lysosomal-storage-diseases_bc447cf5",
+          "guideline_title": "Evidence Based Status of SCT for Lysosomal Storage Diseases",
+          "page_number": 4,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Evidence Based Status of Stem Cell Therapy for Human Diseases - 2021 4 disease indications with reference for such evidence from peer reviewed Pubmed indexed medical and scientific journals. https://icmr.nic.in/content/icmr-inviting-level-i-or-level-ii-scientific-evidence-and-grade-or-b- recommendation-use-stem A critical review of the comments and evidence provided by medical experts and their professional societies or any member of the public and the scientific literature was done to draft gui"
+        }
+      ],
+      "properties": {
+        "text": "Evidence Based Status of Stem Cell Therapy for Human Diseases - 2021 4 disease indications with reference for such evidence from peer reviewed Pubmed indexed medical and scientific journals. https://icmr.nic.in/content/icmr-inviting-level-i-or-level-ii-scientific-evidence-and-grade-or-b- recommendation-use-stem A critical review of the comments and evidence provided by medical experts and their professional societies or any member of the public and the scientific literature was done to draft guidelines and statements for evidence-based use of stem cell therapy. Statements have been prepared for individual diseases or groups of diseases or conditions on the “EVIDENCE BASED STATUS FOR THE USE OF STEM CELLS IN (Disease condition)”. In these statements the first section is for the public and patients using layman terms while the second section is for doctors, scientists and allied healthcare",
+        "status": "extracted"
+      }
+    },
+    {
+      "id": "clinicalchunk:971cf693e1ee2102eeeb5eb5",
+      "label": "ClinicalChunk",
+      "name": "professionals providing major research studies in the scientific literature, scientific level of evidence and a summary recommendation based on the current scientific evidence. International Society for Stem Cell Research (ISSCR) The International Society for Stem Cell Research (https://www.isscr.org/) is the leading professional organization of stem cell scientists and represents over 4,000 members in 67 countries including India. Like ICMR in India, FDA in USA, EMA in Europe, this international society also felt the urgent need to address the growing public concern regarding the unscientific or unethical use of stem cell therapy. The ISSCR has also issued a statement on reporting false marketing claims and adverse events from clinics offering unapproved stem cell therapies. https://www.closerlookatstemcells.org/patient-resources/how-to-report-false-marketing- claims-and-adverse-events",
+      "document_id": "ICMR_Guideline_evidence-based-status-of-sct-for-lysosomal-storage-diseases_bc447cf5",
+      "guideline_title": "Evidence Based Status of SCT for Lysosomal Storage Diseases",
+      "page_number": 4,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_Guideline_evidence-based-status-of-sct-for-lysosomal-storage-diseases_bc447cf5",
+          "guideline_title": "Evidence Based Status of SCT for Lysosomal Storage Diseases",
+          "page_number": 4,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "professionals providing major research studies in the scientific literature, scientific level of evidence and a summary recommendation based on the current scientific evidence. International Society for Stem Cell Research (ISSCR) The International Society for Stem Cell Research (https://www.isscr.org/) is the leading professional organization of stem cell scientists and represents over 4,000 members in 67 countries including India. Like ICMR in India, FDA in USA, EMA in Europe, this internationa"
+        }
+      ],
+      "properties": {
+        "text": "professionals providing major research studies in the scientific literature, scientific level of evidence and a summary recommendation based on the current scientific evidence. International Society for Stem Cell Research (ISSCR) The International Society for Stem Cell Research (https://www.isscr.org/) is the leading professional organization of stem cell scientists and represents over 4,000 members in 67 countries including India. Like ICMR in India, FDA in USA, EMA in Europe, this international society also felt the urgent need to address the growing public concern regarding the unscientific or unethical use of stem cell therapy. The ISSCR has also issued a statement on reporting false marketing claims and adverse events from clinics offering unapproved stem cell therapies. https://www.closerlookatstemcells.org/patient-resources/how-to-report-false-marketing- claims-and-adverse-events",
+        "status": "extracted"
+      }
+    },
+    {
+      "id": "clinicalchunk:453c7be482da41cccf312082",
+      "label": "ClinicalChunk",
+      "name": "-from-clinics-offering-unapproved-stem-cell-therapies/. In parallel with the ICMR initiative and public advertisement inviting comments and evidence for stem cell use from public and medical professionals, the ISSCR has also come out with factsheets on current status of stem cell use. The ISSCR document highlights that other than Hematopoietic stem cell (also called Bone Marrow) transplant for certain haematological or immune system disorder, the “list of diseases for which stem cell treatments have been proven to be beneficial and/or have obtained regulatory approval for use is still very short” and that “some bone, skin and corneal (eye) injuries and diseases can be treated by grafting or implanting tissues in which stem cells are essential for the healing process”. The ISSCR cautions that “However, clinics around the world continue to provide unproven stem cell treatments and often ma",
+      "document_id": "ICMR_Guideline_evidence-based-status-of-sct-for-lysosomal-storage-diseases_bc447cf5",
+      "guideline_title": "Evidence Based Status of SCT for Lysosomal Storage Diseases",
+      "page_number": 4,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_Guideline_evidence-based-status-of-sct-for-lysosomal-storage-diseases_bc447cf5",
+          "guideline_title": "Evidence Based Status of SCT for Lysosomal Storage Diseases",
+          "page_number": 4,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "-from-clinics-offering-unapproved-stem-cell-therapies/. In parallel with the ICMR initiative and public advertisement inviting comments and evidence for stem cell use from public and medical professionals, the ISSCR has also come out with factsheets on current status of stem cell use. The ISSCR document highlights that other than Hematopoietic stem cell (also called Bone Marrow) transplant for certain haematological or immune system disorder, the “list of diseases for which stem cell treatments "
+        }
+      ],
+      "properties": {
+        "text": "-from-clinics-offering-unapproved-stem-cell-therapies/. In parallel with the ICMR initiative and public advertisement inviting comments and evidence for stem cell use from public and medical professionals, the ISSCR has also come out with factsheets on current status of stem cell use. The ISSCR document highlights that other than Hematopoietic stem cell (also called Bone Marrow) transplant for certain haematological or immune system disorder, the “list of diseases for which stem cell treatments have been proven to be beneficial and/or have obtained regulatory approval for use is still very short” and that “some bone, skin and corneal (eye) injuries and diseases can be treated by grafting or implanting tissues in which stem cells are essential for the healing process”. The ISSCR cautions that “However, clinics around the world continue to provide unproven stem cell treatments and often ma",
+        "status": "extracted"
+      }
+    },
+    {
+      "id": "clinicalchunk:5a34a71d119c1f5bef1b69df",
+      "label": "ClinicalChunk",
+      "name": "rket them as cures for a variety of diseases and conditions without sound scientific",
+      "document_id": "ICMR_Guideline_evidence-based-status-of-sct-for-lysosomal-storage-diseases_bc447cf5",
+      "guideline_title": "Evidence Based Status of SCT for Lysosomal Storage Diseases",
+      "page_number": 4,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_Guideline_evidence-based-status-of-sct-for-lysosomal-storage-diseases_bc447cf5",
+          "guideline_title": "Evidence Based Status of SCT for Lysosomal Storage Diseases",
+          "page_number": 4,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "rket them as cures for a variety of diseases and conditions without sound scientific"
+        }
+      ],
+      "properties": {
+        "text": "rket them as cures for a variety of diseases and conditions without sound scientific",
+        "status": "extracted"
+      }
+    },
+    {
+      "id": "clinicalchunk:332f91e0d46e9037282262d8",
+      "label": "ClinicalChunk",
+      "name": "Evidence Based Status of Stem Cell Therapy for Human Diseases - 2021 5 evidence or regulatory approval. These so-called treatments have, in some cases, caused patients great harm physically, and at great expense financially”. https://www.isscr.org/professional-resources/scientific-professional-resources/disease-fact- sheets https://www.isscr.org/scientific-clinical-resources/disease-fact- sheetshttps://www.closerlookatstemcells.org/2020/01/14/truths-around-stem-cell-treatments/ The ISSCR concise factsheets provide the current state of stem cell science for specific diseases, including background on the disease, rationale for using cell-based therapies, evidence for specific approaches and current status of the field with respect to clinical trials. A total of 11 conditions have been covered so far. 1. Age-related macular degeneration 2. Amyotrophic lateral sclerosis 3. Chronic obstructiv",
+      "document_id": "ICMR_Guideline_evidence-based-status-of-sct-for-lysosomal-storage-diseases_bc447cf5",
+      "guideline_title": "Evidence Based Status of SCT for Lysosomal Storage Diseases",
+      "page_number": 5,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_Guideline_evidence-based-status-of-sct-for-lysosomal-storage-diseases_bc447cf5",
+          "guideline_title": "Evidence Based Status of SCT for Lysosomal Storage Diseases",
+          "page_number": 5,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Evidence Based Status of Stem Cell Therapy for Human Diseases - 2021 5 evidence or regulatory approval. These so-called treatments have, in some cases, caused patients great harm physically, and at great expense financially”. https://www.isscr.org/professional-resources/scientific-professional-resources/disease-fact- sheets https://www.isscr.org/scientific-clinical-resources/disease-fact- sheetshttps://www.closerlookatstemcells.org/2020/01/14/truths-around-stem-cell-treatments/ The ISSCR concise"
+        }
+      ],
+      "properties": {
+        "text": "Evidence Based Status of Stem Cell Therapy for Human Diseases - 2021 5 evidence or regulatory approval. These so-called treatments have, in some cases, caused patients great harm physically, and at great expense financially”. https://www.isscr.org/professional-resources/scientific-professional-resources/disease-fact- sheets https://www.isscr.org/scientific-clinical-resources/disease-fact- sheetshttps://www.closerlookatstemcells.org/2020/01/14/truths-around-stem-cell-treatments/ The ISSCR concise factsheets provide the current state of stem cell science for specific diseases, including background on the disease, rationale for using cell-based therapies, evidence for specific approaches and current status of the field with respect to clinical trials. A total of 11 conditions have been covered so far. 1. Age-related macular degeneration 2. Amyotrophic lateral sclerosis 3. Chronic obstructiv",
+        "status": "extracted"
+      }
+    },
+    {
+      "id": "clinicalchunk:4fa541979207e284b8de07b3",
+      "label": "ClinicalChunk",
+      "name": "e pulmonary disease 4. Diabetes 5. Huntington's disease 6. Liver disease 7. Multiple sclerosis 8. Myocardial infarction / Heart failure 9. Osteoarthritis 10. Parkinson's disease 11. Paediatric leukodystrophies",
+      "document_id": "ICMR_Guideline_evidence-based-status-of-sct-for-lysosomal-storage-diseases_bc447cf5",
+      "guideline_title": "Evidence Based Status of SCT for Lysosomal Storage Diseases",
+      "page_number": 5,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_Guideline_evidence-based-status-of-sct-for-lysosomal-storage-diseases_bc447cf5",
+          "guideline_title": "Evidence Based Status of SCT for Lysosomal Storage Diseases",
+          "page_number": 5,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "e pulmonary disease 4. Diabetes 5. Huntington's disease 6. Liver disease 7. Multiple sclerosis 8. Myocardial infarction / Heart failure 9. Osteoarthritis 10. Parkinson's disease 11. Paediatric leukodystrophies"
+        }
+      ],
+      "properties": {
+        "text": "e pulmonary disease 4. Diabetes 5. Huntington's disease 6. Liver disease 7. Multiple sclerosis 8. Myocardial infarction / Heart failure 9. Osteoarthritis 10. Parkinson's disease 11. Paediatric leukodystrophies",
+        "status": "extracted"
+      }
+    },
+    {
+      "id": "disease:chronic-obstructive-pulmonary-disease",
+      "label": "Disease",
+      "name": "chronic obstructive pulmonary disease",
+      "document_id": "ICMR_Guideline_evidence-based-status-of-sct-for-lysosomal-storage-diseases_bc447cf5",
+      "guideline_title": "Evidence Based Status of SCT for Lysosomal Storage Diseases",
+      "page_number": 5,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_Guideline_evidence-based-status-of-sct-for-lysosomal-storage-diseases_bc447cf5",
+          "guideline_title": "Evidence Based Status of SCT for Lysosomal Storage Diseases",
+          "page_number": 5,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Chronic obstructive pulmonary disease"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "disease:myocardial-infarction",
+      "label": "Disease",
+      "name": "myocardial infarction",
+      "document_id": "ICMR_Guideline_evidence-based-status-of-sct-for-lysosomal-storage-diseases_bc447cf5",
+      "guideline_title": "Evidence Based Status of SCT for Lysosomal Storage Diseases",
+      "page_number": 5,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_Guideline_evidence-based-status-of-sct-for-lysosomal-storage-diseases_bc447cf5",
+          "guideline_title": "Evidence Based Status of SCT for Lysosomal Storage Diseases",
+          "page_number": 5,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Myocardial infarction / Heart failure"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "disease:heart-failure",
+      "label": "Disease",
+      "name": "heart failure",
+      "document_id": "ICMR_Guideline_evidence-based-status-of-sct-for-lysosomal-storage-diseases_bc447cf5",
+      "guideline_title": "Evidence Based Status of SCT for Lysosomal Storage Diseases",
+      "page_number": 5,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_Guideline_evidence-based-status-of-sct-for-lysosomal-storage-diseases_bc447cf5",
+          "guideline_title": "Evidence Based Status of SCT for Lysosomal Storage Diseases",
+          "page_number": 5,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Myocardial infarction / Heart failure"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "clinicalchunk:b41b595ca966cdab6e07cd8b",
+      "label": "ClinicalChunk",
+      "name": "Evidence Based Status of Stem Cell Therapy for Human Diseases - 2021 6 Evidence Based Status of Use of Stem Cells in Lysosomal Storage Disorders (LSD) A. Information for public and patients What are Lysosomal Storage Disorders? Lysosomal storage disorders (LSDs) are a group of more than 50 different inherited diseases, with an overall incidence of 1:7,000 new-borns, though individually rare. In India the exact incidence is not known but these are probably the commonest inherited metabolic disorders encountered in clinical practice. Lysosomal storage disorders (LSD) basically mean that there is something wrong with the special chemicals called enzymes that are required to break down certain substances in the body. As the enzymes are found in special compartments in the body’s cells called lysosomes, hence the name LSDs. LSDs are inherited genetic defects. As a result of this deficiency, v",
+      "document_id": "ICMR_Guideline_evidence-based-status-of-sct-for-lysosomal-storage-diseases_bc447cf5",
+      "guideline_title": "Evidence Based Status of SCT for Lysosomal Storage Diseases",
+      "page_number": 6,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_Guideline_evidence-based-status-of-sct-for-lysosomal-storage-diseases_bc447cf5",
+          "guideline_title": "Evidence Based Status of SCT for Lysosomal Storage Diseases",
+          "page_number": 6,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Evidence Based Status of Stem Cell Therapy for Human Diseases - 2021 6 Evidence Based Status of Use of Stem Cells in Lysosomal Storage Disorders (LSD) A. Information for public and patients What are Lysosomal Storage Disorders? Lysosomal storage disorders (LSDs) are a group of more than 50 different inherited diseases, with an overall incidence of 1:7,000 new-borns, though individually rare. In India the exact incidence is not known but these are probably the commonest inherited metabolic disord"
+        }
+      ],
+      "properties": {
+        "text": "Evidence Based Status of Stem Cell Therapy for Human Diseases - 2021 6 Evidence Based Status of Use of Stem Cells in Lysosomal Storage Disorders (LSD) A. Information for public and patients What are Lysosomal Storage Disorders? Lysosomal storage disorders (LSDs) are a group of more than 50 different inherited diseases, with an overall incidence of 1:7,000 new-borns, though individually rare. In India the exact incidence is not known but these are probably the commonest inherited metabolic disorders encountered in clinical practice. Lysosomal storage disorders (LSD) basically mean that there is something wrong with the special chemicals called enzymes that are required to break down certain substances in the body. As the enzymes are found in special compartments in the body’s cells called lysosomes, hence the name LSDs. LSDs are inherited genetic defects. As a result of this deficiency, v",
+        "status": "extracted"
+      }
+    },
+    {
+      "id": "clinicalchunk:3f93a89ca440f0b6aba714f9",
+      "label": "ClinicalChunk",
+      "name": "arious materials are inappropriately stored in the cell. Over time, the amount of material building up in each lysosome causes it to swell and occupy more space in the cell, leading to additional problems for normal cellular function. Cells thus become dysfunctional and may die, resulting in a wide variety of clinical symptoms. The ultimate result of these genetic alterations is defective substrate degradation, leading to abnormal accumulation of undegraded substrates usually causing multisystem involvement. The common organs involved are brain, liver, spleen bones, joints, heart, and connective tissue. LSDs affect multiple organs and cause progressive physical and/or cognitive deterioration over time. Some LSDs may present in a \"mild\" form, and others with a more severe impact on the patient. Some patients survive into adulthood, but others with more severe symptoms may die in their tee",
+      "document_id": "ICMR_Guideline_evidence-based-status-of-sct-for-lysosomal-storage-diseases_bc447cf5",
+      "guideline_title": "Evidence Based Status of SCT for Lysosomal Storage Diseases",
+      "page_number": 6,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_Guideline_evidence-based-status-of-sct-for-lysosomal-storage-diseases_bc447cf5",
+          "guideline_title": "Evidence Based Status of SCT for Lysosomal Storage Diseases",
+          "page_number": 6,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "arious materials are inappropriately stored in the cell. Over time, the amount of material building up in each lysosome causes it to swell and occupy more space in the cell, leading to additional problems for normal cellular function. Cells thus become dysfunctional and may die, resulting in a wide variety of clinical symptoms. The ultimate result of these genetic alterations is defective substrate degradation, leading to abnormal accumulation of undegraded substrates usually causing multisystem"
+        }
+      ],
+      "properties": {
+        "text": "arious materials are inappropriately stored in the cell. Over time, the amount of material building up in each lysosome causes it to swell and occupy more space in the cell, leading to additional problems for normal cellular function. Cells thus become dysfunctional and may die, resulting in a wide variety of clinical symptoms. The ultimate result of these genetic alterations is defective substrate degradation, leading to abnormal accumulation of undegraded substrates usually causing multisystem involvement. The common organs involved are brain, liver, spleen bones, joints, heart, and connective tissue. LSDs affect multiple organs and cause progressive physical and/or cognitive deterioration over time. Some LSDs may present in a \"mild\" form, and others with a more severe impact on the patient. Some patients survive into adulthood, but others with more severe symptoms may die in their tee",
+        "status": "extracted"
+      }
+    },
+    {
+      "id": "clinicalchunk:1f5bd176eb120649a2d09956",
+      "label": "ClinicalChunk",
+      "name": "ns or earlier. How are LSDs managed? The management is multidisciplinary primarily supportive for most, but definitive therapies are available already for few in the form of enzyme replacement therapy [ERT- eg Gaucher’s disease, Mucopolysaccharidosis (MPS) type I, II, IV, VI, VII, Pompe disease and Fabry disease] and there are few awaiting FDA approval. Supportive therapy includes physical therapy, blood component therapy (eg Gaucher’s disease) Interventions for cognitive and behavioural problems, surgical interventions etc. Substrate reduction therapy (SRT) is also available for some LSDs. Have stem cells been used in LSDs? Hematopoietic Stem Cell Transplantation (HSCT) has been tried in LSDs for many years though the evidence base for efficacy is still weak except for Hurler syndrome (MPS IH) as there are no randomized controlled trials and experience is limited to relatively small num",
+      "document_id": "ICMR_Guideline_evidence-based-status-of-sct-for-lysosomal-storage-diseases_bc447cf5",
+      "guideline_title": "Evidence Based Status of SCT for Lysosomal Storage Diseases",
+      "page_number": 6,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_Guideline_evidence-based-status-of-sct-for-lysosomal-storage-diseases_bc447cf5",
+          "guideline_title": "Evidence Based Status of SCT for Lysosomal Storage Diseases",
+          "page_number": 6,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "ns or earlier. How are LSDs managed? The management is multidisciplinary primarily supportive for most, but definitive therapies are available already for few in the form of enzyme replacement therapy [ERT- eg Gaucher’s disease, Mucopolysaccharidosis (MPS) type I, II, IV, VI, VII, Pompe disease and Fabry disease] and there are few awaiting FDA approval. Supportive therapy includes physical therapy, blood component therapy (eg Gaucher’s disease) Interventions for cognitive and behavioural problem"
+        }
+      ],
+      "properties": {
+        "text": "ns or earlier. How are LSDs managed? The management is multidisciplinary primarily supportive for most, but definitive therapies are available already for few in the form of enzyme replacement therapy [ERT- eg Gaucher’s disease, Mucopolysaccharidosis (MPS) type I, II, IV, VI, VII, Pompe disease and Fabry disease] and there are few awaiting FDA approval. Supportive therapy includes physical therapy, blood component therapy (eg Gaucher’s disease) Interventions for cognitive and behavioural problems, surgical interventions etc. Substrate reduction therapy (SRT) is also available for some LSDs. Have stem cells been used in LSDs? Hematopoietic Stem Cell Transplantation (HSCT) has been tried in LSDs for many years though the evidence base for efficacy is still weak except for Hurler syndrome (MPS IH) as there are no randomized controlled trials and experience is limited to relatively small num",
+        "status": "extracted"
+      }
+    },
+    {
+      "id": "clinicalchunk:da124c34430698ac394dca27",
+      "label": "ClinicalChunk",
+      "name": "ber of cases with phenotypic variability. Stem cell transplantation in LSDs provides a constant source of enzyme",
+      "document_id": "ICMR_Guideline_evidence-based-status-of-sct-for-lysosomal-storage-diseases_bc447cf5",
+      "guideline_title": "Evidence Based Status of SCT for Lysosomal Storage Diseases",
+      "page_number": 6,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_Guideline_evidence-based-status-of-sct-for-lysosomal-storage-diseases_bc447cf5",
+          "guideline_title": "Evidence Based Status of SCT for Lysosomal Storage Diseases",
+          "page_number": 6,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "ber of cases with phenotypic variability. Stem cell transplantation in LSDs provides a constant source of enzyme"
+        }
+      ],
+      "properties": {
+        "text": "ber of cases with phenotypic variability. Stem cell transplantation in LSDs provides a constant source of enzyme",
+        "status": "extracted"
+      }
+    },
+    {
+      "id": "clinicalchunk:2fa7a0236b999d12a270018b",
+      "label": "ClinicalChunk",
+      "name": "Evidence Based Status of Stem Cell Therapy for Human Diseases - 2021 7 replacement from the engrafted donor cells, which can cross the blood-brain barrier unlike ERT. The donor-derived cells can migrate and engraft in many organ systems, giving rise to different types of functional cells. The potential advantage of HSCT over ERT is possible benefit in neurological manifestations and much lower- and one-time cost. But the evidence is limited and old with very few recent trials being available. The potential morbidity and mortality associated with the procedure and availability of donors makes this modality less acceptable. There is lack of experience even at tertiary care centers in India which needs to be built. Recommendations (2021): Based on the review of available scientific evidence, stem cell therapy NOT be offered as a standard or routine therapy to patients with LSDs and should o",
+      "document_id": "ICMR_Guideline_evidence-based-status-of-sct-for-lysosomal-storage-diseases_bc447cf5",
+      "guideline_title": "Evidence Based Status of SCT for Lysosomal Storage Diseases",
+      "page_number": 7,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_Guideline_evidence-based-status-of-sct-for-lysosomal-storage-diseases_bc447cf5",
+          "guideline_title": "Evidence Based Status of SCT for Lysosomal Storage Diseases",
+          "page_number": 7,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Evidence Based Status of Stem Cell Therapy for Human Diseases - 2021 7 replacement from the engrafted donor cells, which can cross the blood-brain barrier unlike ERT. The donor-derived cells can migrate and engraft in many organ systems, giving rise to different types of functional cells. The potential advantage of HSCT over ERT is possible benefit in neurological manifestations and much lower- and one-time cost. But the evidence is limited and old with very few recent trials being available. Th"
+        }
+      ],
+      "properties": {
+        "text": "Evidence Based Status of Stem Cell Therapy for Human Diseases - 2021 7 replacement from the engrafted donor cells, which can cross the blood-brain barrier unlike ERT. The donor-derived cells can migrate and engraft in many organ systems, giving rise to different types of functional cells. The potential advantage of HSCT over ERT is possible benefit in neurological manifestations and much lower- and one-time cost. But the evidence is limited and old with very few recent trials being available. The potential morbidity and mortality associated with the procedure and availability of donors makes this modality less acceptable. There is lack of experience even at tertiary care centers in India which needs to be built. Recommendations (2021): Based on the review of available scientific evidence, stem cell therapy NOT be offered as a standard or routine therapy to patients with LSDs and should o",
+        "status": "extracted"
+      }
+    },
+    {
+      "id": "clinicalchunk:d03f62fe17f3d80859bb8d3d",
+      "label": "ClinicalChunk",
+      "name": "nly be used in selected LSDs as per details given below in consultation with experts. These guidelines will be periodically reviewed for any new evidence showing benefit or harm with the use of stem cells for LSDs. CAUTIONARY NOTE Use of HSCT in LSDs should be restricted to MPS 1H before 2 years of age that too under supervision and in consultation with the experts. For others the decision has to be taken on case to case basis and individualized as there is lack of sufficient and good quality evidence in literature. If any trials are conducted approval from regulatory authorities in India should be obtained. These trials should follow the National Guidelines on Stem Cell Research and patients in these trials should be closely monitored for the possibility of any harm with use of stem cells. As per the ICMR National Bioethics guidelines 2017, trial participants should have read and signed",
+      "document_id": "ICMR_Guideline_evidence-based-status-of-sct-for-lysosomal-storage-diseases_bc447cf5",
+      "guideline_title": "Evidence Based Status of SCT for Lysosomal Storage Diseases",
+      "page_number": 7,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_Guideline_evidence-based-status-of-sct-for-lysosomal-storage-diseases_bc447cf5",
+          "guideline_title": "Evidence Based Status of SCT for Lysosomal Storage Diseases",
+          "page_number": 7,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "nly be used in selected LSDs as per details given below in consultation with experts. These guidelines will be periodically reviewed for any new evidence showing benefit or harm with the use of stem cells for LSDs. CAUTIONARY NOTE Use of HSCT in LSDs should be restricted to MPS 1H before 2 years of age that too under supervision and in consultation with the experts. For others the decision has to be taken on case to case basis and individualized as there is lack of sufficient and good quality ev"
+        }
+      ],
+      "properties": {
+        "text": "nly be used in selected LSDs as per details given below in consultation with experts. These guidelines will be periodically reviewed for any new evidence showing benefit or harm with the use of stem cells for LSDs. CAUTIONARY NOTE Use of HSCT in LSDs should be restricted to MPS 1H before 2 years of age that too under supervision and in consultation with the experts. For others the decision has to be taken on case to case basis and individualized as there is lack of sufficient and good quality evidence in literature. If any trials are conducted approval from regulatory authorities in India should be obtained. These trials should follow the National Guidelines on Stem Cell Research and patients in these trials should be closely monitored for the possibility of any harm with use of stem cells. As per the ICMR National Bioethics guidelines 2017, trial participants should have read and signed",
+        "status": "extracted"
+      }
+    },
+    {
+      "id": "clinicalchunk:8d3dfcc0d7e639b1d12e074f",
+      "label": "ClinicalChunk",
+      "name": "the informed consent form which explains them existing standard of care, alternative therapies, possible benefits as well as harm due to experimental treatments like stem cell therapy. Participants should not be made to pay for any expenses incurred beyond routine clinical care and which are research related including tests, investigations and any interventions (such as stem cells). This is applicable to all participants, including those in comparator/control groups. Participants in a clinical trial should be provided compensation in the event of any harm or permanent injury or death due to the use of experimental stem cell therapy. B. Information for Medical / Scientific / Allied Health Professional Lysosomal storage disorders are a group of disorders with multisystem involvement and clinical heterogeneity. All require multidisciplinary care and some have specific therapies available.",
+      "document_id": "ICMR_Guideline_evidence-based-status-of-sct-for-lysosomal-storage-diseases_bc447cf5",
+      "guideline_title": "Evidence Based Status of SCT for Lysosomal Storage Diseases",
+      "page_number": 7,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_Guideline_evidence-based-status-of-sct-for-lysosomal-storage-diseases_bc447cf5",
+          "guideline_title": "Evidence Based Status of SCT for Lysosomal Storage Diseases",
+          "page_number": 7,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "the informed consent form which explains them existing standard of care, alternative therapies, possible benefits as well as harm due to experimental treatments like stem cell therapy. Participants should not be made to pay for any expenses incurred beyond routine clinical care and which are research related including tests, investigations and any interventions (such as stem cells). This is applicable to all participants, including those in comparator/control groups. Participants in a clinical t"
+        }
+      ],
+      "properties": {
+        "text": "the informed consent form which explains them existing standard of care, alternative therapies, possible benefits as well as harm due to experimental treatments like stem cell therapy. Participants should not be made to pay for any expenses incurred beyond routine clinical care and which are research related including tests, investigations and any interventions (such as stem cells). This is applicable to all participants, including those in comparator/control groups. Participants in a clinical trial should be provided compensation in the event of any harm or permanent injury or death due to the use of experimental stem cell therapy. B. Information for Medical / Scientific / Allied Health Professional Lysosomal storage disorders are a group of disorders with multisystem involvement and clinical heterogeneity. All require multidisciplinary care and some have specific therapies available.",
+        "status": "extracted"
+      }
+    },
+    {
+      "id": "clinicalchunk:6e780ae9fc90e42ceb71efc7",
+      "label": "ClinicalChunk",
+      "name": "Role of HSCT has not been evaluated extensively and there is very limited published literature.",
+      "document_id": "ICMR_Guideline_evidence-based-status-of-sct-for-lysosomal-storage-diseases_bc447cf5",
+      "guideline_title": "Evidence Based Status of SCT for Lysosomal Storage Diseases",
+      "page_number": 7,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_Guideline_evidence-based-status-of-sct-for-lysosomal-storage-diseases_bc447cf5",
+          "guideline_title": "Evidence Based Status of SCT for Lysosomal Storage Diseases",
+          "page_number": 7,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Role of HSCT has not been evaluated extensively and there is very limited published literature."
+        }
+      ],
+      "properties": {
+        "text": "Role of HSCT has not been evaluated extensively and there is very limited published literature.",
+        "status": "extracted"
+      }
+    },
+    {
+      "id": "clinicalchunk:6594c36f0b358ed9bb2776db",
+      "label": "ClinicalChunk",
+      "name": "Evidence Based Status of Stem Cell Therapy for Human Diseases - 2021 8 C) Evidence for HSCT in LSDs (Selected Studies) Lysosomal Storage Disorder Disease/Disorders Review of Literature Critique / Applicability of the study results MPS IH i. Multiple sources: Cord blood, related and unrelated donors parenteral Systemic review of case series/reports No RCTs Marleen H. van der Linden, Moyo C. et all. Orthopaedic management of Hurler’s disease after hematopoietic stem cell transplantation:a systematic review. J Inherit Metab Dis (2011) 34:657–669. The donor source that was used for HSCT treatment was described by 16 studies; eight had included multiple donor types, four used cord blood transplantations only, three were confined to unrelated donors, and one to related donors. ii. Aldenhoven M, Wynn RF, Orchard PJ, et al. Long-term outcome of Hurler syndrome patients after hematopoietic cell t",
+      "document_id": "ICMR_Guideline_evidence-based-status-of-sct-for-lysosomal-storage-diseases_bc447cf5",
+      "guideline_title": "Evidence Based Status of SCT for Lysosomal Storage Diseases",
+      "page_number": 8,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_Guideline_evidence-based-status-of-sct-for-lysosomal-storage-diseases_bc447cf5",
+          "guideline_title": "Evidence Based Status of SCT for Lysosomal Storage Diseases",
+          "page_number": 8,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Evidence Based Status of Stem Cell Therapy for Human Diseases - 2021 8 C) Evidence for HSCT in LSDs (Selected Studies) Lysosomal Storage Disorder Disease/Disorders Review of Literature Critique / Applicability of the study results MPS IH i. Multiple sources: Cord blood, related and unrelated donors parenteral Systemic review of case series/reports No RCTs Marleen H. van der Linden, Moyo C. et all. Orthopaedic management of Hurler’s disease after hematopoietic stem cell transplantation:a systemat"
+        }
+      ],
+      "properties": {
+        "text": "Evidence Based Status of Stem Cell Therapy for Human Diseases - 2021 8 C) Evidence for HSCT in LSDs (Selected Studies) Lysosomal Storage Disorder Disease/Disorders Review of Literature Critique / Applicability of the study results MPS IH i. Multiple sources: Cord blood, related and unrelated donors parenteral Systemic review of case series/reports No RCTs Marleen H. van der Linden, Moyo C. et all. Orthopaedic management of Hurler’s disease after hematopoietic stem cell transplantation:a systematic review. J Inherit Metab Dis (2011) 34:657–669. The donor source that was used for HSCT treatment was described by 16 studies; eight had included multiple donor types, four used cord blood transplantations only, three were confined to unrelated donors, and one to related donors. ii. Aldenhoven M, Wynn RF, Orchard PJ, et al. Long-term outcome of Hurler syndrome patients after hematopoietic cell t",
+        "status": "extracted"
+      }
+    },
+    {
+      "id": "clinicalchunk:7a249cbd95f13946bf288ebe",
+      "label": "ClinicalChunk",
+      "name": "ransplantation: an international multicenter study. Blood 2015; 125:2164. Focus of the study was on post HSCT Orthopedic management. Total of 32 studies (31 case series and one case report) published between 1993 and 2009 were included. These studies described a total of 399 patient reports. The vast majority of studies (29) were longitudinal and retrospective. A total of 26 studies described only Hurler patients, the other six studies described mixed patient populations. The average age of the patients at HSCT was 18.8±7.0 months (25 studies,n=348 patients, range across studies 13–48 months). The average duration of follow-up was 3.3±35.4 months after HSCT (23 studies, n=321 patients, range across studies 10.5-134.4 months).. The success rate of HSCT was described by 14 papers, with full engraftment at the first attempt in on average 76% of the cases (range 47- 100%). Factors that deter",
+      "document_id": "ICMR_Guideline_evidence-based-status-of-sct-for-lysosomal-storage-diseases_bc447cf5",
+      "guideline_title": "Evidence Based Status of SCT for Lysosomal Storage Diseases",
+      "page_number": 8,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_Guideline_evidence-based-status-of-sct-for-lysosomal-storage-diseases_bc447cf5",
+          "guideline_title": "Evidence Based Status of SCT for Lysosomal Storage Diseases",
+          "page_number": 8,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "ransplantation: an international multicenter study. Blood 2015; 125:2164. Focus of the study was on post HSCT Orthopedic management. Total of 32 studies (31 case series and one case report) published between 1993 and 2009 were included. These studies described a total of 399 patient reports. The vast majority of studies (29) were longitudinal and retrospective. A total of 26 studies described only Hurler patients, the other six studies described mixed patient populations. The average age of the "
+        }
+      ],
+      "properties": {
+        "text": "ransplantation: an international multicenter study. Blood 2015; 125:2164. Focus of the study was on post HSCT Orthopedic management. Total of 32 studies (31 case series and one case report) published between 1993 and 2009 were included. These studies described a total of 399 patient reports. The vast majority of studies (29) were longitudinal and retrospective. A total of 26 studies described only Hurler patients, the other six studies described mixed patient populations. The average age of the patients at HSCT was 18.8±7.0 months (25 studies,n=348 patients, range across studies 13–48 months). The average duration of follow-up was 3.3±35.4 months after HSCT (23 studies, n=321 patients, range across studies 10.5-134.4 months).. The success rate of HSCT was described by 14 papers, with full engraftment at the first attempt in on average 76% of the cases (range 47- 100%). Factors that deter",
+        "status": "extracted"
+      }
+    },
+    {
+      "id": "clinicalchunk:ee31873054853f3270bc0ca0",
+      "label": "ClinicalChunk",
+      "name": "mine the long-term outcomes of different organ systems after successful HSCT. Age at HCT and the intelligence quotient (IQ) at HCT are the strongest predictors of neurodevelopmental outcome Other MPS i. Wang J, Luan Z, Jiang H, Fang J, Qin M, Lee V, Chen J. Allogeneic Hematopoietic Stem Cell Transplantation in Thirty-Four Pediatric Cases of Mucopolysaccharidosis—A Ten-Year Report from the China Children Transplant Group / Biol Blood Marrow Transplant 22 (2016) 2100–2108 Limited data over all. Recent study from China -efficacy of HSCT was evaluated in 34 children with MPS. There were 12 children each of MPS I &II , 4 each of MPS IV & VI and two were unclassified. The estimated overall survival at 3 years was 84.8% and 91.2% of the patients (31 of 34) achieved full donor chimerism. Twenty-seven children were evaluable and all but 1 (carrier sibling donor; enzyme level improved but failed t",
+      "document_id": "ICMR_Guideline_evidence-based-status-of-sct-for-lysosomal-storage-diseases_bc447cf5",
+      "guideline_title": "Evidence Based Status of SCT for Lysosomal Storage Diseases",
+      "page_number": 8,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_Guideline_evidence-based-status-of-sct-for-lysosomal-storage-diseases_bc447cf5",
+          "guideline_title": "Evidence Based Status of SCT for Lysosomal Storage Diseases",
+          "page_number": 8,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "mine the long-term outcomes of different organ systems after successful HSCT. Age at HCT and the intelligence quotient (IQ) at HCT are the strongest predictors of neurodevelopmental outcome Other MPS i. Wang J, Luan Z, Jiang H, Fang J, Qin M, Lee V, Chen J. Allogeneic Hematopoietic Stem Cell Transplantation in Thirty-Four Pediatric Cases of Mucopolysaccharidosis—A Ten-Year Report from the China Children Transplant Group / Biol Blood Marrow Transplant 22 (2016) 2100–2108 Limited data over all. Re"
+        }
+      ],
+      "properties": {
+        "text": "mine the long-term outcomes of different organ systems after successful HSCT. Age at HCT and the intelligence quotient (IQ) at HCT are the strongest predictors of neurodevelopmental outcome Other MPS i. Wang J, Luan Z, Jiang H, Fang J, Qin M, Lee V, Chen J. Allogeneic Hematopoietic Stem Cell Transplantation in Thirty-Four Pediatric Cases of Mucopolysaccharidosis—A Ten-Year Report from the China Children Transplant Group / Biol Blood Marrow Transplant 22 (2016) 2100–2108 Limited data over all. Recent study from China -efficacy of HSCT was evaluated in 34 children with MPS. There were 12 children each of MPS I &II , 4 each of MPS IV & VI and two were unclassified. The estimated overall survival at 3 years was 84.8% and 91.2% of the patients (31 of 34) achieved full donor chimerism. Twenty-seven children were evaluable and all but 1 (carrier sibling donor; enzyme level improved but failed t",
+        "status": "extracted"
+      }
+    },
+    {
+      "id": "clinicalchunk:0d258b44478ab7dec30a3421",
+      "label": "ClinicalChunk",
+      "name": "o reach normal) achieved normal enzyme level after transplantation. Gaucher Disease i. Somaraju UR, Tadepalli K. Hematopoietic stem cell transplantation for Gaucher disease. Cochrane Database Syst Rev 2017;10:CD006974. Hematopoietic stem cell transplantation (HSCT or HCT) can provide a",
+      "document_id": "ICMR_Guideline_evidence-based-status-of-sct-for-lysosomal-storage-diseases_bc447cf5",
+      "guideline_title": "Evidence Based Status of SCT for Lysosomal Storage Diseases",
+      "page_number": 8,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_Guideline_evidence-based-status-of-sct-for-lysosomal-storage-diseases_bc447cf5",
+          "guideline_title": "Evidence Based Status of SCT for Lysosomal Storage Diseases",
+          "page_number": 8,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "o reach normal) achieved normal enzyme level after transplantation. Gaucher Disease i. Somaraju UR, Tadepalli K. Hematopoietic stem cell transplantation for Gaucher disease. Cochrane Database Syst Rev 2017;10:CD006974. Hematopoietic stem cell transplantation (HSCT or HCT) can provide a"
+        }
+      ],
+      "properties": {
+        "text": "o reach normal) achieved normal enzyme level after transplantation. Gaucher Disease i. Somaraju UR, Tadepalli K. Hematopoietic stem cell transplantation for Gaucher disease. Cochrane Database Syst Rev 2017;10:CD006974. Hematopoietic stem cell transplantation (HSCT or HCT) can provide a",
+        "status": "extracted"
+      }
+    },
+    {
+      "id": "clinicalchunk:8217f903faf208f904f9220d",
+      "label": "ClinicalChunk",
+      "name": "Evidence Based Status of Stem Cell Therapy for Human Diseases - 2021 9 definitive cure for GD. However, this procedure is associated with substantial morbidity and mortality and therefore has been effectively replaced by ERT and SRT in clinical practice. No randomised controlled trials (RCTs), quasi-RCTs or controlled clinical trials (CCTs) on the efficacy of hemotopoietic stem cell transplantation (HSCT) were identified for inclusion in the Cochrane review till March 2017 Summary of Evidence and Recommendations for Medical / Scientific Professionals (2021): The following is the summary based on the available evidence for common LSDs. 1. Hematopoietic Stem Cell Transplantation in MPS HSCT is the treatment of choice for and has been used most successfully to treat Hurler syndrome (MPS IH), which is the most severe phenotype and the results are best if HSCT is done in patients before two y",
+      "document_id": "ICMR_Guideline_evidence-based-status-of-sct-for-lysosomal-storage-diseases_bc447cf5",
+      "guideline_title": "Evidence Based Status of SCT for Lysosomal Storage Diseases",
+      "page_number": 9,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_Guideline_evidence-based-status-of-sct-for-lysosomal-storage-diseases_bc447cf5",
+          "guideline_title": "Evidence Based Status of SCT for Lysosomal Storage Diseases",
+          "page_number": 9,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Evidence Based Status of Stem Cell Therapy for Human Diseases - 2021 9 definitive cure for GD. However, this procedure is associated with substantial morbidity and mortality and therefore has been effectively replaced by ERT and SRT in clinical practice. No randomised controlled trials (RCTs), quasi-RCTs or controlled clinical trials (CCTs) on the efficacy of hemotopoietic stem cell transplantation (HSCT) were identified for inclusion in the Cochrane review till March 2017 Summary of Evidence an"
+        }
+      ],
+      "properties": {
+        "text": "Evidence Based Status of Stem Cell Therapy for Human Diseases - 2021 9 definitive cure for GD. However, this procedure is associated with substantial morbidity and mortality and therefore has been effectively replaced by ERT and SRT in clinical practice. No randomised controlled trials (RCTs), quasi-RCTs or controlled clinical trials (CCTs) on the efficacy of hemotopoietic stem cell transplantation (HSCT) were identified for inclusion in the Cochrane review till March 2017 Summary of Evidence and Recommendations for Medical / Scientific Professionals (2021): The following is the summary based on the available evidence for common LSDs. 1. Hematopoietic Stem Cell Transplantation in MPS HSCT is the treatment of choice for and has been used most successfully to treat Hurler syndrome (MPS IH), which is the most severe phenotype and the results are best if HSCT is done in patients before two y",
+        "status": "extracted"
+      }
+    },
+    {
+      "id": "clinicalchunk:08c8682b6b710207a6ebe264",
+      "label": "ClinicalChunk",
+      "name": "ears of age. The intervention related risks are considerably reduced compared with previous years in expert hands and better conditioning regimens .HSCT is less commonly used in milder MPS I and II and MPS VI and VII and is not considered as standard of care.  MPS IH – There are no RCTs or high level evidence available in literature, but HSCT is the recommended treatment for MPS IH early in life ideally before 2 years of age . If engrafted well most of the patients benefit as there is reduction in hepatosplenomegaly, improved joint mobility, airway obstruction, and cardiac function. Improvement or stabilization of hearing, and if done early especially in younger patients, may stabilize cognitive regression. Clinical outcomes after transplant are most clearly related to the age at transplant (the younger the better). The delivered enzyme dose is better when the donor is fully rather than",
+      "document_id": "ICMR_Guideline_evidence-based-status-of-sct-for-lysosomal-storage-diseases_bc447cf5",
+      "guideline_title": "Evidence Based Status of SCT for Lysosomal Storage Diseases",
+      "page_number": 9,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_Guideline_evidence-based-status-of-sct-for-lysosomal-storage-diseases_bc447cf5",
+          "guideline_title": "Evidence Based Status of SCT for Lysosomal Storage Diseases",
+          "page_number": 9,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "ears of age. The intervention related risks are considerably reduced compared with previous years in expert hands and better conditioning regimens .HSCT is less commonly used in milder MPS I and II and MPS VI and VII and is not considered as standard of care.  MPS IH – There are no RCTs or high level evidence available in literature, but HSCT is the recommended treatment for MPS IH early in life ideally before 2 years of age . If engrafted well most of the patients benefit as there is reduction"
+        }
+      ],
+      "properties": {
+        "text": "ears of age. The intervention related risks are considerably reduced compared with previous years in expert hands and better conditioning regimens .HSCT is less commonly used in milder MPS I and II and MPS VI and VII and is not considered as standard of care.  MPS IH – There are no RCTs or high level evidence available in literature, but HSCT is the recommended treatment for MPS IH early in life ideally before 2 years of age . If engrafted well most of the patients benefit as there is reduction in hepatosplenomegaly, improved joint mobility, airway obstruction, and cardiac function. Improvement or stabilization of hearing, and if done early especially in younger patients, may stabilize cognitive regression. Clinical outcomes after transplant are most clearly related to the age at transplant (the younger the better). The delivered enzyme dose is better when the donor is fully rather than",
+        "status": "extracted"
+      }
+    },
+    {
+      "id": "clinicalchunk:09eff732181a020cb8ede788",
+      "label": "ClinicalChunk",
+      "name": "partially engrafted and when the donor is not a carrier of the disease. HSCT has been performed in more than 600 patients with Hurler syndrome. Results have improved greatly in series from both single institutions and from registry studies. Event-free survival at five years of around 80 percent after transplantation with an HLA-matched sibling donor or a six-out-of-six matched, unrelated, cord blood donor has been reported. Factors that determine the long-term outcomes of different organ systems after successful HSCT. Age at HSCT and the intelligence quotient (IQ) at HSCT are the strongest predictors of neurodevelopmental outcome.  Other MPS: Limited Data is available, but HSCT has been tried in many MPS with improved clinical outcomes. These include patients with milder MPS I and II and MPS VI and VII.HSCT has not prevented the central nervous system (CNS) decline in patients with sev",
+      "document_id": "ICMR_Guideline_evidence-based-status-of-sct-for-lysosomal-storage-diseases_bc447cf5",
+      "guideline_title": "Evidence Based Status of SCT for Lysosomal Storage Diseases",
+      "page_number": 9,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_Guideline_evidence-based-status-of-sct-for-lysosomal-storage-diseases_bc447cf5",
+          "guideline_title": "Evidence Based Status of SCT for Lysosomal Storage Diseases",
+          "page_number": 9,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "partially engrafted and when the donor is not a carrier of the disease. HSCT has been performed in more than 600 patients with Hurler syndrome. Results have improved greatly in series from both single institutions and from registry studies. Event-free survival at five years of around 80 percent after transplantation with an HLA-matched sibling donor or a six-out-of-six matched, unrelated, cord blood donor has been reported. Factors that determine the long-term outcomes of different organ systems"
+        }
+      ],
+      "properties": {
+        "text": "partially engrafted and when the donor is not a carrier of the disease. HSCT has been performed in more than 600 patients with Hurler syndrome. Results have improved greatly in series from both single institutions and from registry studies. Event-free survival at five years of around 80 percent after transplantation with an HLA-matched sibling donor or a six-out-of-six matched, unrelated, cord blood donor has been reported. Factors that determine the long-term outcomes of different organ systems after successful HSCT. Age at HSCT and the intelligence quotient (IQ) at HSCT are the strongest predictors of neurodevelopmental outcome.  Other MPS: Limited Data is available, but HSCT has been tried in many MPS with improved clinical outcomes. These include patients with milder MPS I and II and MPS VI and VII.HSCT has not prevented the central nervous system (CNS) decline in patients with sev",
+        "status": "extracted"
+      }
+    },
+    {
+      "id": "clinicalchunk:6b94efcaace501dac6fe39dc",
+      "label": "ClinicalChunk",
+      "name": "ere MPS II in most series and has not been successful. Patients with MPS III usually do not benefit and the skeletal abnormalities in MPS IV also do not correct well. The reason for the lack of success of HSCT in some types of MPS is uncertain, although it is possible that the transplanted cells do not secrete sufficient enzyme or the enzyme may not be taken up sufficiently to correct the deficiency.",
+      "document_id": "ICMR_Guideline_evidence-based-status-of-sct-for-lysosomal-storage-diseases_bc447cf5",
+      "guideline_title": "Evidence Based Status of SCT for Lysosomal Storage Diseases",
+      "page_number": 9,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_Guideline_evidence-based-status-of-sct-for-lysosomal-storage-diseases_bc447cf5",
+          "guideline_title": "Evidence Based Status of SCT for Lysosomal Storage Diseases",
+          "page_number": 9,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "ere MPS II in most series and has not been successful. Patients with MPS III usually do not benefit and the skeletal abnormalities in MPS IV also do not correct well. The reason for the lack of success of HSCT in some types of MPS is uncertain, although it is possible that the transplanted cells do not secrete sufficient enzyme or the enzyme may not be taken up sufficiently to correct the deficiency."
+        }
+      ],
+      "properties": {
+        "text": "ere MPS II in most series and has not been successful. Patients with MPS III usually do not benefit and the skeletal abnormalities in MPS IV also do not correct well. The reason for the lack of success of HSCT in some types of MPS is uncertain, although it is possible that the transplanted cells do not secrete sufficient enzyme or the enzyme may not be taken up sufficiently to correct the deficiency.",
+        "status": "extracted"
+      }
+    },
+    {
+      "id": "clinicalchunk:c46b7f01f0cb484d939afa51",
+      "label": "ClinicalChunk",
+      "name": "Evidence Based Status of Stem Cell Therapy for Human Diseases - 2021 10 2. Hematopoietic Stem Cell Transplantation in Gaucher’s Disease Hematopoietic stem cell transplantation (HSCT) can provide a definitive cure for Gaucher’s disease. However, this procedure is associated with substantial morbidity and mortality and therefore has been effectively replaced by ERT and SRT in clinical practice.No randomised controlled trials (RCTs), quasi-RCTs or controlled clinical trials (CCTs) on the efficacy of hematopoietic stem cell transplantation (HSCT) were identified and literature is limited to case reports. 3. HSCT in other LSDs: Not enough data and no clear recommendations for other LSDs like Metachromatic Leukodystrophy, Krabbes disease, etc are available. None of the studies are of an appropriate level of evidence based on the methodological quality of their design, validity, and applicabili",
+      "document_id": "ICMR_Guideline_evidence-based-status-of-sct-for-lysosomal-storage-diseases_bc447cf5",
+      "guideline_title": "Evidence Based Status of SCT for Lysosomal Storage Diseases",
+      "page_number": 10,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_Guideline_evidence-based-status-of-sct-for-lysosomal-storage-diseases_bc447cf5",
+          "guideline_title": "Evidence Based Status of SCT for Lysosomal Storage Diseases",
+          "page_number": 10,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Evidence Based Status of Stem Cell Therapy for Human Diseases - 2021 10 2. Hematopoietic Stem Cell Transplantation in Gaucher’s Disease Hematopoietic stem cell transplantation (HSCT) can provide a definitive cure for Gaucher’s disease. However, this procedure is associated with substantial morbidity and mortality and therefore has been effectively replaced by ERT and SRT in clinical practice.No randomised controlled trials (RCTs), quasi-RCTs or controlled clinical trials (CCTs) on the efficacy o"
+        }
+      ],
+      "properties": {
+        "text": "Evidence Based Status of Stem Cell Therapy for Human Diseases - 2021 10 2. Hematopoietic Stem Cell Transplantation in Gaucher’s Disease Hematopoietic stem cell transplantation (HSCT) can provide a definitive cure for Gaucher’s disease. However, this procedure is associated with substantial morbidity and mortality and therefore has been effectively replaced by ERT and SRT in clinical practice.No randomised controlled trials (RCTs), quasi-RCTs or controlled clinical trials (CCTs) on the efficacy of hematopoietic stem cell transplantation (HSCT) were identified and literature is limited to case reports. 3. HSCT in other LSDs: Not enough data and no clear recommendations for other LSDs like Metachromatic Leukodystrophy, Krabbes disease, etc are available. None of the studies are of an appropriate level of evidence based on the methodological quality of their design, validity, and applicabili",
+        "status": "extracted"
+      }
+    },
+    {
+      "id": "clinicalchunk:e8fcee367d49d9a951a9c949",
+      "label": "ClinicalChunk",
+      "name": "ty to patient care. None of them are randomized double blind studies or multicentric studies as are usually performed for rare genetic disorders. Many are single case reports or use a small number of patients.",
+      "document_id": "ICMR_Guideline_evidence-based-status-of-sct-for-lysosomal-storage-diseases_bc447cf5",
+      "guideline_title": "Evidence Based Status of SCT for Lysosomal Storage Diseases",
+      "page_number": 10,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_Guideline_evidence-based-status-of-sct-for-lysosomal-storage-diseases_bc447cf5",
+          "guideline_title": "Evidence Based Status of SCT for Lysosomal Storage Diseases",
+          "page_number": 10,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "ty to patient care. None of them are randomized double blind studies or multicentric studies as are usually performed for rare genetic disorders. Many are single case reports or use a small number of patients."
+        }
+      ],
+      "properties": {
+        "text": "ty to patient care. None of them are randomized double blind studies or multicentric studies as are usually performed for rare genetic disorders. Many are single case reports or use a small number of patients.",
+        "status": "extracted"
+      }
+    }
+  ],
+  "relationships": [
+    {
+      "id": "1954f19d34cdf81d0dc4f3a3a6e6c3d6d80ee719bc63e5b255f0455e3141f1b4",
+      "type": "HAS_CHUNK",
+      "source_id": "guideline:evidence-based-status-of-sct-for-lysosomal-storage-diseases",
+      "source_label": "Guideline",
+      "target_id": "clinicalchunk:2ddc992a88af23f8f8155fd1",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_Guideline_evidence-based-status-of-sct-for-lysosomal-storage-diseases_bc447cf5",
+      "guideline_title": "Evidence Based Status of SCT for Lysosomal Storage Diseases",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_Guideline_evidence-based-status-of-sct-for-lysosomal-storage-diseases_bc447cf5",
+        "guideline_title": "Evidence Based Status of SCT for Lysosomal Storage Diseases",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Evidence Based Status of Stem Cell Therapy for Human Diseases - 2021 1 Introduction Stem cells and their unique properties: Stem cells are special cells which not only have the ability of self-renewal but can also be a lifelong source of specialised functional cells of different human organs. Development of a human embryo into a healthy new-born child is possible because of the unique ability of embryonic stem cells to form different tissues and organs. Most adult human tissues and organs also h"
+      },
+      "source_text": "Evidence Based Status of Stem Cell Therapy for Human Diseases - 2021 1 Introduction Stem cells and their unique properties: Stem cells are special cells which not only have the ability of self-renewal but can also be a lifelong source of specialised functional cells of different human organs. Development of a human embryo into a healthy new-born child is possible because of the unique ability of embryonic stem cells to form different tissues and organs. Most adult human tissues and organs also h"
+    },
+    {
+      "id": "259e11af1a61c161852cab1c99d1a8cc9b4c0655bf724b1429f0f6176cefcb1a",
+      "type": "HAS_CHUNK",
+      "source_id": "guideline:evidence-based-status-of-sct-for-lysosomal-storage-diseases",
+      "source_label": "Guideline",
+      "target_id": "clinicalchunk:ec43e09dcb7e3ad18c733c18",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_Guideline_evidence-based-status-of-sct-for-lysosomal-storage-diseases_bc447cf5",
+      "guideline_title": "Evidence Based Status of SCT for Lysosomal Storage Diseases",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_Guideline_evidence-based-status-of-sct-for-lysosomal-storage-diseases_bc447cf5",
+        "guideline_title": "Evidence Based Status of SCT for Lysosomal Storage Diseases",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "sease or injury causes severe depletion of the functional cells of a human organ or system, the function of that organ or organ system is lost. In the natural healing process, some organs such as skin, blood, liver etc. can often regenerate its form and function by producing sufficient numbers of new functional cells from the stem cells present in them. However, specialized cells of some organs like the nerve cells in the brain, spinal cord, eyes and muscles have limited or no capacity to regene"
+      },
+      "source_text": "sease or injury causes severe depletion of the functional cells of a human organ or system, the function of that organ or organ system is lost. In the natural healing process, some organs such as skin, blood, liver etc. can often regenerate its form and function by producing sufficient numbers of new functional cells from the stem cells present in them. However, specialized cells of some organs like the nerve cells in the brain, spinal cord, eyes and muscles have limited or no capacity to regene"
+    },
+    {
+      "id": "4b3460cc14d5b5df4aedc2e07c6502d5337154ef8f80005121e6a0879f4e5150",
+      "type": "HAS_CHUNK",
+      "source_id": "guideline:evidence-based-status-of-sct-for-lysosomal-storage-diseases",
+      "source_label": "Guideline",
+      "target_id": "clinicalchunk:af84a686e468385a60119b8a",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_Guideline_evidence-based-status-of-sct-for-lysosomal-storage-diseases_bc447cf5",
+      "guideline_title": "Evidence Based Status of SCT for Lysosomal Storage Diseases",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_Guideline_evidence-based-status-of-sct-for-lysosomal-storage-diseases_bc447cf5",
+        "guideline_title": "Evidence Based Status of SCT for Lysosomal Storage Diseases",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "urce). Research to regenerate the form and function of a human organ or organ system from stem cells or tissue engineering is called ‘Regenerative Medicine’. Status of Stem cells in Regenerative Medicine and human diseases: Unfortunately, the promise of Regenerative Medicine in general, and stem cells in particular, is yet to be realized due to several technical, biological, ethical and medical challenges. To produce sufficient number of specialised cells for restoring a lost body function with "
+      },
+      "source_text": "urce). Research to regenerate the form and function of a human organ or organ system from stem cells or tissue engineering is called ‘Regenerative Medicine’. Status of Stem cells in Regenerative Medicine and human diseases: Unfortunately, the promise of Regenerative Medicine in general, and stem cells in particular, is yet to be realized due to several technical, biological, ethical and medical challenges. To produce sufficient number of specialised cells for restoring a lost body function with "
+    },
+    {
+      "id": "7d3bbefcefbab5d3b2a2223ab4204571d8a890ec783d516b2575560a89a6237b",
+      "type": "HAS_CHUNK",
+      "source_id": "guideline:evidence-based-status-of-sct-for-lysosomal-storage-diseases",
+      "source_label": "Guideline",
+      "target_id": "clinicalchunk:65c6a95acee828db47708d6a",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_Guideline_evidence-based-status-of-sct-for-lysosomal-storage-diseases_bc447cf5",
+      "guideline_title": "Evidence Based Status of SCT for Lysosomal Storage Diseases",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_Guideline_evidence-based-status-of-sct-for-lysosomal-storage-diseases_bc447cf5",
+        "guideline_title": "Evidence Based Status of SCT for Lysosomal Storage Diseases",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "human diseases. The exception is however the use of “Haematopoietic Stem Cells” for reconstituting or regenerating the bone marrow in order to start producing blood and immune cells. Transplantation of enough number of “Haematopoietic Stem Cell” in a procedure called"
+      },
+      "source_text": "human diseases. The exception is however the use of “Haematopoietic Stem Cells” for reconstituting or regenerating the bone marrow in order to start producing blood and immune cells. Transplantation of enough number of “Haematopoietic Stem Cell” in a procedure called"
+    },
+    {
+      "id": "eb6b77498e4c99f6c03738de1683e367f7e5f8329651e437036d4a010e71e398",
+      "type": "HAS_CHUNK",
+      "source_id": "guideline:evidence-based-status-of-sct-for-lysosomal-storage-diseases",
+      "source_label": "Guideline",
+      "target_id": "clinicalchunk:dc2d998a452bc88824b040df",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_Guideline_evidence-based-status-of-sct-for-lysosomal-storage-diseases_bc447cf5",
+      "guideline_title": "Evidence Based Status of SCT for Lysosomal Storage Diseases",
+      "page_number": 2,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_Guideline_evidence-based-status-of-sct-for-lysosomal-storage-diseases_bc447cf5",
+        "guideline_title": "Evidence Based Status of SCT for Lysosomal Storage Diseases",
+        "page_number": 2,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Evidence Based Status of Stem Cell Therapy for Human Diseases - 2021 2 Bone Marrow Transplantation or Haematopoietic Stem Cell Transplantation from the same person (autologous) or from another human donor (allogenic) is a recognized medical indication of stem cell use for benign and malignant life threatening haemato-lymphoid diseases or few immune related diseases. Haematopoetic stem cells are also progenitors for other cells like osteoclasts and have successfully used in osteopetrosis and some"
+      },
+      "source_text": "Evidence Based Status of Stem Cell Therapy for Human Diseases - 2021 2 Bone Marrow Transplantation or Haematopoietic Stem Cell Transplantation from the same person (autologous) or from another human donor (allogenic) is a recognized medical indication of stem cell use for benign and malignant life threatening haemato-lymphoid diseases or few immune related diseases. Haematopoetic stem cells are also progenitors for other cells like osteoclasts and have successfully used in osteopetrosis and some"
+    },
+    {
+      "id": "ab2ff504fb36690edcc0eedae9022c53204b0767280ccd66b60f2962f41b1144",
+      "type": "HAS_CHUNK",
+      "source_id": "guideline:evidence-based-status-of-sct-for-lysosomal-storage-diseases",
+      "source_label": "Guideline",
+      "target_id": "clinicalchunk:73c31a5cc710f4540fb29095",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_Guideline_evidence-based-status-of-sct-for-lysosomal-storage-diseases_bc447cf5",
+      "guideline_title": "Evidence Based Status of SCT for Lysosomal Storage Diseases",
+      "page_number": 2,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_Guideline_evidence-based-status-of-sct-for-lysosomal-storage-diseases_bc447cf5",
+        "guideline_title": "Evidence Based Status of SCT for Lysosomal Storage Diseases",
+        "page_number": 2,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "toring them and putting them back can cause changes in these cells and sometimes serious side effects, including some reported cases of cancers. Why Stem cells continue to be used for debilitating or incurable conditions outside controlled research studies: A large number of controlled prospective research studies (phase I, II and III clinical trials) investigating the safety and efficacy of stem cells for different diseases have been completed or are ongoing in Europe, USA, Korea and Japan. A s"
+      },
+      "source_text": "toring them and putting them back can cause changes in these cells and sometimes serious side effects, including some reported cases of cancers. Why Stem cells continue to be used for debilitating or incurable conditions outside controlled research studies: A large number of controlled prospective research studies (phase I, II and III clinical trials) investigating the safety and efficacy of stem cells for different diseases have been completed or are ongoing in Europe, USA, Korea and Japan. A s"
+    },
+    {
+      "id": "ef07409421163ab3444e84b18644aa81dafa20b907a802002e077a7a34248307",
+      "type": "HAS_CHUNK",
+      "source_id": "guideline:evidence-based-status-of-sct-for-lysosomal-storage-diseases",
+      "source_label": "Guideline",
+      "target_id": "clinicalchunk:e01613f8d9c0c5524982785d",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_Guideline_evidence-based-status-of-sct-for-lysosomal-storage-diseases_bc447cf5",
+      "guideline_title": "Evidence Based Status of SCT for Lysosomal Storage Diseases",
+      "page_number": 2,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_Guideline_evidence-based-status-of-sct-for-lysosomal-storage-diseases_bc447cf5",
+        "guideline_title": "Evidence Based Status of SCT for Lysosomal Storage Diseases",
+        "page_number": 2,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "research in any field, including stem cells, are made aware through a detailed written informed consent process about the experimental nature of the therapy, unproven efficacy and uncertainty regarding the benefits and risks of stem cells, the natural history of the disease, current standard therapy for that disease and any alternative treatments. It is the duty of the research sponsors to provide free of cost medical tests and treatments done as part of stem cell clinical trial and research, in"
+      },
+      "source_text": "research in any field, including stem cells, are made aware through a detailed written informed consent process about the experimental nature of the therapy, unproven efficacy and uncertainty regarding the benefits and risks of stem cells, the natural history of the disease, current standard therapy for that disease and any alternative treatments. It is the duty of the research sponsors to provide free of cost medical tests and treatments done as part of stem cell clinical trial and research, in"
+    },
+    {
+      "id": "5f908f94c74d8f6c4a98cb16f9e5f971848b983277086af14c9dd486ec83d5a2",
+      "type": "HAS_CHUNK",
+      "source_id": "guideline:evidence-based-status-of-sct-for-lysosomal-storage-diseases",
+      "source_label": "Guideline",
+      "target_id": "clinicalchunk:baba55a521d21d4b3f712313",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_Guideline_evidence-based-status-of-sct-for-lysosomal-storage-diseases_bc447cf5",
+      "guideline_title": "Evidence Based Status of SCT for Lysosomal Storage Diseases",
+      "page_number": 2,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_Guideline_evidence-based-status-of-sct-for-lysosomal-storage-diseases_bc447cf5",
+        "guideline_title": "Evidence Based Status of SCT for Lysosomal Storage Diseases",
+        "page_number": 2,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "families with incurable and potentially fatal diseases with little or no hope of cure from other methods. Desperate patients from around the world including USA and Europe with stricter enforcement of regulations for stem cell use outside clinical trials get lured to stem cell clinics in South America, China, Russia and India. The US FDA and European Medical Agency has warned against this practice through several such advisories. https://www.fda.gov/consumers/consumer-updates/fda-warns-about-ste"
+      },
+      "source_text": "families with incurable and potentially fatal diseases with little or no hope of cure from other methods. Desperate patients from around the world including USA and Europe with stricter enforcement of regulations for stem cell use outside clinical trials get lured to stem cell clinics in South America, China, Russia and India. The US FDA and European Medical Agency has warned against this practice through several such advisories. https://www.fda.gov/consumers/consumer-updates/fda-warns-about-ste"
+    },
+    {
+      "id": "63052fe6eda062637431fc6074a6e82be93fa5f3c714280ad21f2b5201200235",
+      "type": "HAS_CHUNK",
+      "source_id": "guideline:evidence-based-status-of-sct-for-lysosomal-storage-diseases",
+      "source_label": "Guideline",
+      "target_id": "clinicalchunk:836dbf21e0f74422300a97cd",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_Guideline_evidence-based-status-of-sct-for-lysosomal-storage-diseases_bc447cf5",
+      "guideline_title": "Evidence Based Status of SCT for Lysosomal Storage Diseases",
+      "page_number": 3,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_Guideline_evidence-based-status-of-sct-for-lysosomal-storage-diseases_bc447cf5",
+        "guideline_title": "Evidence Based Status of SCT for Lysosomal Storage Diseases",
+        "page_number": 3,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Evidence Based Status of Stem Cell Therapy for Human Diseases - 2021 3 https://www.fda.gov/news-events/press-announcements/federal-court-issues-decision- holding-us-stem-cell-clinics-and-owner-adulterated-and-misbranded-stem Is Stem cell research permitted or encouraged by the governmental agencies? The unethical and unregulated use of stem cells as, often promoted as a magical remedy is not allowed by the government in the developed world and many Low and Middle Income Countries (LMIC) includin"
+      },
+      "source_text": "Evidence Based Status of Stem Cell Therapy for Human Diseases - 2021 3 https://www.fda.gov/news-events/press-announcements/federal-court-issues-decision- holding-us-stem-cell-clinics-and-owner-adulterated-and-misbranded-stem Is Stem cell research permitted or encouraged by the governmental agencies? The unethical and unregulated use of stem cells as, often promoted as a magical remedy is not allowed by the government in the developed world and many Low and Middle Income Countries (LMIC) includin"
+    },
+    {
+      "id": "008d44a5ef019d8e526aaca61b987d771a4217ca1c879924ab64d99015c2ee10",
+      "type": "HAS_CHUNK",
+      "source_id": "guideline:evidence-based-status-of-sct-for-lysosomal-storage-diseases",
+      "source_label": "Guideline",
+      "target_id": "clinicalchunk:5363b3e363a82cd5f9f8bf41",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_Guideline_evidence-based-status-of-sct-for-lysosomal-storage-diseases_bc447cf5",
+      "guideline_title": "Evidence Based Status of SCT for Lysosomal Storage Diseases",
+      "page_number": 3,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_Guideline_evidence-based-status-of-sct-for-lysosomal-storage-diseases_bc447cf5",
+        "guideline_title": "Evidence Based Status of SCT for Lysosomal Storage Diseases",
+        "page_number": 3,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "nd to facilitate human research in stem cells, while curbing exploitation of vulnerable patients, the Indian government through the Indian Council of Medical Research (ICMR) has come out with successive National Guidelines in this field since 2007. The most recent National Guidelines for Stem Cell Research with inputs from all stakeholders including various government agencies and regulators, patients, medical and scientific experts and the industry, was released in 2017. These guidelines are re"
+      },
+      "source_text": "nd to facilitate human research in stem cells, while curbing exploitation of vulnerable patients, the Indian government through the Indian Council of Medical Research (ICMR) has come out with successive National Guidelines in this field since 2007. The most recent National Guidelines for Stem Cell Research with inputs from all stakeholders including various government agencies and regulators, patients, medical and scientific experts and the industry, was released in 2017. These guidelines are re"
+    },
+    {
+      "id": "fd6a3e74fab69fba046d5960b33679ccdb96cd297691f991d156f06153b0e252",
+      "type": "HAS_CHUNK",
+      "source_id": "guideline:evidence-based-status-of-sct-for-lysosomal-storage-diseases",
+      "source_label": "Guideline",
+      "target_id": "clinicalchunk:790557d422ab04f5c5be0c38",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_Guideline_evidence-based-status-of-sct-for-lysosomal-storage-diseases_bc447cf5",
+      "guideline_title": "Evidence Based Status of SCT for Lysosomal Storage Diseases",
+      "page_number": 3,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_Guideline_evidence-based-status-of-sct-for-lysosomal-storage-diseases_bc447cf5",
+        "guideline_title": "Evidence Based Status of SCT for Lysosomal Storage Diseases",
+        "page_number": 3,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "xtent among the medical community, whether stem cell therapy can be considered as a standard treatment option for a specific medical condition or should remain as an unproven experimental approach. There are several reports of increasing use of stem cells therapy for a wide range of diseases, often with little or no scientific evidence of efficacy or cure. Unethical promotions with false claims and misleading advertisements have been widely used to promote unscientific stem cell therapy. Several"
+      },
+      "source_text": "xtent among the medical community, whether stem cell therapy can be considered as a standard treatment option for a specific medical condition or should remain as an unproven experimental approach. There are several reports of increasing use of stem cells therapy for a wide range of diseases, often with little or no scientific evidence of efficacy or cure. Unethical promotions with false claims and misleading advertisements have been widely used to promote unscientific stem cell therapy. Several"
+    },
+    {
+      "id": "75c4542a1211cc1a5f1f04312b8b7a0c3b21205895d45e4888ffb63d9466d13d",
+      "type": "HAS_CHUNK",
+      "source_id": "guideline:evidence-based-status-of-sct-for-lysosomal-storage-diseases",
+      "source_label": "Guideline",
+      "target_id": "clinicalchunk:dabb6fb2977766d0315e1fab",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_Guideline_evidence-based-status-of-sct-for-lysosomal-storage-diseases_bc447cf5",
+      "guideline_title": "Evidence Based Status of SCT for Lysosomal Storage Diseases",
+      "page_number": 3,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_Guideline_evidence-based-status-of-sct-for-lysosomal-storage-diseases_bc447cf5",
+        "guideline_title": "Evidence Based Status of SCT for Lysosomal Storage Diseases",
+        "page_number": 3,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "ntrusted the ICMR to frame guidelines on stem cell therapy. In order to develop a scientific and unbiased guideline for evidence based use of stem cell as a routine or standard treatment option in India, the ICMR has solicited opinion from expert clinicians, professional medical societies and through its website from any clinician or member of public to submit level I or level II scientific evidence for clinical efficacy of stem cells in any"
+      },
+      "source_text": "ntrusted the ICMR to frame guidelines on stem cell therapy. In order to develop a scientific and unbiased guideline for evidence based use of stem cell as a routine or standard treatment option in India, the ICMR has solicited opinion from expert clinicians, professional medical societies and through its website from any clinician or member of public to submit level I or level II scientific evidence for clinical efficacy of stem cells in any"
+    },
+    {
+      "id": "643f937d7823c110da7f90d12aab5fd1ce49bceb899fcbb482b3e8cff11e2dd5",
+      "type": "HAS_CHUNK",
+      "source_id": "guideline:evidence-based-status-of-sct-for-lysosomal-storage-diseases",
+      "source_label": "Guideline",
+      "target_id": "clinicalchunk:2c5561ab5953301433911ea0",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_Guideline_evidence-based-status-of-sct-for-lysosomal-storage-diseases_bc447cf5",
+      "guideline_title": "Evidence Based Status of SCT for Lysosomal Storage Diseases",
+      "page_number": 4,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_Guideline_evidence-based-status-of-sct-for-lysosomal-storage-diseases_bc447cf5",
+        "guideline_title": "Evidence Based Status of SCT for Lysosomal Storage Diseases",
+        "page_number": 4,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Evidence Based Status of Stem Cell Therapy for Human Diseases - 2021 4 disease indications with reference for such evidence from peer reviewed Pubmed indexed medical and scientific journals. https://icmr.nic.in/content/icmr-inviting-level-i-or-level-ii-scientific-evidence-and-grade-or-b- recommendation-use-stem A critical review of the comments and evidence provided by medical experts and their professional societies or any member of the public and the scientific literature was done to draft gui"
+      },
+      "source_text": "Evidence Based Status of Stem Cell Therapy for Human Diseases - 2021 4 disease indications with reference for such evidence from peer reviewed Pubmed indexed medical and scientific journals. https://icmr.nic.in/content/icmr-inviting-level-i-or-level-ii-scientific-evidence-and-grade-or-b- recommendation-use-stem A critical review of the comments and evidence provided by medical experts and their professional societies or any member of the public and the scientific literature was done to draft gui"
+    },
+    {
+      "id": "260f8b5c6921ade7e45381bd6d4bdb44ad7da2e981bfe2fd832c415c72ba79be",
+      "type": "HAS_CHUNK",
+      "source_id": "guideline:evidence-based-status-of-sct-for-lysosomal-storage-diseases",
+      "source_label": "Guideline",
+      "target_id": "clinicalchunk:971cf693e1ee2102eeeb5eb5",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_Guideline_evidence-based-status-of-sct-for-lysosomal-storage-diseases_bc447cf5",
+      "guideline_title": "Evidence Based Status of SCT for Lysosomal Storage Diseases",
+      "page_number": 4,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_Guideline_evidence-based-status-of-sct-for-lysosomal-storage-diseases_bc447cf5",
+        "guideline_title": "Evidence Based Status of SCT for Lysosomal Storage Diseases",
+        "page_number": 4,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "professionals providing major research studies in the scientific literature, scientific level of evidence and a summary recommendation based on the current scientific evidence. International Society for Stem Cell Research (ISSCR) The International Society for Stem Cell Research (https://www.isscr.org/) is the leading professional organization of stem cell scientists and represents over 4,000 members in 67 countries including India. Like ICMR in India, FDA in USA, EMA in Europe, this internationa"
+      },
+      "source_text": "professionals providing major research studies in the scientific literature, scientific level of evidence and a summary recommendation based on the current scientific evidence. International Society for Stem Cell Research (ISSCR) The International Society for Stem Cell Research (https://www.isscr.org/) is the leading professional organization of stem cell scientists and represents over 4,000 members in 67 countries including India. Like ICMR in India, FDA in USA, EMA in Europe, this internationa"
+    },
+    {
+      "id": "125da72e28a97fefa72f6fa8509530afab770e4a9b6d4b36fea8925d519901d2",
+      "type": "HAS_CHUNK",
+      "source_id": "guideline:evidence-based-status-of-sct-for-lysosomal-storage-diseases",
+      "source_label": "Guideline",
+      "target_id": "clinicalchunk:453c7be482da41cccf312082",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_Guideline_evidence-based-status-of-sct-for-lysosomal-storage-diseases_bc447cf5",
+      "guideline_title": "Evidence Based Status of SCT for Lysosomal Storage Diseases",
+      "page_number": 4,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_Guideline_evidence-based-status-of-sct-for-lysosomal-storage-diseases_bc447cf5",
+        "guideline_title": "Evidence Based Status of SCT for Lysosomal Storage Diseases",
+        "page_number": 4,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "-from-clinics-offering-unapproved-stem-cell-therapies/. In parallel with the ICMR initiative and public advertisement inviting comments and evidence for stem cell use from public and medical professionals, the ISSCR has also come out with factsheets on current status of stem cell use. The ISSCR document highlights that other than Hematopoietic stem cell (also called Bone Marrow) transplant for certain haematological or immune system disorder, the “list of diseases for which stem cell treatments "
+      },
+      "source_text": "-from-clinics-offering-unapproved-stem-cell-therapies/. In parallel with the ICMR initiative and public advertisement inviting comments and evidence for stem cell use from public and medical professionals, the ISSCR has also come out with factsheets on current status of stem cell use. The ISSCR document highlights that other than Hematopoietic stem cell (also called Bone Marrow) transplant for certain haematological or immune system disorder, the “list of diseases for which stem cell treatments "
+    },
+    {
+      "id": "5747fa0ea3bcb58aae307d4d0c4e7893a0466435dc252226d0d10f2db05607f1",
+      "type": "HAS_CHUNK",
+      "source_id": "guideline:evidence-based-status-of-sct-for-lysosomal-storage-diseases",
+      "source_label": "Guideline",
+      "target_id": "clinicalchunk:5a34a71d119c1f5bef1b69df",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_Guideline_evidence-based-status-of-sct-for-lysosomal-storage-diseases_bc447cf5",
+      "guideline_title": "Evidence Based Status of SCT for Lysosomal Storage Diseases",
+      "page_number": 4,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_Guideline_evidence-based-status-of-sct-for-lysosomal-storage-diseases_bc447cf5",
+        "guideline_title": "Evidence Based Status of SCT for Lysosomal Storage Diseases",
+        "page_number": 4,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "rket them as cures for a variety of diseases and conditions without sound scientific"
+      },
+      "source_text": "rket them as cures for a variety of diseases and conditions without sound scientific"
+    },
+    {
+      "id": "cec929c3247c708315d6431ea4b09010747d2a21066ac15c4f41bb308f5e2fd4",
+      "type": "HAS_CHUNK",
+      "source_id": "guideline:evidence-based-status-of-sct-for-lysosomal-storage-diseases",
+      "source_label": "Guideline",
+      "target_id": "clinicalchunk:332f91e0d46e9037282262d8",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_Guideline_evidence-based-status-of-sct-for-lysosomal-storage-diseases_bc447cf5",
+      "guideline_title": "Evidence Based Status of SCT for Lysosomal Storage Diseases",
+      "page_number": 5,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_Guideline_evidence-based-status-of-sct-for-lysosomal-storage-diseases_bc447cf5",
+        "guideline_title": "Evidence Based Status of SCT for Lysosomal Storage Diseases",
+        "page_number": 5,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Evidence Based Status of Stem Cell Therapy for Human Diseases - 2021 5 evidence or regulatory approval. These so-called treatments have, in some cases, caused patients great harm physically, and at great expense financially”. https://www.isscr.org/professional-resources/scientific-professional-resources/disease-fact- sheets https://www.isscr.org/scientific-clinical-resources/disease-fact- sheetshttps://www.closerlookatstemcells.org/2020/01/14/truths-around-stem-cell-treatments/ The ISSCR concise"
+      },
+      "source_text": "Evidence Based Status of Stem Cell Therapy for Human Diseases - 2021 5 evidence or regulatory approval. These so-called treatments have, in some cases, caused patients great harm physically, and at great expense financially”. https://www.isscr.org/professional-resources/scientific-professional-resources/disease-fact- sheets https://www.isscr.org/scientific-clinical-resources/disease-fact- sheetshttps://www.closerlookatstemcells.org/2020/01/14/truths-around-stem-cell-treatments/ The ISSCR concise"
+    },
+    {
+      "id": "e85ac725117c804d72887fcdba17c382f772e52ed463f0b7c8ced6342d47da50",
+      "type": "HAS_CHUNK",
+      "source_id": "guideline:evidence-based-status-of-sct-for-lysosomal-storage-diseases",
+      "source_label": "Guideline",
+      "target_id": "clinicalchunk:4fa541979207e284b8de07b3",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_Guideline_evidence-based-status-of-sct-for-lysosomal-storage-diseases_bc447cf5",
+      "guideline_title": "Evidence Based Status of SCT for Lysosomal Storage Diseases",
+      "page_number": 5,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_Guideline_evidence-based-status-of-sct-for-lysosomal-storage-diseases_bc447cf5",
+        "guideline_title": "Evidence Based Status of SCT for Lysosomal Storage Diseases",
+        "page_number": 5,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "e pulmonary disease 4. Diabetes 5. Huntington's disease 6. Liver disease 7. Multiple sclerosis 8. Myocardial infarction / Heart failure 9. Osteoarthritis 10. Parkinson's disease 11. Paediatric leukodystrophies"
+      },
+      "source_text": "e pulmonary disease 4. Diabetes 5. Huntington's disease 6. Liver disease 7. Multiple sclerosis 8. Myocardial infarction / Heart failure 9. Osteoarthritis 10. Parkinson's disease 11. Paediatric leukodystrophies"
+    },
+    {
+      "id": "a07efd53d19cf6519e2d8516de8a426441275432d5d12e06404c8d6a8929923c",
+      "type": "SUPPORTED_BY",
+      "source_id": "disease:chronic-obstructive-pulmonary-disease",
+      "source_label": "Disease",
+      "target_id": "clinicalchunk:332f91e0d46e9037282262d8",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_Guideline_evidence-based-status-of-sct-for-lysosomal-storage-diseases_bc447cf5",
+      "guideline_title": "Evidence Based Status of SCT for Lysosomal Storage Diseases",
+      "page_number": 5,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_Guideline_evidence-based-status-of-sct-for-lysosomal-storage-diseases_bc447cf5",
+        "guideline_title": "Evidence Based Status of SCT for Lysosomal Storage Diseases",
+        "page_number": 5,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Chronic obstructive pulmonary disease"
+      },
+      "source_text": "Chronic obstructive pulmonary disease"
+    },
+    {
+      "id": "a66e19e83117e15fc1fd77508272e52b65574baa5b26e75f6a27cbfbd344a45e",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:332f91e0d46e9037282262d8",
+      "source_label": "ClinicalChunk",
+      "target_id": "disease:chronic-obstructive-pulmonary-disease",
+      "target_label": "Disease",
+      "document_id": "ICMR_Guideline_evidence-based-status-of-sct-for-lysosomal-storage-diseases_bc447cf5",
+      "guideline_title": "Evidence Based Status of SCT for Lysosomal Storage Diseases",
+      "page_number": 5,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_Guideline_evidence-based-status-of-sct-for-lysosomal-storage-diseases_bc447cf5",
+        "guideline_title": "Evidence Based Status of SCT for Lysosomal Storage Diseases",
+        "page_number": 5,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Chronic obstructive pulmonary disease"
+      },
+      "source_text": "Chronic obstructive pulmonary disease"
+    },
+    {
+      "id": "aa47a55d081d87a2e53de47ff6e85366ed6b78907c7873a9374110445ca544a5",
+      "type": "SUPPORTED_BY",
+      "source_id": "disease:myocardial-infarction",
+      "source_label": "Disease",
+      "target_id": "clinicalchunk:4fa541979207e284b8de07b3",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_Guideline_evidence-based-status-of-sct-for-lysosomal-storage-diseases_bc447cf5",
+      "guideline_title": "Evidence Based Status of SCT for Lysosomal Storage Diseases",
+      "page_number": 5,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_Guideline_evidence-based-status-of-sct-for-lysosomal-storage-diseases_bc447cf5",
+        "guideline_title": "Evidence Based Status of SCT for Lysosomal Storage Diseases",
+        "page_number": 5,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Myocardial infarction / Heart failure"
+      },
+      "source_text": "Myocardial infarction / Heart failure"
+    },
+    {
+      "id": "49f40dbc0a142c38cb21e47d23d63b8ab758d8b2fa933302ee984d93efa66d55",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:4fa541979207e284b8de07b3",
+      "source_label": "ClinicalChunk",
+      "target_id": "disease:myocardial-infarction",
+      "target_label": "Disease",
+      "document_id": "ICMR_Guideline_evidence-based-status-of-sct-for-lysosomal-storage-diseases_bc447cf5",
+      "guideline_title": "Evidence Based Status of SCT for Lysosomal Storage Diseases",
+      "page_number": 5,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_Guideline_evidence-based-status-of-sct-for-lysosomal-storage-diseases_bc447cf5",
+        "guideline_title": "Evidence Based Status of SCT for Lysosomal Storage Diseases",
+        "page_number": 5,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Myocardial infarction / Heart failure"
+      },
+      "source_text": "Myocardial infarction / Heart failure"
+    },
+    {
+      "id": "6f1578109bae65bab77de32a873f04e80c9cecffe32087a9db228ece5dd36194",
+      "type": "SUPPORTED_BY",
+      "source_id": "disease:heart-failure",
+      "source_label": "Disease",
+      "target_id": "clinicalchunk:4fa541979207e284b8de07b3",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_Guideline_evidence-based-status-of-sct-for-lysosomal-storage-diseases_bc447cf5",
+      "guideline_title": "Evidence Based Status of SCT for Lysosomal Storage Diseases",
+      "page_number": 5,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_Guideline_evidence-based-status-of-sct-for-lysosomal-storage-diseases_bc447cf5",
+        "guideline_title": "Evidence Based Status of SCT for Lysosomal Storage Diseases",
+        "page_number": 5,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Myocardial infarction / Heart failure"
+      },
+      "source_text": "Myocardial infarction / Heart failure"
+    },
+    {
+      "id": "fa00c0b053979a342b926e2c6b525ab18fdaebcca320a3b03882bc2d33cc91e6",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:4fa541979207e284b8de07b3",
+      "source_label": "ClinicalChunk",
+      "target_id": "disease:heart-failure",
+      "target_label": "Disease",
+      "document_id": "ICMR_Guideline_evidence-based-status-of-sct-for-lysosomal-storage-diseases_bc447cf5",
+      "guideline_title": "Evidence Based Status of SCT for Lysosomal Storage Diseases",
+      "page_number": 5,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_Guideline_evidence-based-status-of-sct-for-lysosomal-storage-diseases_bc447cf5",
+        "guideline_title": "Evidence Based Status of SCT for Lysosomal Storage Diseases",
+        "page_number": 5,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Myocardial infarction / Heart failure"
+      },
+      "source_text": "Myocardial infarction / Heart failure"
+    },
+    {
+      "id": "5c95c8ab112cafb11c4651248b5bf4d2746bb0bf508d850bc519049b7a82ccbe",
+      "type": "HAS_CHUNK",
+      "source_id": "guideline:evidence-based-status-of-sct-for-lysosomal-storage-diseases",
+      "source_label": "Guideline",
+      "target_id": "clinicalchunk:b41b595ca966cdab6e07cd8b",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_Guideline_evidence-based-status-of-sct-for-lysosomal-storage-diseases_bc447cf5",
+      "guideline_title": "Evidence Based Status of SCT for Lysosomal Storage Diseases",
+      "page_number": 6,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_Guideline_evidence-based-status-of-sct-for-lysosomal-storage-diseases_bc447cf5",
+        "guideline_title": "Evidence Based Status of SCT for Lysosomal Storage Diseases",
+        "page_number": 6,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Evidence Based Status of Stem Cell Therapy for Human Diseases - 2021 6 Evidence Based Status of Use of Stem Cells in Lysosomal Storage Disorders (LSD) A. Information for public and patients What are Lysosomal Storage Disorders? Lysosomal storage disorders (LSDs) are a group of more than 50 different inherited diseases, with an overall incidence of 1:7,000 new-borns, though individually rare. In India the exact incidence is not known but these are probably the commonest inherited metabolic disord"
+      },
+      "source_text": "Evidence Based Status of Stem Cell Therapy for Human Diseases - 2021 6 Evidence Based Status of Use of Stem Cells in Lysosomal Storage Disorders (LSD) A. Information for public and patients What are Lysosomal Storage Disorders? Lysosomal storage disorders (LSDs) are a group of more than 50 different inherited diseases, with an overall incidence of 1:7,000 new-borns, though individually rare. In India the exact incidence is not known but these are probably the commonest inherited metabolic disord"
+    },
+    {
+      "id": "77d4e8ab97637999abc43a2fc1b5420eb0be6027dc83f7592565ca447ebed33c",
+      "type": "HAS_CHUNK",
+      "source_id": "guideline:evidence-based-status-of-sct-for-lysosomal-storage-diseases",
+      "source_label": "Guideline",
+      "target_id": "clinicalchunk:3f93a89ca440f0b6aba714f9",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_Guideline_evidence-based-status-of-sct-for-lysosomal-storage-diseases_bc447cf5",
+      "guideline_title": "Evidence Based Status of SCT for Lysosomal Storage Diseases",
+      "page_number": 6,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_Guideline_evidence-based-status-of-sct-for-lysosomal-storage-diseases_bc447cf5",
+        "guideline_title": "Evidence Based Status of SCT for Lysosomal Storage Diseases",
+        "page_number": 6,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "arious materials are inappropriately stored in the cell. Over time, the amount of material building up in each lysosome causes it to swell and occupy more space in the cell, leading to additional problems for normal cellular function. Cells thus become dysfunctional and may die, resulting in a wide variety of clinical symptoms. The ultimate result of these genetic alterations is defective substrate degradation, leading to abnormal accumulation of undegraded substrates usually causing multisystem"
+      },
+      "source_text": "arious materials are inappropriately stored in the cell. Over time, the amount of material building up in each lysosome causes it to swell and occupy more space in the cell, leading to additional problems for normal cellular function. Cells thus become dysfunctional and may die, resulting in a wide variety of clinical symptoms. The ultimate result of these genetic alterations is defective substrate degradation, leading to abnormal accumulation of undegraded substrates usually causing multisystem"
+    },
+    {
+      "id": "4fe3ec0b48e821673377f6537621fd4eb7117f1b65ab53aca81b877e80b2b356",
+      "type": "HAS_CHUNK",
+      "source_id": "guideline:evidence-based-status-of-sct-for-lysosomal-storage-diseases",
+      "source_label": "Guideline",
+      "target_id": "clinicalchunk:1f5bd176eb120649a2d09956",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_Guideline_evidence-based-status-of-sct-for-lysosomal-storage-diseases_bc447cf5",
+      "guideline_title": "Evidence Based Status of SCT for Lysosomal Storage Diseases",
+      "page_number": 6,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_Guideline_evidence-based-status-of-sct-for-lysosomal-storage-diseases_bc447cf5",
+        "guideline_title": "Evidence Based Status of SCT for Lysosomal Storage Diseases",
+        "page_number": 6,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "ns or earlier. How are LSDs managed? The management is multidisciplinary primarily supportive for most, but definitive therapies are available already for few in the form of enzyme replacement therapy [ERT- eg Gaucher’s disease, Mucopolysaccharidosis (MPS) type I, II, IV, VI, VII, Pompe disease and Fabry disease] and there are few awaiting FDA approval. Supportive therapy includes physical therapy, blood component therapy (eg Gaucher’s disease) Interventions for cognitive and behavioural problem"
+      },
+      "source_text": "ns or earlier. How are LSDs managed? The management is multidisciplinary primarily supportive for most, but definitive therapies are available already for few in the form of enzyme replacement therapy [ERT- eg Gaucher’s disease, Mucopolysaccharidosis (MPS) type I, II, IV, VI, VII, Pompe disease and Fabry disease] and there are few awaiting FDA approval. Supportive therapy includes physical therapy, blood component therapy (eg Gaucher’s disease) Interventions for cognitive and behavioural problem"
+    },
+    {
+      "id": "243cacb9cd89660681231bd9144dacc9e9e4285646d114ee6d8a5f2c6c37b906",
+      "type": "HAS_CHUNK",
+      "source_id": "guideline:evidence-based-status-of-sct-for-lysosomal-storage-diseases",
+      "source_label": "Guideline",
+      "target_id": "clinicalchunk:da124c34430698ac394dca27",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_Guideline_evidence-based-status-of-sct-for-lysosomal-storage-diseases_bc447cf5",
+      "guideline_title": "Evidence Based Status of SCT for Lysosomal Storage Diseases",
+      "page_number": 6,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_Guideline_evidence-based-status-of-sct-for-lysosomal-storage-diseases_bc447cf5",
+        "guideline_title": "Evidence Based Status of SCT for Lysosomal Storage Diseases",
+        "page_number": 6,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "ber of cases with phenotypic variability. Stem cell transplantation in LSDs provides a constant source of enzyme"
+      },
+      "source_text": "ber of cases with phenotypic variability. Stem cell transplantation in LSDs provides a constant source of enzyme"
+    },
+    {
+      "id": "377e9fd5c423a802ad1d3842a294713e613b96af1295fcb1a210298c6893b001",
+      "type": "HAS_CHUNK",
+      "source_id": "guideline:evidence-based-status-of-sct-for-lysosomal-storage-diseases",
+      "source_label": "Guideline",
+      "target_id": "clinicalchunk:2fa7a0236b999d12a270018b",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_Guideline_evidence-based-status-of-sct-for-lysosomal-storage-diseases_bc447cf5",
+      "guideline_title": "Evidence Based Status of SCT for Lysosomal Storage Diseases",
+      "page_number": 7,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_Guideline_evidence-based-status-of-sct-for-lysosomal-storage-diseases_bc447cf5",
+        "guideline_title": "Evidence Based Status of SCT for Lysosomal Storage Diseases",
+        "page_number": 7,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Evidence Based Status of Stem Cell Therapy for Human Diseases - 2021 7 replacement from the engrafted donor cells, which can cross the blood-brain barrier unlike ERT. The donor-derived cells can migrate and engraft in many organ systems, giving rise to different types of functional cells. The potential advantage of HSCT over ERT is possible benefit in neurological manifestations and much lower- and one-time cost. But the evidence is limited and old with very few recent trials being available. Th"
+      },
+      "source_text": "Evidence Based Status of Stem Cell Therapy for Human Diseases - 2021 7 replacement from the engrafted donor cells, which can cross the blood-brain barrier unlike ERT. The donor-derived cells can migrate and engraft in many organ systems, giving rise to different types of functional cells. The potential advantage of HSCT over ERT is possible benefit in neurological manifestations and much lower- and one-time cost. But the evidence is limited and old with very few recent trials being available. Th"
+    },
+    {
+      "id": "0f9b905d375c89fd4706ae215e563980cf3c1d25d26f75a2251bcfbbffb7868d",
+      "type": "HAS_CHUNK",
+      "source_id": "guideline:evidence-based-status-of-sct-for-lysosomal-storage-diseases",
+      "source_label": "Guideline",
+      "target_id": "clinicalchunk:d03f62fe17f3d80859bb8d3d",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_Guideline_evidence-based-status-of-sct-for-lysosomal-storage-diseases_bc447cf5",
+      "guideline_title": "Evidence Based Status of SCT for Lysosomal Storage Diseases",
+      "page_number": 7,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_Guideline_evidence-based-status-of-sct-for-lysosomal-storage-diseases_bc447cf5",
+        "guideline_title": "Evidence Based Status of SCT for Lysosomal Storage Diseases",
+        "page_number": 7,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "nly be used in selected LSDs as per details given below in consultation with experts. These guidelines will be periodically reviewed for any new evidence showing benefit or harm with the use of stem cells for LSDs. CAUTIONARY NOTE Use of HSCT in LSDs should be restricted to MPS 1H before 2 years of age that too under supervision and in consultation with the experts. For others the decision has to be taken on case to case basis and individualized as there is lack of sufficient and good quality ev"
+      },
+      "source_text": "nly be used in selected LSDs as per details given below in consultation with experts. These guidelines will be periodically reviewed for any new evidence showing benefit or harm with the use of stem cells for LSDs. CAUTIONARY NOTE Use of HSCT in LSDs should be restricted to MPS 1H before 2 years of age that too under supervision and in consultation with the experts. For others the decision has to be taken on case to case basis and individualized as there is lack of sufficient and good quality ev"
+    },
+    {
+      "id": "89767205f372ed82bfcafd7cb26c5fc67828bd4fa833816955d76f5079900d42",
+      "type": "HAS_CHUNK",
+      "source_id": "guideline:evidence-based-status-of-sct-for-lysosomal-storage-diseases",
+      "source_label": "Guideline",
+      "target_id": "clinicalchunk:8d3dfcc0d7e639b1d12e074f",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_Guideline_evidence-based-status-of-sct-for-lysosomal-storage-diseases_bc447cf5",
+      "guideline_title": "Evidence Based Status of SCT for Lysosomal Storage Diseases",
+      "page_number": 7,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_Guideline_evidence-based-status-of-sct-for-lysosomal-storage-diseases_bc447cf5",
+        "guideline_title": "Evidence Based Status of SCT for Lysosomal Storage Diseases",
+        "page_number": 7,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "the informed consent form which explains them existing standard of care, alternative therapies, possible benefits as well as harm due to experimental treatments like stem cell therapy. Participants should not be made to pay for any expenses incurred beyond routine clinical care and which are research related including tests, investigations and any interventions (such as stem cells). This is applicable to all participants, including those in comparator/control groups. Participants in a clinical t"
+      },
+      "source_text": "the informed consent form which explains them existing standard of care, alternative therapies, possible benefits as well as harm due to experimental treatments like stem cell therapy. Participants should not be made to pay for any expenses incurred beyond routine clinical care and which are research related including tests, investigations and any interventions (such as stem cells). This is applicable to all participants, including those in comparator/control groups. Participants in a clinical t"
+    },
+    {
+      "id": "143ca654a341d486bf5f535d0ef92860134fd9a2c63640c6995c54c42a835647",
+      "type": "HAS_CHUNK",
+      "source_id": "guideline:evidence-based-status-of-sct-for-lysosomal-storage-diseases",
+      "source_label": "Guideline",
+      "target_id": "clinicalchunk:6e780ae9fc90e42ceb71efc7",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_Guideline_evidence-based-status-of-sct-for-lysosomal-storage-diseases_bc447cf5",
+      "guideline_title": "Evidence Based Status of SCT for Lysosomal Storage Diseases",
+      "page_number": 7,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_Guideline_evidence-based-status-of-sct-for-lysosomal-storage-diseases_bc447cf5",
+        "guideline_title": "Evidence Based Status of SCT for Lysosomal Storage Diseases",
+        "page_number": 7,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Role of HSCT has not been evaluated extensively and there is very limited published literature."
+      },
+      "source_text": "Role of HSCT has not been evaluated extensively and there is very limited published literature."
+    },
+    {
+      "id": "eaa18cc28a8ddea9e6a1928c87f47c1ab1dcb0170a91d5041a69404330493619",
+      "type": "HAS_CHUNK",
+      "source_id": "guideline:evidence-based-status-of-sct-for-lysosomal-storage-diseases",
+      "source_label": "Guideline",
+      "target_id": "clinicalchunk:6594c36f0b358ed9bb2776db",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_Guideline_evidence-based-status-of-sct-for-lysosomal-storage-diseases_bc447cf5",
+      "guideline_title": "Evidence Based Status of SCT for Lysosomal Storage Diseases",
+      "page_number": 8,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_Guideline_evidence-based-status-of-sct-for-lysosomal-storage-diseases_bc447cf5",
+        "guideline_title": "Evidence Based Status of SCT for Lysosomal Storage Diseases",
+        "page_number": 8,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Evidence Based Status of Stem Cell Therapy for Human Diseases - 2021 8 C) Evidence for HSCT in LSDs (Selected Studies) Lysosomal Storage Disorder Disease/Disorders Review of Literature Critique / Applicability of the study results MPS IH i. Multiple sources: Cord blood, related and unrelated donors parenteral Systemic review of case series/reports No RCTs Marleen H. van der Linden, Moyo C. et all. Orthopaedic management of Hurler’s disease after hematopoietic stem cell transplantation:a systemat"
+      },
+      "source_text": "Evidence Based Status of Stem Cell Therapy for Human Diseases - 2021 8 C) Evidence for HSCT in LSDs (Selected Studies) Lysosomal Storage Disorder Disease/Disorders Review of Literature Critique / Applicability of the study results MPS IH i. Multiple sources: Cord blood, related and unrelated donors parenteral Systemic review of case series/reports No RCTs Marleen H. van der Linden, Moyo C. et all. Orthopaedic management of Hurler’s disease after hematopoietic stem cell transplantation:a systemat"
+    },
+    {
+      "id": "68e879831279bde3beda37c31e136cef0180c676494755647468404c20909398",
+      "type": "HAS_CHUNK",
+      "source_id": "guideline:evidence-based-status-of-sct-for-lysosomal-storage-diseases",
+      "source_label": "Guideline",
+      "target_id": "clinicalchunk:7a249cbd95f13946bf288ebe",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_Guideline_evidence-based-status-of-sct-for-lysosomal-storage-diseases_bc447cf5",
+      "guideline_title": "Evidence Based Status of SCT for Lysosomal Storage Diseases",
+      "page_number": 8,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_Guideline_evidence-based-status-of-sct-for-lysosomal-storage-diseases_bc447cf5",
+        "guideline_title": "Evidence Based Status of SCT for Lysosomal Storage Diseases",
+        "page_number": 8,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "ransplantation: an international multicenter study. Blood 2015; 125:2164. Focus of the study was on post HSCT Orthopedic management. Total of 32 studies (31 case series and one case report) published between 1993 and 2009 were included. These studies described a total of 399 patient reports. The vast majority of studies (29) were longitudinal and retrospective. A total of 26 studies described only Hurler patients, the other six studies described mixed patient populations. The average age of the "
+      },
+      "source_text": "ransplantation: an international multicenter study. Blood 2015; 125:2164. Focus of the study was on post HSCT Orthopedic management. Total of 32 studies (31 case series and one case report) published between 1993 and 2009 were included. These studies described a total of 399 patient reports. The vast majority of studies (29) were longitudinal and retrospective. A total of 26 studies described only Hurler patients, the other six studies described mixed patient populations. The average age of the "
+    },
+    {
+      "id": "95176aa3ab3f7f2e19eb6095dcd211d9f3df2f3a301e7514c410af4457af68ac",
+      "type": "HAS_CHUNK",
+      "source_id": "guideline:evidence-based-status-of-sct-for-lysosomal-storage-diseases",
+      "source_label": "Guideline",
+      "target_id": "clinicalchunk:ee31873054853f3270bc0ca0",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_Guideline_evidence-based-status-of-sct-for-lysosomal-storage-diseases_bc447cf5",
+      "guideline_title": "Evidence Based Status of SCT for Lysosomal Storage Diseases",
+      "page_number": 8,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_Guideline_evidence-based-status-of-sct-for-lysosomal-storage-diseases_bc447cf5",
+        "guideline_title": "Evidence Based Status of SCT for Lysosomal Storage Diseases",
+        "page_number": 8,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "mine the long-term outcomes of different organ systems after successful HSCT. Age at HCT and the intelligence quotient (IQ) at HCT are the strongest predictors of neurodevelopmental outcome Other MPS i. Wang J, Luan Z, Jiang H, Fang J, Qin M, Lee V, Chen J. Allogeneic Hematopoietic Stem Cell Transplantation in Thirty-Four Pediatric Cases of Mucopolysaccharidosis—A Ten-Year Report from the China Children Transplant Group / Biol Blood Marrow Transplant 22 (2016) 2100–2108 Limited data over all. Re"
+      },
+      "source_text": "mine the long-term outcomes of different organ systems after successful HSCT. Age at HCT and the intelligence quotient (IQ) at HCT are the strongest predictors of neurodevelopmental outcome Other MPS i. Wang J, Luan Z, Jiang H, Fang J, Qin M, Lee V, Chen J. Allogeneic Hematopoietic Stem Cell Transplantation in Thirty-Four Pediatric Cases of Mucopolysaccharidosis—A Ten-Year Report from the China Children Transplant Group / Biol Blood Marrow Transplant 22 (2016) 2100–2108 Limited data over all. Re"
+    },
+    {
+      "id": "250a50414881159b5d24dd8c8a41479a0d1720f30f7dff228599a873161cb64d",
+      "type": "HAS_CHUNK",
+      "source_id": "guideline:evidence-based-status-of-sct-for-lysosomal-storage-diseases",
+      "source_label": "Guideline",
+      "target_id": "clinicalchunk:0d258b44478ab7dec30a3421",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_Guideline_evidence-based-status-of-sct-for-lysosomal-storage-diseases_bc447cf5",
+      "guideline_title": "Evidence Based Status of SCT for Lysosomal Storage Diseases",
+      "page_number": 8,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_Guideline_evidence-based-status-of-sct-for-lysosomal-storage-diseases_bc447cf5",
+        "guideline_title": "Evidence Based Status of SCT for Lysosomal Storage Diseases",
+        "page_number": 8,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "o reach normal) achieved normal enzyme level after transplantation. Gaucher Disease i. Somaraju UR, Tadepalli K. Hematopoietic stem cell transplantation for Gaucher disease. Cochrane Database Syst Rev 2017;10:CD006974. Hematopoietic stem cell transplantation (HSCT or HCT) can provide a"
+      },
+      "source_text": "o reach normal) achieved normal enzyme level after transplantation. Gaucher Disease i. Somaraju UR, Tadepalli K. Hematopoietic stem cell transplantation for Gaucher disease. Cochrane Database Syst Rev 2017;10:CD006974. Hematopoietic stem cell transplantation (HSCT or HCT) can provide a"
+    },
+    {
+      "id": "b5536d22ebfd94ff58b7d4b68150120bf24105ac8059f2e582b7bb5b845aa75c",
+      "type": "HAS_CHUNK",
+      "source_id": "guideline:evidence-based-status-of-sct-for-lysosomal-storage-diseases",
+      "source_label": "Guideline",
+      "target_id": "clinicalchunk:8217f903faf208f904f9220d",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_Guideline_evidence-based-status-of-sct-for-lysosomal-storage-diseases_bc447cf5",
+      "guideline_title": "Evidence Based Status of SCT for Lysosomal Storage Diseases",
+      "page_number": 9,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_Guideline_evidence-based-status-of-sct-for-lysosomal-storage-diseases_bc447cf5",
+        "guideline_title": "Evidence Based Status of SCT for Lysosomal Storage Diseases",
+        "page_number": 9,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Evidence Based Status of Stem Cell Therapy for Human Diseases - 2021 9 definitive cure for GD. However, this procedure is associated with substantial morbidity and mortality and therefore has been effectively replaced by ERT and SRT in clinical practice. No randomised controlled trials (RCTs), quasi-RCTs or controlled clinical trials (CCTs) on the efficacy of hemotopoietic stem cell transplantation (HSCT) were identified for inclusion in the Cochrane review till March 2017 Summary of Evidence an"
+      },
+      "source_text": "Evidence Based Status of Stem Cell Therapy for Human Diseases - 2021 9 definitive cure for GD. However, this procedure is associated with substantial morbidity and mortality and therefore has been effectively replaced by ERT and SRT in clinical practice. No randomised controlled trials (RCTs), quasi-RCTs or controlled clinical trials (CCTs) on the efficacy of hemotopoietic stem cell transplantation (HSCT) were identified for inclusion in the Cochrane review till March 2017 Summary of Evidence an"
+    },
+    {
+      "id": "cca42431eb919b2d5d977d6116821390973fec337c0b3d1930965ecbc539f1e3",
+      "type": "HAS_CHUNK",
+      "source_id": "guideline:evidence-based-status-of-sct-for-lysosomal-storage-diseases",
+      "source_label": "Guideline",
+      "target_id": "clinicalchunk:08c8682b6b710207a6ebe264",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_Guideline_evidence-based-status-of-sct-for-lysosomal-storage-diseases_bc447cf5",
+      "guideline_title": "Evidence Based Status of SCT for Lysosomal Storage Diseases",
+      "page_number": 9,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_Guideline_evidence-based-status-of-sct-for-lysosomal-storage-diseases_bc447cf5",
+        "guideline_title": "Evidence Based Status of SCT for Lysosomal Storage Diseases",
+        "page_number": 9,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "ears of age. The intervention related risks are considerably reduced compared with previous years in expert hands and better conditioning regimens .HSCT is less commonly used in milder MPS I and II and MPS VI and VII and is not considered as standard of care.  MPS IH – There are no RCTs or high level evidence available in literature, but HSCT is the recommended treatment for MPS IH early in life ideally before 2 years of age . If engrafted well most of the patients benefit as there is reduction"
+      },
+      "source_text": "ears of age. The intervention related risks are considerably reduced compared with previous years in expert hands and better conditioning regimens .HSCT is less commonly used in milder MPS I and II and MPS VI and VII and is not considered as standard of care.  MPS IH – There are no RCTs or high level evidence available in literature, but HSCT is the recommended treatment for MPS IH early in life ideally before 2 years of age . If engrafted well most of the patients benefit as there is reduction"
+    },
+    {
+      "id": "df7fb2ddd46254a05a5f6058d4374444adbbe508d1c6aaa391e41753ac2981ed",
+      "type": "HAS_CHUNK",
+      "source_id": "guideline:evidence-based-status-of-sct-for-lysosomal-storage-diseases",
+      "source_label": "Guideline",
+      "target_id": "clinicalchunk:09eff732181a020cb8ede788",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_Guideline_evidence-based-status-of-sct-for-lysosomal-storage-diseases_bc447cf5",
+      "guideline_title": "Evidence Based Status of SCT for Lysosomal Storage Diseases",
+      "page_number": 9,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_Guideline_evidence-based-status-of-sct-for-lysosomal-storage-diseases_bc447cf5",
+        "guideline_title": "Evidence Based Status of SCT for Lysosomal Storage Diseases",
+        "page_number": 9,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "partially engrafted and when the donor is not a carrier of the disease. HSCT has been performed in more than 600 patients with Hurler syndrome. Results have improved greatly in series from both single institutions and from registry studies. Event-free survival at five years of around 80 percent after transplantation with an HLA-matched sibling donor or a six-out-of-six matched, unrelated, cord blood donor has been reported. Factors that determine the long-term outcomes of different organ systems"
+      },
+      "source_text": "partially engrafted and when the donor is not a carrier of the disease. HSCT has been performed in more than 600 patients with Hurler syndrome. Results have improved greatly in series from both single institutions and from registry studies. Event-free survival at five years of around 80 percent after transplantation with an HLA-matched sibling donor or a six-out-of-six matched, unrelated, cord blood donor has been reported. Factors that determine the long-term outcomes of different organ systems"
+    },
+    {
+      "id": "a865b492c68720bff7d50c08826d170694204e6458dd77e27dc9698b40771264",
+      "type": "HAS_CHUNK",
+      "source_id": "guideline:evidence-based-status-of-sct-for-lysosomal-storage-diseases",
+      "source_label": "Guideline",
+      "target_id": "clinicalchunk:6b94efcaace501dac6fe39dc",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_Guideline_evidence-based-status-of-sct-for-lysosomal-storage-diseases_bc447cf5",
+      "guideline_title": "Evidence Based Status of SCT for Lysosomal Storage Diseases",
+      "page_number": 9,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_Guideline_evidence-based-status-of-sct-for-lysosomal-storage-diseases_bc447cf5",
+        "guideline_title": "Evidence Based Status of SCT for Lysosomal Storage Diseases",
+        "page_number": 9,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "ere MPS II in most series and has not been successful. Patients with MPS III usually do not benefit and the skeletal abnormalities in MPS IV also do not correct well. The reason for the lack of success of HSCT in some types of MPS is uncertain, although it is possible that the transplanted cells do not secrete sufficient enzyme or the enzyme may not be taken up sufficiently to correct the deficiency."
+      },
+      "source_text": "ere MPS II in most series and has not been successful. Patients with MPS III usually do not benefit and the skeletal abnormalities in MPS IV also do not correct well. The reason for the lack of success of HSCT in some types of MPS is uncertain, although it is possible that the transplanted cells do not secrete sufficient enzyme or the enzyme may not be taken up sufficiently to correct the deficiency."
+    },
+    {
+      "id": "075dbc6635258d02c4f9b3eb6935b59030f491cdf39ab551024e0002cf459705",
+      "type": "HAS_CHUNK",
+      "source_id": "guideline:evidence-based-status-of-sct-for-lysosomal-storage-diseases",
+      "source_label": "Guideline",
+      "target_id": "clinicalchunk:c46b7f01f0cb484d939afa51",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_Guideline_evidence-based-status-of-sct-for-lysosomal-storage-diseases_bc447cf5",
+      "guideline_title": "Evidence Based Status of SCT for Lysosomal Storage Diseases",
+      "page_number": 10,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_Guideline_evidence-based-status-of-sct-for-lysosomal-storage-diseases_bc447cf5",
+        "guideline_title": "Evidence Based Status of SCT for Lysosomal Storage Diseases",
+        "page_number": 10,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Evidence Based Status of Stem Cell Therapy for Human Diseases - 2021 10 2. Hematopoietic Stem Cell Transplantation in Gaucher’s Disease Hematopoietic stem cell transplantation (HSCT) can provide a definitive cure for Gaucher’s disease. However, this procedure is associated with substantial morbidity and mortality and therefore has been effectively replaced by ERT and SRT in clinical practice.No randomised controlled trials (RCTs), quasi-RCTs or controlled clinical trials (CCTs) on the efficacy o"
+      },
+      "source_text": "Evidence Based Status of Stem Cell Therapy for Human Diseases - 2021 10 2. Hematopoietic Stem Cell Transplantation in Gaucher’s Disease Hematopoietic stem cell transplantation (HSCT) can provide a definitive cure for Gaucher’s disease. However, this procedure is associated with substantial morbidity and mortality and therefore has been effectively replaced by ERT and SRT in clinical practice.No randomised controlled trials (RCTs), quasi-RCTs or controlled clinical trials (CCTs) on the efficacy o"
+    },
+    {
+      "id": "c9d0581ab027e93d0cd5da0d7c065ddad7b8a302bb52be1b3a220d07951b2f89",
+      "type": "HAS_CHUNK",
+      "source_id": "guideline:evidence-based-status-of-sct-for-lysosomal-storage-diseases",
+      "source_label": "Guideline",
+      "target_id": "clinicalchunk:e8fcee367d49d9a951a9c949",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_Guideline_evidence-based-status-of-sct-for-lysosomal-storage-diseases_bc447cf5",
+      "guideline_title": "Evidence Based Status of SCT for Lysosomal Storage Diseases",
+      "page_number": 10,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_Guideline_evidence-based-status-of-sct-for-lysosomal-storage-diseases_bc447cf5",
+        "guideline_title": "Evidence Based Status of SCT for Lysosomal Storage Diseases",
+        "page_number": 10,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "ty to patient care. None of them are randomized double blind studies or multicentric studies as are usually performed for rare genetic disorders. Many are single case reports or use a small number of patients."
+      },
+      "source_text": "ty to patient care. None of them are randomized double blind studies or multicentric studies as are usually performed for rare genetic disorders. Many are single case reports or use a small number of patients."
+    }
+  ]
+}

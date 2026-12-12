@@ -1,0 +1,1012 @@
+{
+  "document_id": "ICMR_STW_feeds-and-fluids_52a7b212",
+  "guideline_title": "Feeds and Fluids",
+  "source_checksum": "c4bbe7b82b079f04ac022f694f50e2e21b84d5bd4c2dc1d602609b7fecb01d65",
+  "extraction_method": "rule_nlp_extracted",
+  "node_count": 19,
+  "relationship_count": 30,
+  "nodes": [
+    {
+      "id": "guideline:feeds-and-fluids",
+      "label": "Guideline",
+      "name": "Feeds and Fluids",
+      "document_id": "ICMR_STW_feeds-and-fluids_52a7b212",
+      "guideline_title": "Feeds and Fluids",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_feeds-and-fluids_52a7b212",
+          "guideline_title": "Feeds and Fluids",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Feeds and Fluids"
+        }
+      ],
+      "properties": {
+        "source_url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1726568622_feeds_fluids_in_neonates.pdf",
+        "original_filename": "ICMR_STW_feeds-and-fluids_52a7b212.pdf",
+        "specialty": "Neonatology"
+      }
+    },
+    {
+      "id": "organization:department-of-health-research",
+      "label": "Organization",
+      "name": "Department of Health Research",
+      "document_id": "ICMR_STW_feeds-and-fluids_52a7b212",
+      "guideline_title": "Feeds and Fluids",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_feeds-and-fluids_52a7b212",
+          "guideline_title": "Feeds and Fluids",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "©Department of Health Research, Ministry of Health & Family Welfare, Government of India."
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "disease:feeds-fluids-in-neonates",
+      "label": "Disease",
+      "name": "FEEDS & FLUIDS IN NEONATES",
+      "document_id": "ICMR_STW_feeds-and-fluids_52a7b212",
+      "guideline_title": "Feeds and Fluids",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_feeds-and-fluids_52a7b212",
+          "guideline_title": "Feeds and Fluids",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "FEEDS & FLUIDS IN NEONATES"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "workflow:feeds-fluids-in-neonates",
+      "label": "Workflow",
+      "name": "FEEDS & FLUIDS IN NEONATES",
+      "document_id": "ICMR_STW_feeds-and-fluids_52a7b212",
+      "guideline_title": "Feeds and Fluids",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_feeds-and-fluids_52a7b212",
+          "guideline_title": "Feeds and Fluids",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "FEEDS & FLUIDS IN NEONATES"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "specialty:pediatrics",
+      "label": "Specialty",
+      "name": "Pediatrics",
+      "document_id": "ICMR_STW_feeds-and-fluids_52a7b212",
+      "guideline_title": "Feeds and Fluids",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_feeds-and-fluids_52a7b212",
+          "guideline_title": "Feeds and Fluids",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "FEEDS & FLUIDS IN NEONATES"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "clinicalchunk:19f5423210622bc1dd9cf7d1",
+      "label": "ClinicalChunk",
+      "name": "Standard Treatment Workflow (STW) FEEDS & FLUIDS IN NEONATES ICD-10-R63.3 EARLY AND AGGRESSIVE ENTERAL FEEDING BY BREASTMILK DECREASES MORTALITY AND MORBIDITY PART A Nutritional plan for infants not on enteral feeds at admission PART B Nutritional plan for infants on partial or full enteral feeds at admission TABLE 1 Maintenance volume (Enteral + IV, mL/kg/d) and type of IV fluids Significant respiratory distress (Silverman/ Downe score>6) • Table 1 is a general guide and daily increments may be based on daily weight change, urine output, serum sodium and co-morbidities such as PDA or sepsis • Daily increments of feed should be based on tolerance and weight gain. • Monitor growth by regular measurement of weight and head circumference. Once full feeds have been achieved, preterm neonates are expected to gain weight @ 10-20 g/kg/day. Plot the growth parameters on intergrowth 21st postnatal c",
+      "document_id": "ICMR_STW_feeds-and-fluids_52a7b212",
+      "guideline_title": "Feeds and Fluids",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_feeds-and-fluids_52a7b212",
+          "guideline_title": "Feeds and Fluids",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Standard Treatment Workﬂow (STW) FEEDS & FLUIDS IN NEONATES ICD-10-R63.3 EARLY AND AGGRESSIVE ENTERAL FEEDING BY BREASTMILK DECREASES MORTALITY AND MORBIDITY PART A Nutritional plan for infants not on enteral feeds at admission PART B Nutritional plan for infants on partial or full enteral feeds at admission TABLE 1 Maintenance volume (Enteral + IV, mL/kg/d) and type of IV ﬂuids Signiﬁcant respiratory distress (Silverman/ Downe score>6) • Table 1 is a general guide and daily increments may be ba"
+        }
+      ],
+      "properties": {
+        "text": "Standard Treatment Workﬂow (STW) FEEDS & FLUIDS IN NEONATES ICD-10-R63.3 EARLY AND AGGRESSIVE ENTERAL FEEDING BY BREASTMILK DECREASES MORTALITY AND MORBIDITY PART A Nutritional plan for infants not on enteral feeds at admission PART B Nutritional plan for infants on partial or full enteral feeds at admission TABLE 1 Maintenance volume (Enteral + IV, mL/kg/d) and type of IV ﬂuids Signiﬁcant respiratory distress (Silverman/ Downe score>6) • Table 1 is a general guide and daily increments may be based on daily weight change, urine output, serum sodium and co-morbidities such as PDA or sepsis • Daily increments of feed should be based on tolerance and weight gain. • Monitor growth by regular measurement of weight and head circumference. Once full feeds have been achieved, preterm neonates are expected to gain weight @ 10-20 g/kg/day. Plot the growth parameters on intergrowth 21st postnatal c",
+        "status": "extracted"
+      }
+    },
+    {
+      "id": "clinicalchunk:464a3f5a87dfd06927fe7f86",
+      "label": "ClinicalChunk",
+      "name": "harts for preterm neonates • If not gaining weight adequately on exclusive enteral feeds, after 2 weeks of life, feed volume may be increased gradually upto 200-250 mL/kg/d as per tolerance Ongoing hypoxia or moderate to severe apneas Ongoing seizures Severe hypothermia Shock needing inotropes Feed intolerance (abdominal distension with vomiting, bilious or bloody gastric aspirates) Every 12-24 h re-assess for readiness of feed by presence of soft abdomen, no distension and absence of red signs Restart at 50% of the volume of feed being tolerated before making NPO and make increment as per chart in part A NO NPO for 24 h Start feeds @ 20 ml/kg/d Increase @ 15-20 ml/kg/d Start feeds @ 30 ml/kg/d Increase @ 30 ml/kg/d • For total daily fluid requirement see table 1. Remaining fluid requirement after accounting for feed volume, should be given as IV fluids and if feasible as PN in neonates bor",
+      "document_id": "ICMR_STW_feeds-and-fluids_52a7b212",
+      "guideline_title": "Feeds and Fluids",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_feeds-and-fluids_52a7b212",
+          "guideline_title": "Feeds and Fluids",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "harts for preterm neonates • If not gaining weight adequately on exclusive enteral feeds, after 2 weeks of life, feed volume may be increased gradually upto 200-250 mL/kg/d as per tolerance Ongoing hypoxia or moderate to severe apneas Ongoing seizures Severe hypothermia Shock needing inotropes Feed intolerance (abdominal distension with vomiting, bilious or bloody gastric aspirates) Every 12-24 h re-assess for readiness of feed by presence of soft abdomen, no distension and absence of red signs "
+        }
+      ],
+      "properties": {
+        "text": "harts for preterm neonates • If not gaining weight adequately on exclusive enteral feeds, after 2 weeks of life, feed volume may be increased gradually upto 200-250 mL/kg/d as per tolerance Ongoing hypoxia or moderate to severe apneas Ongoing seizures Severe hypothermia Shock needing inotropes Feed intolerance (abdominal distension with vomiting, bilious or bloody gastric aspirates) Every 12-24 h re-assess for readiness of feed by presence of soft abdomen, no distension and absence of red signs Restart at 50% of the volume of feed being tolerated before making NPO and make increment as per chart in part A NO NPO for 24 h Start feeds @ 20 ml/kg/d Increase @ 15-20 ml/kg/d Start feeds @ 30 ml/kg/d Increase @ 30 ml/kg/d • For total daily ﬂuid requirement see table 1. Remaining ﬂuid requirement after accounting for feed volume, should be given as IV ﬂuids and if feasible as PN in neonates bor",
+        "status": "extracted"
+      }
+    },
+    {
+      "id": "clinicalchunk:0eb5721460213a9640b1d925",
+      "label": "ClinicalChunk",
+      "name": "n at less than 28 weeks or 1000 g* • IV fluids can be stopped once infant is tolerating feeds @ 120 mL/kg/d, if blood glucose is maintained. • Preferred mode of feeding: < 32 weeks: Oro-Gastric tube; 32-34 weeks: Spoon/Paladai; and ≥ 35weeks: Breast feeds • Choice of milk in order of preference: Expressed breast milk (EBM) >> pasteurized donor human milk >> formula milk • Frequency of feeds: q 2 h if PMA < 32 weeks/ weight <1500g and q 3 h if ≥ 32weeks/ weight >1500g • Add supplements as per Table 2 *Indicates conditions which need admission/referral to tertiary care health facility ARE ANY OF THESE RED SIGNS PRESENT? ABBREVIATIONS NO YES TABLE 2 Supplements Dose Iron: 2mg/kg/day Vit -D3: 400 IU to 800 IU/day Calcium: 120mg/kg/day Phosphorus: 60mg/kg/day Duration Iron and Vit-D3: till 1 year Calcium and Phosphorus: till term PMA Multivitamins: till 6 months AEDF: Absent end diastolic flow",
+      "document_id": "ICMR_STW_feeds-and-fluids_52a7b212",
+      "guideline_title": "Feeds and Fluids",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_feeds-and-fluids_52a7b212",
+          "guideline_title": "Feeds and Fluids",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "n at less than 28 weeks or 1000 g* • IV ﬂuids can be stopped once infant is tolerating feeds @ 120 mL/kg/d, if blood glucose is maintained. • Preferred mode of feeding: < 32 weeks: Oro-Gastric tube; 32-34 weeks: Spoon/Paladai; and ≥ 35weeks: Breast feeds • Choice of milk in order of preference: Expressed breast milk (EBM) >> pasteurized donor human milk >> formula milk • Frequency of feeds: q 2 h if PMA < 32 weeks/ weight <1500g and q 3 h if ≥ 32weeks/ weight >1500g • Add supplements as per Tabl"
+        }
+      ],
+      "properties": {
+        "text": "n at less than 28 weeks or 1000 g* • IV ﬂuids can be stopped once infant is tolerating feeds @ 120 mL/kg/d, if blood glucose is maintained. • Preferred mode of feeding: < 32 weeks: Oro-Gastric tube; 32-34 weeks: Spoon/Paladai; and ≥ 35weeks: Breast feeds • Choice of milk in order of preference: Expressed breast milk (EBM) >> pasteurized donor human milk >> formula milk • Frequency of feeds: q 2 h if PMA < 32 weeks/ weight <1500g and q 3 h if ≥ 32weeks/ weight >1500g • Add supplements as per Table 2 *Indicates conditions which need admission/referral to tertiary care health facility ARE ANY OF THESE RED SIGNS PRESENT? ABBREVIATIONS NO YES TABLE 2 Supplements Dose Iron: 2mg/kg/day Vit -D3: 400 IU to 800 IU/day Calcium: 120mg/kg/day Phosphorus: 60mg/kg/day Duration Iron and Vit-D3: till 1 year Calcium and Phosphorus: till term PMA Multivitamins: till 6 months AEDF: Absent end diastolic ﬂow",
+        "status": "extracted"
+      }
+    },
+    {
+      "id": "clinicalchunk:fbd0e1420e9aeff9acd1d8f2",
+      "label": "ClinicalChunk",
+      "name": "NEC: Necrotizing enterocolitis PN: Parenteral nutrition HIE: Hypoxic ischemic encephalopathy PDA: Patent ductus arteriosus REDF: Reversed end diastolic flow HMF: Human milk fortifiers PMA: Post menstrual age All fluid as feeds from D NPO for 24 h Trophic feeds @ 10 ml/kg/d for 48 h Increase @ 10-15 ml/kg/d GA 26-27 weeks* BW 750-999 g GA 28-30 weeks BW 1000-1250 g GA >30 weeks BW >1250 g GA <26 weeks* BW < 750 g IF ANY OF THE FOLLOWING ARE PRESENT This STW has been prepared by national experts of India with feasibility considerations for various levels of healthcare system in the country. These broad guidelines are advisory, and are based on expert opinions and available scientific evidence. There may be variations in the management of an individual patient based on his/her specific condition, as decided by the treating physician. There will be no indemnity for direct or indirect consequences",
+      "document_id": "ICMR_STW_feeds-and-fluids_52a7b212",
+      "guideline_title": "Feeds and Fluids",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_feeds-and-fluids_52a7b212",
+          "guideline_title": "Feeds and Fluids",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "NEC: Necrotizing enterocolitis PN: Parenteral nutrition HIE: Hypoxic ischemic encephalopathy PDA: Patent ductus arteriosus REDF: Reversed end diastolic ﬂow HMF: Human milk fortiﬁers PMA: Post menstrual age All ﬂuid as feeds from D NPO for 24 h Trophic feeds @ 10 ml/kg/d for 48 h Increase @ 10-15 ml/kg/d GA 26-27 weeks* BW 750-999 g GA 28-30 weeks BW 1000-1250 g GA >30 weeks BW >1250 g GA <26 weeks* BW < 750 g IF ANY OF THE FOLLOWING ARE PRESENT This STW has been prepared by national experts of I"
+        }
+      ],
+      "properties": {
+        "text": "NEC: Necrotizing enterocolitis PN: Parenteral nutrition HIE: Hypoxic ischemic encephalopathy PDA: Patent ductus arteriosus REDF: Reversed end diastolic ﬂow HMF: Human milk fortiﬁers PMA: Post menstrual age All ﬂuid as feeds from D NPO for 24 h Trophic feeds @ 10 ml/kg/d for 48 h Increase @ 10-15 ml/kg/d GA 26-27 weeks* BW 750-999 g GA 28-30 weeks BW 1000-1250 g GA >30 weeks BW >1250 g GA <26 weeks* BW < 750 g IF ANY OF THE FOLLOWING ARE PRESENT This STW has been prepared by national experts of India with feasibility considerations for various levels of healthcare system in the country. These broad guidelines are advisory, and are based on expert opinions and available scientiﬁc evidence. There may be variations in the management of an individual patient based on his/her speciﬁc condition, as decided by the treating physician. There will be no indemnity for direct or indirect consequences",
+        "status": "extracted"
+      }
+    },
+    {
+      "id": "clinicalchunk:c07e81b6c2480ff98079048f",
+      "label": "ClinicalChunk",
+      "name": ". Kindly visit the website of DHR for more information: (stw.icmr.org.in) for more information. ©Department of Health Research, Ministry of Health & Family Welfare, Government of India. OR Keep NPO → Take pediatric surgery consultation* NPO for 24 h → Re-assess → Abdomen soft, no distension → Start feeds @ 10-20 ml/kg/d → If tolerates, increase @ half of weight/ gestation specific increments Keep NPO for 6 h → Re-assess → Abdomen soft, no distension & recovery from red signs → Start feeds as per gestation/ weight specific protocol OR Gestation <35 wks & REDF in antenatal USG Suspected GI malformation or suspected NEC Gestation <35 wks and birth weight <3rd centile or AEDF in antenatal USG, need for extensive resuscitation, HIE, 5 minute Apgar <7, has RED signs (Part B) 80 80 60 Start with D10 Titrate dextrose concentration as per blood glucose BIRTH WEIGHT DAY 1 80-100 N/5 in D10 with KCl",
+      "document_id": "ICMR_STW_feeds-and-fluids_52a7b212",
+      "guideline_title": "Feeds and Fluids",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_feeds-and-fluids_52a7b212",
+          "guideline_title": "Feeds and Fluids",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": ". Kindly visit the website of DHR for more information: (stw.icmr.org.in) for more information. ©Department of Health Research, Ministry of Health & Family Welfare, Government of India. OR Keep NPO → Take pediatric surgery consultation* NPO for 24 h → Re-assess → Abdomen soft, no distension → Start feeds @ 10-20 ml/kg/d → If tolerates, increase @ half of weight/ gestation speciﬁc increments Keep NPO for 6 h → Re-assess → Abdomen soft, no distension & recovery from red signs → Start feeds as per "
+        }
+      ],
+      "properties": {
+        "text": ". Kindly visit the website of DHR for more information: (stw.icmr.org.in) for more information. ©Department of Health Research, Ministry of Health & Family Welfare, Government of India. OR Keep NPO → Take pediatric surgery consultation* NPO for 24 h → Re-assess → Abdomen soft, no distension → Start feeds @ 10-20 ml/kg/d → If tolerates, increase @ half of weight/ gestation speciﬁc increments Keep NPO for 6 h → Re-assess → Abdomen soft, no distension & recovery from red signs → Start feeds as per gestation/ weight speciﬁc protocol OR Gestation <35 wks & REDF in antenatal USG Suspected GI malformation or suspected NEC Gestation <35 wks and birth weight <3rd centile or AEDF in antenatal USG, need for extensive resuscitation, HIE, 5 minute Apgar <7, has RED signs (Part B) 80 80 60 Start with D10 Titrate dextrose concentration as per blood glucose BIRTH WEIGHT DAY 1 80-100 N/5 in D10 with KCl",
+        "status": "extracted"
+      }
+    },
+    {
+      "id": "clinicalchunk:e282aa5fee1399aa7d8d6c7b",
+      "label": "ClinicalChunk",
+      "name": "DAY 2 DAY 3 DAY 4 DAY 5 DAY 6 DAY 7 <1000 g or Gestation <28 weeks 1000-1250g 28 to 30 weeks >1250 g >30 weeks Type of IV fluids 100 120 140 150 150-160 150-160 100 120 140 150 150-160 July/ 2020 Department of Health Research Ministry of Health and Family Welfare, Government of India Continue feeds and advance as given in flow chart in part A • Start when infant is on 100ml/kg/day of enteral feeds • Start Iron at 2 weeks of age Weight <1800 gram or Gestation <35 weeks • If on EBM Or Donor Milk: HMF + Iron + Vitamin D3 • If on Breastfeeds: Iron + Calcium + Phosphorus + Multivitamins + Vitamin D3 • If on Preterm Formula: Iron and Vitamin D3 Weight >=1800 gram and Gestation >=35 weeks • Vitamin D 3 and Iron (only for gestation <37 weeks) Keep NPO and start IV fluids Consider PN if gestation < 28 weeks or weight <1000 g* Take Pediaric surgery consultation if suspecting GI obstruction or periton",
+      "document_id": "ICMR_STW_feeds-and-fluids_52a7b212",
+      "guideline_title": "Feeds and Fluids",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_feeds-and-fluids_52a7b212",
+          "guideline_title": "Feeds and Fluids",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "DAY 2 DAY 3 DAY 4 DAY 5 DAY 6 DAY 7 <1000 g or Gestation <28 weeks 1000-1250g 28 to 30 weeks >1250 g >30 weeks Type of IV ﬂuids 100 120 140 150 150-160 150-160 100 120 140 150 150-160 July/ 2020 Department of Health Research Ministry of Health and Family Welfare, Government of India Continue feeds and advance as given in ﬂow chart in part A • Start when infant is on 100ml/kg/day of enteral feeds • Start Iron at 2 weeks of age Weight <1800 gram or Gestation <35 weeks • If on EBM Or Donor Milk: HM"
+        }
+      ],
+      "properties": {
+        "text": "DAY 2 DAY 3 DAY 4 DAY 5 DAY 6 DAY 7 <1000 g or Gestation <28 weeks 1000-1250g 28 to 30 weeks >1250 g >30 weeks Type of IV ﬂuids 100 120 140 150 150-160 150-160 100 120 140 150 150-160 July/ 2020 Department of Health Research Ministry of Health and Family Welfare, Government of India Continue feeds and advance as given in ﬂow chart in part A • Start when infant is on 100ml/kg/day of enteral feeds • Start Iron at 2 weeks of age Weight <1800 gram or Gestation <35 weeks • If on EBM Or Donor Milk: HMF + Iron + Vitamin D3 • If on Breastfeeds: Iron + Calcium + Phosphorus + Multivitamins + Vitamin D3 • If on Preterm Formula: Iron and Vitamin D3 Weight >=1800 gram and Gestation >=35 weeks • Vitamin D 3 and Iron (only for gestation <37 weeks) Keep NPO and start IV ﬂuids Consider PN if gestation < 28 weeks or weight <1000 g* Take Pediaric surgery consultation if suspecting GI obstruction or periton",
+        "status": "extracted"
+      }
+    },
+    {
+      "id": "clinicalchunk:cb185ff2b3478917f6891865",
+      "label": "ClinicalChunk",
+      "name": "itis* Advance strictly as per clinical and lab hydration status",
+      "document_id": "ICMR_STW_feeds-and-fluids_52a7b212",
+      "guideline_title": "Feeds and Fluids",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_feeds-and-fluids_52a7b212",
+          "guideline_title": "Feeds and Fluids",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "itis* Advance strictly as per clinical and lab hydration status"
+        }
+      ],
+      "properties": {
+        "text": "itis* Advance strictly as per clinical and lab hydration status",
+        "status": "extracted"
+      }
+    },
+    {
+      "id": "icd10code:r63-3",
+      "label": "ICD10Code",
+      "name": "R63.3",
+      "document_id": "ICMR_STW_feeds-and-fluids_52a7b212",
+      "guideline_title": "Feeds and Fluids",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_feeds-and-fluids_52a7b212",
+          "guideline_title": "Feeds and Fluids",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "ICD-10-R63.3"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "disease:sepsis",
+      "label": "Disease",
+      "name": "sepsis",
+      "document_id": "ICMR_STW_feeds-and-fluids_52a7b212",
+      "guideline_title": "Feeds and Fluids",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_feeds-and-fluids_52a7b212",
+          "guideline_title": "Feeds and Fluids",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "co-morbidities such as PDA or sepsis"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "clinicalfinding:hypoxia",
+      "label": "ClinicalFinding",
+      "name": "hypoxia",
+      "document_id": "ICMR_STW_feeds-and-fluids_52a7b212",
+      "guideline_title": "Feeds and Fluids",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_feeds-and-fluids_52a7b212",
+          "guideline_title": "Feeds and Fluids",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "hypoxia or"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "clinicalfinding:shock",
+      "label": "ClinicalFinding",
+      "name": "shock",
+      "document_id": "ICMR_STW_feeds-and-fluids_52a7b212",
+      "guideline_title": "Feeds and Fluids",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_feeds-and-fluids_52a7b212",
+          "guideline_title": "Feeds and Fluids",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Shock"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "symptom:vomiting",
+      "label": "Symptom",
+      "name": "vomiting",
+      "document_id": "ICMR_STW_feeds-and-fluids_52a7b212",
+      "guideline_title": "Feeds and Fluids",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_feeds-and-fluids_52a7b212",
+          "guideline_title": "Feeds and Fluids",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "with vomiting, bilious"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "diagnostictest:blood-glucose",
+      "label": "DiagnosticTest",
+      "name": "blood glucose",
+      "document_id": "ICMR_STW_feeds-and-fluids_52a7b212",
+      "guideline_title": "Feeds and Fluids",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_feeds-and-fluids_52a7b212",
+          "guideline_title": "Feeds and Fluids",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "IV fluids can be stopped once infant is tolerating feeds @ 120 mL/kg/d, if blood glucose is maintained."
+        },
+        {
+          "document_id": "ICMR_STW_feeds-and-fluids_52a7b212",
+          "guideline_title": "Feeds and Fluids",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "per blood glucose"
+        },
+        {
+          "document_id": "ICMR_STW_feeds-and-fluids_52a7b212",
+          "guideline_title": "Feeds and Fluids",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Type of IV fluids | Start with D10 Titrate dextrose concentration as per blood glucose | N/5 in D10 with KCl | Dose Duration Iron: 2mg/kg/day Iron and Vit-D3: till 1 year Vit -D3: 400 IU to 800 Calcium and IU/day Phosphorus: till term PMA Calcium: 120mg/kg/day Multivitamins: till 6 Phosphorus: 60mg/kg/day months"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "referralcriteria:indicates-conditions-which-need-admission-referral-to-tertiary-care-health-facility",
+      "label": "ReferralCriteria",
+      "name": "*Indicates conditions which need admission/referral to tertiary care health facility",
+      "document_id": "ICMR_STW_feeds-and-fluids_52a7b212",
+      "guideline_title": "Feeds and Fluids",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_feeds-and-fluids_52a7b212",
+          "guideline_title": "Feeds and Fluids",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "*Indicates conditions which need admission/referral to tertiary care health facility"
+        }
+      ],
+      "properties": {}
+    }
+  ],
+  "relationships": [
+    {
+      "id": "19f4fd43ad548674912767d82056e9a0888fd521e7eee2e2ac86397a4f11f3b3",
+      "type": "PUBLISHED_BY",
+      "source_id": "guideline:feeds-and-fluids",
+      "source_label": "Guideline",
+      "target_id": "organization:department-of-health-research",
+      "target_label": "Organization",
+      "document_id": "ICMR_STW_feeds-and-fluids_52a7b212",
+      "guideline_title": "Feeds and Fluids",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_feeds-and-fluids_52a7b212",
+        "guideline_title": "Feeds and Fluids",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "©Department of Health Research, Ministry of Health & Family Welfare, Government of India."
+      },
+      "source_text": "©Department of Health Research, Ministry of Health & Family Welfare, Government of India."
+    },
+    {
+      "id": "5c48b5d65100a001b1be80d9ba84c4f2d8cec7efa16390463a553e1e774b4cf8",
+      "type": "PART_OF_GUIDELINE",
+      "source_id": "workflow:feeds-fluids-in-neonates",
+      "source_label": "Workflow",
+      "target_id": "guideline:feeds-and-fluids",
+      "target_label": "Guideline",
+      "document_id": "ICMR_STW_feeds-and-fluids_52a7b212",
+      "guideline_title": "Feeds and Fluids",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_feeds-and-fluids_52a7b212",
+        "guideline_title": "Feeds and Fluids",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "FEEDS & FLUIDS IN NEONATES"
+      },
+      "source_text": "FEEDS & FLUIDS IN NEONATES"
+    },
+    {
+      "id": "436630267fc28a2cf01dba2de651d29329e4929564206a386558e393c93d3741",
+      "type": "MENTIONS",
+      "source_id": "workflow:feeds-fluids-in-neonates",
+      "source_label": "Workflow",
+      "target_id": "disease:feeds-fluids-in-neonates",
+      "target_label": "Disease",
+      "document_id": "ICMR_STW_feeds-and-fluids_52a7b212",
+      "guideline_title": "Feeds and Fluids",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_feeds-and-fluids_52a7b212",
+        "guideline_title": "Feeds and Fluids",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "FEEDS & FLUIDS IN NEONATES"
+      },
+      "source_text": "FEEDS & FLUIDS IN NEONATES"
+    },
+    {
+      "id": "123dea001fda08bb195db8680d2d7b08e65654f1dcc0b377fb45119987edd5cd",
+      "type": "BELONGS_TO_SPECIALTY",
+      "source_id": "workflow:feeds-fluids-in-neonates",
+      "source_label": "Workflow",
+      "target_id": "specialty:pediatrics",
+      "target_label": "Specialty",
+      "document_id": "ICMR_STW_feeds-and-fluids_52a7b212",
+      "guideline_title": "Feeds and Fluids",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_feeds-and-fluids_52a7b212",
+        "guideline_title": "Feeds and Fluids",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "FEEDS & FLUIDS IN NEONATES"
+      },
+      "source_text": "FEEDS & FLUIDS IN NEONATES"
+    },
+    {
+      "id": "3e12345157ba47f70063fa808a421bb984812a445cfd205d6948dc0e953acadf",
+      "type": "HAS_CHUNK",
+      "source_id": "workflow:feeds-fluids-in-neonates",
+      "source_label": "Workflow",
+      "target_id": "clinicalchunk:19f5423210622bc1dd9cf7d1",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_feeds-and-fluids_52a7b212",
+      "guideline_title": "Feeds and Fluids",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_feeds-and-fluids_52a7b212",
+        "guideline_title": "Feeds and Fluids",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Standard Treatment Workﬂow (STW) FEEDS & FLUIDS IN NEONATES ICD-10-R63.3 EARLY AND AGGRESSIVE ENTERAL FEEDING BY BREASTMILK DECREASES MORTALITY AND MORBIDITY PART A Nutritional plan for infants not on enteral feeds at admission PART B Nutritional plan for infants on partial or full enteral feeds at admission TABLE 1 Maintenance volume (Enteral + IV, mL/kg/d) and type of IV ﬂuids Signiﬁcant respiratory distress (Silverman/ Downe score>6) • Table 1 is a general guide and daily increments may be ba"
+      },
+      "source_text": "Standard Treatment Workﬂow (STW) FEEDS & FLUIDS IN NEONATES ICD-10-R63.3 EARLY AND AGGRESSIVE ENTERAL FEEDING BY BREASTMILK DECREASES MORTALITY AND MORBIDITY PART A Nutritional plan for infants not on enteral feeds at admission PART B Nutritional plan for infants on partial or full enteral feeds at admission TABLE 1 Maintenance volume (Enteral + IV, mL/kg/d) and type of IV ﬂuids Signiﬁcant respiratory distress (Silverman/ Downe score>6) • Table 1 is a general guide and daily increments may be ba"
+    },
+    {
+      "id": "89e478d1f22a9f1761553d41145265b43ce212122a7d56b0a31e6da365a25094",
+      "type": "HAS_CHUNK",
+      "source_id": "workflow:feeds-fluids-in-neonates",
+      "source_label": "Workflow",
+      "target_id": "clinicalchunk:464a3f5a87dfd06927fe7f86",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_feeds-and-fluids_52a7b212",
+      "guideline_title": "Feeds and Fluids",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_feeds-and-fluids_52a7b212",
+        "guideline_title": "Feeds and Fluids",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "harts for preterm neonates • If not gaining weight adequately on exclusive enteral feeds, after 2 weeks of life, feed volume may be increased gradually upto 200-250 mL/kg/d as per tolerance Ongoing hypoxia or moderate to severe apneas Ongoing seizures Severe hypothermia Shock needing inotropes Feed intolerance (abdominal distension with vomiting, bilious or bloody gastric aspirates) Every 12-24 h re-assess for readiness of feed by presence of soft abdomen, no distension and absence of red signs "
+      },
+      "source_text": "harts for preterm neonates • If not gaining weight adequately on exclusive enteral feeds, after 2 weeks of life, feed volume may be increased gradually upto 200-250 mL/kg/d as per tolerance Ongoing hypoxia or moderate to severe apneas Ongoing seizures Severe hypothermia Shock needing inotropes Feed intolerance (abdominal distension with vomiting, bilious or bloody gastric aspirates) Every 12-24 h re-assess for readiness of feed by presence of soft abdomen, no distension and absence of red signs "
+    },
+    {
+      "id": "5c71eaa30c00a15112965b3f0c1512cddb69b4d918f9ac7f966c761a2cc47d27",
+      "type": "HAS_CHUNK",
+      "source_id": "workflow:feeds-fluids-in-neonates",
+      "source_label": "Workflow",
+      "target_id": "clinicalchunk:0eb5721460213a9640b1d925",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_feeds-and-fluids_52a7b212",
+      "guideline_title": "Feeds and Fluids",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_feeds-and-fluids_52a7b212",
+        "guideline_title": "Feeds and Fluids",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "n at less than 28 weeks or 1000 g* • IV ﬂuids can be stopped once infant is tolerating feeds @ 120 mL/kg/d, if blood glucose is maintained. • Preferred mode of feeding: < 32 weeks: Oro-Gastric tube; 32-34 weeks: Spoon/Paladai; and ≥ 35weeks: Breast feeds • Choice of milk in order of preference: Expressed breast milk (EBM) >> pasteurized donor human milk >> formula milk • Frequency of feeds: q 2 h if PMA < 32 weeks/ weight <1500g and q 3 h if ≥ 32weeks/ weight >1500g • Add supplements as per Tabl"
+      },
+      "source_text": "n at less than 28 weeks or 1000 g* • IV ﬂuids can be stopped once infant is tolerating feeds @ 120 mL/kg/d, if blood glucose is maintained. • Preferred mode of feeding: < 32 weeks: Oro-Gastric tube; 32-34 weeks: Spoon/Paladai; and ≥ 35weeks: Breast feeds • Choice of milk in order of preference: Expressed breast milk (EBM) >> pasteurized donor human milk >> formula milk • Frequency of feeds: q 2 h if PMA < 32 weeks/ weight <1500g and q 3 h if ≥ 32weeks/ weight >1500g • Add supplements as per Tabl"
+    },
+    {
+      "id": "55a42887e23bf932ff805b666fdb2aeddba211068643872309e0a6c054f57df5",
+      "type": "HAS_CHUNK",
+      "source_id": "workflow:feeds-fluids-in-neonates",
+      "source_label": "Workflow",
+      "target_id": "clinicalchunk:fbd0e1420e9aeff9acd1d8f2",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_feeds-and-fluids_52a7b212",
+      "guideline_title": "Feeds and Fluids",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_feeds-and-fluids_52a7b212",
+        "guideline_title": "Feeds and Fluids",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "NEC: Necrotizing enterocolitis PN: Parenteral nutrition HIE: Hypoxic ischemic encephalopathy PDA: Patent ductus arteriosus REDF: Reversed end diastolic ﬂow HMF: Human milk fortiﬁers PMA: Post menstrual age All ﬂuid as feeds from D NPO for 24 h Trophic feeds @ 10 ml/kg/d for 48 h Increase @ 10-15 ml/kg/d GA 26-27 weeks* BW 750-999 g GA 28-30 weeks BW 1000-1250 g GA >30 weeks BW >1250 g GA <26 weeks* BW < 750 g IF ANY OF THE FOLLOWING ARE PRESENT This STW has been prepared by national experts of I"
+      },
+      "source_text": "NEC: Necrotizing enterocolitis PN: Parenteral nutrition HIE: Hypoxic ischemic encephalopathy PDA: Patent ductus arteriosus REDF: Reversed end diastolic ﬂow HMF: Human milk fortiﬁers PMA: Post menstrual age All ﬂuid as feeds from D NPO for 24 h Trophic feeds @ 10 ml/kg/d for 48 h Increase @ 10-15 ml/kg/d GA 26-27 weeks* BW 750-999 g GA 28-30 weeks BW 1000-1250 g GA >30 weeks BW >1250 g GA <26 weeks* BW < 750 g IF ANY OF THE FOLLOWING ARE PRESENT This STW has been prepared by national experts of I"
+    },
+    {
+      "id": "542345fc3292bcf2ec2e4258ecaef0068f79c6008ba0de17115efc8d98016213",
+      "type": "HAS_CHUNK",
+      "source_id": "workflow:feeds-fluids-in-neonates",
+      "source_label": "Workflow",
+      "target_id": "clinicalchunk:c07e81b6c2480ff98079048f",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_feeds-and-fluids_52a7b212",
+      "guideline_title": "Feeds and Fluids",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_feeds-and-fluids_52a7b212",
+        "guideline_title": "Feeds and Fluids",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": ". Kindly visit the website of DHR for more information: (stw.icmr.org.in) for more information. ©Department of Health Research, Ministry of Health & Family Welfare, Government of India. OR Keep NPO → Take pediatric surgery consultation* NPO for 24 h → Re-assess → Abdomen soft, no distension → Start feeds @ 10-20 ml/kg/d → If tolerates, increase @ half of weight/ gestation speciﬁc increments Keep NPO for 6 h → Re-assess → Abdomen soft, no distension & recovery from red signs → Start feeds as per "
+      },
+      "source_text": ". Kindly visit the website of DHR for more information: (stw.icmr.org.in) for more information. ©Department of Health Research, Ministry of Health & Family Welfare, Government of India. OR Keep NPO → Take pediatric surgery consultation* NPO for 24 h → Re-assess → Abdomen soft, no distension → Start feeds @ 10-20 ml/kg/d → If tolerates, increase @ half of weight/ gestation speciﬁc increments Keep NPO for 6 h → Re-assess → Abdomen soft, no distension & recovery from red signs → Start feeds as per "
+    },
+    {
+      "id": "14cbd18bb4acd3bcbc09b37cd0a0069726c52de3a55c6887124d2e2a1cdeddc2",
+      "type": "HAS_CHUNK",
+      "source_id": "workflow:feeds-fluids-in-neonates",
+      "source_label": "Workflow",
+      "target_id": "clinicalchunk:e282aa5fee1399aa7d8d6c7b",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_feeds-and-fluids_52a7b212",
+      "guideline_title": "Feeds and Fluids",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_feeds-and-fluids_52a7b212",
+        "guideline_title": "Feeds and Fluids",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "DAY 2 DAY 3 DAY 4 DAY 5 DAY 6 DAY 7 <1000 g or Gestation <28 weeks 1000-1250g 28 to 30 weeks >1250 g >30 weeks Type of IV ﬂuids 100 120 140 150 150-160 150-160 100 120 140 150 150-160 July/ 2020 Department of Health Research Ministry of Health and Family Welfare, Government of India Continue feeds and advance as given in ﬂow chart in part A • Start when infant is on 100ml/kg/day of enteral feeds • Start Iron at 2 weeks of age Weight <1800 gram or Gestation <35 weeks • If on EBM Or Donor Milk: HM"
+      },
+      "source_text": "DAY 2 DAY 3 DAY 4 DAY 5 DAY 6 DAY 7 <1000 g or Gestation <28 weeks 1000-1250g 28 to 30 weeks >1250 g >30 weeks Type of IV ﬂuids 100 120 140 150 150-160 150-160 100 120 140 150 150-160 July/ 2020 Department of Health Research Ministry of Health and Family Welfare, Government of India Continue feeds and advance as given in ﬂow chart in part A • Start when infant is on 100ml/kg/day of enteral feeds • Start Iron at 2 weeks of age Weight <1800 gram or Gestation <35 weeks • If on EBM Or Donor Milk: HM"
+    },
+    {
+      "id": "327297dec7039ed5a50b4d4e56988ebb694b3f61bdc51e8d3403223a1c9dcd67",
+      "type": "HAS_CHUNK",
+      "source_id": "workflow:feeds-fluids-in-neonates",
+      "source_label": "Workflow",
+      "target_id": "clinicalchunk:cb185ff2b3478917f6891865",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_feeds-and-fluids_52a7b212",
+      "guideline_title": "Feeds and Fluids",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_feeds-and-fluids_52a7b212",
+        "guideline_title": "Feeds and Fluids",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "itis* Advance strictly as per clinical and lab hydration status"
+      },
+      "source_text": "itis* Advance strictly as per clinical and lab hydration status"
+    },
+    {
+      "id": "6d78975f7f051b52e42703e9ce414f662366d71714adc5f0dc34f4db9b775e73",
+      "type": "SUPPORTED_BY",
+      "source_id": "icd10code:r63-3",
+      "source_label": "ICD10Code",
+      "target_id": "clinicalchunk:19f5423210622bc1dd9cf7d1",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_feeds-and-fluids_52a7b212",
+      "guideline_title": "Feeds and Fluids",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_feeds-and-fluids_52a7b212",
+        "guideline_title": "Feeds and Fluids",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "ICD-10-R63.3"
+      },
+      "source_text": "ICD-10-R63.3"
+    },
+    {
+      "id": "d78071267794288cdb343f66b1cfcb8c856624e7bdfecdb0774058d09005d4a8",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:19f5423210622bc1dd9cf7d1",
+      "source_label": "ClinicalChunk",
+      "target_id": "icd10code:r63-3",
+      "target_label": "ICD10Code",
+      "document_id": "ICMR_STW_feeds-and-fluids_52a7b212",
+      "guideline_title": "Feeds and Fluids",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_feeds-and-fluids_52a7b212",
+        "guideline_title": "Feeds and Fluids",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "ICD-10-R63.3"
+      },
+      "source_text": "ICD-10-R63.3"
+    },
+    {
+      "id": "c3b0461c563af0540cc79a8c74728f3f56373c16859e1feba54fe99865357db1",
+      "type": "MENTIONS",
+      "source_id": "disease:feeds-fluids-in-neonates",
+      "source_label": "Disease",
+      "target_id": "icd10code:r63-3",
+      "target_label": "ICD10Code",
+      "document_id": "ICMR_STW_feeds-and-fluids_52a7b212",
+      "guideline_title": "Feeds and Fluids",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_feeds-and-fluids_52a7b212",
+        "guideline_title": "Feeds and Fluids",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "ICD-10-R63.3"
+      },
+      "source_text": "ICD-10-R63.3"
+    },
+    {
+      "id": "4de1f2e206de6118b423f88c57eab813396d318fabd87e325862fa972cec4ec1",
+      "type": "SUPPORTED_BY",
+      "source_id": "disease:sepsis",
+      "source_label": "Disease",
+      "target_id": "clinicalchunk:19f5423210622bc1dd9cf7d1",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_feeds-and-fluids_52a7b212",
+      "guideline_title": "Feeds and Fluids",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_feeds-and-fluids_52a7b212",
+        "guideline_title": "Feeds and Fluids",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "co-morbidities such as PDA or sepsis"
+      },
+      "source_text": "co-morbidities such as PDA or sepsis"
+    },
+    {
+      "id": "68eb969c28440548037addb58251d707be0824da5e7f152ff81e46162f1d378f",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:19f5423210622bc1dd9cf7d1",
+      "source_label": "ClinicalChunk",
+      "target_id": "disease:sepsis",
+      "target_label": "Disease",
+      "document_id": "ICMR_STW_feeds-and-fluids_52a7b212",
+      "guideline_title": "Feeds and Fluids",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_feeds-and-fluids_52a7b212",
+        "guideline_title": "Feeds and Fluids",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "co-morbidities such as PDA or sepsis"
+      },
+      "source_text": "co-morbidities such as PDA or sepsis"
+    },
+    {
+      "id": "676d219a3da2c145843a628a5eda4b6507ba63eb07d6acca6ecf6e0e994f9f98",
+      "type": "SUPPORTED_BY",
+      "source_id": "clinicalfinding:hypoxia",
+      "source_label": "ClinicalFinding",
+      "target_id": "clinicalchunk:464a3f5a87dfd06927fe7f86",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_feeds-and-fluids_52a7b212",
+      "guideline_title": "Feeds and Fluids",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_feeds-and-fluids_52a7b212",
+        "guideline_title": "Feeds and Fluids",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "hypoxia or"
+      },
+      "source_text": "hypoxia or"
+    },
+    {
+      "id": "073abeab50e366e5e62641746b3376445f38ce8951dec2cbe3839f00e757be2e",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:464a3f5a87dfd06927fe7f86",
+      "source_label": "ClinicalChunk",
+      "target_id": "clinicalfinding:hypoxia",
+      "target_label": "ClinicalFinding",
+      "document_id": "ICMR_STW_feeds-and-fluids_52a7b212",
+      "guideline_title": "Feeds and Fluids",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_feeds-and-fluids_52a7b212",
+        "guideline_title": "Feeds and Fluids",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "hypoxia or"
+      },
+      "source_text": "hypoxia or"
+    },
+    {
+      "id": "9414ba0db87c050bfdc8b56f6df151a56ded8865e6ea35746b8b93275904545b",
+      "type": "HAS_FINDING",
+      "source_id": "disease:feeds-fluids-in-neonates",
+      "source_label": "Disease",
+      "target_id": "clinicalfinding:hypoxia",
+      "target_label": "ClinicalFinding",
+      "document_id": "ICMR_STW_feeds-and-fluids_52a7b212",
+      "guideline_title": "Feeds and Fluids",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_feeds-and-fluids_52a7b212",
+        "guideline_title": "Feeds and Fluids",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "hypoxia or"
+      },
+      "source_text": "hypoxia or"
+    },
+    {
+      "id": "4bfc42186c51d67360b802cb9c7dd6243c12af6f0a0a5d08c080527cdc90b152",
+      "type": "SUPPORTED_BY",
+      "source_id": "clinicalfinding:shock",
+      "source_label": "ClinicalFinding",
+      "target_id": "clinicalchunk:464a3f5a87dfd06927fe7f86",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_feeds-and-fluids_52a7b212",
+      "guideline_title": "Feeds and Fluids",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_feeds-and-fluids_52a7b212",
+        "guideline_title": "Feeds and Fluids",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Shock"
+      },
+      "source_text": "Shock"
+    },
+    {
+      "id": "2ef48a59ef19d53f363c97361f4247b06e773a95a0eb7f13ab900309d80bf211",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:464a3f5a87dfd06927fe7f86",
+      "source_label": "ClinicalChunk",
+      "target_id": "clinicalfinding:shock",
+      "target_label": "ClinicalFinding",
+      "document_id": "ICMR_STW_feeds-and-fluids_52a7b212",
+      "guideline_title": "Feeds and Fluids",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_feeds-and-fluids_52a7b212",
+        "guideline_title": "Feeds and Fluids",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Shock"
+      },
+      "source_text": "Shock"
+    },
+    {
+      "id": "a823ebdf9668a0d588d30995a8ac2afcec00f8430da8df3d5d7a44f1a9dc2778",
+      "type": "HAS_FINDING",
+      "source_id": "disease:feeds-fluids-in-neonates",
+      "source_label": "Disease",
+      "target_id": "clinicalfinding:shock",
+      "target_label": "ClinicalFinding",
+      "document_id": "ICMR_STW_feeds-and-fluids_52a7b212",
+      "guideline_title": "Feeds and Fluids",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_feeds-and-fluids_52a7b212",
+        "guideline_title": "Feeds and Fluids",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Shock"
+      },
+      "source_text": "Shock"
+    },
+    {
+      "id": "fa495cb9376a964332bc01a7aa3e7e81091e328a4dd4dac05d2800015e14536f",
+      "type": "SUPPORTED_BY",
+      "source_id": "symptom:vomiting",
+      "source_label": "Symptom",
+      "target_id": "clinicalchunk:464a3f5a87dfd06927fe7f86",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_feeds-and-fluids_52a7b212",
+      "guideline_title": "Feeds and Fluids",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_feeds-and-fluids_52a7b212",
+        "guideline_title": "Feeds and Fluids",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "with vomiting, bilious"
+      },
+      "source_text": "with vomiting, bilious"
+    },
+    {
+      "id": "54e12fd5c985ef82d5292f65f2af3b10d8cbe6ac2aec4d744f1a43fe71bfbb31",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:464a3f5a87dfd06927fe7f86",
+      "source_label": "ClinicalChunk",
+      "target_id": "symptom:vomiting",
+      "target_label": "Symptom",
+      "document_id": "ICMR_STW_feeds-and-fluids_52a7b212",
+      "guideline_title": "Feeds and Fluids",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_feeds-and-fluids_52a7b212",
+        "guideline_title": "Feeds and Fluids",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "with vomiting, bilious"
+      },
+      "source_text": "with vomiting, bilious"
+    },
+    {
+      "id": "ee73d46cb68a89e56896f76e2621feb03f47c33d0dbf34f4159bc325f1e8b17f",
+      "type": "HAS_SYMPTOM",
+      "source_id": "disease:feeds-fluids-in-neonates",
+      "source_label": "Disease",
+      "target_id": "symptom:vomiting",
+      "target_label": "Symptom",
+      "document_id": "ICMR_STW_feeds-and-fluids_52a7b212",
+      "guideline_title": "Feeds and Fluids",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_feeds-and-fluids_52a7b212",
+        "guideline_title": "Feeds and Fluids",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "with vomiting, bilious"
+      },
+      "source_text": "with vomiting, bilious"
+    },
+    {
+      "id": "01c087d4bd7316ac9a528df655d3ade6297d27d9028f2e73ec1db8dd745faed8",
+      "type": "SUPPORTED_BY",
+      "source_id": "diagnostictest:blood-glucose",
+      "source_label": "DiagnosticTest",
+      "target_id": "clinicalchunk:0eb5721460213a9640b1d925",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_feeds-and-fluids_52a7b212",
+      "guideline_title": "Feeds and Fluids",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_feeds-and-fluids_52a7b212",
+        "guideline_title": "Feeds and Fluids",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "IV fluids can be stopped once infant is tolerating feeds @ 120 mL/kg/d, if blood glucose is maintained."
+      },
+      "source_text": "IV fluids can be stopped once infant is tolerating feeds @ 120 mL/kg/d, if blood glucose is maintained."
+    },
+    {
+      "id": "993df244fc38671287ed0adfa5d8f1a2111201ac3456bbad994230222a411a49",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:0eb5721460213a9640b1d925",
+      "source_label": "ClinicalChunk",
+      "target_id": "diagnostictest:blood-glucose",
+      "target_label": "DiagnosticTest",
+      "document_id": "ICMR_STW_feeds-and-fluids_52a7b212",
+      "guideline_title": "Feeds and Fluids",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_feeds-and-fluids_52a7b212",
+        "guideline_title": "Feeds and Fluids",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "IV fluids can be stopped once infant is tolerating feeds @ 120 mL/kg/d, if blood glucose is maintained."
+      },
+      "source_text": "IV fluids can be stopped once infant is tolerating feeds @ 120 mL/kg/d, if blood glucose is maintained."
+    },
+    {
+      "id": "dac924a6fec69507277d34b2cfc942486963bc86b774aa3dbbf2cc1c4ac30811",
+      "type": "REQUIRES_TEST",
+      "source_id": "disease:feeds-fluids-in-neonates",
+      "source_label": "Disease",
+      "target_id": "diagnostictest:blood-glucose",
+      "target_label": "DiagnosticTest",
+      "document_id": "ICMR_STW_feeds-and-fluids_52a7b212",
+      "guideline_title": "Feeds and Fluids",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_feeds-and-fluids_52a7b212",
+        "guideline_title": "Feeds and Fluids",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "IV fluids can be stopped once infant is tolerating feeds @ 120 mL/kg/d, if blood glucose is maintained."
+      },
+      "source_text": "IV fluids can be stopped once infant is tolerating feeds @ 120 mL/kg/d, if blood glucose is maintained."
+    },
+    {
+      "id": "abaaf8564f84828a5208b809b4dcddb1a45ea31f2c95e800843e08d044511c12",
+      "type": "SUPPORTED_BY",
+      "source_id": "referralcriteria:indicates-conditions-which-need-admission-referral-to-tertiary-care-health-facility",
+      "source_label": "ReferralCriteria",
+      "target_id": "clinicalchunk:0eb5721460213a9640b1d925",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_feeds-and-fluids_52a7b212",
+      "guideline_title": "Feeds and Fluids",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_feeds-and-fluids_52a7b212",
+        "guideline_title": "Feeds and Fluids",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "*Indicates conditions which need admission/referral to tertiary care health facility"
+      },
+      "source_text": "*Indicates conditions which need admission/referral to tertiary care health facility"
+    },
+    {
+      "id": "d0507dd7e68972c44753b1eeb979dd61505fddaef14db5223baff2625d588e9f",
+      "type": "REFER_IF",
+      "source_id": "disease:feeds-fluids-in-neonates",
+      "source_label": "Disease",
+      "target_id": "referralcriteria:indicates-conditions-which-need-admission-referral-to-tertiary-care-health-facility",
+      "target_label": "ReferralCriteria",
+      "document_id": "ICMR_STW_feeds-and-fluids_52a7b212",
+      "guideline_title": "Feeds and Fluids",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_feeds-and-fluids_52a7b212",
+        "guideline_title": "Feeds and Fluids",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "*Indicates conditions which need admission/referral to tertiary care health facility"
+      },
+      "source_text": "*Indicates conditions which need admission/referral to tertiary care health facility"
+    }
+  ]
+}

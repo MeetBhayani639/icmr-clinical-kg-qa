@@ -1,0 +1,1331 @@
+{
+  "document_id": "ICMR_STW_oral-and-lip-cancer_ea5f43a1",
+  "guideline_title": "Oral and Lip Cancer",
+  "source_checksum": "728c51fd13d44bfd750172bde09e2d29063a3775db513178bf9d94c63b8d173b",
+  "extraction_method": "rule_nlp_extracted",
+  "node_count": 22,
+  "relationship_count": 42,
+  "nodes": [
+    {
+      "id": "guideline:oral-and-lip-cancer",
+      "label": "Guideline",
+      "name": "Oral and Lip Cancer",
+      "document_id": "ICMR_STW_oral-and-lip-cancer_ea5f43a1",
+      "guideline_title": "Oral and Lip Cancer",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_oral-and-lip-cancer_ea5f43a1",
+          "guideline_title": "Oral and Lip Cancer",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Oral and Lip Cancer"
+        }
+      ],
+      "properties": {
+        "source_url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1726568903_lip_and_oral_cancer.pdf",
+        "original_filename": "ICMR_STW_oral-and-lip-cancer_ea5f43a1.pdf",
+        "specialty": "Oncology"
+      }
+    },
+    {
+      "id": "organization:department-of-health-research",
+      "label": "Organization",
+      "name": "Department of Health Research",
+      "document_id": "ICMR_STW_oral-and-lip-cancer_ea5f43a1",
+      "guideline_title": "Oral and Lip Cancer",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_oral-and-lip-cancer_ea5f43a1",
+          "guideline_title": "Oral and Lip Cancer",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "©Department of Health Research, Ministry of Health & Family Welfare, Government of India."
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "disease:lip-and-oral-cancer",
+      "label": "Disease",
+      "name": "LIP AND ORAL CANCER",
+      "document_id": "ICMR_STW_oral-and-lip-cancer_ea5f43a1",
+      "guideline_title": "Oral and Lip Cancer",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_oral-and-lip-cancer_ea5f43a1",
+          "guideline_title": "Oral and Lip Cancer",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "LIP AND ORAL CANCER"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "workflow:lip-and-oral-cancer",
+      "label": "Workflow",
+      "name": "LIP AND ORAL CANCER",
+      "document_id": "ICMR_STW_oral-and-lip-cancer_ea5f43a1",
+      "guideline_title": "Oral and Lip Cancer",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_oral-and-lip-cancer_ea5f43a1",
+          "guideline_title": "Oral and Lip Cancer",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "LIP AND ORAL CANCER"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "section:lip-and-oral-cancer-treatment",
+      "label": "Section",
+      "name": "LIP AND ORAL CANCER — Treatment",
+      "document_id": "ICMR_STW_oral-and-lip-cancer_ea5f43a1",
+      "guideline_title": "Oral and Lip Cancer",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_oral-and-lip-cancer_ea5f43a1",
+          "guideline_title": "Oral and Lip Cancer",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "TREATMENT"
+        }
+      ],
+      "properties": {
+        "section_type": "Treatment"
+      }
+    },
+    {
+      "id": "section:lip-and-oral-cancer-follow-up",
+      "label": "Section",
+      "name": "LIP AND ORAL CANCER — Follow-up",
+      "document_id": "ICMR_STW_oral-and-lip-cancer_ea5f43a1",
+      "guideline_title": "Oral and Lip Cancer",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_oral-and-lip-cancer_ea5f43a1",
+          "guideline_title": "Oral and Lip Cancer",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "FOLLOW UP"
+        }
+      ],
+      "properties": {
+        "section_type": "Follow-up"
+      }
+    },
+    {
+      "id": "clinicalchunk:9f21e46641571464d6baa3ed",
+      "label": "ClinicalChunk",
+      "name": "Standard Treatment Workflow (STW) LIP AND ORAL CANCER ICD-10-C 06.9 • Tobacco • Alcohol • Areca nut • Sharp tooth • Ill-fitting dentures Non healing ulcer/ sore in the mouth especially in a tobacco chewer or smoker Oral premalignant disorders (OPMD): leukoplakia/ erythroplakia/sub mucous fibrosis, lichen planus Neck mass Difficulty in opening mouth Difficulty in protrusion of tongue Pain referred to ear Screening can detect OPMD and invasive cancer early and improve outcome. Treatment of oral cancer is ideally delivered by a multidisciplinary team(MDT) • Clinical examination, +/- examination under anaesthesia (EUA), assess pain, nutritional status, & oro-dental hygiene • USG neck / CT scan head & neck • Evaluate upper aerodigestive tract for second primary • Biopsy from primary site, FNAC from neck node • CBC, LFT, RFT, blood sugar, chest X-ray, ECG • Tobacco cessation for patient and care gi",
+      "document_id": "ICMR_STW_oral-and-lip-cancer_ea5f43a1",
+      "guideline_title": "Oral and Lip Cancer",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_oral-and-lip-cancer_ea5f43a1",
+          "guideline_title": "Oral and Lip Cancer",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Standard Treatment Workﬂow (STW) LIP AND ORAL CANCER ICD-10-C 06.9 • Tobacco • Alcohol • Areca nut • Sharp tooth • Ill-ﬁtting dentures Non healing ulcer/ sore in the mouth especially in a tobacco chewer or smoker Oral premalignant disorders (OPMD): leukoplakia/ erythroplakia/sub mucous ﬁbrosis, lichen planus Neck mass Difﬁculty in opening mouth Difﬁculty in protrusion of tongue Pain referred to ear Screening can detect OPMD and invasive cancer early and improve outcome. Treatment of oral cancer "
+        }
+      ],
+      "properties": {
+        "text": "Standard Treatment Workﬂow (STW) LIP AND ORAL CANCER ICD-10-C 06.9 • Tobacco • Alcohol • Areca nut • Sharp tooth • Ill-ﬁtting dentures Non healing ulcer/ sore in the mouth especially in a tobacco chewer or smoker Oral premalignant disorders (OPMD): leukoplakia/ erythroplakia/sub mucous ﬁbrosis, lichen planus Neck mass Difﬁculty in opening mouth Difﬁculty in protrusion of tongue Pain referred to ear Screening can detect OPMD and invasive cancer early and improve outcome. Treatment of oral cancer is ideally delivered by a multidisciplinary team(MDT) • Clinical examination, +/- examination under anaesthesia (EUA), assess pain, nutritional status, & oro-dental hygiene • USG neck / CT scan head & neck • Evaluate upper aerodigestive tract for second primary • Biopsy from primary site, FNAC from neck node • CBC, LFT, RFT, blood sugar, chest X-ray, ECG • Tobacco cessation for patient and care gi",
+        "status": "extracted"
+      }
+    },
+    {
+      "id": "clinicalchunk:c4139f020e17c1e9da2e8006",
+      "label": "ClinicalChunk",
+      "name": "vers • Pure tone audiometry (PTA) • Speech and swallowing assessment • Define clinical and radiological staging, goals of treatment EVALUATION PREVENT ORAL CANCER BY TOBACCO CONTROL This STW has been prepared by national experts of India with feasibility considerations for various levels of healthcare system in the country. These broad guidelines are advisory, and are based on expert opinions and available scientific evidence. There may be variations in the management of an individual patient based on his/her specific condition, as decided by the treating physician. There will be no indemnity for direct or indirect consequences. Kindly visit the website of DHR for more information: (stw.icmr.org.in) for more information. ©Department of Health Research, Ministry of Health & Family Welfare, Government of India. TREATMENT FOLLOW UP ABBREVIATIONS Follow up: 3 monthly for the first 3 years, 6 mon",
+      "document_id": "ICMR_STW_oral-and-lip-cancer_ea5f43a1",
+      "guideline_title": "Oral and Lip Cancer",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_oral-and-lip-cancer_ea5f43a1",
+          "guideline_title": "Oral and Lip Cancer",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "vers • Pure tone audiometry (PTA) • Speech and swallowing assessment • Deﬁne clinical and radiological staging, goals of treatment EVALUATION PREVENT ORAL CANCER BY TOBACCO CONTROL This STW has been prepared by national experts of India with feasibility considerations for various levels of healthcare system in the country. These broad guidelines are advisory, and are based on expert opinions and available scientiﬁc evidence. There may be variations in the management of an individual patient base"
+        }
+      ],
+      "properties": {
+        "text": "vers • Pure tone audiometry (PTA) • Speech and swallowing assessment • Deﬁne clinical and radiological staging, goals of treatment EVALUATION PREVENT ORAL CANCER BY TOBACCO CONTROL This STW has been prepared by national experts of India with feasibility considerations for various levels of healthcare system in the country. These broad guidelines are advisory, and are based on expert opinions and available scientiﬁc evidence. There may be variations in the management of an individual patient based on his/her speciﬁc condition, as decided by the treating physician. There will be no indemnity for direct or indirect consequences. Kindly visit the website of DHR for more information: (stw.icmr.org.in) for more information. ©Department of Health Research, Ministry of Health & Family Welfare, Government of India. TREATMENT FOLLOW UP ABBREVIATIONS Follow up: 3 monthly for the ﬁrst 3 years, 6 mon",
+        "status": "extracted"
+      }
+    },
+    {
+      "id": "clinicalchunk:6d3680fb3e7a8020d70bc0ad",
+      "label": "ClinicalChunk",
+      "name": "thly for years 4 & 5 and annually thereafter with clinical examination at every visit, evaluation of symptoms as they present and endoscopy of the upper aerodigestive tract annually T4B N3 (TONGUE AND BUCCAL CANCERS WITH SKULL BASE/ INTERNAL CAROTID ARTERY INVOLVEMENT T1 T2, N0 CANCER OPTIONS WITH CURATIVE INTENT Initial surgery preferred (wide excision with 1 cm margins & supra-omohyoid neck dissection (Level I – III) with reconstruction OR Radical radiation therapy OPTIONS WITH CURATIVE INTENT Initial surgery: wide excision with 1 cm margins + comprehensive neck dissection and reconstruction OR Chemoradiation OR Neo-adjuvant CT followed by surgery INDICATIONS FOR ADJUVANT RT Close margin, positive node(s), or presence of any two of following: LVI, PNI, high grade INDICATIONS FOR ADJUVANT CT-RT: Metastatic nodes with extracapsular extension, involved margins AIM OF TREATMENT IS PALLIATI",
+      "document_id": "ICMR_STW_oral-and-lip-cancer_ea5f43a1",
+      "guideline_title": "Oral and Lip Cancer",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_oral-and-lip-cancer_ea5f43a1",
+          "guideline_title": "Oral and Lip Cancer",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "thly for years 4 & 5 and annually thereafter with clinical examination at every visit, evaluation of symptoms as they present and endoscopy of the upper aerodigestive tract annually T4B N3 (TONGUE AND BUCCAL CANCERS WITH SKULL BASE/ INTERNAL CAROTID ARTERY INVOLVEMENT T1 T2, N0 CANCER OPTIONS WITH CURATIVE INTENT Initial surgery preferred (wide excision with 1 cm margins & supra-omohyoid neck dissection (Level I – III) with reconstruction OR Radical radiation therapy OPTIONS WITH CURATIVE INTENT"
+        }
+      ],
+      "properties": {
+        "text": "thly for years 4 & 5 and annually thereafter with clinical examination at every visit, evaluation of symptoms as they present and endoscopy of the upper aerodigestive tract annually T4B N3 (TONGUE AND BUCCAL CANCERS WITH SKULL BASE/ INTERNAL CAROTID ARTERY INVOLVEMENT T1 T2, N0 CANCER OPTIONS WITH CURATIVE INTENT Initial surgery preferred (wide excision with 1 cm margins & supra-omohyoid neck dissection (Level I – III) with reconstruction OR Radical radiation therapy OPTIONS WITH CURATIVE INTENT Initial surgery: wide excision with 1 cm margins + comprehensive neck dissection and reconstruction OR Chemoradiation OR Neo-adjuvant CT followed by surgery INDICATIONS FOR ADJUVANT RT Close margin, positive node(s), or presence of any two of following: LVI, PNI, high grade INDICATIONS FOR ADJUVANT CT-RT: Metastatic nodes with extracapsular extension, involved margins AIM OF TREATMENT IS PALLIATI",
+        "status": "extracted"
+      }
+    },
+    {
+      "id": "clinicalchunk:1de3c3a12a054458c5593f27",
+      "label": "ClinicalChunk",
+      "name": "ON ب Palliative chemotherapy ب RT ب Immunotherapy ب Best supportive care T3 T4A, N0 N1 N2 Large SCC lower Lip Intraoperative image following tumor excision Postoperative results following reconstruction To identify recurrences and second primary cancers Treatment of common side effects - xerostomia, speech and swallowing issues, nutrition and physical rehabilitation, dental care should be looked after by the members of multidisciplinary team Emphasize tobacco cessation for patients  Set a quit date, tell your family  Remove tobacco / cigarettes from your home, car, and work • Tobacco withdrawal symptoms:  Trouble sleeping  Feeling irritable, anxious, or restless  Getting frustrated or angry  Having trouble thinking clearly • Counsellor’s help is available to deal with the cravings and triggers • Can combine nicotine replacement with or ± bupropion THE DRUG OF CHOICE FOR CONCURRENT",
+      "document_id": "ICMR_STW_oral-and-lip-cancer_ea5f43a1",
+      "guideline_title": "Oral and Lip Cancer",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_oral-and-lip-cancer_ea5f43a1",
+          "guideline_title": "Oral and Lip Cancer",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "ON ب Palliative chemotherapy ب RT ب Immunotherapy ب Best supportive care T3 T4A, N0 N1 N2 Large SCC lower Lip Intraoperative image following tumor excision Postoperative results following reconstruction To identify recurrences and second primary cancers Treatment of common side effects - xerostomia, speech and swallowing issues, nutrition and physical rehabilitation, dental care should be looked after by the members of multidisciplinary team Emphasize tobacco cessation for patients  Set a quit "
+        }
+      ],
+      "properties": {
+        "text": "ON ب Palliative chemotherapy ب RT ب Immunotherapy ب Best supportive care T3 T4A, N0 N1 N2 Large SCC lower Lip Intraoperative image following tumor excision Postoperative results following reconstruction To identify recurrences and second primary cancers Treatment of common side effects - xerostomia, speech and swallowing issues, nutrition and physical rehabilitation, dental care should be looked after by the members of multidisciplinary team Emphasize tobacco cessation for patients  Set a quit date, tell your family  Remove tobacco / cigarettes from your home, car, and work • Tobacco withdrawal symptoms:  Trouble sleeping  Feeling irritable, anxious, or restless  Getting frustrated or angry  Having trouble thinking clearly • Counsellor’s help is available to deal with the cravings and triggers • Can combine nicotine replacement with or ± bupropion THE DRUG OF CHOICE FOR CONCURRENT",
+        "status": "extracted"
+      }
+    },
+    {
+      "id": "clinicalchunk:57990730e5e3997ff366ffcc",
+      "label": "ClinicalChunk",
+      "name": "CHEMOTHERAPY IS CISPLATIN Adjuvant radiation The minimum post-operative radiation dose is 60 Gy/ 6 weeks/ 30# or equivalent to the primary and nodal areas using conventional treatment planning, 3DCRT or IMRT Radical radiation 66-70 Gy is delivered using conventional planning / 3DCRT/IMRT through a telecobalt machine or a LINAC at 1.8 to 2 Gy per fraction over 7-8 weeks (or a biologically equivalent dose) with adequate margins all around the lesion and including level I, II and III nodes CBC: Complete blood count CT: Chemotherapy EUA: Examination under anaesthesia FNAC: Fine needle aspiration cytology IMRT: Intensity-modulated radiation therapy LFT: Liver function tests LVI: Lymphovascular invasion MDT: Multidisciplinary team OPMD: Oculopharyngeal muscular dystrophy PNI: Perineural invasion PTA: Pure tone audiometry RFT: Renal function tests RT: Radiotherapy USG: Ultrasound sonography tes",
+      "document_id": "ICMR_STW_oral-and-lip-cancer_ea5f43a1",
+      "guideline_title": "Oral and Lip Cancer",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_oral-and-lip-cancer_ea5f43a1",
+          "guideline_title": "Oral and Lip Cancer",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "CHEMOTHERAPY IS CISPLATIN Adjuvant radiation The minimum post-operative radiation dose is 60 Gy/ 6 weeks/ 30# or equivalent to the primary and nodal areas using conventional treatment planning, 3DCRT or IMRT Radical radiation 66-70 Gy is delivered using conventional planning / 3DCRT/IMRT through a telecobalt machine or a LINAC at 1.8 to 2 Gy per fraction over 7-8 weeks (or a biologically equivalent dose) with adequate margins all around the lesion and including level I, II and III nodes CBC: Com"
+        }
+      ],
+      "properties": {
+        "text": "CHEMOTHERAPY IS CISPLATIN Adjuvant radiation The minimum post-operative radiation dose is 60 Gy/ 6 weeks/ 30# or equivalent to the primary and nodal areas using conventional treatment planning, 3DCRT or IMRT Radical radiation 66-70 Gy is delivered using conventional planning / 3DCRT/IMRT through a telecobalt machine or a LINAC at 1.8 to 2 Gy per fraction over 7-8 weeks (or a biologically equivalent dose) with adequate margins all around the lesion and including level I, II and III nodes CBC: Complete blood count CT: Chemotherapy EUA: Examination under anaesthesia FNAC: Fine needle aspiration cytology IMRT: Intensity-modulated radiation therapy LFT: Liver function tests LVI: Lymphovascular invasion MDT: Multidisciplinary team OPMD: Oculopharyngeal muscular dystrophy PNI: Perineural invasion PTA: Pure tone audiometry RFT: Renal function tests RT: Radiotherapy USG: Ultrasound sonography tes",
+        "status": "extracted"
+      }
+    },
+    {
+      "id": "clinicalchunk:665ff69af91a70564c040e48",
+      "label": "ClinicalChunk",
+      "name": "t July/ 2020 Department of Health Research Ministry of Health and Family Welfare, Government of India",
+      "document_id": "ICMR_STW_oral-and-lip-cancer_ea5f43a1",
+      "guideline_title": "Oral and Lip Cancer",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_oral-and-lip-cancer_ea5f43a1",
+          "guideline_title": "Oral and Lip Cancer",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "t July/ 2020 Department of Health Research Ministry of Health and Family Welfare, Government of India"
+        }
+      ],
+      "properties": {
+        "text": "t July/ 2020 Department of Health Research Ministry of Health and Family Welfare, Government of India",
+        "status": "extracted"
+      }
+    },
+    {
+      "id": "diagnostictest:computed-tomography",
+      "label": "DiagnosticTest",
+      "name": "computed tomography",
+      "document_id": "ICMR_STW_oral-and-lip-cancer_ea5f43a1",
+      "guideline_title": "Oral and Lip Cancer",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_oral-and-lip-cancer_ea5f43a1",
+          "guideline_title": "Oral and Lip Cancer",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "USG neck / CT scan head & neck"
+        },
+        {
+          "document_id": "ICMR_STW_oral-and-lip-cancer_ea5f43a1",
+          "guideline_title": "Oral and Lip Cancer",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Neo-adjuvant CT followed by surgery"
+        },
+        {
+          "document_id": "ICMR_STW_oral-and-lip-cancer_ea5f43a1",
+          "guideline_title": "Oral and Lip Cancer",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "CT: Chemotherapy"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "diagnostictest:biopsy",
+      "label": "DiagnosticTest",
+      "name": "biopsy",
+      "document_id": "ICMR_STW_oral-and-lip-cancer_ea5f43a1",
+      "guideline_title": "Oral and Lip Cancer",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_oral-and-lip-cancer_ea5f43a1",
+          "guideline_title": "Oral and Lip Cancer",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Biopsy from primary site, FNAC from"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "diagnostictest:chest-x-ray",
+      "label": "DiagnosticTest",
+      "name": "chest x-ray",
+      "document_id": "ICMR_STW_oral-and-lip-cancer_ea5f43a1",
+      "guideline_title": "Oral and Lip Cancer",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_oral-and-lip-cancer_ea5f43a1",
+          "guideline_title": "Oral and Lip Cancer",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "CBC, LFT, RFT, blood sugar, chest X-ray,"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "diagnostictest:complete-blood-count",
+      "label": "DiagnosticTest",
+      "name": "complete blood count",
+      "document_id": "ICMR_STW_oral-and-lip-cancer_ea5f43a1",
+      "guideline_title": "Oral and Lip Cancer",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_oral-and-lip-cancer_ea5f43a1",
+          "guideline_title": "Oral and Lip Cancer",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "CBC, LFT, RFT, blood sugar, chest X-ray,"
+        },
+        {
+          "document_id": "ICMR_STW_oral-and-lip-cancer_ea5f43a1",
+          "guideline_title": "Oral and Lip Cancer",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "CBC: Complete blood count"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "diagnostictest:blood-glucose",
+      "label": "DiagnosticTest",
+      "name": "blood glucose",
+      "document_id": "ICMR_STW_oral-and-lip-cancer_ea5f43a1",
+      "guideline_title": "Oral and Lip Cancer",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_oral-and-lip-cancer_ea5f43a1",
+          "guideline_title": "Oral and Lip Cancer",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "CBC, LFT, RFT, blood sugar, chest X-ray,"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "diagnostictest:liver-function-test",
+      "label": "DiagnosticTest",
+      "name": "liver function test",
+      "document_id": "ICMR_STW_oral-and-lip-cancer_ea5f43a1",
+      "guideline_title": "Oral and Lip Cancer",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_oral-and-lip-cancer_ea5f43a1",
+          "guideline_title": "Oral and Lip Cancer",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "CBC, LFT, RFT, blood sugar, chest X-ray,"
+        },
+        {
+          "document_id": "ICMR_STW_oral-and-lip-cancer_ea5f43a1",
+          "guideline_title": "Oral and Lip Cancer",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "LFT: Liver function tests"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "diagnostictest:renal-function-test",
+      "label": "DiagnosticTest",
+      "name": "renal function test",
+      "document_id": "ICMR_STW_oral-and-lip-cancer_ea5f43a1",
+      "guideline_title": "Oral and Lip Cancer",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_oral-and-lip-cancer_ea5f43a1",
+          "guideline_title": "Oral and Lip Cancer",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "CBC, LFT, RFT, blood sugar, chest X-ray,"
+        },
+        {
+          "document_id": "ICMR_STW_oral-and-lip-cancer_ea5f43a1",
+          "guideline_title": "Oral and Lip Cancer",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "RFT: Renal function tests"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "diagnostictest:electrocardiogram",
+      "label": "DiagnosticTest",
+      "name": "electrocardiogram",
+      "document_id": "ICMR_STW_oral-and-lip-cancer_ea5f43a1",
+      "guideline_title": "Oral and Lip Cancer",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_oral-and-lip-cancer_ea5f43a1",
+          "guideline_title": "Oral and Lip Cancer",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "ECG"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "treatment:supportive-care",
+      "label": "Treatment",
+      "name": "supportive care",
+      "document_id": "ICMR_STW_oral-and-lip-cancer_ea5f43a1",
+      "guideline_title": "Oral and Lip Cancer",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_oral-and-lip-cancer_ea5f43a1",
+          "guideline_title": "Oral and Lip Cancer",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "ب Best supportive care"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "diagnostictest:ultrasonography",
+      "label": "DiagnosticTest",
+      "name": "ultrasonography",
+      "document_id": "ICMR_STW_oral-and-lip-cancer_ea5f43a1",
+      "guideline_title": "Oral and Lip Cancer",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_oral-and-lip-cancer_ea5f43a1",
+          "guideline_title": "Oral and Lip Cancer",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "USG: Ultrasound sonography test"
+        }
+      ],
+      "properties": {}
+    }
+  ],
+  "relationships": [
+    {
+      "id": "477fe3c849d7b08b6762abfe20f6ef7502fe3a1835c7002a51590bd74e74b750",
+      "type": "PUBLISHED_BY",
+      "source_id": "guideline:oral-and-lip-cancer",
+      "source_label": "Guideline",
+      "target_id": "organization:department-of-health-research",
+      "target_label": "Organization",
+      "document_id": "ICMR_STW_oral-and-lip-cancer_ea5f43a1",
+      "guideline_title": "Oral and Lip Cancer",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_oral-and-lip-cancer_ea5f43a1",
+        "guideline_title": "Oral and Lip Cancer",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "©Department of Health Research, Ministry of Health & Family Welfare, Government of India."
+      },
+      "source_text": "©Department of Health Research, Ministry of Health & Family Welfare, Government of India."
+    },
+    {
+      "id": "add73c531e9a8ae0bcaf731d05fa71c4ff2c3db85a87a1373ede3ad20b3a9497",
+      "type": "PART_OF_GUIDELINE",
+      "source_id": "workflow:lip-and-oral-cancer",
+      "source_label": "Workflow",
+      "target_id": "guideline:oral-and-lip-cancer",
+      "target_label": "Guideline",
+      "document_id": "ICMR_STW_oral-and-lip-cancer_ea5f43a1",
+      "guideline_title": "Oral and Lip Cancer",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_oral-and-lip-cancer_ea5f43a1",
+        "guideline_title": "Oral and Lip Cancer",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "LIP AND ORAL CANCER"
+      },
+      "source_text": "LIP AND ORAL CANCER"
+    },
+    {
+      "id": "af0c446e6f7d56823990f7cfa44a770f1c4e1e78958e329c82188077ecfe47b6",
+      "type": "MENTIONS",
+      "source_id": "workflow:lip-and-oral-cancer",
+      "source_label": "Workflow",
+      "target_id": "disease:lip-and-oral-cancer",
+      "target_label": "Disease",
+      "document_id": "ICMR_STW_oral-and-lip-cancer_ea5f43a1",
+      "guideline_title": "Oral and Lip Cancer",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_oral-and-lip-cancer_ea5f43a1",
+        "guideline_title": "Oral and Lip Cancer",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "LIP AND ORAL CANCER"
+      },
+      "source_text": "LIP AND ORAL CANCER"
+    },
+    {
+      "id": "d88f59e87da5798d1cfc64fa0e17b1d58829dcc92c28e1324fa6030093251388",
+      "type": "HAS_SECTION",
+      "source_id": "workflow:lip-and-oral-cancer",
+      "source_label": "Workflow",
+      "target_id": "section:lip-and-oral-cancer-treatment",
+      "target_label": "Section",
+      "document_id": "ICMR_STW_oral-and-lip-cancer_ea5f43a1",
+      "guideline_title": "Oral and Lip Cancer",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_oral-and-lip-cancer_ea5f43a1",
+        "guideline_title": "Oral and Lip Cancer",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "TREATMENT"
+      },
+      "source_text": "TREATMENT"
+    },
+    {
+      "id": "120bd100e3b989632c1513923a422df469251287b6d6ee207451f3ba8100ee26",
+      "type": "HAS_SECTION",
+      "source_id": "workflow:lip-and-oral-cancer",
+      "source_label": "Workflow",
+      "target_id": "section:lip-and-oral-cancer-follow-up",
+      "target_label": "Section",
+      "document_id": "ICMR_STW_oral-and-lip-cancer_ea5f43a1",
+      "guideline_title": "Oral and Lip Cancer",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_oral-and-lip-cancer_ea5f43a1",
+        "guideline_title": "Oral and Lip Cancer",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "FOLLOW UP"
+      },
+      "source_text": "FOLLOW UP"
+    },
+    {
+      "id": "c6f76e05d20ae273c25ea93bd1fd95e6fce3873e8165a5eb8fa4643b25ca39be",
+      "type": "HAS_CHUNK",
+      "source_id": "workflow:lip-and-oral-cancer",
+      "source_label": "Workflow",
+      "target_id": "clinicalchunk:9f21e46641571464d6baa3ed",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_oral-and-lip-cancer_ea5f43a1",
+      "guideline_title": "Oral and Lip Cancer",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_oral-and-lip-cancer_ea5f43a1",
+        "guideline_title": "Oral and Lip Cancer",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Standard Treatment Workﬂow (STW) LIP AND ORAL CANCER ICD-10-C 06.9 • Tobacco • Alcohol • Areca nut • Sharp tooth • Ill-ﬁtting dentures Non healing ulcer/ sore in the mouth especially in a tobacco chewer or smoker Oral premalignant disorders (OPMD): leukoplakia/ erythroplakia/sub mucous ﬁbrosis, lichen planus Neck mass Difﬁculty in opening mouth Difﬁculty in protrusion of tongue Pain referred to ear Screening can detect OPMD and invasive cancer early and improve outcome. Treatment of oral cancer "
+      },
+      "source_text": "Standard Treatment Workﬂow (STW) LIP AND ORAL CANCER ICD-10-C 06.9 • Tobacco • Alcohol • Areca nut • Sharp tooth • Ill-ﬁtting dentures Non healing ulcer/ sore in the mouth especially in a tobacco chewer or smoker Oral premalignant disorders (OPMD): leukoplakia/ erythroplakia/sub mucous ﬁbrosis, lichen planus Neck mass Difﬁculty in opening mouth Difﬁculty in protrusion of tongue Pain referred to ear Screening can detect OPMD and invasive cancer early and improve outcome. Treatment of oral cancer "
+    },
+    {
+      "id": "a3a19d3274ec04d4e67028e533e5b5fe5b26de1f979aa84e81483a4b1932ea97",
+      "type": "HAS_CHUNK",
+      "source_id": "workflow:lip-and-oral-cancer",
+      "source_label": "Workflow",
+      "target_id": "clinicalchunk:c4139f020e17c1e9da2e8006",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_oral-and-lip-cancer_ea5f43a1",
+      "guideline_title": "Oral and Lip Cancer",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_oral-and-lip-cancer_ea5f43a1",
+        "guideline_title": "Oral and Lip Cancer",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "vers • Pure tone audiometry (PTA) • Speech and swallowing assessment • Deﬁne clinical and radiological staging, goals of treatment EVALUATION PREVENT ORAL CANCER BY TOBACCO CONTROL This STW has been prepared by national experts of India with feasibility considerations for various levels of healthcare system in the country. These broad guidelines are advisory, and are based on expert opinions and available scientiﬁc evidence. There may be variations in the management of an individual patient base"
+      },
+      "source_text": "vers • Pure tone audiometry (PTA) • Speech and swallowing assessment • Deﬁne clinical and radiological staging, goals of treatment EVALUATION PREVENT ORAL CANCER BY TOBACCO CONTROL This STW has been prepared by national experts of India with feasibility considerations for various levels of healthcare system in the country. These broad guidelines are advisory, and are based on expert opinions and available scientiﬁc evidence. There may be variations in the management of an individual patient base"
+    },
+    {
+      "id": "9d560de819e10e848829311ec152e7ba945f4536973980452586fce97830c34d",
+      "type": "HAS_CHUNK",
+      "source_id": "section:lip-and-oral-cancer-treatment",
+      "source_label": "Section",
+      "target_id": "clinicalchunk:c4139f020e17c1e9da2e8006",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_oral-and-lip-cancer_ea5f43a1",
+      "guideline_title": "Oral and Lip Cancer",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_oral-and-lip-cancer_ea5f43a1",
+        "guideline_title": "Oral and Lip Cancer",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "vers • Pure tone audiometry (PTA) • Speech and swallowing assessment • Deﬁne clinical and radiological staging, goals of treatment EVALUATION PREVENT ORAL CANCER BY TOBACCO CONTROL This STW has been prepared by national experts of India with feasibility considerations for various levels of healthcare system in the country. These broad guidelines are advisory, and are based on expert opinions and available scientiﬁc evidence. There may be variations in the management of an individual patient base"
+      },
+      "source_text": "vers • Pure tone audiometry (PTA) • Speech and swallowing assessment • Deﬁne clinical and radiological staging, goals of treatment EVALUATION PREVENT ORAL CANCER BY TOBACCO CONTROL This STW has been prepared by national experts of India with feasibility considerations for various levels of healthcare system in the country. These broad guidelines are advisory, and are based on expert opinions and available scientiﬁc evidence. There may be variations in the management of an individual patient base"
+    },
+    {
+      "id": "852f807995545e6a65fb2a1a576789d9caa9d0ccadf9412207a468632ebe170a",
+      "type": "HAS_CHUNK",
+      "source_id": "section:lip-and-oral-cancer-follow-up",
+      "source_label": "Section",
+      "target_id": "clinicalchunk:c4139f020e17c1e9da2e8006",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_oral-and-lip-cancer_ea5f43a1",
+      "guideline_title": "Oral and Lip Cancer",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_oral-and-lip-cancer_ea5f43a1",
+        "guideline_title": "Oral and Lip Cancer",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "vers • Pure tone audiometry (PTA) • Speech and swallowing assessment • Deﬁne clinical and radiological staging, goals of treatment EVALUATION PREVENT ORAL CANCER BY TOBACCO CONTROL This STW has been prepared by national experts of India with feasibility considerations for various levels of healthcare system in the country. These broad guidelines are advisory, and are based on expert opinions and available scientiﬁc evidence. There may be variations in the management of an individual patient base"
+      },
+      "source_text": "vers • Pure tone audiometry (PTA) • Speech and swallowing assessment • Deﬁne clinical and radiological staging, goals of treatment EVALUATION PREVENT ORAL CANCER BY TOBACCO CONTROL This STW has been prepared by national experts of India with feasibility considerations for various levels of healthcare system in the country. These broad guidelines are advisory, and are based on expert opinions and available scientiﬁc evidence. There may be variations in the management of an individual patient base"
+    },
+    {
+      "id": "97447c484cfedd25e78dd26a5f12e6a92db8c51e4cef42d1add288e18caca555",
+      "type": "HAS_CHUNK",
+      "source_id": "section:lip-and-oral-cancer-follow-up",
+      "source_label": "Section",
+      "target_id": "clinicalchunk:6d3680fb3e7a8020d70bc0ad",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_oral-and-lip-cancer_ea5f43a1",
+      "guideline_title": "Oral and Lip Cancer",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_oral-and-lip-cancer_ea5f43a1",
+        "guideline_title": "Oral and Lip Cancer",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "thly for years 4 & 5 and annually thereafter with clinical examination at every visit, evaluation of symptoms as they present and endoscopy of the upper aerodigestive tract annually T4B N3 (TONGUE AND BUCCAL CANCERS WITH SKULL BASE/ INTERNAL CAROTID ARTERY INVOLVEMENT T1 T2, N0 CANCER OPTIONS WITH CURATIVE INTENT Initial surgery preferred (wide excision with 1 cm margins & supra-omohyoid neck dissection (Level I – III) with reconstruction OR Radical radiation therapy OPTIONS WITH CURATIVE INTENT"
+      },
+      "source_text": "thly for years 4 & 5 and annually thereafter with clinical examination at every visit, evaluation of symptoms as they present and endoscopy of the upper aerodigestive tract annually T4B N3 (TONGUE AND BUCCAL CANCERS WITH SKULL BASE/ INTERNAL CAROTID ARTERY INVOLVEMENT T1 T2, N0 CANCER OPTIONS WITH CURATIVE INTENT Initial surgery preferred (wide excision with 1 cm margins & supra-omohyoid neck dissection (Level I – III) with reconstruction OR Radical radiation therapy OPTIONS WITH CURATIVE INTENT"
+    },
+    {
+      "id": "c5618c027322d13d528a1781d00718bdb7d6a2ccb44c9be0dafc3ff4502315f0",
+      "type": "HAS_CHUNK",
+      "source_id": "section:lip-and-oral-cancer-follow-up",
+      "source_label": "Section",
+      "target_id": "clinicalchunk:1de3c3a12a054458c5593f27",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_oral-and-lip-cancer_ea5f43a1",
+      "guideline_title": "Oral and Lip Cancer",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_oral-and-lip-cancer_ea5f43a1",
+        "guideline_title": "Oral and Lip Cancer",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "ON ب Palliative chemotherapy ب RT ب Immunotherapy ب Best supportive care T3 T4A, N0 N1 N2 Large SCC lower Lip Intraoperative image following tumor excision Postoperative results following reconstruction To identify recurrences and second primary cancers Treatment of common side effects - xerostomia, speech and swallowing issues, nutrition and physical rehabilitation, dental care should be looked after by the members of multidisciplinary team Emphasize tobacco cessation for patients  Set a quit "
+      },
+      "source_text": "ON ب Palliative chemotherapy ب RT ب Immunotherapy ب Best supportive care T3 T4A, N0 N1 N2 Large SCC lower Lip Intraoperative image following tumor excision Postoperative results following reconstruction To identify recurrences and second primary cancers Treatment of common side effects - xerostomia, speech and swallowing issues, nutrition and physical rehabilitation, dental care should be looked after by the members of multidisciplinary team Emphasize tobacco cessation for patients  Set a quit "
+    },
+    {
+      "id": "eeec175fdeb8daf8192b1d469f34561e72dc32675a5ba4916cb632704c46509d",
+      "type": "HAS_CHUNK",
+      "source_id": "section:lip-and-oral-cancer-follow-up",
+      "source_label": "Section",
+      "target_id": "clinicalchunk:57990730e5e3997ff366ffcc",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_oral-and-lip-cancer_ea5f43a1",
+      "guideline_title": "Oral and Lip Cancer",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_oral-and-lip-cancer_ea5f43a1",
+        "guideline_title": "Oral and Lip Cancer",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "CHEMOTHERAPY IS CISPLATIN Adjuvant radiation The minimum post-operative radiation dose is 60 Gy/ 6 weeks/ 30# or equivalent to the primary and nodal areas using conventional treatment planning, 3DCRT or IMRT Radical radiation 66-70 Gy is delivered using conventional planning / 3DCRT/IMRT through a telecobalt machine or a LINAC at 1.8 to 2 Gy per fraction over 7-8 weeks (or a biologically equivalent dose) with adequate margins all around the lesion and including level I, II and III nodes CBC: Com"
+      },
+      "source_text": "CHEMOTHERAPY IS CISPLATIN Adjuvant radiation The minimum post-operative radiation dose is 60 Gy/ 6 weeks/ 30# or equivalent to the primary and nodal areas using conventional treatment planning, 3DCRT or IMRT Radical radiation 66-70 Gy is delivered using conventional planning / 3DCRT/IMRT through a telecobalt machine or a LINAC at 1.8 to 2 Gy per fraction over 7-8 weeks (or a biologically equivalent dose) with adequate margins all around the lesion and including level I, II and III nodes CBC: Com"
+    },
+    {
+      "id": "46228118b756be5bcfd96b555040b2149ceda6cd065d9ede72fb01aac699d8e3",
+      "type": "HAS_CHUNK",
+      "source_id": "section:lip-and-oral-cancer-follow-up",
+      "source_label": "Section",
+      "target_id": "clinicalchunk:665ff69af91a70564c040e48",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_oral-and-lip-cancer_ea5f43a1",
+      "guideline_title": "Oral and Lip Cancer",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_oral-and-lip-cancer_ea5f43a1",
+        "guideline_title": "Oral and Lip Cancer",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "t July/ 2020 Department of Health Research Ministry of Health and Family Welfare, Government of India"
+      },
+      "source_text": "t July/ 2020 Department of Health Research Ministry of Health and Family Welfare, Government of India"
+    },
+    {
+      "id": "2d0ae268418c1f3855970bbc2adfaa1790f6ea3410d6a5560ddf229bb073b23e",
+      "type": "SUPPORTED_BY",
+      "source_id": "diagnostictest:computed-tomography",
+      "source_label": "DiagnosticTest",
+      "target_id": "clinicalchunk:9f21e46641571464d6baa3ed",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_oral-and-lip-cancer_ea5f43a1",
+      "guideline_title": "Oral and Lip Cancer",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_oral-and-lip-cancer_ea5f43a1",
+        "guideline_title": "Oral and Lip Cancer",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "USG neck / CT scan head & neck"
+      },
+      "source_text": "USG neck / CT scan head & neck"
+    },
+    {
+      "id": "212b6e1db290897246a8513c454e26befdd44b6546c183a6227dc6373191de7f",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:9f21e46641571464d6baa3ed",
+      "source_label": "ClinicalChunk",
+      "target_id": "diagnostictest:computed-tomography",
+      "target_label": "DiagnosticTest",
+      "document_id": "ICMR_STW_oral-and-lip-cancer_ea5f43a1",
+      "guideline_title": "Oral and Lip Cancer",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_oral-and-lip-cancer_ea5f43a1",
+        "guideline_title": "Oral and Lip Cancer",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "USG neck / CT scan head & neck"
+      },
+      "source_text": "USG neck / CT scan head & neck"
+    },
+    {
+      "id": "91e1aa8e7ef709a5f5026b8515c3031b2c131ddf6bd94ef1887366181140d2a4",
+      "type": "REQUIRES_TEST",
+      "source_id": "disease:lip-and-oral-cancer",
+      "source_label": "Disease",
+      "target_id": "diagnostictest:computed-tomography",
+      "target_label": "DiagnosticTest",
+      "document_id": "ICMR_STW_oral-and-lip-cancer_ea5f43a1",
+      "guideline_title": "Oral and Lip Cancer",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_oral-and-lip-cancer_ea5f43a1",
+        "guideline_title": "Oral and Lip Cancer",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "USG neck / CT scan head & neck"
+      },
+      "source_text": "USG neck / CT scan head & neck"
+    },
+    {
+      "id": "5a4882a93e9555f53024a2edaed60776ddea3e4a6fa7b0f03fe5f9311784477e",
+      "type": "SUPPORTED_BY",
+      "source_id": "diagnostictest:biopsy",
+      "source_label": "DiagnosticTest",
+      "target_id": "clinicalchunk:9f21e46641571464d6baa3ed",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_oral-and-lip-cancer_ea5f43a1",
+      "guideline_title": "Oral and Lip Cancer",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_oral-and-lip-cancer_ea5f43a1",
+        "guideline_title": "Oral and Lip Cancer",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Biopsy from primary site, FNAC from"
+      },
+      "source_text": "Biopsy from primary site, FNAC from"
+    },
+    {
+      "id": "48388b6e3a4bb292f1b5ef81ead5d7872224198fc7cc99304ad30d1ea3428b34",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:9f21e46641571464d6baa3ed",
+      "source_label": "ClinicalChunk",
+      "target_id": "diagnostictest:biopsy",
+      "target_label": "DiagnosticTest",
+      "document_id": "ICMR_STW_oral-and-lip-cancer_ea5f43a1",
+      "guideline_title": "Oral and Lip Cancer",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_oral-and-lip-cancer_ea5f43a1",
+        "guideline_title": "Oral and Lip Cancer",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Biopsy from primary site, FNAC from"
+      },
+      "source_text": "Biopsy from primary site, FNAC from"
+    },
+    {
+      "id": "bbf4a5c95f740e9b87dd658040ce261324a31988f1d46381915dc644d9bf8618",
+      "type": "REQUIRES_TEST",
+      "source_id": "disease:lip-and-oral-cancer",
+      "source_label": "Disease",
+      "target_id": "diagnostictest:biopsy",
+      "target_label": "DiagnosticTest",
+      "document_id": "ICMR_STW_oral-and-lip-cancer_ea5f43a1",
+      "guideline_title": "Oral and Lip Cancer",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_oral-and-lip-cancer_ea5f43a1",
+        "guideline_title": "Oral and Lip Cancer",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Biopsy from primary site, FNAC from"
+      },
+      "source_text": "Biopsy from primary site, FNAC from"
+    },
+    {
+      "id": "c8c7bba5016a102ddf375753b6252cf5016790a5a2d376166adc7f54f0977380",
+      "type": "SUPPORTED_BY",
+      "source_id": "diagnostictest:chest-x-ray",
+      "source_label": "DiagnosticTest",
+      "target_id": "clinicalchunk:9f21e46641571464d6baa3ed",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_oral-and-lip-cancer_ea5f43a1",
+      "guideline_title": "Oral and Lip Cancer",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_oral-and-lip-cancer_ea5f43a1",
+        "guideline_title": "Oral and Lip Cancer",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "CBC, LFT, RFT, blood sugar, chest X-ray,"
+      },
+      "source_text": "CBC, LFT, RFT, blood sugar, chest X-ray,"
+    },
+    {
+      "id": "c55032319239e264df42fd37375aa36807e6ddb0626a655edc1105f6b773a116",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:9f21e46641571464d6baa3ed",
+      "source_label": "ClinicalChunk",
+      "target_id": "diagnostictest:chest-x-ray",
+      "target_label": "DiagnosticTest",
+      "document_id": "ICMR_STW_oral-and-lip-cancer_ea5f43a1",
+      "guideline_title": "Oral and Lip Cancer",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_oral-and-lip-cancer_ea5f43a1",
+        "guideline_title": "Oral and Lip Cancer",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "CBC, LFT, RFT, blood sugar, chest X-ray,"
+      },
+      "source_text": "CBC, LFT, RFT, blood sugar, chest X-ray,"
+    },
+    {
+      "id": "070fe1a534abec8cfa04bc1a6ae3cc592e4b785dd589aa574fd494b684b5e1dd",
+      "type": "REQUIRES_TEST",
+      "source_id": "disease:lip-and-oral-cancer",
+      "source_label": "Disease",
+      "target_id": "diagnostictest:chest-x-ray",
+      "target_label": "DiagnosticTest",
+      "document_id": "ICMR_STW_oral-and-lip-cancer_ea5f43a1",
+      "guideline_title": "Oral and Lip Cancer",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_oral-and-lip-cancer_ea5f43a1",
+        "guideline_title": "Oral and Lip Cancer",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "CBC, LFT, RFT, blood sugar, chest X-ray,"
+      },
+      "source_text": "CBC, LFT, RFT, blood sugar, chest X-ray,"
+    },
+    {
+      "id": "9135d67b4fa4c7ee0a86d3ae3ef65494172ddd1ed95497db06b60a83903b8fef",
+      "type": "SUPPORTED_BY",
+      "source_id": "diagnostictest:complete-blood-count",
+      "source_label": "DiagnosticTest",
+      "target_id": "clinicalchunk:9f21e46641571464d6baa3ed",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_oral-and-lip-cancer_ea5f43a1",
+      "guideline_title": "Oral and Lip Cancer",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_oral-and-lip-cancer_ea5f43a1",
+        "guideline_title": "Oral and Lip Cancer",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "CBC, LFT, RFT, blood sugar, chest X-ray,"
+      },
+      "source_text": "CBC, LFT, RFT, blood sugar, chest X-ray,"
+    },
+    {
+      "id": "ae432c110117b5b51e77dce801c02bb9ced8b970ba46393c9723d1381e6ed390",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:9f21e46641571464d6baa3ed",
+      "source_label": "ClinicalChunk",
+      "target_id": "diagnostictest:complete-blood-count",
+      "target_label": "DiagnosticTest",
+      "document_id": "ICMR_STW_oral-and-lip-cancer_ea5f43a1",
+      "guideline_title": "Oral and Lip Cancer",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_oral-and-lip-cancer_ea5f43a1",
+        "guideline_title": "Oral and Lip Cancer",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "CBC, LFT, RFT, blood sugar, chest X-ray,"
+      },
+      "source_text": "CBC, LFT, RFT, blood sugar, chest X-ray,"
+    },
+    {
+      "id": "3937029055545999fdef6948dba025e04f657778b9848e8e9ad01cd93f009358",
+      "type": "REQUIRES_TEST",
+      "source_id": "disease:lip-and-oral-cancer",
+      "source_label": "Disease",
+      "target_id": "diagnostictest:complete-blood-count",
+      "target_label": "DiagnosticTest",
+      "document_id": "ICMR_STW_oral-and-lip-cancer_ea5f43a1",
+      "guideline_title": "Oral and Lip Cancer",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_oral-and-lip-cancer_ea5f43a1",
+        "guideline_title": "Oral and Lip Cancer",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "CBC, LFT, RFT, blood sugar, chest X-ray,"
+      },
+      "source_text": "CBC, LFT, RFT, blood sugar, chest X-ray,"
+    },
+    {
+      "id": "6e0c5ec2934453b74b87db01f287faf3f3989fa3578df4f57a28da960d7f190b",
+      "type": "SUPPORTED_BY",
+      "source_id": "diagnostictest:blood-glucose",
+      "source_label": "DiagnosticTest",
+      "target_id": "clinicalchunk:9f21e46641571464d6baa3ed",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_oral-and-lip-cancer_ea5f43a1",
+      "guideline_title": "Oral and Lip Cancer",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_oral-and-lip-cancer_ea5f43a1",
+        "guideline_title": "Oral and Lip Cancer",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "CBC, LFT, RFT, blood sugar, chest X-ray,"
+      },
+      "source_text": "CBC, LFT, RFT, blood sugar, chest X-ray,"
+    },
+    {
+      "id": "6afbf3d045b885bc1710661bbdbcf1abe9a02ee8977fca642aad8f752653486c",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:9f21e46641571464d6baa3ed",
+      "source_label": "ClinicalChunk",
+      "target_id": "diagnostictest:blood-glucose",
+      "target_label": "DiagnosticTest",
+      "document_id": "ICMR_STW_oral-and-lip-cancer_ea5f43a1",
+      "guideline_title": "Oral and Lip Cancer",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_oral-and-lip-cancer_ea5f43a1",
+        "guideline_title": "Oral and Lip Cancer",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "CBC, LFT, RFT, blood sugar, chest X-ray,"
+      },
+      "source_text": "CBC, LFT, RFT, blood sugar, chest X-ray,"
+    },
+    {
+      "id": "fc004523e764d7644678b9a281889271686471e12778b0981c68e9ad27a38ba3",
+      "type": "REQUIRES_TEST",
+      "source_id": "disease:lip-and-oral-cancer",
+      "source_label": "Disease",
+      "target_id": "diagnostictest:blood-glucose",
+      "target_label": "DiagnosticTest",
+      "document_id": "ICMR_STW_oral-and-lip-cancer_ea5f43a1",
+      "guideline_title": "Oral and Lip Cancer",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_oral-and-lip-cancer_ea5f43a1",
+        "guideline_title": "Oral and Lip Cancer",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "CBC, LFT, RFT, blood sugar, chest X-ray,"
+      },
+      "source_text": "CBC, LFT, RFT, blood sugar, chest X-ray,"
+    },
+    {
+      "id": "c3677e8cf0345516d296af122bb6139e3918c08d09cffd7a1ccfb1336e642c9d",
+      "type": "SUPPORTED_BY",
+      "source_id": "diagnostictest:liver-function-test",
+      "source_label": "DiagnosticTest",
+      "target_id": "clinicalchunk:9f21e46641571464d6baa3ed",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_oral-and-lip-cancer_ea5f43a1",
+      "guideline_title": "Oral and Lip Cancer",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_oral-and-lip-cancer_ea5f43a1",
+        "guideline_title": "Oral and Lip Cancer",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "CBC, LFT, RFT, blood sugar, chest X-ray,"
+      },
+      "source_text": "CBC, LFT, RFT, blood sugar, chest X-ray,"
+    },
+    {
+      "id": "958b91f1012216806fc1925e9603603fe0a2f1151181cfa25f21baa503aba277",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:9f21e46641571464d6baa3ed",
+      "source_label": "ClinicalChunk",
+      "target_id": "diagnostictest:liver-function-test",
+      "target_label": "DiagnosticTest",
+      "document_id": "ICMR_STW_oral-and-lip-cancer_ea5f43a1",
+      "guideline_title": "Oral and Lip Cancer",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_oral-and-lip-cancer_ea5f43a1",
+        "guideline_title": "Oral and Lip Cancer",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "CBC, LFT, RFT, blood sugar, chest X-ray,"
+      },
+      "source_text": "CBC, LFT, RFT, blood sugar, chest X-ray,"
+    },
+    {
+      "id": "507534b21ed7865bf3d5accc10009c855a9f635600a05bcec856e515a851d75d",
+      "type": "REQUIRES_TEST",
+      "source_id": "disease:lip-and-oral-cancer",
+      "source_label": "Disease",
+      "target_id": "diagnostictest:liver-function-test",
+      "target_label": "DiagnosticTest",
+      "document_id": "ICMR_STW_oral-and-lip-cancer_ea5f43a1",
+      "guideline_title": "Oral and Lip Cancer",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_oral-and-lip-cancer_ea5f43a1",
+        "guideline_title": "Oral and Lip Cancer",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "CBC, LFT, RFT, blood sugar, chest X-ray,"
+      },
+      "source_text": "CBC, LFT, RFT, blood sugar, chest X-ray,"
+    },
+    {
+      "id": "2c620f870f63869cb047920b13be770fa6e392234888373ef2e12c656b9a854f",
+      "type": "SUPPORTED_BY",
+      "source_id": "diagnostictest:renal-function-test",
+      "source_label": "DiagnosticTest",
+      "target_id": "clinicalchunk:9f21e46641571464d6baa3ed",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_oral-and-lip-cancer_ea5f43a1",
+      "guideline_title": "Oral and Lip Cancer",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_oral-and-lip-cancer_ea5f43a1",
+        "guideline_title": "Oral and Lip Cancer",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "CBC, LFT, RFT, blood sugar, chest X-ray,"
+      },
+      "source_text": "CBC, LFT, RFT, blood sugar, chest X-ray,"
+    },
+    {
+      "id": "4c609ff6365dfe775e7bb1d1be1e8599d9f5f5947e7dec5142940f4042c74516",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:9f21e46641571464d6baa3ed",
+      "source_label": "ClinicalChunk",
+      "target_id": "diagnostictest:renal-function-test",
+      "target_label": "DiagnosticTest",
+      "document_id": "ICMR_STW_oral-and-lip-cancer_ea5f43a1",
+      "guideline_title": "Oral and Lip Cancer",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_oral-and-lip-cancer_ea5f43a1",
+        "guideline_title": "Oral and Lip Cancer",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "CBC, LFT, RFT, blood sugar, chest X-ray,"
+      },
+      "source_text": "CBC, LFT, RFT, blood sugar, chest X-ray,"
+    },
+    {
+      "id": "2db0304c6bfd76ab396cb91879bfff35b9bcbcf46978c941610c68378089ccf1",
+      "type": "REQUIRES_TEST",
+      "source_id": "disease:lip-and-oral-cancer",
+      "source_label": "Disease",
+      "target_id": "diagnostictest:renal-function-test",
+      "target_label": "DiagnosticTest",
+      "document_id": "ICMR_STW_oral-and-lip-cancer_ea5f43a1",
+      "guideline_title": "Oral and Lip Cancer",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_oral-and-lip-cancer_ea5f43a1",
+        "guideline_title": "Oral and Lip Cancer",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "CBC, LFT, RFT, blood sugar, chest X-ray,"
+      },
+      "source_text": "CBC, LFT, RFT, blood sugar, chest X-ray,"
+    },
+    {
+      "id": "eea02b48c07243a2ce60b3bc4c76c26337b6ce74ed91b73a4e714eae2c804873",
+      "type": "SUPPORTED_BY",
+      "source_id": "diagnostictest:electrocardiogram",
+      "source_label": "DiagnosticTest",
+      "target_id": "clinicalchunk:9f21e46641571464d6baa3ed",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_oral-and-lip-cancer_ea5f43a1",
+      "guideline_title": "Oral and Lip Cancer",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_oral-and-lip-cancer_ea5f43a1",
+        "guideline_title": "Oral and Lip Cancer",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "ECG"
+      },
+      "source_text": "ECG"
+    },
+    {
+      "id": "0c80021b869ba11a3209ffbb27ea9d5f7a96f77650049aadc637deff00894ca8",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:9f21e46641571464d6baa3ed",
+      "source_label": "ClinicalChunk",
+      "target_id": "diagnostictest:electrocardiogram",
+      "target_label": "DiagnosticTest",
+      "document_id": "ICMR_STW_oral-and-lip-cancer_ea5f43a1",
+      "guideline_title": "Oral and Lip Cancer",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_oral-and-lip-cancer_ea5f43a1",
+        "guideline_title": "Oral and Lip Cancer",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "ECG"
+      },
+      "source_text": "ECG"
+    },
+    {
+      "id": "22e6666e32c60ed82a743253f6ad8b26e89a0044822e0056531634901540220b",
+      "type": "REQUIRES_TEST",
+      "source_id": "disease:lip-and-oral-cancer",
+      "source_label": "Disease",
+      "target_id": "diagnostictest:electrocardiogram",
+      "target_label": "DiagnosticTest",
+      "document_id": "ICMR_STW_oral-and-lip-cancer_ea5f43a1",
+      "guideline_title": "Oral and Lip Cancer",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_oral-and-lip-cancer_ea5f43a1",
+        "guideline_title": "Oral and Lip Cancer",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "ECG"
+      },
+      "source_text": "ECG"
+    },
+    {
+      "id": "b3f4a0b8c099f7a5d3e2b067e1b885129415e191dcd8b804a23d6af062aadbcf",
+      "type": "SUPPORTED_BY",
+      "source_id": "treatment:supportive-care",
+      "source_label": "Treatment",
+      "target_id": "clinicalchunk:1de3c3a12a054458c5593f27",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_oral-and-lip-cancer_ea5f43a1",
+      "guideline_title": "Oral and Lip Cancer",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_oral-and-lip-cancer_ea5f43a1",
+        "guideline_title": "Oral and Lip Cancer",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "ب Best supportive care"
+      },
+      "source_text": "ب Best supportive care"
+    },
+    {
+      "id": "99e5e926e1606972d5ca83dc23eb61a4809360b2a877812d1254ceecb0387ac6",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:1de3c3a12a054458c5593f27",
+      "source_label": "ClinicalChunk",
+      "target_id": "treatment:supportive-care",
+      "target_label": "Treatment",
+      "document_id": "ICMR_STW_oral-and-lip-cancer_ea5f43a1",
+      "guideline_title": "Oral and Lip Cancer",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_oral-and-lip-cancer_ea5f43a1",
+        "guideline_title": "Oral and Lip Cancer",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "ب Best supportive care"
+      },
+      "source_text": "ب Best supportive care"
+    },
+    {
+      "id": "f6362fc11f4cbcb369489289dc5e4ec9e9097537b25d616af72500cb4f91dc9b",
+      "type": "SUPPORTED_BY",
+      "source_id": "diagnostictest:ultrasonography",
+      "source_label": "DiagnosticTest",
+      "target_id": "clinicalchunk:9f21e46641571464d6baa3ed",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_oral-and-lip-cancer_ea5f43a1",
+      "guideline_title": "Oral and Lip Cancer",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_oral-and-lip-cancer_ea5f43a1",
+        "guideline_title": "Oral and Lip Cancer",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "USG: Ultrasound sonography test"
+      },
+      "source_text": "USG: Ultrasound sonography test"
+    },
+    {
+      "id": "f1f3a83e00eafdb98968ee86f194a6f3829fce7c11bd0fc77d3e44fde6e9ecee",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:9f21e46641571464d6baa3ed",
+      "source_label": "ClinicalChunk",
+      "target_id": "diagnostictest:ultrasonography",
+      "target_label": "DiagnosticTest",
+      "document_id": "ICMR_STW_oral-and-lip-cancer_ea5f43a1",
+      "guideline_title": "Oral and Lip Cancer",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_oral-and-lip-cancer_ea5f43a1",
+        "guideline_title": "Oral and Lip Cancer",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "USG: Ultrasound sonography test"
+      },
+      "source_text": "USG: Ultrasound sonography test"
+    },
+    {
+      "id": "452a2088257b8bc80c3c6fb2b074521292dec36009af9a6387e2b3919c2fdf92",
+      "type": "REQUIRES_TEST",
+      "source_id": "disease:lip-and-oral-cancer",
+      "source_label": "Disease",
+      "target_id": "diagnostictest:ultrasonography",
+      "target_label": "DiagnosticTest",
+      "document_id": "ICMR_STW_oral-and-lip-cancer_ea5f43a1",
+      "guideline_title": "Oral and Lip Cancer",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_oral-and-lip-cancer_ea5f43a1",
+        "guideline_title": "Oral and Lip Cancer",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "USG: Ultrasound sonography test"
+      },
+      "source_text": "USG: Ultrasound sonography test"
+    }
+  ]
+}

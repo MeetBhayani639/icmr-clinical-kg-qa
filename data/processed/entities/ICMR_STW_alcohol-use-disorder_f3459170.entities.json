@@ -1,0 +1,3700 @@
+{
+  "document_id": "ICMR_STW_alcohol-use-disorder_f3459170",
+  "guideline_title": "Alcohol Use Disorder",
+  "source_checksum": "5264de4b95c195c4915be0bff2d37a59517712d1931208a7586d791d4a6341ea",
+  "extraction_method": "rule_nlp_extracted",
+  "node_count": 55,
+  "relationship_count": 128,
+  "nodes": [
+    {
+      "id": "guideline:alcohol-use-disorder",
+      "label": "Guideline",
+      "name": "Alcohol Use Disorder",
+      "document_id": "ICMR_STW_alcohol-use-disorder_f3459170",
+      "guideline_title": "Alcohol Use Disorder",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_alcohol-use-disorder_f3459170",
+          "guideline_title": "Alcohol Use Disorder",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Alcohol Use Disorder"
+        }
+      ],
+      "properties": {
+        "source_url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1725952335_psychiatry_alcohol_use_disorders.pdf",
+        "original_filename": "ICMR_STW_alcohol-use-disorder_f3459170.pdf",
+        "specialty": "Psychiatry"
+      }
+    },
+    {
+      "id": "organization:indian-council-of-medical-research",
+      "label": "Organization",
+      "name": "Indian Council of Medical Research",
+      "document_id": "ICMR_STW_alcohol-use-disorder_f3459170",
+      "guideline_title": "Alcohol Use Disorder",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_alcohol-use-disorder_f3459170",
+          "guideline_title": "Alcohol Use Disorder",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "© Indian Council of Medical Research and Department of Health Research, Ministry of Health & Family Welfare, Government of India."
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "organization:department-of-health-research",
+      "label": "Organization",
+      "name": "Department of Health Research",
+      "document_id": "ICMR_STW_alcohol-use-disorder_f3459170",
+      "guideline_title": "Alcohol Use Disorder",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_alcohol-use-disorder_f3459170",
+          "guideline_title": "Alcohol Use Disorder",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "© Indian Council of Medical Research and Department of Health Research, Ministry of Health & Family Welfare, Government of India."
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "disease:alcohol-use-disorders",
+      "label": "Disease",
+      "name": "ALCOHOL USE DISORDERS",
+      "document_id": "ICMR_STW_alcohol-use-disorder_f3459170",
+      "guideline_title": "Alcohol Use Disorder",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_alcohol-use-disorder_f3459170",
+          "guideline_title": "Alcohol Use Disorder",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "ALCOHOL USE DISORDERS"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "workflow:alcohol-use-disorders",
+      "label": "Workflow",
+      "name": "ALCOHOL USE DISORDERS",
+      "document_id": "ICMR_STW_alcohol-use-disorder_f3459170",
+      "guideline_title": "Alcohol Use Disorder",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_alcohol-use-disorder_f3459170",
+          "guideline_title": "Alcohol Use Disorder",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "ALCOHOL USE DISORDERS"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "section:alcohol-use-disorders-complications",
+      "label": "Section",
+      "name": "ALCOHOL USE DISORDERS — Complications",
+      "document_id": "ICMR_STW_alcohol-use-disorder_f3459170",
+      "guideline_title": "Alcohol Use Disorder",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_alcohol-use-disorder_f3459170",
+          "guideline_title": "Alcohol Use Disorder",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "• Complications:"
+        }
+      ],
+      "properties": {
+        "section_type": "Complications"
+      }
+    },
+    {
+      "id": "section:alcohol-use-disorders-diagnosis",
+      "label": "Section",
+      "name": "ALCOHOL USE DISORDERS — Diagnosis",
+      "document_id": "ICMR_STW_alcohol-use-disorder_f3459170",
+      "guideline_title": "Alcohol Use Disorder",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_alcohol-use-disorder_f3459170",
+          "guideline_title": "Alcohol Use Disorder",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "DIAGNOSIS"
+        }
+      ],
+      "properties": {
+        "section_type": "Diagnosis"
+      }
+    },
+    {
+      "id": "section:alcohol-use-disorders-management",
+      "label": "Section",
+      "name": "ALCOHOL USE DISORDERS — Management",
+      "document_id": "ICMR_STW_alcohol-use-disorder_f3459170",
+      "guideline_title": "Alcohol Use Disorder",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_alcohol-use-disorder_f3459170",
+          "guideline_title": "Alcohol Use Disorder",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "MANAGEMENT"
+        }
+      ],
+      "properties": {
+        "section_type": "Management"
+      }
+    },
+    {
+      "id": "section:alcohol-use-disorders-investigations",
+      "label": "Section",
+      "name": "ALCOHOL USE DISORDERS — Investigations",
+      "document_id": "ICMR_STW_alcohol-use-disorder_f3459170",
+      "guideline_title": "Alcohol Use Disorder",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_alcohol-use-disorder_f3459170",
+          "guideline_title": "Alcohol Use Disorder",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "INVESTIGATIONS"
+        }
+      ],
+      "properties": {
+        "section_type": "Investigations"
+      }
+    },
+    {
+      "id": "section:alcohol-use-disorders-clinical-findings",
+      "label": "Section",
+      "name": "ALCOHOL USE DISORDERS — Clinical Findings",
+      "document_id": "ICMR_STW_alcohol-use-disorder_f3459170",
+      "guideline_title": "Alcohol Use Disorder",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_alcohol-use-disorder_f3459170",
+          "guideline_title": "Alcohol Use Disorder",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "EXAMINATION"
+        }
+      ],
+      "properties": {
+        "section_type": "Clinical Findings"
+      }
+    },
+    {
+      "id": "section:alcohol-use-disorders-secondary-care",
+      "label": "Section",
+      "name": "ALCOHOL USE DISORDERS — Secondary Care",
+      "document_id": "ICMR_STW_alcohol-use-disorder_f3459170",
+      "guideline_title": "Alcohol Use Disorder",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_alcohol-use-disorder_f3459170",
+          "guideline_title": "Alcohol Use Disorder",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "SECONDARY CARE"
+        }
+      ],
+      "properties": {
+        "section_type": "Secondary Care"
+      }
+    },
+    {
+      "id": "section:alcohol-use-disorders-tertiary-care",
+      "label": "Section",
+      "name": "ALCOHOL USE DISORDERS — Tertiary Care",
+      "document_id": "ICMR_STW_alcohol-use-disorder_f3459170",
+      "guideline_title": "Alcohol Use Disorder",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_alcohol-use-disorder_f3459170",
+          "guideline_title": "Alcohol Use Disorder",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "TERTIARY CARE"
+        }
+      ],
+      "properties": {
+        "section_type": "Tertiary Care"
+      }
+    },
+    {
+      "id": "section:alcohol-use-disorders-primary-care",
+      "label": "Section",
+      "name": "ALCOHOL USE DISORDERS — Primary Care",
+      "document_id": "ICMR_STW_alcohol-use-disorder_f3459170",
+      "guideline_title": "Alcohol Use Disorder",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_alcohol-use-disorder_f3459170",
+          "guideline_title": "Alcohol Use Disorder",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "PRIMARY CARE"
+        }
+      ],
+      "properties": {
+        "section_type": "Primary Care"
+      }
+    },
+    {
+      "id": "clinicalchunk:4e70679d2b87dd7df970687b",
+      "label": "ClinicalChunk",
+      "name": "Standard Treatment Workflow (STW) for the Management of ALCOHOL USE DISORDERS ICD10-F10 • Age at initiation, quantity, frequency and progression (daily use and/or morning drinking) • Time of last alcohol use and amount • Binge drinking ( men: 5 drinks over 2 hours; women: 4 drinks over 2 hours) • Withdrawal state: insomnia, restlessness, anxiety, tremors. Use of alcohol (or benzodiazepines) to relieve or avoid withdrawal symptoms. • Tolerance: increased doses of alcohol taken to achieve effects produced by earlier intake • Craving • Difficulty in controlling duration of drinking or amount of use • Preoccupation with alcohol use with neglect of alternative pleasures or interests • Increased time spent to obtain/ take alcohol/ recover from its effects • Continued use despite patient being aware of evidence of harmful consequences that have occurred • Abstinence and treatment attempts in past",
+      "document_id": "ICMR_STW_alcohol-use-disorder_f3459170",
+      "guideline_title": "Alcohol Use Disorder",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_alcohol-use-disorder_f3459170",
+          "guideline_title": "Alcohol Use Disorder",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Standard Treatment Workﬂow (STW) for the Management of ALCOHOL USE DISORDERS ICD10-F10 • Age at initiation, quantity, frequency and progression (daily use and/or morning drinking) • Time of last alcohol use and amount • Binge drinking ( men: 5 drinks over 2 hours; women: 4 drinks over 2 hours) • Withdrawal state: insomnia, restlessness, anxiety, tremors. Use of alcohol (or benzodiazepines) to relieve or avoid withdrawal symptoms. • Tolerance: increased doses of alcohol taken to achieve effects p"
+        }
+      ],
+      "properties": {
+        "text": "Standard Treatment Workﬂow (STW) for the Management of ALCOHOL USE DISORDERS ICD10-F10 • Age at initiation, quantity, frequency and progression (daily use and/or morning drinking) • Time of last alcohol use and amount • Binge drinking ( men: 5 drinks over 2 hours; women: 4 drinks over 2 hours) • Withdrawal state: insomnia, restlessness, anxiety, tremors. Use of alcohol (or benzodiazepines) to relieve or avoid withdrawal symptoms. • Tolerance: increased doses of alcohol taken to achieve effects produced by earlier intake • Craving • Diﬃculty in controlling duration of drinking or amount of use • Preoccupation with alcohol use with neglect of alternative pleasures or interests • Increased time spent to obtain/ take alcohol/ recover from its effects • Continued use despite patient being aware of evidence of harmful consequences that have occurred • Abstinence and treatment attempts in past",
+        "status": "extracted"
+      }
+    },
+    {
+      "id": "clinicalchunk:b0ddc741569419871b8ed15c",
+      "label": "ClinicalChunk",
+      "name": "and reasons for relapse • Co-morbid medical illness or psychiatric illness and their treatment • Complications: • Physical- gastritis, peripheral neuropathy, hepatic dysfunction, accidents/injuries • Psychosocial - loss of work, fights at home, financial, legal problems NEUROLOGICAL SIGNS • Cerebellar signs • Peripheral neuropathy • Confusion CT head (in case of seizure/ delirium tremens) ASSESSMENT (DETAILED HISTORY) DIAGNOSIS KEEP A HIGH THRESHOLD FOR INVASIVE PROCEDURES Alcohol dependence (three of the following six criteria to be present for at least one month) 1) A strong desire or sense of compulsion to take alcohol 2) Difficulty in controlling alcohol use 3) Withdrawal state when alcohol use has stopped or been reduced or use of the alcohol (or benzodiazepines) to relieve or avoid withdrawal symptoms 4) Evidence of tolerance 5) Preoccupation with alcohol use 6) Alcohol use persisting",
+      "document_id": "ICMR_STW_alcohol-use-disorder_f3459170",
+      "guideline_title": "Alcohol Use Disorder",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_alcohol-use-disorder_f3459170",
+          "guideline_title": "Alcohol Use Disorder",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "and reasons for relapse • Co-morbid medical illness or psychiatric illness and their treatment • Complications: • Physical- gastritis, peripheral neuropathy, hepatic dysfunction, accidents/injuries • Psychosocial - loss of work, ﬁghts at home, ﬁnancial, legal problems NEUROLOGICAL SIGNS • Cerebellar signs • Peripheral neuropathy • Confusion CT head (in case of seizure/ delirium tremens) ASSESSMENT (DETAILED HISTORY) DIAGNOSIS KEEP A HIGH THRESHOLD FOR INVASIVE PROCEDURES Alcohol dependence (thre"
+        }
+      ],
+      "properties": {
+        "text": "and reasons for relapse • Co-morbid medical illness or psychiatric illness and their treatment • Complications: • Physical- gastritis, peripheral neuropathy, hepatic dysfunction, accidents/injuries • Psychosocial - loss of work, ﬁghts at home, ﬁnancial, legal problems NEUROLOGICAL SIGNS • Cerebellar signs • Peripheral neuropathy • Confusion CT head (in case of seizure/ delirium tremens) ASSESSMENT (DETAILED HISTORY) DIAGNOSIS KEEP A HIGH THRESHOLD FOR INVASIVE PROCEDURES Alcohol dependence (three of the following six criteria to be present for at least one month) 1) A strong desire or sense of compulsion to take alcohol 2) Diﬃculty in controlling alcohol use 3) Withdrawal state when alcohol use has stopped or been reduced or use of the alcohol (or benzodiazepines) to relieve or avoid withdrawal symptoms 4) Evidence of tolerance 5) Preoccupation with alcohol use 6) Alcohol use persisting",
+        "status": "extracted"
+      }
+    },
+    {
+      "id": "clinicalchunk:af79703a2431c697d91a2ebe",
+      "label": "ClinicalChunk",
+      "name": "despite clear evidence of harmful consequences MANAGEMENT INVESTIGATIONS Hazardous or Harmful use • Involvement in risky behaviours such as binge drinking, driving under the influence of alcohol • It should have resulted in harmful physical or psychosocial consequences Poly-substance use INDICATIONS FOR ADMISSION Failure of outpatient treatment H/o withdrawal seizures/ delirium tremens Co-morbid significant medical illness and/or psychiatric illness This STW has been prepared by national experts of India with feasibility considerations for various levels of healthcare system in the country. These broad guidelines are advisory, and are based on expert opinions and available scientific evidence. There may be variations in the management of an individual patient based on his/her specific condition, as decided by the treating physician. There will be no indemnity for direct or indirect consequen",
+      "document_id": "ICMR_STW_alcohol-use-disorder_f3459170",
+      "guideline_title": "Alcohol Use Disorder",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_alcohol-use-disorder_f3459170",
+          "guideline_title": "Alcohol Use Disorder",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "despite clear evidence of harmful consequences MANAGEMENT INVESTIGATIONS Hazardous or Harmful use • Involvement in risky behaviours such as binge drinking, driving under the inﬂuence of alcohol • It should have resulted in harmful physical or psychosocial consequences Poly-substance use INDICATIONS FOR ADMISSION Failure of outpatient treatment H/o withdrawal seizures/ delirium tremens Co-morbid signiﬁcant medical illness and/or psychiatric illness This STW has been prepared by national experts o"
+        }
+      ],
+      "properties": {
+        "text": "despite clear evidence of harmful consequences MANAGEMENT INVESTIGATIONS Hazardous or Harmful use • Involvement in risky behaviours such as binge drinking, driving under the inﬂuence of alcohol • It should have resulted in harmful physical or psychosocial consequences Poly-substance use INDICATIONS FOR ADMISSION Failure of outpatient treatment H/o withdrawal seizures/ delirium tremens Co-morbid signiﬁcant medical illness and/or psychiatric illness This STW has been prepared by national experts of India with feasibility considerations for various levels of healthcare system in the country. These broad guidelines are advisory, and are based on expert opinions and available scientiﬁc evidence. There may be variations in the management of an individual patient based on his/her speciﬁc condition, as decided by the treating physician. There will be no indemnity for direct or indirect consequen",
+        "status": "extracted"
+      }
+    },
+    {
+      "id": "clinicalchunk:f69bf9618d08a5e9e3101802",
+      "label": "ClinicalChunk",
+      "name": "ces. Kindly visit our web portal (stw.icmr.org.in) for more information. © Indian Council of Medical Research and Department of Health Research, Ministry of Health & Family Welfare, Government of India. VITALS • BP • Pulse Rate • Temperature WITHDRAWAL SIGNS • Tremor • Sweating • Tachycardia SIGNS OF HEPATIC DYSFUNCTION • Enlarged liver • Icterus • Abdominal swelling EXAMINATION WITHDRAWAL MANAGEMENT • Tab Diazepam (20-40mg/day in divided doses) based on severity of withdrawals. • Monitor and titrate dose. • If patient comfortable, reduce dose of medication by 10% to 20% per day, taper within 7 to 10 days • Thiamine 100 mg OD • Significant liver dysfunction: Lorazepam (2 mg Lorazepam equal to 5 mg Diazepam) CBC Liver function test Blood sugar Electrolytes *BRIEF INTERVENTION Inquire using open ended questions in a non-judgmental manner. Help patient to evaluate the risks versus the percei",
+      "document_id": "ICMR_STW_alcohol-use-disorder_f3459170",
+      "guideline_title": "Alcohol Use Disorder",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_alcohol-use-disorder_f3459170",
+          "guideline_title": "Alcohol Use Disorder",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "ces. Kindly visit our web portal (stw.icmr.org.in) for more information. © Indian Council of Medical Research and Department of Health Research, Ministry of Health & Family Welfare, Government of India. VITALS • BP • Pulse Rate • Temperature WITHDRAWAL SIGNS • Tremor • Sweating • Tachycardia SIGNS OF HEPATIC DYSFUNCTION • Enlarged liver • Icterus • Abdominal swelling EXAMINATION WITHDRAWAL MANAGEMENT • Tab Diazepam (20-40mg/day in divided doses) based on severity of withdrawals. • Monitor and ti"
+        }
+      ],
+      "properties": {
+        "text": "ces. Kindly visit our web portal (stw.icmr.org.in) for more information. © Indian Council of Medical Research and Department of Health Research, Ministry of Health & Family Welfare, Government of India. VITALS • BP • Pulse Rate • Temperature WITHDRAWAL SIGNS • Tremor • Sweating • Tachycardia SIGNS OF HEPATIC DYSFUNCTION • Enlarged liver • Icterus • Abdominal swelling EXAMINATION WITHDRAWAL MANAGEMENT • Tab Diazepam (20-40mg/day in divided doses) based on severity of withdrawals. • Monitor and titrate dose. • If patient comfortable, reduce dose of medication by 10% to 20% per day, taper within 7 to 10 days • Thiamine 100 mg OD • Signiﬁcant liver dysfunction: Lorazepam (2 mg Lorazepam equal to 5 mg Diazepam) CBC Liver function test Blood sugar Electrolytes *BRIEF INTERVENTION Inquire using open ended questions in a non-judgmental manner. Help patient to evaluate the risks versus the percei",
+        "status": "extracted"
+      }
+    },
+    {
+      "id": "clinicalchunk:6596707dde21c7a25d1b578b",
+      "label": "ClinicalChunk",
+      "name": "ved benefits and to arrive at a decision to reduce or stop alcohol use. Includes (FRAMES) : • Feedback about alcohol related problems • Responsibility – acknowledging that the patient is responsible for making the decision about their alcohol use • Advice regarding the harms associated with continued use • Menu of alternative change options (includes identifying alternative activities such as hobbies, involving the family in treatment) • Empathetic attitude • Self efficacy - to encourage patients’ confidence that they can make changes in their alcohol use and lifestyle RELAPSE PREVENTION (Long term goals- abstinence and socio-occupational integration) • Disulfiram (250 mg OD) Pre-requisites: • Motivated patient • Patient’s written consent • Under supervision of family members. • Inform patient and family about unpleasant, potentially serious reaction with even small amounts of alcohol (flushin",
+      "document_id": "ICMR_STW_alcohol-use-disorder_f3459170",
+      "guideline_title": "Alcohol Use Disorder",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_alcohol-use-disorder_f3459170",
+          "guideline_title": "Alcohol Use Disorder",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "ved beneﬁts and to arrive at a decision to reduce or stop alcohol use. Includes (FRAMES) : • Feedback about alcohol related problems • Responsibility – acknowledging that the patient is responsible for making the decision about their alcohol use • Advice regarding the harms associated with continued use • Menu of alternative change options (includes identifying alternative activities such as hobbies, involving the family in treatment) • Empathetic attitude • Self eﬃcacy - to encourage patients’ "
+        }
+      ],
+      "properties": {
+        "text": "ved beneﬁts and to arrive at a decision to reduce or stop alcohol use. Includes (FRAMES) : • Feedback about alcohol related problems • Responsibility – acknowledging that the patient is responsible for making the decision about their alcohol use • Advice regarding the harms associated with continued use • Menu of alternative change options (includes identifying alternative activities such as hobbies, involving the family in treatment) • Empathetic attitude • Self eﬃcacy - to encourage patients’ conﬁdence that they can make changes in their alcohol use and lifestyle RELAPSE PREVENTION (Long term goals- abstinence and socio-occupational integration) • Disulﬁram (250 mg OD) Pre-requisites: • Motivated patient • Patient’s written consent • Under supervision of family members. • Inform patient and family about unpleasant, potentially serious reaction with even small amounts of alcohol (ﬂushin",
+        "status": "extracted"
+      }
+    },
+    {
+      "id": "clinicalchunk:da97e966b26881ae7040c396",
+      "label": "ClinicalChunk",
+      "name": "g, headache, vomiting, reduction of blood pressure, arrhythmias) • Ability of health personnel in the area to handle a potential reaction • Relapse prevention counselling: • Identify cues leading to craving (like person, place, situation etc) • Develop strategies to deal with them effectively Universal screening for every patient attending any healthcare facility Special attention to: (AUDIT can be used for screening) H/ o head injury Appearing under influence of alcohol H/ o impaired social, occupational functioning Daily alcohol consumption Drinking in large quantities (men: 5 or more drinks/ day; women: 4 or more drinks/ day) SECONDARY CARE • Treatment of withdrawal symptoms • Managment of withdrawal seizure • Inpatient management with benzodiazepines (diazepam or lorazepam) • Frequent titration of medication. Higher dosage may be required. • Closer monitoring and nursing care • Treatm",
+      "document_id": "ICMR_STW_alcohol-use-disorder_f3459170",
+      "guideline_title": "Alcohol Use Disorder",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_alcohol-use-disorder_f3459170",
+          "guideline_title": "Alcohol Use Disorder",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "g, headache, vomiting, reduction of blood pressure, arrhythmias) • Ability of health personnel in the area to handle a potential reaction • Relapse prevention counselling: • Identify cues leading to craving (like person, place, situation etc) • Develop strategies to deal with them effectively Universal screening for every patient attending any healthcare facility Special attention to: (AUDIT can be used for screening) H/ o head injury Appearing under inﬂuence of alcohol H/ o impaired social, occ"
+        }
+      ],
+      "properties": {
+        "text": "g, headache, vomiting, reduction of blood pressure, arrhythmias) • Ability of health personnel in the area to handle a potential reaction • Relapse prevention counselling: • Identify cues leading to craving (like person, place, situation etc) • Develop strategies to deal with them effectively Universal screening for every patient attending any healthcare facility Special attention to: (AUDIT can be used for screening) H/ o head injury Appearing under inﬂuence of alcohol H/ o impaired social, occupational functioning Daily alcohol consumption Drinking in large quantities (men: 5 or more drinks/ day; women: 4 or more drinks/ day) SECONDARY CARE • Treatment of withdrawal symptoms • Managment of withdrawal seizure • Inpatient management with benzodiazepines (diazepam or lorazepam) • Frequent titration of medication. Higher dosage may be required. • Closer monitoring and nursing care • Treatm",
+        "status": "extracted"
+      }
+    },
+    {
+      "id": "clinicalchunk:38cbbb6e8c355ed1f8fb3848",
+      "label": "ClinicalChunk",
+      "name": "ent of additional psychiatric disorder or substance use disorder TERTIARY CARE • Treatment of delirium tremens • R/ o head injury, hepatic encephalopathy, Wernicke’s encephalopathy • R/ o other causes of delirium • Manage on similar lines as withdrawal seizures • Management in ICU setting when indicated • Consult with other medical specialists (like gastroenterology or medicine for hematemesis). • Management for suicidality or violence when emergent threat PRIMARY CARE • Alcohol Hazardous/ Harmful users - Brief Intervention* to reduce/stop consumption • Alcohol Dependent users – Advice to stop use and motivate for treatment using Brief intervention* • H/ o withdrawal seizures/ hallucinations • Additional psychiatric disorder • Recurrent failed attempts at treatment • H/ o delirium tremens • Major medical problems • Additional substance use REFER TO SECONDARY CARE IF REFER TO TERTIARY CAR",
+      "document_id": "ICMR_STW_alcohol-use-disorder_f3459170",
+      "guideline_title": "Alcohol Use Disorder",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_alcohol-use-disorder_f3459170",
+          "guideline_title": "Alcohol Use Disorder",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "ent of additional psychiatric disorder or substance use disorder TERTIARY CARE • Treatment of delirium tremens • R/ o head injury, hepatic encephalopathy, Wernicke’s encephalopathy • R/ o other causes of delirium • Manage on similar lines as withdrawal seizures • Management in ICU setting when indicated • Consult with other medical specialists (like gastroenterology or medicine for hematemesis). • Management for suicidality or violence when emergent threat PRIMARY CARE • Alcohol Hazardous/ Harmf"
+        }
+      ],
+      "properties": {
+        "text": "ent of additional psychiatric disorder or substance use disorder TERTIARY CARE • Treatment of delirium tremens • R/ o head injury, hepatic encephalopathy, Wernicke’s encephalopathy • R/ o other causes of delirium • Manage on similar lines as withdrawal seizures • Management in ICU setting when indicated • Consult with other medical specialists (like gastroenterology or medicine for hematemesis). • Management for suicidality or violence when emergent threat PRIMARY CARE • Alcohol Hazardous/ Harmful users - Brief Intervention* to reduce/stop consumption • Alcohol Dependent users – Advice to stop use and motivate for treatment using Brief intervention* • H/ o withdrawal seizures/ hallucinations • Additional psychiatric disorder • Recurrent failed attempts at treatment • H/ o delirium tremens • Major medical problems • Additional substance use REFER TO SECONDARY CARE IF REFER TO TERTIARY CAR",
+        "status": "extracted"
+      }
+    },
+    {
+      "id": "clinicalchunk:0e9b56e4428154d5e7c26dd3",
+      "label": "ClinicalChunk",
+      "name": "E IF Department of Health Research Ministry of Health and Family Welfare, Government of India October/ 2019 stw.icmr.org.in",
+      "document_id": "ICMR_STW_alcohol-use-disorder_f3459170",
+      "guideline_title": "Alcohol Use Disorder",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_alcohol-use-disorder_f3459170",
+          "guideline_title": "Alcohol Use Disorder",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "E IF Department of Health Research Ministry of Health and Family Welfare, Government of India October/ 2019 stw.icmr.org.in"
+        }
+      ],
+      "properties": {
+        "text": "E IF Department of Health Research Ministry of Health and Family Welfare, Government of India October/ 2019 stw.icmr.org.in",
+        "status": "extracted"
+      }
+    },
+    {
+      "id": "icd10code:f10",
+      "label": "ICD10Code",
+      "name": "F10",
+      "document_id": "ICMR_STW_alcohol-use-disorder_f3459170",
+      "guideline_title": "Alcohol Use Disorder",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_alcohol-use-disorder_f3459170",
+          "guideline_title": "Alcohol Use Disorder",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "ICD10-F10"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "symptom:seizure",
+      "label": "Symptom",
+      "name": "seizure",
+      "document_id": "ICMR_STW_alcohol-use-disorder_f3459170",
+      "guideline_title": "Alcohol Use Disorder",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_alcohol-use-disorder_f3459170",
+          "guideline_title": "Alcohol Use Disorder",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "CT head (in case of seizure/ delirium tremens)"
+        },
+        {
+          "document_id": "ICMR_STW_alcohol-use-disorder_f3459170",
+          "guideline_title": "Alcohol Use Disorder",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Managment of withdrawal seizure"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "diagnostictest:computed-tomography",
+      "label": "DiagnosticTest",
+      "name": "computed tomography",
+      "document_id": "ICMR_STW_alcohol-use-disorder_f3459170",
+      "guideline_title": "Alcohol Use Disorder",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_alcohol-use-disorder_f3459170",
+          "guideline_title": "Alcohol Use Disorder",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "CT head (in case of seizure/ delirium tremens)"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "diagnostictest:involvement-in-risky-behaviours-such",
+      "label": "DiagnosticTest",
+      "name": "Involvement in risky behaviours such",
+      "document_id": "ICMR_STW_alcohol-use-disorder_f3459170",
+      "guideline_title": "Alcohol Use Disorder",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_alcohol-use-disorder_f3459170",
+          "guideline_title": "Alcohol Use Disorder",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "• Involvement in risky behaviours such"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "diagnostictest:it-should-have-resulted-in-harmful",
+      "label": "DiagnosticTest",
+      "name": "It should have resulted in harmful",
+      "document_id": "ICMR_STW_alcohol-use-disorder_f3459170",
+      "guideline_title": "Alcohol Use Disorder",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_alcohol-use-disorder_f3459170",
+          "guideline_title": "Alcohol Use Disorder",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "• It should have resulted in harmful"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "clinicalfinding:tachycardia",
+      "label": "ClinicalFinding",
+      "name": "tachycardia",
+      "document_id": "ICMR_STW_alcohol-use-disorder_f3459170",
+      "guideline_title": "Alcohol Use Disorder",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_alcohol-use-disorder_f3459170",
+          "guideline_title": "Alcohol Use Disorder",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Tachycardia"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "symptom:swelling",
+      "label": "Symptom",
+      "name": "swelling",
+      "document_id": "ICMR_STW_alcohol-use-disorder_f3459170",
+      "guideline_title": "Alcohol Use Disorder",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_alcohol-use-disorder_f3459170",
+          "guideline_title": "Alcohol Use Disorder",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Abdominal swelling"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "medication:diazepam",
+      "label": "Medication",
+      "name": "diazepam",
+      "document_id": "ICMR_STW_alcohol-use-disorder_f3459170",
+      "guideline_title": "Alcohol Use Disorder",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_alcohol-use-disorder_f3459170",
+          "guideline_title": "Alcohol Use Disorder",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Tab Diazepam"
+        },
+        {
+          "document_id": "ICMR_STW_alcohol-use-disorder_f3459170",
+          "guideline_title": "Alcohol Use Disorder",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "mg Diazepam)"
+        },
+        {
+          "document_id": "ICMR_STW_alcohol-use-disorder_f3459170",
+          "guideline_title": "Alcohol Use Disorder",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Inpatient management with benzodiazepines (diazepam or lorazepam)"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "medication:lorazepam",
+      "label": "Medication",
+      "name": "lorazepam",
+      "document_id": "ICMR_STW_alcohol-use-disorder_f3459170",
+      "guideline_title": "Alcohol Use Disorder",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_alcohol-use-disorder_f3459170",
+          "guideline_title": "Alcohol Use Disorder",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Lorazepam (2 mg"
+        },
+        {
+          "document_id": "ICMR_STW_alcohol-use-disorder_f3459170",
+          "guideline_title": "Alcohol Use Disorder",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Lorazepam equal to 5"
+        },
+        {
+          "document_id": "ICMR_STW_alcohol-use-disorder_f3459170",
+          "guideline_title": "Alcohol Use Disorder",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Inpatient management with benzodiazepines (diazepam or lorazepam)"
+        }
+      ],
+      "properties": {
+        "dosage_mentions": [
+          "2 mg"
+        ]
+      }
+    },
+    {
+      "id": "diagnostictest:complete-blood-count",
+      "label": "DiagnosticTest",
+      "name": "complete blood count",
+      "document_id": "ICMR_STW_alcohol-use-disorder_f3459170",
+      "guideline_title": "Alcohol Use Disorder",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_alcohol-use-disorder_f3459170",
+          "guideline_title": "Alcohol Use Disorder",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "CBC"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "diagnostictest:liver-function-test",
+      "label": "DiagnosticTest",
+      "name": "liver function test",
+      "document_id": "ICMR_STW_alcohol-use-disorder_f3459170",
+      "guideline_title": "Alcohol Use Disorder",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_alcohol-use-disorder_f3459170",
+          "guideline_title": "Alcohol Use Disorder",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Liver function test"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "diagnostictest:blood-glucose",
+      "label": "DiagnosticTest",
+      "name": "blood glucose",
+      "document_id": "ICMR_STW_alcohol-use-disorder_f3459170",
+      "guideline_title": "Alcohol Use Disorder",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_alcohol-use-disorder_f3459170",
+          "guideline_title": "Alcohol Use Disorder",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Blood sugar"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "symptom:headache",
+      "label": "Symptom",
+      "name": "headache",
+      "document_id": "ICMR_STW_alcohol-use-disorder_f3459170",
+      "guideline_title": "Alcohol Use Disorder",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_alcohol-use-disorder_f3459170",
+          "guideline_title": "Alcohol Use Disorder",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "amounts of alcohol (flushing, headache, vomiting,"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "symptom:vomiting",
+      "label": "Symptom",
+      "name": "vomiting",
+      "document_id": "ICMR_STW_alcohol-use-disorder_f3459170",
+      "guideline_title": "Alcohol Use Disorder",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_alcohol-use-disorder_f3459170",
+          "guideline_title": "Alcohol Use Disorder",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "amounts of alcohol (flushing, headache, vomiting,"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "recommendation:9eb0a220b0c2918bd7176b02",
+      "label": "Recommendation",
+      "name": "Treatment of withdrawal symptoms",
+      "document_id": "ICMR_STW_alcohol-use-disorder_f3459170",
+      "guideline_title": "Alcohol Use Disorder",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_alcohol-use-disorder_f3459170",
+          "guideline_title": "Alcohol Use Disorder",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "• Treatment of withdrawal symptoms"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "recommendation:493b8f8280e0feeb5d5c2ffd",
+      "label": "Recommendation",
+      "name": "Managment of withdrawal seizure",
+      "document_id": "ICMR_STW_alcohol-use-disorder_f3459170",
+      "guideline_title": "Alcohol Use Disorder",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_alcohol-use-disorder_f3459170",
+          "guideline_title": "Alcohol Use Disorder",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "• Managment of withdrawal seizure"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "recommendation:d0c0ba8b99862883be321172",
+      "label": "Recommendation",
+      "name": "Inpatient management with benzodiazepines (diazepam or lorazepam)",
+      "document_id": "ICMR_STW_alcohol-use-disorder_f3459170",
+      "guideline_title": "Alcohol Use Disorder",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_alcohol-use-disorder_f3459170",
+          "guideline_title": "Alcohol Use Disorder",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "• Inpatient management with benzodiazepines (diazepam or lorazepam)"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "recommendation:312881b2b8d6325ce57bd00e",
+      "label": "Recommendation",
+      "name": "Frequent titration of medication. Higher dosage may be required.",
+      "document_id": "ICMR_STW_alcohol-use-disorder_f3459170",
+      "guideline_title": "Alcohol Use Disorder",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_alcohol-use-disorder_f3459170",
+          "guideline_title": "Alcohol Use Disorder",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "• Frequent titration of medication. Higher dosage may be required."
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "recommendation:a05b4a8782c796e3d94f25ed",
+      "label": "Recommendation",
+      "name": "Closer monitoring and nursing care",
+      "document_id": "ICMR_STW_alcohol-use-disorder_f3459170",
+      "guideline_title": "Alcohol Use Disorder",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_alcohol-use-disorder_f3459170",
+          "guideline_title": "Alcohol Use Disorder",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "• Closer monitoring and nursing care"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "recommendation:307cbfbc89b8643c768d0169",
+      "label": "Recommendation",
+      "name": "Treatment of additional psychiatric disorder or substance use disorder",
+      "document_id": "ICMR_STW_alcohol-use-disorder_f3459170",
+      "guideline_title": "Alcohol Use Disorder",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_alcohol-use-disorder_f3459170",
+          "guideline_title": "Alcohol Use Disorder",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "• Treatment of additional psychiatric disorder or substance use disorder"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "recommendation:2a6a2be639180be1f302a65b",
+      "label": "Recommendation",
+      "name": "Treatment of delirium tremens",
+      "document_id": "ICMR_STW_alcohol-use-disorder_f3459170",
+      "guideline_title": "Alcohol Use Disorder",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_alcohol-use-disorder_f3459170",
+          "guideline_title": "Alcohol Use Disorder",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "• Treatment of delirium tremens"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "recommendation:136f7fdf6c2d9bf40444dd88",
+      "label": "Recommendation",
+      "name": "R/ o head injury, hepatic encephalopathy, Wernicke’s encephalopathy",
+      "document_id": "ICMR_STW_alcohol-use-disorder_f3459170",
+      "guideline_title": "Alcohol Use Disorder",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_alcohol-use-disorder_f3459170",
+          "guideline_title": "Alcohol Use Disorder",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "• R/ o head injury, hepatic encephalopathy, Wernicke’s encephalopathy"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "recommendation:c8985051421e758f12f9f61d",
+      "label": "Recommendation",
+      "name": "R/ o other causes of delirium",
+      "document_id": "ICMR_STW_alcohol-use-disorder_f3459170",
+      "guideline_title": "Alcohol Use Disorder",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_alcohol-use-disorder_f3459170",
+          "guideline_title": "Alcohol Use Disorder",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "• R/ o other causes of delirium"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "recommendation:5071eaed363122fd3f9d2f59",
+      "label": "Recommendation",
+      "name": "Manage on similar lines as withdrawal seizures",
+      "document_id": "ICMR_STW_alcohol-use-disorder_f3459170",
+      "guideline_title": "Alcohol Use Disorder",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_alcohol-use-disorder_f3459170",
+          "guideline_title": "Alcohol Use Disorder",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "• Manage on similar lines as withdrawal seizures"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "recommendation:b9e241d4b5a3a415aa692d21",
+      "label": "Recommendation",
+      "name": "Management in ICU setting when indicated",
+      "document_id": "ICMR_STW_alcohol-use-disorder_f3459170",
+      "guideline_title": "Alcohol Use Disorder",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_alcohol-use-disorder_f3459170",
+          "guideline_title": "Alcohol Use Disorder",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "• Management in ICU setting when indicated"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "recommendation:5b30252ba2e86bc6847fb8ff",
+      "label": "Recommendation",
+      "name": "Consult with other medical specialists (like gastroenterology or medicine",
+      "document_id": "ICMR_STW_alcohol-use-disorder_f3459170",
+      "guideline_title": "Alcohol Use Disorder",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_alcohol-use-disorder_f3459170",
+          "guideline_title": "Alcohol Use Disorder",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "• Consult with other medical specialists (like gastroenterology or medicine"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "recommendation:541647f25334a14f0a726668",
+      "label": "Recommendation",
+      "name": "Management for suicidality or violence when emergent threat",
+      "document_id": "ICMR_STW_alcohol-use-disorder_f3459170",
+      "guideline_title": "Alcohol Use Disorder",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_alcohol-use-disorder_f3459170",
+          "guideline_title": "Alcohol Use Disorder",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "• Management for suicidality or violence when emergent threat"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "recommendation:e306eb813f4b3c2a239e1248",
+      "label": "Recommendation",
+      "name": "Alcohol Hazardous/ Harmful users - Brief",
+      "document_id": "ICMR_STW_alcohol-use-disorder_f3459170",
+      "guideline_title": "Alcohol Use Disorder",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_alcohol-use-disorder_f3459170",
+          "guideline_title": "Alcohol Use Disorder",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "• Alcohol Hazardous/ Harmful users - Brief"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "recommendation:13a2e62ec6043b557c856ddd",
+      "label": "Recommendation",
+      "name": "Alcohol Dependent users – Advice to stop",
+      "document_id": "ICMR_STW_alcohol-use-disorder_f3459170",
+      "guideline_title": "Alcohol Use Disorder",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_alcohol-use-disorder_f3459170",
+          "guideline_title": "Alcohol Use Disorder",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "• Alcohol Dependent users – Advice to stop"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "recommendation:52884c7f80cb3782947477fb",
+      "label": "Recommendation",
+      "name": "use and motivate for treatment using Brief",
+      "document_id": "ICMR_STW_alcohol-use-disorder_f3459170",
+      "guideline_title": "Alcohol Use Disorder",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_alcohol-use-disorder_f3459170",
+          "guideline_title": "Alcohol Use Disorder",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "use and motivate for treatment using Brief"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "recommendation:f64201f3b76a4d8b4417ae02",
+      "label": "Recommendation",
+      "name": "H/ o withdrawal",
+      "document_id": "ICMR_STW_alcohol-use-disorder_f3459170",
+      "guideline_title": "Alcohol Use Disorder",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_alcohol-use-disorder_f3459170",
+          "guideline_title": "Alcohol Use Disorder",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "• H/ o withdrawal"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "recommendation:1ca44bff28a171d2e2790294",
+      "label": "Recommendation",
+      "name": "Additional psychiatric",
+      "document_id": "ICMR_STW_alcohol-use-disorder_f3459170",
+      "guideline_title": "Alcohol Use Disorder",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_alcohol-use-disorder_f3459170",
+          "guideline_title": "Alcohol Use Disorder",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "• Additional psychiatric"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "recommendation:b183afbde69d6e5b8560752d",
+      "label": "Recommendation",
+      "name": "Recurrent failed",
+      "document_id": "ICMR_STW_alcohol-use-disorder_f3459170",
+      "guideline_title": "Alcohol Use Disorder",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_alcohol-use-disorder_f3459170",
+          "guideline_title": "Alcohol Use Disorder",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "• Recurrent failed"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "recommendation:af898817f8c4d10672a7d3f3",
+      "label": "Recommendation",
+      "name": "Failure of outpatient treatment | H/o withdrawal seizures/ delirium tremens | Co-morbid significant medical illness and/or psychiatric illness | Poly-substance use",
+      "document_id": "ICMR_STW_alcohol-use-disorder_f3459170",
+      "guideline_title": "Alcohol Use Disorder",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_alcohol-use-disorder_f3459170",
+          "guideline_title": "Alcohol Use Disorder",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Failure of outpatient treatment | H/o withdrawal seizures/ delirium tremens | Co-morbid significant medical illness and/or psychiatric illness | Poly-substance use"
+        }
+      ],
+      "properties": {}
+    }
+  ],
+  "relationships": [
+    {
+      "id": "6491ce023735b6a9724b04b0df71524098899cae6adb39cb9f7bcf51701f2d19",
+      "type": "PUBLISHED_BY",
+      "source_id": "guideline:alcohol-use-disorder",
+      "source_label": "Guideline",
+      "target_id": "organization:indian-council-of-medical-research",
+      "target_label": "Organization",
+      "document_id": "ICMR_STW_alcohol-use-disorder_f3459170",
+      "guideline_title": "Alcohol Use Disorder",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_alcohol-use-disorder_f3459170",
+        "guideline_title": "Alcohol Use Disorder",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "© Indian Council of Medical Research and Department of Health Research, Ministry of Health & Family Welfare, Government of India."
+      },
+      "source_text": "© Indian Council of Medical Research and Department of Health Research, Ministry of Health & Family Welfare, Government of India."
+    },
+    {
+      "id": "08d18f6e79b77a43e4f6b6f4e97eeecdd79d1741c34585f5e25e74e69bbf7da2",
+      "type": "PUBLISHED_BY",
+      "source_id": "guideline:alcohol-use-disorder",
+      "source_label": "Guideline",
+      "target_id": "organization:department-of-health-research",
+      "target_label": "Organization",
+      "document_id": "ICMR_STW_alcohol-use-disorder_f3459170",
+      "guideline_title": "Alcohol Use Disorder",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_alcohol-use-disorder_f3459170",
+        "guideline_title": "Alcohol Use Disorder",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "© Indian Council of Medical Research and Department of Health Research, Ministry of Health & Family Welfare, Government of India."
+      },
+      "source_text": "© Indian Council of Medical Research and Department of Health Research, Ministry of Health & Family Welfare, Government of India."
+    },
+    {
+      "id": "4cce99b4eb5c4509006ee5b5d1baf1f2e7370a877abbb60afc81f9cf07135427",
+      "type": "PART_OF_GUIDELINE",
+      "source_id": "workflow:alcohol-use-disorders",
+      "source_label": "Workflow",
+      "target_id": "guideline:alcohol-use-disorder",
+      "target_label": "Guideline",
+      "document_id": "ICMR_STW_alcohol-use-disorder_f3459170",
+      "guideline_title": "Alcohol Use Disorder",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_alcohol-use-disorder_f3459170",
+        "guideline_title": "Alcohol Use Disorder",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "ALCOHOL USE DISORDERS"
+      },
+      "source_text": "ALCOHOL USE DISORDERS"
+    },
+    {
+      "id": "ce1e8678f877ce57cfac9677e33d63e504e9194f641b3f68244e58a5199e641e",
+      "type": "MENTIONS",
+      "source_id": "workflow:alcohol-use-disorders",
+      "source_label": "Workflow",
+      "target_id": "disease:alcohol-use-disorders",
+      "target_label": "Disease",
+      "document_id": "ICMR_STW_alcohol-use-disorder_f3459170",
+      "guideline_title": "Alcohol Use Disorder",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_alcohol-use-disorder_f3459170",
+        "guideline_title": "Alcohol Use Disorder",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "ALCOHOL USE DISORDERS"
+      },
+      "source_text": "ALCOHOL USE DISORDERS"
+    },
+    {
+      "id": "b1743567fdf5beeb178e50759435dcccb6e8146a6cc12070730a74d371177fa0",
+      "type": "HAS_SECTION",
+      "source_id": "workflow:alcohol-use-disorders",
+      "source_label": "Workflow",
+      "target_id": "section:alcohol-use-disorders-complications",
+      "target_label": "Section",
+      "document_id": "ICMR_STW_alcohol-use-disorder_f3459170",
+      "guideline_title": "Alcohol Use Disorder",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_alcohol-use-disorder_f3459170",
+        "guideline_title": "Alcohol Use Disorder",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Complications:"
+      },
+      "source_text": "• Complications:"
+    },
+    {
+      "id": "da1f9075ae9cd82b7bf4bcbe7704b8c82f9827df9366f186dea56577595c8e75",
+      "type": "HAS_SECTION",
+      "source_id": "workflow:alcohol-use-disorders",
+      "source_label": "Workflow",
+      "target_id": "section:alcohol-use-disorders-diagnosis",
+      "target_label": "Section",
+      "document_id": "ICMR_STW_alcohol-use-disorder_f3459170",
+      "guideline_title": "Alcohol Use Disorder",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_alcohol-use-disorder_f3459170",
+        "guideline_title": "Alcohol Use Disorder",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "DIAGNOSIS"
+      },
+      "source_text": "DIAGNOSIS"
+    },
+    {
+      "id": "81d1436bcdee6670c50dd77d3e6fb3070191f5d53fee637870b53ade22a0daec",
+      "type": "HAS_SECTION",
+      "source_id": "workflow:alcohol-use-disorders",
+      "source_label": "Workflow",
+      "target_id": "section:alcohol-use-disorders-management",
+      "target_label": "Section",
+      "document_id": "ICMR_STW_alcohol-use-disorder_f3459170",
+      "guideline_title": "Alcohol Use Disorder",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_alcohol-use-disorder_f3459170",
+        "guideline_title": "Alcohol Use Disorder",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "MANAGEMENT"
+      },
+      "source_text": "MANAGEMENT"
+    },
+    {
+      "id": "8c0b96f84e8668a5ef8c36f9377e7b37d9e8b6a6bb14de4f92c5f6ef59ebb4c4",
+      "type": "HAS_SECTION",
+      "source_id": "workflow:alcohol-use-disorders",
+      "source_label": "Workflow",
+      "target_id": "section:alcohol-use-disorders-investigations",
+      "target_label": "Section",
+      "document_id": "ICMR_STW_alcohol-use-disorder_f3459170",
+      "guideline_title": "Alcohol Use Disorder",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_alcohol-use-disorder_f3459170",
+        "guideline_title": "Alcohol Use Disorder",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "INVESTIGATIONS"
+      },
+      "source_text": "INVESTIGATIONS"
+    },
+    {
+      "id": "4e65ea603658b486446d5407ed26513dde639cb3fe394beab61143da4f13cdc3",
+      "type": "HAS_SECTION",
+      "source_id": "workflow:alcohol-use-disorders",
+      "source_label": "Workflow",
+      "target_id": "section:alcohol-use-disorders-clinical-findings",
+      "target_label": "Section",
+      "document_id": "ICMR_STW_alcohol-use-disorder_f3459170",
+      "guideline_title": "Alcohol Use Disorder",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_alcohol-use-disorder_f3459170",
+        "guideline_title": "Alcohol Use Disorder",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "EXAMINATION"
+      },
+      "source_text": "EXAMINATION"
+    },
+    {
+      "id": "2123859c15b2434407d3a3ec345d41c325f37c6e31d6536207e77071d6748235",
+      "type": "HAS_SECTION",
+      "source_id": "workflow:alcohol-use-disorders",
+      "source_label": "Workflow",
+      "target_id": "section:alcohol-use-disorders-secondary-care",
+      "target_label": "Section",
+      "document_id": "ICMR_STW_alcohol-use-disorder_f3459170",
+      "guideline_title": "Alcohol Use Disorder",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_alcohol-use-disorder_f3459170",
+        "guideline_title": "Alcohol Use Disorder",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "SECONDARY CARE"
+      },
+      "source_text": "SECONDARY CARE"
+    },
+    {
+      "id": "e621040cc83dff923e0091da2923d9988cd34e21848b0d228f56fcf7ebbd7f89",
+      "type": "HAS_SECTION",
+      "source_id": "workflow:alcohol-use-disorders",
+      "source_label": "Workflow",
+      "target_id": "section:alcohol-use-disorders-tertiary-care",
+      "target_label": "Section",
+      "document_id": "ICMR_STW_alcohol-use-disorder_f3459170",
+      "guideline_title": "Alcohol Use Disorder",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_alcohol-use-disorder_f3459170",
+        "guideline_title": "Alcohol Use Disorder",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "TERTIARY CARE"
+      },
+      "source_text": "TERTIARY CARE"
+    },
+    {
+      "id": "be2b5c92de71fc5f34be534060aa290381fe30a86085e393755079c58b237c60",
+      "type": "HAS_SECTION",
+      "source_id": "workflow:alcohol-use-disorders",
+      "source_label": "Workflow",
+      "target_id": "section:alcohol-use-disorders-primary-care",
+      "target_label": "Section",
+      "document_id": "ICMR_STW_alcohol-use-disorder_f3459170",
+      "guideline_title": "Alcohol Use Disorder",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_alcohol-use-disorder_f3459170",
+        "guideline_title": "Alcohol Use Disorder",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "PRIMARY CARE"
+      },
+      "source_text": "PRIMARY CARE"
+    },
+    {
+      "id": "e5468feeb641254163111665ea70fe1569e5ca78dffc5c6ddbfffa5bfb3e0906",
+      "type": "HAS_CHUNK",
+      "source_id": "workflow:alcohol-use-disorders",
+      "source_label": "Workflow",
+      "target_id": "clinicalchunk:4e70679d2b87dd7df970687b",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_alcohol-use-disorder_f3459170",
+      "guideline_title": "Alcohol Use Disorder",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_alcohol-use-disorder_f3459170",
+        "guideline_title": "Alcohol Use Disorder",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Standard Treatment Workﬂow (STW) for the Management of ALCOHOL USE DISORDERS ICD10-F10 • Age at initiation, quantity, frequency and progression (daily use and/or morning drinking) • Time of last alcohol use and amount • Binge drinking ( men: 5 drinks over 2 hours; women: 4 drinks over 2 hours) • Withdrawal state: insomnia, restlessness, anxiety, tremors. Use of alcohol (or benzodiazepines) to relieve or avoid withdrawal symptoms. • Tolerance: increased doses of alcohol taken to achieve effects p"
+      },
+      "source_text": "Standard Treatment Workﬂow (STW) for the Management of ALCOHOL USE DISORDERS ICD10-F10 • Age at initiation, quantity, frequency and progression (daily use and/or morning drinking) • Time of last alcohol use and amount • Binge drinking ( men: 5 drinks over 2 hours; women: 4 drinks over 2 hours) • Withdrawal state: insomnia, restlessness, anxiety, tremors. Use of alcohol (or benzodiazepines) to relieve or avoid withdrawal symptoms. • Tolerance: increased doses of alcohol taken to achieve effects p"
+    },
+    {
+      "id": "a6c04130bf1a81fddc239f95f8cdc7b1789964ee41abec003e7e7cb18372fd89",
+      "type": "HAS_CHUNK",
+      "source_id": "workflow:alcohol-use-disorders",
+      "source_label": "Workflow",
+      "target_id": "clinicalchunk:b0ddc741569419871b8ed15c",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_alcohol-use-disorder_f3459170",
+      "guideline_title": "Alcohol Use Disorder",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_alcohol-use-disorder_f3459170",
+        "guideline_title": "Alcohol Use Disorder",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "and reasons for relapse • Co-morbid medical illness or psychiatric illness and their treatment • Complications: • Physical- gastritis, peripheral neuropathy, hepatic dysfunction, accidents/injuries • Psychosocial - loss of work, ﬁghts at home, ﬁnancial, legal problems NEUROLOGICAL SIGNS • Cerebellar signs • Peripheral neuropathy • Confusion CT head (in case of seizure/ delirium tremens) ASSESSMENT (DETAILED HISTORY) DIAGNOSIS KEEP A HIGH THRESHOLD FOR INVASIVE PROCEDURES Alcohol dependence (thre"
+      },
+      "source_text": "and reasons for relapse • Co-morbid medical illness or psychiatric illness and their treatment • Complications: • Physical- gastritis, peripheral neuropathy, hepatic dysfunction, accidents/injuries • Psychosocial - loss of work, ﬁghts at home, ﬁnancial, legal problems NEUROLOGICAL SIGNS • Cerebellar signs • Peripheral neuropathy • Confusion CT head (in case of seizure/ delirium tremens) ASSESSMENT (DETAILED HISTORY) DIAGNOSIS KEEP A HIGH THRESHOLD FOR INVASIVE PROCEDURES Alcohol dependence (thre"
+    },
+    {
+      "id": "014f07dd7598fd2298ac719f53ad67d32e9569670f44e8da04cc6b86f80f2833",
+      "type": "HAS_CHUNK",
+      "source_id": "section:alcohol-use-disorders-complications",
+      "source_label": "Section",
+      "target_id": "clinicalchunk:b0ddc741569419871b8ed15c",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_alcohol-use-disorder_f3459170",
+      "guideline_title": "Alcohol Use Disorder",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_alcohol-use-disorder_f3459170",
+        "guideline_title": "Alcohol Use Disorder",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "and reasons for relapse • Co-morbid medical illness or psychiatric illness and their treatment • Complications: • Physical- gastritis, peripheral neuropathy, hepatic dysfunction, accidents/injuries • Psychosocial - loss of work, ﬁghts at home, ﬁnancial, legal problems NEUROLOGICAL SIGNS • Cerebellar signs • Peripheral neuropathy • Confusion CT head (in case of seizure/ delirium tremens) ASSESSMENT (DETAILED HISTORY) DIAGNOSIS KEEP A HIGH THRESHOLD FOR INVASIVE PROCEDURES Alcohol dependence (thre"
+      },
+      "source_text": "and reasons for relapse • Co-morbid medical illness or psychiatric illness and their treatment • Complications: • Physical- gastritis, peripheral neuropathy, hepatic dysfunction, accidents/injuries • Psychosocial - loss of work, ﬁghts at home, ﬁnancial, legal problems NEUROLOGICAL SIGNS • Cerebellar signs • Peripheral neuropathy • Confusion CT head (in case of seizure/ delirium tremens) ASSESSMENT (DETAILED HISTORY) DIAGNOSIS KEEP A HIGH THRESHOLD FOR INVASIVE PROCEDURES Alcohol dependence (thre"
+    },
+    {
+      "id": "12868b63bb0a63e6c7edc1ac75c12145a2eb8e8d03c20f354869bd5ba2ed5de5",
+      "type": "HAS_CHUNK",
+      "source_id": "section:alcohol-use-disorders-diagnosis",
+      "source_label": "Section",
+      "target_id": "clinicalchunk:b0ddc741569419871b8ed15c",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_alcohol-use-disorder_f3459170",
+      "guideline_title": "Alcohol Use Disorder",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_alcohol-use-disorder_f3459170",
+        "guideline_title": "Alcohol Use Disorder",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "and reasons for relapse • Co-morbid medical illness or psychiatric illness and their treatment • Complications: • Physical- gastritis, peripheral neuropathy, hepatic dysfunction, accidents/injuries • Psychosocial - loss of work, ﬁghts at home, ﬁnancial, legal problems NEUROLOGICAL SIGNS • Cerebellar signs • Peripheral neuropathy • Confusion CT head (in case of seizure/ delirium tremens) ASSESSMENT (DETAILED HISTORY) DIAGNOSIS KEEP A HIGH THRESHOLD FOR INVASIVE PROCEDURES Alcohol dependence (thre"
+      },
+      "source_text": "and reasons for relapse • Co-morbid medical illness or psychiatric illness and their treatment • Complications: • Physical- gastritis, peripheral neuropathy, hepatic dysfunction, accidents/injuries • Psychosocial - loss of work, ﬁghts at home, ﬁnancial, legal problems NEUROLOGICAL SIGNS • Cerebellar signs • Peripheral neuropathy • Confusion CT head (in case of seizure/ delirium tremens) ASSESSMENT (DETAILED HISTORY) DIAGNOSIS KEEP A HIGH THRESHOLD FOR INVASIVE PROCEDURES Alcohol dependence (thre"
+    },
+    {
+      "id": "0fe9e5c077cdaf5799b023d85055d0924a63cd02b098b15c851bbb0aab04f81e",
+      "type": "HAS_CHUNK",
+      "source_id": "section:alcohol-use-disorders-diagnosis",
+      "source_label": "Section",
+      "target_id": "clinicalchunk:af79703a2431c697d91a2ebe",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_alcohol-use-disorder_f3459170",
+      "guideline_title": "Alcohol Use Disorder",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_alcohol-use-disorder_f3459170",
+        "guideline_title": "Alcohol Use Disorder",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "despite clear evidence of harmful consequences MANAGEMENT INVESTIGATIONS Hazardous or Harmful use • Involvement in risky behaviours such as binge drinking, driving under the inﬂuence of alcohol • It should have resulted in harmful physical or psychosocial consequences Poly-substance use INDICATIONS FOR ADMISSION Failure of outpatient treatment H/o withdrawal seizures/ delirium tremens Co-morbid signiﬁcant medical illness and/or psychiatric illness This STW has been prepared by national experts o"
+      },
+      "source_text": "despite clear evidence of harmful consequences MANAGEMENT INVESTIGATIONS Hazardous or Harmful use • Involvement in risky behaviours such as binge drinking, driving under the inﬂuence of alcohol • It should have resulted in harmful physical or psychosocial consequences Poly-substance use INDICATIONS FOR ADMISSION Failure of outpatient treatment H/o withdrawal seizures/ delirium tremens Co-morbid signiﬁcant medical illness and/or psychiatric illness This STW has been prepared by national experts o"
+    },
+    {
+      "id": "67fabaec05961a1f8ced642fc528389a673efaa61ef1d19f59c83b1e3ea90a90",
+      "type": "HAS_CHUNK",
+      "source_id": "section:alcohol-use-disorders-management",
+      "source_label": "Section",
+      "target_id": "clinicalchunk:af79703a2431c697d91a2ebe",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_alcohol-use-disorder_f3459170",
+      "guideline_title": "Alcohol Use Disorder",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_alcohol-use-disorder_f3459170",
+        "guideline_title": "Alcohol Use Disorder",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "despite clear evidence of harmful consequences MANAGEMENT INVESTIGATIONS Hazardous or Harmful use • Involvement in risky behaviours such as binge drinking, driving under the inﬂuence of alcohol • It should have resulted in harmful physical or psychosocial consequences Poly-substance use INDICATIONS FOR ADMISSION Failure of outpatient treatment H/o withdrawal seizures/ delirium tremens Co-morbid signiﬁcant medical illness and/or psychiatric illness This STW has been prepared by national experts o"
+      },
+      "source_text": "despite clear evidence of harmful consequences MANAGEMENT INVESTIGATIONS Hazardous or Harmful use • Involvement in risky behaviours such as binge drinking, driving under the inﬂuence of alcohol • It should have resulted in harmful physical or psychosocial consequences Poly-substance use INDICATIONS FOR ADMISSION Failure of outpatient treatment H/o withdrawal seizures/ delirium tremens Co-morbid signiﬁcant medical illness and/or psychiatric illness This STW has been prepared by national experts o"
+    },
+    {
+      "id": "3d020359b0f584553cb7b90f943f098edc621b27f4debf8b7d746215172acfcf",
+      "type": "HAS_CHUNK",
+      "source_id": "section:alcohol-use-disorders-investigations",
+      "source_label": "Section",
+      "target_id": "clinicalchunk:af79703a2431c697d91a2ebe",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_alcohol-use-disorder_f3459170",
+      "guideline_title": "Alcohol Use Disorder",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_alcohol-use-disorder_f3459170",
+        "guideline_title": "Alcohol Use Disorder",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "despite clear evidence of harmful consequences MANAGEMENT INVESTIGATIONS Hazardous or Harmful use • Involvement in risky behaviours such as binge drinking, driving under the inﬂuence of alcohol • It should have resulted in harmful physical or psychosocial consequences Poly-substance use INDICATIONS FOR ADMISSION Failure of outpatient treatment H/o withdrawal seizures/ delirium tremens Co-morbid signiﬁcant medical illness and/or psychiatric illness This STW has been prepared by national experts o"
+      },
+      "source_text": "despite clear evidence of harmful consequences MANAGEMENT INVESTIGATIONS Hazardous or Harmful use • Involvement in risky behaviours such as binge drinking, driving under the inﬂuence of alcohol • It should have resulted in harmful physical or psychosocial consequences Poly-substance use INDICATIONS FOR ADMISSION Failure of outpatient treatment H/o withdrawal seizures/ delirium tremens Co-morbid signiﬁcant medical illness and/or psychiatric illness This STW has been prepared by national experts o"
+    },
+    {
+      "id": "a89cbff45b99858d9165094cc58de92cade6fb2054a5a3824ae8739e63cff0ae",
+      "type": "HAS_CHUNK",
+      "source_id": "section:alcohol-use-disorders-investigations",
+      "source_label": "Section",
+      "target_id": "clinicalchunk:f69bf9618d08a5e9e3101802",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_alcohol-use-disorder_f3459170",
+      "guideline_title": "Alcohol Use Disorder",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_alcohol-use-disorder_f3459170",
+        "guideline_title": "Alcohol Use Disorder",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "ces. Kindly visit our web portal (stw.icmr.org.in) for more information. © Indian Council of Medical Research and Department of Health Research, Ministry of Health & Family Welfare, Government of India. VITALS • BP • Pulse Rate • Temperature WITHDRAWAL SIGNS • Tremor • Sweating • Tachycardia SIGNS OF HEPATIC DYSFUNCTION • Enlarged liver • Icterus • Abdominal swelling EXAMINATION WITHDRAWAL MANAGEMENT • Tab Diazepam (20-40mg/day in divided doses) based on severity of withdrawals. • Monitor and ti"
+      },
+      "source_text": "ces. Kindly visit our web portal (stw.icmr.org.in) for more information. © Indian Council of Medical Research and Department of Health Research, Ministry of Health & Family Welfare, Government of India. VITALS • BP • Pulse Rate • Temperature WITHDRAWAL SIGNS • Tremor • Sweating • Tachycardia SIGNS OF HEPATIC DYSFUNCTION • Enlarged liver • Icterus • Abdominal swelling EXAMINATION WITHDRAWAL MANAGEMENT • Tab Diazepam (20-40mg/day in divided doses) based on severity of withdrawals. • Monitor and ti"
+    },
+    {
+      "id": "98b7389580b619f612195dc32a466121f0c1b44a2203e167b2f2537738764b4f",
+      "type": "HAS_CHUNK",
+      "source_id": "section:alcohol-use-disorders-clinical-findings",
+      "source_label": "Section",
+      "target_id": "clinicalchunk:f69bf9618d08a5e9e3101802",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_alcohol-use-disorder_f3459170",
+      "guideline_title": "Alcohol Use Disorder",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_alcohol-use-disorder_f3459170",
+        "guideline_title": "Alcohol Use Disorder",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "ces. Kindly visit our web portal (stw.icmr.org.in) for more information. © Indian Council of Medical Research and Department of Health Research, Ministry of Health & Family Welfare, Government of India. VITALS • BP • Pulse Rate • Temperature WITHDRAWAL SIGNS • Tremor • Sweating • Tachycardia SIGNS OF HEPATIC DYSFUNCTION • Enlarged liver • Icterus • Abdominal swelling EXAMINATION WITHDRAWAL MANAGEMENT • Tab Diazepam (20-40mg/day in divided doses) based on severity of withdrawals. • Monitor and ti"
+      },
+      "source_text": "ces. Kindly visit our web portal (stw.icmr.org.in) for more information. © Indian Council of Medical Research and Department of Health Research, Ministry of Health & Family Welfare, Government of India. VITALS • BP • Pulse Rate • Temperature WITHDRAWAL SIGNS • Tremor • Sweating • Tachycardia SIGNS OF HEPATIC DYSFUNCTION • Enlarged liver • Icterus • Abdominal swelling EXAMINATION WITHDRAWAL MANAGEMENT • Tab Diazepam (20-40mg/day in divided doses) based on severity of withdrawals. • Monitor and ti"
+    },
+    {
+      "id": "9e9afe82d18d74271632fe01693ccd04df22183916d1bd145d06c84c447f57ee",
+      "type": "HAS_CHUNK",
+      "source_id": "section:alcohol-use-disorders-clinical-findings",
+      "source_label": "Section",
+      "target_id": "clinicalchunk:6596707dde21c7a25d1b578b",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_alcohol-use-disorder_f3459170",
+      "guideline_title": "Alcohol Use Disorder",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_alcohol-use-disorder_f3459170",
+        "guideline_title": "Alcohol Use Disorder",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "ved beneﬁts and to arrive at a decision to reduce or stop alcohol use. Includes (FRAMES) : • Feedback about alcohol related problems • Responsibility – acknowledging that the patient is responsible for making the decision about their alcohol use • Advice regarding the harms associated with continued use • Menu of alternative change options (includes identifying alternative activities such as hobbies, involving the family in treatment) • Empathetic attitude • Self eﬃcacy - to encourage patients’ "
+      },
+      "source_text": "ved beneﬁts and to arrive at a decision to reduce or stop alcohol use. Includes (FRAMES) : • Feedback about alcohol related problems • Responsibility – acknowledging that the patient is responsible for making the decision about their alcohol use • Advice regarding the harms associated with continued use • Menu of alternative change options (includes identifying alternative activities such as hobbies, involving the family in treatment) • Empathetic attitude • Self eﬃcacy - to encourage patients’ "
+    },
+    {
+      "id": "39df9f14346f006e8ad0a8f498be69ebee37ab84761114ba582a7639f39b3ba7",
+      "type": "HAS_CHUNK",
+      "source_id": "section:alcohol-use-disorders-clinical-findings",
+      "source_label": "Section",
+      "target_id": "clinicalchunk:da97e966b26881ae7040c396",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_alcohol-use-disorder_f3459170",
+      "guideline_title": "Alcohol Use Disorder",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_alcohol-use-disorder_f3459170",
+        "guideline_title": "Alcohol Use Disorder",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "g, headache, vomiting, reduction of blood pressure, arrhythmias) • Ability of health personnel in the area to handle a potential reaction • Relapse prevention counselling: • Identify cues leading to craving (like person, place, situation etc) • Develop strategies to deal with them effectively Universal screening for every patient attending any healthcare facility Special attention to: (AUDIT can be used for screening) H/ o head injury Appearing under inﬂuence of alcohol H/ o impaired social, occ"
+      },
+      "source_text": "g, headache, vomiting, reduction of blood pressure, arrhythmias) • Ability of health personnel in the area to handle a potential reaction • Relapse prevention counselling: • Identify cues leading to craving (like person, place, situation etc) • Develop strategies to deal with them effectively Universal screening for every patient attending any healthcare facility Special attention to: (AUDIT can be used for screening) H/ o head injury Appearing under inﬂuence of alcohol H/ o impaired social, occ"
+    },
+    {
+      "id": "30fb3a0d43c1517945a26275b3293cab509dded2a36062808f989bcac900f458",
+      "type": "HAS_CHUNK",
+      "source_id": "section:alcohol-use-disorders-secondary-care",
+      "source_label": "Section",
+      "target_id": "clinicalchunk:da97e966b26881ae7040c396",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_alcohol-use-disorder_f3459170",
+      "guideline_title": "Alcohol Use Disorder",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_alcohol-use-disorder_f3459170",
+        "guideline_title": "Alcohol Use Disorder",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "g, headache, vomiting, reduction of blood pressure, arrhythmias) • Ability of health personnel in the area to handle a potential reaction • Relapse prevention counselling: • Identify cues leading to craving (like person, place, situation etc) • Develop strategies to deal with them effectively Universal screening for every patient attending any healthcare facility Special attention to: (AUDIT can be used for screening) H/ o head injury Appearing under inﬂuence of alcohol H/ o impaired social, occ"
+      },
+      "source_text": "g, headache, vomiting, reduction of blood pressure, arrhythmias) • Ability of health personnel in the area to handle a potential reaction • Relapse prevention counselling: • Identify cues leading to craving (like person, place, situation etc) • Develop strategies to deal with them effectively Universal screening for every patient attending any healthcare facility Special attention to: (AUDIT can be used for screening) H/ o head injury Appearing under inﬂuence of alcohol H/ o impaired social, occ"
+    },
+    {
+      "id": "d45791d23fe2f8f13311c3ce897e34cffdb7e6c7d1ff5b04464299637727358a",
+      "type": "HAS_CHUNK",
+      "source_id": "section:alcohol-use-disorders-secondary-care",
+      "source_label": "Section",
+      "target_id": "clinicalchunk:38cbbb6e8c355ed1f8fb3848",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_alcohol-use-disorder_f3459170",
+      "guideline_title": "Alcohol Use Disorder",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_alcohol-use-disorder_f3459170",
+        "guideline_title": "Alcohol Use Disorder",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "ent of additional psychiatric disorder or substance use disorder TERTIARY CARE • Treatment of delirium tremens • R/ o head injury, hepatic encephalopathy, Wernicke’s encephalopathy • R/ o other causes of delirium • Manage on similar lines as withdrawal seizures • Management in ICU setting when indicated • Consult with other medical specialists (like gastroenterology or medicine for hematemesis). • Management for suicidality or violence when emergent threat PRIMARY CARE • Alcohol Hazardous/ Harmf"
+      },
+      "source_text": "ent of additional psychiatric disorder or substance use disorder TERTIARY CARE • Treatment of delirium tremens • R/ o head injury, hepatic encephalopathy, Wernicke’s encephalopathy • R/ o other causes of delirium • Manage on similar lines as withdrawal seizures • Management in ICU setting when indicated • Consult with other medical specialists (like gastroenterology or medicine for hematemesis). • Management for suicidality or violence when emergent threat PRIMARY CARE • Alcohol Hazardous/ Harmf"
+    },
+    {
+      "id": "026b58f2aedb5eeaca354912d073c5685bfd2283b6fd6ee9c2c6dd7f53611c19",
+      "type": "HAS_CHUNK",
+      "source_id": "section:alcohol-use-disorders-tertiary-care",
+      "source_label": "Section",
+      "target_id": "clinicalchunk:38cbbb6e8c355ed1f8fb3848",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_alcohol-use-disorder_f3459170",
+      "guideline_title": "Alcohol Use Disorder",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_alcohol-use-disorder_f3459170",
+        "guideline_title": "Alcohol Use Disorder",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "ent of additional psychiatric disorder or substance use disorder TERTIARY CARE • Treatment of delirium tremens • R/ o head injury, hepatic encephalopathy, Wernicke’s encephalopathy • R/ o other causes of delirium • Manage on similar lines as withdrawal seizures • Management in ICU setting when indicated • Consult with other medical specialists (like gastroenterology or medicine for hematemesis). • Management for suicidality or violence when emergent threat PRIMARY CARE • Alcohol Hazardous/ Harmf"
+      },
+      "source_text": "ent of additional psychiatric disorder or substance use disorder TERTIARY CARE • Treatment of delirium tremens • R/ o head injury, hepatic encephalopathy, Wernicke’s encephalopathy • R/ o other causes of delirium • Manage on similar lines as withdrawal seizures • Management in ICU setting when indicated • Consult with other medical specialists (like gastroenterology or medicine for hematemesis). • Management for suicidality or violence when emergent threat PRIMARY CARE • Alcohol Hazardous/ Harmf"
+    },
+    {
+      "id": "4c46e72ff5a3b875c96a153001f8e46d4eec083402dab99210c1961f0d86c8e7",
+      "type": "HAS_CHUNK",
+      "source_id": "section:alcohol-use-disorders-primary-care",
+      "source_label": "Section",
+      "target_id": "clinicalchunk:38cbbb6e8c355ed1f8fb3848",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_alcohol-use-disorder_f3459170",
+      "guideline_title": "Alcohol Use Disorder",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_alcohol-use-disorder_f3459170",
+        "guideline_title": "Alcohol Use Disorder",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "ent of additional psychiatric disorder or substance use disorder TERTIARY CARE • Treatment of delirium tremens • R/ o head injury, hepatic encephalopathy, Wernicke’s encephalopathy • R/ o other causes of delirium • Manage on similar lines as withdrawal seizures • Management in ICU setting when indicated • Consult with other medical specialists (like gastroenterology or medicine for hematemesis). • Management for suicidality or violence when emergent threat PRIMARY CARE • Alcohol Hazardous/ Harmf"
+      },
+      "source_text": "ent of additional psychiatric disorder or substance use disorder TERTIARY CARE • Treatment of delirium tremens • R/ o head injury, hepatic encephalopathy, Wernicke’s encephalopathy • R/ o other causes of delirium • Manage on similar lines as withdrawal seizures • Management in ICU setting when indicated • Consult with other medical specialists (like gastroenterology or medicine for hematemesis). • Management for suicidality or violence when emergent threat PRIMARY CARE • Alcohol Hazardous/ Harmf"
+    },
+    {
+      "id": "4f66f149e58a1ea7abf5c47f2f537795e7cdfdc95c11534c35ceb742047593af",
+      "type": "HAS_CHUNK",
+      "source_id": "section:alcohol-use-disorders-primary-care",
+      "source_label": "Section",
+      "target_id": "clinicalchunk:0e9b56e4428154d5e7c26dd3",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_alcohol-use-disorder_f3459170",
+      "guideline_title": "Alcohol Use Disorder",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_alcohol-use-disorder_f3459170",
+        "guideline_title": "Alcohol Use Disorder",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "E IF Department of Health Research Ministry of Health and Family Welfare, Government of India October/ 2019 stw.icmr.org.in"
+      },
+      "source_text": "E IF Department of Health Research Ministry of Health and Family Welfare, Government of India October/ 2019 stw.icmr.org.in"
+    },
+    {
+      "id": "0eb2beb06352ad35048e97bae783794532b77ec8e954a0ca62622f91658ac52b",
+      "type": "SUPPORTED_BY",
+      "source_id": "icd10code:f10",
+      "source_label": "ICD10Code",
+      "target_id": "clinicalchunk:4e70679d2b87dd7df970687b",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_alcohol-use-disorder_f3459170",
+      "guideline_title": "Alcohol Use Disorder",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_alcohol-use-disorder_f3459170",
+        "guideline_title": "Alcohol Use Disorder",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "ICD10-F10"
+      },
+      "source_text": "ICD10-F10"
+    },
+    {
+      "id": "342ad9db64cb11fce83f59678d52092dcc36c03db633d384e1d23f62c5c30dac",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:4e70679d2b87dd7df970687b",
+      "source_label": "ClinicalChunk",
+      "target_id": "icd10code:f10",
+      "target_label": "ICD10Code",
+      "document_id": "ICMR_STW_alcohol-use-disorder_f3459170",
+      "guideline_title": "Alcohol Use Disorder",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_alcohol-use-disorder_f3459170",
+        "guideline_title": "Alcohol Use Disorder",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "ICD10-F10"
+      },
+      "source_text": "ICD10-F10"
+    },
+    {
+      "id": "20a6ecb68eb25334ec8259d34ec7fa94e26811a187ae2e897cd67351553f95c1",
+      "type": "MENTIONS",
+      "source_id": "disease:alcohol-use-disorders",
+      "source_label": "Disease",
+      "target_id": "icd10code:f10",
+      "target_label": "ICD10Code",
+      "document_id": "ICMR_STW_alcohol-use-disorder_f3459170",
+      "guideline_title": "Alcohol Use Disorder",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_alcohol-use-disorder_f3459170",
+        "guideline_title": "Alcohol Use Disorder",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "ICD10-F10"
+      },
+      "source_text": "ICD10-F10"
+    },
+    {
+      "id": "5d75248b55557e9644750854d6c2cb4bef4d7a762836b6b6dd5a31b867596f0c",
+      "type": "SUPPORTED_BY",
+      "source_id": "symptom:seizure",
+      "source_label": "Symptom",
+      "target_id": "clinicalchunk:b0ddc741569419871b8ed15c",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_alcohol-use-disorder_f3459170",
+      "guideline_title": "Alcohol Use Disorder",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_alcohol-use-disorder_f3459170",
+        "guideline_title": "Alcohol Use Disorder",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "CT head (in case of seizure/ delirium tremens)"
+      },
+      "source_text": "CT head (in case of seizure/ delirium tremens)"
+    },
+    {
+      "id": "750d7eb1e6fcbb264e77a46e5e6b5af2ae7d20e7e20d078d48e412bc7b9d2279",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:b0ddc741569419871b8ed15c",
+      "source_label": "ClinicalChunk",
+      "target_id": "symptom:seizure",
+      "target_label": "Symptom",
+      "document_id": "ICMR_STW_alcohol-use-disorder_f3459170",
+      "guideline_title": "Alcohol Use Disorder",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_alcohol-use-disorder_f3459170",
+        "guideline_title": "Alcohol Use Disorder",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "CT head (in case of seizure/ delirium tremens)"
+      },
+      "source_text": "CT head (in case of seizure/ delirium tremens)"
+    },
+    {
+      "id": "4742ae267fbbaba35841d219625b1e7b039486d0f7440099b9257a514f0b2c9a",
+      "type": "HAS_SYMPTOM",
+      "source_id": "disease:alcohol-use-disorders",
+      "source_label": "Disease",
+      "target_id": "symptom:seizure",
+      "target_label": "Symptom",
+      "document_id": "ICMR_STW_alcohol-use-disorder_f3459170",
+      "guideline_title": "Alcohol Use Disorder",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_alcohol-use-disorder_f3459170",
+        "guideline_title": "Alcohol Use Disorder",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "CT head (in case of seizure/ delirium tremens)"
+      },
+      "source_text": "CT head (in case of seizure/ delirium tremens)"
+    },
+    {
+      "id": "816fa6dbf1e6e00c7d25e2b718a6846899fae6854bee9073a13e784d9ba56af8",
+      "type": "SUPPORTED_BY",
+      "source_id": "diagnostictest:computed-tomography",
+      "source_label": "DiagnosticTest",
+      "target_id": "clinicalchunk:b0ddc741569419871b8ed15c",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_alcohol-use-disorder_f3459170",
+      "guideline_title": "Alcohol Use Disorder",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_alcohol-use-disorder_f3459170",
+        "guideline_title": "Alcohol Use Disorder",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "CT head (in case of seizure/ delirium tremens)"
+      },
+      "source_text": "CT head (in case of seizure/ delirium tremens)"
+    },
+    {
+      "id": "cc0f48e852693f9186c30163cd928b5ff225ecbb4984cf9c5a8a1806a7786d26",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:b0ddc741569419871b8ed15c",
+      "source_label": "ClinicalChunk",
+      "target_id": "diagnostictest:computed-tomography",
+      "target_label": "DiagnosticTest",
+      "document_id": "ICMR_STW_alcohol-use-disorder_f3459170",
+      "guideline_title": "Alcohol Use Disorder",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_alcohol-use-disorder_f3459170",
+        "guideline_title": "Alcohol Use Disorder",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "CT head (in case of seizure/ delirium tremens)"
+      },
+      "source_text": "CT head (in case of seizure/ delirium tremens)"
+    },
+    {
+      "id": "e7f5f69228faca211da37be01901886d4f5254dabaab57266a12b430e8b30adb",
+      "type": "REQUIRES_TEST",
+      "source_id": "disease:alcohol-use-disorders",
+      "source_label": "Disease",
+      "target_id": "diagnostictest:computed-tomography",
+      "target_label": "DiagnosticTest",
+      "document_id": "ICMR_STW_alcohol-use-disorder_f3459170",
+      "guideline_title": "Alcohol Use Disorder",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_alcohol-use-disorder_f3459170",
+        "guideline_title": "Alcohol Use Disorder",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "CT head (in case of seizure/ delirium tremens)"
+      },
+      "source_text": "CT head (in case of seizure/ delirium tremens)"
+    },
+    {
+      "id": "6df0b9a13957ad201b502a51982ac98213ed38bbc442e824104e09a13280a333",
+      "type": "SUPPORTED_BY",
+      "source_id": "diagnostictest:involvement-in-risky-behaviours-such",
+      "source_label": "DiagnosticTest",
+      "target_id": "clinicalchunk:af79703a2431c697d91a2ebe",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_alcohol-use-disorder_f3459170",
+      "guideline_title": "Alcohol Use Disorder",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_alcohol-use-disorder_f3459170",
+        "guideline_title": "Alcohol Use Disorder",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Involvement in risky behaviours such"
+      },
+      "source_text": "• Involvement in risky behaviours such"
+    },
+    {
+      "id": "0fc0fddb220fd6e8f9366619c231cc6d45599ec3d167d1a47cd7dd2520518e15",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:af79703a2431c697d91a2ebe",
+      "source_label": "ClinicalChunk",
+      "target_id": "diagnostictest:involvement-in-risky-behaviours-such",
+      "target_label": "DiagnosticTest",
+      "document_id": "ICMR_STW_alcohol-use-disorder_f3459170",
+      "guideline_title": "Alcohol Use Disorder",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_alcohol-use-disorder_f3459170",
+        "guideline_title": "Alcohol Use Disorder",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Involvement in risky behaviours such"
+      },
+      "source_text": "• Involvement in risky behaviours such"
+    },
+    {
+      "id": "ab4bd964f202537a4d51c4beb3061582a4192c00adc9c914c5ed6849201952fa",
+      "type": "REQUIRES_TEST",
+      "source_id": "disease:alcohol-use-disorders",
+      "source_label": "Disease",
+      "target_id": "diagnostictest:involvement-in-risky-behaviours-such",
+      "target_label": "DiagnosticTest",
+      "document_id": "ICMR_STW_alcohol-use-disorder_f3459170",
+      "guideline_title": "Alcohol Use Disorder",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_alcohol-use-disorder_f3459170",
+        "guideline_title": "Alcohol Use Disorder",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Involvement in risky behaviours such"
+      },
+      "source_text": "• Involvement in risky behaviours such"
+    },
+    {
+      "id": "a1b60a62a7a8bdbb3dc903e676037cb0ff8215f5782f4d707078e4509cadeb70",
+      "type": "SUPPORTED_BY",
+      "source_id": "diagnostictest:it-should-have-resulted-in-harmful",
+      "source_label": "DiagnosticTest",
+      "target_id": "clinicalchunk:af79703a2431c697d91a2ebe",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_alcohol-use-disorder_f3459170",
+      "guideline_title": "Alcohol Use Disorder",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_alcohol-use-disorder_f3459170",
+        "guideline_title": "Alcohol Use Disorder",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• It should have resulted in harmful"
+      },
+      "source_text": "• It should have resulted in harmful"
+    },
+    {
+      "id": "de7c94d54c0a52bbc9469e37f6fa489bc3e27898c5919ce76f398bbb87d4dc79",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:af79703a2431c697d91a2ebe",
+      "source_label": "ClinicalChunk",
+      "target_id": "diagnostictest:it-should-have-resulted-in-harmful",
+      "target_label": "DiagnosticTest",
+      "document_id": "ICMR_STW_alcohol-use-disorder_f3459170",
+      "guideline_title": "Alcohol Use Disorder",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_alcohol-use-disorder_f3459170",
+        "guideline_title": "Alcohol Use Disorder",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• It should have resulted in harmful"
+      },
+      "source_text": "• It should have resulted in harmful"
+    },
+    {
+      "id": "562de2ee5f4a6c540ea9158fa2ed1728fa6f0acff787454f7f944e32d0e546c7",
+      "type": "REQUIRES_TEST",
+      "source_id": "disease:alcohol-use-disorders",
+      "source_label": "Disease",
+      "target_id": "diagnostictest:it-should-have-resulted-in-harmful",
+      "target_label": "DiagnosticTest",
+      "document_id": "ICMR_STW_alcohol-use-disorder_f3459170",
+      "guideline_title": "Alcohol Use Disorder",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_alcohol-use-disorder_f3459170",
+        "guideline_title": "Alcohol Use Disorder",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• It should have resulted in harmful"
+      },
+      "source_text": "• It should have resulted in harmful"
+    },
+    {
+      "id": "dfde2d0cec510895ca3c83b642933bb3305b3d92a3d59e6fff276fae5fb2f2ed",
+      "type": "SUPPORTED_BY",
+      "source_id": "clinicalfinding:tachycardia",
+      "source_label": "ClinicalFinding",
+      "target_id": "clinicalchunk:f69bf9618d08a5e9e3101802",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_alcohol-use-disorder_f3459170",
+      "guideline_title": "Alcohol Use Disorder",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_alcohol-use-disorder_f3459170",
+        "guideline_title": "Alcohol Use Disorder",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Tachycardia"
+      },
+      "source_text": "Tachycardia"
+    },
+    {
+      "id": "9d7d4a2ae7f20b1e17e4f4871f5182bd81b3c31b83abce79ac221f87d0daa5d9",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:f69bf9618d08a5e9e3101802",
+      "source_label": "ClinicalChunk",
+      "target_id": "clinicalfinding:tachycardia",
+      "target_label": "ClinicalFinding",
+      "document_id": "ICMR_STW_alcohol-use-disorder_f3459170",
+      "guideline_title": "Alcohol Use Disorder",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_alcohol-use-disorder_f3459170",
+        "guideline_title": "Alcohol Use Disorder",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Tachycardia"
+      },
+      "source_text": "Tachycardia"
+    },
+    {
+      "id": "23f26d8c7674836351625b80b3e52ace9fd98b3e49a6a32a832befdf2101cc98",
+      "type": "HAS_FINDING",
+      "source_id": "disease:alcohol-use-disorders",
+      "source_label": "Disease",
+      "target_id": "clinicalfinding:tachycardia",
+      "target_label": "ClinicalFinding",
+      "document_id": "ICMR_STW_alcohol-use-disorder_f3459170",
+      "guideline_title": "Alcohol Use Disorder",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_alcohol-use-disorder_f3459170",
+        "guideline_title": "Alcohol Use Disorder",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Tachycardia"
+      },
+      "source_text": "Tachycardia"
+    },
+    {
+      "id": "63788a6fe5782390f4a174b2abc5b8d84c248e125678daf568f824ff8d4fc8f0",
+      "type": "SUPPORTED_BY",
+      "source_id": "symptom:swelling",
+      "source_label": "Symptom",
+      "target_id": "clinicalchunk:f69bf9618d08a5e9e3101802",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_alcohol-use-disorder_f3459170",
+      "guideline_title": "Alcohol Use Disorder",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_alcohol-use-disorder_f3459170",
+        "guideline_title": "Alcohol Use Disorder",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Abdominal swelling"
+      },
+      "source_text": "Abdominal swelling"
+    },
+    {
+      "id": "9e34f628496e589135129c042c810d486eaa702bb42246a635d3a9ebf719ab2c",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:f69bf9618d08a5e9e3101802",
+      "source_label": "ClinicalChunk",
+      "target_id": "symptom:swelling",
+      "target_label": "Symptom",
+      "document_id": "ICMR_STW_alcohol-use-disorder_f3459170",
+      "guideline_title": "Alcohol Use Disorder",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_alcohol-use-disorder_f3459170",
+        "guideline_title": "Alcohol Use Disorder",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Abdominal swelling"
+      },
+      "source_text": "Abdominal swelling"
+    },
+    {
+      "id": "ac6b960d9d8868e705438400a91d4ef4e67eabed4c687cd79f56de673a8e5ea5",
+      "type": "HAS_SYMPTOM",
+      "source_id": "disease:alcohol-use-disorders",
+      "source_label": "Disease",
+      "target_id": "symptom:swelling",
+      "target_label": "Symptom",
+      "document_id": "ICMR_STW_alcohol-use-disorder_f3459170",
+      "guideline_title": "Alcohol Use Disorder",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_alcohol-use-disorder_f3459170",
+        "guideline_title": "Alcohol Use Disorder",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Abdominal swelling"
+      },
+      "source_text": "Abdominal swelling"
+    },
+    {
+      "id": "8dfa392ad3417982c072be09a3112ff2ba834c4576b7e047cfa3eb46e543e300",
+      "type": "SUPPORTED_BY",
+      "source_id": "medication:diazepam",
+      "source_label": "Medication",
+      "target_id": "clinicalchunk:f69bf9618d08a5e9e3101802",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_alcohol-use-disorder_f3459170",
+      "guideline_title": "Alcohol Use Disorder",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_alcohol-use-disorder_f3459170",
+        "guideline_title": "Alcohol Use Disorder",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Tab Diazepam"
+      },
+      "source_text": "Tab Diazepam"
+    },
+    {
+      "id": "6590c8c09ab9fbe821e32dc351527851d0311e14e4ecf7eb0b448b2dd2f92df9",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:f69bf9618d08a5e9e3101802",
+      "source_label": "ClinicalChunk",
+      "target_id": "medication:diazepam",
+      "target_label": "Medication",
+      "document_id": "ICMR_STW_alcohol-use-disorder_f3459170",
+      "guideline_title": "Alcohol Use Disorder",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_alcohol-use-disorder_f3459170",
+        "guideline_title": "Alcohol Use Disorder",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Tab Diazepam"
+      },
+      "source_text": "Tab Diazepam"
+    },
+    {
+      "id": "62a9e3d502226c5e78c061cbc55a02f45dee3bb2d2d5307be21090fa3cccc478",
+      "type": "SUPPORTED_BY",
+      "source_id": "medication:lorazepam",
+      "source_label": "Medication",
+      "target_id": "clinicalchunk:f69bf9618d08a5e9e3101802",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_alcohol-use-disorder_f3459170",
+      "guideline_title": "Alcohol Use Disorder",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_alcohol-use-disorder_f3459170",
+        "guideline_title": "Alcohol Use Disorder",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Lorazepam (2 mg"
+      },
+      "source_text": "Lorazepam (2 mg"
+    },
+    {
+      "id": "2b35c885552d0b5515d01f7858b2e211bc64c73fcef2ba9ecaae44624a516636",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:f69bf9618d08a5e9e3101802",
+      "source_label": "ClinicalChunk",
+      "target_id": "medication:lorazepam",
+      "target_label": "Medication",
+      "document_id": "ICMR_STW_alcohol-use-disorder_f3459170",
+      "guideline_title": "Alcohol Use Disorder",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_alcohol-use-disorder_f3459170",
+        "guideline_title": "Alcohol Use Disorder",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Lorazepam (2 mg"
+      },
+      "source_text": "Lorazepam (2 mg"
+    },
+    {
+      "id": "f410e1f9222913a4bf2badb286faae33803a56db40795863e4c3ff8f3b1eb598",
+      "type": "SUPPORTED_BY",
+      "source_id": "diagnostictest:complete-blood-count",
+      "source_label": "DiagnosticTest",
+      "target_id": "clinicalchunk:f69bf9618d08a5e9e3101802",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_alcohol-use-disorder_f3459170",
+      "guideline_title": "Alcohol Use Disorder",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_alcohol-use-disorder_f3459170",
+        "guideline_title": "Alcohol Use Disorder",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "CBC"
+      },
+      "source_text": "CBC"
+    },
+    {
+      "id": "7efa6d6b3481f886110182db46df7aebdbb46c681e2b32a63f942f06cbb93e94",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:f69bf9618d08a5e9e3101802",
+      "source_label": "ClinicalChunk",
+      "target_id": "diagnostictest:complete-blood-count",
+      "target_label": "DiagnosticTest",
+      "document_id": "ICMR_STW_alcohol-use-disorder_f3459170",
+      "guideline_title": "Alcohol Use Disorder",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_alcohol-use-disorder_f3459170",
+        "guideline_title": "Alcohol Use Disorder",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "CBC"
+      },
+      "source_text": "CBC"
+    },
+    {
+      "id": "879b11044affe0e74e4e77cb6480f0d9b0100fcaeb5d9fa3a20feb93178b3a68",
+      "type": "REQUIRES_TEST",
+      "source_id": "disease:alcohol-use-disorders",
+      "source_label": "Disease",
+      "target_id": "diagnostictest:complete-blood-count",
+      "target_label": "DiagnosticTest",
+      "document_id": "ICMR_STW_alcohol-use-disorder_f3459170",
+      "guideline_title": "Alcohol Use Disorder",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_alcohol-use-disorder_f3459170",
+        "guideline_title": "Alcohol Use Disorder",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "CBC"
+      },
+      "source_text": "CBC"
+    },
+    {
+      "id": "1d45f2077ea7474384d9e436a5bb4def6577f9ef1e5f6a2c50cd8c91c5ef91ba",
+      "type": "SUPPORTED_BY",
+      "source_id": "diagnostictest:liver-function-test",
+      "source_label": "DiagnosticTest",
+      "target_id": "clinicalchunk:f69bf9618d08a5e9e3101802",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_alcohol-use-disorder_f3459170",
+      "guideline_title": "Alcohol Use Disorder",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_alcohol-use-disorder_f3459170",
+        "guideline_title": "Alcohol Use Disorder",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Liver function test"
+      },
+      "source_text": "Liver function test"
+    },
+    {
+      "id": "0ff77a4bbc1de903cef7b356975e4c42a155fbe8c6decb48cf8e74939d168862",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:f69bf9618d08a5e9e3101802",
+      "source_label": "ClinicalChunk",
+      "target_id": "diagnostictest:liver-function-test",
+      "target_label": "DiagnosticTest",
+      "document_id": "ICMR_STW_alcohol-use-disorder_f3459170",
+      "guideline_title": "Alcohol Use Disorder",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_alcohol-use-disorder_f3459170",
+        "guideline_title": "Alcohol Use Disorder",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Liver function test"
+      },
+      "source_text": "Liver function test"
+    },
+    {
+      "id": "77ea199b52591828a34c0bffc9ca4d71a55cd4a217e2a33ded5c0bbfc26d7eec",
+      "type": "REQUIRES_TEST",
+      "source_id": "disease:alcohol-use-disorders",
+      "source_label": "Disease",
+      "target_id": "diagnostictest:liver-function-test",
+      "target_label": "DiagnosticTest",
+      "document_id": "ICMR_STW_alcohol-use-disorder_f3459170",
+      "guideline_title": "Alcohol Use Disorder",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_alcohol-use-disorder_f3459170",
+        "guideline_title": "Alcohol Use Disorder",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Liver function test"
+      },
+      "source_text": "Liver function test"
+    },
+    {
+      "id": "6a6ff43c32ca714b23e78fefadeb482e1c5f4288c6b679b47886687e62e70bf4",
+      "type": "SUPPORTED_BY",
+      "source_id": "diagnostictest:blood-glucose",
+      "source_label": "DiagnosticTest",
+      "target_id": "clinicalchunk:f69bf9618d08a5e9e3101802",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_alcohol-use-disorder_f3459170",
+      "guideline_title": "Alcohol Use Disorder",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_alcohol-use-disorder_f3459170",
+        "guideline_title": "Alcohol Use Disorder",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Blood sugar"
+      },
+      "source_text": "Blood sugar"
+    },
+    {
+      "id": "668fd76074b8994e747549788c8b20bc0d57dbad64866bb0a6a72e164d77a900",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:f69bf9618d08a5e9e3101802",
+      "source_label": "ClinicalChunk",
+      "target_id": "diagnostictest:blood-glucose",
+      "target_label": "DiagnosticTest",
+      "document_id": "ICMR_STW_alcohol-use-disorder_f3459170",
+      "guideline_title": "Alcohol Use Disorder",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_alcohol-use-disorder_f3459170",
+        "guideline_title": "Alcohol Use Disorder",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Blood sugar"
+      },
+      "source_text": "Blood sugar"
+    },
+    {
+      "id": "ad06d864b7e5a401a52f4d15aae8cd15aea0c8616752750cc7ac94911d64213b",
+      "type": "REQUIRES_TEST",
+      "source_id": "disease:alcohol-use-disorders",
+      "source_label": "Disease",
+      "target_id": "diagnostictest:blood-glucose",
+      "target_label": "DiagnosticTest",
+      "document_id": "ICMR_STW_alcohol-use-disorder_f3459170",
+      "guideline_title": "Alcohol Use Disorder",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_alcohol-use-disorder_f3459170",
+        "guideline_title": "Alcohol Use Disorder",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Blood sugar"
+      },
+      "source_text": "Blood sugar"
+    },
+    {
+      "id": "926c9189813d07e37fc0c523b59e5465376e4c37d19e256153717ea277e954ce",
+      "type": "SUPPORTED_BY",
+      "source_id": "symptom:headache",
+      "source_label": "Symptom",
+      "target_id": "clinicalchunk:4e70679d2b87dd7df970687b",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_alcohol-use-disorder_f3459170",
+      "guideline_title": "Alcohol Use Disorder",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_alcohol-use-disorder_f3459170",
+        "guideline_title": "Alcohol Use Disorder",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "amounts of alcohol (flushing, headache, vomiting,"
+      },
+      "source_text": "amounts of alcohol (flushing, headache, vomiting,"
+    },
+    {
+      "id": "ca201fe349125af05eea1e8cbd258c5af420fe4ccd0dcfe43186852b08bb0d51",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:4e70679d2b87dd7df970687b",
+      "source_label": "ClinicalChunk",
+      "target_id": "symptom:headache",
+      "target_label": "Symptom",
+      "document_id": "ICMR_STW_alcohol-use-disorder_f3459170",
+      "guideline_title": "Alcohol Use Disorder",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_alcohol-use-disorder_f3459170",
+        "guideline_title": "Alcohol Use Disorder",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "amounts of alcohol (flushing, headache, vomiting,"
+      },
+      "source_text": "amounts of alcohol (flushing, headache, vomiting,"
+    },
+    {
+      "id": "be39c8d06da19526e3bc9736a64cc1ac7deb5fe452b8aded11b06f1c0b4c26a4",
+      "type": "HAS_SYMPTOM",
+      "source_id": "disease:alcohol-use-disorders",
+      "source_label": "Disease",
+      "target_id": "symptom:headache",
+      "target_label": "Symptom",
+      "document_id": "ICMR_STW_alcohol-use-disorder_f3459170",
+      "guideline_title": "Alcohol Use Disorder",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_alcohol-use-disorder_f3459170",
+        "guideline_title": "Alcohol Use Disorder",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "amounts of alcohol (flushing, headache, vomiting,"
+      },
+      "source_text": "amounts of alcohol (flushing, headache, vomiting,"
+    },
+    {
+      "id": "dc7386fbdc86e7b3954a207e059734a5a67260d98f3df65c40d3ded4d542479a",
+      "type": "SUPPORTED_BY",
+      "source_id": "symptom:vomiting",
+      "source_label": "Symptom",
+      "target_id": "clinicalchunk:4e70679d2b87dd7df970687b",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_alcohol-use-disorder_f3459170",
+      "guideline_title": "Alcohol Use Disorder",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_alcohol-use-disorder_f3459170",
+        "guideline_title": "Alcohol Use Disorder",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "amounts of alcohol (flushing, headache, vomiting,"
+      },
+      "source_text": "amounts of alcohol (flushing, headache, vomiting,"
+    },
+    {
+      "id": "0e41721c1222c20d78fa4422ba3343e61a646e922c60fc841a8848fbbd4010b2",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:4e70679d2b87dd7df970687b",
+      "source_label": "ClinicalChunk",
+      "target_id": "symptom:vomiting",
+      "target_label": "Symptom",
+      "document_id": "ICMR_STW_alcohol-use-disorder_f3459170",
+      "guideline_title": "Alcohol Use Disorder",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_alcohol-use-disorder_f3459170",
+        "guideline_title": "Alcohol Use Disorder",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "amounts of alcohol (flushing, headache, vomiting,"
+      },
+      "source_text": "amounts of alcohol (flushing, headache, vomiting,"
+    },
+    {
+      "id": "59bfaa138bdcd5eef83e9fc0637ad8b7113e6a01c0f7fb4568c307a2ac1d3327",
+      "type": "HAS_SYMPTOM",
+      "source_id": "disease:alcohol-use-disorders",
+      "source_label": "Disease",
+      "target_id": "symptom:vomiting",
+      "target_label": "Symptom",
+      "document_id": "ICMR_STW_alcohol-use-disorder_f3459170",
+      "guideline_title": "Alcohol Use Disorder",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_alcohol-use-disorder_f3459170",
+        "guideline_title": "Alcohol Use Disorder",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "amounts of alcohol (flushing, headache, vomiting,"
+      },
+      "source_text": "amounts of alcohol (flushing, headache, vomiting,"
+    },
+    {
+      "id": "cf9ddf92cb5a4a13ef96d489266a5444c36786999092c3650a3b1bf7fff7470e",
+      "type": "HAS_RECOMMENDATION",
+      "source_id": "section:alcohol-use-disorders-secondary-care",
+      "source_label": "Section",
+      "target_id": "recommendation:9eb0a220b0c2918bd7176b02",
+      "target_label": "Recommendation",
+      "document_id": "ICMR_STW_alcohol-use-disorder_f3459170",
+      "guideline_title": "Alcohol Use Disorder",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_alcohol-use-disorder_f3459170",
+        "guideline_title": "Alcohol Use Disorder",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Treatment of withdrawal symptoms"
+      },
+      "source_text": "• Treatment of withdrawal symptoms"
+    },
+    {
+      "id": "57a3531120dcfdecbd76c3e08e9e24147a6c10e7372fca9c2d60172d3df6f863",
+      "type": "SUPPORTED_BY",
+      "source_id": "recommendation:9eb0a220b0c2918bd7176b02",
+      "source_label": "Recommendation",
+      "target_id": "clinicalchunk:da97e966b26881ae7040c396",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_alcohol-use-disorder_f3459170",
+      "guideline_title": "Alcohol Use Disorder",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_alcohol-use-disorder_f3459170",
+        "guideline_title": "Alcohol Use Disorder",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Treatment of withdrawal symptoms"
+      },
+      "source_text": "• Treatment of withdrawal symptoms"
+    },
+    {
+      "id": "f1c646074f07f84ecaa8189dbd160048c7fa048cf9ba762bb89724af3fff2f16",
+      "type": "HAS_RECOMMENDATION",
+      "source_id": "disease:alcohol-use-disorders",
+      "source_label": "Disease",
+      "target_id": "recommendation:9eb0a220b0c2918bd7176b02",
+      "target_label": "Recommendation",
+      "document_id": "ICMR_STW_alcohol-use-disorder_f3459170",
+      "guideline_title": "Alcohol Use Disorder",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_alcohol-use-disorder_f3459170",
+        "guideline_title": "Alcohol Use Disorder",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Treatment of withdrawal symptoms"
+      },
+      "source_text": "• Treatment of withdrawal symptoms"
+    },
+    {
+      "id": "fc4673a4d8b6e178e2fef893687d05154962362a8fe796b59d6f1bd279bfc119",
+      "type": "HAS_RECOMMENDATION",
+      "source_id": "section:alcohol-use-disorders-secondary-care",
+      "source_label": "Section",
+      "target_id": "recommendation:493b8f8280e0feeb5d5c2ffd",
+      "target_label": "Recommendation",
+      "document_id": "ICMR_STW_alcohol-use-disorder_f3459170",
+      "guideline_title": "Alcohol Use Disorder",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_alcohol-use-disorder_f3459170",
+        "guideline_title": "Alcohol Use Disorder",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Managment of withdrawal seizure"
+      },
+      "source_text": "• Managment of withdrawal seizure"
+    },
+    {
+      "id": "a0ff475aca889475c73fd06fd18bfe18c4d322885a78e70d2253c80ea633ca19",
+      "type": "SUPPORTED_BY",
+      "source_id": "recommendation:493b8f8280e0feeb5d5c2ffd",
+      "source_label": "Recommendation",
+      "target_id": "clinicalchunk:da97e966b26881ae7040c396",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_alcohol-use-disorder_f3459170",
+      "guideline_title": "Alcohol Use Disorder",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_alcohol-use-disorder_f3459170",
+        "guideline_title": "Alcohol Use Disorder",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Managment of withdrawal seizure"
+      },
+      "source_text": "• Managment of withdrawal seizure"
+    },
+    {
+      "id": "a05129e1b87301adaa121b33fce2728b43094aae54a9407e0cc29f0b5b8f573e",
+      "type": "HAS_RECOMMENDATION",
+      "source_id": "disease:alcohol-use-disorders",
+      "source_label": "Disease",
+      "target_id": "recommendation:493b8f8280e0feeb5d5c2ffd",
+      "target_label": "Recommendation",
+      "document_id": "ICMR_STW_alcohol-use-disorder_f3459170",
+      "guideline_title": "Alcohol Use Disorder",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_alcohol-use-disorder_f3459170",
+        "guideline_title": "Alcohol Use Disorder",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Managment of withdrawal seizure"
+      },
+      "source_text": "• Managment of withdrawal seizure"
+    },
+    {
+      "id": "fb660c4ee536e47e2df549d89b81fbd25e98a5d4d64316e121d5caa7fd1cccaa",
+      "type": "HAS_RECOMMENDATION",
+      "source_id": "section:alcohol-use-disorders-secondary-care",
+      "source_label": "Section",
+      "target_id": "recommendation:d0c0ba8b99862883be321172",
+      "target_label": "Recommendation",
+      "document_id": "ICMR_STW_alcohol-use-disorder_f3459170",
+      "guideline_title": "Alcohol Use Disorder",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_alcohol-use-disorder_f3459170",
+        "guideline_title": "Alcohol Use Disorder",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Inpatient management with benzodiazepines (diazepam or lorazepam)"
+      },
+      "source_text": "• Inpatient management with benzodiazepines (diazepam or lorazepam)"
+    },
+    {
+      "id": "000c9844a41e7c0c40f94cbf029d0803c02b614bc6d95973b6931c795691a3f0",
+      "type": "SUPPORTED_BY",
+      "source_id": "recommendation:d0c0ba8b99862883be321172",
+      "source_label": "Recommendation",
+      "target_id": "clinicalchunk:da97e966b26881ae7040c396",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_alcohol-use-disorder_f3459170",
+      "guideline_title": "Alcohol Use Disorder",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_alcohol-use-disorder_f3459170",
+        "guideline_title": "Alcohol Use Disorder",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Inpatient management with benzodiazepines (diazepam or lorazepam)"
+      },
+      "source_text": "• Inpatient management with benzodiazepines (diazepam or lorazepam)"
+    },
+    {
+      "id": "cd9d98b0dcb9351b469fa9270c16b9ecf3aed55b841d5d865beeeafb15afcf81",
+      "type": "HAS_RECOMMENDATION",
+      "source_id": "disease:alcohol-use-disorders",
+      "source_label": "Disease",
+      "target_id": "recommendation:d0c0ba8b99862883be321172",
+      "target_label": "Recommendation",
+      "document_id": "ICMR_STW_alcohol-use-disorder_f3459170",
+      "guideline_title": "Alcohol Use Disorder",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_alcohol-use-disorder_f3459170",
+        "guideline_title": "Alcohol Use Disorder",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Inpatient management with benzodiazepines (diazepam or lorazepam)"
+      },
+      "source_text": "• Inpatient management with benzodiazepines (diazepam or lorazepam)"
+    },
+    {
+      "id": "50174419d5894475d8b0db8ac9d4fee849686c0ea5d12ba13a094853c6aca9ea",
+      "type": "HAS_RECOMMENDATION",
+      "source_id": "section:alcohol-use-disorders-secondary-care",
+      "source_label": "Section",
+      "target_id": "recommendation:312881b2b8d6325ce57bd00e",
+      "target_label": "Recommendation",
+      "document_id": "ICMR_STW_alcohol-use-disorder_f3459170",
+      "guideline_title": "Alcohol Use Disorder",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_alcohol-use-disorder_f3459170",
+        "guideline_title": "Alcohol Use Disorder",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Frequent titration of medication. Higher dosage may be required."
+      },
+      "source_text": "• Frequent titration of medication. Higher dosage may be required."
+    },
+    {
+      "id": "41f694d3986a90787b2b99de7607e730b01317057e71c43266593b02431513a1",
+      "type": "SUPPORTED_BY",
+      "source_id": "recommendation:312881b2b8d6325ce57bd00e",
+      "source_label": "Recommendation",
+      "target_id": "clinicalchunk:da97e966b26881ae7040c396",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_alcohol-use-disorder_f3459170",
+      "guideline_title": "Alcohol Use Disorder",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_alcohol-use-disorder_f3459170",
+        "guideline_title": "Alcohol Use Disorder",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Frequent titration of medication. Higher dosage may be required."
+      },
+      "source_text": "• Frequent titration of medication. Higher dosage may be required."
+    },
+    {
+      "id": "43a8d894b9174cfafdb2d58e734ba3fc0d2fcf37fc6a4a8667b01d81a198ae0f",
+      "type": "HAS_RECOMMENDATION",
+      "source_id": "disease:alcohol-use-disorders",
+      "source_label": "Disease",
+      "target_id": "recommendation:312881b2b8d6325ce57bd00e",
+      "target_label": "Recommendation",
+      "document_id": "ICMR_STW_alcohol-use-disorder_f3459170",
+      "guideline_title": "Alcohol Use Disorder",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_alcohol-use-disorder_f3459170",
+        "guideline_title": "Alcohol Use Disorder",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Frequent titration of medication. Higher dosage may be required."
+      },
+      "source_text": "• Frequent titration of medication. Higher dosage may be required."
+    },
+    {
+      "id": "707861e1ac425cd45b8cd01545fef0ae89032b391492f9480229480ed3f34894",
+      "type": "HAS_RECOMMENDATION",
+      "source_id": "section:alcohol-use-disorders-secondary-care",
+      "source_label": "Section",
+      "target_id": "recommendation:a05b4a8782c796e3d94f25ed",
+      "target_label": "Recommendation",
+      "document_id": "ICMR_STW_alcohol-use-disorder_f3459170",
+      "guideline_title": "Alcohol Use Disorder",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_alcohol-use-disorder_f3459170",
+        "guideline_title": "Alcohol Use Disorder",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Closer monitoring and nursing care"
+      },
+      "source_text": "• Closer monitoring and nursing care"
+    },
+    {
+      "id": "0585048f5fa6e72432c52d37caf13d81eb4ec7094596ce77125757319ac463fc",
+      "type": "SUPPORTED_BY",
+      "source_id": "recommendation:a05b4a8782c796e3d94f25ed",
+      "source_label": "Recommendation",
+      "target_id": "clinicalchunk:da97e966b26881ae7040c396",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_alcohol-use-disorder_f3459170",
+      "guideline_title": "Alcohol Use Disorder",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_alcohol-use-disorder_f3459170",
+        "guideline_title": "Alcohol Use Disorder",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Closer monitoring and nursing care"
+      },
+      "source_text": "• Closer monitoring and nursing care"
+    },
+    {
+      "id": "1bc5ab51003ce4a8fa4f0ccc45b4b07e552393130fa9638ebbaa62c1478819c6",
+      "type": "HAS_RECOMMENDATION",
+      "source_id": "disease:alcohol-use-disorders",
+      "source_label": "Disease",
+      "target_id": "recommendation:a05b4a8782c796e3d94f25ed",
+      "target_label": "Recommendation",
+      "document_id": "ICMR_STW_alcohol-use-disorder_f3459170",
+      "guideline_title": "Alcohol Use Disorder",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_alcohol-use-disorder_f3459170",
+        "guideline_title": "Alcohol Use Disorder",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Closer monitoring and nursing care"
+      },
+      "source_text": "• Closer monitoring and nursing care"
+    },
+    {
+      "id": "0d34870ea14e3c380e1d63f7bec15bd2bdb611ecc5262089103888dbe16b52df",
+      "type": "HAS_RECOMMENDATION",
+      "source_id": "section:alcohol-use-disorders-secondary-care",
+      "source_label": "Section",
+      "target_id": "recommendation:307cbfbc89b8643c768d0169",
+      "target_label": "Recommendation",
+      "document_id": "ICMR_STW_alcohol-use-disorder_f3459170",
+      "guideline_title": "Alcohol Use Disorder",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_alcohol-use-disorder_f3459170",
+        "guideline_title": "Alcohol Use Disorder",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Treatment of additional psychiatric disorder or substance use disorder"
+      },
+      "source_text": "• Treatment of additional psychiatric disorder or substance use disorder"
+    },
+    {
+      "id": "e365a0258e703ed4c0633e6858882e5aad932e81ad2ec7f9d44ea9a17f4bcf43",
+      "type": "SUPPORTED_BY",
+      "source_id": "recommendation:307cbfbc89b8643c768d0169",
+      "source_label": "Recommendation",
+      "target_id": "clinicalchunk:4e70679d2b87dd7df970687b",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_alcohol-use-disorder_f3459170",
+      "guideline_title": "Alcohol Use Disorder",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_alcohol-use-disorder_f3459170",
+        "guideline_title": "Alcohol Use Disorder",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Treatment of additional psychiatric disorder or substance use disorder"
+      },
+      "source_text": "• Treatment of additional psychiatric disorder or substance use disorder"
+    },
+    {
+      "id": "b93ecdd674a7ec4ab4499eab19e281fbe37a9e4f926ed4844c356b5601ca388f",
+      "type": "HAS_RECOMMENDATION",
+      "source_id": "disease:alcohol-use-disorders",
+      "source_label": "Disease",
+      "target_id": "recommendation:307cbfbc89b8643c768d0169",
+      "target_label": "Recommendation",
+      "document_id": "ICMR_STW_alcohol-use-disorder_f3459170",
+      "guideline_title": "Alcohol Use Disorder",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_alcohol-use-disorder_f3459170",
+        "guideline_title": "Alcohol Use Disorder",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Treatment of additional psychiatric disorder or substance use disorder"
+      },
+      "source_text": "• Treatment of additional psychiatric disorder or substance use disorder"
+    },
+    {
+      "id": "9166062b858c7775916e67efeacf626c4fb22de951b18f9a091ff0d068b9fe83",
+      "type": "HAS_RECOMMENDATION",
+      "source_id": "section:alcohol-use-disorders-tertiary-care",
+      "source_label": "Section",
+      "target_id": "recommendation:2a6a2be639180be1f302a65b",
+      "target_label": "Recommendation",
+      "document_id": "ICMR_STW_alcohol-use-disorder_f3459170",
+      "guideline_title": "Alcohol Use Disorder",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_alcohol-use-disorder_f3459170",
+        "guideline_title": "Alcohol Use Disorder",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Treatment of delirium tremens"
+      },
+      "source_text": "• Treatment of delirium tremens"
+    },
+    {
+      "id": "6bec51104107e66f9f5e36c6f0a9b0abb88a99b6cdc9cc77f1fb470a78c9db00",
+      "type": "SUPPORTED_BY",
+      "source_id": "recommendation:2a6a2be639180be1f302a65b",
+      "source_label": "Recommendation",
+      "target_id": "clinicalchunk:38cbbb6e8c355ed1f8fb3848",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_alcohol-use-disorder_f3459170",
+      "guideline_title": "Alcohol Use Disorder",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_alcohol-use-disorder_f3459170",
+        "guideline_title": "Alcohol Use Disorder",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Treatment of delirium tremens"
+      },
+      "source_text": "• Treatment of delirium tremens"
+    },
+    {
+      "id": "0b7bb557f11d811f1ae06aeaa71fb812c0141552445bb4be291636763b08f254",
+      "type": "HAS_RECOMMENDATION",
+      "source_id": "disease:alcohol-use-disorders",
+      "source_label": "Disease",
+      "target_id": "recommendation:2a6a2be639180be1f302a65b",
+      "target_label": "Recommendation",
+      "document_id": "ICMR_STW_alcohol-use-disorder_f3459170",
+      "guideline_title": "Alcohol Use Disorder",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_alcohol-use-disorder_f3459170",
+        "guideline_title": "Alcohol Use Disorder",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Treatment of delirium tremens"
+      },
+      "source_text": "• Treatment of delirium tremens"
+    },
+    {
+      "id": "b7812a4aa6fcf00cd7cb8c2e4c76338b41a8e10e5ea3cb9cbe08cd006884475d",
+      "type": "HAS_RECOMMENDATION",
+      "source_id": "section:alcohol-use-disorders-tertiary-care",
+      "source_label": "Section",
+      "target_id": "recommendation:136f7fdf6c2d9bf40444dd88",
+      "target_label": "Recommendation",
+      "document_id": "ICMR_STW_alcohol-use-disorder_f3459170",
+      "guideline_title": "Alcohol Use Disorder",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_alcohol-use-disorder_f3459170",
+        "guideline_title": "Alcohol Use Disorder",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• R/ o head injury, hepatic encephalopathy, Wernicke’s encephalopathy"
+      },
+      "source_text": "• R/ o head injury, hepatic encephalopathy, Wernicke’s encephalopathy"
+    },
+    {
+      "id": "c5fb7b7e382da81ec739630e89d33684ee08190a1b020879076620a2a70ffdd2",
+      "type": "SUPPORTED_BY",
+      "source_id": "recommendation:136f7fdf6c2d9bf40444dd88",
+      "source_label": "Recommendation",
+      "target_id": "clinicalchunk:38cbbb6e8c355ed1f8fb3848",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_alcohol-use-disorder_f3459170",
+      "guideline_title": "Alcohol Use Disorder",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_alcohol-use-disorder_f3459170",
+        "guideline_title": "Alcohol Use Disorder",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• R/ o head injury, hepatic encephalopathy, Wernicke’s encephalopathy"
+      },
+      "source_text": "• R/ o head injury, hepatic encephalopathy, Wernicke’s encephalopathy"
+    },
+    {
+      "id": "d920c9784b206c949f7c7a903fc69727b8f03b8dd1782740e2f588caa1fee85e",
+      "type": "HAS_RECOMMENDATION",
+      "source_id": "disease:alcohol-use-disorders",
+      "source_label": "Disease",
+      "target_id": "recommendation:136f7fdf6c2d9bf40444dd88",
+      "target_label": "Recommendation",
+      "document_id": "ICMR_STW_alcohol-use-disorder_f3459170",
+      "guideline_title": "Alcohol Use Disorder",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_alcohol-use-disorder_f3459170",
+        "guideline_title": "Alcohol Use Disorder",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• R/ o head injury, hepatic encephalopathy, Wernicke’s encephalopathy"
+      },
+      "source_text": "• R/ o head injury, hepatic encephalopathy, Wernicke’s encephalopathy"
+    },
+    {
+      "id": "c11a4c68159b1f9e7726bb12685aa97f11c37b770518bbd66a24051500004c18",
+      "type": "HAS_RECOMMENDATION",
+      "source_id": "section:alcohol-use-disorders-tertiary-care",
+      "source_label": "Section",
+      "target_id": "recommendation:c8985051421e758f12f9f61d",
+      "target_label": "Recommendation",
+      "document_id": "ICMR_STW_alcohol-use-disorder_f3459170",
+      "guideline_title": "Alcohol Use Disorder",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_alcohol-use-disorder_f3459170",
+        "guideline_title": "Alcohol Use Disorder",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• R/ o other causes of delirium"
+      },
+      "source_text": "• R/ o other causes of delirium"
+    },
+    {
+      "id": "17ca01f9341c9bb5d8d5d0b095dc69f09d5b6c79a6f88d0239d771c1b0c515c3",
+      "type": "SUPPORTED_BY",
+      "source_id": "recommendation:c8985051421e758f12f9f61d",
+      "source_label": "Recommendation",
+      "target_id": "clinicalchunk:38cbbb6e8c355ed1f8fb3848",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_alcohol-use-disorder_f3459170",
+      "guideline_title": "Alcohol Use Disorder",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_alcohol-use-disorder_f3459170",
+        "guideline_title": "Alcohol Use Disorder",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• R/ o other causes of delirium"
+      },
+      "source_text": "• R/ o other causes of delirium"
+    },
+    {
+      "id": "ae8b23cbc84d6f14516fdaa3f13130d995dd8fbd7caf7ec6052bad8e09e33336",
+      "type": "HAS_RECOMMENDATION",
+      "source_id": "disease:alcohol-use-disorders",
+      "source_label": "Disease",
+      "target_id": "recommendation:c8985051421e758f12f9f61d",
+      "target_label": "Recommendation",
+      "document_id": "ICMR_STW_alcohol-use-disorder_f3459170",
+      "guideline_title": "Alcohol Use Disorder",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_alcohol-use-disorder_f3459170",
+        "guideline_title": "Alcohol Use Disorder",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• R/ o other causes of delirium"
+      },
+      "source_text": "• R/ o other causes of delirium"
+    },
+    {
+      "id": "3b30b743f521b0c596ec6c64f69cec91bd02b181f16161e4ddf8ec1ed58c8465",
+      "type": "HAS_RECOMMENDATION",
+      "source_id": "section:alcohol-use-disorders-tertiary-care",
+      "source_label": "Section",
+      "target_id": "recommendation:5071eaed363122fd3f9d2f59",
+      "target_label": "Recommendation",
+      "document_id": "ICMR_STW_alcohol-use-disorder_f3459170",
+      "guideline_title": "Alcohol Use Disorder",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_alcohol-use-disorder_f3459170",
+        "guideline_title": "Alcohol Use Disorder",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Manage on similar lines as withdrawal seizures"
+      },
+      "source_text": "• Manage on similar lines as withdrawal seizures"
+    },
+    {
+      "id": "0c626edead652b9cc925316173232f9c7e9a375497f55ce70f736c7d286a3289",
+      "type": "SUPPORTED_BY",
+      "source_id": "recommendation:5071eaed363122fd3f9d2f59",
+      "source_label": "Recommendation",
+      "target_id": "clinicalchunk:38cbbb6e8c355ed1f8fb3848",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_alcohol-use-disorder_f3459170",
+      "guideline_title": "Alcohol Use Disorder",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_alcohol-use-disorder_f3459170",
+        "guideline_title": "Alcohol Use Disorder",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Manage on similar lines as withdrawal seizures"
+      },
+      "source_text": "• Manage on similar lines as withdrawal seizures"
+    },
+    {
+      "id": "2979d09482b1c0e34928000fd3f2cb8cf4f2b0a9a6693a0bd66f6c88a6bb215a",
+      "type": "HAS_RECOMMENDATION",
+      "source_id": "disease:alcohol-use-disorders",
+      "source_label": "Disease",
+      "target_id": "recommendation:5071eaed363122fd3f9d2f59",
+      "target_label": "Recommendation",
+      "document_id": "ICMR_STW_alcohol-use-disorder_f3459170",
+      "guideline_title": "Alcohol Use Disorder",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_alcohol-use-disorder_f3459170",
+        "guideline_title": "Alcohol Use Disorder",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Manage on similar lines as withdrawal seizures"
+      },
+      "source_text": "• Manage on similar lines as withdrawal seizures"
+    },
+    {
+      "id": "e202d149cf9dcb637cda63b9372b70be7ef8b0951f585adb8fca0ae4b802a153",
+      "type": "HAS_RECOMMENDATION",
+      "source_id": "section:alcohol-use-disorders-tertiary-care",
+      "source_label": "Section",
+      "target_id": "recommendation:b9e241d4b5a3a415aa692d21",
+      "target_label": "Recommendation",
+      "document_id": "ICMR_STW_alcohol-use-disorder_f3459170",
+      "guideline_title": "Alcohol Use Disorder",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_alcohol-use-disorder_f3459170",
+        "guideline_title": "Alcohol Use Disorder",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Management in ICU setting when indicated"
+      },
+      "source_text": "• Management in ICU setting when indicated"
+    },
+    {
+      "id": "4bff8462b455ccf46a38930b77ffecafed444feda5d1dddf43549940d975f56b",
+      "type": "SUPPORTED_BY",
+      "source_id": "recommendation:b9e241d4b5a3a415aa692d21",
+      "source_label": "Recommendation",
+      "target_id": "clinicalchunk:38cbbb6e8c355ed1f8fb3848",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_alcohol-use-disorder_f3459170",
+      "guideline_title": "Alcohol Use Disorder",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_alcohol-use-disorder_f3459170",
+        "guideline_title": "Alcohol Use Disorder",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Management in ICU setting when indicated"
+      },
+      "source_text": "• Management in ICU setting when indicated"
+    },
+    {
+      "id": "9d78a1f04380b8fe9b6fc81d8835228a7a6ac856df53a9fc6f7b127b74292020",
+      "type": "HAS_RECOMMENDATION",
+      "source_id": "disease:alcohol-use-disorders",
+      "source_label": "Disease",
+      "target_id": "recommendation:b9e241d4b5a3a415aa692d21",
+      "target_label": "Recommendation",
+      "document_id": "ICMR_STW_alcohol-use-disorder_f3459170",
+      "guideline_title": "Alcohol Use Disorder",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_alcohol-use-disorder_f3459170",
+        "guideline_title": "Alcohol Use Disorder",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Management in ICU setting when indicated"
+      },
+      "source_text": "• Management in ICU setting when indicated"
+    },
+    {
+      "id": "97630e0ad24eae54aafe1c16a7ede33bbe3c5f8df1fc18e5617311ef6fb73634",
+      "type": "HAS_RECOMMENDATION",
+      "source_id": "section:alcohol-use-disorders-tertiary-care",
+      "source_label": "Section",
+      "target_id": "recommendation:5b30252ba2e86bc6847fb8ff",
+      "target_label": "Recommendation",
+      "document_id": "ICMR_STW_alcohol-use-disorder_f3459170",
+      "guideline_title": "Alcohol Use Disorder",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_alcohol-use-disorder_f3459170",
+        "guideline_title": "Alcohol Use Disorder",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Consult with other medical specialists (like gastroenterology or medicine"
+      },
+      "source_text": "• Consult with other medical specialists (like gastroenterology or medicine"
+    },
+    {
+      "id": "b5a4a0f0479505190d54384208784f93b910b2c47a0fc692a8318ecc3895e9ca",
+      "type": "SUPPORTED_BY",
+      "source_id": "recommendation:5b30252ba2e86bc6847fb8ff",
+      "source_label": "Recommendation",
+      "target_id": "clinicalchunk:38cbbb6e8c355ed1f8fb3848",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_alcohol-use-disorder_f3459170",
+      "guideline_title": "Alcohol Use Disorder",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_alcohol-use-disorder_f3459170",
+        "guideline_title": "Alcohol Use Disorder",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Consult with other medical specialists (like gastroenterology or medicine"
+      },
+      "source_text": "• Consult with other medical specialists (like gastroenterology or medicine"
+    },
+    {
+      "id": "2374e9aaa6e14621f094713bbba94c0fe8c1a24da7812aa6a45ff4114fe6ecbe",
+      "type": "HAS_RECOMMENDATION",
+      "source_id": "disease:alcohol-use-disorders",
+      "source_label": "Disease",
+      "target_id": "recommendation:5b30252ba2e86bc6847fb8ff",
+      "target_label": "Recommendation",
+      "document_id": "ICMR_STW_alcohol-use-disorder_f3459170",
+      "guideline_title": "Alcohol Use Disorder",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_alcohol-use-disorder_f3459170",
+        "guideline_title": "Alcohol Use Disorder",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Consult with other medical specialists (like gastroenterology or medicine"
+      },
+      "source_text": "• Consult with other medical specialists (like gastroenterology or medicine"
+    },
+    {
+      "id": "b84a8b3d87076a6b4eda3d214702485947cba4ac91fbf0cdefc440807487678c",
+      "type": "HAS_RECOMMENDATION",
+      "source_id": "section:alcohol-use-disorders-tertiary-care",
+      "source_label": "Section",
+      "target_id": "recommendation:541647f25334a14f0a726668",
+      "target_label": "Recommendation",
+      "document_id": "ICMR_STW_alcohol-use-disorder_f3459170",
+      "guideline_title": "Alcohol Use Disorder",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_alcohol-use-disorder_f3459170",
+        "guideline_title": "Alcohol Use Disorder",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Management for suicidality or violence when emergent threat"
+      },
+      "source_text": "• Management for suicidality or violence when emergent threat"
+    },
+    {
+      "id": "7b4794a5fc689829ea87cc626002fb0d3d7d1a77bf282dbf48fbefd75d541384",
+      "type": "SUPPORTED_BY",
+      "source_id": "recommendation:541647f25334a14f0a726668",
+      "source_label": "Recommendation",
+      "target_id": "clinicalchunk:38cbbb6e8c355ed1f8fb3848",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_alcohol-use-disorder_f3459170",
+      "guideline_title": "Alcohol Use Disorder",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_alcohol-use-disorder_f3459170",
+        "guideline_title": "Alcohol Use Disorder",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Management for suicidality or violence when emergent threat"
+      },
+      "source_text": "• Management for suicidality or violence when emergent threat"
+    },
+    {
+      "id": "efdc2477069c468f72d02bef2bb93c1f3218463402f982bd4d167cfdb9d874ac",
+      "type": "HAS_RECOMMENDATION",
+      "source_id": "disease:alcohol-use-disorders",
+      "source_label": "Disease",
+      "target_id": "recommendation:541647f25334a14f0a726668",
+      "target_label": "Recommendation",
+      "document_id": "ICMR_STW_alcohol-use-disorder_f3459170",
+      "guideline_title": "Alcohol Use Disorder",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_alcohol-use-disorder_f3459170",
+        "guideline_title": "Alcohol Use Disorder",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Management for suicidality or violence when emergent threat"
+      },
+      "source_text": "• Management for suicidality or violence when emergent threat"
+    },
+    {
+      "id": "78ce25ef717c70fd8439cb7a4b0bac6eaca0f166c0d4ea39d28838f03b54c5af",
+      "type": "HAS_RECOMMENDATION",
+      "source_id": "section:alcohol-use-disorders-primary-care",
+      "source_label": "Section",
+      "target_id": "recommendation:e306eb813f4b3c2a239e1248",
+      "target_label": "Recommendation",
+      "document_id": "ICMR_STW_alcohol-use-disorder_f3459170",
+      "guideline_title": "Alcohol Use Disorder",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_alcohol-use-disorder_f3459170",
+        "guideline_title": "Alcohol Use Disorder",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Alcohol Hazardous/ Harmful users - Brief"
+      },
+      "source_text": "• Alcohol Hazardous/ Harmful users - Brief"
+    },
+    {
+      "id": "7c0a43fee703c40e52d00e2720d56999ebcc8061e44e0eed9c79b5102df1bec6",
+      "type": "SUPPORTED_BY",
+      "source_id": "recommendation:e306eb813f4b3c2a239e1248",
+      "source_label": "Recommendation",
+      "target_id": "clinicalchunk:38cbbb6e8c355ed1f8fb3848",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_alcohol-use-disorder_f3459170",
+      "guideline_title": "Alcohol Use Disorder",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_alcohol-use-disorder_f3459170",
+        "guideline_title": "Alcohol Use Disorder",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Alcohol Hazardous/ Harmful users - Brief"
+      },
+      "source_text": "• Alcohol Hazardous/ Harmful users - Brief"
+    },
+    {
+      "id": "6941c5f12170593e34154bc01fcded6933b9a3cd37f5634c62008b9bf359fd31",
+      "type": "HAS_RECOMMENDATION",
+      "source_id": "disease:alcohol-use-disorders",
+      "source_label": "Disease",
+      "target_id": "recommendation:e306eb813f4b3c2a239e1248",
+      "target_label": "Recommendation",
+      "document_id": "ICMR_STW_alcohol-use-disorder_f3459170",
+      "guideline_title": "Alcohol Use Disorder",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_alcohol-use-disorder_f3459170",
+        "guideline_title": "Alcohol Use Disorder",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Alcohol Hazardous/ Harmful users - Brief"
+      },
+      "source_text": "• Alcohol Hazardous/ Harmful users - Brief"
+    },
+    {
+      "id": "122c559a7dedd9cf2836dd758c69aed2c469a72da394d73ac21df14ac2631b0d",
+      "type": "HAS_RECOMMENDATION",
+      "source_id": "section:alcohol-use-disorders-primary-care",
+      "source_label": "Section",
+      "target_id": "recommendation:13a2e62ec6043b557c856ddd",
+      "target_label": "Recommendation",
+      "document_id": "ICMR_STW_alcohol-use-disorder_f3459170",
+      "guideline_title": "Alcohol Use Disorder",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_alcohol-use-disorder_f3459170",
+        "guideline_title": "Alcohol Use Disorder",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Alcohol Dependent users – Advice to stop"
+      },
+      "source_text": "• Alcohol Dependent users – Advice to stop"
+    },
+    {
+      "id": "817a6413e3549afa6bbe2461b6c8e8e5eea53eb46cd1ac8faac6471bd1bb54b7",
+      "type": "SUPPORTED_BY",
+      "source_id": "recommendation:13a2e62ec6043b557c856ddd",
+      "source_label": "Recommendation",
+      "target_id": "clinicalchunk:38cbbb6e8c355ed1f8fb3848",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_alcohol-use-disorder_f3459170",
+      "guideline_title": "Alcohol Use Disorder",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_alcohol-use-disorder_f3459170",
+        "guideline_title": "Alcohol Use Disorder",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Alcohol Dependent users – Advice to stop"
+      },
+      "source_text": "• Alcohol Dependent users – Advice to stop"
+    },
+    {
+      "id": "db1c33d027fe3307678b8f8124908aab2b7858ac7c79bdc4f2bd48f7e3815886",
+      "type": "HAS_RECOMMENDATION",
+      "source_id": "disease:alcohol-use-disorders",
+      "source_label": "Disease",
+      "target_id": "recommendation:13a2e62ec6043b557c856ddd",
+      "target_label": "Recommendation",
+      "document_id": "ICMR_STW_alcohol-use-disorder_f3459170",
+      "guideline_title": "Alcohol Use Disorder",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_alcohol-use-disorder_f3459170",
+        "guideline_title": "Alcohol Use Disorder",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Alcohol Dependent users – Advice to stop"
+      },
+      "source_text": "• Alcohol Dependent users – Advice to stop"
+    },
+    {
+      "id": "db2aca612faabb67e5ed14f6732344217da4a41d0c570dfb757c0fc305d5b6b2",
+      "type": "HAS_RECOMMENDATION",
+      "source_id": "section:alcohol-use-disorders-primary-care",
+      "source_label": "Section",
+      "target_id": "recommendation:52884c7f80cb3782947477fb",
+      "target_label": "Recommendation",
+      "document_id": "ICMR_STW_alcohol-use-disorder_f3459170",
+      "guideline_title": "Alcohol Use Disorder",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_alcohol-use-disorder_f3459170",
+        "guideline_title": "Alcohol Use Disorder",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "use and motivate for treatment using Brief"
+      },
+      "source_text": "use and motivate for treatment using Brief"
+    },
+    {
+      "id": "dd2a5ecb8da4b911577c798d1209cba7e80cd0dca1c1780f467de7186505b007",
+      "type": "SUPPORTED_BY",
+      "source_id": "recommendation:52884c7f80cb3782947477fb",
+      "source_label": "Recommendation",
+      "target_id": "clinicalchunk:38cbbb6e8c355ed1f8fb3848",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_alcohol-use-disorder_f3459170",
+      "guideline_title": "Alcohol Use Disorder",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_alcohol-use-disorder_f3459170",
+        "guideline_title": "Alcohol Use Disorder",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "use and motivate for treatment using Brief"
+      },
+      "source_text": "use and motivate for treatment using Brief"
+    },
+    {
+      "id": "b07cc5ce5671c234540007f7106765dc95b671341df32d2b6a32b5530fee43a1",
+      "type": "HAS_RECOMMENDATION",
+      "source_id": "disease:alcohol-use-disorders",
+      "source_label": "Disease",
+      "target_id": "recommendation:52884c7f80cb3782947477fb",
+      "target_label": "Recommendation",
+      "document_id": "ICMR_STW_alcohol-use-disorder_f3459170",
+      "guideline_title": "Alcohol Use Disorder",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_alcohol-use-disorder_f3459170",
+        "guideline_title": "Alcohol Use Disorder",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "use and motivate for treatment using Brief"
+      },
+      "source_text": "use and motivate for treatment using Brief"
+    },
+    {
+      "id": "d569f84dae040bc7e4faaa262bdbc9ef127ac5262557263b1496d7ea1d4b1405",
+      "type": "HAS_RECOMMENDATION",
+      "source_id": "section:alcohol-use-disorders-primary-care",
+      "source_label": "Section",
+      "target_id": "recommendation:f64201f3b76a4d8b4417ae02",
+      "target_label": "Recommendation",
+      "document_id": "ICMR_STW_alcohol-use-disorder_f3459170",
+      "guideline_title": "Alcohol Use Disorder",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_alcohol-use-disorder_f3459170",
+        "guideline_title": "Alcohol Use Disorder",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• H/ o withdrawal"
+      },
+      "source_text": "• H/ o withdrawal"
+    },
+    {
+      "id": "2375c2e891c2bcdd750cbbec8c4a2cc4846788fe31fea00cc2d753298276e552",
+      "type": "SUPPORTED_BY",
+      "source_id": "recommendation:f64201f3b76a4d8b4417ae02",
+      "source_label": "Recommendation",
+      "target_id": "clinicalchunk:38cbbb6e8c355ed1f8fb3848",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_alcohol-use-disorder_f3459170",
+      "guideline_title": "Alcohol Use Disorder",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_alcohol-use-disorder_f3459170",
+        "guideline_title": "Alcohol Use Disorder",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• H/ o withdrawal"
+      },
+      "source_text": "• H/ o withdrawal"
+    },
+    {
+      "id": "4416103233c3e60ffdb7192522c8cfd53fac9f1ab9f5ef2c1e229a1c3255a708",
+      "type": "HAS_RECOMMENDATION",
+      "source_id": "disease:alcohol-use-disorders",
+      "source_label": "Disease",
+      "target_id": "recommendation:f64201f3b76a4d8b4417ae02",
+      "target_label": "Recommendation",
+      "document_id": "ICMR_STW_alcohol-use-disorder_f3459170",
+      "guideline_title": "Alcohol Use Disorder",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_alcohol-use-disorder_f3459170",
+        "guideline_title": "Alcohol Use Disorder",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• H/ o withdrawal"
+      },
+      "source_text": "• H/ o withdrawal"
+    },
+    {
+      "id": "38c473adcff0965c10463e59a717de07fa3110b7a261e5872fb7aee1222be80e",
+      "type": "HAS_RECOMMENDATION",
+      "source_id": "section:alcohol-use-disorders-primary-care",
+      "source_label": "Section",
+      "target_id": "recommendation:1ca44bff28a171d2e2790294",
+      "target_label": "Recommendation",
+      "document_id": "ICMR_STW_alcohol-use-disorder_f3459170",
+      "guideline_title": "Alcohol Use Disorder",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_alcohol-use-disorder_f3459170",
+        "guideline_title": "Alcohol Use Disorder",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Additional psychiatric"
+      },
+      "source_text": "• Additional psychiatric"
+    },
+    {
+      "id": "1b7a8383dbd4d92386773f54ceadc5ab6c961b8e6890f3c5d1e3a7f440593e41",
+      "type": "SUPPORTED_BY",
+      "source_id": "recommendation:1ca44bff28a171d2e2790294",
+      "source_label": "Recommendation",
+      "target_id": "clinicalchunk:38cbbb6e8c355ed1f8fb3848",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_alcohol-use-disorder_f3459170",
+      "guideline_title": "Alcohol Use Disorder",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_alcohol-use-disorder_f3459170",
+        "guideline_title": "Alcohol Use Disorder",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Additional psychiatric"
+      },
+      "source_text": "• Additional psychiatric"
+    },
+    {
+      "id": "d7a5f00e69ad3d1b8835fdedaf3fe9da3f35898a50e668fcfef990cd1db6515d",
+      "type": "HAS_RECOMMENDATION",
+      "source_id": "disease:alcohol-use-disorders",
+      "source_label": "Disease",
+      "target_id": "recommendation:1ca44bff28a171d2e2790294",
+      "target_label": "Recommendation",
+      "document_id": "ICMR_STW_alcohol-use-disorder_f3459170",
+      "guideline_title": "Alcohol Use Disorder",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_alcohol-use-disorder_f3459170",
+        "guideline_title": "Alcohol Use Disorder",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Additional psychiatric"
+      },
+      "source_text": "• Additional psychiatric"
+    },
+    {
+      "id": "29ecf2b59c3a649c671c50d1b4f9fcc34a0c0eda0e8dc2bb7bed6b184275d5fe",
+      "type": "HAS_RECOMMENDATION",
+      "source_id": "section:alcohol-use-disorders-primary-care",
+      "source_label": "Section",
+      "target_id": "recommendation:b183afbde69d6e5b8560752d",
+      "target_label": "Recommendation",
+      "document_id": "ICMR_STW_alcohol-use-disorder_f3459170",
+      "guideline_title": "Alcohol Use Disorder",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_alcohol-use-disorder_f3459170",
+        "guideline_title": "Alcohol Use Disorder",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Recurrent failed"
+      },
+      "source_text": "• Recurrent failed"
+    },
+    {
+      "id": "6123dabbaf05b021c690c84a643ab627e4b083b03f6b791b6d796841f9d4e51c",
+      "type": "SUPPORTED_BY",
+      "source_id": "recommendation:b183afbde69d6e5b8560752d",
+      "source_label": "Recommendation",
+      "target_id": "clinicalchunk:38cbbb6e8c355ed1f8fb3848",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_alcohol-use-disorder_f3459170",
+      "guideline_title": "Alcohol Use Disorder",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_alcohol-use-disorder_f3459170",
+        "guideline_title": "Alcohol Use Disorder",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Recurrent failed"
+      },
+      "source_text": "• Recurrent failed"
+    },
+    {
+      "id": "8c5a1b7bba5fb8655e733dec14a007f988711c6200b8972a3f1ce1f639562b15",
+      "type": "HAS_RECOMMENDATION",
+      "source_id": "disease:alcohol-use-disorders",
+      "source_label": "Disease",
+      "target_id": "recommendation:b183afbde69d6e5b8560752d",
+      "target_label": "Recommendation",
+      "document_id": "ICMR_STW_alcohol-use-disorder_f3459170",
+      "guideline_title": "Alcohol Use Disorder",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_alcohol-use-disorder_f3459170",
+        "guideline_title": "Alcohol Use Disorder",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Recurrent failed"
+      },
+      "source_text": "• Recurrent failed"
+    },
+    {
+      "id": "05f316bcbcc6394b6766cfe78adb6df78213b7c94265b6c4455c026fc21ff129",
+      "type": "HAS_RECOMMENDATION",
+      "source_id": "section:alcohol-use-disorders-primary-care",
+      "source_label": "Section",
+      "target_id": "recommendation:af898817f8c4d10672a7d3f3",
+      "target_label": "Recommendation",
+      "document_id": "ICMR_STW_alcohol-use-disorder_f3459170",
+      "guideline_title": "Alcohol Use Disorder",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_alcohol-use-disorder_f3459170",
+        "guideline_title": "Alcohol Use Disorder",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Failure of outpatient treatment | H/o withdrawal seizures/ delirium tremens | Co-morbid significant medical illness and/or psychiatric illness | Poly-substance use"
+      },
+      "source_text": "Failure of outpatient treatment | H/o withdrawal seizures/ delirium tremens | Co-morbid significant medical illness and/or psychiatric illness | Poly-substance use"
+    },
+    {
+      "id": "ef04b7ef8e54cf5c9270d4b98f88b0aea837e987863f7242b420ef0bb06a8616",
+      "type": "SUPPORTED_BY",
+      "source_id": "recommendation:af898817f8c4d10672a7d3f3",
+      "source_label": "Recommendation",
+      "target_id": "clinicalchunk:4e70679d2b87dd7df970687b",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_alcohol-use-disorder_f3459170",
+      "guideline_title": "Alcohol Use Disorder",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_alcohol-use-disorder_f3459170",
+        "guideline_title": "Alcohol Use Disorder",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Failure of outpatient treatment | H/o withdrawal seizures/ delirium tremens | Co-morbid significant medical illness and/or psychiatric illness | Poly-substance use"
+      },
+      "source_text": "Failure of outpatient treatment | H/o withdrawal seizures/ delirium tremens | Co-morbid significant medical illness and/or psychiatric illness | Poly-substance use"
+    },
+    {
+      "id": "12f0e395acbdd13292303528a550b9b9521311ec2849a085cf4805ec15bbec35",
+      "type": "HAS_RECOMMENDATION",
+      "source_id": "disease:alcohol-use-disorders",
+      "source_label": "Disease",
+      "target_id": "recommendation:af898817f8c4d10672a7d3f3",
+      "target_label": "Recommendation",
+      "document_id": "ICMR_STW_alcohol-use-disorder_f3459170",
+      "guideline_title": "Alcohol Use Disorder",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_alcohol-use-disorder_f3459170",
+        "guideline_title": "Alcohol Use Disorder",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Failure of outpatient treatment | H/o withdrawal seizures/ delirium tremens | Co-morbid significant medical illness and/or psychiatric illness | Poly-substance use"
+      },
+      "source_text": "Failure of outpatient treatment | H/o withdrawal seizures/ delirium tremens | Co-morbid significant medical illness and/or psychiatric illness | Poly-substance use"
+    }
+  ]
+}

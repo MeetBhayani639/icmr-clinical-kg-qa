@@ -1,0 +1,2937 @@
+{
+  "document_id": "ICMR_STW_att-hepatitis_080f1612",
+  "guideline_title": "ATT Hepatitis",
+  "source_checksum": "b6241e018f2a718c76b7e7c504c1916bdbc211b2117db17a436d3e51047f045f",
+  "extraction_method": "rule_nlp_extracted",
+  "node_count": 42,
+  "relationship_count": 92,
+  "nodes": [
+    {
+      "id": "guideline:att-hepatitis",
+      "label": "Guideline",
+      "name": "ATT Hepatitis",
+      "document_id": "ICMR_STW_att-hepatitis_080f1612",
+      "guideline_title": "ATT Hepatitis",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_att-hepatitis_080f1612",
+          "guideline_title": "ATT Hepatitis",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "ATT Hepatitis"
+        }
+      ],
+      "properties": {
+        "source_url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1725964686_3_antitubercular_therapy_hepatitis_18032022.pdf",
+        "original_filename": "ICMR_STW_att-hepatitis_080f1612.pdf",
+        "specialty": "Investigations Treatment"
+      }
+    },
+    {
+      "id": "organization:indian-council-of-medical-research",
+      "label": "Organization",
+      "name": "Indian Council of Medical Research",
+      "document_id": "ICMR_STW_att-hepatitis_080f1612",
+      "guideline_title": "ATT Hepatitis",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_att-hepatitis_080f1612",
+          "guideline_title": "ATT Hepatitis",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "© Indian Council of Medical Research and Department of Health Research, Ministry of Health & Family Welfare, Government of India."
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "organization:department-of-health-research",
+      "label": "Organization",
+      "name": "Department of Health Research",
+      "document_id": "ICMR_STW_att-hepatitis_080f1612",
+      "guideline_title": "ATT Hepatitis",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_att-hepatitis_080f1612",
+          "guideline_title": "ATT Hepatitis",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Department of Health Research"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "disease:antitubercular-therapy-related-hepatitis",
+      "label": "Disease",
+      "name": "ANTITUBERCULAR THERAPY RELATED HEPATITIS",
+      "document_id": "ICMR_STW_att-hepatitis_080f1612",
+      "guideline_title": "ATT Hepatitis",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_att-hepatitis_080f1612",
+          "guideline_title": "ATT Hepatitis",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "ANTITUBERCULAR THERAPY RELATED HEPATITIS"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "workflow:antitubercular-therapy-related-hepatitis",
+      "label": "Workflow",
+      "name": "ANTITUBERCULAR THERAPY RELATED HEPATITIS",
+      "document_id": "ICMR_STW_att-hepatitis_080f1612",
+      "guideline_title": "ATT Hepatitis",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_att-hepatitis_080f1612",
+          "guideline_title": "ATT Hepatitis",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "ANTITUBERCULAR THERAPY RELATED HEPATITIS"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "section:antitubercular-therapy-related-hepatitis-clinical-findings",
+      "label": "Section",
+      "name": "ANTITUBERCULAR THERAPY RELATED HEPATITIS — Clinical Findings",
+      "document_id": "ICMR_STW_att-hepatitis_080f1612",
+      "guideline_title": "ATT Hepatitis",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_att-hepatitis_080f1612",
+          "guideline_title": "ATT Hepatitis",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "examination"
+        }
+      ],
+      "properties": {
+        "section_type": "Clinical Findings"
+      }
+    },
+    {
+      "id": "clinicalchunk:2fbc7d96e79f2d0a062db5f7",
+      "label": "ClinicalChunk",
+      "name": "Standard Treatment Workflow (STW) for the Management of ANTITUBERCULAR THERAPY RELATED HEPATITIS Department of Health Research Ministry of Health and Family Welfare, Government of India March/ 2022 This STW has been prepared by national experts of India with feasibility considerations for various levels of healthcare system in the country. These broad guidelines are advisory, and are based on expert opinions and available scientific evidence. There may be variations in the management of an individual patient based on his/her specific condition, as decided by the treating physician. There will be no indemnity for direct or indirect consequences. Kindly visit our web portal (stw.icmr.org.in) for more information. © Indian Council of Medical Research and Department of Health Research, Ministry of Health & Family Welfare, Government of India. 1. National TB Elimination Programme, Central TB Div",
+      "document_id": "ICMR_STW_att-hepatitis_080f1612",
+      "guideline_title": "ATT Hepatitis",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_att-hepatitis_080f1612",
+          "guideline_title": "ATT Hepatitis",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Standard Treatment Workﬂow (STW) for the Management of ANTITUBERCULAR THERAPY RELATED HEPATITIS Department of Health Research Ministry of Health and Family Welfare, Government of India March/ 2022 This STW has been prepared by national experts of India with feasibility considerations for various levels of healthcare system in the country. These broad guidelines are advisory, and are based on expert opinions and available scientiﬁc evidence. There may be variations in the management of an individ"
+        }
+      ],
+      "properties": {
+        "text": "Standard Treatment Workﬂow (STW) for the Management of ANTITUBERCULAR THERAPY RELATED HEPATITIS Department of Health Research Ministry of Health and Family Welfare, Government of India March/ 2022 This STW has been prepared by national experts of India with feasibility considerations for various levels of healthcare system in the country. These broad guidelines are advisory, and are based on expert opinions and available scientiﬁc evidence. There may be variations in the management of an individual patient based on his/her speciﬁc condition, as decided by the treating physician. There will be no indemnity for direct or indirect consequences. Kindly visit our web portal (stw.icmr.org.in) for more information. © Indian Council of Medical Research and Department of Health Research, Ministry of Health & Family Welfare, Government of India. 1. National TB Elimination Programme, Central TB Div",
+        "status": "extracted"
+      }
+    },
+    {
+      "id": "clinicalchunk:9f20a426b18cb01bf17e71ac",
+      "label": "ClinicalChunk",
+      "name": "ision. Training Modules for Programme Managers & Medical Officers. Ministry of Health & Family Welfare, Government of India accesshttps://tbcindia.gov.in/index1.php?lang=1&level=1&sublinkid=5465&lid=3540 Last access on 17 March, 2022. 2. Guidelines for programmatic management of drug resistant tuberculosis in India March 2021. National TB Elimination Programme, Central TB Division, Ministry of Health & Family Welfare, Government of India https://tbcindia.gov.in/showfile.php?lid=3590 Last access on 17 March, 2022. 3. Satsangi S., Randev S., Taneja S. (2022) Antitubercular Therapy-Related Hepatitis. In: Sharma V. (eds) Tuberculosis of the Gastrointestinal system. Springer, Singapore. https://doi.org/10.1007/978-981-16-9053-2_23 PATIENT TO BE STARTED ON ATT ATT SELECTION FOR UNDERLYING LIVER DISEASE CHILD PUGH (CTP) SCORE REINTRODUCTION OF ATT: IF AST AND ALT < 2 ULN ABBREVIATIONS Risk factors",
+      "document_id": "ICMR_STW_att-hepatitis_080f1612",
+      "guideline_title": "ATT Hepatitis",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_att-hepatitis_080f1612",
+          "guideline_title": "ATT Hepatitis",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "ision. Training Modules for Programme Managers & Medical Oﬃcers. Ministry of Health & Family Welfare, Government of India accesshttps://tbcindia.gov.in/index1.php?lang=1&level=1&sublinkid=5465&lid=3540 Last access on 17 March, 2022. 2. Guidelines for programmatic management of drug resistant tuberculosis in India March 2021. National TB Elimination Programme, Central TB Division, Ministry of Health & Family Welfare, Government of India https://tbcindia.gov.in/showﬁle.php?lid=3590 Last access on "
+        }
+      ],
+      "properties": {
+        "text": "ision. Training Modules for Programme Managers & Medical Oﬃcers. Ministry of Health & Family Welfare, Government of India accesshttps://tbcindia.gov.in/index1.php?lang=1&level=1&sublinkid=5465&lid=3540 Last access on 17 March, 2022. 2. Guidelines for programmatic management of drug resistant tuberculosis in India March 2021. National TB Elimination Programme, Central TB Division, Ministry of Health & Family Welfare, Government of India https://tbcindia.gov.in/showﬁle.php?lid=3590 Last access on 17 March, 2022. 3. Satsangi S., Randev S., Taneja S. (2022) Antitubercular Therapy-Related Hepatitis. In: Sharma V. (eds) Tuberculosis of the Gastrointestinal system. Springer, Singapore. https://doi.org/10.1007/978-981-16-9053-2_23 PATIENT TO BE STARTED ON ATT ATT SELECTION FOR UNDERLYING LIVER DISEASE CHILD PUGH (CTP) SCORE REINTRODUCTION OF ATT: IF AST AND ALT < 2 ULN ABBREVIATIONS Risk factors",
+        "status": "extracted"
+      }
+    },
+    {
+      "id": "clinicalchunk:6e840c2ab4cd900657576bf4",
+      "label": "ClinicalChunk",
+      "name": "for ATT Hepatitis • History of underlying liver disease (jaundice, ascites, GI bleeding) • Physical findings suggestive of liver disease (Splenomegaly, ascites, icterus, edema) • Alcoholism • Hypoalbuminemia and Malnutrition • Elevated aminotransferases at baseline • HIV • IV drug abuse • Elderly age REINTRODUCTION OF ATT HEPATOXIC DRUGS • Reintroduce only if ALT and AST < 2 ULN & normal bilirubin • Start one drug at time: helps identify the culprit • Rifampicin may be introduced at 10 mg/kg dose • After one week add Isoniazid 5 mg/kg if LFT normal • After one week add pyrazinamide 25 mg/kg if LFT is normal • If ATT hepatitis severe (liver failure, coagulopathy or altered sensorium): Pyrazinamide reintroduction may be avoided • Another approach could be low dose of one drug followed by full dose after three days • Duration of ATT: count only when full ATT is started Evaluate for underlyi",
+      "document_id": "ICMR_STW_att-hepatitis_080f1612",
+      "guideline_title": "ATT Hepatitis",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_att-hepatitis_080f1612",
+          "guideline_title": "ATT Hepatitis",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "for ATT Hepatitis • History of underlying liver disease (jaundice, ascites, GI bleeding) • Physical ﬁndings suggestive of liver disease (Splenomegaly, ascites, icterus, edema) • Alcoholism • Hypoalbuminemia and Malnutrition • Elevated aminotransferases at baseline • HIV • IV drug abuse • Elderly age REINTRODUCTION OF ATT HEPATOXIC DRUGS • Reintroduce only if ALT and AST < 2 ULN & normal bilirubin • Start one drug at time: helps identify the culprit • Rifampicin may be introduced at 10 mg/kg dose"
+        }
+      ],
+      "properties": {
+        "text": "for ATT Hepatitis • History of underlying liver disease (jaundice, ascites, GI bleeding) • Physical ﬁndings suggestive of liver disease (Splenomegaly, ascites, icterus, edema) • Alcoholism • Hypoalbuminemia and Malnutrition • Elevated aminotransferases at baseline • HIV • IV drug abuse • Elderly age REINTRODUCTION OF ATT HEPATOXIC DRUGS • Reintroduce only if ALT and AST < 2 ULN & normal bilirubin • Start one drug at time: helps identify the culprit • Rifampicin may be introduced at 10 mg/kg dose • After one week add Isoniazid 5 mg/kg if LFT normal • After one week add pyrazinamide 25 mg/kg if LFT is normal • If ATT hepatitis severe (liver failure, coagulopathy or altered sensorium): Pyrazinamide reintroduction may be avoided • Another approach could be low dose of one drug followed by full dose after three days • Duration of ATT: count only when full ATT is started Evaluate for underlyi",
+        "status": "extracted"
+      }
+    },
+    {
+      "id": "clinicalchunk:edd22942700a27093de20de5",
+      "label": "ClinicalChunk",
+      "name": "ng liver disease HBsAg, Anti-HCV, Ultrasound Yes No Exclude viral hepatitis (HBsAg, Anti-HCV, IgM- antiHAV, IgM-AntiHEV, Get PT/INR, Ultrasound liver • Start ATT • Counsel about symptoms of ATT Hepatitis Chronic Liver disease + No CLD or Cirrhosis • Intensive education & counselling • Modified ATT may be needed based on Child Pugh Status • LFT monitoring Diagnosis of ATT hepatitis Clinical symptoms present (abdominal pain, vomiting, unexplained fatigue, yellowing of sclera, altered sensorium) • AST/ALT increased to 3 times of baseline/ULN • Jaundice (Bilirubin 2 ULN) No clinical symptoms • AST/ALT increased to 5 times of baseline/ULN Stop all hepatotoxic drugs • Need urgent ATT: Change to non-hepatotoxic drugs (Fluroquinolones, ethambutol & aminoglycosides) • No need for urgent ATT: repeat LFT after a week & reintroduce (see later) • Non-resolution of LFT abnormalities: exclude alternativ",
+      "document_id": "ICMR_STW_att-hepatitis_080f1612",
+      "guideline_title": "ATT Hepatitis",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_att-hepatitis_080f1612",
+          "guideline_title": "ATT Hepatitis",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "ng liver disease HBsAg, Anti-HCV, Ultrasound Yes No Exclude viral hepatitis (HBsAg, Anti-HCV, IgM- antiHAV, IgM-AntiHEV, Get PT/INR, Ultrasound liver • Start ATT • Counsel about symptoms of ATT Hepatitis Chronic Liver disease + No CLD or Cirrhosis • Intensive education & counselling • Modiﬁed ATT may be needed based on Child Pugh Status • LFT monitoring Diagnosis of ATT hepatitis Clinical symptoms present (abdominal pain, vomiting, unexplained fatigue, yellowing of sclera, altered sensorium) • A"
+        }
+      ],
+      "properties": {
+        "text": "ng liver disease HBsAg, Anti-HCV, Ultrasound Yes No Exclude viral hepatitis (HBsAg, Anti-HCV, IgM- antiHAV, IgM-AntiHEV, Get PT/INR, Ultrasound liver • Start ATT • Counsel about symptoms of ATT Hepatitis Chronic Liver disease + No CLD or Cirrhosis • Intensive education & counselling • Modiﬁed ATT may be needed based on Child Pugh Status • LFT monitoring Diagnosis of ATT hepatitis Clinical symptoms present (abdominal pain, vomiting, unexplained fatigue, yellowing of sclera, altered sensorium) • AST/ALT increased to 3 times of baseline/ULN • Jaundice (Bilirubin 2 ULN) No clinical symptoms • AST/ALT increased to 5 times of baseline/ULN Stop all hepatotoxic drugs • Need urgent ATT: Change to non-hepatotoxic drugs (Fluroquinolones, ethambutol & aminoglycosides) • No need for urgent ATT: repeat LFT after a week & reintroduce (see later) • Non-resolution of LFT abnormalities: exclude alternativ",
+        "status": "extracted"
+      }
+    },
+    {
+      "id": "clinicalchunk:e6ae5eab844bb52758104f62",
+      "label": "ClinicalChunk",
+      "name": "e causes of liver disease Jaundice and coagulopathy/encephalopathy • Refer to higher center immediately SEQUENTIAL Initiate one at a time Rifampicin 10 mg/kg Initiate Rifampicin 150 mg/day Gradually increase dose by day 4 Initiate Isoniazid 100 mg/day at day 8 Gradually increase dose by day 11 Initiate Pyrazinamide 500 mg/day on day 15 Gradually increase dose by day 18 Initiate Isoniazid 5 mg/kg Initiate Pyrazinamide 25 mg/kg 1 week: repeat LFT 1 week: repeat LFT INCREMENTAL START ATT • Sputum + Pulmonary TB • TB meningitis or CNS TB • Pericardial TB • Any form that is life threatening, eg., Intestinal TB with intestinal obstruction • Ocular TB • Joint or Spinal TB • Sputum-ve Pulmonary TB • TB lymphadenitis • Tubercular pleural effusion • Tubercular ascites • Intestinal TB • Genitourinary TB • Bone TB Child Status Suggested ATT Child A Cirrhosis (Score 1-6) Stable Liver disease ALT: Ala",
+      "document_id": "ICMR_STW_att-hepatitis_080f1612",
+      "guideline_title": "ATT Hepatitis",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_att-hepatitis_080f1612",
+          "guideline_title": "ATT Hepatitis",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "e causes of liver disease Jaundice and coagulopathy/encephalopathy • Refer to higher center immediately SEQUENTIAL Initiate one at a time Rifampicin 10 mg/kg Initiate Rifampicin 150 mg/day Gradually increase dose by day 4 Initiate Isoniazid 100 mg/day at day 8 Gradually increase dose by day 11 Initiate Pyrazinamide 500 mg/day on day 15 Gradually increase dose by day 18 Initiate Isoniazid 5 mg/kg Initiate Pyrazinamide 25 mg/kg 1 week: repeat LFT 1 week: repeat LFT INCREMENTAL START ATT • Sputum +"
+        }
+      ],
+      "properties": {
+        "text": "e causes of liver disease Jaundice and coagulopathy/encephalopathy • Refer to higher center immediately SEQUENTIAL Initiate one at a time Rifampicin 10 mg/kg Initiate Rifampicin 150 mg/day Gradually increase dose by day 4 Initiate Isoniazid 100 mg/day at day 8 Gradually increase dose by day 11 Initiate Pyrazinamide 500 mg/day on day 15 Gradually increase dose by day 18 Initiate Isoniazid 5 mg/kg Initiate Pyrazinamide 25 mg/kg 1 week: repeat LFT 1 week: repeat LFT INCREMENTAL START ATT • Sputum + Pulmonary TB • TB meningitis or CNS TB • Pericardial TB • Any form that is life threatening, eg., Intestinal TB with intestinal obstruction • Ocular TB • Joint or Spinal TB • Sputum-ve Pulmonary TB • TB lymphadenitis • Tubercular pleural effusion • Tubercular ascites • Intestinal TB • Genitourinary TB • Bone TB Child Status Suggested ATT Child A Cirrhosis (Score 1-6) Stable Liver disease ALT: Ala",
+        "status": "extracted"
+      }
+    },
+    {
+      "id": "clinicalchunk:44d8e8ff5da727bd451bdd1b",
+      "label": "ClinicalChunk",
+      "name": "nine transaminase AST: Aspartate transaminase ATT: Anti-tubercular treatment ETH: Ethambutol FQL: Fluoroquinolone GI: gastro-intestinal HAV: Hepatitis A virus HBsAg: Hepatitis B surface Antigen HCV: Hepatitis C virus HEV: Hepatitis E virus HRE: Isoniazid, Rifampicin, Pyrazinamide IgM: Immunoglobulin M INH: Isoniazid INR: International normalized ratio IV: Intravenous LFT: Liver function tests PT: Prothrombin time RIF: Rifampicin TB: Tuberculosis ULN: Upper limit of normal 9 months of therapy with HRE OR 2 months of therapy with HRE followed by 7 months of HR Child B Cirrhosis (Score 7-10) Advanced Liver Disease One hepatotoxic drug regimen can be used: Two months of therapy with INH (or) RIF with ETH & aminoglycoside, followed by 10 months of therapy with INH/RIF & ETH Child C Cirrhosis (Score 11-15) Very advanced liver disease No hepatotoxic drug 18 to 24 months treatment using a combin",
+      "document_id": "ICMR_STW_att-hepatitis_080f1612",
+      "guideline_title": "ATT Hepatitis",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_att-hepatitis_080f1612",
+          "guideline_title": "ATT Hepatitis",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "nine transaminase AST: Aspartate transaminase ATT: Anti-tubercular treatment ETH: Ethambutol FQL: Fluoroquinolone GI: gastro-intestinal HAV: Hepatitis A virus HBsAg: Hepatitis B surface Antigen HCV: Hepatitis C virus HEV: Hepatitis E virus HRE: Isoniazid, Rifampicin, Pyrazinamide IgM: Immunoglobulin M INH: Isoniazid INR: International normalized ratio IV: Intravenous LFT: Liver function tests PT: Prothrombin time RIF: Rifampicin TB: Tuberculosis ULN: Upper limit of normal 9 months of therapy wit"
+        }
+      ],
+      "properties": {
+        "text": "nine transaminase AST: Aspartate transaminase ATT: Anti-tubercular treatment ETH: Ethambutol FQL: Fluoroquinolone GI: gastro-intestinal HAV: Hepatitis A virus HBsAg: Hepatitis B surface Antigen HCV: Hepatitis C virus HEV: Hepatitis E virus HRE: Isoniazid, Rifampicin, Pyrazinamide IgM: Immunoglobulin M INH: Isoniazid INR: International normalized ratio IV: Intravenous LFT: Liver function tests PT: Prothrombin time RIF: Rifampicin TB: Tuberculosis ULN: Upper limit of normal 9 months of therapy with HRE OR 2 months of therapy with HRE followed by 7 months of HR Child B Cirrhosis (Score 7-10) Advanced Liver Disease One hepatotoxic drug regimen can be used: Two months of therapy with INH (or) RIF with ETH & aminoglycoside, followed by 10 months of therapy with INH/RIF & ETH Child C Cirrhosis (Score 11-15) Very advanced liver disease No hepatotoxic drug 18 to 24 months treatment using a combin",
+        "status": "extracted"
+      }
+    },
+    {
+      "id": "clinicalchunk:6297e086aeb7c176914e1165",
+      "label": "ClinicalChunk",
+      "name": "ation of ETH, FQL, cycloserine & aminoglycoside/ capreomycin In Acute hepatitis Avoid hepatotoxic drugs ATT with non-hepatotoxic drugs if urgent ATT required Wait till improvement in liver function if no urgent need of ATT HEPATIC ENCEPHALOPATHY GRADE • Grade 0: normal consciousness, personality & neurological examination • Grade 1: restless, disturbances in sleep, irritability or agitated, tremors, handwriting affected • Grade 2: lethargy, disorientation to time, asterixis, ataxia • Grade 3: somnolent & stuporous, disoriented to place, hyperactive reflexes, rigidity • Grade 4: unrousable coma, decerebrate Score 3 Score 2 Score 1 >3 mg/dl 2-3 mg/dl < 2 mg/dl Bilirubin <2.8 gm/dl 2.8-3.5 gm/dl >3.5 gm/dl Albumin >2.2 1.7-2.2 <1.7 INR Moderate Slight Absent Ascites Grade 3-4 Grade 1-2 Absent Encephalopathy REFERENCES No need for urgent ATT Urgent ATT: life or organ threatening",
+      "document_id": "ICMR_STW_att-hepatitis_080f1612",
+      "guideline_title": "ATT Hepatitis",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_att-hepatitis_080f1612",
+          "guideline_title": "ATT Hepatitis",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "ation of ETH, FQL, cycloserine & aminoglycoside/ capreomycin In Acute hepatitis Avoid hepatotoxic drugs ATT with non-hepatotoxic drugs if urgent ATT required Wait till improvement in liver function if no urgent need of ATT HEPATIC ENCEPHALOPATHY GRADE • Grade 0: normal consciousness, personality & neurological examination • Grade 1: restless, disturbances in sleep, irritability or agitated, tremors, handwriting affected • Grade 2: lethargy, disorientation to time, asterixis, ataxia • Grade 3: so"
+        }
+      ],
+      "properties": {
+        "text": "ation of ETH, FQL, cycloserine & aminoglycoside/ capreomycin In Acute hepatitis Avoid hepatotoxic drugs ATT with non-hepatotoxic drugs if urgent ATT required Wait till improvement in liver function if no urgent need of ATT HEPATIC ENCEPHALOPATHY GRADE • Grade 0: normal consciousness, personality & neurological examination • Grade 1: restless, disturbances in sleep, irritability or agitated, tremors, handwriting affected • Grade 2: lethargy, disorientation to time, asterixis, ataxia • Grade 3: somnolent & stuporous, disoriented to place, hyperactive reflexes, rigidity • Grade 4: unrousable coma, decerebrate Score 3 Score 2 Score 1 >3 mg/dl 2-3 mg/dl < 2 mg/dl Bilirubin <2.8 gm/dl 2.8-3.5 gm/dl >3.5 gm/dl Albumin >2.2 1.7-2.2 <1.7 INR Moderate Slight Absent Ascites Grade 3-4 Grade 1-2 Absent Encephalopathy REFERENCES No need for urgent ATT Urgent ATT: life or organ threatening",
+        "status": "extracted"
+      }
+    },
+    {
+      "id": "disease:tuberculosis",
+      "label": "Disease",
+      "name": "tuberculosis",
+      "document_id": "ICMR_STW_att-hepatitis_080f1612",
+      "guideline_title": "ATT Hepatitis",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_att-hepatitis_080f1612",
+          "guideline_title": "ATT Hepatitis",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Guidelines for programmatic management of drug resistant tuberculosis in India March 2021. National TB Elimination Programme, Central TB Division, Ministry of Health & Family Welfare, Government of India"
+        },
+        {
+          "document_id": "ICMR_STW_att-hepatitis_080f1612",
+          "guideline_title": "ATT Hepatitis",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Satsangi S., Randev S., Taneja S. (2022) Antitubercular Therapy-Related Hepatitis. In: Sharma V. (eds) Tuberculosis of the Gastrointestinal system. Springer, Singapore. https://doi.org/10.1007/978-981-16-9053-2_23"
+        },
+        {
+          "document_id": "ICMR_STW_att-hepatitis_080f1612",
+          "guideline_title": "ATT Hepatitis",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "TB: Tuberculosis"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "disease:hepatitis",
+      "label": "Disease",
+      "name": "hepatitis",
+      "document_id": "ICMR_STW_att-hepatitis_080f1612",
+      "guideline_title": "ATT Hepatitis",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_att-hepatitis_080f1612",
+          "guideline_title": "ATT Hepatitis",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Satsangi S., Randev S., Taneja S. (2022) Antitubercular Therapy-Related Hepatitis. In: Sharma V. (eds) Tuberculosis of the Gastrointestinal system. Springer, Singapore. https://doi.org/10.1007/978-981-16-9053-2_23"
+        },
+        {
+          "document_id": "ICMR_STW_att-hepatitis_080f1612",
+          "guideline_title": "ATT Hepatitis",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Risk factors for ATT Hepatitis"
+        },
+        {
+          "document_id": "ICMR_STW_att-hepatitis_080f1612",
+          "guideline_title": "ATT Hepatitis",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "If ATT hepatitis severe (liver failure, coagulopathy or"
+        },
+        {
+          "document_id": "ICMR_STW_att-hepatitis_080f1612",
+          "guideline_title": "ATT Hepatitis",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Exclude viral hepatitis (HBsAg,"
+        },
+        {
+          "document_id": "ICMR_STW_att-hepatitis_080f1612",
+          "guideline_title": "ATT Hepatitis",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "of ATT Hepatitis"
+        },
+        {
+          "document_id": "ICMR_STW_att-hepatitis_080f1612",
+          "guideline_title": "ATT Hepatitis",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Diagnosis of ATT hepatitis Clinical symptoms"
+        },
+        {
+          "document_id": "ICMR_STW_att-hepatitis_080f1612",
+          "guideline_title": "ATT Hepatitis",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "HAV: Hepatitis A virus"
+        },
+        {
+          "document_id": "ICMR_STW_att-hepatitis_080f1612",
+          "guideline_title": "ATT Hepatitis",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "HBsAg: Hepatitis B surface Antigen"
+        },
+        {
+          "document_id": "ICMR_STW_att-hepatitis_080f1612",
+          "guideline_title": "ATT Hepatitis",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "HCV: Hepatitis C virus"
+        },
+        {
+          "document_id": "ICMR_STW_att-hepatitis_080f1612",
+          "guideline_title": "ATT Hepatitis",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "HEV: Hepatitis E virus"
+        },
+        {
+          "document_id": "ICMR_STW_att-hepatitis_080f1612",
+          "guideline_title": "ATT Hepatitis",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "In Acute hepatitis"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "clinicalfinding:jaundice",
+      "label": "ClinicalFinding",
+      "name": "jaundice",
+      "document_id": "ICMR_STW_att-hepatitis_080f1612",
+      "guideline_title": "ATT Hepatitis",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_att-hepatitis_080f1612",
+          "guideline_title": "ATT Hepatitis",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "History of underlying liver disease (jaundice, ascites, GI"
+        },
+        {
+          "document_id": "ICMR_STW_att-hepatitis_080f1612",
+          "guideline_title": "ATT Hepatitis",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Jaundice (Bilirubin 2 ULN)"
+        },
+        {
+          "document_id": "ICMR_STW_att-hepatitis_080f1612",
+          "guideline_title": "ATT Hepatitis",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Jaundice and coagulopathy/encephalopathy"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "symptom:bleeding",
+      "label": "Symptom",
+      "name": "bleeding",
+      "document_id": "ICMR_STW_att-hepatitis_080f1612",
+      "guideline_title": "ATT Hepatitis",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_att-hepatitis_080f1612",
+          "guideline_title": "ATT Hepatitis",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "bleeding)"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "clinicalfinding:oedema",
+      "label": "ClinicalFinding",
+      "name": "oedema",
+      "document_id": "ICMR_STW_att-hepatitis_080f1612",
+      "guideline_title": "ATT Hepatitis",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_att-hepatitis_080f1612",
+          "guideline_title": "ATT Hepatitis",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "(Splenomegaly, ascites, icterus, edema)"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "clinicalfinding:splenomegaly",
+      "label": "ClinicalFinding",
+      "name": "splenomegaly",
+      "document_id": "ICMR_STW_att-hepatitis_080f1612",
+      "guideline_title": "ATT Hepatitis",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_att-hepatitis_080f1612",
+          "guideline_title": "ATT Hepatitis",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "(Splenomegaly, ascites, icterus, edema)"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "medication:rifampicin",
+      "label": "Medication",
+      "name": "rifampicin",
+      "document_id": "ICMR_STW_att-hepatitis_080f1612",
+      "guideline_title": "ATT Hepatitis",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_att-hepatitis_080f1612",
+          "guideline_title": "ATT Hepatitis",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Rifampicin may be introduced at 10 mg/kg dose"
+        },
+        {
+          "document_id": "ICMR_STW_att-hepatitis_080f1612",
+          "guideline_title": "ATT Hepatitis",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Initiate one at a time Rifampicin 10 mg/kg"
+        },
+        {
+          "document_id": "ICMR_STW_att-hepatitis_080f1612",
+          "guideline_title": "ATT Hepatitis",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Initiate Rifampicin 150 mg/day"
+        },
+        {
+          "document_id": "ICMR_STW_att-hepatitis_080f1612",
+          "guideline_title": "ATT Hepatitis",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "HRE: Isoniazid, Rifampicin, Pyrazinamide"
+        },
+        {
+          "document_id": "ICMR_STW_att-hepatitis_080f1612",
+          "guideline_title": "ATT Hepatitis",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "RIF: Rifampicin"
+        }
+      ],
+      "properties": {
+        "dosage_mentions": [
+          "10 mg/kg",
+          "150 mg/day"
+        ]
+      }
+    },
+    {
+      "id": "diagnostictest:liver-function-test",
+      "label": "DiagnosticTest",
+      "name": "liver function test",
+      "document_id": "ICMR_STW_att-hepatitis_080f1612",
+      "guideline_title": "ATT Hepatitis",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_att-hepatitis_080f1612",
+          "guideline_title": "ATT Hepatitis",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "After one week add Isoniazid 5 mg/kg if LFT normal"
+        },
+        {
+          "document_id": "ICMR_STW_att-hepatitis_080f1612",
+          "guideline_title": "ATT Hepatitis",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "After one week add pyrazinamide 25 mg/kg if LFT is"
+        },
+        {
+          "document_id": "ICMR_STW_att-hepatitis_080f1612",
+          "guideline_title": "ATT Hepatitis",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "LFT monitoring"
+        },
+        {
+          "document_id": "ICMR_STW_att-hepatitis_080f1612",
+          "guideline_title": "ATT Hepatitis",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "No need for urgent ATT: repeat LFT after a"
+        },
+        {
+          "document_id": "ICMR_STW_att-hepatitis_080f1612",
+          "guideline_title": "ATT Hepatitis",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Non-resolution of LFT abnormalities: exclude"
+        },
+        {
+          "document_id": "ICMR_STW_att-hepatitis_080f1612",
+          "guideline_title": "ATT Hepatitis",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "1 week: repeat LFT"
+        },
+        {
+          "document_id": "ICMR_STW_att-hepatitis_080f1612",
+          "guideline_title": "ATT Hepatitis",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "LFT: Liver function tests"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "medication:isoniazid",
+      "label": "Medication",
+      "name": "isoniazid",
+      "document_id": "ICMR_STW_att-hepatitis_080f1612",
+      "guideline_title": "ATT Hepatitis",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_att-hepatitis_080f1612",
+          "guideline_title": "ATT Hepatitis",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "After one week add Isoniazid 5 mg/kg if LFT normal"
+        },
+        {
+          "document_id": "ICMR_STW_att-hepatitis_080f1612",
+          "guideline_title": "ATT Hepatitis",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Initiate Isoniazid 100 mg/day at day 8"
+        },
+        {
+          "document_id": "ICMR_STW_att-hepatitis_080f1612",
+          "guideline_title": "ATT Hepatitis",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Initiate Isoniazid 5 mg/kg"
+        },
+        {
+          "document_id": "ICMR_STW_att-hepatitis_080f1612",
+          "guideline_title": "ATT Hepatitis",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "HRE: Isoniazid, Rifampicin, Pyrazinamide"
+        },
+        {
+          "document_id": "ICMR_STW_att-hepatitis_080f1612",
+          "guideline_title": "ATT Hepatitis",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "INH: Isoniazid"
+        }
+      ],
+      "properties": {
+        "dosage_mentions": [
+          "5 mg/kg",
+          "100 mg/day"
+        ]
+      }
+    },
+    {
+      "id": "medication:pyrazinamide",
+      "label": "Medication",
+      "name": "pyrazinamide",
+      "document_id": "ICMR_STW_att-hepatitis_080f1612",
+      "guideline_title": "ATT Hepatitis",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_att-hepatitis_080f1612",
+          "guideline_title": "ATT Hepatitis",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "After one week add pyrazinamide 25 mg/kg if LFT is"
+        },
+        {
+          "document_id": "ICMR_STW_att-hepatitis_080f1612",
+          "guideline_title": "ATT Hepatitis",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "altered sensorium): Pyrazinamide reintroduction may"
+        },
+        {
+          "document_id": "ICMR_STW_att-hepatitis_080f1612",
+          "guideline_title": "ATT Hepatitis",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Initiate Pyrazinamide 500 mg/day on day 15"
+        },
+        {
+          "document_id": "ICMR_STW_att-hepatitis_080f1612",
+          "guideline_title": "ATT Hepatitis",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Initiate Pyrazinamide 25 mg/kg"
+        },
+        {
+          "document_id": "ICMR_STW_att-hepatitis_080f1612",
+          "guideline_title": "ATT Hepatitis",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "HRE: Isoniazid, Rifampicin, Pyrazinamide"
+        }
+      ],
+      "properties": {
+        "dosage_mentions": [
+          "25 mg/kg",
+          "500 mg/day"
+        ]
+      }
+    },
+    {
+      "id": "clinicalfinding:altered-sensorium",
+      "label": "ClinicalFinding",
+      "name": "altered sensorium",
+      "document_id": "ICMR_STW_att-hepatitis_080f1612",
+      "guideline_title": "ATT Hepatitis",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_att-hepatitis_080f1612",
+          "guideline_title": "ATT Hepatitis",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "altered sensorium): Pyrazinamide reintroduction may"
+        },
+        {
+          "document_id": "ICMR_STW_att-hepatitis_080f1612",
+          "guideline_title": "ATT Hepatitis",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "fatigue, yellowing of sclera, altered sensorium)"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "diagnostictest:ultrasonography",
+      "label": "DiagnosticTest",
+      "name": "ultrasonography",
+      "document_id": "ICMR_STW_att-hepatitis_080f1612",
+      "guideline_title": "ATT Hepatitis",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_att-hepatitis_080f1612",
+          "guideline_title": "ATT Hepatitis",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "HBsAg, Anti-HCV, Ultrasound"
+        },
+        {
+          "document_id": "ICMR_STW_att-hepatitis_080f1612",
+          "guideline_title": "ATT Hepatitis",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Get PT/INR, Ultrasound liver"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "symptom:vomiting",
+      "label": "Symptom",
+      "name": "vomiting",
+      "document_id": "ICMR_STW_att-hepatitis_080f1612",
+      "guideline_title": "ATT Hepatitis",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_att-hepatitis_080f1612",
+          "guideline_title": "ATT Hepatitis",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "present (abdominal pain, vomiting, unexplained"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "symptom:abdominal-pain",
+      "label": "Symptom",
+      "name": "abdominal pain",
+      "document_id": "ICMR_STW_att-hepatitis_080f1612",
+      "guideline_title": "ATT Hepatitis",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_att-hepatitis_080f1612",
+          "guideline_title": "ATT Hepatitis",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "present (abdominal pain, vomiting, unexplained"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "symptom:fatigue",
+      "label": "Symptom",
+      "name": "fatigue",
+      "document_id": "ICMR_STW_att-hepatitis_080f1612",
+      "guideline_title": "ATT Hepatitis",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_att-hepatitis_080f1612",
+          "guideline_title": "ATT Hepatitis",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "fatigue, yellowing of sclera, altered sensorium)"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "medication:ethambutol",
+      "label": "Medication",
+      "name": "ethambutol",
+      "document_id": "ICMR_STW_att-hepatitis_080f1612",
+      "guideline_title": "ATT Hepatitis",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_att-hepatitis_080f1612",
+          "guideline_title": "ATT Hepatitis",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "drugs (Fluroquinolones, ethambutol &"
+        },
+        {
+          "document_id": "ICMR_STW_att-hepatitis_080f1612",
+          "guideline_title": "ATT Hepatitis",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "ETH: Ethambutol"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "disease:meningitis",
+      "label": "Disease",
+      "name": "meningitis",
+      "document_id": "ICMR_STW_att-hepatitis_080f1612",
+      "guideline_title": "ATT Hepatitis",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_att-hepatitis_080f1612",
+          "guideline_title": "ATT Hepatitis",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "TB meningitis or CNS TB"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "clinicalfinding:grade-1-restless",
+      "label": "ClinicalFinding",
+      "name": "Grade 1: restless",
+      "document_id": "ICMR_STW_att-hepatitis_080f1612",
+      "guideline_title": "ATT Hepatitis",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_att-hepatitis_080f1612",
+          "guideline_title": "ATT Hepatitis",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "• Grade 1: restless, disturbances in sleep, irritability or"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "clinicalfinding:disturbances-in-sleep",
+      "label": "ClinicalFinding",
+      "name": "disturbances in sleep",
+      "document_id": "ICMR_STW_att-hepatitis_080f1612",
+      "guideline_title": "ATT Hepatitis",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_att-hepatitis_080f1612",
+          "guideline_title": "ATT Hepatitis",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "• Grade 1: restless, disturbances in sleep, irritability or"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "clinicalfinding:irritability-or",
+      "label": "ClinicalFinding",
+      "name": "irritability or",
+      "document_id": "ICMR_STW_att-hepatitis_080f1612",
+      "guideline_title": "ATT Hepatitis",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_att-hepatitis_080f1612",
+          "guideline_title": "ATT Hepatitis",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "• Grade 1: restless, disturbances in sleep, irritability or"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "clinicalfinding:grade-2-lethargy",
+      "label": "ClinicalFinding",
+      "name": "Grade 2: lethargy",
+      "document_id": "ICMR_STW_att-hepatitis_080f1612",
+      "guideline_title": "ATT Hepatitis",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_att-hepatitis_080f1612",
+          "guideline_title": "ATT Hepatitis",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "• Grade 2: lethargy, disorientation to time, asterixis, ataxia"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "clinicalfinding:disorientation-to-time",
+      "label": "ClinicalFinding",
+      "name": "disorientation to time",
+      "document_id": "ICMR_STW_att-hepatitis_080f1612",
+      "guideline_title": "ATT Hepatitis",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_att-hepatitis_080f1612",
+          "guideline_title": "ATT Hepatitis",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "• Grade 2: lethargy, disorientation to time, asterixis, ataxia"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "clinicalfinding:asterixis",
+      "label": "ClinicalFinding",
+      "name": "asterixis",
+      "document_id": "ICMR_STW_att-hepatitis_080f1612",
+      "guideline_title": "ATT Hepatitis",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_att-hepatitis_080f1612",
+          "guideline_title": "ATT Hepatitis",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "• Grade 2: lethargy, disorientation to time, asterixis, ataxia"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "clinicalfinding:ataxia",
+      "label": "ClinicalFinding",
+      "name": "ataxia",
+      "document_id": "ICMR_STW_att-hepatitis_080f1612",
+      "guideline_title": "ATT Hepatitis",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_att-hepatitis_080f1612",
+          "guideline_title": "ATT Hepatitis",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "• Grade 2: lethargy, disorientation to time, asterixis, ataxia"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "clinicalfinding:grade-3-somnolent-stuporous",
+      "label": "ClinicalFinding",
+      "name": "Grade 3: somnolent & stuporous",
+      "document_id": "ICMR_STW_att-hepatitis_080f1612",
+      "guideline_title": "ATT Hepatitis",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_att-hepatitis_080f1612",
+          "guideline_title": "ATT Hepatitis",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "• Grade 3: somnolent & stuporous, disoriented to place,"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "clinicalfinding:disoriented-to-place",
+      "label": "ClinicalFinding",
+      "name": "disoriented to place",
+      "document_id": "ICMR_STW_att-hepatitis_080f1612",
+      "guideline_title": "ATT Hepatitis",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_att-hepatitis_080f1612",
+          "guideline_title": "ATT Hepatitis",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "• Grade 3: somnolent & stuporous, disoriented to place,"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "clinicalfinding:grade-4-unrousable-coma",
+      "label": "ClinicalFinding",
+      "name": "Grade 4: unrousable coma",
+      "document_id": "ICMR_STW_att-hepatitis_080f1612",
+      "guideline_title": "ATT Hepatitis",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_att-hepatitis_080f1612",
+          "guideline_title": "ATT Hepatitis",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "• Grade 4: unrousable coma, decerebrate"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "clinicalfinding:decerebrate",
+      "label": "ClinicalFinding",
+      "name": "decerebrate",
+      "document_id": "ICMR_STW_att-hepatitis_080f1612",
+      "guideline_title": "ATT Hepatitis",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_att-hepatitis_080f1612",
+          "guideline_title": "ATT Hepatitis",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "• Grade 4: unrousable coma, decerebrate"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "referralcriteria:refer-to-higher-center-immediately",
+      "label": "ReferralCriteria",
+      "name": "Refer to higher center immediately",
+      "document_id": "ICMR_STW_att-hepatitis_080f1612",
+      "guideline_title": "ATT Hepatitis",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_att-hepatitis_080f1612",
+          "guideline_title": "ATT Hepatitis",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Refer to higher center immediately"
+        }
+      ],
+      "properties": {}
+    }
+  ],
+  "relationships": [
+    {
+      "id": "d906ba31a8a7d4ca212562c8a4e0ca07e67c3b7968b0b176b501ea010730bac8",
+      "type": "PUBLISHED_BY",
+      "source_id": "guideline:att-hepatitis",
+      "source_label": "Guideline",
+      "target_id": "organization:indian-council-of-medical-research",
+      "target_label": "Organization",
+      "document_id": "ICMR_STW_att-hepatitis_080f1612",
+      "guideline_title": "ATT Hepatitis",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_att-hepatitis_080f1612",
+        "guideline_title": "ATT Hepatitis",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "© Indian Council of Medical Research and Department of Health Research, Ministry of Health & Family Welfare, Government of India."
+      },
+      "source_text": "© Indian Council of Medical Research and Department of Health Research, Ministry of Health & Family Welfare, Government of India."
+    },
+    {
+      "id": "b10ad015b8597273902433ccb980f28a76515c12b8b6f53d56bbcb16e8bf47b6",
+      "type": "PUBLISHED_BY",
+      "source_id": "guideline:att-hepatitis",
+      "source_label": "Guideline",
+      "target_id": "organization:department-of-health-research",
+      "target_label": "Organization",
+      "document_id": "ICMR_STW_att-hepatitis_080f1612",
+      "guideline_title": "ATT Hepatitis",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_att-hepatitis_080f1612",
+        "guideline_title": "ATT Hepatitis",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Department of Health Research"
+      },
+      "source_text": "Department of Health Research"
+    },
+    {
+      "id": "51b4b48571a8fcaf05f021ba3c41b8beb22a9ad8aeb401f3504745da5ebe99f9",
+      "type": "PART_OF_GUIDELINE",
+      "source_id": "workflow:antitubercular-therapy-related-hepatitis",
+      "source_label": "Workflow",
+      "target_id": "guideline:att-hepatitis",
+      "target_label": "Guideline",
+      "document_id": "ICMR_STW_att-hepatitis_080f1612",
+      "guideline_title": "ATT Hepatitis",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_att-hepatitis_080f1612",
+        "guideline_title": "ATT Hepatitis",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "ANTITUBERCULAR THERAPY RELATED HEPATITIS"
+      },
+      "source_text": "ANTITUBERCULAR THERAPY RELATED HEPATITIS"
+    },
+    {
+      "id": "0d4a7483d94b53272e7ebf83a3af2e4bdf0bb54efbca4f43178f1a8750ecdc14",
+      "type": "MENTIONS",
+      "source_id": "workflow:antitubercular-therapy-related-hepatitis",
+      "source_label": "Workflow",
+      "target_id": "disease:antitubercular-therapy-related-hepatitis",
+      "target_label": "Disease",
+      "document_id": "ICMR_STW_att-hepatitis_080f1612",
+      "guideline_title": "ATT Hepatitis",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_att-hepatitis_080f1612",
+        "guideline_title": "ATT Hepatitis",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "ANTITUBERCULAR THERAPY RELATED HEPATITIS"
+      },
+      "source_text": "ANTITUBERCULAR THERAPY RELATED HEPATITIS"
+    },
+    {
+      "id": "89c559778dbf6f4ab283acfb549ddffe6b60bb6ed5826776752afa9ec80e66aa",
+      "type": "HAS_SECTION",
+      "source_id": "workflow:antitubercular-therapy-related-hepatitis",
+      "source_label": "Workflow",
+      "target_id": "section:antitubercular-therapy-related-hepatitis-clinical-findings",
+      "target_label": "Section",
+      "document_id": "ICMR_STW_att-hepatitis_080f1612",
+      "guideline_title": "ATT Hepatitis",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_att-hepatitis_080f1612",
+        "guideline_title": "ATT Hepatitis",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "examination"
+      },
+      "source_text": "examination"
+    },
+    {
+      "id": "0ad232247d2ffe2f030c5ef050ab5cd0f8fb1fcdb5d438f14584c1c43b00f8cc",
+      "type": "HAS_CHUNK",
+      "source_id": "workflow:antitubercular-therapy-related-hepatitis",
+      "source_label": "Workflow",
+      "target_id": "clinicalchunk:2fbc7d96e79f2d0a062db5f7",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_att-hepatitis_080f1612",
+      "guideline_title": "ATT Hepatitis",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_att-hepatitis_080f1612",
+        "guideline_title": "ATT Hepatitis",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Standard Treatment Workﬂow (STW) for the Management of ANTITUBERCULAR THERAPY RELATED HEPATITIS Department of Health Research Ministry of Health and Family Welfare, Government of India March/ 2022 This STW has been prepared by national experts of India with feasibility considerations for various levels of healthcare system in the country. These broad guidelines are advisory, and are based on expert opinions and available scientiﬁc evidence. There may be variations in the management of an individ"
+      },
+      "source_text": "Standard Treatment Workﬂow (STW) for the Management of ANTITUBERCULAR THERAPY RELATED HEPATITIS Department of Health Research Ministry of Health and Family Welfare, Government of India March/ 2022 This STW has been prepared by national experts of India with feasibility considerations for various levels of healthcare system in the country. These broad guidelines are advisory, and are based on expert opinions and available scientiﬁc evidence. There may be variations in the management of an individ"
+    },
+    {
+      "id": "807bb6c869224d15185c062d97d020bbbf5c4c73445af25846db95398a3a3664",
+      "type": "HAS_CHUNK",
+      "source_id": "workflow:antitubercular-therapy-related-hepatitis",
+      "source_label": "Workflow",
+      "target_id": "clinicalchunk:9f20a426b18cb01bf17e71ac",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_att-hepatitis_080f1612",
+      "guideline_title": "ATT Hepatitis",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_att-hepatitis_080f1612",
+        "guideline_title": "ATT Hepatitis",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "ision. Training Modules for Programme Managers & Medical Oﬃcers. Ministry of Health & Family Welfare, Government of India accesshttps://tbcindia.gov.in/index1.php?lang=1&level=1&sublinkid=5465&lid=3540 Last access on 17 March, 2022. 2. Guidelines for programmatic management of drug resistant tuberculosis in India March 2021. National TB Elimination Programme, Central TB Division, Ministry of Health & Family Welfare, Government of India https://tbcindia.gov.in/showﬁle.php?lid=3590 Last access on "
+      },
+      "source_text": "ision. Training Modules for Programme Managers & Medical Oﬃcers. Ministry of Health & Family Welfare, Government of India accesshttps://tbcindia.gov.in/index1.php?lang=1&level=1&sublinkid=5465&lid=3540 Last access on 17 March, 2022. 2. Guidelines for programmatic management of drug resistant tuberculosis in India March 2021. National TB Elimination Programme, Central TB Division, Ministry of Health & Family Welfare, Government of India https://tbcindia.gov.in/showﬁle.php?lid=3590 Last access on "
+    },
+    {
+      "id": "392bd2a26071c24b827ae29815defa56a7e66f37e643e553eb7301a88b9e1f86",
+      "type": "HAS_CHUNK",
+      "source_id": "workflow:antitubercular-therapy-related-hepatitis",
+      "source_label": "Workflow",
+      "target_id": "clinicalchunk:6e840c2ab4cd900657576bf4",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_att-hepatitis_080f1612",
+      "guideline_title": "ATT Hepatitis",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_att-hepatitis_080f1612",
+        "guideline_title": "ATT Hepatitis",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "for ATT Hepatitis • History of underlying liver disease (jaundice, ascites, GI bleeding) • Physical ﬁndings suggestive of liver disease (Splenomegaly, ascites, icterus, edema) • Alcoholism • Hypoalbuminemia and Malnutrition • Elevated aminotransferases at baseline • HIV • IV drug abuse • Elderly age REINTRODUCTION OF ATT HEPATOXIC DRUGS • Reintroduce only if ALT and AST < 2 ULN & normal bilirubin • Start one drug at time: helps identify the culprit • Rifampicin may be introduced at 10 mg/kg dose"
+      },
+      "source_text": "for ATT Hepatitis • History of underlying liver disease (jaundice, ascites, GI bleeding) • Physical ﬁndings suggestive of liver disease (Splenomegaly, ascites, icterus, edema) • Alcoholism • Hypoalbuminemia and Malnutrition • Elevated aminotransferases at baseline • HIV • IV drug abuse • Elderly age REINTRODUCTION OF ATT HEPATOXIC DRUGS • Reintroduce only if ALT and AST < 2 ULN & normal bilirubin • Start one drug at time: helps identify the culprit • Rifampicin may be introduced at 10 mg/kg dose"
+    },
+    {
+      "id": "38de0166853de43ce90399b3d0253f685709dc4b49781c58ac0c69ae082b1cbd",
+      "type": "HAS_CHUNK",
+      "source_id": "workflow:antitubercular-therapy-related-hepatitis",
+      "source_label": "Workflow",
+      "target_id": "clinicalchunk:edd22942700a27093de20de5",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_att-hepatitis_080f1612",
+      "guideline_title": "ATT Hepatitis",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_att-hepatitis_080f1612",
+        "guideline_title": "ATT Hepatitis",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "ng liver disease HBsAg, Anti-HCV, Ultrasound Yes No Exclude viral hepatitis (HBsAg, Anti-HCV, IgM- antiHAV, IgM-AntiHEV, Get PT/INR, Ultrasound liver • Start ATT • Counsel about symptoms of ATT Hepatitis Chronic Liver disease + No CLD or Cirrhosis • Intensive education & counselling • Modiﬁed ATT may be needed based on Child Pugh Status • LFT monitoring Diagnosis of ATT hepatitis Clinical symptoms present (abdominal pain, vomiting, unexplained fatigue, yellowing of sclera, altered sensorium) • A"
+      },
+      "source_text": "ng liver disease HBsAg, Anti-HCV, Ultrasound Yes No Exclude viral hepatitis (HBsAg, Anti-HCV, IgM- antiHAV, IgM-AntiHEV, Get PT/INR, Ultrasound liver • Start ATT • Counsel about symptoms of ATT Hepatitis Chronic Liver disease + No CLD or Cirrhosis • Intensive education & counselling • Modiﬁed ATT may be needed based on Child Pugh Status • LFT monitoring Diagnosis of ATT hepatitis Clinical symptoms present (abdominal pain, vomiting, unexplained fatigue, yellowing of sclera, altered sensorium) • A"
+    },
+    {
+      "id": "67cfec0ffe79f062c57bf1582e691d69110bc4c6b91744ba5bc7136d645b5b47",
+      "type": "HAS_CHUNK",
+      "source_id": "workflow:antitubercular-therapy-related-hepatitis",
+      "source_label": "Workflow",
+      "target_id": "clinicalchunk:e6ae5eab844bb52758104f62",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_att-hepatitis_080f1612",
+      "guideline_title": "ATT Hepatitis",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_att-hepatitis_080f1612",
+        "guideline_title": "ATT Hepatitis",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "e causes of liver disease Jaundice and coagulopathy/encephalopathy • Refer to higher center immediately SEQUENTIAL Initiate one at a time Rifampicin 10 mg/kg Initiate Rifampicin 150 mg/day Gradually increase dose by day 4 Initiate Isoniazid 100 mg/day at day 8 Gradually increase dose by day 11 Initiate Pyrazinamide 500 mg/day on day 15 Gradually increase dose by day 18 Initiate Isoniazid 5 mg/kg Initiate Pyrazinamide 25 mg/kg 1 week: repeat LFT 1 week: repeat LFT INCREMENTAL START ATT • Sputum +"
+      },
+      "source_text": "e causes of liver disease Jaundice and coagulopathy/encephalopathy • Refer to higher center immediately SEQUENTIAL Initiate one at a time Rifampicin 10 mg/kg Initiate Rifampicin 150 mg/day Gradually increase dose by day 4 Initiate Isoniazid 100 mg/day at day 8 Gradually increase dose by day 11 Initiate Pyrazinamide 500 mg/day on day 15 Gradually increase dose by day 18 Initiate Isoniazid 5 mg/kg Initiate Pyrazinamide 25 mg/kg 1 week: repeat LFT 1 week: repeat LFT INCREMENTAL START ATT • Sputum +"
+    },
+    {
+      "id": "757fb80293397736964b85544112eda77a8c646489a79e9ff11397b0d7dfb941",
+      "type": "HAS_CHUNK",
+      "source_id": "workflow:antitubercular-therapy-related-hepatitis",
+      "source_label": "Workflow",
+      "target_id": "clinicalchunk:44d8e8ff5da727bd451bdd1b",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_att-hepatitis_080f1612",
+      "guideline_title": "ATT Hepatitis",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_att-hepatitis_080f1612",
+        "guideline_title": "ATT Hepatitis",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "nine transaminase AST: Aspartate transaminase ATT: Anti-tubercular treatment ETH: Ethambutol FQL: Fluoroquinolone GI: gastro-intestinal HAV: Hepatitis A virus HBsAg: Hepatitis B surface Antigen HCV: Hepatitis C virus HEV: Hepatitis E virus HRE: Isoniazid, Rifampicin, Pyrazinamide IgM: Immunoglobulin M INH: Isoniazid INR: International normalized ratio IV: Intravenous LFT: Liver function tests PT: Prothrombin time RIF: Rifampicin TB: Tuberculosis ULN: Upper limit of normal 9 months of therapy wit"
+      },
+      "source_text": "nine transaminase AST: Aspartate transaminase ATT: Anti-tubercular treatment ETH: Ethambutol FQL: Fluoroquinolone GI: gastro-intestinal HAV: Hepatitis A virus HBsAg: Hepatitis B surface Antigen HCV: Hepatitis C virus HEV: Hepatitis E virus HRE: Isoniazid, Rifampicin, Pyrazinamide IgM: Immunoglobulin M INH: Isoniazid INR: International normalized ratio IV: Intravenous LFT: Liver function tests PT: Prothrombin time RIF: Rifampicin TB: Tuberculosis ULN: Upper limit of normal 9 months of therapy wit"
+    },
+    {
+      "id": "61a1817fb4d2ebb9efa1fa090dd9876830df08c72ab9421a7136924ade13d7df",
+      "type": "HAS_CHUNK",
+      "source_id": "workflow:antitubercular-therapy-related-hepatitis",
+      "source_label": "Workflow",
+      "target_id": "clinicalchunk:6297e086aeb7c176914e1165",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_att-hepatitis_080f1612",
+      "guideline_title": "ATT Hepatitis",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_att-hepatitis_080f1612",
+        "guideline_title": "ATT Hepatitis",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "ation of ETH, FQL, cycloserine & aminoglycoside/ capreomycin In Acute hepatitis Avoid hepatotoxic drugs ATT with non-hepatotoxic drugs if urgent ATT required Wait till improvement in liver function if no urgent need of ATT HEPATIC ENCEPHALOPATHY GRADE • Grade 0: normal consciousness, personality & neurological examination • Grade 1: restless, disturbances in sleep, irritability or agitated, tremors, handwriting affected • Grade 2: lethargy, disorientation to time, asterixis, ataxia • Grade 3: so"
+      },
+      "source_text": "ation of ETH, FQL, cycloserine & aminoglycoside/ capreomycin In Acute hepatitis Avoid hepatotoxic drugs ATT with non-hepatotoxic drugs if urgent ATT required Wait till improvement in liver function if no urgent need of ATT HEPATIC ENCEPHALOPATHY GRADE • Grade 0: normal consciousness, personality & neurological examination • Grade 1: restless, disturbances in sleep, irritability or agitated, tremors, handwriting affected • Grade 2: lethargy, disorientation to time, asterixis, ataxia • Grade 3: so"
+    },
+    {
+      "id": "6ee7561a75121531dbec48ac33481b7c725a77c6bbc4249f505489557b0eb2e7",
+      "type": "HAS_CHUNK",
+      "source_id": "section:antitubercular-therapy-related-hepatitis-clinical-findings",
+      "source_label": "Section",
+      "target_id": "clinicalchunk:6297e086aeb7c176914e1165",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_att-hepatitis_080f1612",
+      "guideline_title": "ATT Hepatitis",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_att-hepatitis_080f1612",
+        "guideline_title": "ATT Hepatitis",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "ation of ETH, FQL, cycloserine & aminoglycoside/ capreomycin In Acute hepatitis Avoid hepatotoxic drugs ATT with non-hepatotoxic drugs if urgent ATT required Wait till improvement in liver function if no urgent need of ATT HEPATIC ENCEPHALOPATHY GRADE • Grade 0: normal consciousness, personality & neurological examination • Grade 1: restless, disturbances in sleep, irritability or agitated, tremors, handwriting affected • Grade 2: lethargy, disorientation to time, asterixis, ataxia • Grade 3: so"
+      },
+      "source_text": "ation of ETH, FQL, cycloserine & aminoglycoside/ capreomycin In Acute hepatitis Avoid hepatotoxic drugs ATT with non-hepatotoxic drugs if urgent ATT required Wait till improvement in liver function if no urgent need of ATT HEPATIC ENCEPHALOPATHY GRADE • Grade 0: normal consciousness, personality & neurological examination • Grade 1: restless, disturbances in sleep, irritability or agitated, tremors, handwriting affected • Grade 2: lethargy, disorientation to time, asterixis, ataxia • Grade 3: so"
+    },
+    {
+      "id": "68ef7deb65cae9f237443e83989c7a2f8fd3a47172d892c63393f8b27756e3c3",
+      "type": "SUPPORTED_BY",
+      "source_id": "disease:tuberculosis",
+      "source_label": "Disease",
+      "target_id": "clinicalchunk:9f20a426b18cb01bf17e71ac",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_att-hepatitis_080f1612",
+      "guideline_title": "ATT Hepatitis",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_att-hepatitis_080f1612",
+        "guideline_title": "ATT Hepatitis",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Guidelines for programmatic management of drug resistant tuberculosis in India March 2021. National TB Elimination Programme, Central TB Division, Ministry of Health & Family Welfare, Government of India"
+      },
+      "source_text": "Guidelines for programmatic management of drug resistant tuberculosis in India March 2021. National TB Elimination Programme, Central TB Division, Ministry of Health & Family Welfare, Government of India"
+    },
+    {
+      "id": "94d25071ce9be38301b0d09a56b6d826577b1fe96884b6da51b59b9096400837",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:9f20a426b18cb01bf17e71ac",
+      "source_label": "ClinicalChunk",
+      "target_id": "disease:tuberculosis",
+      "target_label": "Disease",
+      "document_id": "ICMR_STW_att-hepatitis_080f1612",
+      "guideline_title": "ATT Hepatitis",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_att-hepatitis_080f1612",
+        "guideline_title": "ATT Hepatitis",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Guidelines for programmatic management of drug resistant tuberculosis in India March 2021. National TB Elimination Programme, Central TB Division, Ministry of Health & Family Welfare, Government of India"
+      },
+      "source_text": "Guidelines for programmatic management of drug resistant tuberculosis in India March 2021. National TB Elimination Programme, Central TB Division, Ministry of Health & Family Welfare, Government of India"
+    },
+    {
+      "id": "3ec79b6b884a6f2c63d7dffd37e5fb57251a0a20f3ea8c1e47f45b54093b21e3",
+      "type": "SUPPORTED_BY",
+      "source_id": "disease:hepatitis",
+      "source_label": "Disease",
+      "target_id": "clinicalchunk:9f20a426b18cb01bf17e71ac",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_att-hepatitis_080f1612",
+      "guideline_title": "ATT Hepatitis",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_att-hepatitis_080f1612",
+        "guideline_title": "ATT Hepatitis",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Satsangi S., Randev S., Taneja S. (2022) Antitubercular Therapy-Related Hepatitis. In: Sharma V. (eds) Tuberculosis of the Gastrointestinal system. Springer, Singapore. https://doi.org/10.1007/978-981-16-9053-2_23"
+      },
+      "source_text": "Satsangi S., Randev S., Taneja S. (2022) Antitubercular Therapy-Related Hepatitis. In: Sharma V. (eds) Tuberculosis of the Gastrointestinal system. Springer, Singapore. https://doi.org/10.1007/978-981-16-9053-2_23"
+    },
+    {
+      "id": "27f915212d1952e4537d9f0f103544ccb6b5543d1b0c5b51102325982cf078d7",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:9f20a426b18cb01bf17e71ac",
+      "source_label": "ClinicalChunk",
+      "target_id": "disease:hepatitis",
+      "target_label": "Disease",
+      "document_id": "ICMR_STW_att-hepatitis_080f1612",
+      "guideline_title": "ATT Hepatitis",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_att-hepatitis_080f1612",
+        "guideline_title": "ATT Hepatitis",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Satsangi S., Randev S., Taneja S. (2022) Antitubercular Therapy-Related Hepatitis. In: Sharma V. (eds) Tuberculosis of the Gastrointestinal system. Springer, Singapore. https://doi.org/10.1007/978-981-16-9053-2_23"
+      },
+      "source_text": "Satsangi S., Randev S., Taneja S. (2022) Antitubercular Therapy-Related Hepatitis. In: Sharma V. (eds) Tuberculosis of the Gastrointestinal system. Springer, Singapore. https://doi.org/10.1007/978-981-16-9053-2_23"
+    },
+    {
+      "id": "5195140dbb818f995e41b0497091f3bcf87e8eaac398747081f802ea216d881c",
+      "type": "SUPPORTED_BY",
+      "source_id": "clinicalfinding:jaundice",
+      "source_label": "ClinicalFinding",
+      "target_id": "clinicalchunk:6e840c2ab4cd900657576bf4",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_att-hepatitis_080f1612",
+      "guideline_title": "ATT Hepatitis",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_att-hepatitis_080f1612",
+        "guideline_title": "ATT Hepatitis",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "History of underlying liver disease (jaundice, ascites, GI"
+      },
+      "source_text": "History of underlying liver disease (jaundice, ascites, GI"
+    },
+    {
+      "id": "0c63a7730851754d70d6397931543ba1875b1f9d9e8cb484a5a4d048f5cd4d08",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:6e840c2ab4cd900657576bf4",
+      "source_label": "ClinicalChunk",
+      "target_id": "clinicalfinding:jaundice",
+      "target_label": "ClinicalFinding",
+      "document_id": "ICMR_STW_att-hepatitis_080f1612",
+      "guideline_title": "ATT Hepatitis",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_att-hepatitis_080f1612",
+        "guideline_title": "ATT Hepatitis",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "History of underlying liver disease (jaundice, ascites, GI"
+      },
+      "source_text": "History of underlying liver disease (jaundice, ascites, GI"
+    },
+    {
+      "id": "7f5f40bcae3ba6bc556c510a41686f3580872f15fdd72bba8d18b6646c27e4b6",
+      "type": "HAS_FINDING",
+      "source_id": "disease:antitubercular-therapy-related-hepatitis",
+      "source_label": "Disease",
+      "target_id": "clinicalfinding:jaundice",
+      "target_label": "ClinicalFinding",
+      "document_id": "ICMR_STW_att-hepatitis_080f1612",
+      "guideline_title": "ATT Hepatitis",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_att-hepatitis_080f1612",
+        "guideline_title": "ATT Hepatitis",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "History of underlying liver disease (jaundice, ascites, GI"
+      },
+      "source_text": "History of underlying liver disease (jaundice, ascites, GI"
+    },
+    {
+      "id": "f82885f12db16e0b343720a53a3ad3a9fdc5fd62b5ce12553710419ded54ed8b",
+      "type": "SUPPORTED_BY",
+      "source_id": "symptom:bleeding",
+      "source_label": "Symptom",
+      "target_id": "clinicalchunk:6e840c2ab4cd900657576bf4",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_att-hepatitis_080f1612",
+      "guideline_title": "ATT Hepatitis",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_att-hepatitis_080f1612",
+        "guideline_title": "ATT Hepatitis",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "bleeding)"
+      },
+      "source_text": "bleeding)"
+    },
+    {
+      "id": "845c98adf6253e7a617046a0fbf03c6bb1fe3145bfb06067d0e7937e5f5e8d98",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:6e840c2ab4cd900657576bf4",
+      "source_label": "ClinicalChunk",
+      "target_id": "symptom:bleeding",
+      "target_label": "Symptom",
+      "document_id": "ICMR_STW_att-hepatitis_080f1612",
+      "guideline_title": "ATT Hepatitis",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_att-hepatitis_080f1612",
+        "guideline_title": "ATT Hepatitis",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "bleeding)"
+      },
+      "source_text": "bleeding)"
+    },
+    {
+      "id": "8422444ebff300e0e27df951df2a409086eb50a7c26858d4c0614bff3397de20",
+      "type": "HAS_SYMPTOM",
+      "source_id": "disease:antitubercular-therapy-related-hepatitis",
+      "source_label": "Disease",
+      "target_id": "symptom:bleeding",
+      "target_label": "Symptom",
+      "document_id": "ICMR_STW_att-hepatitis_080f1612",
+      "guideline_title": "ATT Hepatitis",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_att-hepatitis_080f1612",
+        "guideline_title": "ATT Hepatitis",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "bleeding)"
+      },
+      "source_text": "bleeding)"
+    },
+    {
+      "id": "7e6ac6b685bb9966c4ce0b876aa4410ea54d85d29917e7ff382e9843678bdeb4",
+      "type": "SUPPORTED_BY",
+      "source_id": "clinicalfinding:oedema",
+      "source_label": "ClinicalFinding",
+      "target_id": "clinicalchunk:6e840c2ab4cd900657576bf4",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_att-hepatitis_080f1612",
+      "guideline_title": "ATT Hepatitis",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_att-hepatitis_080f1612",
+        "guideline_title": "ATT Hepatitis",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "(Splenomegaly, ascites, icterus, edema)"
+      },
+      "source_text": "(Splenomegaly, ascites, icterus, edema)"
+    },
+    {
+      "id": "4f3cf528197315a50a39a723a0d3b17768fd87f35a106d28950b406a3e40f375",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:6e840c2ab4cd900657576bf4",
+      "source_label": "ClinicalChunk",
+      "target_id": "clinicalfinding:oedema",
+      "target_label": "ClinicalFinding",
+      "document_id": "ICMR_STW_att-hepatitis_080f1612",
+      "guideline_title": "ATT Hepatitis",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_att-hepatitis_080f1612",
+        "guideline_title": "ATT Hepatitis",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "(Splenomegaly, ascites, icterus, edema)"
+      },
+      "source_text": "(Splenomegaly, ascites, icterus, edema)"
+    },
+    {
+      "id": "ec25a3230ef3a39abd0ba1efa5632faaf9cef77e88bd96b8fb59f187b809e119",
+      "type": "HAS_FINDING",
+      "source_id": "disease:antitubercular-therapy-related-hepatitis",
+      "source_label": "Disease",
+      "target_id": "clinicalfinding:oedema",
+      "target_label": "ClinicalFinding",
+      "document_id": "ICMR_STW_att-hepatitis_080f1612",
+      "guideline_title": "ATT Hepatitis",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_att-hepatitis_080f1612",
+        "guideline_title": "ATT Hepatitis",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "(Splenomegaly, ascites, icterus, edema)"
+      },
+      "source_text": "(Splenomegaly, ascites, icterus, edema)"
+    },
+    {
+      "id": "147023a1ce87024a882456639d2d51b51e287bde5eff24e51ebdf2f70e6216eb",
+      "type": "SUPPORTED_BY",
+      "source_id": "clinicalfinding:splenomegaly",
+      "source_label": "ClinicalFinding",
+      "target_id": "clinicalchunk:6e840c2ab4cd900657576bf4",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_att-hepatitis_080f1612",
+      "guideline_title": "ATT Hepatitis",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_att-hepatitis_080f1612",
+        "guideline_title": "ATT Hepatitis",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "(Splenomegaly, ascites, icterus, edema)"
+      },
+      "source_text": "(Splenomegaly, ascites, icterus, edema)"
+    },
+    {
+      "id": "95ba282d98cdccec8436c5f8a0edd44114a7e9fcc4d6c0169fd4e63f39d1493e",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:6e840c2ab4cd900657576bf4",
+      "source_label": "ClinicalChunk",
+      "target_id": "clinicalfinding:splenomegaly",
+      "target_label": "ClinicalFinding",
+      "document_id": "ICMR_STW_att-hepatitis_080f1612",
+      "guideline_title": "ATT Hepatitis",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_att-hepatitis_080f1612",
+        "guideline_title": "ATT Hepatitis",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "(Splenomegaly, ascites, icterus, edema)"
+      },
+      "source_text": "(Splenomegaly, ascites, icterus, edema)"
+    },
+    {
+      "id": "83670cbc9f5db00e549dc771bf350688cca6cc04a3887657f72323fb351b0583",
+      "type": "HAS_FINDING",
+      "source_id": "disease:antitubercular-therapy-related-hepatitis",
+      "source_label": "Disease",
+      "target_id": "clinicalfinding:splenomegaly",
+      "target_label": "ClinicalFinding",
+      "document_id": "ICMR_STW_att-hepatitis_080f1612",
+      "guideline_title": "ATT Hepatitis",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_att-hepatitis_080f1612",
+        "guideline_title": "ATT Hepatitis",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "(Splenomegaly, ascites, icterus, edema)"
+      },
+      "source_text": "(Splenomegaly, ascites, icterus, edema)"
+    },
+    {
+      "id": "042239c273befd0f1a5d6a57b1d0503124a27764acef488be6acedbd4c15fb9a",
+      "type": "SUPPORTED_BY",
+      "source_id": "medication:rifampicin",
+      "source_label": "Medication",
+      "target_id": "clinicalchunk:6e840c2ab4cd900657576bf4",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_att-hepatitis_080f1612",
+      "guideline_title": "ATT Hepatitis",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_att-hepatitis_080f1612",
+        "guideline_title": "ATT Hepatitis",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Rifampicin may be introduced at 10 mg/kg dose"
+      },
+      "source_text": "Rifampicin may be introduced at 10 mg/kg dose"
+    },
+    {
+      "id": "d6d897b7bf7c87b6fd0ad40d6ad830533215d5ceb880d8f264ee02e06b8b78e1",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:6e840c2ab4cd900657576bf4",
+      "source_label": "ClinicalChunk",
+      "target_id": "medication:rifampicin",
+      "target_label": "Medication",
+      "document_id": "ICMR_STW_att-hepatitis_080f1612",
+      "guideline_title": "ATT Hepatitis",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_att-hepatitis_080f1612",
+        "guideline_title": "ATT Hepatitis",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Rifampicin may be introduced at 10 mg/kg dose"
+      },
+      "source_text": "Rifampicin may be introduced at 10 mg/kg dose"
+    },
+    {
+      "id": "69c78c1b351eb91853bc265f514064704b01ee9d2c657f18a3722d82f4abbfb8",
+      "type": "SUPPORTED_BY",
+      "source_id": "diagnostictest:liver-function-test",
+      "source_label": "DiagnosticTest",
+      "target_id": "clinicalchunk:6e840c2ab4cd900657576bf4",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_att-hepatitis_080f1612",
+      "guideline_title": "ATT Hepatitis",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_att-hepatitis_080f1612",
+        "guideline_title": "ATT Hepatitis",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "After one week add Isoniazid 5 mg/kg if LFT normal"
+      },
+      "source_text": "After one week add Isoniazid 5 mg/kg if LFT normal"
+    },
+    {
+      "id": "38f76457c3764f81da3b02bc3191333c85566244ea6f7d18395a636f1e3582a3",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:6e840c2ab4cd900657576bf4",
+      "source_label": "ClinicalChunk",
+      "target_id": "diagnostictest:liver-function-test",
+      "target_label": "DiagnosticTest",
+      "document_id": "ICMR_STW_att-hepatitis_080f1612",
+      "guideline_title": "ATT Hepatitis",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_att-hepatitis_080f1612",
+        "guideline_title": "ATT Hepatitis",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "After one week add Isoniazid 5 mg/kg if LFT normal"
+      },
+      "source_text": "After one week add Isoniazid 5 mg/kg if LFT normal"
+    },
+    {
+      "id": "a83eee3fa5695e9c63507cb6488a03c27944791524a9a3e62503dddb454b7806",
+      "type": "REQUIRES_TEST",
+      "source_id": "disease:antitubercular-therapy-related-hepatitis",
+      "source_label": "Disease",
+      "target_id": "diagnostictest:liver-function-test",
+      "target_label": "DiagnosticTest",
+      "document_id": "ICMR_STW_att-hepatitis_080f1612",
+      "guideline_title": "ATT Hepatitis",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_att-hepatitis_080f1612",
+        "guideline_title": "ATT Hepatitis",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "After one week add Isoniazid 5 mg/kg if LFT normal"
+      },
+      "source_text": "After one week add Isoniazid 5 mg/kg if LFT normal"
+    },
+    {
+      "id": "22cca21424f3d0635e310f517baf52684c8c9170f7b8fa43b189798ed79a83b3",
+      "type": "SUPPORTED_BY",
+      "source_id": "medication:isoniazid",
+      "source_label": "Medication",
+      "target_id": "clinicalchunk:6e840c2ab4cd900657576bf4",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_att-hepatitis_080f1612",
+      "guideline_title": "ATT Hepatitis",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_att-hepatitis_080f1612",
+        "guideline_title": "ATT Hepatitis",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "After one week add Isoniazid 5 mg/kg if LFT normal"
+      },
+      "source_text": "After one week add Isoniazid 5 mg/kg if LFT normal"
+    },
+    {
+      "id": "cf9d75a445257668f6a1df6f1c290a888bb712352461238d8989595bfe387c68",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:6e840c2ab4cd900657576bf4",
+      "source_label": "ClinicalChunk",
+      "target_id": "medication:isoniazid",
+      "target_label": "Medication",
+      "document_id": "ICMR_STW_att-hepatitis_080f1612",
+      "guideline_title": "ATT Hepatitis",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_att-hepatitis_080f1612",
+        "guideline_title": "ATT Hepatitis",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "After one week add Isoniazid 5 mg/kg if LFT normal"
+      },
+      "source_text": "After one week add Isoniazid 5 mg/kg if LFT normal"
+    },
+    {
+      "id": "4574905460c7aef41f51baff1e451b0a4effffc21a1fee1f04a267d91596929f",
+      "type": "SUPPORTED_BY",
+      "source_id": "medication:pyrazinamide",
+      "source_label": "Medication",
+      "target_id": "clinicalchunk:6e840c2ab4cd900657576bf4",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_att-hepatitis_080f1612",
+      "guideline_title": "ATT Hepatitis",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_att-hepatitis_080f1612",
+        "guideline_title": "ATT Hepatitis",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "After one week add pyrazinamide 25 mg/kg if LFT is"
+      },
+      "source_text": "After one week add pyrazinamide 25 mg/kg if LFT is"
+    },
+    {
+      "id": "5bfc35c5c496be09d78545f9c303e49d0565ff79c4aec8f77427d1df4cb502d1",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:6e840c2ab4cd900657576bf4",
+      "source_label": "ClinicalChunk",
+      "target_id": "medication:pyrazinamide",
+      "target_label": "Medication",
+      "document_id": "ICMR_STW_att-hepatitis_080f1612",
+      "guideline_title": "ATT Hepatitis",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_att-hepatitis_080f1612",
+        "guideline_title": "ATT Hepatitis",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "After one week add pyrazinamide 25 mg/kg if LFT is"
+      },
+      "source_text": "After one week add pyrazinamide 25 mg/kg if LFT is"
+    },
+    {
+      "id": "5e346a06dcc93f4616873ab8230d7d005538748f4a5770785a0e21bbf4c98743",
+      "type": "SUPPORTED_BY",
+      "source_id": "clinicalfinding:altered-sensorium",
+      "source_label": "ClinicalFinding",
+      "target_id": "clinicalchunk:6e840c2ab4cd900657576bf4",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_att-hepatitis_080f1612",
+      "guideline_title": "ATT Hepatitis",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_att-hepatitis_080f1612",
+        "guideline_title": "ATT Hepatitis",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "altered sensorium): Pyrazinamide reintroduction may"
+      },
+      "source_text": "altered sensorium): Pyrazinamide reintroduction may"
+    },
+    {
+      "id": "8ff17364aa886a5970c31f04304088772269ece92c325d7df92ec758c3ae6d9b",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:6e840c2ab4cd900657576bf4",
+      "source_label": "ClinicalChunk",
+      "target_id": "clinicalfinding:altered-sensorium",
+      "target_label": "ClinicalFinding",
+      "document_id": "ICMR_STW_att-hepatitis_080f1612",
+      "guideline_title": "ATT Hepatitis",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_att-hepatitis_080f1612",
+        "guideline_title": "ATT Hepatitis",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "altered sensorium): Pyrazinamide reintroduction may"
+      },
+      "source_text": "altered sensorium): Pyrazinamide reintroduction may"
+    },
+    {
+      "id": "f6d0c05da8b4d0abcac948740181c97096b4dd9f92780902c4ac1d22ce3100ae",
+      "type": "HAS_FINDING",
+      "source_id": "disease:antitubercular-therapy-related-hepatitis",
+      "source_label": "Disease",
+      "target_id": "clinicalfinding:altered-sensorium",
+      "target_label": "ClinicalFinding",
+      "document_id": "ICMR_STW_att-hepatitis_080f1612",
+      "guideline_title": "ATT Hepatitis",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_att-hepatitis_080f1612",
+        "guideline_title": "ATT Hepatitis",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "altered sensorium): Pyrazinamide reintroduction may"
+      },
+      "source_text": "altered sensorium): Pyrazinamide reintroduction may"
+    },
+    {
+      "id": "7cf96dabf783ee58221de95acfb8e955b6a67eef12123cb5dd24c9cf1b2e08eb",
+      "type": "SUPPORTED_BY",
+      "source_id": "diagnostictest:ultrasonography",
+      "source_label": "DiagnosticTest",
+      "target_id": "clinicalchunk:edd22942700a27093de20de5",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_att-hepatitis_080f1612",
+      "guideline_title": "ATT Hepatitis",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_att-hepatitis_080f1612",
+        "guideline_title": "ATT Hepatitis",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "HBsAg, Anti-HCV, Ultrasound"
+      },
+      "source_text": "HBsAg, Anti-HCV, Ultrasound"
+    },
+    {
+      "id": "d709a27b1175cca8a08cc458a0f0c40faf7fc322e595a154916ed07b0f750eb8",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:edd22942700a27093de20de5",
+      "source_label": "ClinicalChunk",
+      "target_id": "diagnostictest:ultrasonography",
+      "target_label": "DiagnosticTest",
+      "document_id": "ICMR_STW_att-hepatitis_080f1612",
+      "guideline_title": "ATT Hepatitis",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_att-hepatitis_080f1612",
+        "guideline_title": "ATT Hepatitis",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "HBsAg, Anti-HCV, Ultrasound"
+      },
+      "source_text": "HBsAg, Anti-HCV, Ultrasound"
+    },
+    {
+      "id": "c3e9968eabda5b560efaafe49af071e323e0786ab28a29c581ea45c7202d3a3b",
+      "type": "REQUIRES_TEST",
+      "source_id": "disease:antitubercular-therapy-related-hepatitis",
+      "source_label": "Disease",
+      "target_id": "diagnostictest:ultrasonography",
+      "target_label": "DiagnosticTest",
+      "document_id": "ICMR_STW_att-hepatitis_080f1612",
+      "guideline_title": "ATT Hepatitis",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_att-hepatitis_080f1612",
+        "guideline_title": "ATT Hepatitis",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "HBsAg, Anti-HCV, Ultrasound"
+      },
+      "source_text": "HBsAg, Anti-HCV, Ultrasound"
+    },
+    {
+      "id": "a4c3070f3977b4c34fb52af0cbad649dc1d0bc108151dcf6b0d19bad4b685cea",
+      "type": "SUPPORTED_BY",
+      "source_id": "symptom:vomiting",
+      "source_label": "Symptom",
+      "target_id": "clinicalchunk:edd22942700a27093de20de5",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_att-hepatitis_080f1612",
+      "guideline_title": "ATT Hepatitis",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_att-hepatitis_080f1612",
+        "guideline_title": "ATT Hepatitis",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "present (abdominal pain, vomiting, unexplained"
+      },
+      "source_text": "present (abdominal pain, vomiting, unexplained"
+    },
+    {
+      "id": "76488a41f412bb8e4280cfa59b8624589972181cd6f8d8889c2d6d2033b16b3f",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:edd22942700a27093de20de5",
+      "source_label": "ClinicalChunk",
+      "target_id": "symptom:vomiting",
+      "target_label": "Symptom",
+      "document_id": "ICMR_STW_att-hepatitis_080f1612",
+      "guideline_title": "ATT Hepatitis",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_att-hepatitis_080f1612",
+        "guideline_title": "ATT Hepatitis",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "present (abdominal pain, vomiting, unexplained"
+      },
+      "source_text": "present (abdominal pain, vomiting, unexplained"
+    },
+    {
+      "id": "6dcd188a858f10495567a5f701c7a9a83a03f65065c43b0f2f688c4e8c42cec8",
+      "type": "HAS_SYMPTOM",
+      "source_id": "disease:antitubercular-therapy-related-hepatitis",
+      "source_label": "Disease",
+      "target_id": "symptom:vomiting",
+      "target_label": "Symptom",
+      "document_id": "ICMR_STW_att-hepatitis_080f1612",
+      "guideline_title": "ATT Hepatitis",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_att-hepatitis_080f1612",
+        "guideline_title": "ATT Hepatitis",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "present (abdominal pain, vomiting, unexplained"
+      },
+      "source_text": "present (abdominal pain, vomiting, unexplained"
+    },
+    {
+      "id": "910402fa1d5a27893daeea632a4b82b45a7e3d572fb81741d499ea6989d81e46",
+      "type": "SUPPORTED_BY",
+      "source_id": "symptom:abdominal-pain",
+      "source_label": "Symptom",
+      "target_id": "clinicalchunk:edd22942700a27093de20de5",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_att-hepatitis_080f1612",
+      "guideline_title": "ATT Hepatitis",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_att-hepatitis_080f1612",
+        "guideline_title": "ATT Hepatitis",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "present (abdominal pain, vomiting, unexplained"
+      },
+      "source_text": "present (abdominal pain, vomiting, unexplained"
+    },
+    {
+      "id": "1da292af6ce9a336605df8a15890a90048a27fa8e8b4421628cbe3903b6ab343",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:edd22942700a27093de20de5",
+      "source_label": "ClinicalChunk",
+      "target_id": "symptom:abdominal-pain",
+      "target_label": "Symptom",
+      "document_id": "ICMR_STW_att-hepatitis_080f1612",
+      "guideline_title": "ATT Hepatitis",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_att-hepatitis_080f1612",
+        "guideline_title": "ATT Hepatitis",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "present (abdominal pain, vomiting, unexplained"
+      },
+      "source_text": "present (abdominal pain, vomiting, unexplained"
+    },
+    {
+      "id": "852e77a025ae15878463a7249cb6c7159acf1f66ca2d4c2c675d01e513df035c",
+      "type": "HAS_SYMPTOM",
+      "source_id": "disease:antitubercular-therapy-related-hepatitis",
+      "source_label": "Disease",
+      "target_id": "symptom:abdominal-pain",
+      "target_label": "Symptom",
+      "document_id": "ICMR_STW_att-hepatitis_080f1612",
+      "guideline_title": "ATT Hepatitis",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_att-hepatitis_080f1612",
+        "guideline_title": "ATT Hepatitis",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "present (abdominal pain, vomiting, unexplained"
+      },
+      "source_text": "present (abdominal pain, vomiting, unexplained"
+    },
+    {
+      "id": "6e33f79b8ac1c3be28c78ff0611c7d9f4f9e7fc1368a149694e63e90d922b879",
+      "type": "SUPPORTED_BY",
+      "source_id": "symptom:fatigue",
+      "source_label": "Symptom",
+      "target_id": "clinicalchunk:edd22942700a27093de20de5",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_att-hepatitis_080f1612",
+      "guideline_title": "ATT Hepatitis",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_att-hepatitis_080f1612",
+        "guideline_title": "ATT Hepatitis",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "fatigue, yellowing of sclera, altered sensorium)"
+      },
+      "source_text": "fatigue, yellowing of sclera, altered sensorium)"
+    },
+    {
+      "id": "82c3a79eb071f122eebd7977a95cb4af231495ede64b5fff3967caf47ad78d94",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:edd22942700a27093de20de5",
+      "source_label": "ClinicalChunk",
+      "target_id": "symptom:fatigue",
+      "target_label": "Symptom",
+      "document_id": "ICMR_STW_att-hepatitis_080f1612",
+      "guideline_title": "ATT Hepatitis",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_att-hepatitis_080f1612",
+        "guideline_title": "ATT Hepatitis",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "fatigue, yellowing of sclera, altered sensorium)"
+      },
+      "source_text": "fatigue, yellowing of sclera, altered sensorium)"
+    },
+    {
+      "id": "994d3ff445c5e4cce0878acbcccd4d263a7766b59791e78fc07ca02dd020ba26",
+      "type": "HAS_SYMPTOM",
+      "source_id": "disease:antitubercular-therapy-related-hepatitis",
+      "source_label": "Disease",
+      "target_id": "symptom:fatigue",
+      "target_label": "Symptom",
+      "document_id": "ICMR_STW_att-hepatitis_080f1612",
+      "guideline_title": "ATT Hepatitis",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_att-hepatitis_080f1612",
+        "guideline_title": "ATT Hepatitis",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "fatigue, yellowing of sclera, altered sensorium)"
+      },
+      "source_text": "fatigue, yellowing of sclera, altered sensorium)"
+    },
+    {
+      "id": "9fb6e6f13e5101b33c82bbbcc75e70fb34bc6c66826f4c22fb0abaf496c3f6c9",
+      "type": "SUPPORTED_BY",
+      "source_id": "medication:ethambutol",
+      "source_label": "Medication",
+      "target_id": "clinicalchunk:edd22942700a27093de20de5",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_att-hepatitis_080f1612",
+      "guideline_title": "ATT Hepatitis",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_att-hepatitis_080f1612",
+        "guideline_title": "ATT Hepatitis",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "drugs (Fluroquinolones, ethambutol &"
+      },
+      "source_text": "drugs (Fluroquinolones, ethambutol &"
+    },
+    {
+      "id": "dfc22ff0a1f713ea118924b6ad3ab2c544e6ee9b5bff4be307d842a7a6f40025",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:edd22942700a27093de20de5",
+      "source_label": "ClinicalChunk",
+      "target_id": "medication:ethambutol",
+      "target_label": "Medication",
+      "document_id": "ICMR_STW_att-hepatitis_080f1612",
+      "guideline_title": "ATT Hepatitis",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_att-hepatitis_080f1612",
+        "guideline_title": "ATT Hepatitis",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "drugs (Fluroquinolones, ethambutol &"
+      },
+      "source_text": "drugs (Fluroquinolones, ethambutol &"
+    },
+    {
+      "id": "8896d26a406637ffdeca9d3726141d4b28363f7b71ee17eb979d8a0e06743ea3",
+      "type": "SUPPORTED_BY",
+      "source_id": "disease:meningitis",
+      "source_label": "Disease",
+      "target_id": "clinicalchunk:e6ae5eab844bb52758104f62",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_att-hepatitis_080f1612",
+      "guideline_title": "ATT Hepatitis",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_att-hepatitis_080f1612",
+        "guideline_title": "ATT Hepatitis",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "TB meningitis or CNS TB"
+      },
+      "source_text": "TB meningitis or CNS TB"
+    },
+    {
+      "id": "d3e81c8d37165738568ce7501fbdeec4a709f835bbb01c3295f5bc4916883204",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:e6ae5eab844bb52758104f62",
+      "source_label": "ClinicalChunk",
+      "target_id": "disease:meningitis",
+      "target_label": "Disease",
+      "document_id": "ICMR_STW_att-hepatitis_080f1612",
+      "guideline_title": "ATT Hepatitis",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_att-hepatitis_080f1612",
+        "guideline_title": "ATT Hepatitis",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "TB meningitis or CNS TB"
+      },
+      "source_text": "TB meningitis or CNS TB"
+    },
+    {
+      "id": "4c997c10e639ba55da6c8200707597be5f01ce15ee8f48745e1318aeda5fa58a",
+      "type": "SUPPORTED_BY",
+      "source_id": "clinicalfinding:grade-1-restless",
+      "source_label": "ClinicalFinding",
+      "target_id": "clinicalchunk:6297e086aeb7c176914e1165",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_att-hepatitis_080f1612",
+      "guideline_title": "ATT Hepatitis",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_att-hepatitis_080f1612",
+        "guideline_title": "ATT Hepatitis",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Grade 1: restless, disturbances in sleep, irritability or"
+      },
+      "source_text": "• Grade 1: restless, disturbances in sleep, irritability or"
+    },
+    {
+      "id": "ddc4c3e69844a8c3b6d14b0245c58ff0cef9a058b8d8d0c685b441cc30df1fae",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:6297e086aeb7c176914e1165",
+      "source_label": "ClinicalChunk",
+      "target_id": "clinicalfinding:grade-1-restless",
+      "target_label": "ClinicalFinding",
+      "document_id": "ICMR_STW_att-hepatitis_080f1612",
+      "guideline_title": "ATT Hepatitis",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_att-hepatitis_080f1612",
+        "guideline_title": "ATT Hepatitis",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Grade 1: restless, disturbances in sleep, irritability or"
+      },
+      "source_text": "• Grade 1: restless, disturbances in sleep, irritability or"
+    },
+    {
+      "id": "0a8e379eecf21acf295b31820568aac47f65fd860ef7e8adbfb3b7e5044a9e19",
+      "type": "HAS_FINDING",
+      "source_id": "disease:antitubercular-therapy-related-hepatitis",
+      "source_label": "Disease",
+      "target_id": "clinicalfinding:grade-1-restless",
+      "target_label": "ClinicalFinding",
+      "document_id": "ICMR_STW_att-hepatitis_080f1612",
+      "guideline_title": "ATT Hepatitis",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_att-hepatitis_080f1612",
+        "guideline_title": "ATT Hepatitis",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Grade 1: restless, disturbances in sleep, irritability or"
+      },
+      "source_text": "• Grade 1: restless, disturbances in sleep, irritability or"
+    },
+    {
+      "id": "0339db6e86abe1790dbec1314fb1021b09b66dffa6753baf290051beb1e9b95e",
+      "type": "SUPPORTED_BY",
+      "source_id": "clinicalfinding:disturbances-in-sleep",
+      "source_label": "ClinicalFinding",
+      "target_id": "clinicalchunk:6297e086aeb7c176914e1165",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_att-hepatitis_080f1612",
+      "guideline_title": "ATT Hepatitis",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_att-hepatitis_080f1612",
+        "guideline_title": "ATT Hepatitis",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Grade 1: restless, disturbances in sleep, irritability or"
+      },
+      "source_text": "• Grade 1: restless, disturbances in sleep, irritability or"
+    },
+    {
+      "id": "68941473e4963eca1c63fa2ab1d8191c30da06ac13124c9b3c9c4c78a3bdfd00",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:6297e086aeb7c176914e1165",
+      "source_label": "ClinicalChunk",
+      "target_id": "clinicalfinding:disturbances-in-sleep",
+      "target_label": "ClinicalFinding",
+      "document_id": "ICMR_STW_att-hepatitis_080f1612",
+      "guideline_title": "ATT Hepatitis",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_att-hepatitis_080f1612",
+        "guideline_title": "ATT Hepatitis",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Grade 1: restless, disturbances in sleep, irritability or"
+      },
+      "source_text": "• Grade 1: restless, disturbances in sleep, irritability or"
+    },
+    {
+      "id": "8252565fe03dd0b52854e153ae11361b8bc4256179e9296e585b3ae8556fbe63",
+      "type": "HAS_FINDING",
+      "source_id": "disease:antitubercular-therapy-related-hepatitis",
+      "source_label": "Disease",
+      "target_id": "clinicalfinding:disturbances-in-sleep",
+      "target_label": "ClinicalFinding",
+      "document_id": "ICMR_STW_att-hepatitis_080f1612",
+      "guideline_title": "ATT Hepatitis",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_att-hepatitis_080f1612",
+        "guideline_title": "ATT Hepatitis",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Grade 1: restless, disturbances in sleep, irritability or"
+      },
+      "source_text": "• Grade 1: restless, disturbances in sleep, irritability or"
+    },
+    {
+      "id": "00a5cef167d492bd45b24cfb53d6b1c2ea3e5a56f5c2b76146a3eeee08efbf06",
+      "type": "SUPPORTED_BY",
+      "source_id": "clinicalfinding:irritability-or",
+      "source_label": "ClinicalFinding",
+      "target_id": "clinicalchunk:6297e086aeb7c176914e1165",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_att-hepatitis_080f1612",
+      "guideline_title": "ATT Hepatitis",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_att-hepatitis_080f1612",
+        "guideline_title": "ATT Hepatitis",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Grade 1: restless, disturbances in sleep, irritability or"
+      },
+      "source_text": "• Grade 1: restless, disturbances in sleep, irritability or"
+    },
+    {
+      "id": "15154ec4e2f1c56403cc40bd5adaccb8f7f5abd7ebcb805f3b4ec52137d5cede",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:6297e086aeb7c176914e1165",
+      "source_label": "ClinicalChunk",
+      "target_id": "clinicalfinding:irritability-or",
+      "target_label": "ClinicalFinding",
+      "document_id": "ICMR_STW_att-hepatitis_080f1612",
+      "guideline_title": "ATT Hepatitis",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_att-hepatitis_080f1612",
+        "guideline_title": "ATT Hepatitis",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Grade 1: restless, disturbances in sleep, irritability or"
+      },
+      "source_text": "• Grade 1: restless, disturbances in sleep, irritability or"
+    },
+    {
+      "id": "b79803096366a607ac22456dfc86af80f58bb62aaa5c2e10667b8410150f77fb",
+      "type": "HAS_FINDING",
+      "source_id": "disease:antitubercular-therapy-related-hepatitis",
+      "source_label": "Disease",
+      "target_id": "clinicalfinding:irritability-or",
+      "target_label": "ClinicalFinding",
+      "document_id": "ICMR_STW_att-hepatitis_080f1612",
+      "guideline_title": "ATT Hepatitis",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_att-hepatitis_080f1612",
+        "guideline_title": "ATT Hepatitis",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Grade 1: restless, disturbances in sleep, irritability or"
+      },
+      "source_text": "• Grade 1: restless, disturbances in sleep, irritability or"
+    },
+    {
+      "id": "0c1802740806e13ff0fb7ff7cc31e2ef4579b985b21cdee470aa9d2e49e3bc47",
+      "type": "SUPPORTED_BY",
+      "source_id": "clinicalfinding:grade-2-lethargy",
+      "source_label": "ClinicalFinding",
+      "target_id": "clinicalchunk:6297e086aeb7c176914e1165",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_att-hepatitis_080f1612",
+      "guideline_title": "ATT Hepatitis",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_att-hepatitis_080f1612",
+        "guideline_title": "ATT Hepatitis",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Grade 2: lethargy, disorientation to time, asterixis, ataxia"
+      },
+      "source_text": "• Grade 2: lethargy, disorientation to time, asterixis, ataxia"
+    },
+    {
+      "id": "e31dabe10d8c9b21a516862087f030f262c7aad51e9a785d347db4ba5c1f2eed",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:6297e086aeb7c176914e1165",
+      "source_label": "ClinicalChunk",
+      "target_id": "clinicalfinding:grade-2-lethargy",
+      "target_label": "ClinicalFinding",
+      "document_id": "ICMR_STW_att-hepatitis_080f1612",
+      "guideline_title": "ATT Hepatitis",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_att-hepatitis_080f1612",
+        "guideline_title": "ATT Hepatitis",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Grade 2: lethargy, disorientation to time, asterixis, ataxia"
+      },
+      "source_text": "• Grade 2: lethargy, disorientation to time, asterixis, ataxia"
+    },
+    {
+      "id": "3b63f355258fd800ba4ce7fbb8b70764027f1d80636f78a5af3fe58ddc562903",
+      "type": "HAS_FINDING",
+      "source_id": "disease:antitubercular-therapy-related-hepatitis",
+      "source_label": "Disease",
+      "target_id": "clinicalfinding:grade-2-lethargy",
+      "target_label": "ClinicalFinding",
+      "document_id": "ICMR_STW_att-hepatitis_080f1612",
+      "guideline_title": "ATT Hepatitis",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_att-hepatitis_080f1612",
+        "guideline_title": "ATT Hepatitis",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Grade 2: lethargy, disorientation to time, asterixis, ataxia"
+      },
+      "source_text": "• Grade 2: lethargy, disorientation to time, asterixis, ataxia"
+    },
+    {
+      "id": "967596fa3c5080ad0da294edb28299754c6feab0e79239b7a7f19f3414b5237a",
+      "type": "SUPPORTED_BY",
+      "source_id": "clinicalfinding:disorientation-to-time",
+      "source_label": "ClinicalFinding",
+      "target_id": "clinicalchunk:6297e086aeb7c176914e1165",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_att-hepatitis_080f1612",
+      "guideline_title": "ATT Hepatitis",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_att-hepatitis_080f1612",
+        "guideline_title": "ATT Hepatitis",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Grade 2: lethargy, disorientation to time, asterixis, ataxia"
+      },
+      "source_text": "• Grade 2: lethargy, disorientation to time, asterixis, ataxia"
+    },
+    {
+      "id": "d8d77903cbbb8a423e0e277f6487b7e7db570a9155e3321c05778f3847e81d52",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:6297e086aeb7c176914e1165",
+      "source_label": "ClinicalChunk",
+      "target_id": "clinicalfinding:disorientation-to-time",
+      "target_label": "ClinicalFinding",
+      "document_id": "ICMR_STW_att-hepatitis_080f1612",
+      "guideline_title": "ATT Hepatitis",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_att-hepatitis_080f1612",
+        "guideline_title": "ATT Hepatitis",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Grade 2: lethargy, disorientation to time, asterixis, ataxia"
+      },
+      "source_text": "• Grade 2: lethargy, disorientation to time, asterixis, ataxia"
+    },
+    {
+      "id": "c276b371969c1328836c3e1018b27edb45f82a67b2dfe5f42d7273dde2ab4227",
+      "type": "HAS_FINDING",
+      "source_id": "disease:antitubercular-therapy-related-hepatitis",
+      "source_label": "Disease",
+      "target_id": "clinicalfinding:disorientation-to-time",
+      "target_label": "ClinicalFinding",
+      "document_id": "ICMR_STW_att-hepatitis_080f1612",
+      "guideline_title": "ATT Hepatitis",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_att-hepatitis_080f1612",
+        "guideline_title": "ATT Hepatitis",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Grade 2: lethargy, disorientation to time, asterixis, ataxia"
+      },
+      "source_text": "• Grade 2: lethargy, disorientation to time, asterixis, ataxia"
+    },
+    {
+      "id": "980b34712f0e468b0fda116f02f6ac1fe560b82bac722acca6a11eec066e62a4",
+      "type": "SUPPORTED_BY",
+      "source_id": "clinicalfinding:asterixis",
+      "source_label": "ClinicalFinding",
+      "target_id": "clinicalchunk:6297e086aeb7c176914e1165",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_att-hepatitis_080f1612",
+      "guideline_title": "ATT Hepatitis",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_att-hepatitis_080f1612",
+        "guideline_title": "ATT Hepatitis",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Grade 2: lethargy, disorientation to time, asterixis, ataxia"
+      },
+      "source_text": "• Grade 2: lethargy, disorientation to time, asterixis, ataxia"
+    },
+    {
+      "id": "889dd4939688d71ed2f52d419eccedc7d13da5cbe309163c93a888b54524601c",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:6297e086aeb7c176914e1165",
+      "source_label": "ClinicalChunk",
+      "target_id": "clinicalfinding:asterixis",
+      "target_label": "ClinicalFinding",
+      "document_id": "ICMR_STW_att-hepatitis_080f1612",
+      "guideline_title": "ATT Hepatitis",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_att-hepatitis_080f1612",
+        "guideline_title": "ATT Hepatitis",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Grade 2: lethargy, disorientation to time, asterixis, ataxia"
+      },
+      "source_text": "• Grade 2: lethargy, disorientation to time, asterixis, ataxia"
+    },
+    {
+      "id": "a1194e468b8658e5d9e4c6f017d51ef5b9e081cbd2b00df4ba666b444d0a72f0",
+      "type": "HAS_FINDING",
+      "source_id": "disease:antitubercular-therapy-related-hepatitis",
+      "source_label": "Disease",
+      "target_id": "clinicalfinding:asterixis",
+      "target_label": "ClinicalFinding",
+      "document_id": "ICMR_STW_att-hepatitis_080f1612",
+      "guideline_title": "ATT Hepatitis",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_att-hepatitis_080f1612",
+        "guideline_title": "ATT Hepatitis",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Grade 2: lethargy, disorientation to time, asterixis, ataxia"
+      },
+      "source_text": "• Grade 2: lethargy, disorientation to time, asterixis, ataxia"
+    },
+    {
+      "id": "ba61103f7431236c5108d19db3299858b2dd1a4cd39ce5b8b80f894aa50804e0",
+      "type": "SUPPORTED_BY",
+      "source_id": "clinicalfinding:ataxia",
+      "source_label": "ClinicalFinding",
+      "target_id": "clinicalchunk:6297e086aeb7c176914e1165",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_att-hepatitis_080f1612",
+      "guideline_title": "ATT Hepatitis",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_att-hepatitis_080f1612",
+        "guideline_title": "ATT Hepatitis",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Grade 2: lethargy, disorientation to time, asterixis, ataxia"
+      },
+      "source_text": "• Grade 2: lethargy, disorientation to time, asterixis, ataxia"
+    },
+    {
+      "id": "98cc9d75c806f5b57f39ee2a898e6da14435c7d8763160800f86424abd513003",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:6297e086aeb7c176914e1165",
+      "source_label": "ClinicalChunk",
+      "target_id": "clinicalfinding:ataxia",
+      "target_label": "ClinicalFinding",
+      "document_id": "ICMR_STW_att-hepatitis_080f1612",
+      "guideline_title": "ATT Hepatitis",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_att-hepatitis_080f1612",
+        "guideline_title": "ATT Hepatitis",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Grade 2: lethargy, disorientation to time, asterixis, ataxia"
+      },
+      "source_text": "• Grade 2: lethargy, disorientation to time, asterixis, ataxia"
+    },
+    {
+      "id": "a3bef57efcc76f5ed1c79fad97a9fe72af20e89b60fe674da56d0021297e1f61",
+      "type": "HAS_FINDING",
+      "source_id": "disease:antitubercular-therapy-related-hepatitis",
+      "source_label": "Disease",
+      "target_id": "clinicalfinding:ataxia",
+      "target_label": "ClinicalFinding",
+      "document_id": "ICMR_STW_att-hepatitis_080f1612",
+      "guideline_title": "ATT Hepatitis",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_att-hepatitis_080f1612",
+        "guideline_title": "ATT Hepatitis",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Grade 2: lethargy, disorientation to time, asterixis, ataxia"
+      },
+      "source_text": "• Grade 2: lethargy, disorientation to time, asterixis, ataxia"
+    },
+    {
+      "id": "cdbf5fb612052f6d828dd68f057c497d0315ca45e3872acc08b714a184db8f78",
+      "type": "SUPPORTED_BY",
+      "source_id": "clinicalfinding:grade-3-somnolent-stuporous",
+      "source_label": "ClinicalFinding",
+      "target_id": "clinicalchunk:6297e086aeb7c176914e1165",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_att-hepatitis_080f1612",
+      "guideline_title": "ATT Hepatitis",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_att-hepatitis_080f1612",
+        "guideline_title": "ATT Hepatitis",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Grade 3: somnolent & stuporous, disoriented to place,"
+      },
+      "source_text": "• Grade 3: somnolent & stuporous, disoriented to place,"
+    },
+    {
+      "id": "690c5c35c20bdc1ad9fe3b7a0cfbf104324a32f30dd1c70c828e79d5d6e9ddef",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:6297e086aeb7c176914e1165",
+      "source_label": "ClinicalChunk",
+      "target_id": "clinicalfinding:grade-3-somnolent-stuporous",
+      "target_label": "ClinicalFinding",
+      "document_id": "ICMR_STW_att-hepatitis_080f1612",
+      "guideline_title": "ATT Hepatitis",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_att-hepatitis_080f1612",
+        "guideline_title": "ATT Hepatitis",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Grade 3: somnolent & stuporous, disoriented to place,"
+      },
+      "source_text": "• Grade 3: somnolent & stuporous, disoriented to place,"
+    },
+    {
+      "id": "a35d0ef2bc729702adf5874f8987f730955971ce5e0719cca658dc9fa9090667",
+      "type": "HAS_FINDING",
+      "source_id": "disease:antitubercular-therapy-related-hepatitis",
+      "source_label": "Disease",
+      "target_id": "clinicalfinding:grade-3-somnolent-stuporous",
+      "target_label": "ClinicalFinding",
+      "document_id": "ICMR_STW_att-hepatitis_080f1612",
+      "guideline_title": "ATT Hepatitis",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_att-hepatitis_080f1612",
+        "guideline_title": "ATT Hepatitis",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Grade 3: somnolent & stuporous, disoriented to place,"
+      },
+      "source_text": "• Grade 3: somnolent & stuporous, disoriented to place,"
+    },
+    {
+      "id": "cca77e9696813d97932081f9aa488f7ef6379e0052bf4baac3f262960148f367",
+      "type": "SUPPORTED_BY",
+      "source_id": "clinicalfinding:disoriented-to-place",
+      "source_label": "ClinicalFinding",
+      "target_id": "clinicalchunk:6297e086aeb7c176914e1165",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_att-hepatitis_080f1612",
+      "guideline_title": "ATT Hepatitis",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_att-hepatitis_080f1612",
+        "guideline_title": "ATT Hepatitis",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Grade 3: somnolent & stuporous, disoriented to place,"
+      },
+      "source_text": "• Grade 3: somnolent & stuporous, disoriented to place,"
+    },
+    {
+      "id": "54db918aa908556c272503bfeb49f55b589dc4ceefe2fde3dda0517d2f3dec54",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:6297e086aeb7c176914e1165",
+      "source_label": "ClinicalChunk",
+      "target_id": "clinicalfinding:disoriented-to-place",
+      "target_label": "ClinicalFinding",
+      "document_id": "ICMR_STW_att-hepatitis_080f1612",
+      "guideline_title": "ATT Hepatitis",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_att-hepatitis_080f1612",
+        "guideline_title": "ATT Hepatitis",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Grade 3: somnolent & stuporous, disoriented to place,"
+      },
+      "source_text": "• Grade 3: somnolent & stuporous, disoriented to place,"
+    },
+    {
+      "id": "55fc4f4605209e9d9f9d99b22d0e570dcdb6da030542a738f8905fa0569b6c35",
+      "type": "HAS_FINDING",
+      "source_id": "disease:antitubercular-therapy-related-hepatitis",
+      "source_label": "Disease",
+      "target_id": "clinicalfinding:disoriented-to-place",
+      "target_label": "ClinicalFinding",
+      "document_id": "ICMR_STW_att-hepatitis_080f1612",
+      "guideline_title": "ATT Hepatitis",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_att-hepatitis_080f1612",
+        "guideline_title": "ATT Hepatitis",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Grade 3: somnolent & stuporous, disoriented to place,"
+      },
+      "source_text": "• Grade 3: somnolent & stuporous, disoriented to place,"
+    },
+    {
+      "id": "dbf9a8df9c24f72a2dd6ea999fe9a0c9707b574ad04468257f6eabbdddff814b",
+      "type": "SUPPORTED_BY",
+      "source_id": "clinicalfinding:grade-4-unrousable-coma",
+      "source_label": "ClinicalFinding",
+      "target_id": "clinicalchunk:6297e086aeb7c176914e1165",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_att-hepatitis_080f1612",
+      "guideline_title": "ATT Hepatitis",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_att-hepatitis_080f1612",
+        "guideline_title": "ATT Hepatitis",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Grade 4: unrousable coma, decerebrate"
+      },
+      "source_text": "• Grade 4: unrousable coma, decerebrate"
+    },
+    {
+      "id": "da35210673a0a2a29793c63dd30f577ddf1a035c4a6571ed30a21132fdac14b0",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:6297e086aeb7c176914e1165",
+      "source_label": "ClinicalChunk",
+      "target_id": "clinicalfinding:grade-4-unrousable-coma",
+      "target_label": "ClinicalFinding",
+      "document_id": "ICMR_STW_att-hepatitis_080f1612",
+      "guideline_title": "ATT Hepatitis",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_att-hepatitis_080f1612",
+        "guideline_title": "ATT Hepatitis",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Grade 4: unrousable coma, decerebrate"
+      },
+      "source_text": "• Grade 4: unrousable coma, decerebrate"
+    },
+    {
+      "id": "b5f573a49f3eee68919d35a49a973ae441434cd6856c9da76eb5458613729b42",
+      "type": "HAS_FINDING",
+      "source_id": "disease:antitubercular-therapy-related-hepatitis",
+      "source_label": "Disease",
+      "target_id": "clinicalfinding:grade-4-unrousable-coma",
+      "target_label": "ClinicalFinding",
+      "document_id": "ICMR_STW_att-hepatitis_080f1612",
+      "guideline_title": "ATT Hepatitis",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_att-hepatitis_080f1612",
+        "guideline_title": "ATT Hepatitis",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Grade 4: unrousable coma, decerebrate"
+      },
+      "source_text": "• Grade 4: unrousable coma, decerebrate"
+    },
+    {
+      "id": "f002ce7f2c0ebf2b9df96f40fb83460c4e37d46dfce7a16b5d3b0fa0d2725f08",
+      "type": "SUPPORTED_BY",
+      "source_id": "clinicalfinding:decerebrate",
+      "source_label": "ClinicalFinding",
+      "target_id": "clinicalchunk:6297e086aeb7c176914e1165",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_att-hepatitis_080f1612",
+      "guideline_title": "ATT Hepatitis",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_att-hepatitis_080f1612",
+        "guideline_title": "ATT Hepatitis",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Grade 4: unrousable coma, decerebrate"
+      },
+      "source_text": "• Grade 4: unrousable coma, decerebrate"
+    },
+    {
+      "id": "40094eab55af270215224d584ba872e11ff677dbf7218cd27f8abd5ff3ac9abf",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:6297e086aeb7c176914e1165",
+      "source_label": "ClinicalChunk",
+      "target_id": "clinicalfinding:decerebrate",
+      "target_label": "ClinicalFinding",
+      "document_id": "ICMR_STW_att-hepatitis_080f1612",
+      "guideline_title": "ATT Hepatitis",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_att-hepatitis_080f1612",
+        "guideline_title": "ATT Hepatitis",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Grade 4: unrousable coma, decerebrate"
+      },
+      "source_text": "• Grade 4: unrousable coma, decerebrate"
+    },
+    {
+      "id": "9bac3c99c93f9449139e75226eff92484f533e5b1f097715b500e49ea30018ad",
+      "type": "HAS_FINDING",
+      "source_id": "disease:antitubercular-therapy-related-hepatitis",
+      "source_label": "Disease",
+      "target_id": "clinicalfinding:decerebrate",
+      "target_label": "ClinicalFinding",
+      "document_id": "ICMR_STW_att-hepatitis_080f1612",
+      "guideline_title": "ATT Hepatitis",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_att-hepatitis_080f1612",
+        "guideline_title": "ATT Hepatitis",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Grade 4: unrousable coma, decerebrate"
+      },
+      "source_text": "• Grade 4: unrousable coma, decerebrate"
+    },
+    {
+      "id": "23a0cfa8fb8367cbe839c6fbaad663c1a3d6b29c1152cee8bd2e7c9a0e5743e3",
+      "type": "SUPPORTED_BY",
+      "source_id": "referralcriteria:refer-to-higher-center-immediately",
+      "source_label": "ReferralCriteria",
+      "target_id": "clinicalchunk:e6ae5eab844bb52758104f62",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_att-hepatitis_080f1612",
+      "guideline_title": "ATT Hepatitis",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_att-hepatitis_080f1612",
+        "guideline_title": "ATT Hepatitis",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Refer to higher center immediately"
+      },
+      "source_text": "Refer to higher center immediately"
+    },
+    {
+      "id": "e34e2615f0b5b4053a2e4248958a3341f78ee8dda139ba40c351c3616d9a04e4",
+      "type": "REFER_IF",
+      "source_id": "disease:antitubercular-therapy-related-hepatitis",
+      "source_label": "Disease",
+      "target_id": "referralcriteria:refer-to-higher-center-immediately",
+      "target_label": "ReferralCriteria",
+      "document_id": "ICMR_STW_att-hepatitis_080f1612",
+      "guideline_title": "ATT Hepatitis",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_att-hepatitis_080f1612",
+        "guideline_title": "ATT Hepatitis",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Refer to higher center immediately"
+      },
+      "source_text": "Refer to higher center immediately"
+    }
+  ]
+}

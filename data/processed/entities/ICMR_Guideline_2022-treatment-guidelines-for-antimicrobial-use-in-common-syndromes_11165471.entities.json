@@ -1,0 +1,79 @@
+{
+  "document_id": "ICMR_Guideline_2022-treatment-guidelines-for-antimicrobial-use-in-common-syndromes_11165471",
+  "guideline_title": "2022-Treatment Guidelines For Antimicrobial Use in Common Syndromes",
+  "source_checksum": "00254202bc1b96caa87a26d69f3fe7ba1f8ca0c607467d87bce4b38df7f987e4",
+  "extraction_method": "rule_nlp_extracted",
+  "node_count": 2,
+  "relationship_count": 1,
+  "nodes": [
+    {
+      "id": "guideline:2022-treatment-guidelines-for-antimicrobial-use-in-common-syndromes",
+      "label": "Guideline",
+      "name": "2022-Treatment Guidelines For Antimicrobial Use in Common Syndromes",
+      "document_id": "ICMR_Guideline_2022-treatment-guidelines-for-antimicrobial-use-in-common-syndromes_11165471",
+      "guideline_title": "2022-Treatment Guidelines For Antimicrobial Use in Common Syndromes",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_Guideline_2022-treatment-guidelines-for-antimicrobial-use-in-common-syndromes_11165471",
+          "guideline_title": "2022-Treatment Guidelines For Antimicrobial Use in Common Syndromes",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "2022-Treatment Guidelines For Antimicrobial Use in Common Syndromes"
+        }
+      ],
+      "properties": {
+        "source_url": "https://www.icmr.gov.in/icmrobject/custom_data/pdf/resource-guidelines/treatment_amr_2022.pdf",
+        "original_filename": "ICMR_Guideline_2022-treatment-guidelines-for-antimicrobial-use-in-common-syndromes_11165471.pdf",
+        "specialty": "Antimicrobial Resistance",
+        "publication_year": 2022,
+        "version": "2022"
+      }
+    },
+    {
+      "id": "clinicalchunk:49da0c1ca8d49ec386cbb6d2",
+      "label": "ClinicalChunk",
+      "name": "Treatment Guidelines For Antimicrobial Use in Common Syndromes 2022 Please scan above QR Code to get the link",
+      "document_id": "ICMR_Guideline_2022-treatment-guidelines-for-antimicrobial-use-in-common-syndromes_11165471",
+      "guideline_title": "2022-Treatment Guidelines For Antimicrobial Use in Common Syndromes",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_Guideline_2022-treatment-guidelines-for-antimicrobial-use-in-common-syndromes_11165471",
+          "guideline_title": "2022-Treatment Guidelines For Antimicrobial Use in Common Syndromes",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Treatment Guidelines For Antimicrobial Use in Common Syndromes 2022 Please scan above QR Code to get the link"
+        }
+      ],
+      "properties": {
+        "text": "Treatment Guidelines For Antimicrobial Use in Common Syndromes 2022 Please scan above QR Code to get the link",
+        "status": "extracted"
+      }
+    }
+  ],
+  "relationships": [
+    {
+      "id": "66b3bc90ac2b0f52bffdcd9f43d71333d72fb5591b8fad4993531a69e716c6df",
+      "type": "HAS_CHUNK",
+      "source_id": "guideline:2022-treatment-guidelines-for-antimicrobial-use-in-common-syndromes",
+      "source_label": "Guideline",
+      "target_id": "clinicalchunk:49da0c1ca8d49ec386cbb6d2",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_Guideline_2022-treatment-guidelines-for-antimicrobial-use-in-common-syndromes_11165471",
+      "guideline_title": "2022-Treatment Guidelines For Antimicrobial Use in Common Syndromes",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_Guideline_2022-treatment-guidelines-for-antimicrobial-use-in-common-syndromes_11165471",
+        "guideline_title": "2022-Treatment Guidelines For Antimicrobial Use in Common Syndromes",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Treatment Guidelines For Antimicrobial Use in Common Syndromes 2022 Please scan above QR Code to get the link"
+      },
+      "source_text": "Treatment Guidelines For Antimicrobial Use in Common Syndromes 2022 Please scan above QR Code to get the link"
+    }
+  ]
+}

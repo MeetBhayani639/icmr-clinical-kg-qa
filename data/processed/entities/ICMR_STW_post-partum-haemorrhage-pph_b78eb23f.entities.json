@@ -1,0 +1,1695 @@
+{
+  "document_id": "ICMR_STW_post-partum-haemorrhage-pph_b78eb23f",
+  "guideline_title": "Post partum haemorrhage(PPH)",
+  "source_checksum": "2d448535649a68214ea03922f674a586e4ea2b273a98e9f9dc958cb1ee6af3ec",
+  "extraction_method": "rule_nlp_extracted",
+  "node_count": 28,
+  "relationship_count": 49,
+  "nodes": [
+    {
+      "id": "guideline:post-partum-haemorrhage-pph",
+      "label": "Guideline",
+      "name": "Post partum haemorrhage(PPH)",
+      "document_id": "ICMR_STW_post-partum-haemorrhage-pph_b78eb23f",
+      "guideline_title": "Post partum haemorrhage(PPH)",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_post-partum-haemorrhage-pph_b78eb23f",
+          "guideline_title": "Post partum haemorrhage(PPH)",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Post partum haemorrhage(PPH)"
+        }
+      ],
+      "properties": {
+        "source_url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1768382528_updatedpostpartumhaemorrhage.pdf",
+        "original_filename": "ICMR_STW_post-partum-haemorrhage-pph_b78eb23f.pdf",
+        "specialty": "Obstetrics & Gynecology"
+      }
+    },
+    {
+      "id": "organization:indian-council-of-medical-research",
+      "label": "Organization",
+      "name": "Indian Council of Medical Research",
+      "document_id": "ICMR_STW_post-partum-haemorrhage-pph_b78eb23f",
+      "guideline_title": "Post partum haemorrhage(PPH)",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_post-partum-haemorrhage-pph_b78eb23f",
+          "guideline_title": "Post partum haemorrhage(PPH)",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "© Indian Council of Medical Research and Department of Health Research, Ministry of Health & Family Welfare, Government of India."
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "organization:department-of-health-research",
+      "label": "Organization",
+      "name": "Department of Health Research",
+      "document_id": "ICMR_STW_post-partum-haemorrhage-pph_b78eb23f",
+      "guideline_title": "Post partum haemorrhage(PPH)",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_post-partum-haemorrhage-pph_b78eb23f",
+          "guideline_title": "Post partum haemorrhage(PPH)",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "© Indian Council of Medical Research and Department of Health Research, Ministry of Health & Family Welfare, Government of India."
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "disease:icd-11-ja43",
+      "label": "Disease",
+      "name": "ICD-11-JA43",
+      "document_id": "ICMR_STW_post-partum-haemorrhage-pph_b78eb23f",
+      "guideline_title": "Post partum haemorrhage(PPH)",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_post-partum-haemorrhage-pph_b78eb23f",
+          "guideline_title": "Post partum haemorrhage(PPH)",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "ICD-11-JA43"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "workflow:icd-11-ja43",
+      "label": "Workflow",
+      "name": "ICD-11-JA43",
+      "document_id": "ICMR_STW_post-partum-haemorrhage-pph_b78eb23f",
+      "guideline_title": "Post partum haemorrhage(PPH)",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_post-partum-haemorrhage-pph_b78eb23f",
+          "guideline_title": "Post partum haemorrhage(PPH)",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "ICD-11-JA43"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "section:icd-11-ja43-red-flags",
+      "label": "Section",
+      "name": "ICD-11-JA43 — Red Flags",
+      "document_id": "ICMR_STW_post-partum-haemorrhage-pph_b78eb23f",
+      "guideline_title": "Post partum haemorrhage(PPH)",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_post-partum-haemorrhage-pph_b78eb23f",
+          "guideline_title": "Post partum haemorrhage(PPH)",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "RED FLAG SIGN:"
+        }
+      ],
+      "properties": {
+        "section_type": "Red Flags"
+      }
+    },
+    {
+      "id": "clinicalchunk:a4b32b43fc6706d9d5168848",
+      "label": "ClinicalChunk",
+      "name": "Standard Treatment Workflow (STW) ICD-11-JA43 More than 500 ml of blood loss or any amount of bleeding which causes derangement of vital parameters is PPH RED FLAG SIGN: MANAGEMENT OF ATONIC PPH • Monitoring of vitals • Measurement of input and output • Give blood transfusion as indicated • Check for coagulation defects • If present give blood and blood components Intra uterine balloon tamponade using condom catheter PLACENTA DELIVERED • Continue Oxytocin drip • Palpate uterus • Attempt controlled cord traction if uterus is contracted Uterus well contracted but bleeding continuing Uterus flabby • Explore for cervical/ vaginal/ perineal tears. Repair if present • If bleeding persists despite repair of above, suspect inadequate repair, rupture uterus or scar dehiscence. • Shift to OT for exploration under GA and/or laparotomy Bimanual compression and pharmacotherapy as per details below TRAU",
+      "document_id": "ICMR_STW_post-partum-haemorrhage-pph_b78eb23f",
+      "guideline_title": "Post partum haemorrhage(PPH)",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_post-partum-haemorrhage-pph_b78eb23f",
+          "guideline_title": "Post partum haemorrhage(PPH)",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Standard Treatment Workﬂow (STW) ICD-11-JA43 More than 500 ml of blood loss or any amount of bleeding which causes derangement of vital parameters is PPH RED FLAG SIGN: MANAGEMENT OF ATONIC PPH • Monitoring of vitals • Measurement of input and output • Give blood transfusion as indicated • Check for coagulation defects • If present give blood and blood components Intra uterine balloon tamponade using condom catheter PLACENTA DELIVERED • Continue Oxytocin drip • Palpate uterus • Attempt controlle"
+        }
+      ],
+      "properties": {
+        "text": "Standard Treatment Workﬂow (STW) ICD-11-JA43 More than 500 ml of blood loss or any amount of bleeding which causes derangement of vital parameters is PPH RED FLAG SIGN: MANAGEMENT OF ATONIC PPH • Monitoring of vitals • Measurement of input and output • Give blood transfusion as indicated • Check for coagulation defects • If present give blood and blood components Intra uterine balloon tamponade using condom catheter PLACENTA DELIVERED • Continue Oxytocin drip • Palpate uterus • Attempt controlled cord traction if uterus is contracted Uterus well contracted but bleeding continuing Uterus ﬂabby • Explore for cervical/ vaginal/ perineal tears. Repair if present • If bleeding persists despite repair of above, suspect inadequate repair, rupture uterus or scar dehiscence. • Shift to OT for exploration under GA and/or laparotomy Bimanual compression and pharmacotherapy as per details below TRAU",
+        "status": "extracted"
+      }
+    },
+    {
+      "id": "clinicalchunk:87839be6a690e3969f92407c",
+      "label": "ClinicalChunk",
+      "name": "MATIC PPH ATONIC PPH * Arrange for blood / blood product at the earliest 3 ml of crystalloid solution should be used to replace every ml of blood lost during the initial part of the acute bleeding phase PHARMACOTHERAPY Bleeding not controlled Bleeding not controlled Bleeding still not controlled Bleeding controlled Explore uterus for retained bits • Repeat uterine massage every 15 minutes for first two hours • Monitor vitals every 10 minutes for 30 minutes , every 15 minutes for next 30 minutes and every 30 minutes for next 3-6 hours or until stable • Continue Oxytocin infusion @5-10 units /hr (total Oxytocin not to exceed 100 IU in 24 hours) Continue bimanual compression & Oxytocin infusion @10-20 units /hr Inj Methyl Ergometrine 0.2 mg IM or IV slowly ∙ Contraindicated in hypertension, severe anemia, heart disease ∙ Can be repeated after 15 minutes to a maximum of 5 doses (1mg) Inj Carb",
+      "document_id": "ICMR_STW_post-partum-haemorrhage-pph_b78eb23f",
+      "guideline_title": "Post partum haemorrhage(PPH)",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_post-partum-haemorrhage-pph_b78eb23f",
+          "guideline_title": "Post partum haemorrhage(PPH)",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "MATIC PPH ATONIC PPH * Arrange for blood / blood product at the earliest 3 ml of crystalloid solution should be used to replace every ml of blood lost during the initial part of the acute bleeding phase PHARMACOTHERAPY Bleeding not controlled Bleeding not controlled Bleeding still not controlled Bleeding controlled Explore uterus for retained bits • Repeat uterine massage every 15 minutes for ﬁrst two hours • Monitor vitals every 10 minutes for 30 minutes , every 15 minutes for next 30 minutes a"
+        }
+      ],
+      "properties": {
+        "text": "MATIC PPH ATONIC PPH * Arrange for blood / blood product at the earliest 3 ml of crystalloid solution should be used to replace every ml of blood lost during the initial part of the acute bleeding phase PHARMACOTHERAPY Bleeding not controlled Bleeding not controlled Bleeding still not controlled Bleeding controlled Explore uterus for retained bits • Repeat uterine massage every 15 minutes for ﬁrst two hours • Monitor vitals every 10 minutes for 30 minutes , every 15 minutes for next 30 minutes and every 30 minutes for next 3-6 hours or until stable • Continue Oxytocin infusion @5-10 units /hr (total Oxytocin not to exceed 100 IU in 24 hours) Continue bimanual compression & Oxytocin infusion @10-20 units /hr Inj Methyl Ergometrine 0.2 mg IM or IV slowly ∙ Contraindicated in hypertension, severe anemia, heart disease ∙ Can be repeated after 15 minutes to a maximum of 5 doses (1mg) Inj Carb",
+        "status": "extracted"
+      }
+    },
+    {
+      "id": "clinicalchunk:ffd82aa7b0c0e2bb41d66227",
+      "label": "ClinicalChunk",
+      "name": "oprost (PGF2 alpha) 250 μg IM • Contraindicated in asthma • Can be repeated every 20 minutes to a maximum of 8 doses (2 mg) Tab Misoprostol (PGE1) 800 μg Per rectal or sublingual ANY OF THE FOLLOWING OPTIONS CAN BE USED EITHER ALONE OR IN COMBINATION AS PER AVAILABILITY Timely Referral to a higher centre must be considered if facilities for blood transfusion or exploration and surgical intervention are not available. Patient must be transported with I/V fluids containing oxytocin on flow and preferably with uterine/vaginal tamponade in situ. • Aortic compression may be used as a short time measure to reduce blood loss while awaiting definitive steps. • Non- pneumatic anti-shock garment (NASG) should be used during transport if available • Uterine artery embolization may be offered in selected patients if facilities are available If bleeding continues without any apparent cause check for coa",
+      "document_id": "ICMR_STW_post-partum-haemorrhage-pph_b78eb23f",
+      "guideline_title": "Post partum haemorrhage(PPH)",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_post-partum-haemorrhage-pph_b78eb23f",
+          "guideline_title": "Post partum haemorrhage(PPH)",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "oprost (PGF2 alpha) 250 µg IM • Contraindicated in asthma • Can be repeated every 20 minutes to a maximum of 8 doses (2 mg) Tab Misoprostol (PGE1) 800 µg Per rectal or sublingual ANY OF THE FOLLOWING OPTIONS CAN BE USED EITHER ALONE OR IN COMBINATION AS PER AVAILABILITY Timely Referral to a higher centre must be considered if facilities for blood transfusion or exploration and surgical intervention are not available. Patient must be transported with I/V ﬂuids containing oxytocin on ﬂow and prefe"
+        }
+      ],
+      "properties": {
+        "text": "oprost (PGF2 alpha) 250 µg IM • Contraindicated in asthma • Can be repeated every 20 minutes to a maximum of 8 doses (2 mg) Tab Misoprostol (PGE1) 800 µg Per rectal or sublingual ANY OF THE FOLLOWING OPTIONS CAN BE USED EITHER ALONE OR IN COMBINATION AS PER AVAILABILITY Timely Referral to a higher centre must be considered if facilities for blood transfusion or exploration and surgical intervention are not available. Patient must be transported with I/V ﬂuids containing oxytocin on ﬂow and preferably with uterine/vaginal tamponade in situ. • Aortic compression may be used as a short time measure to reduce blood loss while awaiting deﬁnitive steps. • Non- pneumatic anti-shock garment (NASG) should be used during transport if available • Uterine artery embolization may be offered in selected patients if facilities are available If bleeding continues without any apparent cause check for coa",
+        "status": "extracted"
+      }
+    },
+    {
+      "id": "clinicalchunk:63672d8c396f83634b85ac42",
+      "label": "ClinicalChunk",
+      "name": "gulopathy SUPPORTIVE MANAGEMENT Surgical intervention • Uterine compression sutures • Systematic uterine devascularisation by doing Uterine Ovarian Internal Iliac artery ligation • Hysterectomy COUNSELLING IS AN IMPORTANT ADJUNCT TO MANAGEMENT • Call for help • Rapid Initial Assessment - evaluate vital signs: PR, BP, RR and Temperature • Establish two IV lines with wide bore cannula (16-18 gauge) • Draw blood for grouping and cross matching • Start RL/ NS, infuse 1 L in 15-20 minutes * • Give Oxygen @ 6-8 L /minute by mask, • Insert indwelling Catheter and connect to urobag • Check vitals and blood loss frequently - at least every 15 minutes • Monitor input and output • Give Inj. Oxytocin 10 IU IM (if not given after delivery) • Start Oxytocin infusion : 20 IU in 500 ml RL/NS @ 40-60 drops per minute • IV bolus of oxytocin should NOT be given • Check to see if placenta has been delivered",
+      "document_id": "ICMR_STW_post-partum-haemorrhage-pph_b78eb23f",
+      "guideline_title": "Post partum haemorrhage(PPH)",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_post-partum-haemorrhage-pph_b78eb23f",
+          "guideline_title": "Post partum haemorrhage(PPH)",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "gulopathy SUPPORTIVE MANAGEMENT Surgical intervention • Uterine compression sutures • Systematic uterine devascularisation by doing Uterine Ovarian Internal Iliac artery ligation • Hysterectomy COUNSELLING IS AN IMPORTANT ADJUNCT TO MANAGEMENT • Call for help • Rapid Initial Assessment - evaluate vital signs: PR, BP, RR and Temperature • Establish two IV lines with wide bore cannula (16-18 gauge) • Draw blood for grouping and cross matching • Start RL/ NS, infuse 1 L in 15-20 minutes * • Give Ox"
+        }
+      ],
+      "properties": {
+        "text": "gulopathy SUPPORTIVE MANAGEMENT Surgical intervention • Uterine compression sutures • Systematic uterine devascularisation by doing Uterine Ovarian Internal Iliac artery ligation • Hysterectomy COUNSELLING IS AN IMPORTANT ADJUNCT TO MANAGEMENT • Call for help • Rapid Initial Assessment - evaluate vital signs: PR, BP, RR and Temperature • Establish two IV lines with wide bore cannula (16-18 gauge) • Draw blood for grouping and cross matching • Start RL/ NS, infuse 1 L in 15-20 minutes * • Give Oxygen @ 6-8 L /minute by mask, • Insert indwelling Catheter and connect to urobag • Check vitals and blood loss frequently - at least every 15 minutes • Monitor input and output • Give Inj. Oxytocin 10 IU IM (if not given after delivery) • Start Oxytocin infusion : 20 IU in 500 ml RL/NS @ 40-60 drops per minute • IV bolus of oxytocin should NOT be given • Check to see if placenta has been delivered",
+        "status": "extracted"
+      }
+    },
+    {
+      "id": "clinicalchunk:8799cbbc95e979d18d283b79",
+      "label": "ClinicalChunk",
+      "name": ". • Fundal Massage of the uterus • Inspect placenta for completeness • Explore uterus for any retained placental bits/ membranes/ clots and evacuate PLACENTA NOT DELIVERED PLACENTA DELIVERED • Continue oxytocin and uterine massage • Check for completeness of placenta and membranes PLACENTA NOT DELIVERED Shift for manual removal of placenta (MRP) December/ 2025 This STW has been prepared by national experts of India with feasibility considerations for various levels of healthcare system in the country. These broad guidelines are advisory, and are based on expert opinions and available scientific evidence. There may be variations in the management of an individual patient based on his/her specific condition, as decided by the treating physician. There will be no indemnity for direct or indirect consequences. Kindly visit our web portal (stw.icmr.org.in) for more information. © Indian Council",
+      "document_id": "ICMR_STW_post-partum-haemorrhage-pph_b78eb23f",
+      "guideline_title": "Post partum haemorrhage(PPH)",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_post-partum-haemorrhage-pph_b78eb23f",
+          "guideline_title": "Post partum haemorrhage(PPH)",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": ". • Fundal Massage of the uterus • Inspect placenta for completeness • Explore uterus for any retained placental bits/ membranes/ clots and evacuate PLACENTA NOT DELIVERED PLACENTA DELIVERED • Continue oxytocin and uterine massage • Check for completeness of placenta and membranes PLACENTA NOT DELIVERED Shift for manual removal of placenta (MRP) December/ 2025 This STW has been prepared by national experts of India with feasibility considerations for various levels of healthcare system in the co"
+        }
+      ],
+      "properties": {
+        "text": ". • Fundal Massage of the uterus • Inspect placenta for completeness • Explore uterus for any retained placental bits/ membranes/ clots and evacuate PLACENTA NOT DELIVERED PLACENTA DELIVERED • Continue oxytocin and uterine massage • Check for completeness of placenta and membranes PLACENTA NOT DELIVERED Shift for manual removal of placenta (MRP) December/ 2025 This STW has been prepared by national experts of India with feasibility considerations for various levels of healthcare system in the country. These broad guidelines are advisory, and are based on expert opinions and available scientiﬁc evidence. There may be variations in the management of an individual patient based on his/her speciﬁc condition, as decided by the treating physician. There will be no indemnity for direct or indirect consequences. Kindly visit our web portal (stw.icmr.org.in) for more information. © Indian Council",
+        "status": "extracted"
+      }
+    },
+    {
+      "id": "clinicalchunk:27d082243272c2116eccf2a6",
+      "label": "ClinicalChunk",
+      "name": "of Medical Research and Department of Health Research, Ministry of Health & Family Welfare, Government of India. Or Or Department of Health Research Ministry of Health and Family Welfare, Government of India Tranexamic Acid (1g slow IV) is routinely recommended as an adjunctive treatment for PPH to be used as early as possible irrespective of cause but definitely within three hours of delivery. It can be repeated after 30 minutes if bleeding persists Standard treatment for PPH must continue meanwhile TIMELY ACTION AND REFERRAL IS IMPORTANT TO SAVE THE LIFE OF THE MOTHER • PR > 120/min • Systolic BP < 100 mm Hg • Tachypnea < 95% • SpO2 < 95% • Shock index >1 (Shock index = pulse rate/systolic BP) • Deterioration of sensorium",
+      "document_id": "ICMR_STW_post-partum-haemorrhage-pph_b78eb23f",
+      "guideline_title": "Post partum haemorrhage(PPH)",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_post-partum-haemorrhage-pph_b78eb23f",
+          "guideline_title": "Post partum haemorrhage(PPH)",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "of Medical Research and Department of Health Research, Ministry of Health & Family Welfare, Government of India. Or Or Department of Health Research Ministry of Health and Family Welfare, Government of India Tranexamic Acid (1g slow IV) is routinely recommended as an adjunctive treatment for PPH to be used as early as possible irrespective of cause but deﬁnitely within three hours of delivery. It can be repeated after 30 minutes if bleeding persists Standard treatment for PPH must continue meanw"
+        }
+      ],
+      "properties": {
+        "text": "of Medical Research and Department of Health Research, Ministry of Health & Family Welfare, Government of India. Or Or Department of Health Research Ministry of Health and Family Welfare, Government of India Tranexamic Acid (1g slow IV) is routinely recommended as an adjunctive treatment for PPH to be used as early as possible irrespective of cause but deﬁnitely within three hours of delivery. It can be repeated after 30 minutes if bleeding persists Standard treatment for PPH must continue meanwhile TIMELY ACTION AND REFERRAL IS IMPORTANT TO SAVE THE LIFE OF THE MOTHER • PR > 120/min • Systolic BP < 100 mm Hg • Tachypnea < 95% • SpO2 < 95% • Shock index >1 (Shock index = pulse rate/systolic BP) • Deterioration of sensorium",
+        "status": "extracted"
+      }
+    },
+    {
+      "id": "symptom:bleeding",
+      "label": "Symptom",
+      "name": "bleeding",
+      "document_id": "ICMR_STW_post-partum-haemorrhage-pph_b78eb23f",
+      "guideline_title": "Post partum haemorrhage(PPH)",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_post-partum-haemorrhage-pph_b78eb23f",
+          "guideline_title": "Post partum haemorrhage(PPH)",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "More than 500 ml of blood loss or any amount of bleeding which"
+        },
+        {
+          "document_id": "ICMR_STW_post-partum-haemorrhage-pph_b78eb23f",
+          "guideline_title": "Post partum haemorrhage(PPH)",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "bleeding continuing"
+        },
+        {
+          "document_id": "ICMR_STW_post-partum-haemorrhage-pph_b78eb23f",
+          "guideline_title": "Post partum haemorrhage(PPH)",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "If bleeding persists despite repair of above, suspect"
+        },
+        {
+          "document_id": "ICMR_STW_post-partum-haemorrhage-pph_b78eb23f",
+          "guideline_title": "Post partum haemorrhage(PPH)",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "3 ml of crystalloid solution should be used to replace every ml of blood lost during the initial part of the acute bleeding phase"
+        },
+        {
+          "document_id": "ICMR_STW_post-partum-haemorrhage-pph_b78eb23f",
+          "guideline_title": "Post partum haemorrhage(PPH)",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Bleeding not controlled"
+        },
+        {
+          "document_id": "ICMR_STW_post-partum-haemorrhage-pph_b78eb23f",
+          "guideline_title": "Post partum haemorrhage(PPH)",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Bleeding still not controlled"
+        },
+        {
+          "document_id": "ICMR_STW_post-partum-haemorrhage-pph_b78eb23f",
+          "guideline_title": "Post partum haemorrhage(PPH)",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Bleeding controlled"
+        },
+        {
+          "document_id": "ICMR_STW_post-partum-haemorrhage-pph_b78eb23f",
+          "guideline_title": "Post partum haemorrhage(PPH)",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "If bleeding continues"
+        },
+        {
+          "document_id": "ICMR_STW_post-partum-haemorrhage-pph_b78eb23f",
+          "guideline_title": "Post partum haemorrhage(PPH)",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "bleeding persists Standard treatment for PPH"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "medication:oxytocin",
+      "label": "Medication",
+      "name": "oxytocin",
+      "document_id": "ICMR_STW_post-partum-haemorrhage-pph_b78eb23f",
+      "guideline_title": "Post partum haemorrhage(PPH)",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_post-partum-haemorrhage-pph_b78eb23f",
+          "guideline_title": "Post partum haemorrhage(PPH)",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Continue Oxytocin drip"
+        },
+        {
+          "document_id": "ICMR_STW_post-partum-haemorrhage-pph_b78eb23f",
+          "guideline_title": "Post partum haemorrhage(PPH)",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Continue Oxytocin infusion @5-10 units /hr"
+        },
+        {
+          "document_id": "ICMR_STW_post-partum-haemorrhage-pph_b78eb23f",
+          "guideline_title": "Post partum haemorrhage(PPH)",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "(total Oxytocin not to exceed 100 IU in 24 hours)"
+        },
+        {
+          "document_id": "ICMR_STW_post-partum-haemorrhage-pph_b78eb23f",
+          "guideline_title": "Post partum haemorrhage(PPH)",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Continue bimanual compression & Oxytocin infusion @10-20 units /hr"
+        },
+        {
+          "document_id": "ICMR_STW_post-partum-haemorrhage-pph_b78eb23f",
+          "guideline_title": "Post partum haemorrhage(PPH)",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Patient must be transported with I/V fluids containing oxytocin on flow and preferably with uterine/vaginal tamponade in situ."
+        },
+        {
+          "document_id": "ICMR_STW_post-partum-haemorrhage-pph_b78eb23f",
+          "guideline_title": "Post partum haemorrhage(PPH)",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Give Inj. Oxytocin 10 IU IM (if not given after delivery)"
+        },
+        {
+          "document_id": "ICMR_STW_post-partum-haemorrhage-pph_b78eb23f",
+          "guideline_title": "Post partum haemorrhage(PPH)",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Start Oxytocin infusion : 20 IU in 500 ml RL/NS @ 40-60 drops per minute"
+        },
+        {
+          "document_id": "ICMR_STW_post-partum-haemorrhage-pph_b78eb23f",
+          "guideline_title": "Post partum haemorrhage(PPH)",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "IV bolus of oxytocin should NOT be given"
+        },
+        {
+          "document_id": "ICMR_STW_post-partum-haemorrhage-pph_b78eb23f",
+          "guideline_title": "Post partum haemorrhage(PPH)",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Continue oxytocin and"
+        }
+      ],
+      "properties": {
+        "dosage_mentions": [
+          "10 units /hr",
+          "20 units /hr",
+          "500 ml"
+        ]
+      }
+    },
+    {
+      "id": "clinicalfinding:hypertension",
+      "label": "ClinicalFinding",
+      "name": "hypertension",
+      "document_id": "ICMR_STW_post-partum-haemorrhage-pph_b78eb23f",
+      "guideline_title": "Post partum haemorrhage(PPH)",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_post-partum-haemorrhage-pph_b78eb23f",
+          "guideline_title": "Post partum haemorrhage(PPH)",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "∙ Contraindicated in hypertension, severe"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "disease:hypertension",
+      "label": "Disease",
+      "name": "hypertension",
+      "document_id": "ICMR_STW_post-partum-haemorrhage-pph_b78eb23f",
+      "guideline_title": "Post partum haemorrhage(PPH)",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_post-partum-haemorrhage-pph_b78eb23f",
+          "guideline_title": "Post partum haemorrhage(PPH)",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "∙ Contraindicated in hypertension, severe"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "clinicalfinding:anaemia",
+      "label": "ClinicalFinding",
+      "name": "anaemia",
+      "document_id": "ICMR_STW_post-partum-haemorrhage-pph_b78eb23f",
+      "guideline_title": "Post partum haemorrhage(PPH)",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_post-partum-haemorrhage-pph_b78eb23f",
+          "guideline_title": "Post partum haemorrhage(PPH)",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "anemia, heart disease"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "disease:anemia",
+      "label": "Disease",
+      "name": "anemia",
+      "document_id": "ICMR_STW_post-partum-haemorrhage-pph_b78eb23f",
+      "guideline_title": "Post partum haemorrhage(PPH)",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_post-partum-haemorrhage-pph_b78eb23f",
+          "guideline_title": "Post partum haemorrhage(PPH)",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "anemia, heart disease"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "disease:asthma",
+      "label": "Disease",
+      "name": "asthma",
+      "document_id": "ICMR_STW_post-partum-haemorrhage-pph_b78eb23f",
+      "guideline_title": "Post partum haemorrhage(PPH)",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_post-partum-haemorrhage-pph_b78eb23f",
+          "guideline_title": "Post partum haemorrhage(PPH)",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Contraindicated in asthma"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "medication:misoprostol",
+      "label": "Medication",
+      "name": "misoprostol",
+      "document_id": "ICMR_STW_post-partum-haemorrhage-pph_b78eb23f",
+      "guideline_title": "Post partum haemorrhage(PPH)",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_post-partum-haemorrhage-pph_b78eb23f",
+          "guideline_title": "Post partum haemorrhage(PPH)",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Tab Misoprostol (PGE1) 800 μg"
+        }
+      ],
+      "properties": {
+        "dosage_mentions": [
+          "800 μg"
+        ]
+      }
+    },
+    {
+      "id": "treatment:blood-transfusion",
+      "label": "Treatment",
+      "name": "blood transfusion",
+      "document_id": "ICMR_STW_post-partum-haemorrhage-pph_b78eb23f",
+      "guideline_title": "Post partum haemorrhage(PPH)",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_post-partum-haemorrhage-pph_b78eb23f",
+          "guideline_title": "Post partum haemorrhage(PPH)",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Timely Referral to a higher centre must be considered if facilities for blood transfusion or exploration and surgical intervention are not available."
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "treatment:surgical-intervention",
+      "label": "Treatment",
+      "name": "surgical intervention",
+      "document_id": "ICMR_STW_post-partum-haemorrhage-pph_b78eb23f",
+      "guideline_title": "Post partum haemorrhage(PPH)",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_post-partum-haemorrhage-pph_b78eb23f",
+          "guideline_title": "Post partum haemorrhage(PPH)",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Timely Referral to a higher centre must be considered if facilities for blood transfusion or exploration and surgical intervention are not available."
+        },
+        {
+          "document_id": "ICMR_STW_post-partum-haemorrhage-pph_b78eb23f",
+          "guideline_title": "Post partum haemorrhage(PPH)",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Surgical intervention"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "clinicalfinding:shock",
+      "label": "ClinicalFinding",
+      "name": "shock",
+      "document_id": "ICMR_STW_post-partum-haemorrhage-pph_b78eb23f",
+      "guideline_title": "Post partum haemorrhage(PPH)",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_post-partum-haemorrhage-pph_b78eb23f",
+          "guideline_title": "Post partum haemorrhage(PPH)",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Non- pneumatic anti-shock garment (NASG) should be used during transport if available"
+        },
+        {
+          "document_id": "ICMR_STW_post-partum-haemorrhage-pph_b78eb23f",
+          "guideline_title": "Post partum haemorrhage(PPH)",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Shock index >1"
+        },
+        {
+          "document_id": "ICMR_STW_post-partum-haemorrhage-pph_b78eb23f",
+          "guideline_title": "Post partum haemorrhage(PPH)",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "(Shock index = pulse"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "medication:tranexamic-acid",
+      "label": "Medication",
+      "name": "tranexamic acid",
+      "document_id": "ICMR_STW_post-partum-haemorrhage-pph_b78eb23f",
+      "guideline_title": "Post partum haemorrhage(PPH)",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_post-partum-haemorrhage-pph_b78eb23f",
+          "guideline_title": "Post partum haemorrhage(PPH)",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Tranexamic Acid (1g slow IV) is routinely"
+        }
+      ],
+      "properties": {
+        "dosage_mentions": [
+          "1g"
+        ]
+      }
+    },
+    {
+      "id": "diagnostictest:pulse-oximetry",
+      "label": "DiagnosticTest",
+      "name": "pulse oximetry",
+      "document_id": "ICMR_STW_post-partum-haemorrhage-pph_b78eb23f",
+      "guideline_title": "Post partum haemorrhage(PPH)",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_post-partum-haemorrhage-pph_b78eb23f",
+          "guideline_title": "Post partum haemorrhage(PPH)",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "SpO2 < 95%"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "contraindication:contraindicated-in-hypertension-severe",
+      "label": "Contraindication",
+      "name": "∙ Contraindicated in hypertension, severe",
+      "document_id": "ICMR_STW_post-partum-haemorrhage-pph_b78eb23f",
+      "guideline_title": "Post partum haemorrhage(PPH)",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_post-partum-haemorrhage-pph_b78eb23f",
+          "guideline_title": "Post partum haemorrhage(PPH)",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "∙ Contraindicated in hypertension, severe"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "contraindication:contraindicated-in-asthma",
+      "label": "Contraindication",
+      "name": "Contraindicated in asthma",
+      "document_id": "ICMR_STW_post-partum-haemorrhage-pph_b78eb23f",
+      "guideline_title": "Post partum haemorrhage(PPH)",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_post-partum-haemorrhage-pph_b78eb23f",
+          "guideline_title": "Post partum haemorrhage(PPH)",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Contraindicated in asthma"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "referralcriteria:timely-referral-to-a-higher-centre-must-be-considered-if-facilities-for-blood-transfusion-or-exploration-and-surgical-intervention-are-not-available",
+      "label": "ReferralCriteria",
+      "name": "Timely Referral to a higher centre must be considered if facilities for blood transfusion or exploration and surgical intervention are not available.",
+      "document_id": "ICMR_STW_post-partum-haemorrhage-pph_b78eb23f",
+      "guideline_title": "Post partum haemorrhage(PPH)",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_post-partum-haemorrhage-pph_b78eb23f",
+          "guideline_title": "Post partum haemorrhage(PPH)",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Timely Referral to a higher centre must be considered if facilities for blood transfusion or exploration and surgical intervention are not available."
+        }
+      ],
+      "properties": {}
+    }
+  ],
+  "relationships": [
+    {
+      "id": "88b4823466c61ee9e1039d5e987ed51eba2de5bcc76907b94f4cc1e3ee32fa46",
+      "type": "PUBLISHED_BY",
+      "source_id": "guideline:post-partum-haemorrhage-pph",
+      "source_label": "Guideline",
+      "target_id": "organization:indian-council-of-medical-research",
+      "target_label": "Organization",
+      "document_id": "ICMR_STW_post-partum-haemorrhage-pph_b78eb23f",
+      "guideline_title": "Post partum haemorrhage(PPH)",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_post-partum-haemorrhage-pph_b78eb23f",
+        "guideline_title": "Post partum haemorrhage(PPH)",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "© Indian Council of Medical Research and Department of Health Research, Ministry of Health & Family Welfare, Government of India."
+      },
+      "source_text": "© Indian Council of Medical Research and Department of Health Research, Ministry of Health & Family Welfare, Government of India."
+    },
+    {
+      "id": "2cda3ce4b9af63c70840445bd401b1c856a868ebb6ab8addac8f9bcd909a343a",
+      "type": "PUBLISHED_BY",
+      "source_id": "guideline:post-partum-haemorrhage-pph",
+      "source_label": "Guideline",
+      "target_id": "organization:department-of-health-research",
+      "target_label": "Organization",
+      "document_id": "ICMR_STW_post-partum-haemorrhage-pph_b78eb23f",
+      "guideline_title": "Post partum haemorrhage(PPH)",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_post-partum-haemorrhage-pph_b78eb23f",
+        "guideline_title": "Post partum haemorrhage(PPH)",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "© Indian Council of Medical Research and Department of Health Research, Ministry of Health & Family Welfare, Government of India."
+      },
+      "source_text": "© Indian Council of Medical Research and Department of Health Research, Ministry of Health & Family Welfare, Government of India."
+    },
+    {
+      "id": "2da6339d582746331984d78c5aff02afe6fa65d2f771fdae7c29d6278b74d486",
+      "type": "PART_OF_GUIDELINE",
+      "source_id": "workflow:icd-11-ja43",
+      "source_label": "Workflow",
+      "target_id": "guideline:post-partum-haemorrhage-pph",
+      "target_label": "Guideline",
+      "document_id": "ICMR_STW_post-partum-haemorrhage-pph_b78eb23f",
+      "guideline_title": "Post partum haemorrhage(PPH)",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_post-partum-haemorrhage-pph_b78eb23f",
+        "guideline_title": "Post partum haemorrhage(PPH)",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "ICD-11-JA43"
+      },
+      "source_text": "ICD-11-JA43"
+    },
+    {
+      "id": "191e325bfd889428064cf150721c2b1d35e0ae465a46900e42c76bc02a088cb8",
+      "type": "MENTIONS",
+      "source_id": "workflow:icd-11-ja43",
+      "source_label": "Workflow",
+      "target_id": "disease:icd-11-ja43",
+      "target_label": "Disease",
+      "document_id": "ICMR_STW_post-partum-haemorrhage-pph_b78eb23f",
+      "guideline_title": "Post partum haemorrhage(PPH)",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_post-partum-haemorrhage-pph_b78eb23f",
+        "guideline_title": "Post partum haemorrhage(PPH)",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "ICD-11-JA43"
+      },
+      "source_text": "ICD-11-JA43"
+    },
+    {
+      "id": "dd6cfa01f31755ebbfdccf870862443022c4f4c4b753aeb76e502adf990a73d8",
+      "type": "HAS_SECTION",
+      "source_id": "workflow:icd-11-ja43",
+      "source_label": "Workflow",
+      "target_id": "section:icd-11-ja43-red-flags",
+      "target_label": "Section",
+      "document_id": "ICMR_STW_post-partum-haemorrhage-pph_b78eb23f",
+      "guideline_title": "Post partum haemorrhage(PPH)",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_post-partum-haemorrhage-pph_b78eb23f",
+        "guideline_title": "Post partum haemorrhage(PPH)",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "RED FLAG SIGN:"
+      },
+      "source_text": "RED FLAG SIGN:"
+    },
+    {
+      "id": "b27ad2ce520067cc7b3d4f19971139b9bbfb725dc194d1009dbd8dff02ce1863",
+      "type": "HAS_CHUNK",
+      "source_id": "workflow:icd-11-ja43",
+      "source_label": "Workflow",
+      "target_id": "clinicalchunk:a4b32b43fc6706d9d5168848",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_post-partum-haemorrhage-pph_b78eb23f",
+      "guideline_title": "Post partum haemorrhage(PPH)",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_post-partum-haemorrhage-pph_b78eb23f",
+        "guideline_title": "Post partum haemorrhage(PPH)",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Standard Treatment Workﬂow (STW) ICD-11-JA43 More than 500 ml of blood loss or any amount of bleeding which causes derangement of vital parameters is PPH RED FLAG SIGN: MANAGEMENT OF ATONIC PPH • Monitoring of vitals • Measurement of input and output • Give blood transfusion as indicated • Check for coagulation defects • If present give blood and blood components Intra uterine balloon tamponade using condom catheter PLACENTA DELIVERED • Continue Oxytocin drip • Palpate uterus • Attempt controlle"
+      },
+      "source_text": "Standard Treatment Workﬂow (STW) ICD-11-JA43 More than 500 ml of blood loss or any amount of bleeding which causes derangement of vital parameters is PPH RED FLAG SIGN: MANAGEMENT OF ATONIC PPH • Monitoring of vitals • Measurement of input and output • Give blood transfusion as indicated • Check for coagulation defects • If present give blood and blood components Intra uterine balloon tamponade using condom catheter PLACENTA DELIVERED • Continue Oxytocin drip • Palpate uterus • Attempt controlle"
+    },
+    {
+      "id": "dec6bb7fec1d659ad579adb97d2ef233b3a76d4b4599f2fb65afa95ad821c6d8",
+      "type": "HAS_CHUNK",
+      "source_id": "section:icd-11-ja43-red-flags",
+      "source_label": "Section",
+      "target_id": "clinicalchunk:a4b32b43fc6706d9d5168848",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_post-partum-haemorrhage-pph_b78eb23f",
+      "guideline_title": "Post partum haemorrhage(PPH)",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_post-partum-haemorrhage-pph_b78eb23f",
+        "guideline_title": "Post partum haemorrhage(PPH)",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Standard Treatment Workﬂow (STW) ICD-11-JA43 More than 500 ml of blood loss or any amount of bleeding which causes derangement of vital parameters is PPH RED FLAG SIGN: MANAGEMENT OF ATONIC PPH • Monitoring of vitals • Measurement of input and output • Give blood transfusion as indicated • Check for coagulation defects • If present give blood and blood components Intra uterine balloon tamponade using condom catheter PLACENTA DELIVERED • Continue Oxytocin drip • Palpate uterus • Attempt controlle"
+      },
+      "source_text": "Standard Treatment Workﬂow (STW) ICD-11-JA43 More than 500 ml of blood loss or any amount of bleeding which causes derangement of vital parameters is PPH RED FLAG SIGN: MANAGEMENT OF ATONIC PPH • Monitoring of vitals • Measurement of input and output • Give blood transfusion as indicated • Check for coagulation defects • If present give blood and blood components Intra uterine balloon tamponade using condom catheter PLACENTA DELIVERED • Continue Oxytocin drip • Palpate uterus • Attempt controlle"
+    },
+    {
+      "id": "3c7187a6dd5263b11ab6092dd5674dca2468149a955208af8b2f2bf267d23c04",
+      "type": "HAS_CHUNK",
+      "source_id": "section:icd-11-ja43-red-flags",
+      "source_label": "Section",
+      "target_id": "clinicalchunk:87839be6a690e3969f92407c",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_post-partum-haemorrhage-pph_b78eb23f",
+      "guideline_title": "Post partum haemorrhage(PPH)",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_post-partum-haemorrhage-pph_b78eb23f",
+        "guideline_title": "Post partum haemorrhage(PPH)",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "MATIC PPH ATONIC PPH * Arrange for blood / blood product at the earliest 3 ml of crystalloid solution should be used to replace every ml of blood lost during the initial part of the acute bleeding phase PHARMACOTHERAPY Bleeding not controlled Bleeding not controlled Bleeding still not controlled Bleeding controlled Explore uterus for retained bits • Repeat uterine massage every 15 minutes for ﬁrst two hours • Monitor vitals every 10 minutes for 30 minutes , every 15 minutes for next 30 minutes a"
+      },
+      "source_text": "MATIC PPH ATONIC PPH * Arrange for blood / blood product at the earliest 3 ml of crystalloid solution should be used to replace every ml of blood lost during the initial part of the acute bleeding phase PHARMACOTHERAPY Bleeding not controlled Bleeding not controlled Bleeding still not controlled Bleeding controlled Explore uterus for retained bits • Repeat uterine massage every 15 minutes for ﬁrst two hours • Monitor vitals every 10 minutes for 30 minutes , every 15 minutes for next 30 minutes a"
+    },
+    {
+      "id": "b6f52236871fa4582980b1e8dc1ea3a1d6f0b62815c12b0b01f031dd3a69fa8a",
+      "type": "HAS_CHUNK",
+      "source_id": "section:icd-11-ja43-red-flags",
+      "source_label": "Section",
+      "target_id": "clinicalchunk:ffd82aa7b0c0e2bb41d66227",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_post-partum-haemorrhage-pph_b78eb23f",
+      "guideline_title": "Post partum haemorrhage(PPH)",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_post-partum-haemorrhage-pph_b78eb23f",
+        "guideline_title": "Post partum haemorrhage(PPH)",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "oprost (PGF2 alpha) 250 µg IM • Contraindicated in asthma • Can be repeated every 20 minutes to a maximum of 8 doses (2 mg) Tab Misoprostol (PGE1) 800 µg Per rectal or sublingual ANY OF THE FOLLOWING OPTIONS CAN BE USED EITHER ALONE OR IN COMBINATION AS PER AVAILABILITY Timely Referral to a higher centre must be considered if facilities for blood transfusion or exploration and surgical intervention are not available. Patient must be transported with I/V ﬂuids containing oxytocin on ﬂow and prefe"
+      },
+      "source_text": "oprost (PGF2 alpha) 250 µg IM • Contraindicated in asthma • Can be repeated every 20 minutes to a maximum of 8 doses (2 mg) Tab Misoprostol (PGE1) 800 µg Per rectal or sublingual ANY OF THE FOLLOWING OPTIONS CAN BE USED EITHER ALONE OR IN COMBINATION AS PER AVAILABILITY Timely Referral to a higher centre must be considered if facilities for blood transfusion or exploration and surgical intervention are not available. Patient must be transported with I/V ﬂuids containing oxytocin on ﬂow and prefe"
+    },
+    {
+      "id": "071fdf7816f5fea2177ff3a51c9fab2d1ecce289f08a0df75b85b0cf42575148",
+      "type": "HAS_CHUNK",
+      "source_id": "section:icd-11-ja43-red-flags",
+      "source_label": "Section",
+      "target_id": "clinicalchunk:63672d8c396f83634b85ac42",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_post-partum-haemorrhage-pph_b78eb23f",
+      "guideline_title": "Post partum haemorrhage(PPH)",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_post-partum-haemorrhage-pph_b78eb23f",
+        "guideline_title": "Post partum haemorrhage(PPH)",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "gulopathy SUPPORTIVE MANAGEMENT Surgical intervention • Uterine compression sutures • Systematic uterine devascularisation by doing Uterine Ovarian Internal Iliac artery ligation • Hysterectomy COUNSELLING IS AN IMPORTANT ADJUNCT TO MANAGEMENT • Call for help • Rapid Initial Assessment - evaluate vital signs: PR, BP, RR and Temperature • Establish two IV lines with wide bore cannula (16-18 gauge) • Draw blood for grouping and cross matching • Start RL/ NS, infuse 1 L in 15-20 minutes * • Give Ox"
+      },
+      "source_text": "gulopathy SUPPORTIVE MANAGEMENT Surgical intervention • Uterine compression sutures • Systematic uterine devascularisation by doing Uterine Ovarian Internal Iliac artery ligation • Hysterectomy COUNSELLING IS AN IMPORTANT ADJUNCT TO MANAGEMENT • Call for help • Rapid Initial Assessment - evaluate vital signs: PR, BP, RR and Temperature • Establish two IV lines with wide bore cannula (16-18 gauge) • Draw blood for grouping and cross matching • Start RL/ NS, infuse 1 L in 15-20 minutes * • Give Ox"
+    },
+    {
+      "id": "f15fac6a043ae85aa513e0144037a67c39bb3ff2c72811f016ad31a9f6598277",
+      "type": "HAS_CHUNK",
+      "source_id": "section:icd-11-ja43-red-flags",
+      "source_label": "Section",
+      "target_id": "clinicalchunk:8799cbbc95e979d18d283b79",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_post-partum-haemorrhage-pph_b78eb23f",
+      "guideline_title": "Post partum haemorrhage(PPH)",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_post-partum-haemorrhage-pph_b78eb23f",
+        "guideline_title": "Post partum haemorrhage(PPH)",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": ". • Fundal Massage of the uterus • Inspect placenta for completeness • Explore uterus for any retained placental bits/ membranes/ clots and evacuate PLACENTA NOT DELIVERED PLACENTA DELIVERED • Continue oxytocin and uterine massage • Check for completeness of placenta and membranes PLACENTA NOT DELIVERED Shift for manual removal of placenta (MRP) December/ 2025 This STW has been prepared by national experts of India with feasibility considerations for various levels of healthcare system in the co"
+      },
+      "source_text": ". • Fundal Massage of the uterus • Inspect placenta for completeness • Explore uterus for any retained placental bits/ membranes/ clots and evacuate PLACENTA NOT DELIVERED PLACENTA DELIVERED • Continue oxytocin and uterine massage • Check for completeness of placenta and membranes PLACENTA NOT DELIVERED Shift for manual removal of placenta (MRP) December/ 2025 This STW has been prepared by national experts of India with feasibility considerations for various levels of healthcare system in the co"
+    },
+    {
+      "id": "db6482c822cac2b471999dc10bbc265ff1d1edba83db116d89522ffbc6f7b46a",
+      "type": "HAS_CHUNK",
+      "source_id": "section:icd-11-ja43-red-flags",
+      "source_label": "Section",
+      "target_id": "clinicalchunk:27d082243272c2116eccf2a6",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_post-partum-haemorrhage-pph_b78eb23f",
+      "guideline_title": "Post partum haemorrhage(PPH)",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_post-partum-haemorrhage-pph_b78eb23f",
+        "guideline_title": "Post partum haemorrhage(PPH)",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "of Medical Research and Department of Health Research, Ministry of Health & Family Welfare, Government of India. Or Or Department of Health Research Ministry of Health and Family Welfare, Government of India Tranexamic Acid (1g slow IV) is routinely recommended as an adjunctive treatment for PPH to be used as early as possible irrespective of cause but deﬁnitely within three hours of delivery. It can be repeated after 30 minutes if bleeding persists Standard treatment for PPH must continue meanw"
+      },
+      "source_text": "of Medical Research and Department of Health Research, Ministry of Health & Family Welfare, Government of India. Or Or Department of Health Research Ministry of Health and Family Welfare, Government of India Tranexamic Acid (1g slow IV) is routinely recommended as an adjunctive treatment for PPH to be used as early as possible irrespective of cause but deﬁnitely within three hours of delivery. It can be repeated after 30 minutes if bleeding persists Standard treatment for PPH must continue meanw"
+    },
+    {
+      "id": "2d8352f00fe67bd8fc6ca10b1a1d50fedbf2c8fc3138a95d298da06fa5fadc1f",
+      "type": "SUPPORTED_BY",
+      "source_id": "symptom:bleeding",
+      "source_label": "Symptom",
+      "target_id": "clinicalchunk:a4b32b43fc6706d9d5168848",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_post-partum-haemorrhage-pph_b78eb23f",
+      "guideline_title": "Post partum haemorrhage(PPH)",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_post-partum-haemorrhage-pph_b78eb23f",
+        "guideline_title": "Post partum haemorrhage(PPH)",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "More than 500 ml of blood loss or any amount of bleeding which"
+      },
+      "source_text": "More than 500 ml of blood loss or any amount of bleeding which"
+    },
+    {
+      "id": "c57e9d7078ffa69a7df1dc505fca903a7e081063a77e24eebaeeed1174f16b41",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:a4b32b43fc6706d9d5168848",
+      "source_label": "ClinicalChunk",
+      "target_id": "symptom:bleeding",
+      "target_label": "Symptom",
+      "document_id": "ICMR_STW_post-partum-haemorrhage-pph_b78eb23f",
+      "guideline_title": "Post partum haemorrhage(PPH)",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_post-partum-haemorrhage-pph_b78eb23f",
+        "guideline_title": "Post partum haemorrhage(PPH)",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "More than 500 ml of blood loss or any amount of bleeding which"
+      },
+      "source_text": "More than 500 ml of blood loss or any amount of bleeding which"
+    },
+    {
+      "id": "30c24689d9ef6810ed3fbb9d77a222a88e601bf232ca5d5faf348af6c9e61c05",
+      "type": "HAS_SYMPTOM",
+      "source_id": "disease:icd-11-ja43",
+      "source_label": "Disease",
+      "target_id": "symptom:bleeding",
+      "target_label": "Symptom",
+      "document_id": "ICMR_STW_post-partum-haemorrhage-pph_b78eb23f",
+      "guideline_title": "Post partum haemorrhage(PPH)",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_post-partum-haemorrhage-pph_b78eb23f",
+        "guideline_title": "Post partum haemorrhage(PPH)",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "More than 500 ml of blood loss or any amount of bleeding which"
+      },
+      "source_text": "More than 500 ml of blood loss or any amount of bleeding which"
+    },
+    {
+      "id": "42ed94bab88b0e0ef9443a2352a02f00f725a71b19324ae62f9ee69440b4bf12",
+      "type": "SUPPORTED_BY",
+      "source_id": "medication:oxytocin",
+      "source_label": "Medication",
+      "target_id": "clinicalchunk:a4b32b43fc6706d9d5168848",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_post-partum-haemorrhage-pph_b78eb23f",
+      "guideline_title": "Post partum haemorrhage(PPH)",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_post-partum-haemorrhage-pph_b78eb23f",
+        "guideline_title": "Post partum haemorrhage(PPH)",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Continue Oxytocin drip"
+      },
+      "source_text": "Continue Oxytocin drip"
+    },
+    {
+      "id": "4015679ffa8e1055b000dbe20467ec653ff0dd2ca09f5fbadc29025026ab9a13",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:a4b32b43fc6706d9d5168848",
+      "source_label": "ClinicalChunk",
+      "target_id": "medication:oxytocin",
+      "target_label": "Medication",
+      "document_id": "ICMR_STW_post-partum-haemorrhage-pph_b78eb23f",
+      "guideline_title": "Post partum haemorrhage(PPH)",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_post-partum-haemorrhage-pph_b78eb23f",
+        "guideline_title": "Post partum haemorrhage(PPH)",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Continue Oxytocin drip"
+      },
+      "source_text": "Continue Oxytocin drip"
+    },
+    {
+      "id": "e0ff9d6f19da7484907d540503c3fd9121c76fe5928119cfc8cb69a6e326a65f",
+      "type": "SUPPORTED_BY",
+      "source_id": "clinicalfinding:hypertension",
+      "source_label": "ClinicalFinding",
+      "target_id": "clinicalchunk:87839be6a690e3969f92407c",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_post-partum-haemorrhage-pph_b78eb23f",
+      "guideline_title": "Post partum haemorrhage(PPH)",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_post-partum-haemorrhage-pph_b78eb23f",
+        "guideline_title": "Post partum haemorrhage(PPH)",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "∙ Contraindicated in hypertension, severe"
+      },
+      "source_text": "∙ Contraindicated in hypertension, severe"
+    },
+    {
+      "id": "00beb47460c36bc7368f0a01296c2c714b16752b979462d83364e118e01835bc",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:87839be6a690e3969f92407c",
+      "source_label": "ClinicalChunk",
+      "target_id": "clinicalfinding:hypertension",
+      "target_label": "ClinicalFinding",
+      "document_id": "ICMR_STW_post-partum-haemorrhage-pph_b78eb23f",
+      "guideline_title": "Post partum haemorrhage(PPH)",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_post-partum-haemorrhage-pph_b78eb23f",
+        "guideline_title": "Post partum haemorrhage(PPH)",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "∙ Contraindicated in hypertension, severe"
+      },
+      "source_text": "∙ Contraindicated in hypertension, severe"
+    },
+    {
+      "id": "05e904b3045c1d78e2c611a9ecbc479a709a0a9a37922f0c063dd9b8f91eb927",
+      "type": "HAS_FINDING",
+      "source_id": "disease:icd-11-ja43",
+      "source_label": "Disease",
+      "target_id": "clinicalfinding:hypertension",
+      "target_label": "ClinicalFinding",
+      "document_id": "ICMR_STW_post-partum-haemorrhage-pph_b78eb23f",
+      "guideline_title": "Post partum haemorrhage(PPH)",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_post-partum-haemorrhage-pph_b78eb23f",
+        "guideline_title": "Post partum haemorrhage(PPH)",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "∙ Contraindicated in hypertension, severe"
+      },
+      "source_text": "∙ Contraindicated in hypertension, severe"
+    },
+    {
+      "id": "2d19a1251fec0957e8dbdf6d84159970f555ed5fa0db260323b13faf93ce12d8",
+      "type": "SUPPORTED_BY",
+      "source_id": "disease:hypertension",
+      "source_label": "Disease",
+      "target_id": "clinicalchunk:87839be6a690e3969f92407c",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_post-partum-haemorrhage-pph_b78eb23f",
+      "guideline_title": "Post partum haemorrhage(PPH)",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_post-partum-haemorrhage-pph_b78eb23f",
+        "guideline_title": "Post partum haemorrhage(PPH)",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "∙ Contraindicated in hypertension, severe"
+      },
+      "source_text": "∙ Contraindicated in hypertension, severe"
+    },
+    {
+      "id": "84d3d985989800ffb6aca8001b3919d1de933c16786ea17d16984755b34e64ee",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:87839be6a690e3969f92407c",
+      "source_label": "ClinicalChunk",
+      "target_id": "disease:hypertension",
+      "target_label": "Disease",
+      "document_id": "ICMR_STW_post-partum-haemorrhage-pph_b78eb23f",
+      "guideline_title": "Post partum haemorrhage(PPH)",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_post-partum-haemorrhage-pph_b78eb23f",
+        "guideline_title": "Post partum haemorrhage(PPH)",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "∙ Contraindicated in hypertension, severe"
+      },
+      "source_text": "∙ Contraindicated in hypertension, severe"
+    },
+    {
+      "id": "ed94383d9f6f5390075811ed89e24585d709f7dbae755dbce296ea9d5f9debf1",
+      "type": "SUPPORTED_BY",
+      "source_id": "clinicalfinding:anaemia",
+      "source_label": "ClinicalFinding",
+      "target_id": "clinicalchunk:87839be6a690e3969f92407c",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_post-partum-haemorrhage-pph_b78eb23f",
+      "guideline_title": "Post partum haemorrhage(PPH)",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_post-partum-haemorrhage-pph_b78eb23f",
+        "guideline_title": "Post partum haemorrhage(PPH)",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "anemia, heart disease"
+      },
+      "source_text": "anemia, heart disease"
+    },
+    {
+      "id": "3fdd68d5c6215fa69bd0c226e0dbb8dd98d3aa5d3b65207fdc939067c154d0e5",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:87839be6a690e3969f92407c",
+      "source_label": "ClinicalChunk",
+      "target_id": "clinicalfinding:anaemia",
+      "target_label": "ClinicalFinding",
+      "document_id": "ICMR_STW_post-partum-haemorrhage-pph_b78eb23f",
+      "guideline_title": "Post partum haemorrhage(PPH)",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_post-partum-haemorrhage-pph_b78eb23f",
+        "guideline_title": "Post partum haemorrhage(PPH)",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "anemia, heart disease"
+      },
+      "source_text": "anemia, heart disease"
+    },
+    {
+      "id": "6889575b8d50d73d154108e40f831d319446df9ff6e257d995d4b3d5385aa0a0",
+      "type": "HAS_FINDING",
+      "source_id": "disease:icd-11-ja43",
+      "source_label": "Disease",
+      "target_id": "clinicalfinding:anaemia",
+      "target_label": "ClinicalFinding",
+      "document_id": "ICMR_STW_post-partum-haemorrhage-pph_b78eb23f",
+      "guideline_title": "Post partum haemorrhage(PPH)",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_post-partum-haemorrhage-pph_b78eb23f",
+        "guideline_title": "Post partum haemorrhage(PPH)",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "anemia, heart disease"
+      },
+      "source_text": "anemia, heart disease"
+    },
+    {
+      "id": "d65a47a7f3640540c50a15952ae4d3a2e3391192142eef0238767524504a1614",
+      "type": "SUPPORTED_BY",
+      "source_id": "disease:anemia",
+      "source_label": "Disease",
+      "target_id": "clinicalchunk:87839be6a690e3969f92407c",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_post-partum-haemorrhage-pph_b78eb23f",
+      "guideline_title": "Post partum haemorrhage(PPH)",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_post-partum-haemorrhage-pph_b78eb23f",
+        "guideline_title": "Post partum haemorrhage(PPH)",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "anemia, heart disease"
+      },
+      "source_text": "anemia, heart disease"
+    },
+    {
+      "id": "82756a2729f1bf30aef4f009b1c5c43980b6a29e118ac17c126d850bcefbe6b4",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:87839be6a690e3969f92407c",
+      "source_label": "ClinicalChunk",
+      "target_id": "disease:anemia",
+      "target_label": "Disease",
+      "document_id": "ICMR_STW_post-partum-haemorrhage-pph_b78eb23f",
+      "guideline_title": "Post partum haemorrhage(PPH)",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_post-partum-haemorrhage-pph_b78eb23f",
+        "guideline_title": "Post partum haemorrhage(PPH)",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "anemia, heart disease"
+      },
+      "source_text": "anemia, heart disease"
+    },
+    {
+      "id": "3a1a3579b6911b91dcee1f9b1741f557127990a7608e3c066f9008455c8492af",
+      "type": "SUPPORTED_BY",
+      "source_id": "disease:asthma",
+      "source_label": "Disease",
+      "target_id": "clinicalchunk:ffd82aa7b0c0e2bb41d66227",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_post-partum-haemorrhage-pph_b78eb23f",
+      "guideline_title": "Post partum haemorrhage(PPH)",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_post-partum-haemorrhage-pph_b78eb23f",
+        "guideline_title": "Post partum haemorrhage(PPH)",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Contraindicated in asthma"
+      },
+      "source_text": "Contraindicated in asthma"
+    },
+    {
+      "id": "f142ef1b04819f94a0a6351f191a75d37dd9412a5234b06a55ede4d069fd5161",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:ffd82aa7b0c0e2bb41d66227",
+      "source_label": "ClinicalChunk",
+      "target_id": "disease:asthma",
+      "target_label": "Disease",
+      "document_id": "ICMR_STW_post-partum-haemorrhage-pph_b78eb23f",
+      "guideline_title": "Post partum haemorrhage(PPH)",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_post-partum-haemorrhage-pph_b78eb23f",
+        "guideline_title": "Post partum haemorrhage(PPH)",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Contraindicated in asthma"
+      },
+      "source_text": "Contraindicated in asthma"
+    },
+    {
+      "id": "f04d6a6bdf6de9bcd8d29905434ed1958152043f5b43be841ccd6331242dd2c0",
+      "type": "SUPPORTED_BY",
+      "source_id": "medication:misoprostol",
+      "source_label": "Medication",
+      "target_id": "clinicalchunk:ffd82aa7b0c0e2bb41d66227",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_post-partum-haemorrhage-pph_b78eb23f",
+      "guideline_title": "Post partum haemorrhage(PPH)",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_post-partum-haemorrhage-pph_b78eb23f",
+        "guideline_title": "Post partum haemorrhage(PPH)",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Tab Misoprostol (PGE1) 800 μg"
+      },
+      "source_text": "Tab Misoprostol (PGE1) 800 μg"
+    },
+    {
+      "id": "97a0612d7e55280d115948e4c949105fee1e501c9ee21c3290935f2ce9811494",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:ffd82aa7b0c0e2bb41d66227",
+      "source_label": "ClinicalChunk",
+      "target_id": "medication:misoprostol",
+      "target_label": "Medication",
+      "document_id": "ICMR_STW_post-partum-haemorrhage-pph_b78eb23f",
+      "guideline_title": "Post partum haemorrhage(PPH)",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_post-partum-haemorrhage-pph_b78eb23f",
+        "guideline_title": "Post partum haemorrhage(PPH)",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Tab Misoprostol (PGE1) 800 μg"
+      },
+      "source_text": "Tab Misoprostol (PGE1) 800 μg"
+    },
+    {
+      "id": "5356a1a3cc337591a2cc78f540e949d0c50516d88e43f30a281677ff262e61e6",
+      "type": "SUPPORTED_BY",
+      "source_id": "treatment:blood-transfusion",
+      "source_label": "Treatment",
+      "target_id": "clinicalchunk:ffd82aa7b0c0e2bb41d66227",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_post-partum-haemorrhage-pph_b78eb23f",
+      "guideline_title": "Post partum haemorrhage(PPH)",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_post-partum-haemorrhage-pph_b78eb23f",
+        "guideline_title": "Post partum haemorrhage(PPH)",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Timely Referral to a higher centre must be considered if facilities for blood transfusion or exploration and surgical intervention are not available."
+      },
+      "source_text": "Timely Referral to a higher centre must be considered if facilities for blood transfusion or exploration and surgical intervention are not available."
+    },
+    {
+      "id": "92a4da7b4c5120e7ab00cb8f8b7593a9a2ced6d0856f512112fb1a3eb6452c39",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:ffd82aa7b0c0e2bb41d66227",
+      "source_label": "ClinicalChunk",
+      "target_id": "treatment:blood-transfusion",
+      "target_label": "Treatment",
+      "document_id": "ICMR_STW_post-partum-haemorrhage-pph_b78eb23f",
+      "guideline_title": "Post partum haemorrhage(PPH)",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_post-partum-haemorrhage-pph_b78eb23f",
+        "guideline_title": "Post partum haemorrhage(PPH)",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Timely Referral to a higher centre must be considered if facilities for blood transfusion or exploration and surgical intervention are not available."
+      },
+      "source_text": "Timely Referral to a higher centre must be considered if facilities for blood transfusion or exploration and surgical intervention are not available."
+    },
+    {
+      "id": "04a4109ef27b557f4f4121e162a44f39dbfdc0a9285d90e35ee69f7f58b703fb",
+      "type": "SUPPORTED_BY",
+      "source_id": "treatment:surgical-intervention",
+      "source_label": "Treatment",
+      "target_id": "clinicalchunk:ffd82aa7b0c0e2bb41d66227",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_post-partum-haemorrhage-pph_b78eb23f",
+      "guideline_title": "Post partum haemorrhage(PPH)",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_post-partum-haemorrhage-pph_b78eb23f",
+        "guideline_title": "Post partum haemorrhage(PPH)",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Timely Referral to a higher centre must be considered if facilities for blood transfusion or exploration and surgical intervention are not available."
+      },
+      "source_text": "Timely Referral to a higher centre must be considered if facilities for blood transfusion or exploration and surgical intervention are not available."
+    },
+    {
+      "id": "8481946f71650bb43457965e1febcfbe897bf5cd2e0e13e2deb5d1d66c73515f",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:ffd82aa7b0c0e2bb41d66227",
+      "source_label": "ClinicalChunk",
+      "target_id": "treatment:surgical-intervention",
+      "target_label": "Treatment",
+      "document_id": "ICMR_STW_post-partum-haemorrhage-pph_b78eb23f",
+      "guideline_title": "Post partum haemorrhage(PPH)",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_post-partum-haemorrhage-pph_b78eb23f",
+        "guideline_title": "Post partum haemorrhage(PPH)",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Timely Referral to a higher centre must be considered if facilities for blood transfusion or exploration and surgical intervention are not available."
+      },
+      "source_text": "Timely Referral to a higher centre must be considered if facilities for blood transfusion or exploration and surgical intervention are not available."
+    },
+    {
+      "id": "fd98d35d7770eea060142c389f04b43e864e10e53208cb1fc0132a0f2c026f7d",
+      "type": "SUPPORTED_BY",
+      "source_id": "clinicalfinding:shock",
+      "source_label": "ClinicalFinding",
+      "target_id": "clinicalchunk:ffd82aa7b0c0e2bb41d66227",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_post-partum-haemorrhage-pph_b78eb23f",
+      "guideline_title": "Post partum haemorrhage(PPH)",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_post-partum-haemorrhage-pph_b78eb23f",
+        "guideline_title": "Post partum haemorrhage(PPH)",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Non- pneumatic anti-shock garment (NASG) should be used during transport if available"
+      },
+      "source_text": "Non- pneumatic anti-shock garment (NASG) should be used during transport if available"
+    },
+    {
+      "id": "1f210ead2a77e0c13b1f6d5928550a38c55906ad27e1a540ab66e419c5f335b7",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:ffd82aa7b0c0e2bb41d66227",
+      "source_label": "ClinicalChunk",
+      "target_id": "clinicalfinding:shock",
+      "target_label": "ClinicalFinding",
+      "document_id": "ICMR_STW_post-partum-haemorrhage-pph_b78eb23f",
+      "guideline_title": "Post partum haemorrhage(PPH)",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_post-partum-haemorrhage-pph_b78eb23f",
+        "guideline_title": "Post partum haemorrhage(PPH)",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Non- pneumatic anti-shock garment (NASG) should be used during transport if available"
+      },
+      "source_text": "Non- pneumatic anti-shock garment (NASG) should be used during transport if available"
+    },
+    {
+      "id": "584c45acef1966383d2e8b2c214d59b9277d39184bb20308fc5ba9df7d2795b8",
+      "type": "HAS_FINDING",
+      "source_id": "disease:icd-11-ja43",
+      "source_label": "Disease",
+      "target_id": "clinicalfinding:shock",
+      "target_label": "ClinicalFinding",
+      "document_id": "ICMR_STW_post-partum-haemorrhage-pph_b78eb23f",
+      "guideline_title": "Post partum haemorrhage(PPH)",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_post-partum-haemorrhage-pph_b78eb23f",
+        "guideline_title": "Post partum haemorrhage(PPH)",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Non- pneumatic anti-shock garment (NASG) should be used during transport if available"
+      },
+      "source_text": "Non- pneumatic anti-shock garment (NASG) should be used during transport if available"
+    },
+    {
+      "id": "122244d6c27d31a68af70480177b69a617880678d1086ece24b8971201656d9b",
+      "type": "SUPPORTED_BY",
+      "source_id": "medication:tranexamic-acid",
+      "source_label": "Medication",
+      "target_id": "clinicalchunk:27d082243272c2116eccf2a6",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_post-partum-haemorrhage-pph_b78eb23f",
+      "guideline_title": "Post partum haemorrhage(PPH)",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_post-partum-haemorrhage-pph_b78eb23f",
+        "guideline_title": "Post partum haemorrhage(PPH)",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Tranexamic Acid (1g slow IV) is routinely"
+      },
+      "source_text": "Tranexamic Acid (1g slow IV) is routinely"
+    },
+    {
+      "id": "462c45905f198cdc59b84baadf60b8fe1c69c8c62d413711352ea4ddec7da3ee",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:27d082243272c2116eccf2a6",
+      "source_label": "ClinicalChunk",
+      "target_id": "medication:tranexamic-acid",
+      "target_label": "Medication",
+      "document_id": "ICMR_STW_post-partum-haemorrhage-pph_b78eb23f",
+      "guideline_title": "Post partum haemorrhage(PPH)",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_post-partum-haemorrhage-pph_b78eb23f",
+        "guideline_title": "Post partum haemorrhage(PPH)",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Tranexamic Acid (1g slow IV) is routinely"
+      },
+      "source_text": "Tranexamic Acid (1g slow IV) is routinely"
+    },
+    {
+      "id": "7313315ef76a8198b1a59de10968e72d773c6d7f474fb42e7c10957487bcc2fa",
+      "type": "SUPPORTED_BY",
+      "source_id": "diagnostictest:pulse-oximetry",
+      "source_label": "DiagnosticTest",
+      "target_id": "clinicalchunk:27d082243272c2116eccf2a6",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_post-partum-haemorrhage-pph_b78eb23f",
+      "guideline_title": "Post partum haemorrhage(PPH)",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_post-partum-haemorrhage-pph_b78eb23f",
+        "guideline_title": "Post partum haemorrhage(PPH)",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "SpO2 < 95%"
+      },
+      "source_text": "SpO2 < 95%"
+    },
+    {
+      "id": "c7bddcf932c186203370aba0fd0cc60dc1d4013df9f6e85ab08af662f001f2ad",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:27d082243272c2116eccf2a6",
+      "source_label": "ClinicalChunk",
+      "target_id": "diagnostictest:pulse-oximetry",
+      "target_label": "DiagnosticTest",
+      "document_id": "ICMR_STW_post-partum-haemorrhage-pph_b78eb23f",
+      "guideline_title": "Post partum haemorrhage(PPH)",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_post-partum-haemorrhage-pph_b78eb23f",
+        "guideline_title": "Post partum haemorrhage(PPH)",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "SpO2 < 95%"
+      },
+      "source_text": "SpO2 < 95%"
+    },
+    {
+      "id": "2f468374ff7a99a2b10fecdb6eca7ec9a1d1b02829114f6fd5a2b77e26a036d6",
+      "type": "REQUIRES_TEST",
+      "source_id": "disease:icd-11-ja43",
+      "source_label": "Disease",
+      "target_id": "diagnostictest:pulse-oximetry",
+      "target_label": "DiagnosticTest",
+      "document_id": "ICMR_STW_post-partum-haemorrhage-pph_b78eb23f",
+      "guideline_title": "Post partum haemorrhage(PPH)",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_post-partum-haemorrhage-pph_b78eb23f",
+        "guideline_title": "Post partum haemorrhage(PPH)",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "SpO2 < 95%"
+      },
+      "source_text": "SpO2 < 95%"
+    },
+    {
+      "id": "018d1f97be4e6cff3ea0578d7b683b171859639eac69965de07feb979fa4c99b",
+      "type": "SUPPORTED_BY",
+      "source_id": "contraindication:contraindicated-in-hypertension-severe",
+      "source_label": "Contraindication",
+      "target_id": "clinicalchunk:87839be6a690e3969f92407c",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_post-partum-haemorrhage-pph_b78eb23f",
+      "guideline_title": "Post partum haemorrhage(PPH)",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_post-partum-haemorrhage-pph_b78eb23f",
+        "guideline_title": "Post partum haemorrhage(PPH)",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "∙ Contraindicated in hypertension, severe"
+      },
+      "source_text": "∙ Contraindicated in hypertension, severe"
+    },
+    {
+      "id": "96da3c328f0205846185a7c2542dc535f0d032aba4676090846ee49398517387",
+      "type": "CONTRAINDICATED_IN",
+      "source_id": "disease:icd-11-ja43",
+      "source_label": "Disease",
+      "target_id": "contraindication:contraindicated-in-hypertension-severe",
+      "target_label": "Contraindication",
+      "document_id": "ICMR_STW_post-partum-haemorrhage-pph_b78eb23f",
+      "guideline_title": "Post partum haemorrhage(PPH)",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_post-partum-haemorrhage-pph_b78eb23f",
+        "guideline_title": "Post partum haemorrhage(PPH)",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "∙ Contraindicated in hypertension, severe"
+      },
+      "source_text": "∙ Contraindicated in hypertension, severe"
+    },
+    {
+      "id": "6ba77902e2878830b05f06e07036955c36163d4dd38d90dab9fee49f9433a945",
+      "type": "SUPPORTED_BY",
+      "source_id": "contraindication:contraindicated-in-asthma",
+      "source_label": "Contraindication",
+      "target_id": "clinicalchunk:ffd82aa7b0c0e2bb41d66227",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_post-partum-haemorrhage-pph_b78eb23f",
+      "guideline_title": "Post partum haemorrhage(PPH)",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_post-partum-haemorrhage-pph_b78eb23f",
+        "guideline_title": "Post partum haemorrhage(PPH)",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Contraindicated in asthma"
+      },
+      "source_text": "Contraindicated in asthma"
+    },
+    {
+      "id": "daa5bcd68e0645fbdcb53b0be8423f2e64b2f8cd899605f0af66385d8a42458c",
+      "type": "CONTRAINDICATED_IN",
+      "source_id": "disease:icd-11-ja43",
+      "source_label": "Disease",
+      "target_id": "contraindication:contraindicated-in-asthma",
+      "target_label": "Contraindication",
+      "document_id": "ICMR_STW_post-partum-haemorrhage-pph_b78eb23f",
+      "guideline_title": "Post partum haemorrhage(PPH)",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_post-partum-haemorrhage-pph_b78eb23f",
+        "guideline_title": "Post partum haemorrhage(PPH)",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Contraindicated in asthma"
+      },
+      "source_text": "Contraindicated in asthma"
+    },
+    {
+      "id": "e535c62e84cbdf02286e40e548b391cc9a6b1ced475fbdd82212521733ed8492",
+      "type": "SUPPORTED_BY",
+      "source_id": "referralcriteria:timely-referral-to-a-higher-centre-must-be-considered-if-facilities-for-blood-transfusion-or-exploration-and-surgical-intervention-are-not-available",
+      "source_label": "ReferralCriteria",
+      "target_id": "clinicalchunk:ffd82aa7b0c0e2bb41d66227",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_post-partum-haemorrhage-pph_b78eb23f",
+      "guideline_title": "Post partum haemorrhage(PPH)",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_post-partum-haemorrhage-pph_b78eb23f",
+        "guideline_title": "Post partum haemorrhage(PPH)",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Timely Referral to a higher centre must be considered if facilities for blood transfusion or exploration and surgical intervention are not available."
+      },
+      "source_text": "Timely Referral to a higher centre must be considered if facilities for blood transfusion or exploration and surgical intervention are not available."
+    },
+    {
+      "id": "d09f3fcc4751b8ec1ab19cc623b30bf80722662f1cb43e1b076d8c3e488ad60e",
+      "type": "REFER_IF",
+      "source_id": "disease:icd-11-ja43",
+      "source_label": "Disease",
+      "target_id": "referralcriteria:timely-referral-to-a-higher-centre-must-be-considered-if-facilities-for-blood-transfusion-or-exploration-and-surgical-intervention-are-not-available",
+      "target_label": "ReferralCriteria",
+      "document_id": "ICMR_STW_post-partum-haemorrhage-pph_b78eb23f",
+      "guideline_title": "Post partum haemorrhage(PPH)",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_post-partum-haemorrhage-pph_b78eb23f",
+        "guideline_title": "Post partum haemorrhage(PPH)",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Timely Referral to a higher centre must be considered if facilities for blood transfusion or exploration and surgical intervention are not available."
+      },
+      "source_text": "Timely Referral to a higher centre must be considered if facilities for blood transfusion or exploration and surgical intervention are not available."
+    }
+  ]
+}

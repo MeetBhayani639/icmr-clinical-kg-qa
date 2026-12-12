@@ -1,0 +1,3888 @@
+{
+  "document_id": "ICMR_STW_neuro-infections_b55aa462",
+  "guideline_title": "Neuro-infections",
+  "source_checksum": "e68e49918d96aa3e6397fdf6d7ade65feee86a67f87b6172a86090d45bb0e3c0",
+  "extraction_method": "rule_nlp_extracted",
+  "node_count": 55,
+  "relationship_count": 115,
+  "nodes": [
+    {
+      "id": "guideline:neuro-infections",
+      "label": "Guideline",
+      "name": "Neuro-infections",
+      "document_id": "ICMR_STW_neuro-infections_b55aa462",
+      "guideline_title": "Neuro-infections",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_neuro-infections_b55aa462",
+          "guideline_title": "Neuro-infections",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Neuro-infections"
+        }
+      ],
+      "properties": {
+        "source_url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1725952343_neurology_neuroinfections.pdf",
+        "original_filename": "ICMR_STW_neuro-infections_b55aa462.pdf",
+        "specialty": "Neurology"
+      }
+    },
+    {
+      "id": "organization:indian-council-of-medical-research",
+      "label": "Organization",
+      "name": "Indian Council of Medical Research",
+      "document_id": "ICMR_STW_neuro-infections_b55aa462",
+      "guideline_title": "Neuro-infections",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_neuro-infections_b55aa462",
+          "guideline_title": "Neuro-infections",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "© Indian Council of Medical Research and Department of Health Research, Ministry of Health & Family Welfare, Government of India."
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "organization:department-of-health-research",
+      "label": "Organization",
+      "name": "Department of Health Research",
+      "document_id": "ICMR_STW_neuro-infections_b55aa462",
+      "guideline_title": "Neuro-infections",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_neuro-infections_b55aa462",
+          "guideline_title": "Neuro-infections",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Department of Health Research"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "disease:neuroinfections",
+      "label": "Disease",
+      "name": "NEUROINFECTIONS",
+      "document_id": "ICMR_STW_neuro-infections_b55aa462",
+      "guideline_title": "Neuro-infections",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_neuro-infections_b55aa462",
+          "guideline_title": "Neuro-infections",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "NEUROINFECTIONS"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "workflow:neuroinfections",
+      "label": "Workflow",
+      "name": "NEUROINFECTIONS",
+      "document_id": "ICMR_STW_neuro-infections_b55aa462",
+      "guideline_title": "Neuro-infections",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_neuro-infections_b55aa462",
+          "guideline_title": "Neuro-infections",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "NEUROINFECTIONS"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "specialty:infectious-diseases",
+      "label": "Specialty",
+      "name": "Infectious Diseases",
+      "document_id": "ICMR_STW_neuro-infections_b55aa462",
+      "guideline_title": "Neuro-infections",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_neuro-infections_b55aa462",
+          "guideline_title": "Neuro-infections",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "NEUROINFECTIONS"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "section:neuroinfections-diagnosis",
+      "label": "Section",
+      "name": "NEUROINFECTIONS — Diagnosis",
+      "document_id": "ICMR_STW_neuro-infections_b55aa462",
+      "guideline_title": "Neuro-infections",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_neuro-infections_b55aa462",
+          "guideline_title": "Neuro-infections",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "DIAGNOSIS"
+        }
+      ],
+      "properties": {
+        "section_type": "Diagnosis"
+      }
+    },
+    {
+      "id": "section:neuroinfections-symptoms",
+      "label": "Section",
+      "name": "NEUROINFECTIONS — Symptoms",
+      "document_id": "ICMR_STW_neuro-infections_b55aa462",
+      "guideline_title": "Neuro-infections",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_neuro-infections_b55aa462",
+          "guideline_title": "Neuro-infections",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "SYMPTOMS"
+        }
+      ],
+      "properties": {
+        "section_type": "Symptoms"
+      }
+    },
+    {
+      "id": "section:neuroinfections-complications",
+      "label": "Section",
+      "name": "NEUROINFECTIONS — Complications",
+      "document_id": "ICMR_STW_neuro-infections_b55aa462",
+      "guideline_title": "Neuro-infections",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_neuro-infections_b55aa462",
+          "guideline_title": "Neuro-infections",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "COMPLICATIONS"
+        }
+      ],
+      "properties": {
+        "section_type": "Complications"
+      }
+    },
+    {
+      "id": "section:neuroinfections-referral-criteria",
+      "label": "Section",
+      "name": "NEUROINFECTIONS — Referral Criteria",
+      "document_id": "ICMR_STW_neuro-infections_b55aa462",
+      "guideline_title": "Neuro-infections",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_neuro-infections_b55aa462",
+          "guideline_title": "Neuro-infections",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "REFERRAL"
+        }
+      ],
+      "properties": {
+        "section_type": "Referral Criteria"
+      }
+    },
+    {
+      "id": "clinicalchunk:01809bbdb0bcc8751f7e8c1d",
+      "label": "ClinicalChunk",
+      "name": "Intoxications-drugs/toxins AT TERTIARY CARE HOSPITALS-SELECTED DISTRICT HOSPITALS/MEDICAL COLLEGES • Neuroimaging-MRI/CT with contrast to rule out abscess/herniations. If abscess-emergency neurosurgical consultation for favour of aspiration –open/stereotactic • Blood cultures-aerobic/anaerobic • CSF analysis-biocehmistry/cytology/gram staining/culture-bacterial , AFB and fungal/viral PCR/TB-PCR/fungal antigen KEEP A HIGH THRESHOLD FOR INVASIVE PROCEDURES Standard Treatment Workflow (STW) for the Management of NEUROINFECTIONS Acute onset-hours to days DIFFERENTIAL DIAGNOSIS With/ without fever/ headache/vomiting/seizures SYMPTOMS Alteration in sensorium Vascular-ischemic/hemorrhagic stroke Infections viral/bacterial/fungal/protozoal meningoencephalits/brain abscess Metabolic encephalopathies AT SECONDARY CARE LEVEL( TALUK, DISTRICT) HEADQUARTERS HOSPITAL AT PRIMARY CARE LEVEL ESSENTIAL • S",
+      "document_id": "ICMR_STW_neuro-infections_b55aa462",
+      "guideline_title": "Neuro-infections",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_neuro-infections_b55aa462",
+          "guideline_title": "Neuro-infections",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Intoxications-drugs/toxins AT TERTIARY CARE HOSPITALS-SELECTED DISTRICT HOSPITALS/MEDICAL COLLEGES • Neuroimaging-MRI/CT with contrast to rule out abscess/herniations. If abscess-emergency neurosurgical consultation for favour of aspiration –open/stereotactic • Blood cultures-aerobic/anaerobic • CSF analysis-biocehmistry/cytology/gram staining/culture-bacterial , AFB and fungal/viral PCR/TB-PCR/fungal antigen KEEP A HIGH THRESHOLD FOR INVASIVE PROCEDURES Standard Treatment Workﬂow (STW) for the "
+        }
+      ],
+      "properties": {
+        "text": "Intoxications-drugs/toxins AT TERTIARY CARE HOSPITALS-SELECTED DISTRICT HOSPITALS/MEDICAL COLLEGES • Neuroimaging-MRI/CT with contrast to rule out abscess/herniations. If abscess-emergency neurosurgical consultation for favour of aspiration –open/stereotactic • Blood cultures-aerobic/anaerobic • CSF analysis-biocehmistry/cytology/gram staining/culture-bacterial , AFB and fungal/viral PCR/TB-PCR/fungal antigen KEEP A HIGH THRESHOLD FOR INVASIVE PROCEDURES Standard Treatment Workﬂow (STW) for the Management of NEUROINFECTIONS Acute onset-hours to days DIFFERENTIAL DIAGNOSIS With/ without fever/ headache/vomiting/seizures SYMPTOMS Alteration in sensorium Vascular-ischemic/hemorrhagic stroke Infections viral/bacterial/fungal/protozoal meningoencephalits/brain abscess Metabolic encephalopathies AT SECONDARY CARE LEVEL( TALUK, DISTRICT) HEADQUARTERS HOSPITAL AT PRIMARY CARE LEVEL ESSENTIAL • S",
+        "status": "extracted"
+      }
+    },
+    {
+      "id": "clinicalchunk:65f3eb4ec52041f17b4b6cb7",
+      "label": "ClinicalChunk",
+      "name": "tomach wash • Inj Mannitol • Inj Steroids When IV access not available-intra nasal or buccal Midazolam 0.2 mg/kg /intra rectal Diazepam 0.3-0.4 mg/kg Urgent referral to higher centres with intensive care facilities If seizing- IV/IM Lorazepam 0.1 mg/kg followed by loading with Phenytoin 20 mg/kg weight at a rate of 50 mg/minute Correct hypoglycemia (blood sugar 50 mg/dl) with IV 100ml of 25% dextrose solution Establish IV access-urgent blood for hemogram/sugar/electrolytes/malaria testing-peripheral smear/rapid antigen detection Rule out circulatory shock, ongoing convulsions and hyperthermia/hyperpyrexia(core temperature > 40.5°C or hypothermia(< 36.5°C) Check Airway/Breathing/Circulation Empirical antibiotic (within 30 minutes of arrival) • If suspecting pyogenic meningitis-Inj Ceftriaxone 2 g+ Inj Vancomycin 500 mg+ Inj Ampicillin 2 g if older than 50 years or immunocompromised+ Inj D",
+      "document_id": "ICMR_STW_neuro-infections_b55aa462",
+      "guideline_title": "Neuro-infections",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_neuro-infections_b55aa462",
+          "guideline_title": "Neuro-infections",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "tomach wash • Inj Mannitol • Inj Steroids When IV access not available-intra nasal or buccal Midazolam 0.2 mg/kg /intra rectal Diazepam 0.3-0.4 mg/kg Urgent referral to higher centres with intensive care facilities If seizing- IV/IM Lorazepam 0.1 mg/kg followed by loading with Phenytoin 20 mg/kg weight at a rate of 50 mg/minute Correct hypoglycemia (blood sugar 50 mg/dl) with IV 100ml of 25% dextrose solution Establish IV access-urgent blood for hemogram/sugar/electrolytes/malaria testing-periph"
+        }
+      ],
+      "properties": {
+        "text": "tomach wash • Inj Mannitol • Inj Steroids When IV access not available-intra nasal or buccal Midazolam 0.2 mg/kg /intra rectal Diazepam 0.3-0.4 mg/kg Urgent referral to higher centres with intensive care facilities If seizing- IV/IM Lorazepam 0.1 mg/kg followed by loading with Phenytoin 20 mg/kg weight at a rate of 50 mg/minute Correct hypoglycemia (blood sugar 50 mg/dl) with IV 100ml of 25% dextrose solution Establish IV access-urgent blood for hemogram/sugar/electrolytes/malaria testing-peripheral smear/rapid antigen detection Rule out circulatory shock, ongoing convulsions and hyperthermia/hyperpyrexia(core temperature > 40.5°C or hypothermia(< 36.5°C) Check Airway/Breathing/Circulation Empirical antibiotic (within 30 minutes of arrival) • If suspecting pyogenic meningitis-Inj Ceftriaxone 2 g+ Inj Vancomycin 500 mg+ Inj Ampicillin 2 g if older than 50 years or immunocompromised+ Inj D",
+        "status": "extracted"
+      }
+    },
+    {
+      "id": "clinicalchunk:5bb50fe37af50080a408272f",
+      "label": "ClinicalChunk",
+      "name": "examethasone 8 mg IV • Continue empirical treatment till culture yields causative organism,then tailor treatment as per sensitivity reports for 10-14 days. • Steroids to be stopped after 48 hours,unless any other compelling indications-adrenal insufficiency/TBM Viral-Herpes simplex/Zoster • Inj Acyclovir 500 mg IV 8 hourly for 10 days Cerebral malaria Inj Artesunate 2.4 mg/kg IM or IV 3 doses 12 hours apart and then OD / Inj Quinine 20 mg/kg IV stat followed by 10mg/kg TDS till patient can take orally,then oral Artesunate+Pyrimethamine /Sulphadoxine for 3 days OR oral Quinine 10 mg/kg TDS for total 7 days + Doxycycline 3 mg/kg OD for 7 days. *If uncomplicated-back referral to Secondary care centre for completing treatment regimen/monitoring. Seizures/postictal state DIFFERENTIAL DIAGNOSIS COMPLICATIONS Raised ICP ICD-10-G03.9 Altered sensorium/seizures /focal deficits/hemodyna mic instabil",
+      "document_id": "ICMR_STW_neuro-infections_b55aa462",
+      "guideline_title": "Neuro-infections",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_neuro-infections_b55aa462",
+          "guideline_title": "Neuro-infections",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "examethasone 8 mg IV • Continue empirical treatment till culture yields causative organism,then tailor treatment as per sensitivity reports for 10-14 days. • Steroids to be stopped after 48 hours,unless any other compelling indications-adrenal insufﬁciency/TBM Viral-Herpes simplex/Zoster • Inj Acyclovir 500 mg IV 8 hourly for 10 days Cerebral malaria Inj Artesunate 2.4 mg/kg IM or IV 3 doses 12 hours apart and then OD / Inj Quinine 20 mg/kg IV stat followed by 10mg/kg TDS till patient can take o"
+        }
+      ],
+      "properties": {
+        "text": "examethasone 8 mg IV • Continue empirical treatment till culture yields causative organism,then tailor treatment as per sensitivity reports for 10-14 days. • Steroids to be stopped after 48 hours,unless any other compelling indications-adrenal insufﬁciency/TBM Viral-Herpes simplex/Zoster • Inj Acyclovir 500 mg IV 8 hourly for 10 days Cerebral malaria Inj Artesunate 2.4 mg/kg IM or IV 3 doses 12 hours apart and then OD / Inj Quinine 20 mg/kg IV stat followed by 10mg/kg TDS till patient can take orally,then oral Artesunate+Pyrimethamine /Sulphadoxine for 3 days OR oral Quinine 10 mg/kg TDS for total 7 days + Doxycycline 3 mg/kg OD for 7 days. *If uncomplicated-back referral to Secondary care centre for completing treatment regimen/monitoring. Seizures/postictal state DIFFERENTIAL DIAGNOSIS COMPLICATIONS Raised ICP ICD-10-G03.9 Altered sensorium/seizures /focal deﬁcits/hemodyna mic instabil",
+        "status": "extracted"
+      }
+    },
+    {
+      "id": "clinicalchunk:52191759439d9a82b4cc22fa",
+      "label": "ClinicalChunk",
+      "name": "ity –where imaging and ICU management are required. NOT RECOMMENDED CRITERIA FOR REFERRAL SIADH Vasculitis Hydrocephalus Afebrile,hemodynamically stable,seizure free >48 hours Diagnosis and treatment plan made and initiated. Continuation of treatment with monitoring can be ensured for the prescribed duration. CRITERIA FOR DISCHARGE ESSENTIAL Emergency CT/referral to centre with 24 hour CT facilities Start treatment for cerebral malaria-first dose of IV Artesunate 2.4 mg/kg OR Quinine 20 mg/kg bolus Stomach wash/activated charcoal administration-if history or suspicion of drug overdose/ non corrosive poison intake Inj Thiamine 100 mg IV Establish and maintain airway: Intubate if GCS<8, impaired airway reflexes, abnormal respiratory pattern, signs of raised ICP, oxygen saturation <92% despite high flow oxygen, and fluid refractory shock In addition to all the steps given above : DESIRABLE • Ne",
+      "document_id": "ICMR_STW_neuro-infections_b55aa462",
+      "guideline_title": "Neuro-infections",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_neuro-infections_b55aa462",
+          "guideline_title": "Neuro-infections",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "ity –where imaging and ICU management are required. NOT RECOMMENDED CRITERIA FOR REFERRAL SIADH Vasculitis Hydrocephalus Afebrile,hemodynamically stable,seizure free >48 hours Diagnosis and treatment plan made and initiated. Continuation of treatment with monitoring can be ensured for the prescribed duration. CRITERIA FOR DISCHARGE ESSENTIAL Emergency CT/referral to centre with 24 hour CT facilities Start treatment for cerebral malaria-ﬁrst dose of IV Artesunate 2.4 mg/kg OR Quinine 20 mg/kg bol"
+        }
+      ],
+      "properties": {
+        "text": "ity –where imaging and ICU management are required. NOT RECOMMENDED CRITERIA FOR REFERRAL SIADH Vasculitis Hydrocephalus Afebrile,hemodynamically stable,seizure free >48 hours Diagnosis and treatment plan made and initiated. Continuation of treatment with monitoring can be ensured for the prescribed duration. CRITERIA FOR DISCHARGE ESSENTIAL Emergency CT/referral to centre with 24 hour CT facilities Start treatment for cerebral malaria-ﬁrst dose of IV Artesunate 2.4 mg/kg OR Quinine 20 mg/kg bolus Stomach wash/activated charcoal administration-if history or suspicion of drug overdose/ non corrosive poison intake Inj Thiamine 100 mg IV Establish and maintain airway: Intubate if GCS<8, impaired airway reﬂexes, abnormal respiratory pattern, signs of raised ICP, oxygen saturation <92% despite high ﬂow oxygen, and ﬂuid refractory shock In addition to all the steps given above : DESIRABLE • Ne",
+        "status": "extracted"
+      }
+    },
+    {
+      "id": "clinicalchunk:28dde10059bbd4da19f4a457",
+      "label": "ClinicalChunk",
+      "name": "uroimaging-CT with contrast -to rule out hemorrhage/infarcts/focal edema or lesions • Blood cultures aerobic/anaerobic • First dose of empirical treatment of pyogenic meningitis-Inj Ceftriaxone 2 g + Inj Vancomycin 500 mg. Add Inj Ampicillin 2 g if older than 50 years / immunocompromised along with Inj Dexamethasone 8 mg • Fundus examination,CSF study to rule out meningoencephalitis-if imaging rules out any mass lesions/herniations. • Urgent referral to higher centres with Intensive care facilities CRITERIA FOR REFERRAL • Altered sensorium/seizures/focal deficits/hemodynamic instability –where imaging and ICU management are required. • If no definite diagnosis achieved after preliminary investigations Department of Health Research Ministry of Health and Family Welfare, Government of India October/ 2019 This STW has been prepared by national experts of India with feasibility considerations",
+      "document_id": "ICMR_STW_neuro-infections_b55aa462",
+      "guideline_title": "Neuro-infections",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_neuro-infections_b55aa462",
+          "guideline_title": "Neuro-infections",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "uroimaging-CT with contrast -to rule out hemorrhage/infarcts/focal edema or lesions • Blood cultures aerobic/anaerobic • First dose of empirical treatment of pyogenic meningitis-Inj Ceftriaxone 2 g + Inj Vancomycin 500 mg. Add Inj Ampicillin 2 g if older than 50 years / immunocompromised along with Inj Dexamethasone 8 mg • Fundus examination,CSF study to rule out meningoencephalitis-if imaging rules out any mass lesions/herniations. • Urgent referral to higher centres with Intensive care facilit"
+        }
+      ],
+      "properties": {
+        "text": "uroimaging-CT with contrast -to rule out hemorrhage/infarcts/focal edema or lesions • Blood cultures aerobic/anaerobic • First dose of empirical treatment of pyogenic meningitis-Inj Ceftriaxone 2 g + Inj Vancomycin 500 mg. Add Inj Ampicillin 2 g if older than 50 years / immunocompromised along with Inj Dexamethasone 8 mg • Fundus examination,CSF study to rule out meningoencephalitis-if imaging rules out any mass lesions/herniations. • Urgent referral to higher centres with Intensive care facilities CRITERIA FOR REFERRAL • Altered sensorium/seizures/focal deﬁcits/hemodynamic instability –where imaging and ICU management are required. • If no deﬁnite diagnosis achieved after preliminary investigations Department of Health Research Ministry of Health and Family Welfare, Government of India October/ 2019 This STW has been prepared by national experts of India with feasibility considerations",
+        "status": "extracted"
+      }
+    },
+    {
+      "id": "clinicalchunk:be347ff20b57dc089701c435",
+      "label": "ClinicalChunk",
+      "name": "for various levels of healthcare system in the country. These broad guidelines are advisory, and are based on expert opinions and available scientific evidence. There may be variations in the management of an individual patient based on his/her specific condition, as decided by the treating physician. There will be no indemnity for direct or indirect consequences. Kindly visit our web portal (stw.icmr.org.in) for more information. © Indian Council of Medical Research and Department of Health Research, Ministry of Health & Family Welfare, Government of India. stw.icmr.org.in",
+      "document_id": "ICMR_STW_neuro-infections_b55aa462",
+      "guideline_title": "Neuro-infections",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_neuro-infections_b55aa462",
+          "guideline_title": "Neuro-infections",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "for various levels of healthcare system in the country. These broad guidelines are advisory, and are based on expert opinions and available scientiﬁc evidence. There may be variations in the management of an individual patient based on his/her speciﬁc condition, as decided by the treating physician. There will be no indemnity for direct or indirect consequences. Kindly visit our web portal (stw.icmr.org.in) for more information. © Indian Council of Medical Research and Department of Health Resea"
+        }
+      ],
+      "properties": {
+        "text": "for various levels of healthcare system in the country. These broad guidelines are advisory, and are based on expert opinions and available scientiﬁc evidence. There may be variations in the management of an individual patient based on his/her speciﬁc condition, as decided by the treating physician. There will be no indemnity for direct or indirect consequences. Kindly visit our web portal (stw.icmr.org.in) for more information. © Indian Council of Medical Research and Department of Health Research, Ministry of Health & Family Welfare, Government of India. stw.icmr.org.in",
+        "status": "extracted"
+      }
+    },
+    {
+      "id": "diagnostictest:computed-tomography",
+      "label": "DiagnosticTest",
+      "name": "computed tomography",
+      "document_id": "ICMR_STW_neuro-infections_b55aa462",
+      "guideline_title": "Neuro-infections",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_neuro-infections_b55aa462",
+          "guideline_title": "Neuro-infections",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Neuroimaging-MRI/CT with contrast to rule out abscess/herniations."
+        },
+        {
+          "document_id": "ICMR_STW_neuro-infections_b55aa462",
+          "guideline_title": "Neuro-infections",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Emergency CT/referral to centre with 24 hour CT facilities"
+        },
+        {
+          "document_id": "ICMR_STW_neuro-infections_b55aa462",
+          "guideline_title": "Neuro-infections",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Neuroimaging-CT with contrast -to rule out"
+        },
+        {
+          "document_id": "ICMR_STW_neuro-infections_b55aa462",
+          "guideline_title": "Neuro-infections",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "c i ESSENTIAL In addition to all the steps given above : • Neu . Establish and maintain airway: Intubate if GCS<8, impaired airway reflexes, abnormal hem respiratory pattern, signs of raised ICP, oxygen saturation <92% despite high flow oxygen, • Blo and fluid refractory shock • Firs me Inj Thiamine 100 mg IV 500 w Add Stomach wash/activated charcoal administration-if history or suspicion of drug overdose/ im t non corrosive poison intake Dex • Fun Start treatment for cerebral malaria-first dose"
+        },
+        {
+          "document_id": "ICMR_STW_neuro-infections_b55aa462",
+          "guideline_title": "Neuro-infections",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "• Neuroimaging-MRI/CT with contrast to rule out abscess/herniations. If abscess-emergency neurosurgical consultation for favour of aspiration –open/stereotactic • Blood cultures-aerobic/anaerobic • CSF analysis-biocehmistry/cytology/gram staining/culture-bacterial , AFB and fungal/viral PCR/TB-PCR/fungal antigen Empirical antibiotic (within 30 minutes of arrival) Viral-Herpes Cerebral malaria • If suspecting pyogenic meningitis-Inj Ceftriaxone 2 g+ Inj simplex/Zoster Inj Artesunate 2.4 mg/kg IM "
+        },
+        {
+          "document_id": "ICMR_STW_neuro-infections_b55aa462",
+          "guideline_title": "Neuro-infections",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "t • Fundus examination,CSF study to rule out Start treatment for cerebral malaria-first dose of IV Artesunate 2.4 mg/kg OR meningoencephalitis-if imaging rules out any Quinine 20 mg/kg bolus mass lesions/herniations. • Urgent referral to higher centres with Intensive Emergency CT/referral to centre with 24 hour CT facilities care facilities"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "diagnostictest:magnetic-resonance-imaging",
+      "label": "DiagnosticTest",
+      "name": "magnetic resonance imaging",
+      "document_id": "ICMR_STW_neuro-infections_b55aa462",
+      "guideline_title": "Neuro-infections",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_neuro-infections_b55aa462",
+          "guideline_title": "Neuro-infections",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Neuroimaging-MRI/CT with contrast to rule out abscess/herniations."
+        },
+        {
+          "document_id": "ICMR_STW_neuro-infections_b55aa462",
+          "guideline_title": "Neuro-infections",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "• Neuroimaging-MRI/CT with contrast to rule out abscess/herniations. If abscess-emergency neurosurgical consultation for favour of aspiration –open/stereotactic • Blood cultures-aerobic/anaerobic • CSF analysis-biocehmistry/cytology/gram staining/culture-bacterial , AFB and fungal/viral PCR/TB-PCR/fungal antigen Empirical antibiotic (within 30 minutes of arrival) Viral-Herpes Cerebral malaria • If suspecting pyogenic meningitis-Inj Ceftriaxone 2 g+ Inj simplex/Zoster Inj Artesunate 2.4 mg/kg IM "
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "symptom:fever",
+      "label": "Symptom",
+      "name": "fever",
+      "document_id": "ICMR_STW_neuro-infections_b55aa462",
+      "guideline_title": "Neuro-infections",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_neuro-infections_b55aa462",
+          "guideline_title": "Neuro-infections",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "With/ without fever/"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "symptom:headache",
+      "label": "Symptom",
+      "name": "headache",
+      "document_id": "ICMR_STW_neuro-infections_b55aa462",
+      "guideline_title": "Neuro-infections",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_neuro-infections_b55aa462",
+          "guideline_title": "Neuro-infections",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "headache/vomiting/seizures"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "symptom:vomiting",
+      "label": "Symptom",
+      "name": "vomiting",
+      "document_id": "ICMR_STW_neuro-infections_b55aa462",
+      "guideline_title": "Neuro-infections",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_neuro-infections_b55aa462",
+          "guideline_title": "Neuro-infections",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "headache/vomiting/seizures"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "disease:stroke",
+      "label": "Disease",
+      "name": "stroke",
+      "document_id": "ICMR_STW_neuro-infections_b55aa462",
+      "guideline_title": "Neuro-infections",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_neuro-infections_b55aa462",
+          "guideline_title": "Neuro-infections",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "stroke"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "medication:diazepam",
+      "label": "Medication",
+      "name": "diazepam",
+      "document_id": "ICMR_STW_neuro-infections_b55aa462",
+      "guideline_title": "Neuro-infections",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_neuro-infections_b55aa462",
+          "guideline_title": "Neuro-infections",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "When IV access not available-intra nasal or buccal Midazolam 0.2 mg/kg /intra rectal Diazepam 0.3-0.4 mg/kg"
+        },
+        {
+          "document_id": "ICMR_STW_neuro-infections_b55aa462",
+          "guideline_title": "Neuro-infections",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "i . ESSENTIAL g Check Airway/Breathing/Circulation r Rule out circulatory shock, ongoing convulsions and hyperthermia/hyperpyrexia(core temperature > 40.5°C or hypothermia(< 36.5°C) Establish IV access-urgent blood for hemogram/sugar/electrolytes/malaria testing-peripheral smear/rapid o antigen detection . Correct hypoglycemia (blood sugar 50 mg/dl) with IV 100ml of 25% dextrose solution r If seizing- IV/IM Lorazepam 0.1 mg/kg followed by loading with Phenytoin 20 mg/kg weight at a rate of 50 mg"
+        }
+      ],
+      "properties": {
+        "dosage_mentions": [
+          "0.2 mg/kg",
+          "0.4 mg/kg",
+          "50 mg/d",
+          "100ml",
+          "0.1 mg/kg",
+          "20 mg/kg",
+          "50 mg"
+        ]
+      }
+    },
+    {
+      "id": "medication:phenytoin",
+      "label": "Medication",
+      "name": "phenytoin",
+      "document_id": "ICMR_STW_neuro-infections_b55aa462",
+      "guideline_title": "Neuro-infections",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_neuro-infections_b55aa462",
+          "guideline_title": "Neuro-infections",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "If seizing- IV/IM Lorazepam 0.1 mg/kg followed by loading with Phenytoin 20 mg/kg weight at a rate of"
+        },
+        {
+          "document_id": "ICMR_STW_neuro-infections_b55aa462",
+          "guideline_title": "Neuro-infections",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "i . ESSENTIAL g Check Airway/Breathing/Circulation r Rule out circulatory shock, ongoing convulsions and hyperthermia/hyperpyrexia(core temperature > 40.5°C or hypothermia(< 36.5°C) Establish IV access-urgent blood for hemogram/sugar/electrolytes/malaria testing-peripheral smear/rapid o antigen detection . Correct hypoglycemia (blood sugar 50 mg/dl) with IV 100ml of 25% dextrose solution r If seizing- IV/IM Lorazepam 0.1 mg/kg followed by loading with Phenytoin 20 mg/kg weight at a rate of 50 mg"
+        }
+      ],
+      "properties": {
+        "dosage_mentions": [
+          "0.1 mg/kg",
+          "20 mg/kg",
+          "50 mg/d",
+          "100ml",
+          "50 mg",
+          "0.2 mg/kg",
+          "0.4 mg/kg"
+        ]
+      }
+    },
+    {
+      "id": "medication:lorazepam",
+      "label": "Medication",
+      "name": "lorazepam",
+      "document_id": "ICMR_STW_neuro-infections_b55aa462",
+      "guideline_title": "Neuro-infections",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_neuro-infections_b55aa462",
+          "guideline_title": "Neuro-infections",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "If seizing- IV/IM Lorazepam 0.1 mg/kg followed by loading with Phenytoin 20 mg/kg weight at a rate of"
+        },
+        {
+          "document_id": "ICMR_STW_neuro-infections_b55aa462",
+          "guideline_title": "Neuro-infections",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "i . ESSENTIAL g Check Airway/Breathing/Circulation r Rule out circulatory shock, ongoing convulsions and hyperthermia/hyperpyrexia(core temperature > 40.5°C or hypothermia(< 36.5°C) Establish IV access-urgent blood for hemogram/sugar/electrolytes/malaria testing-peripheral smear/rapid o antigen detection . Correct hypoglycemia (blood sugar 50 mg/dl) with IV 100ml of 25% dextrose solution r If seizing- IV/IM Lorazepam 0.1 mg/kg followed by loading with Phenytoin 20 mg/kg weight at a rate of 50 mg"
+        }
+      ],
+      "properties": {
+        "dosage_mentions": [
+          "0.1 mg/kg",
+          "20 mg/kg",
+          "50 mg/d",
+          "100ml",
+          "50 mg",
+          "0.2 mg/kg",
+          "0.4 mg/kg"
+        ]
+      }
+    },
+    {
+      "id": "diagnostictest:blood-glucose",
+      "label": "DiagnosticTest",
+      "name": "blood glucose",
+      "document_id": "ICMR_STW_neuro-infections_b55aa462",
+      "guideline_title": "Neuro-infections",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_neuro-infections_b55aa462",
+          "guideline_title": "Neuro-infections",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Correct hypoglycemia (blood sugar 50 mg/dl) with IV 100ml of 25% dextrose solution"
+        },
+        {
+          "document_id": "ICMR_STW_neuro-infections_b55aa462",
+          "guideline_title": "Neuro-infections",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "i . ESSENTIAL g Check Airway/Breathing/Circulation r Rule out circulatory shock, ongoing convulsions and hyperthermia/hyperpyrexia(core temperature > 40.5°C or hypothermia(< 36.5°C) Establish IV access-urgent blood for hemogram/sugar/electrolytes/malaria testing-peripheral smear/rapid o antigen detection . Correct hypoglycemia (blood sugar 50 mg/dl) with IV 100ml of 25% dextrose solution r If seizing- IV/IM Lorazepam 0.1 mg/kg followed by loading with Phenytoin 20 mg/kg weight at a rate of 50 mg"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "disease:malaria",
+      "label": "Disease",
+      "name": "malaria",
+      "document_id": "ICMR_STW_neuro-infections_b55aa462",
+      "guideline_title": "Neuro-infections",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_neuro-infections_b55aa462",
+          "guideline_title": "Neuro-infections",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Establish IV access-urgent blood for hemogram/sugar/electrolytes/malaria testing-peripheral smear/rapid"
+        },
+        {
+          "document_id": "ICMR_STW_neuro-infections_b55aa462",
+          "guideline_title": "Neuro-infections",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Cerebral malaria"
+        },
+        {
+          "document_id": "ICMR_STW_neuro-infections_b55aa462",
+          "guideline_title": "Neuro-infections",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Start treatment for cerebral malaria-first dose of IV Artesunate 2.4 mg/kg OR"
+        },
+        {
+          "document_id": "ICMR_STW_neuro-infections_b55aa462",
+          "guideline_title": "Neuro-infections",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "i . ESSENTIAL g Check Airway/Breathing/Circulation r Rule out circulatory shock, ongoing convulsions and hyperthermia/hyperpyrexia(core temperature > 40.5°C or hypothermia(< 36.5°C) Establish IV access-urgent blood for hemogram/sugar/electrolytes/malaria testing-peripheral smear/rapid o antigen detection . Correct hypoglycemia (blood sugar 50 mg/dl) with IV 100ml of 25% dextrose solution r If seizing- IV/IM Lorazepam 0.1 mg/kg followed by loading with Phenytoin 20 mg/kg weight at a rate of 50 mg"
+        },
+        {
+          "document_id": "ICMR_STW_neuro-infections_b55aa462",
+          "guideline_title": "Neuro-infections",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "c i ESSENTIAL In addition to all the steps given above : • Neu . Establish and maintain airway: Intubate if GCS<8, impaired airway reflexes, abnormal hem respiratory pattern, signs of raised ICP, oxygen saturation <92% despite high flow oxygen, • Blo and fluid refractory shock • Firs me Inj Thiamine 100 mg IV 500 w Add Stomach wash/activated charcoal administration-if history or suspicion of drug overdose/ im t non corrosive poison intake Dex • Fun Start treatment for cerebral malaria-first dose"
+        },
+        {
+          "document_id": "ICMR_STW_neuro-infections_b55aa462",
+          "guideline_title": "Neuro-infections",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "• Neuroimaging-MRI/CT with contrast to rule out abscess/herniations. If abscess-emergency neurosurgical consultation for favour of aspiration –open/stereotactic • Blood cultures-aerobic/anaerobic • CSF analysis-biocehmistry/cytology/gram staining/culture-bacterial , AFB and fungal/viral PCR/TB-PCR/fungal antigen Empirical antibiotic (within 30 minutes of arrival) Viral-Herpes Cerebral malaria • If suspecting pyogenic meningitis-Inj Ceftriaxone 2 g+ Inj simplex/Zoster Inj Artesunate 2.4 mg/kg IM "
+        },
+        {
+          "document_id": "ICMR_STW_neuro-infections_b55aa462",
+          "guideline_title": "Neuro-infections",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": ". w Stomach wash/activated charcoal administration-if history or suspicion of drug overdose/ t non corrosive poison intake Start treatment for cerebral malaria-first dose of IV Artesunate 2.4 mg/kg OR Quinine 20 mg/kg bolus"
+        },
+        {
+          "document_id": "ICMR_STW_neuro-infections_b55aa462",
+          "guideline_title": "Neuro-infections",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "t • Fundus examination,CSF study to rule out Start treatment for cerebral malaria-first dose of IV Artesunate 2.4 mg/kg OR meningoencephalitis-if imaging rules out any Quinine 20 mg/kg bolus mass lesions/herniations. • Urgent referral to higher centres with Intensive Emergency CT/referral to centre with 24 hour CT facilities care facilities"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "clinicalfinding:shock",
+      "label": "ClinicalFinding",
+      "name": "shock",
+      "document_id": "ICMR_STW_neuro-infections_b55aa462",
+      "guideline_title": "Neuro-infections",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_neuro-infections_b55aa462",
+          "guideline_title": "Neuro-infections",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Rule out circulatory shock, ongoing convulsions and hyperthermia/hyperpyrexia(core temperature > 40.5°C"
+        },
+        {
+          "document_id": "ICMR_STW_neuro-infections_b55aa462",
+          "guideline_title": "Neuro-infections",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "and fluid refractory shock"
+        },
+        {
+          "document_id": "ICMR_STW_neuro-infections_b55aa462",
+          "guideline_title": "Neuro-infections",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "i . ESSENTIAL g Check Airway/Breathing/Circulation r Rule out circulatory shock, ongoing convulsions and hyperthermia/hyperpyrexia(core temperature > 40.5°C or hypothermia(< 36.5°C) Establish IV access-urgent blood for hemogram/sugar/electrolytes/malaria testing-peripheral smear/rapid o antigen detection . Correct hypoglycemia (blood sugar 50 mg/dl) with IV 100ml of 25% dextrose solution r If seizing- IV/IM Lorazepam 0.1 mg/kg followed by loading with Phenytoin 20 mg/kg weight at a rate of 50 mg"
+        },
+        {
+          "document_id": "ICMR_STW_neuro-infections_b55aa462",
+          "guideline_title": "Neuro-infections",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "c i ESSENTIAL In addition to all the steps given above : • Neu . Establish and maintain airway: Intubate if GCS<8, impaired airway reflexes, abnormal hem respiratory pattern, signs of raised ICP, oxygen saturation <92% despite high flow oxygen, • Blo and fluid refractory shock • Firs me Inj Thiamine 100 mg IV 500 w Add Stomach wash/activated charcoal administration-if history or suspicion of drug overdose/ im t non corrosive poison intake Dex • Fun Start treatment for cerebral malaria-first dose"
+        },
+        {
+          "document_id": "ICMR_STW_neuro-infections_b55aa462",
+          "guideline_title": "Neuro-infections",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "c i ESSENTIAL In addition to all the steps given above : Establish and maintain airway: Intubate if GCS<8, impaired airway reflexes, abnormal respiratory pattern, signs of raised ICP, oxygen saturation <92% despite high flow oxygen, and fluid refractory shock Inj Thiamine 100 mg IV"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "medication:ceftriaxone",
+      "label": "Medication",
+      "name": "ceftriaxone",
+      "document_id": "ICMR_STW_neuro-infections_b55aa462",
+      "guideline_title": "Neuro-infections",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_neuro-infections_b55aa462",
+          "guideline_title": "Neuro-infections",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "If suspecting pyogenic meningitis-Inj Ceftriaxone 2 g+ Inj"
+        },
+        {
+          "document_id": "ICMR_STW_neuro-infections_b55aa462",
+          "guideline_title": "Neuro-infections",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "meningitis-Inj Ceftriaxone 2 g + Inj Vancomycin"
+        },
+        {
+          "document_id": "ICMR_STW_neuro-infections_b55aa462",
+          "guideline_title": "Neuro-infections",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "c i ESSENTIAL In addition to all the steps given above : • Neu . Establish and maintain airway: Intubate if GCS<8, impaired airway reflexes, abnormal hem respiratory pattern, signs of raised ICP, oxygen saturation <92% despite high flow oxygen, • Blo and fluid refractory shock • Firs me Inj Thiamine 100 mg IV 500 w Add Stomach wash/activated charcoal administration-if history or suspicion of drug overdose/ im t non corrosive poison intake Dex • Fun Start treatment for cerebral malaria-first dose"
+        },
+        {
+          "document_id": "ICMR_STW_neuro-infections_b55aa462",
+          "guideline_title": "Neuro-infections",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "• Neuroimaging-MRI/CT with contrast to rule out abscess/herniations. If abscess-emergency neurosurgical consultation for favour of aspiration –open/stereotactic • Blood cultures-aerobic/anaerobic • CSF analysis-biocehmistry/cytology/gram staining/culture-bacterial , AFB and fungal/viral PCR/TB-PCR/fungal antigen Empirical antibiotic (within 30 minutes of arrival) Viral-Herpes Cerebral malaria • If suspecting pyogenic meningitis-Inj Ceftriaxone 2 g+ Inj simplex/Zoster Inj Artesunate 2.4 mg/kg IM "
+        }
+      ],
+      "properties": {
+        "dosage_mentions": [
+          "2 g",
+          "100 mg",
+          "2.4 mg/kg",
+          "20 mg/kg",
+          "8 mg",
+          "500 mg",
+          "10mg/kg",
+          "10 mg/kg TDS",
+          "3 mg/kg OD"
+        ]
+      }
+    },
+    {
+      "id": "disease:meningitis",
+      "label": "Disease",
+      "name": "meningitis",
+      "document_id": "ICMR_STW_neuro-infections_b55aa462",
+      "guideline_title": "Neuro-infections",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_neuro-infections_b55aa462",
+          "guideline_title": "Neuro-infections",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "If suspecting pyogenic meningitis-Inj Ceftriaxone 2 g+ Inj"
+        },
+        {
+          "document_id": "ICMR_STW_neuro-infections_b55aa462",
+          "guideline_title": "Neuro-infections",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "meningitis-Inj Ceftriaxone 2 g + Inj Vancomycin"
+        },
+        {
+          "document_id": "ICMR_STW_neuro-infections_b55aa462",
+          "guideline_title": "Neuro-infections",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "• Neuroimaging-MRI/CT with contrast to rule out abscess/herniations. If abscess-emergency neurosurgical consultation for favour of aspiration –open/stereotactic • Blood cultures-aerobic/anaerobic • CSF analysis-biocehmistry/cytology/gram staining/culture-bacterial , AFB and fungal/viral PCR/TB-PCR/fungal antigen Empirical antibiotic (within 30 minutes of arrival) Viral-Herpes Cerebral malaria • If suspecting pyogenic meningitis-Inj Ceftriaxone 2 g+ Inj simplex/Zoster Inj Artesunate 2.4 mg/kg IM "
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "medication:ampicillin",
+      "label": "Medication",
+      "name": "ampicillin",
+      "document_id": "ICMR_STW_neuro-infections_b55aa462",
+      "guideline_title": "Neuro-infections",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_neuro-infections_b55aa462",
+          "guideline_title": "Neuro-infections",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Vancomycin 500 mg+ Inj Ampicillin 2 g if older than 50 years or"
+        },
+        {
+          "document_id": "ICMR_STW_neuro-infections_b55aa462",
+          "guideline_title": "Neuro-infections",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Add Inj Ampicillin 2 g if older than 50 years /"
+        },
+        {
+          "document_id": "ICMR_STW_neuro-infections_b55aa462",
+          "guideline_title": "Neuro-infections",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "c i ESSENTIAL In addition to all the steps given above : • Neu . Establish and maintain airway: Intubate if GCS<8, impaired airway reflexes, abnormal hem respiratory pattern, signs of raised ICP, oxygen saturation <92% despite high flow oxygen, • Blo and fluid refractory shock • Firs me Inj Thiamine 100 mg IV 500 w Add Stomach wash/activated charcoal administration-if history or suspicion of drug overdose/ im t non corrosive poison intake Dex • Fun Start treatment for cerebral malaria-first dose"
+        },
+        {
+          "document_id": "ICMR_STW_neuro-infections_b55aa462",
+          "guideline_title": "Neuro-infections",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "• Neuroimaging-MRI/CT with contrast to rule out abscess/herniations. If abscess-emergency neurosurgical consultation for favour of aspiration –open/stereotactic • Blood cultures-aerobic/anaerobic • CSF analysis-biocehmistry/cytology/gram staining/culture-bacterial , AFB and fungal/viral PCR/TB-PCR/fungal antigen Empirical antibiotic (within 30 minutes of arrival) Viral-Herpes Cerebral malaria • If suspecting pyogenic meningitis-Inj Ceftriaxone 2 g+ Inj simplex/Zoster Inj Artesunate 2.4 mg/kg IM "
+        },
+        {
+          "document_id": "ICMR_STW_neuro-infections_b55aa462",
+          "guideline_title": "Neuro-infections",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Add Inj Ampicillin 2 g if older than 50 years / immunocompromised along with Inj Dexamethasone 8 mg"
+        }
+      ],
+      "properties": {
+        "dosage_mentions": [
+          "500 mg",
+          "2 g",
+          "100 mg",
+          "2.4 mg/kg",
+          "20 mg/kg",
+          "8 mg",
+          "10mg/kg",
+          "10 mg/kg TDS",
+          "3 mg/kg OD"
+        ]
+      }
+    },
+    {
+      "id": "medication:vancomycin",
+      "label": "Medication",
+      "name": "vancomycin",
+      "document_id": "ICMR_STW_neuro-infections_b55aa462",
+      "guideline_title": "Neuro-infections",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_neuro-infections_b55aa462",
+          "guideline_title": "Neuro-infections",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Vancomycin 500 mg+ Inj Ampicillin 2 g if older than 50 years or"
+        },
+        {
+          "document_id": "ICMR_STW_neuro-infections_b55aa462",
+          "guideline_title": "Neuro-infections",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "meningitis-Inj Ceftriaxone 2 g + Inj Vancomycin"
+        },
+        {
+          "document_id": "ICMR_STW_neuro-infections_b55aa462",
+          "guideline_title": "Neuro-infections",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "c i ESSENTIAL In addition to all the steps given above : • Neu . Establish and maintain airway: Intubate if GCS<8, impaired airway reflexes, abnormal hem respiratory pattern, signs of raised ICP, oxygen saturation <92% despite high flow oxygen, • Blo and fluid refractory shock • Firs me Inj Thiamine 100 mg IV 500 w Add Stomach wash/activated charcoal administration-if history or suspicion of drug overdose/ im t non corrosive poison intake Dex • Fun Start treatment for cerebral malaria-first dose"
+        },
+        {
+          "document_id": "ICMR_STW_neuro-infections_b55aa462",
+          "guideline_title": "Neuro-infections",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "• Neuroimaging-MRI/CT with contrast to rule out abscess/herniations. If abscess-emergency neurosurgical consultation for favour of aspiration –open/stereotactic • Blood cultures-aerobic/anaerobic • CSF analysis-biocehmistry/cytology/gram staining/culture-bacterial , AFB and fungal/viral PCR/TB-PCR/fungal antigen Empirical antibiotic (within 30 minutes of arrival) Viral-Herpes Cerebral malaria • If suspecting pyogenic meningitis-Inj Ceftriaxone 2 g+ Inj simplex/Zoster Inj Artesunate 2.4 mg/kg IM "
+        }
+      ],
+      "properties": {
+        "dosage_mentions": [
+          "500 mg",
+          "2 g",
+          "100 mg",
+          "2.4 mg/kg",
+          "20 mg/kg",
+          "8 mg",
+          "10mg/kg",
+          "10 mg/kg TDS",
+          "3 mg/kg OD"
+        ]
+      }
+    },
+    {
+      "id": "medication:dexamethasone",
+      "label": "Medication",
+      "name": "dexamethasone",
+      "document_id": "ICMR_STW_neuro-infections_b55aa462",
+      "guideline_title": "Neuro-infections",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_neuro-infections_b55aa462",
+          "guideline_title": "Neuro-infections",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "immunocompromised+ Inj Dexamethasone 8 mg IV"
+        },
+        {
+          "document_id": "ICMR_STW_neuro-infections_b55aa462",
+          "guideline_title": "Neuro-infections",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Dexamethasone 8 mg"
+        },
+        {
+          "document_id": "ICMR_STW_neuro-infections_b55aa462",
+          "guideline_title": "Neuro-infections",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "• Neuroimaging-MRI/CT with contrast to rule out abscess/herniations. If abscess-emergency neurosurgical consultation for favour of aspiration –open/stereotactic • Blood cultures-aerobic/anaerobic • CSF analysis-biocehmistry/cytology/gram staining/culture-bacterial , AFB and fungal/viral PCR/TB-PCR/fungal antigen Empirical antibiotic (within 30 minutes of arrival) Viral-Herpes Cerebral malaria • If suspecting pyogenic meningitis-Inj Ceftriaxone 2 g+ Inj simplex/Zoster Inj Artesunate 2.4 mg/kg IM "
+        },
+        {
+          "document_id": "ICMR_STW_neuro-infections_b55aa462",
+          "guideline_title": "Neuro-infections",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Add Inj Ampicillin 2 g if older than 50 years / immunocompromised along with Inj Dexamethasone 8 mg"
+        }
+      ],
+      "properties": {
+        "dosage_mentions": [
+          "8 mg",
+          "2 g",
+          "2.4 mg/kg",
+          "500 mg",
+          "20 mg/kg",
+          "10mg/kg",
+          "10 mg/kg TDS",
+          "3 mg/kg OD"
+        ]
+      }
+    },
+    {
+      "id": "medication:acyclovir",
+      "label": "Medication",
+      "name": "acyclovir",
+      "document_id": "ICMR_STW_neuro-infections_b55aa462",
+      "guideline_title": "Neuro-infections",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_neuro-infections_b55aa462",
+          "guideline_title": "Neuro-infections",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Inj Acyclovir"
+        },
+        {
+          "document_id": "ICMR_STW_neuro-infections_b55aa462",
+          "guideline_title": "Neuro-infections",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "• Neuroimaging-MRI/CT with contrast to rule out abscess/herniations. If abscess-emergency neurosurgical consultation for favour of aspiration –open/stereotactic • Blood cultures-aerobic/anaerobic • CSF analysis-biocehmistry/cytology/gram staining/culture-bacterial , AFB and fungal/viral PCR/TB-PCR/fungal antigen Empirical antibiotic (within 30 minutes of arrival) Viral-Herpes Cerebral malaria • If suspecting pyogenic meningitis-Inj Ceftriaxone 2 g+ Inj simplex/Zoster Inj Artesunate 2.4 mg/kg IM "
+        }
+      ],
+      "properties": {
+        "dosage_mentions": [
+          "2 g",
+          "2.4 mg/kg",
+          "500 mg",
+          "8 mg",
+          "20 mg/kg",
+          "10mg/kg",
+          "10 mg/kg TDS",
+          "3 mg/kg OD"
+        ]
+      }
+    },
+    {
+      "id": "medication:artesunate",
+      "label": "Medication",
+      "name": "artesunate",
+      "document_id": "ICMR_STW_neuro-infections_b55aa462",
+      "guideline_title": "Neuro-infections",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_neuro-infections_b55aa462",
+          "guideline_title": "Neuro-infections",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Inj Artesunate 2.4 mg/kg IM or IV 3 doses"
+        },
+        {
+          "document_id": "ICMR_STW_neuro-infections_b55aa462",
+          "guideline_title": "Neuro-infections",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "oral Artesunate+Pyrimethamine /Sulphadoxine for"
+        },
+        {
+          "document_id": "ICMR_STW_neuro-infections_b55aa462",
+          "guideline_title": "Neuro-infections",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Start treatment for cerebral malaria-first dose of IV Artesunate 2.4 mg/kg OR"
+        },
+        {
+          "document_id": "ICMR_STW_neuro-infections_b55aa462",
+          "guideline_title": "Neuro-infections",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "c i ESSENTIAL In addition to all the steps given above : • Neu . Establish and maintain airway: Intubate if GCS<8, impaired airway reflexes, abnormal hem respiratory pattern, signs of raised ICP, oxygen saturation <92% despite high flow oxygen, • Blo and fluid refractory shock • Firs me Inj Thiamine 100 mg IV 500 w Add Stomach wash/activated charcoal administration-if history or suspicion of drug overdose/ im t non corrosive poison intake Dex • Fun Start treatment for cerebral malaria-first dose"
+        },
+        {
+          "document_id": "ICMR_STW_neuro-infections_b55aa462",
+          "guideline_title": "Neuro-infections",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "• Neuroimaging-MRI/CT with contrast to rule out abscess/herniations. If abscess-emergency neurosurgical consultation for favour of aspiration –open/stereotactic • Blood cultures-aerobic/anaerobic • CSF analysis-biocehmistry/cytology/gram staining/culture-bacterial , AFB and fungal/viral PCR/TB-PCR/fungal antigen Empirical antibiotic (within 30 minutes of arrival) Viral-Herpes Cerebral malaria • If suspecting pyogenic meningitis-Inj Ceftriaxone 2 g+ Inj simplex/Zoster Inj Artesunate 2.4 mg/kg IM "
+        },
+        {
+          "document_id": "ICMR_STW_neuro-infections_b55aa462",
+          "guideline_title": "Neuro-infections",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": ". w Stomach wash/activated charcoal administration-if history or suspicion of drug overdose/ t non corrosive poison intake Start treatment for cerebral malaria-first dose of IV Artesunate 2.4 mg/kg OR Quinine 20 mg/kg bolus"
+        },
+        {
+          "document_id": "ICMR_STW_neuro-infections_b55aa462",
+          "guideline_title": "Neuro-infections",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "t • Fundus examination,CSF study to rule out Start treatment for cerebral malaria-first dose of IV Artesunate 2.4 mg/kg OR meningoencephalitis-if imaging rules out any Quinine 20 mg/kg bolus mass lesions/herniations. • Urgent referral to higher centres with Intensive Emergency CT/referral to centre with 24 hour CT facilities care facilities"
+        }
+      ],
+      "properties": {
+        "dosage_mentions": [
+          "2.4 mg/kg",
+          "100 mg",
+          "20 mg/kg",
+          "2 g",
+          "8 mg",
+          "500 mg",
+          "10mg/kg",
+          "10 mg/kg TDS",
+          "3 mg/kg OD"
+        ]
+      }
+    },
+    {
+      "id": "medication:quinine",
+      "label": "Medication",
+      "name": "quinine",
+      "document_id": "ICMR_STW_neuro-infections_b55aa462",
+      "guideline_title": "Neuro-infections",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_neuro-infections_b55aa462",
+          "guideline_title": "Neuro-infections",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Inj Quinine 20 mg/kg IV stat followed by 10mg/kg"
+        },
+        {
+          "document_id": "ICMR_STW_neuro-infections_b55aa462",
+          "guideline_title": "Neuro-infections",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "3 days OR oral Quinine 10 mg/kg TDS for total 7"
+        },
+        {
+          "document_id": "ICMR_STW_neuro-infections_b55aa462",
+          "guideline_title": "Neuro-infections",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Quinine 20 mg/kg bolus"
+        },
+        {
+          "document_id": "ICMR_STW_neuro-infections_b55aa462",
+          "guideline_title": "Neuro-infections",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "c i ESSENTIAL In addition to all the steps given above : • Neu . Establish and maintain airway: Intubate if GCS<8, impaired airway reflexes, abnormal hem respiratory pattern, signs of raised ICP, oxygen saturation <92% despite high flow oxygen, • Blo and fluid refractory shock • Firs me Inj Thiamine 100 mg IV 500 w Add Stomach wash/activated charcoal administration-if history or suspicion of drug overdose/ im t non corrosive poison intake Dex • Fun Start treatment for cerebral malaria-first dose"
+        },
+        {
+          "document_id": "ICMR_STW_neuro-infections_b55aa462",
+          "guideline_title": "Neuro-infections",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "• Neuroimaging-MRI/CT with contrast to rule out abscess/herniations. If abscess-emergency neurosurgical consultation for favour of aspiration –open/stereotactic • Blood cultures-aerobic/anaerobic • CSF analysis-biocehmistry/cytology/gram staining/culture-bacterial , AFB and fungal/viral PCR/TB-PCR/fungal antigen Empirical antibiotic (within 30 minutes of arrival) Viral-Herpes Cerebral malaria • If suspecting pyogenic meningitis-Inj Ceftriaxone 2 g+ Inj simplex/Zoster Inj Artesunate 2.4 mg/kg IM "
+        },
+        {
+          "document_id": "ICMR_STW_neuro-infections_b55aa462",
+          "guideline_title": "Neuro-infections",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": ". w Stomach wash/activated charcoal administration-if history or suspicion of drug overdose/ t non corrosive poison intake Start treatment for cerebral malaria-first dose of IV Artesunate 2.4 mg/kg OR Quinine 20 mg/kg bolus"
+        },
+        {
+          "document_id": "ICMR_STW_neuro-infections_b55aa462",
+          "guideline_title": "Neuro-infections",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "t • Fundus examination,CSF study to rule out Start treatment for cerebral malaria-first dose of IV Artesunate 2.4 mg/kg OR meningoencephalitis-if imaging rules out any Quinine 20 mg/kg bolus mass lesions/herniations. • Urgent referral to higher centres with Intensive Emergency CT/referral to centre with 24 hour CT facilities care facilities"
+        }
+      ],
+      "properties": {
+        "dosage_mentions": [
+          "20 mg/kg",
+          "10mg/kg",
+          "10 mg/kg TDS",
+          "100 mg",
+          "2.4 mg/kg",
+          "2 g",
+          "8 mg",
+          "500 mg",
+          "3 mg/kg OD"
+        ]
+      }
+    },
+    {
+      "id": "medication:doxycycline",
+      "label": "Medication",
+      "name": "doxycycline",
+      "document_id": "ICMR_STW_neuro-infections_b55aa462",
+      "guideline_title": "Neuro-infections",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_neuro-infections_b55aa462",
+          "guideline_title": "Neuro-infections",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "days + Doxycycline 3 mg/kg OD for 7 days."
+        },
+        {
+          "document_id": "ICMR_STW_neuro-infections_b55aa462",
+          "guideline_title": "Neuro-infections",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "• Neuroimaging-MRI/CT with contrast to rule out abscess/herniations. If abscess-emergency neurosurgical consultation for favour of aspiration –open/stereotactic • Blood cultures-aerobic/anaerobic • CSF analysis-biocehmistry/cytology/gram staining/culture-bacterial , AFB and fungal/viral PCR/TB-PCR/fungal antigen Empirical antibiotic (within 30 minutes of arrival) Viral-Herpes Cerebral malaria • If suspecting pyogenic meningitis-Inj Ceftriaxone 2 g+ Inj simplex/Zoster Inj Artesunate 2.4 mg/kg IM "
+        }
+      ],
+      "properties": {
+        "dosage_mentions": [
+          "3 mg/kg OD",
+          "2 g",
+          "2.4 mg/kg",
+          "500 mg",
+          "8 mg",
+          "20 mg/kg",
+          "10mg/kg",
+          "10 mg/kg TDS"
+        ]
+      }
+    },
+    {
+      "id": "icd10code:g03-9",
+      "label": "ICD10Code",
+      "name": "G03.9",
+      "document_id": "ICMR_STW_neuro-infections_b55aa462",
+      "guideline_title": "Neuro-infections",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_neuro-infections_b55aa462",
+          "guideline_title": "Neuro-infections",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "ICD-10-G03.9"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "symptom:seizure",
+      "label": "Symptom",
+      "name": "seizure",
+      "document_id": "ICMR_STW_neuro-infections_b55aa462",
+      "guideline_title": "Neuro-infections",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_neuro-infections_b55aa462",
+          "guideline_title": "Neuro-infections",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Afebrile,hemodynamically stable,seizure"
+        },
+        {
+          "document_id": "ICMR_STW_neuro-infections_b55aa462",
+          "guideline_title": "Neuro-infections",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Afebrile,hemodynamically stable,seizure Diagnosis and treatment plan made and Continuation of treatment with monitoring can free >48 hours initiated. be ensured for the prescribed duration."
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "clinicalfinding:oedema",
+      "label": "ClinicalFinding",
+      "name": "oedema",
+      "document_id": "ICMR_STW_neuro-infections_b55aa462",
+      "guideline_title": "Neuro-infections",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_neuro-infections_b55aa462",
+          "guideline_title": "Neuro-infections",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "hemorrhage/infarcts/focal edema or lesions"
+        },
+        {
+          "document_id": "ICMR_STW_neuro-infections_b55aa462",
+          "guideline_title": "Neuro-infections",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "c i ESSENTIAL In addition to all the steps given above : • Neu . Establish and maintain airway: Intubate if GCS<8, impaired airway reflexes, abnormal hem respiratory pattern, signs of raised ICP, oxygen saturation <92% despite high flow oxygen, • Blo and fluid refractory shock • Firs me Inj Thiamine 100 mg IV 500 w Add Stomach wash/activated charcoal administration-if history or suspicion of drug overdose/ im t non corrosive poison intake Dex • Fun Start treatment for cerebral malaria-first dose"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "clinicalfinding:altered-sensorium",
+      "label": "ClinicalFinding",
+      "name": "altered sensorium",
+      "document_id": "ICMR_STW_neuro-infections_b55aa462",
+      "guideline_title": "Neuro-infections",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_neuro-infections_b55aa462",
+          "guideline_title": "Neuro-infections",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Altered sensorium/seizures/focal deficits/hemodynamic instability –where imaging and ICU management are required."
+        },
+        {
+          "document_id": "ICMR_STW_neuro-infections_b55aa462",
+          "guideline_title": "Neuro-infections",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "i . ESSENTIAL g Check Airway/Breathing/Circulation r Rule out circulatory shock, ongoing convulsions and hyperthermia/hyperpyrexia(core temperature > 40.5°C or hypothermia(< 36.5°C) Establish IV access-urgent blood for hemogram/sugar/electrolytes/malaria testing-peripheral smear/rapid o antigen detection . Correct hypoglycemia (blood sugar 50 mg/dl) with IV 100ml of 25% dextrose solution r If seizing- IV/IM Lorazepam 0.1 mg/kg followed by loading with Phenytoin 20 mg/kg weight at a rate of 50 mg"
+        },
+        {
+          "document_id": "ICMR_STW_neuro-infections_b55aa462",
+          "guideline_title": "Neuro-infections",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "s CRITERIA FOR REFERRAL • Altered sensorium/seizures/focal deficits/hemodynamic instability –where imaging and ICU management are required. • If no definite diagnosis achieved after preliminary investigations"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "diagnostictest:n-at-primary-care-level",
+      "label": "DiagnosticTest",
+      "name": "n AT PRIMARY CARE LEVEL",
+      "document_id": "ICMR_STW_neuro-infections_b55aa462",
+      "guideline_title": "Neuro-infections",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_neuro-infections_b55aa462",
+          "guideline_title": "Neuro-infections",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "n AT PRIMARY CARE LEVEL"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "diagnostictest:at-secondary-care-level-taluk-district-headquarters-hospital",
+      "label": "DiagnosticTest",
+      "name": "AT SECONDARY CARE LEVEL( TALUK, DISTRICT) HEADQUARTERS HOSPITAL",
+      "document_id": "ICMR_STW_neuro-infections_b55aa462",
+      "guideline_title": "Neuro-infections",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_neuro-infections_b55aa462",
+          "guideline_title": "Neuro-infections",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "AT SECONDARY CARE LEVEL( TALUK, DISTRICT) HEADQUARTERS HOSPITAL"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "diagnostictest:at-tertiary-care-hospitals-selected-district-hospitals-medical-colleges",
+      "label": "DiagnosticTest",
+      "name": "AT TERTIARY CARE HOSPITALS-SELECTED DISTRICT HOSPITALS/MEDICAL COLLEGES",
+      "document_id": "ICMR_STW_neuro-infections_b55aa462",
+      "guideline_title": "Neuro-infections",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_neuro-infections_b55aa462",
+          "guideline_title": "Neuro-infections",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "AT TERTIARY CARE HOSPITALS-SELECTED DISTRICT HOSPITALS/MEDICAL COLLEGES"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "diagnostictest:complications",
+      "label": "DiagnosticTest",
+      "name": "COMPLICATIONS",
+      "document_id": "ICMR_STW_neuro-infections_b55aa462",
+      "guideline_title": "Neuro-infections",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_neuro-infections_b55aa462",
+          "guideline_title": "Neuro-infections",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "COMPLICATIONS"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "diagnostictest:criteria-for-discharge",
+      "label": "DiagnosticTest",
+      "name": "CRITERIA FOR DISCHARGE",
+      "document_id": "ICMR_STW_neuro-infections_b55aa462",
+      "guideline_title": "Neuro-infections",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_neuro-infections_b55aa462",
+          "guideline_title": "Neuro-infections",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "CRITERIA FOR DISCHARGE"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "diagnostictest:keep-a-high-threshold-for-invasive-procedures",
+      "label": "DiagnosticTest",
+      "name": "KEEP A HIGH THRESHOLD FOR INVASIVE PROCEDURES",
+      "document_id": "ICMR_STW_neuro-infections_b55aa462",
+      "guideline_title": "Neuro-infections",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_neuro-infections_b55aa462",
+          "guideline_title": "Neuro-infections",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "KEEP A HIGH THRESHOLD FOR INVASIVE PROCEDURES"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "referralcriteria:urgent-referral-to-higher-centres-with-intensive-care-facilities",
+      "label": "ReferralCriteria",
+      "name": "Urgent referral to higher centres with intensive care facilities",
+      "document_id": "ICMR_STW_neuro-infections_b55aa462",
+      "guideline_title": "Neuro-infections",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_neuro-infections_b55aa462",
+          "guideline_title": "Neuro-infections",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Urgent referral to higher centres with intensive care facilities"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "referralcriteria:if-uncomplicated-back-referral-to-secondary-care-centre-for-completing-treatment-regimen-monitoring",
+      "label": "ReferralCriteria",
+      "name": "*If uncomplicated-back referral to Secondary care centre for completing treatment regimen/monitoring.",
+      "document_id": "ICMR_STW_neuro-infections_b55aa462",
+      "guideline_title": "Neuro-infections",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_neuro-infections_b55aa462",
+          "guideline_title": "Neuro-infections",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "*If uncomplicated-back referral to Secondary care centre for completing treatment regimen/monitoring."
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "referralcriteria:afebrile-hemodynamically-stable-seizure",
+      "label": "ReferralCriteria",
+      "name": "Afebrile,hemodynamically stable,seizure",
+      "document_id": "ICMR_STW_neuro-infections_b55aa462",
+      "guideline_title": "Neuro-infections",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_neuro-infections_b55aa462",
+          "guideline_title": "Neuro-infections",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Afebrile,hemodynamically stable,seizure"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "referralcriteria:diagnosis-and-treatment-plan-made-and",
+      "label": "ReferralCriteria",
+      "name": "Diagnosis and treatment plan made and",
+      "document_id": "ICMR_STW_neuro-infections_b55aa462",
+      "guideline_title": "Neuro-infections",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_neuro-infections_b55aa462",
+          "guideline_title": "Neuro-infections",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Diagnosis and treatment plan made and"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "referralcriteria:continuation-of-treatment-with-monitoring-can",
+      "label": "ReferralCriteria",
+      "name": "Continuation of treatment with monitoring can",
+      "document_id": "ICMR_STW_neuro-infections_b55aa462",
+      "guideline_title": "Neuro-infections",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_neuro-infections_b55aa462",
+          "guideline_title": "Neuro-infections",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Continuation of treatment with monitoring can"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "referralcriteria:be-ensured-for-the-prescribed-duration",
+      "label": "ReferralCriteria",
+      "name": "be ensured for the prescribed duration.",
+      "document_id": "ICMR_STW_neuro-infections_b55aa462",
+      "guideline_title": "Neuro-infections",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_neuro-infections_b55aa462",
+          "guideline_title": "Neuro-infections",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "be ensured for the prescribed duration."
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "referralcriteria:emergency-ct-referral-to-centre-with-24-hour-ct-facilities",
+      "label": "ReferralCriteria",
+      "name": "Emergency CT/referral to centre with 24 hour CT facilities",
+      "document_id": "ICMR_STW_neuro-infections_b55aa462",
+      "guideline_title": "Neuro-infections",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_neuro-infections_b55aa462",
+          "guideline_title": "Neuro-infections",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Emergency CT/referral to centre with 24 hour CT facilities"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "referralcriteria:urgent-referral-to-higher-centres-with-intensive",
+      "label": "ReferralCriteria",
+      "name": "Urgent referral to higher centres with Intensive",
+      "document_id": "ICMR_STW_neuro-infections_b55aa462",
+      "guideline_title": "Neuro-infections",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_neuro-infections_b55aa462",
+          "guideline_title": "Neuro-infections",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Urgent referral to higher centres with Intensive"
+        }
+      ],
+      "properties": {}
+    }
+  ],
+  "relationships": [
+    {
+      "id": "1ea512860ba9255ce0733b4a3056209c9a4d3200b2858a2d357e02e796f6a5fa",
+      "type": "PUBLISHED_BY",
+      "source_id": "guideline:neuro-infections",
+      "source_label": "Guideline",
+      "target_id": "organization:indian-council-of-medical-research",
+      "target_label": "Organization",
+      "document_id": "ICMR_STW_neuro-infections_b55aa462",
+      "guideline_title": "Neuro-infections",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_neuro-infections_b55aa462",
+        "guideline_title": "Neuro-infections",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "© Indian Council of Medical Research and Department of Health Research, Ministry of Health & Family Welfare, Government of India."
+      },
+      "source_text": "© Indian Council of Medical Research and Department of Health Research, Ministry of Health & Family Welfare, Government of India."
+    },
+    {
+      "id": "9465aca3b103ebcead82e0fa6bfb45ea50135b011aac1d2b0ab2c792e29aa469",
+      "type": "PUBLISHED_BY",
+      "source_id": "guideline:neuro-infections",
+      "source_label": "Guideline",
+      "target_id": "organization:department-of-health-research",
+      "target_label": "Organization",
+      "document_id": "ICMR_STW_neuro-infections_b55aa462",
+      "guideline_title": "Neuro-infections",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_neuro-infections_b55aa462",
+        "guideline_title": "Neuro-infections",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Department of Health Research"
+      },
+      "source_text": "Department of Health Research"
+    },
+    {
+      "id": "1f888b604c509e77b779af392bc7c34e5f55c038d71e519c8e7b74cb64ab9446",
+      "type": "PART_OF_GUIDELINE",
+      "source_id": "workflow:neuroinfections",
+      "source_label": "Workflow",
+      "target_id": "guideline:neuro-infections",
+      "target_label": "Guideline",
+      "document_id": "ICMR_STW_neuro-infections_b55aa462",
+      "guideline_title": "Neuro-infections",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_neuro-infections_b55aa462",
+        "guideline_title": "Neuro-infections",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "NEUROINFECTIONS"
+      },
+      "source_text": "NEUROINFECTIONS"
+    },
+    {
+      "id": "ef1bb9c11645dd54261380dc2a5454679d9229022dc92ee4a4b7090dec0709a3",
+      "type": "MENTIONS",
+      "source_id": "workflow:neuroinfections",
+      "source_label": "Workflow",
+      "target_id": "disease:neuroinfections",
+      "target_label": "Disease",
+      "document_id": "ICMR_STW_neuro-infections_b55aa462",
+      "guideline_title": "Neuro-infections",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_neuro-infections_b55aa462",
+        "guideline_title": "Neuro-infections",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "NEUROINFECTIONS"
+      },
+      "source_text": "NEUROINFECTIONS"
+    },
+    {
+      "id": "1c00385022fc622ee6b425d2c72b76e0b4b987fdf1c2224145dfb9105ac9d46c",
+      "type": "BELONGS_TO_SPECIALTY",
+      "source_id": "workflow:neuroinfections",
+      "source_label": "Workflow",
+      "target_id": "specialty:infectious-diseases",
+      "target_label": "Specialty",
+      "document_id": "ICMR_STW_neuro-infections_b55aa462",
+      "guideline_title": "Neuro-infections",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_neuro-infections_b55aa462",
+        "guideline_title": "Neuro-infections",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "NEUROINFECTIONS"
+      },
+      "source_text": "NEUROINFECTIONS"
+    },
+    {
+      "id": "23fa1818d26f4c25bc1a6030c31cb145e51bf9ba7891e598a1e9bc8480c6dd0a",
+      "type": "HAS_SECTION",
+      "source_id": "workflow:neuroinfections",
+      "source_label": "Workflow",
+      "target_id": "section:neuroinfections-diagnosis",
+      "target_label": "Section",
+      "document_id": "ICMR_STW_neuro-infections_b55aa462",
+      "guideline_title": "Neuro-infections",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_neuro-infections_b55aa462",
+        "guideline_title": "Neuro-infections",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "DIAGNOSIS"
+      },
+      "source_text": "DIAGNOSIS"
+    },
+    {
+      "id": "b909e4063133688e3f56b485a5c47af595a8d408a3ca9f93947c0006b5803ffe",
+      "type": "HAS_SECTION",
+      "source_id": "workflow:neuroinfections",
+      "source_label": "Workflow",
+      "target_id": "section:neuroinfections-symptoms",
+      "target_label": "Section",
+      "document_id": "ICMR_STW_neuro-infections_b55aa462",
+      "guideline_title": "Neuro-infections",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_neuro-infections_b55aa462",
+        "guideline_title": "Neuro-infections",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "SYMPTOMS"
+      },
+      "source_text": "SYMPTOMS"
+    },
+    {
+      "id": "90f8ba0f33dc3481617ebad1a85701459a67e77f7dcc45b3060ce82e050aeb6f",
+      "type": "HAS_SECTION",
+      "source_id": "workflow:neuroinfections",
+      "source_label": "Workflow",
+      "target_id": "section:neuroinfections-complications",
+      "target_label": "Section",
+      "document_id": "ICMR_STW_neuro-infections_b55aa462",
+      "guideline_title": "Neuro-infections",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_neuro-infections_b55aa462",
+        "guideline_title": "Neuro-infections",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "COMPLICATIONS"
+      },
+      "source_text": "COMPLICATIONS"
+    },
+    {
+      "id": "23fa351d688e9f995c2997ab5d59fa50ccba19c3e3f1a71c3532b1e3e4e273f6",
+      "type": "HAS_SECTION",
+      "source_id": "workflow:neuroinfections",
+      "source_label": "Workflow",
+      "target_id": "section:neuroinfections-referral-criteria",
+      "target_label": "Section",
+      "document_id": "ICMR_STW_neuro-infections_b55aa462",
+      "guideline_title": "Neuro-infections",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_neuro-infections_b55aa462",
+        "guideline_title": "Neuro-infections",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "REFERRAL"
+      },
+      "source_text": "REFERRAL"
+    },
+    {
+      "id": "40936e898df141139b084290ab4c2b37144f2114312b6c433d2fbf26ddb64313",
+      "type": "HAS_CHUNK",
+      "source_id": "workflow:neuroinfections",
+      "source_label": "Workflow",
+      "target_id": "clinicalchunk:01809bbdb0bcc8751f7e8c1d",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_neuro-infections_b55aa462",
+      "guideline_title": "Neuro-infections",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_neuro-infections_b55aa462",
+        "guideline_title": "Neuro-infections",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Intoxications-drugs/toxins AT TERTIARY CARE HOSPITALS-SELECTED DISTRICT HOSPITALS/MEDICAL COLLEGES • Neuroimaging-MRI/CT with contrast to rule out abscess/herniations. If abscess-emergency neurosurgical consultation for favour of aspiration –open/stereotactic • Blood cultures-aerobic/anaerobic • CSF analysis-biocehmistry/cytology/gram staining/culture-bacterial , AFB and fungal/viral PCR/TB-PCR/fungal antigen KEEP A HIGH THRESHOLD FOR INVASIVE PROCEDURES Standard Treatment Workﬂow (STW) for the "
+      },
+      "source_text": "Intoxications-drugs/toxins AT TERTIARY CARE HOSPITALS-SELECTED DISTRICT HOSPITALS/MEDICAL COLLEGES • Neuroimaging-MRI/CT with contrast to rule out abscess/herniations. If abscess-emergency neurosurgical consultation for favour of aspiration –open/stereotactic • Blood cultures-aerobic/anaerobic • CSF analysis-biocehmistry/cytology/gram staining/culture-bacterial , AFB and fungal/viral PCR/TB-PCR/fungal antigen KEEP A HIGH THRESHOLD FOR INVASIVE PROCEDURES Standard Treatment Workﬂow (STW) for the "
+    },
+    {
+      "id": "77ce8fdde9de9d347dd42eb895e6cbb2f3dd32c02ce2999502c502b2016cd8e0",
+      "type": "HAS_CHUNK",
+      "source_id": "section:neuroinfections-diagnosis",
+      "source_label": "Section",
+      "target_id": "clinicalchunk:01809bbdb0bcc8751f7e8c1d",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_neuro-infections_b55aa462",
+      "guideline_title": "Neuro-infections",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_neuro-infections_b55aa462",
+        "guideline_title": "Neuro-infections",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Intoxications-drugs/toxins AT TERTIARY CARE HOSPITALS-SELECTED DISTRICT HOSPITALS/MEDICAL COLLEGES • Neuroimaging-MRI/CT with contrast to rule out abscess/herniations. If abscess-emergency neurosurgical consultation for favour of aspiration –open/stereotactic • Blood cultures-aerobic/anaerobic • CSF analysis-biocehmistry/cytology/gram staining/culture-bacterial , AFB and fungal/viral PCR/TB-PCR/fungal antigen KEEP A HIGH THRESHOLD FOR INVASIVE PROCEDURES Standard Treatment Workﬂow (STW) for the "
+      },
+      "source_text": "Intoxications-drugs/toxins AT TERTIARY CARE HOSPITALS-SELECTED DISTRICT HOSPITALS/MEDICAL COLLEGES • Neuroimaging-MRI/CT with contrast to rule out abscess/herniations. If abscess-emergency neurosurgical consultation for favour of aspiration –open/stereotactic • Blood cultures-aerobic/anaerobic • CSF analysis-biocehmistry/cytology/gram staining/culture-bacterial , AFB and fungal/viral PCR/TB-PCR/fungal antigen KEEP A HIGH THRESHOLD FOR INVASIVE PROCEDURES Standard Treatment Workﬂow (STW) for the "
+    },
+    {
+      "id": "6ff99aef19c153daaadc97a0df175e2d99a58a50f8b31db9c203d97c62c88c1b",
+      "type": "HAS_CHUNK",
+      "source_id": "section:neuroinfections-symptoms",
+      "source_label": "Section",
+      "target_id": "clinicalchunk:01809bbdb0bcc8751f7e8c1d",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_neuro-infections_b55aa462",
+      "guideline_title": "Neuro-infections",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_neuro-infections_b55aa462",
+        "guideline_title": "Neuro-infections",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Intoxications-drugs/toxins AT TERTIARY CARE HOSPITALS-SELECTED DISTRICT HOSPITALS/MEDICAL COLLEGES • Neuroimaging-MRI/CT with contrast to rule out abscess/herniations. If abscess-emergency neurosurgical consultation for favour of aspiration –open/stereotactic • Blood cultures-aerobic/anaerobic • CSF analysis-biocehmistry/cytology/gram staining/culture-bacterial , AFB and fungal/viral PCR/TB-PCR/fungal antigen KEEP A HIGH THRESHOLD FOR INVASIVE PROCEDURES Standard Treatment Workﬂow (STW) for the "
+      },
+      "source_text": "Intoxications-drugs/toxins AT TERTIARY CARE HOSPITALS-SELECTED DISTRICT HOSPITALS/MEDICAL COLLEGES • Neuroimaging-MRI/CT with contrast to rule out abscess/herniations. If abscess-emergency neurosurgical consultation for favour of aspiration –open/stereotactic • Blood cultures-aerobic/anaerobic • CSF analysis-biocehmistry/cytology/gram staining/culture-bacterial , AFB and fungal/viral PCR/TB-PCR/fungal antigen KEEP A HIGH THRESHOLD FOR INVASIVE PROCEDURES Standard Treatment Workﬂow (STW) for the "
+    },
+    {
+      "id": "ebd64b9a535090d013e31d575c249858a0ce4b2fb656dd4927d1ae0168ae595c",
+      "type": "HAS_CHUNK",
+      "source_id": "section:neuroinfections-symptoms",
+      "source_label": "Section",
+      "target_id": "clinicalchunk:65f3eb4ec52041f17b4b6cb7",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_neuro-infections_b55aa462",
+      "guideline_title": "Neuro-infections",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_neuro-infections_b55aa462",
+        "guideline_title": "Neuro-infections",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "tomach wash • Inj Mannitol • Inj Steroids When IV access not available-intra nasal or buccal Midazolam 0.2 mg/kg /intra rectal Diazepam 0.3-0.4 mg/kg Urgent referral to higher centres with intensive care facilities If seizing- IV/IM Lorazepam 0.1 mg/kg followed by loading with Phenytoin 20 mg/kg weight at a rate of 50 mg/minute Correct hypoglycemia (blood sugar 50 mg/dl) with IV 100ml of 25% dextrose solution Establish IV access-urgent blood for hemogram/sugar/electrolytes/malaria testing-periph"
+      },
+      "source_text": "tomach wash • Inj Mannitol • Inj Steroids When IV access not available-intra nasal or buccal Midazolam 0.2 mg/kg /intra rectal Diazepam 0.3-0.4 mg/kg Urgent referral to higher centres with intensive care facilities If seizing- IV/IM Lorazepam 0.1 mg/kg followed by loading with Phenytoin 20 mg/kg weight at a rate of 50 mg/minute Correct hypoglycemia (blood sugar 50 mg/dl) with IV 100ml of 25% dextrose solution Establish IV access-urgent blood for hemogram/sugar/electrolytes/malaria testing-periph"
+    },
+    {
+      "id": "830d29432b0b73689790acc3fd4c4e273f65ebc11184d261cb4ecf37a835a464",
+      "type": "HAS_CHUNK",
+      "source_id": "section:neuroinfections-symptoms",
+      "source_label": "Section",
+      "target_id": "clinicalchunk:5bb50fe37af50080a408272f",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_neuro-infections_b55aa462",
+      "guideline_title": "Neuro-infections",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_neuro-infections_b55aa462",
+        "guideline_title": "Neuro-infections",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "examethasone 8 mg IV • Continue empirical treatment till culture yields causative organism,then tailor treatment as per sensitivity reports for 10-14 days. • Steroids to be stopped after 48 hours,unless any other compelling indications-adrenal insufﬁciency/TBM Viral-Herpes simplex/Zoster • Inj Acyclovir 500 mg IV 8 hourly for 10 days Cerebral malaria Inj Artesunate 2.4 mg/kg IM or IV 3 doses 12 hours apart and then OD / Inj Quinine 20 mg/kg IV stat followed by 10mg/kg TDS till patient can take o"
+      },
+      "source_text": "examethasone 8 mg IV • Continue empirical treatment till culture yields causative organism,then tailor treatment as per sensitivity reports for 10-14 days. • Steroids to be stopped after 48 hours,unless any other compelling indications-adrenal insufﬁciency/TBM Viral-Herpes simplex/Zoster • Inj Acyclovir 500 mg IV 8 hourly for 10 days Cerebral malaria Inj Artesunate 2.4 mg/kg IM or IV 3 doses 12 hours apart and then OD / Inj Quinine 20 mg/kg IV stat followed by 10mg/kg TDS till patient can take o"
+    },
+    {
+      "id": "ffc77bd805cf75c0ed1da5f5863eddbfa76cc5fd65b58629fac342529f323454",
+      "type": "HAS_CHUNK",
+      "source_id": "section:neuroinfections-diagnosis",
+      "source_label": "Section",
+      "target_id": "clinicalchunk:5bb50fe37af50080a408272f",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_neuro-infections_b55aa462",
+      "guideline_title": "Neuro-infections",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_neuro-infections_b55aa462",
+        "guideline_title": "Neuro-infections",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "examethasone 8 mg IV • Continue empirical treatment till culture yields causative organism,then tailor treatment as per sensitivity reports for 10-14 days. • Steroids to be stopped after 48 hours,unless any other compelling indications-adrenal insufﬁciency/TBM Viral-Herpes simplex/Zoster • Inj Acyclovir 500 mg IV 8 hourly for 10 days Cerebral malaria Inj Artesunate 2.4 mg/kg IM or IV 3 doses 12 hours apart and then OD / Inj Quinine 20 mg/kg IV stat followed by 10mg/kg TDS till patient can take o"
+      },
+      "source_text": "examethasone 8 mg IV • Continue empirical treatment till culture yields causative organism,then tailor treatment as per sensitivity reports for 10-14 days. • Steroids to be stopped after 48 hours,unless any other compelling indications-adrenal insufﬁciency/TBM Viral-Herpes simplex/Zoster • Inj Acyclovir 500 mg IV 8 hourly for 10 days Cerebral malaria Inj Artesunate 2.4 mg/kg IM or IV 3 doses 12 hours apart and then OD / Inj Quinine 20 mg/kg IV stat followed by 10mg/kg TDS till patient can take o"
+    },
+    {
+      "id": "973c556ea8f9bbe5f6c4822d7a7f86be5da99d3aba68235f85379482656b6ee0",
+      "type": "HAS_CHUNK",
+      "source_id": "section:neuroinfections-complications",
+      "source_label": "Section",
+      "target_id": "clinicalchunk:5bb50fe37af50080a408272f",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_neuro-infections_b55aa462",
+      "guideline_title": "Neuro-infections",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_neuro-infections_b55aa462",
+        "guideline_title": "Neuro-infections",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "examethasone 8 mg IV • Continue empirical treatment till culture yields causative organism,then tailor treatment as per sensitivity reports for 10-14 days. • Steroids to be stopped after 48 hours,unless any other compelling indications-adrenal insufﬁciency/TBM Viral-Herpes simplex/Zoster • Inj Acyclovir 500 mg IV 8 hourly for 10 days Cerebral malaria Inj Artesunate 2.4 mg/kg IM or IV 3 doses 12 hours apart and then OD / Inj Quinine 20 mg/kg IV stat followed by 10mg/kg TDS till patient can take o"
+      },
+      "source_text": "examethasone 8 mg IV • Continue empirical treatment till culture yields causative organism,then tailor treatment as per sensitivity reports for 10-14 days. • Steroids to be stopped after 48 hours,unless any other compelling indications-adrenal insufﬁciency/TBM Viral-Herpes simplex/Zoster • Inj Acyclovir 500 mg IV 8 hourly for 10 days Cerebral malaria Inj Artesunate 2.4 mg/kg IM or IV 3 doses 12 hours apart and then OD / Inj Quinine 20 mg/kg IV stat followed by 10mg/kg TDS till patient can take o"
+    },
+    {
+      "id": "34270e452909d8af1f57bf8db85272eda33afb7461205724db266f9060ccffc2",
+      "type": "HAS_CHUNK",
+      "source_id": "section:neuroinfections-complications",
+      "source_label": "Section",
+      "target_id": "clinicalchunk:52191759439d9a82b4cc22fa",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_neuro-infections_b55aa462",
+      "guideline_title": "Neuro-infections",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_neuro-infections_b55aa462",
+        "guideline_title": "Neuro-infections",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "ity –where imaging and ICU management are required. NOT RECOMMENDED CRITERIA FOR REFERRAL SIADH Vasculitis Hydrocephalus Afebrile,hemodynamically stable,seizure free >48 hours Diagnosis and treatment plan made and initiated. Continuation of treatment with monitoring can be ensured for the prescribed duration. CRITERIA FOR DISCHARGE ESSENTIAL Emergency CT/referral to centre with 24 hour CT facilities Start treatment for cerebral malaria-ﬁrst dose of IV Artesunate 2.4 mg/kg OR Quinine 20 mg/kg bol"
+      },
+      "source_text": "ity –where imaging and ICU management are required. NOT RECOMMENDED CRITERIA FOR REFERRAL SIADH Vasculitis Hydrocephalus Afebrile,hemodynamically stable,seizure free >48 hours Diagnosis and treatment plan made and initiated. Continuation of treatment with monitoring can be ensured for the prescribed duration. CRITERIA FOR DISCHARGE ESSENTIAL Emergency CT/referral to centre with 24 hour CT facilities Start treatment for cerebral malaria-ﬁrst dose of IV Artesunate 2.4 mg/kg OR Quinine 20 mg/kg bol"
+    },
+    {
+      "id": "ea3bb15e4ad0900aac84836601dbfb8f2d68d64e6cbc0f723611ab846b8d8cf1",
+      "type": "HAS_CHUNK",
+      "source_id": "section:neuroinfections-referral-criteria",
+      "source_label": "Section",
+      "target_id": "clinicalchunk:52191759439d9a82b4cc22fa",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_neuro-infections_b55aa462",
+      "guideline_title": "Neuro-infections",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_neuro-infections_b55aa462",
+        "guideline_title": "Neuro-infections",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "ity –where imaging and ICU management are required. NOT RECOMMENDED CRITERIA FOR REFERRAL SIADH Vasculitis Hydrocephalus Afebrile,hemodynamically stable,seizure free >48 hours Diagnosis and treatment plan made and initiated. Continuation of treatment with monitoring can be ensured for the prescribed duration. CRITERIA FOR DISCHARGE ESSENTIAL Emergency CT/referral to centre with 24 hour CT facilities Start treatment for cerebral malaria-ﬁrst dose of IV Artesunate 2.4 mg/kg OR Quinine 20 mg/kg bol"
+      },
+      "source_text": "ity –where imaging and ICU management are required. NOT RECOMMENDED CRITERIA FOR REFERRAL SIADH Vasculitis Hydrocephalus Afebrile,hemodynamically stable,seizure free >48 hours Diagnosis and treatment plan made and initiated. Continuation of treatment with monitoring can be ensured for the prescribed duration. CRITERIA FOR DISCHARGE ESSENTIAL Emergency CT/referral to centre with 24 hour CT facilities Start treatment for cerebral malaria-ﬁrst dose of IV Artesunate 2.4 mg/kg OR Quinine 20 mg/kg bol"
+    },
+    {
+      "id": "251a21ceb53a215d848232cda0be7c2599cbc9afc31a80993792f5526339f80d",
+      "type": "HAS_CHUNK",
+      "source_id": "section:neuroinfections-referral-criteria",
+      "source_label": "Section",
+      "target_id": "clinicalchunk:28dde10059bbd4da19f4a457",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_neuro-infections_b55aa462",
+      "guideline_title": "Neuro-infections",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_neuro-infections_b55aa462",
+        "guideline_title": "Neuro-infections",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "uroimaging-CT with contrast -to rule out hemorrhage/infarcts/focal edema or lesions • Blood cultures aerobic/anaerobic • First dose of empirical treatment of pyogenic meningitis-Inj Ceftriaxone 2 g + Inj Vancomycin 500 mg. Add Inj Ampicillin 2 g if older than 50 years / immunocompromised along with Inj Dexamethasone 8 mg • Fundus examination,CSF study to rule out meningoencephalitis-if imaging rules out any mass lesions/herniations. • Urgent referral to higher centres with Intensive care facilit"
+      },
+      "source_text": "uroimaging-CT with contrast -to rule out hemorrhage/infarcts/focal edema or lesions • Blood cultures aerobic/anaerobic • First dose of empirical treatment of pyogenic meningitis-Inj Ceftriaxone 2 g + Inj Vancomycin 500 mg. Add Inj Ampicillin 2 g if older than 50 years / immunocompromised along with Inj Dexamethasone 8 mg • Fundus examination,CSF study to rule out meningoencephalitis-if imaging rules out any mass lesions/herniations. • Urgent referral to higher centres with Intensive care facilit"
+    },
+    {
+      "id": "72a42060fa486a2c6bb4b980e5c753748e1610631692bd860a00ce3c93b04c49",
+      "type": "HAS_CHUNK",
+      "source_id": "section:neuroinfections-referral-criteria",
+      "source_label": "Section",
+      "target_id": "clinicalchunk:be347ff20b57dc089701c435",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_neuro-infections_b55aa462",
+      "guideline_title": "Neuro-infections",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_neuro-infections_b55aa462",
+        "guideline_title": "Neuro-infections",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "for various levels of healthcare system in the country. These broad guidelines are advisory, and are based on expert opinions and available scientiﬁc evidence. There may be variations in the management of an individual patient based on his/her speciﬁc condition, as decided by the treating physician. There will be no indemnity for direct or indirect consequences. Kindly visit our web portal (stw.icmr.org.in) for more information. © Indian Council of Medical Research and Department of Health Resea"
+      },
+      "source_text": "for various levels of healthcare system in the country. These broad guidelines are advisory, and are based on expert opinions and available scientiﬁc evidence. There may be variations in the management of an individual patient based on his/her speciﬁc condition, as decided by the treating physician. There will be no indemnity for direct or indirect consequences. Kindly visit our web portal (stw.icmr.org.in) for more information. © Indian Council of Medical Research and Department of Health Resea"
+    },
+    {
+      "id": "a167f3dd4b2613261d5fb5bb4069dee743a5cc2a5f6bab10c09c68fcc0788e41",
+      "type": "SUPPORTED_BY",
+      "source_id": "diagnostictest:computed-tomography",
+      "source_label": "DiagnosticTest",
+      "target_id": "clinicalchunk:01809bbdb0bcc8751f7e8c1d",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_neuro-infections_b55aa462",
+      "guideline_title": "Neuro-infections",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_neuro-infections_b55aa462",
+        "guideline_title": "Neuro-infections",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Neuroimaging-MRI/CT with contrast to rule out abscess/herniations."
+      },
+      "source_text": "Neuroimaging-MRI/CT with contrast to rule out abscess/herniations."
+    },
+    {
+      "id": "5cf2a7b0847eb1d2ca6db4cdab9291f6000e4e616cfb88b8a1ecee75e0100a47",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:01809bbdb0bcc8751f7e8c1d",
+      "source_label": "ClinicalChunk",
+      "target_id": "diagnostictest:computed-tomography",
+      "target_label": "DiagnosticTest",
+      "document_id": "ICMR_STW_neuro-infections_b55aa462",
+      "guideline_title": "Neuro-infections",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_neuro-infections_b55aa462",
+        "guideline_title": "Neuro-infections",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Neuroimaging-MRI/CT with contrast to rule out abscess/herniations."
+      },
+      "source_text": "Neuroimaging-MRI/CT with contrast to rule out abscess/herniations."
+    },
+    {
+      "id": "270d087953a56cb85153bb147aec7c68fb99860f3ed930fffd96aeb205ba3765",
+      "type": "REQUIRES_TEST",
+      "source_id": "disease:neuroinfections",
+      "source_label": "Disease",
+      "target_id": "diagnostictest:computed-tomography",
+      "target_label": "DiagnosticTest",
+      "document_id": "ICMR_STW_neuro-infections_b55aa462",
+      "guideline_title": "Neuro-infections",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_neuro-infections_b55aa462",
+        "guideline_title": "Neuro-infections",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Neuroimaging-MRI/CT with contrast to rule out abscess/herniations."
+      },
+      "source_text": "Neuroimaging-MRI/CT with contrast to rule out abscess/herniations."
+    },
+    {
+      "id": "57e4f278c49226be04f24961a250394174bee69fa1deb0f0684ac4e4664b76a1",
+      "type": "SUPPORTED_BY",
+      "source_id": "diagnostictest:magnetic-resonance-imaging",
+      "source_label": "DiagnosticTest",
+      "target_id": "clinicalchunk:01809bbdb0bcc8751f7e8c1d",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_neuro-infections_b55aa462",
+      "guideline_title": "Neuro-infections",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_neuro-infections_b55aa462",
+        "guideline_title": "Neuro-infections",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Neuroimaging-MRI/CT with contrast to rule out abscess/herniations."
+      },
+      "source_text": "Neuroimaging-MRI/CT with contrast to rule out abscess/herniations."
+    },
+    {
+      "id": "0a110b8363fd9fa002eff1c0c3cdcd4497bcf1fdf20d8681b4662ebf49e05093",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:01809bbdb0bcc8751f7e8c1d",
+      "source_label": "ClinicalChunk",
+      "target_id": "diagnostictest:magnetic-resonance-imaging",
+      "target_label": "DiagnosticTest",
+      "document_id": "ICMR_STW_neuro-infections_b55aa462",
+      "guideline_title": "Neuro-infections",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_neuro-infections_b55aa462",
+        "guideline_title": "Neuro-infections",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Neuroimaging-MRI/CT with contrast to rule out abscess/herniations."
+      },
+      "source_text": "Neuroimaging-MRI/CT with contrast to rule out abscess/herniations."
+    },
+    {
+      "id": "3e8ffb891895efb99e583b4b07ba32f6a928a4decac58d7faf27a14a0d30afe5",
+      "type": "REQUIRES_TEST",
+      "source_id": "disease:neuroinfections",
+      "source_label": "Disease",
+      "target_id": "diagnostictest:magnetic-resonance-imaging",
+      "target_label": "DiagnosticTest",
+      "document_id": "ICMR_STW_neuro-infections_b55aa462",
+      "guideline_title": "Neuro-infections",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_neuro-infections_b55aa462",
+        "guideline_title": "Neuro-infections",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Neuroimaging-MRI/CT with contrast to rule out abscess/herniations."
+      },
+      "source_text": "Neuroimaging-MRI/CT with contrast to rule out abscess/herniations."
+    },
+    {
+      "id": "31b8c2136c8654f4d7adb9f2d06d7ce4e0b191cdb5ba639c5fc7597f142090ab",
+      "type": "SUPPORTED_BY",
+      "source_id": "symptom:fever",
+      "source_label": "Symptom",
+      "target_id": "clinicalchunk:01809bbdb0bcc8751f7e8c1d",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_neuro-infections_b55aa462",
+      "guideline_title": "Neuro-infections",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_neuro-infections_b55aa462",
+        "guideline_title": "Neuro-infections",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "With/ without fever/"
+      },
+      "source_text": "With/ without fever/"
+    },
+    {
+      "id": "4513ce32e89e101ee20fddd7164ddbb3b08a84f59818347f5ac67e4d77f50d3b",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:01809bbdb0bcc8751f7e8c1d",
+      "source_label": "ClinicalChunk",
+      "target_id": "symptom:fever",
+      "target_label": "Symptom",
+      "document_id": "ICMR_STW_neuro-infections_b55aa462",
+      "guideline_title": "Neuro-infections",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_neuro-infections_b55aa462",
+        "guideline_title": "Neuro-infections",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "With/ without fever/"
+      },
+      "source_text": "With/ without fever/"
+    },
+    {
+      "id": "10fb6ca03af91f162a31e73b9c77f38619c6e155d4242ed0c5cd0c41fb9bfd27",
+      "type": "HAS_SYMPTOM",
+      "source_id": "disease:neuroinfections",
+      "source_label": "Disease",
+      "target_id": "symptom:fever",
+      "target_label": "Symptom",
+      "document_id": "ICMR_STW_neuro-infections_b55aa462",
+      "guideline_title": "Neuro-infections",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_neuro-infections_b55aa462",
+        "guideline_title": "Neuro-infections",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "With/ without fever/"
+      },
+      "source_text": "With/ without fever/"
+    },
+    {
+      "id": "91e9a79003d41bd9255aad8b8054f742fb978f53fb251454571e6549b6c580f2",
+      "type": "SUPPORTED_BY",
+      "source_id": "symptom:headache",
+      "source_label": "Symptom",
+      "target_id": "clinicalchunk:01809bbdb0bcc8751f7e8c1d",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_neuro-infections_b55aa462",
+      "guideline_title": "Neuro-infections",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_neuro-infections_b55aa462",
+        "guideline_title": "Neuro-infections",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "headache/vomiting/seizures"
+      },
+      "source_text": "headache/vomiting/seizures"
+    },
+    {
+      "id": "a3aae414a9b7d4125925e8a18879093f44179c20100e8e17b58f7a2c34cdb7d1",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:01809bbdb0bcc8751f7e8c1d",
+      "source_label": "ClinicalChunk",
+      "target_id": "symptom:headache",
+      "target_label": "Symptom",
+      "document_id": "ICMR_STW_neuro-infections_b55aa462",
+      "guideline_title": "Neuro-infections",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_neuro-infections_b55aa462",
+        "guideline_title": "Neuro-infections",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "headache/vomiting/seizures"
+      },
+      "source_text": "headache/vomiting/seizures"
+    },
+    {
+      "id": "8ae8802a6d14df66744b5885436483cdd0386061eb7588b813e0316ff4e7d8ad",
+      "type": "HAS_SYMPTOM",
+      "source_id": "disease:neuroinfections",
+      "source_label": "Disease",
+      "target_id": "symptom:headache",
+      "target_label": "Symptom",
+      "document_id": "ICMR_STW_neuro-infections_b55aa462",
+      "guideline_title": "Neuro-infections",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_neuro-infections_b55aa462",
+        "guideline_title": "Neuro-infections",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "headache/vomiting/seizures"
+      },
+      "source_text": "headache/vomiting/seizures"
+    },
+    {
+      "id": "127c91ae7d2b4f67f5d5a59704db02913ae40246d1c9bc4570cee5cf6af436dd",
+      "type": "SUPPORTED_BY",
+      "source_id": "symptom:vomiting",
+      "source_label": "Symptom",
+      "target_id": "clinicalchunk:01809bbdb0bcc8751f7e8c1d",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_neuro-infections_b55aa462",
+      "guideline_title": "Neuro-infections",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_neuro-infections_b55aa462",
+        "guideline_title": "Neuro-infections",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "headache/vomiting/seizures"
+      },
+      "source_text": "headache/vomiting/seizures"
+    },
+    {
+      "id": "7fa270749b5eb787130bee5aac6bfb9e1e9027790e6bc611aaf671194cd5d7ee",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:01809bbdb0bcc8751f7e8c1d",
+      "source_label": "ClinicalChunk",
+      "target_id": "symptom:vomiting",
+      "target_label": "Symptom",
+      "document_id": "ICMR_STW_neuro-infections_b55aa462",
+      "guideline_title": "Neuro-infections",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_neuro-infections_b55aa462",
+        "guideline_title": "Neuro-infections",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "headache/vomiting/seizures"
+      },
+      "source_text": "headache/vomiting/seizures"
+    },
+    {
+      "id": "410c5de897b6429dd64ebf536f03d43411658d73d4a723ef7d2e839410395ff5",
+      "type": "HAS_SYMPTOM",
+      "source_id": "disease:neuroinfections",
+      "source_label": "Disease",
+      "target_id": "symptom:vomiting",
+      "target_label": "Symptom",
+      "document_id": "ICMR_STW_neuro-infections_b55aa462",
+      "guideline_title": "Neuro-infections",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_neuro-infections_b55aa462",
+        "guideline_title": "Neuro-infections",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "headache/vomiting/seizures"
+      },
+      "source_text": "headache/vomiting/seizures"
+    },
+    {
+      "id": "a1e77fa6d9bd2b21a0c4961824bc9d7ddd6229d2b83fc2d74afe16595f3e97d6",
+      "type": "SUPPORTED_BY",
+      "source_id": "disease:stroke",
+      "source_label": "Disease",
+      "target_id": "clinicalchunk:01809bbdb0bcc8751f7e8c1d",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_neuro-infections_b55aa462",
+      "guideline_title": "Neuro-infections",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_neuro-infections_b55aa462",
+        "guideline_title": "Neuro-infections",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "stroke"
+      },
+      "source_text": "stroke"
+    },
+    {
+      "id": "d3b654d735dab6357f79b88a10b8b52214155daa95c95f900cb47dd195dea680",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:01809bbdb0bcc8751f7e8c1d",
+      "source_label": "ClinicalChunk",
+      "target_id": "disease:stroke",
+      "target_label": "Disease",
+      "document_id": "ICMR_STW_neuro-infections_b55aa462",
+      "guideline_title": "Neuro-infections",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_neuro-infections_b55aa462",
+        "guideline_title": "Neuro-infections",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "stroke"
+      },
+      "source_text": "stroke"
+    },
+    {
+      "id": "59fdbcbf4bb66601c58c12698431e6e53da780db23f2631e36dfbf802392b811",
+      "type": "SUPPORTED_BY",
+      "source_id": "medication:diazepam",
+      "source_label": "Medication",
+      "target_id": "clinicalchunk:65f3eb4ec52041f17b4b6cb7",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_neuro-infections_b55aa462",
+      "guideline_title": "Neuro-infections",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_neuro-infections_b55aa462",
+        "guideline_title": "Neuro-infections",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "When IV access not available-intra nasal or buccal Midazolam 0.2 mg/kg /intra rectal Diazepam 0.3-0.4 mg/kg"
+      },
+      "source_text": "When IV access not available-intra nasal or buccal Midazolam 0.2 mg/kg /intra rectal Diazepam 0.3-0.4 mg/kg"
+    },
+    {
+      "id": "83f8aac0e8cebe7f8488fc9867576d17a8f6283c19b41e75bc381cfe8fa9f885",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:65f3eb4ec52041f17b4b6cb7",
+      "source_label": "ClinicalChunk",
+      "target_id": "medication:diazepam",
+      "target_label": "Medication",
+      "document_id": "ICMR_STW_neuro-infections_b55aa462",
+      "guideline_title": "Neuro-infections",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_neuro-infections_b55aa462",
+        "guideline_title": "Neuro-infections",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "When IV access not available-intra nasal or buccal Midazolam 0.2 mg/kg /intra rectal Diazepam 0.3-0.4 mg/kg"
+      },
+      "source_text": "When IV access not available-intra nasal or buccal Midazolam 0.2 mg/kg /intra rectal Diazepam 0.3-0.4 mg/kg"
+    },
+    {
+      "id": "94a8eca09204bbd6630eec0ce1f62111b4a22fed1f2d875ace549767b6b02b81",
+      "type": "SUPPORTED_BY",
+      "source_id": "medication:phenytoin",
+      "source_label": "Medication",
+      "target_id": "clinicalchunk:65f3eb4ec52041f17b4b6cb7",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_neuro-infections_b55aa462",
+      "guideline_title": "Neuro-infections",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_neuro-infections_b55aa462",
+        "guideline_title": "Neuro-infections",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "If seizing- IV/IM Lorazepam 0.1 mg/kg followed by loading with Phenytoin 20 mg/kg weight at a rate of"
+      },
+      "source_text": "If seizing- IV/IM Lorazepam 0.1 mg/kg followed by loading with Phenytoin 20 mg/kg weight at a rate of"
+    },
+    {
+      "id": "642d3adff3bc11e4247b71f049e3cd6784a7752ab31e211c52cd470cda331c50",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:65f3eb4ec52041f17b4b6cb7",
+      "source_label": "ClinicalChunk",
+      "target_id": "medication:phenytoin",
+      "target_label": "Medication",
+      "document_id": "ICMR_STW_neuro-infections_b55aa462",
+      "guideline_title": "Neuro-infections",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_neuro-infections_b55aa462",
+        "guideline_title": "Neuro-infections",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "If seizing- IV/IM Lorazepam 0.1 mg/kg followed by loading with Phenytoin 20 mg/kg weight at a rate of"
+      },
+      "source_text": "If seizing- IV/IM Lorazepam 0.1 mg/kg followed by loading with Phenytoin 20 mg/kg weight at a rate of"
+    },
+    {
+      "id": "7652bfa4d3032ec78afa4c653ec6ca81d202f86bf7883ca6a40d95370ae35932",
+      "type": "SUPPORTED_BY",
+      "source_id": "medication:lorazepam",
+      "source_label": "Medication",
+      "target_id": "clinicalchunk:65f3eb4ec52041f17b4b6cb7",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_neuro-infections_b55aa462",
+      "guideline_title": "Neuro-infections",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_neuro-infections_b55aa462",
+        "guideline_title": "Neuro-infections",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "If seizing- IV/IM Lorazepam 0.1 mg/kg followed by loading with Phenytoin 20 mg/kg weight at a rate of"
+      },
+      "source_text": "If seizing- IV/IM Lorazepam 0.1 mg/kg followed by loading with Phenytoin 20 mg/kg weight at a rate of"
+    },
+    {
+      "id": "6a11cd0d7955319f1ea23599051af79da1c6a21c6a7840ec92d895d976f72494",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:65f3eb4ec52041f17b4b6cb7",
+      "source_label": "ClinicalChunk",
+      "target_id": "medication:lorazepam",
+      "target_label": "Medication",
+      "document_id": "ICMR_STW_neuro-infections_b55aa462",
+      "guideline_title": "Neuro-infections",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_neuro-infections_b55aa462",
+        "guideline_title": "Neuro-infections",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "If seizing- IV/IM Lorazepam 0.1 mg/kg followed by loading with Phenytoin 20 mg/kg weight at a rate of"
+      },
+      "source_text": "If seizing- IV/IM Lorazepam 0.1 mg/kg followed by loading with Phenytoin 20 mg/kg weight at a rate of"
+    },
+    {
+      "id": "2ea64eb95a4c81c95103b9f01577c0cf4ce8152eee025e5009ccbb6fc0204e10",
+      "type": "SUPPORTED_BY",
+      "source_id": "diagnostictest:blood-glucose",
+      "source_label": "DiagnosticTest",
+      "target_id": "clinicalchunk:65f3eb4ec52041f17b4b6cb7",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_neuro-infections_b55aa462",
+      "guideline_title": "Neuro-infections",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_neuro-infections_b55aa462",
+        "guideline_title": "Neuro-infections",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Correct hypoglycemia (blood sugar 50 mg/dl) with IV 100ml of 25% dextrose solution"
+      },
+      "source_text": "Correct hypoglycemia (blood sugar 50 mg/dl) with IV 100ml of 25% dextrose solution"
+    },
+    {
+      "id": "875e80ebe9d34ccaf31357f65d23969be027bd1ec33fde5fe0d758f6e694c300",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:65f3eb4ec52041f17b4b6cb7",
+      "source_label": "ClinicalChunk",
+      "target_id": "diagnostictest:blood-glucose",
+      "target_label": "DiagnosticTest",
+      "document_id": "ICMR_STW_neuro-infections_b55aa462",
+      "guideline_title": "Neuro-infections",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_neuro-infections_b55aa462",
+        "guideline_title": "Neuro-infections",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Correct hypoglycemia (blood sugar 50 mg/dl) with IV 100ml of 25% dextrose solution"
+      },
+      "source_text": "Correct hypoglycemia (blood sugar 50 mg/dl) with IV 100ml of 25% dextrose solution"
+    },
+    {
+      "id": "569a70f47c2024da560e6a878bf96ffdb61d875ca90a8bf3230a1151c06b379a",
+      "type": "REQUIRES_TEST",
+      "source_id": "disease:neuroinfections",
+      "source_label": "Disease",
+      "target_id": "diagnostictest:blood-glucose",
+      "target_label": "DiagnosticTest",
+      "document_id": "ICMR_STW_neuro-infections_b55aa462",
+      "guideline_title": "Neuro-infections",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_neuro-infections_b55aa462",
+        "guideline_title": "Neuro-infections",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Correct hypoglycemia (blood sugar 50 mg/dl) with IV 100ml of 25% dextrose solution"
+      },
+      "source_text": "Correct hypoglycemia (blood sugar 50 mg/dl) with IV 100ml of 25% dextrose solution"
+    },
+    {
+      "id": "216a7723a35051b966b12ccc9bc19ffb199a55bb430426f829d8dceb90498967",
+      "type": "SUPPORTED_BY",
+      "source_id": "disease:malaria",
+      "source_label": "Disease",
+      "target_id": "clinicalchunk:65f3eb4ec52041f17b4b6cb7",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_neuro-infections_b55aa462",
+      "guideline_title": "Neuro-infections",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_neuro-infections_b55aa462",
+        "guideline_title": "Neuro-infections",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Establish IV access-urgent blood for hemogram/sugar/electrolytes/malaria testing-peripheral smear/rapid"
+      },
+      "source_text": "Establish IV access-urgent blood for hemogram/sugar/electrolytes/malaria testing-peripheral smear/rapid"
+    },
+    {
+      "id": "b799522dbf5a54ca92141719f38fe660b6c4d95401056ca8568e57d8657ad24e",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:65f3eb4ec52041f17b4b6cb7",
+      "source_label": "ClinicalChunk",
+      "target_id": "disease:malaria",
+      "target_label": "Disease",
+      "document_id": "ICMR_STW_neuro-infections_b55aa462",
+      "guideline_title": "Neuro-infections",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_neuro-infections_b55aa462",
+        "guideline_title": "Neuro-infections",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Establish IV access-urgent blood for hemogram/sugar/electrolytes/malaria testing-peripheral smear/rapid"
+      },
+      "source_text": "Establish IV access-urgent blood for hemogram/sugar/electrolytes/malaria testing-peripheral smear/rapid"
+    },
+    {
+      "id": "6458e0836788acc29adc0874d7c7aa6f54e35d45341f25d9c3f90d8454fea866",
+      "type": "SUPPORTED_BY",
+      "source_id": "clinicalfinding:shock",
+      "source_label": "ClinicalFinding",
+      "target_id": "clinicalchunk:65f3eb4ec52041f17b4b6cb7",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_neuro-infections_b55aa462",
+      "guideline_title": "Neuro-infections",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_neuro-infections_b55aa462",
+        "guideline_title": "Neuro-infections",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Rule out circulatory shock, ongoing convulsions and hyperthermia/hyperpyrexia(core temperature > 40.5°C"
+      },
+      "source_text": "Rule out circulatory shock, ongoing convulsions and hyperthermia/hyperpyrexia(core temperature > 40.5°C"
+    },
+    {
+      "id": "6767f2460e0bb9a1d37cea7695baace6e7d56c12630d8237505f82e53d64d2de",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:65f3eb4ec52041f17b4b6cb7",
+      "source_label": "ClinicalChunk",
+      "target_id": "clinicalfinding:shock",
+      "target_label": "ClinicalFinding",
+      "document_id": "ICMR_STW_neuro-infections_b55aa462",
+      "guideline_title": "Neuro-infections",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_neuro-infections_b55aa462",
+        "guideline_title": "Neuro-infections",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Rule out circulatory shock, ongoing convulsions and hyperthermia/hyperpyrexia(core temperature > 40.5°C"
+      },
+      "source_text": "Rule out circulatory shock, ongoing convulsions and hyperthermia/hyperpyrexia(core temperature > 40.5°C"
+    },
+    {
+      "id": "17f012f8374f1d84a3021fcb793ccef21ce152af5734f1858f569d207d66193b",
+      "type": "HAS_FINDING",
+      "source_id": "disease:neuroinfections",
+      "source_label": "Disease",
+      "target_id": "clinicalfinding:shock",
+      "target_label": "ClinicalFinding",
+      "document_id": "ICMR_STW_neuro-infections_b55aa462",
+      "guideline_title": "Neuro-infections",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_neuro-infections_b55aa462",
+        "guideline_title": "Neuro-infections",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Rule out circulatory shock, ongoing convulsions and hyperthermia/hyperpyrexia(core temperature > 40.5°C"
+      },
+      "source_text": "Rule out circulatory shock, ongoing convulsions and hyperthermia/hyperpyrexia(core temperature > 40.5°C"
+    },
+    {
+      "id": "9827dce04cd2e6d7797ca946bf641ce48eece69beb16129ea3ec5c4422767f0d",
+      "type": "SUPPORTED_BY",
+      "source_id": "medication:ceftriaxone",
+      "source_label": "Medication",
+      "target_id": "clinicalchunk:65f3eb4ec52041f17b4b6cb7",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_neuro-infections_b55aa462",
+      "guideline_title": "Neuro-infections",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_neuro-infections_b55aa462",
+        "guideline_title": "Neuro-infections",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "If suspecting pyogenic meningitis-Inj Ceftriaxone 2 g+ Inj"
+      },
+      "source_text": "If suspecting pyogenic meningitis-Inj Ceftriaxone 2 g+ Inj"
+    },
+    {
+      "id": "6da270f3b348c0a84e43d66fccc6f32b853ed4b235bacdbe50e1a512eff33d2a",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:65f3eb4ec52041f17b4b6cb7",
+      "source_label": "ClinicalChunk",
+      "target_id": "medication:ceftriaxone",
+      "target_label": "Medication",
+      "document_id": "ICMR_STW_neuro-infections_b55aa462",
+      "guideline_title": "Neuro-infections",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_neuro-infections_b55aa462",
+        "guideline_title": "Neuro-infections",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "If suspecting pyogenic meningitis-Inj Ceftriaxone 2 g+ Inj"
+      },
+      "source_text": "If suspecting pyogenic meningitis-Inj Ceftriaxone 2 g+ Inj"
+    },
+    {
+      "id": "63069c5edba94937dea8f702dafd6b99d8a847b6fffc75462a393a1ad3a1d5e3",
+      "type": "SUPPORTED_BY",
+      "source_id": "disease:meningitis",
+      "source_label": "Disease",
+      "target_id": "clinicalchunk:65f3eb4ec52041f17b4b6cb7",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_neuro-infections_b55aa462",
+      "guideline_title": "Neuro-infections",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_neuro-infections_b55aa462",
+        "guideline_title": "Neuro-infections",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "If suspecting pyogenic meningitis-Inj Ceftriaxone 2 g+ Inj"
+      },
+      "source_text": "If suspecting pyogenic meningitis-Inj Ceftriaxone 2 g+ Inj"
+    },
+    {
+      "id": "cfb4fc0c59bdb256a3d21a99853343bd3ef00070dafe7419b9b0aca8103602f0",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:65f3eb4ec52041f17b4b6cb7",
+      "source_label": "ClinicalChunk",
+      "target_id": "disease:meningitis",
+      "target_label": "Disease",
+      "document_id": "ICMR_STW_neuro-infections_b55aa462",
+      "guideline_title": "Neuro-infections",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_neuro-infections_b55aa462",
+        "guideline_title": "Neuro-infections",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "If suspecting pyogenic meningitis-Inj Ceftriaxone 2 g+ Inj"
+      },
+      "source_text": "If suspecting pyogenic meningitis-Inj Ceftriaxone 2 g+ Inj"
+    },
+    {
+      "id": "f613bb8269958205a1591952d9e4e18b9ecbfabfa3914c002e5254de92dd0bc9",
+      "type": "SUPPORTED_BY",
+      "source_id": "medication:ampicillin",
+      "source_label": "Medication",
+      "target_id": "clinicalchunk:65f3eb4ec52041f17b4b6cb7",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_neuro-infections_b55aa462",
+      "guideline_title": "Neuro-infections",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_neuro-infections_b55aa462",
+        "guideline_title": "Neuro-infections",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Vancomycin 500 mg+ Inj Ampicillin 2 g if older than 50 years or"
+      },
+      "source_text": "Vancomycin 500 mg+ Inj Ampicillin 2 g if older than 50 years or"
+    },
+    {
+      "id": "6114d5eb55e7f1127ef1f63a4d88a803579600cfca6986641cb17ba6a0c9cbf9",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:65f3eb4ec52041f17b4b6cb7",
+      "source_label": "ClinicalChunk",
+      "target_id": "medication:ampicillin",
+      "target_label": "Medication",
+      "document_id": "ICMR_STW_neuro-infections_b55aa462",
+      "guideline_title": "Neuro-infections",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_neuro-infections_b55aa462",
+        "guideline_title": "Neuro-infections",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Vancomycin 500 mg+ Inj Ampicillin 2 g if older than 50 years or"
+      },
+      "source_text": "Vancomycin 500 mg+ Inj Ampicillin 2 g if older than 50 years or"
+    },
+    {
+      "id": "704c9f55e23a784dd385a602de0da637cc3e1bd97490b67af0d7eade46499514",
+      "type": "SUPPORTED_BY",
+      "source_id": "medication:vancomycin",
+      "source_label": "Medication",
+      "target_id": "clinicalchunk:65f3eb4ec52041f17b4b6cb7",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_neuro-infections_b55aa462",
+      "guideline_title": "Neuro-infections",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_neuro-infections_b55aa462",
+        "guideline_title": "Neuro-infections",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Vancomycin 500 mg+ Inj Ampicillin 2 g if older than 50 years or"
+      },
+      "source_text": "Vancomycin 500 mg+ Inj Ampicillin 2 g if older than 50 years or"
+    },
+    {
+      "id": "f904cc2bc2ff689dd44d906039138d472b7aef1f3908d73a9b4061b85956d69e",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:65f3eb4ec52041f17b4b6cb7",
+      "source_label": "ClinicalChunk",
+      "target_id": "medication:vancomycin",
+      "target_label": "Medication",
+      "document_id": "ICMR_STW_neuro-infections_b55aa462",
+      "guideline_title": "Neuro-infections",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_neuro-infections_b55aa462",
+        "guideline_title": "Neuro-infections",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Vancomycin 500 mg+ Inj Ampicillin 2 g if older than 50 years or"
+      },
+      "source_text": "Vancomycin 500 mg+ Inj Ampicillin 2 g if older than 50 years or"
+    },
+    {
+      "id": "5309c3564660dee3ecc35b7f2f060cc1ad731adef13d01c620e80cb25fa441cb",
+      "type": "SUPPORTED_BY",
+      "source_id": "medication:dexamethasone",
+      "source_label": "Medication",
+      "target_id": "clinicalchunk:01809bbdb0bcc8751f7e8c1d",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_neuro-infections_b55aa462",
+      "guideline_title": "Neuro-infections",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_neuro-infections_b55aa462",
+        "guideline_title": "Neuro-infections",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "immunocompromised+ Inj Dexamethasone 8 mg IV"
+      },
+      "source_text": "immunocompromised+ Inj Dexamethasone 8 mg IV"
+    },
+    {
+      "id": "92d413f34d9713521c1776a76f3572877a0c9c23e0ed8db957e06eb3c710ac6b",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:01809bbdb0bcc8751f7e8c1d",
+      "source_label": "ClinicalChunk",
+      "target_id": "medication:dexamethasone",
+      "target_label": "Medication",
+      "document_id": "ICMR_STW_neuro-infections_b55aa462",
+      "guideline_title": "Neuro-infections",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_neuro-infections_b55aa462",
+        "guideline_title": "Neuro-infections",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "immunocompromised+ Inj Dexamethasone 8 mg IV"
+      },
+      "source_text": "immunocompromised+ Inj Dexamethasone 8 mg IV"
+    },
+    {
+      "id": "3ff56bf8481b358a6d9d04e3932de8287541c02c20982cbf8281e38701159196",
+      "type": "SUPPORTED_BY",
+      "source_id": "medication:acyclovir",
+      "source_label": "Medication",
+      "target_id": "clinicalchunk:5bb50fe37af50080a408272f",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_neuro-infections_b55aa462",
+      "guideline_title": "Neuro-infections",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_neuro-infections_b55aa462",
+        "guideline_title": "Neuro-infections",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Inj Acyclovir"
+      },
+      "source_text": "Inj Acyclovir"
+    },
+    {
+      "id": "8ff9f34b00558939c64feb023bc18e8d2fc54bfb449e40ac5367aa8db394dc8c",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:5bb50fe37af50080a408272f",
+      "source_label": "ClinicalChunk",
+      "target_id": "medication:acyclovir",
+      "target_label": "Medication",
+      "document_id": "ICMR_STW_neuro-infections_b55aa462",
+      "guideline_title": "Neuro-infections",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_neuro-infections_b55aa462",
+        "guideline_title": "Neuro-infections",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Inj Acyclovir"
+      },
+      "source_text": "Inj Acyclovir"
+    },
+    {
+      "id": "b8957e22c9c05fcbf7812db4dfb2a6e5b7a81735719f1b4690454afa86e070ed",
+      "type": "SUPPORTED_BY",
+      "source_id": "medication:artesunate",
+      "source_label": "Medication",
+      "target_id": "clinicalchunk:5bb50fe37af50080a408272f",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_neuro-infections_b55aa462",
+      "guideline_title": "Neuro-infections",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_neuro-infections_b55aa462",
+        "guideline_title": "Neuro-infections",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Inj Artesunate 2.4 mg/kg IM or IV 3 doses"
+      },
+      "source_text": "Inj Artesunate 2.4 mg/kg IM or IV 3 doses"
+    },
+    {
+      "id": "121d22b3d36d368a1509a95304310e4896e7279be97300acd3c5ba9422e814ad",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:5bb50fe37af50080a408272f",
+      "source_label": "ClinicalChunk",
+      "target_id": "medication:artesunate",
+      "target_label": "Medication",
+      "document_id": "ICMR_STW_neuro-infections_b55aa462",
+      "guideline_title": "Neuro-infections",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_neuro-infections_b55aa462",
+        "guideline_title": "Neuro-infections",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Inj Artesunate 2.4 mg/kg IM or IV 3 doses"
+      },
+      "source_text": "Inj Artesunate 2.4 mg/kg IM or IV 3 doses"
+    },
+    {
+      "id": "0b03b2f41c2969d043d39465b02c7433bdc2eb99f5f9b449f74e0cf3c507f99a",
+      "type": "SUPPORTED_BY",
+      "source_id": "medication:quinine",
+      "source_label": "Medication",
+      "target_id": "clinicalchunk:5bb50fe37af50080a408272f",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_neuro-infections_b55aa462",
+      "guideline_title": "Neuro-infections",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_neuro-infections_b55aa462",
+        "guideline_title": "Neuro-infections",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Inj Quinine 20 mg/kg IV stat followed by 10mg/kg"
+      },
+      "source_text": "Inj Quinine 20 mg/kg IV stat followed by 10mg/kg"
+    },
+    {
+      "id": "9a7388af0559b99c87e246e83885487e081ef4d0f97f77409cad943a3886fe78",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:5bb50fe37af50080a408272f",
+      "source_label": "ClinicalChunk",
+      "target_id": "medication:quinine",
+      "target_label": "Medication",
+      "document_id": "ICMR_STW_neuro-infections_b55aa462",
+      "guideline_title": "Neuro-infections",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_neuro-infections_b55aa462",
+        "guideline_title": "Neuro-infections",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Inj Quinine 20 mg/kg IV stat followed by 10mg/kg"
+      },
+      "source_text": "Inj Quinine 20 mg/kg IV stat followed by 10mg/kg"
+    },
+    {
+      "id": "64e7014c3c03ef3ca5fe8e8de22c7c2f5afc4d6af0f54c1393629126ba0e156c",
+      "type": "SUPPORTED_BY",
+      "source_id": "medication:doxycycline",
+      "source_label": "Medication",
+      "target_id": "clinicalchunk:5bb50fe37af50080a408272f",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_neuro-infections_b55aa462",
+      "guideline_title": "Neuro-infections",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_neuro-infections_b55aa462",
+        "guideline_title": "Neuro-infections",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "days + Doxycycline 3 mg/kg OD for 7 days."
+      },
+      "source_text": "days + Doxycycline 3 mg/kg OD for 7 days."
+    },
+    {
+      "id": "a536792d938f5e85cb7b9256bd8f8b82674082746d247e17bd2dcbe8bae0ef6f",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:5bb50fe37af50080a408272f",
+      "source_label": "ClinicalChunk",
+      "target_id": "medication:doxycycline",
+      "target_label": "Medication",
+      "document_id": "ICMR_STW_neuro-infections_b55aa462",
+      "guideline_title": "Neuro-infections",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_neuro-infections_b55aa462",
+        "guideline_title": "Neuro-infections",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "days + Doxycycline 3 mg/kg OD for 7 days."
+      },
+      "source_text": "days + Doxycycline 3 mg/kg OD for 7 days."
+    },
+    {
+      "id": "b6f719ce0056676497e2e7e459200182ca4a11f97ccf520de367efcdd88a3372",
+      "type": "SUPPORTED_BY",
+      "source_id": "icd10code:g03-9",
+      "source_label": "ICD10Code",
+      "target_id": "clinicalchunk:5bb50fe37af50080a408272f",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_neuro-infections_b55aa462",
+      "guideline_title": "Neuro-infections",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_neuro-infections_b55aa462",
+        "guideline_title": "Neuro-infections",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "ICD-10-G03.9"
+      },
+      "source_text": "ICD-10-G03.9"
+    },
+    {
+      "id": "38e3eeee7c7dcd14e6ff8ed47fa742d13e60fea7b5abe7c7dff66ca510d73bfc",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:5bb50fe37af50080a408272f",
+      "source_label": "ClinicalChunk",
+      "target_id": "icd10code:g03-9",
+      "target_label": "ICD10Code",
+      "document_id": "ICMR_STW_neuro-infections_b55aa462",
+      "guideline_title": "Neuro-infections",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_neuro-infections_b55aa462",
+        "guideline_title": "Neuro-infections",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "ICD-10-G03.9"
+      },
+      "source_text": "ICD-10-G03.9"
+    },
+    {
+      "id": "b8aaa6efb11a8a36975bcd54137a1d28d06485d42d52c356b126340c9f4b1c4c",
+      "type": "MENTIONS",
+      "source_id": "disease:neuroinfections",
+      "source_label": "Disease",
+      "target_id": "icd10code:g03-9",
+      "target_label": "ICD10Code",
+      "document_id": "ICMR_STW_neuro-infections_b55aa462",
+      "guideline_title": "Neuro-infections",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_neuro-infections_b55aa462",
+        "guideline_title": "Neuro-infections",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "ICD-10-G03.9"
+      },
+      "source_text": "ICD-10-G03.9"
+    },
+    {
+      "id": "06fc781b6f64d6948a8f782709dd1b95c45ef7f732f8bdf282eadccac5e5ab9f",
+      "type": "SUPPORTED_BY",
+      "source_id": "symptom:seizure",
+      "source_label": "Symptom",
+      "target_id": "clinicalchunk:52191759439d9a82b4cc22fa",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_neuro-infections_b55aa462",
+      "guideline_title": "Neuro-infections",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_neuro-infections_b55aa462",
+        "guideline_title": "Neuro-infections",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Afebrile,hemodynamically stable,seizure"
+      },
+      "source_text": "Afebrile,hemodynamically stable,seizure"
+    },
+    {
+      "id": "2720e275755e7c4d795ac79f5969e42a9578dded82c39a47857491929baaef60",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:52191759439d9a82b4cc22fa",
+      "source_label": "ClinicalChunk",
+      "target_id": "symptom:seizure",
+      "target_label": "Symptom",
+      "document_id": "ICMR_STW_neuro-infections_b55aa462",
+      "guideline_title": "Neuro-infections",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_neuro-infections_b55aa462",
+        "guideline_title": "Neuro-infections",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Afebrile,hemodynamically stable,seizure"
+      },
+      "source_text": "Afebrile,hemodynamically stable,seizure"
+    },
+    {
+      "id": "afcaaa261693f4171b6dab7c9331381b0a331cb56862f6ec4515de1e53e594a6",
+      "type": "HAS_SYMPTOM",
+      "source_id": "disease:neuroinfections",
+      "source_label": "Disease",
+      "target_id": "symptom:seizure",
+      "target_label": "Symptom",
+      "document_id": "ICMR_STW_neuro-infections_b55aa462",
+      "guideline_title": "Neuro-infections",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_neuro-infections_b55aa462",
+        "guideline_title": "Neuro-infections",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Afebrile,hemodynamically stable,seizure"
+      },
+      "source_text": "Afebrile,hemodynamically stable,seizure"
+    },
+    {
+      "id": "aab1004c1621b83f7c9b2a5715a7d949dc803574df1f5d7d64660f831a434bb2",
+      "type": "SUPPORTED_BY",
+      "source_id": "clinicalfinding:oedema",
+      "source_label": "ClinicalFinding",
+      "target_id": "clinicalchunk:28dde10059bbd4da19f4a457",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_neuro-infections_b55aa462",
+      "guideline_title": "Neuro-infections",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_neuro-infections_b55aa462",
+        "guideline_title": "Neuro-infections",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "hemorrhage/infarcts/focal edema or lesions"
+      },
+      "source_text": "hemorrhage/infarcts/focal edema or lesions"
+    },
+    {
+      "id": "d51d7b685f549a6a460d396df406be7f968123c6fb40273969d52002e68047d2",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:28dde10059bbd4da19f4a457",
+      "source_label": "ClinicalChunk",
+      "target_id": "clinicalfinding:oedema",
+      "target_label": "ClinicalFinding",
+      "document_id": "ICMR_STW_neuro-infections_b55aa462",
+      "guideline_title": "Neuro-infections",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_neuro-infections_b55aa462",
+        "guideline_title": "Neuro-infections",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "hemorrhage/infarcts/focal edema or lesions"
+      },
+      "source_text": "hemorrhage/infarcts/focal edema or lesions"
+    },
+    {
+      "id": "90baa360f247bbe5158a3731cc5821aebd0e63a6dfdfc24c0355bc24af96efbf",
+      "type": "HAS_FINDING",
+      "source_id": "disease:neuroinfections",
+      "source_label": "Disease",
+      "target_id": "clinicalfinding:oedema",
+      "target_label": "ClinicalFinding",
+      "document_id": "ICMR_STW_neuro-infections_b55aa462",
+      "guideline_title": "Neuro-infections",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_neuro-infections_b55aa462",
+        "guideline_title": "Neuro-infections",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "hemorrhage/infarcts/focal edema or lesions"
+      },
+      "source_text": "hemorrhage/infarcts/focal edema or lesions"
+    },
+    {
+      "id": "ee6a3d03f2c9f8c4a3c7a33bc165e4aa4d9d764c90687813b69112d8af74587e",
+      "type": "SUPPORTED_BY",
+      "source_id": "clinicalfinding:altered-sensorium",
+      "source_label": "ClinicalFinding",
+      "target_id": "clinicalchunk:28dde10059bbd4da19f4a457",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_neuro-infections_b55aa462",
+      "guideline_title": "Neuro-infections",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_neuro-infections_b55aa462",
+        "guideline_title": "Neuro-infections",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Altered sensorium/seizures/focal deficits/hemodynamic instability –where imaging and ICU management are required."
+      },
+      "source_text": "Altered sensorium/seizures/focal deficits/hemodynamic instability –where imaging and ICU management are required."
+    },
+    {
+      "id": "a64480dca85e64f2a3e0e6de79ff0bd578ea00b1598c093dff03dae87ce3923d",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:28dde10059bbd4da19f4a457",
+      "source_label": "ClinicalChunk",
+      "target_id": "clinicalfinding:altered-sensorium",
+      "target_label": "ClinicalFinding",
+      "document_id": "ICMR_STW_neuro-infections_b55aa462",
+      "guideline_title": "Neuro-infections",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_neuro-infections_b55aa462",
+        "guideline_title": "Neuro-infections",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Altered sensorium/seizures/focal deficits/hemodynamic instability –where imaging and ICU management are required."
+      },
+      "source_text": "Altered sensorium/seizures/focal deficits/hemodynamic instability –where imaging and ICU management are required."
+    },
+    {
+      "id": "824849a0fd5c940d1721f990718641d3059a5f62857fe54a9133ff023edf3738",
+      "type": "HAS_FINDING",
+      "source_id": "disease:neuroinfections",
+      "source_label": "Disease",
+      "target_id": "clinicalfinding:altered-sensorium",
+      "target_label": "ClinicalFinding",
+      "document_id": "ICMR_STW_neuro-infections_b55aa462",
+      "guideline_title": "Neuro-infections",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_neuro-infections_b55aa462",
+        "guideline_title": "Neuro-infections",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Altered sensorium/seizures/focal deficits/hemodynamic instability –where imaging and ICU management are required."
+      },
+      "source_text": "Altered sensorium/seizures/focal deficits/hemodynamic instability –where imaging and ICU management are required."
+    },
+    {
+      "id": "34b96b82b0eed5b3b2b837b82093c664181f390c60ff7529cc6d77053322931a",
+      "type": "SUPPORTED_BY",
+      "source_id": "diagnostictest:n-at-primary-care-level",
+      "source_label": "DiagnosticTest",
+      "target_id": "clinicalchunk:01809bbdb0bcc8751f7e8c1d",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_neuro-infections_b55aa462",
+      "guideline_title": "Neuro-infections",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_neuro-infections_b55aa462",
+        "guideline_title": "Neuro-infections",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "n AT PRIMARY CARE LEVEL"
+      },
+      "source_text": "n AT PRIMARY CARE LEVEL"
+    },
+    {
+      "id": "b30667e28fd84b534f155691d1e15c017c46e44b3f7d54e644ccb77d05ebba62",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:01809bbdb0bcc8751f7e8c1d",
+      "source_label": "ClinicalChunk",
+      "target_id": "diagnostictest:n-at-primary-care-level",
+      "target_label": "DiagnosticTest",
+      "document_id": "ICMR_STW_neuro-infections_b55aa462",
+      "guideline_title": "Neuro-infections",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_neuro-infections_b55aa462",
+        "guideline_title": "Neuro-infections",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "n AT PRIMARY CARE LEVEL"
+      },
+      "source_text": "n AT PRIMARY CARE LEVEL"
+    },
+    {
+      "id": "5b351f44f4c181ce208e94f7aca0bfaea522c15fe7846a5a8bdb1c41cbda106e",
+      "type": "REQUIRES_TEST",
+      "source_id": "disease:neuroinfections",
+      "source_label": "Disease",
+      "target_id": "diagnostictest:n-at-primary-care-level",
+      "target_label": "DiagnosticTest",
+      "document_id": "ICMR_STW_neuro-infections_b55aa462",
+      "guideline_title": "Neuro-infections",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_neuro-infections_b55aa462",
+        "guideline_title": "Neuro-infections",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "n AT PRIMARY CARE LEVEL"
+      },
+      "source_text": "n AT PRIMARY CARE LEVEL"
+    },
+    {
+      "id": "66a09b0fe9d2688929816f1ca948403eb612d2c341b0bb0b96550f51f492fafa",
+      "type": "SUPPORTED_BY",
+      "source_id": "diagnostictest:at-secondary-care-level-taluk-district-headquarters-hospital",
+      "source_label": "DiagnosticTest",
+      "target_id": "clinicalchunk:01809bbdb0bcc8751f7e8c1d",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_neuro-infections_b55aa462",
+      "guideline_title": "Neuro-infections",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_neuro-infections_b55aa462",
+        "guideline_title": "Neuro-infections",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "AT SECONDARY CARE LEVEL( TALUK, DISTRICT) HEADQUARTERS HOSPITAL"
+      },
+      "source_text": "AT SECONDARY CARE LEVEL( TALUK, DISTRICT) HEADQUARTERS HOSPITAL"
+    },
+    {
+      "id": "99baa11bfdb3a7af8a03ca54494110b732c68d6f223621edf8c0d42e6ed800bf",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:01809bbdb0bcc8751f7e8c1d",
+      "source_label": "ClinicalChunk",
+      "target_id": "diagnostictest:at-secondary-care-level-taluk-district-headquarters-hospital",
+      "target_label": "DiagnosticTest",
+      "document_id": "ICMR_STW_neuro-infections_b55aa462",
+      "guideline_title": "Neuro-infections",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_neuro-infections_b55aa462",
+        "guideline_title": "Neuro-infections",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "AT SECONDARY CARE LEVEL( TALUK, DISTRICT) HEADQUARTERS HOSPITAL"
+      },
+      "source_text": "AT SECONDARY CARE LEVEL( TALUK, DISTRICT) HEADQUARTERS HOSPITAL"
+    },
+    {
+      "id": "a7baf95c56b98cefecf2a9ffa4793c2707aded05779c688773f3c4b84868f607",
+      "type": "REQUIRES_TEST",
+      "source_id": "disease:neuroinfections",
+      "source_label": "Disease",
+      "target_id": "diagnostictest:at-secondary-care-level-taluk-district-headquarters-hospital",
+      "target_label": "DiagnosticTest",
+      "document_id": "ICMR_STW_neuro-infections_b55aa462",
+      "guideline_title": "Neuro-infections",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_neuro-infections_b55aa462",
+        "guideline_title": "Neuro-infections",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "AT SECONDARY CARE LEVEL( TALUK, DISTRICT) HEADQUARTERS HOSPITAL"
+      },
+      "source_text": "AT SECONDARY CARE LEVEL( TALUK, DISTRICT) HEADQUARTERS HOSPITAL"
+    },
+    {
+      "id": "1bba4940fca6622187a84388b24176342599ee325b43d4618f21498c106e5bf4",
+      "type": "SUPPORTED_BY",
+      "source_id": "diagnostictest:at-tertiary-care-hospitals-selected-district-hospitals-medical-colleges",
+      "source_label": "DiagnosticTest",
+      "target_id": "clinicalchunk:01809bbdb0bcc8751f7e8c1d",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_neuro-infections_b55aa462",
+      "guideline_title": "Neuro-infections",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_neuro-infections_b55aa462",
+        "guideline_title": "Neuro-infections",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "AT TERTIARY CARE HOSPITALS-SELECTED DISTRICT HOSPITALS/MEDICAL COLLEGES"
+      },
+      "source_text": "AT TERTIARY CARE HOSPITALS-SELECTED DISTRICT HOSPITALS/MEDICAL COLLEGES"
+    },
+    {
+      "id": "69e69ce74bf973e9ffebad8a426f5c8a4f30b68feb4fb0b84f29060d09c3d287",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:01809bbdb0bcc8751f7e8c1d",
+      "source_label": "ClinicalChunk",
+      "target_id": "diagnostictest:at-tertiary-care-hospitals-selected-district-hospitals-medical-colleges",
+      "target_label": "DiagnosticTest",
+      "document_id": "ICMR_STW_neuro-infections_b55aa462",
+      "guideline_title": "Neuro-infections",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_neuro-infections_b55aa462",
+        "guideline_title": "Neuro-infections",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "AT TERTIARY CARE HOSPITALS-SELECTED DISTRICT HOSPITALS/MEDICAL COLLEGES"
+      },
+      "source_text": "AT TERTIARY CARE HOSPITALS-SELECTED DISTRICT HOSPITALS/MEDICAL COLLEGES"
+    },
+    {
+      "id": "d00dbef5c8a397e40b85b75a4006d0b7a3136fe6a663a9ce59c6112d21fde3af",
+      "type": "REQUIRES_TEST",
+      "source_id": "disease:neuroinfections",
+      "source_label": "Disease",
+      "target_id": "diagnostictest:at-tertiary-care-hospitals-selected-district-hospitals-medical-colleges",
+      "target_label": "DiagnosticTest",
+      "document_id": "ICMR_STW_neuro-infections_b55aa462",
+      "guideline_title": "Neuro-infections",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_neuro-infections_b55aa462",
+        "guideline_title": "Neuro-infections",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "AT TERTIARY CARE HOSPITALS-SELECTED DISTRICT HOSPITALS/MEDICAL COLLEGES"
+      },
+      "source_text": "AT TERTIARY CARE HOSPITALS-SELECTED DISTRICT HOSPITALS/MEDICAL COLLEGES"
+    },
+    {
+      "id": "a0c5192a695733a0f0c9664c4fa39de85f76c36cb1800dcc498bbace67714804",
+      "type": "SUPPORTED_BY",
+      "source_id": "diagnostictest:complications",
+      "source_label": "DiagnosticTest",
+      "target_id": "clinicalchunk:5bb50fe37af50080a408272f",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_neuro-infections_b55aa462",
+      "guideline_title": "Neuro-infections",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_neuro-infections_b55aa462",
+        "guideline_title": "Neuro-infections",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "COMPLICATIONS"
+      },
+      "source_text": "COMPLICATIONS"
+    },
+    {
+      "id": "e6bf9eb17cd20b1812bc8d3529a2df9eed21135f95542523e780d1ac895efb2c",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:5bb50fe37af50080a408272f",
+      "source_label": "ClinicalChunk",
+      "target_id": "diagnostictest:complications",
+      "target_label": "DiagnosticTest",
+      "document_id": "ICMR_STW_neuro-infections_b55aa462",
+      "guideline_title": "Neuro-infections",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_neuro-infections_b55aa462",
+        "guideline_title": "Neuro-infections",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "COMPLICATIONS"
+      },
+      "source_text": "COMPLICATIONS"
+    },
+    {
+      "id": "7f921d96067a004575305add371fe6e8cd7f845cc2712cf3ee35221aadb5fd23",
+      "type": "REQUIRES_TEST",
+      "source_id": "disease:neuroinfections",
+      "source_label": "Disease",
+      "target_id": "diagnostictest:complications",
+      "target_label": "DiagnosticTest",
+      "document_id": "ICMR_STW_neuro-infections_b55aa462",
+      "guideline_title": "Neuro-infections",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_neuro-infections_b55aa462",
+        "guideline_title": "Neuro-infections",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "COMPLICATIONS"
+      },
+      "source_text": "COMPLICATIONS"
+    },
+    {
+      "id": "819bd51371b48beff3d591141c7b4b59e71b316d4cf33acffd9bad756e4282e9",
+      "type": "SUPPORTED_BY",
+      "source_id": "diagnostictest:criteria-for-discharge",
+      "source_label": "DiagnosticTest",
+      "target_id": "clinicalchunk:52191759439d9a82b4cc22fa",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_neuro-infections_b55aa462",
+      "guideline_title": "Neuro-infections",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_neuro-infections_b55aa462",
+        "guideline_title": "Neuro-infections",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "CRITERIA FOR DISCHARGE"
+      },
+      "source_text": "CRITERIA FOR DISCHARGE"
+    },
+    {
+      "id": "f457700524a4c925e86b4f637e6a21e56c2e7bf2dedecc066bf5a1b49893d221",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:52191759439d9a82b4cc22fa",
+      "source_label": "ClinicalChunk",
+      "target_id": "diagnostictest:criteria-for-discharge",
+      "target_label": "DiagnosticTest",
+      "document_id": "ICMR_STW_neuro-infections_b55aa462",
+      "guideline_title": "Neuro-infections",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_neuro-infections_b55aa462",
+        "guideline_title": "Neuro-infections",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "CRITERIA FOR DISCHARGE"
+      },
+      "source_text": "CRITERIA FOR DISCHARGE"
+    },
+    {
+      "id": "736e9538194434d1e429b389ecca3fc97e1068b519734553d7005ba46a300c3b",
+      "type": "REQUIRES_TEST",
+      "source_id": "disease:neuroinfections",
+      "source_label": "Disease",
+      "target_id": "diagnostictest:criteria-for-discharge",
+      "target_label": "DiagnosticTest",
+      "document_id": "ICMR_STW_neuro-infections_b55aa462",
+      "guideline_title": "Neuro-infections",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_neuro-infections_b55aa462",
+        "guideline_title": "Neuro-infections",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "CRITERIA FOR DISCHARGE"
+      },
+      "source_text": "CRITERIA FOR DISCHARGE"
+    },
+    {
+      "id": "4c09d6d7da786302586b639e0bda26b17b196c61b182a694f9887c5bda0cfaea",
+      "type": "SUPPORTED_BY",
+      "source_id": "diagnostictest:keep-a-high-threshold-for-invasive-procedures",
+      "source_label": "DiagnosticTest",
+      "target_id": "clinicalchunk:01809bbdb0bcc8751f7e8c1d",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_neuro-infections_b55aa462",
+      "guideline_title": "Neuro-infections",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_neuro-infections_b55aa462",
+        "guideline_title": "Neuro-infections",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "KEEP A HIGH THRESHOLD FOR INVASIVE PROCEDURES"
+      },
+      "source_text": "KEEP A HIGH THRESHOLD FOR INVASIVE PROCEDURES"
+    },
+    {
+      "id": "024d65f0c03ea0117f468b6e960f2d35e1beab59a443aef7237de77bf0f48c4a",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:01809bbdb0bcc8751f7e8c1d",
+      "source_label": "ClinicalChunk",
+      "target_id": "diagnostictest:keep-a-high-threshold-for-invasive-procedures",
+      "target_label": "DiagnosticTest",
+      "document_id": "ICMR_STW_neuro-infections_b55aa462",
+      "guideline_title": "Neuro-infections",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_neuro-infections_b55aa462",
+        "guideline_title": "Neuro-infections",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "KEEP A HIGH THRESHOLD FOR INVASIVE PROCEDURES"
+      },
+      "source_text": "KEEP A HIGH THRESHOLD FOR INVASIVE PROCEDURES"
+    },
+    {
+      "id": "35d1e9dcc7595b51f4261cbeb4615063360fe0807b707ad8fa7fd072a5180393",
+      "type": "REQUIRES_TEST",
+      "source_id": "disease:neuroinfections",
+      "source_label": "Disease",
+      "target_id": "diagnostictest:keep-a-high-threshold-for-invasive-procedures",
+      "target_label": "DiagnosticTest",
+      "document_id": "ICMR_STW_neuro-infections_b55aa462",
+      "guideline_title": "Neuro-infections",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_neuro-infections_b55aa462",
+        "guideline_title": "Neuro-infections",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "KEEP A HIGH THRESHOLD FOR INVASIVE PROCEDURES"
+      },
+      "source_text": "KEEP A HIGH THRESHOLD FOR INVASIVE PROCEDURES"
+    },
+    {
+      "id": "142d577d591f3aabfa84da5424b886fa11b6d53b2930d8add124762a748a46a5",
+      "type": "SUPPORTED_BY",
+      "source_id": "referralcriteria:urgent-referral-to-higher-centres-with-intensive-care-facilities",
+      "source_label": "ReferralCriteria",
+      "target_id": "clinicalchunk:65f3eb4ec52041f17b4b6cb7",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_neuro-infections_b55aa462",
+      "guideline_title": "Neuro-infections",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_neuro-infections_b55aa462",
+        "guideline_title": "Neuro-infections",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Urgent referral to higher centres with intensive care facilities"
+      },
+      "source_text": "Urgent referral to higher centres with intensive care facilities"
+    },
+    {
+      "id": "c296c20582211638aa9e42ec41f7e9dd2e8a8d02f87f4aaac5290bdbe0a44aeb",
+      "type": "REFER_IF",
+      "source_id": "disease:neuroinfections",
+      "source_label": "Disease",
+      "target_id": "referralcriteria:urgent-referral-to-higher-centres-with-intensive-care-facilities",
+      "target_label": "ReferralCriteria",
+      "document_id": "ICMR_STW_neuro-infections_b55aa462",
+      "guideline_title": "Neuro-infections",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_neuro-infections_b55aa462",
+        "guideline_title": "Neuro-infections",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Urgent referral to higher centres with intensive care facilities"
+      },
+      "source_text": "Urgent referral to higher centres with intensive care facilities"
+    },
+    {
+      "id": "8e91a9f92009eb873a36197155db7d57b8971ccd32ea8ca3922f8fcfb16211d7",
+      "type": "SUPPORTED_BY",
+      "source_id": "referralcriteria:if-uncomplicated-back-referral-to-secondary-care-centre-for-completing-treatment-regimen-monitoring",
+      "source_label": "ReferralCriteria",
+      "target_id": "clinicalchunk:5bb50fe37af50080a408272f",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_neuro-infections_b55aa462",
+      "guideline_title": "Neuro-infections",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_neuro-infections_b55aa462",
+        "guideline_title": "Neuro-infections",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "*If uncomplicated-back referral to Secondary care centre for completing treatment regimen/monitoring."
+      },
+      "source_text": "*If uncomplicated-back referral to Secondary care centre for completing treatment regimen/monitoring."
+    },
+    {
+      "id": "74270a1d84459be6774f648895c31d2ce5eed6f850deda7f1dbe14a4b4ad91f3",
+      "type": "REFER_IF",
+      "source_id": "disease:neuroinfections",
+      "source_label": "Disease",
+      "target_id": "referralcriteria:if-uncomplicated-back-referral-to-secondary-care-centre-for-completing-treatment-regimen-monitoring",
+      "target_label": "ReferralCriteria",
+      "document_id": "ICMR_STW_neuro-infections_b55aa462",
+      "guideline_title": "Neuro-infections",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_neuro-infections_b55aa462",
+        "guideline_title": "Neuro-infections",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "*If uncomplicated-back referral to Secondary care centre for completing treatment regimen/monitoring."
+      },
+      "source_text": "*If uncomplicated-back referral to Secondary care centre for completing treatment regimen/monitoring."
+    },
+    {
+      "id": "fcb7b08b098ee2b3682214b9f42b68937e296a98451b3961b5821ce66619f6da",
+      "type": "SUPPORTED_BY",
+      "source_id": "referralcriteria:afebrile-hemodynamically-stable-seizure",
+      "source_label": "ReferralCriteria",
+      "target_id": "clinicalchunk:52191759439d9a82b4cc22fa",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_neuro-infections_b55aa462",
+      "guideline_title": "Neuro-infections",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_neuro-infections_b55aa462",
+        "guideline_title": "Neuro-infections",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Afebrile,hemodynamically stable,seizure"
+      },
+      "source_text": "Afebrile,hemodynamically stable,seizure"
+    },
+    {
+      "id": "1c3b097471b443908b48708af2b0c42783055c45cbb581afaa3e085e4f60e891",
+      "type": "REFER_IF",
+      "source_id": "disease:neuroinfections",
+      "source_label": "Disease",
+      "target_id": "referralcriteria:afebrile-hemodynamically-stable-seizure",
+      "target_label": "ReferralCriteria",
+      "document_id": "ICMR_STW_neuro-infections_b55aa462",
+      "guideline_title": "Neuro-infections",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_neuro-infections_b55aa462",
+        "guideline_title": "Neuro-infections",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Afebrile,hemodynamically stable,seizure"
+      },
+      "source_text": "Afebrile,hemodynamically stable,seizure"
+    },
+    {
+      "id": "17a6887c7853a2f145ba35704c135e9f469634e6e46e366b7439ff42b6bfefe0",
+      "type": "SUPPORTED_BY",
+      "source_id": "referralcriteria:diagnosis-and-treatment-plan-made-and",
+      "source_label": "ReferralCriteria",
+      "target_id": "clinicalchunk:52191759439d9a82b4cc22fa",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_neuro-infections_b55aa462",
+      "guideline_title": "Neuro-infections",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_neuro-infections_b55aa462",
+        "guideline_title": "Neuro-infections",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Diagnosis and treatment plan made and"
+      },
+      "source_text": "Diagnosis and treatment plan made and"
+    },
+    {
+      "id": "94114e3c901358e63677b83a185930a31259048ba5324c60291c6c0bb57bf554",
+      "type": "REFER_IF",
+      "source_id": "disease:neuroinfections",
+      "source_label": "Disease",
+      "target_id": "referralcriteria:diagnosis-and-treatment-plan-made-and",
+      "target_label": "ReferralCriteria",
+      "document_id": "ICMR_STW_neuro-infections_b55aa462",
+      "guideline_title": "Neuro-infections",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_neuro-infections_b55aa462",
+        "guideline_title": "Neuro-infections",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Diagnosis and treatment plan made and"
+      },
+      "source_text": "Diagnosis and treatment plan made and"
+    },
+    {
+      "id": "35423da798c4e0aa7168bfd29f4c71ffb6f7ee7a56e863f9c2d4eec53ae1ace5",
+      "type": "SUPPORTED_BY",
+      "source_id": "referralcriteria:continuation-of-treatment-with-monitoring-can",
+      "source_label": "ReferralCriteria",
+      "target_id": "clinicalchunk:52191759439d9a82b4cc22fa",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_neuro-infections_b55aa462",
+      "guideline_title": "Neuro-infections",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_neuro-infections_b55aa462",
+        "guideline_title": "Neuro-infections",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Continuation of treatment with monitoring can"
+      },
+      "source_text": "Continuation of treatment with monitoring can"
+    },
+    {
+      "id": "f642693f7f105cc42ac310b0ff3ba1221f82926712b37b351e3f0923ce626bdd",
+      "type": "REFER_IF",
+      "source_id": "disease:neuroinfections",
+      "source_label": "Disease",
+      "target_id": "referralcriteria:continuation-of-treatment-with-monitoring-can",
+      "target_label": "ReferralCriteria",
+      "document_id": "ICMR_STW_neuro-infections_b55aa462",
+      "guideline_title": "Neuro-infections",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_neuro-infections_b55aa462",
+        "guideline_title": "Neuro-infections",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Continuation of treatment with monitoring can"
+      },
+      "source_text": "Continuation of treatment with monitoring can"
+    },
+    {
+      "id": "8f1bdbaade3215c8aadbb3def0e53f9e262d80219e40e3295991673bc41ecd8a",
+      "type": "SUPPORTED_BY",
+      "source_id": "referralcriteria:be-ensured-for-the-prescribed-duration",
+      "source_label": "ReferralCriteria",
+      "target_id": "clinicalchunk:52191759439d9a82b4cc22fa",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_neuro-infections_b55aa462",
+      "guideline_title": "Neuro-infections",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_neuro-infections_b55aa462",
+        "guideline_title": "Neuro-infections",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "be ensured for the prescribed duration."
+      },
+      "source_text": "be ensured for the prescribed duration."
+    },
+    {
+      "id": "f00ea2a3f4d6f1ec3e68c91836765bf7e4a5c79147e35226ebb96c4bf7af435c",
+      "type": "REFER_IF",
+      "source_id": "disease:neuroinfections",
+      "source_label": "Disease",
+      "target_id": "referralcriteria:be-ensured-for-the-prescribed-duration",
+      "target_label": "ReferralCriteria",
+      "document_id": "ICMR_STW_neuro-infections_b55aa462",
+      "guideline_title": "Neuro-infections",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_neuro-infections_b55aa462",
+        "guideline_title": "Neuro-infections",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "be ensured for the prescribed duration."
+      },
+      "source_text": "be ensured for the prescribed duration."
+    },
+    {
+      "id": "5b3f1404a6c5c41763a6c20b1898b563e7da29c938842b2d31d36da67a4efd8e",
+      "type": "SUPPORTED_BY",
+      "source_id": "referralcriteria:emergency-ct-referral-to-centre-with-24-hour-ct-facilities",
+      "source_label": "ReferralCriteria",
+      "target_id": "clinicalchunk:52191759439d9a82b4cc22fa",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_neuro-infections_b55aa462",
+      "guideline_title": "Neuro-infections",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_neuro-infections_b55aa462",
+        "guideline_title": "Neuro-infections",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Emergency CT/referral to centre with 24 hour CT facilities"
+      },
+      "source_text": "Emergency CT/referral to centre with 24 hour CT facilities"
+    },
+    {
+      "id": "66f316561f9a638801250f101818d8be4cc724f3af04e88f0ee2513c85e9fa3b",
+      "type": "REFER_IF",
+      "source_id": "disease:neuroinfections",
+      "source_label": "Disease",
+      "target_id": "referralcriteria:emergency-ct-referral-to-centre-with-24-hour-ct-facilities",
+      "target_label": "ReferralCriteria",
+      "document_id": "ICMR_STW_neuro-infections_b55aa462",
+      "guideline_title": "Neuro-infections",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_neuro-infections_b55aa462",
+        "guideline_title": "Neuro-infections",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Emergency CT/referral to centre with 24 hour CT facilities"
+      },
+      "source_text": "Emergency CT/referral to centre with 24 hour CT facilities"
+    },
+    {
+      "id": "aedc2a770005d417e87bb7ee83c1ea3b567f68407b4205b2b3b731d25c46d656",
+      "type": "SUPPORTED_BY",
+      "source_id": "referralcriteria:urgent-referral-to-higher-centres-with-intensive",
+      "source_label": "ReferralCriteria",
+      "target_id": "clinicalchunk:65f3eb4ec52041f17b4b6cb7",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_neuro-infections_b55aa462",
+      "guideline_title": "Neuro-infections",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_neuro-infections_b55aa462",
+        "guideline_title": "Neuro-infections",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Urgent referral to higher centres with Intensive"
+      },
+      "source_text": "Urgent referral to higher centres with Intensive"
+    },
+    {
+      "id": "7cf5e26f0c3a4b9fa3cfdfd6ffb80df6e97fc2666a3068609873238d8359042c",
+      "type": "REFER_IF",
+      "source_id": "disease:neuroinfections",
+      "source_label": "Disease",
+      "target_id": "referralcriteria:urgent-referral-to-higher-centres-with-intensive",
+      "target_label": "ReferralCriteria",
+      "document_id": "ICMR_STW_neuro-infections_b55aa462",
+      "guideline_title": "Neuro-infections",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_neuro-infections_b55aa462",
+        "guideline_title": "Neuro-infections",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Urgent referral to higher centres with Intensive"
+      },
+      "source_text": "Urgent referral to higher centres with Intensive"
+    }
+  ]
+}

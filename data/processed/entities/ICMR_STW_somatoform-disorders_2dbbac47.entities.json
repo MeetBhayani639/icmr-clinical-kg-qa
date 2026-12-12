@@ -1,0 +1,3013 @@
+{
+  "document_id": "ICMR_STW_somatoform-disorders_2dbbac47",
+  "guideline_title": "Somatoform Disorders",
+  "source_checksum": "1160620fef5424fba142c76e048a616f706cdcbd0604cd9a380eaf4204e00efa",
+  "extraction_method": "rule_nlp_extracted",
+  "node_count": 46,
+  "relationship_count": 104,
+  "nodes": [
+    {
+      "id": "guideline:somatoform-disorders",
+      "label": "Guideline",
+      "name": "Somatoform Disorders",
+      "document_id": "ICMR_STW_somatoform-disorders_2dbbac47",
+      "guideline_title": "Somatoform Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_somatoform-disorders_2dbbac47",
+          "guideline_title": "Somatoform Disorders",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Somatoform Disorders"
+        }
+      ],
+      "properties": {
+        "source_url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1725952330_psychiatry_somatoform_disorder.pdf",
+        "original_filename": "ICMR_STW_somatoform-disorders_2dbbac47.pdf",
+        "specialty": "Psychiatry"
+      }
+    },
+    {
+      "id": "organization:indian-council-of-medical-research",
+      "label": "Organization",
+      "name": "Indian Council of Medical Research",
+      "document_id": "ICMR_STW_somatoform-disorders_2dbbac47",
+      "guideline_title": "Somatoform Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_somatoform-disorders_2dbbac47",
+          "guideline_title": "Somatoform Disorders",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "© Indian Council of Medical Research and Department of Health Research, Ministry of Health & Family Welfare, Government of India."
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "organization:department-of-health-research",
+      "label": "Organization",
+      "name": "Department of Health Research",
+      "document_id": "ICMR_STW_somatoform-disorders_2dbbac47",
+      "guideline_title": "Somatoform Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_somatoform-disorders_2dbbac47",
+          "guideline_title": "Somatoform Disorders",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "© Indian Council of Medical Research and Department of Health Research, Ministry of Health & Family Welfare, Government of India."
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "disease:somatoform-disorder-sd",
+      "label": "Disease",
+      "name": "SOMATOFORM DISORDER (SD)",
+      "document_id": "ICMR_STW_somatoform-disorders_2dbbac47",
+      "guideline_title": "Somatoform Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_somatoform-disorders_2dbbac47",
+          "guideline_title": "Somatoform Disorders",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "SOMATOFORM DISORDER (SD)"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "workflow:somatoform-disorder-sd",
+      "label": "Workflow",
+      "name": "SOMATOFORM DISORDER (SD)",
+      "document_id": "ICMR_STW_somatoform-disorders_2dbbac47",
+      "guideline_title": "Somatoform Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_somatoform-disorders_2dbbac47",
+          "guideline_title": "Somatoform Disorders",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "SOMATOFORM DISORDER (SD)"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "section:somatoform-disorder-sd-management",
+      "label": "Section",
+      "name": "SOMATOFORM DISORDER (SD) — Management",
+      "document_id": "ICMR_STW_somatoform-disorders_2dbbac47",
+      "guideline_title": "Somatoform Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_somatoform-disorders_2dbbac47",
+          "guideline_title": "Somatoform Disorders",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "MANAGEMENT"
+        }
+      ],
+      "properties": {
+        "section_type": "Management"
+      }
+    },
+    {
+      "id": "section:somatoform-disorder-sd-primary-care",
+      "label": "Section",
+      "name": "SOMATOFORM DISORDER (SD) — Primary Care",
+      "document_id": "ICMR_STW_somatoform-disorders_2dbbac47",
+      "guideline_title": "Somatoform Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_somatoform-disorders_2dbbac47",
+          "guideline_title": "Somatoform Disorders",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "PRIMARY CARE"
+        }
+      ],
+      "properties": {
+        "section_type": "Primary Care"
+      }
+    },
+    {
+      "id": "section:somatoform-disorder-sd-treatment",
+      "label": "Section",
+      "name": "SOMATOFORM DISORDER (SD) — Treatment",
+      "document_id": "ICMR_STW_somatoform-disorders_2dbbac47",
+      "guideline_title": "Somatoform Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_somatoform-disorders_2dbbac47",
+          "guideline_title": "Somatoform Disorders",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "treatment"
+        }
+      ],
+      "properties": {
+        "section_type": "Treatment"
+      }
+    },
+    {
+      "id": "section:somatoform-disorder-sd-symptoms",
+      "label": "Section",
+      "name": "SOMATOFORM DISORDER (SD) — Symptoms",
+      "document_id": "ICMR_STW_somatoform-disorders_2dbbac47",
+      "guideline_title": "Somatoform Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_somatoform-disorders_2dbbac47",
+          "guideline_title": "Somatoform Disorders",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "symptoms"
+        },
+        {
+          "document_id": "ICMR_STW_somatoform-disorders_2dbbac47",
+          "guideline_title": "Somatoform Disorders",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "SYMPTOMS"
+        }
+      ],
+      "properties": {
+        "section_type": "Symptoms"
+      }
+    },
+    {
+      "id": "section:somatoform-disorder-sd-secondary-care",
+      "label": "Section",
+      "name": "SOMATOFORM DISORDER (SD) — Secondary Care",
+      "document_id": "ICMR_STW_somatoform-disorders_2dbbac47",
+      "guideline_title": "Somatoform Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_somatoform-disorders_2dbbac47",
+          "guideline_title": "Somatoform Disorders",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "SECONDARY CARE"
+        }
+      ],
+      "properties": {
+        "section_type": "Secondary Care"
+      }
+    },
+    {
+      "id": "section:somatoform-disorder-sd-tertiary-care",
+      "label": "Section",
+      "name": "SOMATOFORM DISORDER (SD) — Tertiary Care",
+      "document_id": "ICMR_STW_somatoform-disorders_2dbbac47",
+      "guideline_title": "Somatoform Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_somatoform-disorders_2dbbac47",
+          "guideline_title": "Somatoform Disorders",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "TERTIARY CARE"
+        }
+      ],
+      "properties": {
+        "section_type": "Tertiary Care"
+      }
+    },
+    {
+      "id": "clinicalchunk:3a97121d261bab73aa8a71be",
+      "label": "ClinicalChunk",
+      "name": "Standard Treatment Workflow (STW) for the Management of SOMATOFORM DISORDER (SD) ICD10-F45 KEEP A HIGH THRESHOLD FOR INVASIVE PROCEDURES REFERENCES ∙ Desai G & Chaturvedi SK. Medically Unexplained Somatic Symptoms & Chronic Pain – assessment & management. A primer for Healthcare professionals. 1st Edition 2017. Paras medical publisher, Hyderabad, India. ∙ World Health Organization. ( 2017) . mhGAP training manuals for the mhGAP intervention guide for mental, neurological and substance use disorders in non-specialized health settings - version 2.0 ( for field testing) . World Health Organization. http://www.who.int/iris/handle/10665/259161. ∙ Agarwal V, Srivastava C & Sitholey P. Clinical Practice Guidelines for the Management of Paediatric Somatoform disorders. Indian Psychiatric Society – Practice guidelines 2018. ∙ Guidance for health professionals on medically unexplained symptoms (MUS)",
+      "document_id": "ICMR_STW_somatoform-disorders_2dbbac47",
+      "guideline_title": "Somatoform Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_somatoform-disorders_2dbbac47",
+          "guideline_title": "Somatoform Disorders",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Standard Treatment Workﬂow (STW) for the Management of SOMATOFORM DISORDER (SD) ICD10-F45 KEEP A HIGH THRESHOLD FOR INVASIVE PROCEDURES REFERENCES ∙ Desai G & Chaturvedi SK. Medically Unexplained Somatic Symptoms & Chronic Pain – assessment & management. A primer for Healthcare professionals. 1st Edition 2017. Paras medical publisher, Hyderabad, India. ∙ World Health Organization. ( 2017) . mhGAP training manuals for the mhGAP intervention guide for mental, neurological and substance use disorde"
+        }
+      ],
+      "properties": {
+        "text": "Standard Treatment Workﬂow (STW) for the Management of SOMATOFORM DISORDER (SD) ICD10-F45 KEEP A HIGH THRESHOLD FOR INVASIVE PROCEDURES REFERENCES ∙ Desai G & Chaturvedi SK. Medically Unexplained Somatic Symptoms & Chronic Pain – assessment & management. A primer for Healthcare professionals. 1st Edition 2017. Paras medical publisher, Hyderabad, India. ∙ World Health Organization. ( 2017) . mhGAP training manuals for the mhGAP intervention guide for mental, neurological and substance use disorders in non-specialized health settings - version 2.0 ( for ﬁeld testing) . World Health Organization. http://www.who.int/iris/handle/10665/259161. ∙ Agarwal V, Srivastava C & Sitholey P. Clinical Practice Guidelines for the Management of Paediatric Somatoform disorders. Indian Psychiatric Society – Practice guidelines 2018. ∙ Guidance for health professionals on medically unexplained symptoms (MUS)",
+        "status": "extracted"
+      }
+    },
+    {
+      "id": "clinicalchunk:07cf3858b3eaae93e7b4a8d9",
+      "label": "ClinicalChunk",
+      "name": "- https://www.rcpsych.ac.uk/pdf/CHECKED%20MUS%20Guidance_A4_4pp_6.pdf ∙ Jacob KS. A simple protocol to manage patients with unexplained somatic symptoms in medical practice. Natl. Med. J. India. 2004; 17: 326-8 MANAGEMENT DIAGNOSTIC CRITERIA DIAGNOSTIC CRITERIA PRIMARY CARE ∙ Detailed physical examination ∙ Management of anemia and nutritional deficiencies ∙ Avoid irrational use of pain medications ∙ Low dose of antidepressant medications – Amitriptyline 12.5 mg to 50 mg (max) night dose ∙ Explain that onset of medication effect will take 2-3 weeks ∙ Validate the somatic symptoms ∙ Advise to engage in routine activities, physical exercise and relaxation techniques like deep breathing ∙ Discuss with family members that the symptom, distress and disability are genuine ∙ Strengthen supports ∙ Regular follow up 1. No improvement in 2nd line treatment 2. High suicidal risk 3. Needing intense",
+      "document_id": "ICMR_STW_somatoform-disorders_2dbbac47",
+      "guideline_title": "Somatoform Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_somatoform-disorders_2dbbac47",
+          "guideline_title": "Somatoform Disorders",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "- https://www.rcpsych.ac.uk/pdf/CHECKED%20MUS%20Guidance_A4_4pp_6.pdf ∙ Jacob KS. A simple protocol to manage patients with unexplained somatic symptoms in medical practice. Natl. Med. J. India. 2004; 17: 326-8 MANAGEMENT DIAGNOSTIC CRITERIA DIAGNOSTIC CRITERIA PRIMARY CARE ∙ Detailed physical examination ∙ Management of anemia and nutritional deﬁciencies ∙ Avoid irrational use of pain medications ∙ Low dose of antidepressant medications – Amitriptyline 12.5 mg to 50 mg (max) night dose ∙ Explai"
+        }
+      ],
+      "properties": {
+        "text": "- https://www.rcpsych.ac.uk/pdf/CHECKED%20MUS%20Guidance_A4_4pp_6.pdf ∙ Jacob KS. A simple protocol to manage patients with unexplained somatic symptoms in medical practice. Natl. Med. J. India. 2004; 17: 326-8 MANAGEMENT DIAGNOSTIC CRITERIA DIAGNOSTIC CRITERIA PRIMARY CARE ∙ Detailed physical examination ∙ Management of anemia and nutritional deﬁciencies ∙ Avoid irrational use of pain medications ∙ Low dose of antidepressant medications – Amitriptyline 12.5 mg to 50 mg (max) night dose ∙ Explain that onset of medication effect will take 2-3 weeks ∙ Validate the somatic symptoms ∙ Advise to engage in routine activities, physical exercise and relaxation techniques like deep breathing ∙ Discuss with family members that the symptom, distress and disability are genuine ∙ Strengthen supports ∙ Regular follow up 1. No improvement in 2nd line treatment 2. High suicidal risk 3. Needing intense",
+        "status": "extracted"
+      }
+    },
+    {
+      "id": "clinicalchunk:b1a6e3ae0fef56394dcc2cd7",
+      "label": "ClinicalChunk",
+      "name": "counselling/ psychotherapy 4. Difficult patients A. One or more somatic symptoms that are distressing or result in significant disruption of daily life. B. Excessive thoughts, feelings, or behaviours related to the somatic symptoms or associated health concerns as manifested by at least one of the following: 1. Disproportionate and persistent thoughts about the seriousness of one’s symptoms 2. Persistently high level of anxiety about health or symptoms 3. Excessive time and energy devoted to these symptoms or health concerns C. Although only one somatic symptom may not be continuously present, the state of being symptomatic is persistent (typically more than 6 months) A persistent course is characterized by severe symptoms, marked impairment, and long duration (more than 6 months) Severity: Mild – only one of the symptoms specified in criterion B is fulfilled Moderate – Two or more of the sym",
+      "document_id": "ICMR_STW_somatoform-disorders_2dbbac47",
+      "guideline_title": "Somatoform Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_somatoform-disorders_2dbbac47",
+          "guideline_title": "Somatoform Disorders",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "counselling/ psychotherapy 4. Diﬃcult patients A. One or more somatic symptoms that are distressing or result in signiﬁcant disruption of daily life. B. Excessive thoughts, feelings, or behaviours related to the somatic symptoms or associated health concerns as manifested by at least one of the following: 1. Disproportionate and persistent thoughts about the seriousness of one’s symptoms 2. Persistently high level of anxiety about health or symptoms 3. Excessive time and energy devoted to these "
+        }
+      ],
+      "properties": {
+        "text": "counselling/ psychotherapy 4. Diﬃcult patients A. One or more somatic symptoms that are distressing or result in signiﬁcant disruption of daily life. B. Excessive thoughts, feelings, or behaviours related to the somatic symptoms or associated health concerns as manifested by at least one of the following: 1. Disproportionate and persistent thoughts about the seriousness of one’s symptoms 2. Persistently high level of anxiety about health or symptoms 3. Excessive time and energy devoted to these symptoms or health concerns C. Although only one somatic symptom may not be continuously present, the state of being symptomatic is persistent (typically more than 6 months) A persistent course is characterized by severe symptoms, marked impairment, and long duration (more than 6 months) Severity: Mild – only one of the symptoms speciﬁed in criterion B is fulﬁlled Moderate – Two or more of the sym",
+        "status": "extracted"
+      }
+    },
+    {
+      "id": "clinicalchunk:adb7f85eec5a7edf1e0bf913",
+      "label": "ClinicalChunk",
+      "name": "ptoms specified in criterion B is fulfilled Severe – Two or more of the symptoms specified in criterion B are fulfilled, plus there are multiple somatic symptoms (or one very severe somatic symptom) Following list include the commonest symptoms 1. Pain symptoms at multiple sites (such as abdominal, back, chest, dysmenorrhea, dysuria, extremity, head, joint, rectal) is often present 2. Gastrointestinal sensations (pain, belching, regurgitation, vomiting, nausea) 3. Abnormal skin sensations (itching, burning, tingling, numbness, soreness) and blotchiness 4. Sexual and menstrual complaints (ejaculatory or erectile dysfunction, hyperemesis of pregnancy, irregular menses, menorrhagia, sexual indifference) are also common INITIAL ASSESSMENT ∙ Detailed clinical examination – to rule out any medical illnesses which might explain the symptoms ∙ Complete history of the onset of all symptoms, exacerbat",
+      "document_id": "ICMR_STW_somatoform-disorders_2dbbac47",
+      "guideline_title": "Somatoform Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_somatoform-disorders_2dbbac47",
+          "guideline_title": "Somatoform Disorders",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "ptoms speciﬁed in criterion B is fulﬁlled Severe – Two or more of the symptoms speciﬁed in criterion B are fulﬁlled, plus there are multiple somatic symptoms (or one very severe somatic symptom) Following list include the commonest symptoms 1. Pain symptoms at multiple sites (such as abdominal, back, chest, dysmenorrhea, dysuria, extremity, head, joint, rectal) is often present 2. Gastrointestinal sensations (pain, belching, regurgitation, vomiting, nausea) 3. Abnormal skin sensations (itching, "
+        }
+      ],
+      "properties": {
+        "text": "ptoms speciﬁed in criterion B is fulﬁlled Severe – Two or more of the symptoms speciﬁed in criterion B are fulﬁlled, plus there are multiple somatic symptoms (or one very severe somatic symptom) Following list include the commonest symptoms 1. Pain symptoms at multiple sites (such as abdominal, back, chest, dysmenorrhea, dysuria, extremity, head, joint, rectal) is often present 2. Gastrointestinal sensations (pain, belching, regurgitation, vomiting, nausea) 3. Abnormal skin sensations (itching, burning, tingling, numbness, soreness) and blotchiness 4. Sexual and menstrual complaints (ejaculatory or erectile dysfunction, hyperemesis of pregnancy, irregular menses, menorrhagia, sexual indifference) are also common INITIAL ASSESSMENT ∙ Detailed clinical examination – to rule out any medical illnesses which might explain the symptoms ∙ Complete history of the onset of all symptoms, exacerbat",
+        "status": "extracted"
+      }
+    },
+    {
+      "id": "clinicalchunk:a28a10931caa0f18282a087d",
+      "label": "ClinicalChunk",
+      "name": "ing and relieving factors ∙ Assessment for any other psychiatric illness such as depression or anxiety disorders PSYCHOSOCIAL ASSESSMENT ∙ Encourage to talk about psychosocial stressors if any ∙ Individual factors – poor copying skills, anxiety, life events, health anxiety, medical illnesses ∙ Family related factors – Substance use in family, interpersonal relationship with family, financial status ∙ Environmental factors – support system, peer relationship, work environment SOMATIZATION DISORDER/ MEDICALLY UNEXPLAINED SYMPTOMS This STW has been prepared by national experts of India with feasibility considerations for various levels of healthcare system in the country. These broad guidelines are advisory, and are based on expert opinions and available scientific evidence. There may be variations in the management of an individual patient based on his/her specific condition, as decided by th",
+      "document_id": "ICMR_STW_somatoform-disorders_2dbbac47",
+      "guideline_title": "Somatoform Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_somatoform-disorders_2dbbac47",
+          "guideline_title": "Somatoform Disorders",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "ing and relieving factors ∙ Assessment for any other psychiatric illness such as depression or anxiety disorders PSYCHOSOCIAL ASSESSMENT ∙ Encourage to talk about psychosocial stressors if any ∙ Individual factors – poor copying skills, anxiety, life events, health anxiety, medical illnesses ∙ Family related factors – Substance use in family, interpersonal relationship with family, ﬁnancial status ∙ Environmental factors – support system, peer relationship, work environment SOMATIZATION DISORDER"
+        }
+      ],
+      "properties": {
+        "text": "ing and relieving factors ∙ Assessment for any other psychiatric illness such as depression or anxiety disorders PSYCHOSOCIAL ASSESSMENT ∙ Encourage to talk about psychosocial stressors if any ∙ Individual factors – poor copying skills, anxiety, life events, health anxiety, medical illnesses ∙ Family related factors – Substance use in family, interpersonal relationship with family, ﬁnancial status ∙ Environmental factors – support system, peer relationship, work environment SOMATIZATION DISORDER/ MEDICALLY UNEXPLAINED SYMPTOMS This STW has been prepared by national experts of India with feasibility considerations for various levels of healthcare system in the country. These broad guidelines are advisory, and are based on expert opinions and available scientiﬁc evidence. There may be variations in the management of an individual patient based on his/her speciﬁc condition, as decided by th",
+        "status": "extracted"
+      }
+    },
+    {
+      "id": "clinicalchunk:bbfa13ad2e3a6c2088f79285",
+      "label": "ClinicalChunk",
+      "name": "e treating physician. There will be no indemnity for direct or indirect consequences. Kindly visit our web portal (stw.icmr.org.in) for more information. © Indian Council of Medical Research and Department of Health Research, Ministry of Health & Family Welfare, Government of India. Repeated subjective experience of physical symptoms which are not explained by any recognizable physical disease Bodily complaints are often the most common reason for consultation with health professionals ∙ Repeated request for investigations – despite negative findings and reassurance ∙ Doctor shopping and not satisfied with repeated reassurance CHALLENGES FACED BY THE DOCTOR PRESENTION TO A DOCTOR Pain at multiple sites Functional disturbance of different organ systems Fatigue and exhaustion Significant distress and impairment Focus of patient is on symptom relief rather than cause of illness REFER TO SECOND",
+      "document_id": "ICMR_STW_somatoform-disorders_2dbbac47",
+      "guideline_title": "Somatoform Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_somatoform-disorders_2dbbac47",
+          "guideline_title": "Somatoform Disorders",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "e treating physician. There will be no indemnity for direct or indirect consequences. Kindly visit our web portal (stw.icmr.org.in) for more information. © Indian Council of Medical Research and Department of Health Research, Ministry of Health & Family Welfare, Government of India. Repeated subjective experience of physical symptoms which are not explained by any recognizable physical disease Bodily complaints are often the most common reason for consultation with health professionals ∙ Repeate"
+        }
+      ],
+      "properties": {
+        "text": "e treating physician. There will be no indemnity for direct or indirect consequences. Kindly visit our web portal (stw.icmr.org.in) for more information. © Indian Council of Medical Research and Department of Health Research, Ministry of Health & Family Welfare, Government of India. Repeated subjective experience of physical symptoms which are not explained by any recognizable physical disease Bodily complaints are often the most common reason for consultation with health professionals ∙ Repeated request for investigations – despite negative ﬁndings and reassurance ∙ Doctor shopping and not satisﬁed with repeated reassurance CHALLENGES FACED BY THE DOCTOR PRESENTION TO A DOCTOR Pain at multiple sites Functional disturbance of different organ systems Fatigue and exhaustion Signiﬁcant distress and impairment Focus of patient is on symptom relief rather than cause of illness REFER TO SECOND",
+        "status": "extracted"
+      }
+    },
+    {
+      "id": "clinicalchunk:7b325db4a439ca3631138b32",
+      "label": "ClinicalChunk",
+      "name": "ARY CARE IF REFER TO TERTIARY CARE IF 1. Difficulty in making diagnosis 2. No improvement after 4 weeks of treatment with first line medications 3. Comorbid medical illness 4. Suicidal risk 5. Comorbid psychiatric illness SECONDARY CARE ∙ Investigations – to rule out any medical illnesses that might explain the symptoms ∙ Complete history with behavioural observation ∙ Use 2nd line medications – SSRIs (Escitalopram 10-20 mg, Sertraline 50-100 mg, Fluoxetine 20 mg) and SNRIs (Venlafaxine 75 – 150 mg, Duloxetine 30- 60 mg) ∙ Combination of two psychotropic medications (might be required if poor response to single medication) ∙ Brief counselling ∙ Psycho education – focusing on relationship between stress and physical symptoms ∙ Relaxation training, regular exercise, yoga and meditation TERTIARY CARE ∙ Inpatient care if needed ∙ Combination of two psychotropic medications (when required) ∙ Add",
+      "document_id": "ICMR_STW_somatoform-disorders_2dbbac47",
+      "guideline_title": "Somatoform Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_somatoform-disorders_2dbbac47",
+          "guideline_title": "Somatoform Disorders",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "ARY CARE IF REFER TO TERTIARY CARE IF 1. Diﬃculty in making diagnosis 2. No improvement after 4 weeks of treatment with ﬁrst line medications 3. Comorbid medical illness 4. Suicidal risk 5. Comorbid psychiatric illness SECONDARY CARE ∙ Investigations – to rule out any medical illnesses that might explain the symptoms ∙ Complete history with behavioural observation ∙ Use 2nd line medications – SSRIs (Escitalopram 10-20 mg, Sertraline 50-100 mg, Fluoxetine 20 mg) and SNRIs (Venlafaxine 75 – 150 mg"
+        }
+      ],
+      "properties": {
+        "text": "ARY CARE IF REFER TO TERTIARY CARE IF 1. Diﬃculty in making diagnosis 2. No improvement after 4 weeks of treatment with ﬁrst line medications 3. Comorbid medical illness 4. Suicidal risk 5. Comorbid psychiatric illness SECONDARY CARE ∙ Investigations – to rule out any medical illnesses that might explain the symptoms ∙ Complete history with behavioural observation ∙ Use 2nd line medications – SSRIs (Escitalopram 10-20 mg, Sertraline 50-100 mg, Fluoxetine 20 mg) and SNRIs (Venlafaxine 75 – 150 mg, Duloxetine 30- 60 mg) ∙ Combination of two psychotropic medications (might be required if poor response to single medication) ∙ Brief counselling ∙ Psycho education – focusing on relationship between stress and physical symptoms ∙ Relaxation training, regular exercise, yoga and meditation TERTIARY CARE ∙ Inpatient care if needed ∙ Combination of two psychotropic medications (when required) ∙ Add",
+        "status": "extracted"
+      }
+    },
+    {
+      "id": "clinicalchunk:adfd8b74b33b1ac92ecf02b2",
+      "label": "ClinicalChunk",
+      "name": "on second and third line medications – Duloxetine, Mirtazapine, anticonvulsants ( Lamotrigine, Pregabalin). Use of Gabapentin, Carbamazepine if chronic pain symptom predominates ∙ Structured Cognitive Behavioural Therapy, Cognitive restructuring, Mindfulness and acceptance based approach ∙ Use of alternative medicine approach – Yoga ∙ Collaborative approach – involve Physician, Neurology team and Pain Clinic referral (where indicated) ∙ Vocational rehabilitation if needed ∙ Physical therapies – guided exercise and physiotherapy Department of Health Research Ministry of Health and Family Welfare, Government of India October/ 2019 stw.icmr.org",
+      "document_id": "ICMR_STW_somatoform-disorders_2dbbac47",
+      "guideline_title": "Somatoform Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_somatoform-disorders_2dbbac47",
+          "guideline_title": "Somatoform Disorders",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "on second and third line medications – Duloxetine, Mirtazapine, anticonvulsants ( Lamotrigine, Pregabalin). Use of Gabapentin, Carbamazepine if chronic pain symptom predominates ∙ Structured Cognitive Behavioural Therapy, Cognitive restructuring, Mindfulness and acceptance based approach ∙ Use of alternative medicine approach – Yoga ∙ Collaborative approach – involve Physician, Neurology team and Pain Clinic referral (where indicated) ∙ Vocational rehabilitation if needed ∙ Physical therapies – "
+        }
+      ],
+      "properties": {
+        "text": "on second and third line medications – Duloxetine, Mirtazapine, anticonvulsants ( Lamotrigine, Pregabalin). Use of Gabapentin, Carbamazepine if chronic pain symptom predominates ∙ Structured Cognitive Behavioural Therapy, Cognitive restructuring, Mindfulness and acceptance based approach ∙ Use of alternative medicine approach – Yoga ∙ Collaborative approach – involve Physician, Neurology team and Pain Clinic referral (where indicated) ∙ Vocational rehabilitation if needed ∙ Physical therapies – guided exercise and physiotherapy Department of Health Research Ministry of Health and Family Welfare, Government of India October/ 2019 stw.icmr.org",
+        "status": "extracted"
+      }
+    },
+    {
+      "id": "icd10code:f45",
+      "label": "ICD10Code",
+      "name": "F45",
+      "document_id": "ICMR_STW_somatoform-disorders_2dbbac47",
+      "guideline_title": "Somatoform Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_somatoform-disorders_2dbbac47",
+          "guideline_title": "Somatoform Disorders",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "ICD10-F45"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "clinicalfinding:anaemia",
+      "label": "ClinicalFinding",
+      "name": "anaemia",
+      "document_id": "ICMR_STW_somatoform-disorders_2dbbac47",
+      "guideline_title": "Somatoform Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_somatoform-disorders_2dbbac47",
+          "guideline_title": "Somatoform Disorders",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "∙ Management of anemia and nutritional deficiencies"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "disease:anemia",
+      "label": "Disease",
+      "name": "anemia",
+      "document_id": "ICMR_STW_somatoform-disorders_2dbbac47",
+      "guideline_title": "Somatoform Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_somatoform-disorders_2dbbac47",
+          "guideline_title": "Somatoform Disorders",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "∙ Management of anemia and nutritional deficiencies"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "recommendation:11475ddcaa73f23c74476a00",
+      "label": "Recommendation",
+      "name": "∙ Avoid irrational use of pain medications",
+      "document_id": "ICMR_STW_somatoform-disorders_2dbbac47",
+      "guideline_title": "Somatoform Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_somatoform-disorders_2dbbac47",
+          "guideline_title": "Somatoform Disorders",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "∙ Avoid irrational use of pain medications"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "recommendation:690c71d1cb193e7b28e71f5d",
+      "label": "Recommendation",
+      "name": "No improvement in 2nd line",
+      "document_id": "ICMR_STW_somatoform-disorders_2dbbac47",
+      "guideline_title": "Somatoform Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_somatoform-disorders_2dbbac47",
+          "guideline_title": "Somatoform Disorders",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "1. No improvement in 2nd line"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "treatment:high-suicidal-risk",
+      "label": "Treatment",
+      "name": "High suicidal risk",
+      "document_id": "ICMR_STW_somatoform-disorders_2dbbac47",
+      "guideline_title": "Somatoform Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_somatoform-disorders_2dbbac47",
+          "guideline_title": "Somatoform Disorders",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "2. High suicidal risk"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "treatment:needing-intense-counselling",
+      "label": "Treatment",
+      "name": "Needing intense counselling/",
+      "document_id": "ICMR_STW_somatoform-disorders_2dbbac47",
+      "guideline_title": "Somatoform Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_somatoform-disorders_2dbbac47",
+          "guideline_title": "Somatoform Disorders",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "3. Needing intense counselling/"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "treatment:difficult-patients",
+      "label": "Treatment",
+      "name": "Difficult patients",
+      "document_id": "ICMR_STW_somatoform-disorders_2dbbac47",
+      "guideline_title": "Somatoform Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_somatoform-disorders_2dbbac47",
+          "guideline_title": "Somatoform Disorders",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "4. Diﬃcult patients"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "treatment:disproportionate-and-persistent-thoughts-about-the-seriousness-of-ones-symptoms",
+      "label": "Treatment",
+      "name": "Disproportionate and persistent thoughts about the seriousness of one’s symptoms",
+      "document_id": "ICMR_STW_somatoform-disorders_2dbbac47",
+      "guideline_title": "Somatoform Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_somatoform-disorders_2dbbac47",
+          "guideline_title": "Somatoform Disorders",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "1. Disproportionate and persistent thoughts about the seriousness of one’s symptoms"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "treatment:persistently-high-level-of-anxiety-about-health-or-symptoms",
+      "label": "Treatment",
+      "name": "Persistently high level of anxiety about health or symptoms",
+      "document_id": "ICMR_STW_somatoform-disorders_2dbbac47",
+      "guideline_title": "Somatoform Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_somatoform-disorders_2dbbac47",
+          "guideline_title": "Somatoform Disorders",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "2. Persistently high level of anxiety about health or symptoms"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "treatment:excessive-time-and-energy-devoted-to-these-symptoms-or-health-concerns",
+      "label": "Treatment",
+      "name": "Excessive time and energy devoted to these symptoms or health concerns",
+      "document_id": "ICMR_STW_somatoform-disorders_2dbbac47",
+      "guideline_title": "Somatoform Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_somatoform-disorders_2dbbac47",
+          "guideline_title": "Somatoform Disorders",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "3. Excessive time and energy devoted to these symptoms or health concerns"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "symptom:pain-symptoms-at-multiple-sites-such-as",
+      "label": "Symptom",
+      "name": "Pain symptoms at multiple sites (such as",
+      "document_id": "ICMR_STW_somatoform-disorders_2dbbac47",
+      "guideline_title": "Somatoform Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_somatoform-disorders_2dbbac47",
+          "guideline_title": "Somatoform Disorders",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "1. Pain symptoms at multiple sites (such as"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "symptom:painful-urination",
+      "label": "Symptom",
+      "name": "painful urination",
+      "document_id": "ICMR_STW_somatoform-disorders_2dbbac47",
+      "guideline_title": "Somatoform Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_somatoform-disorders_2dbbac47",
+          "guideline_title": "Somatoform Disorders",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "dysuria, extremity, head, joint, rectal) is often"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "symptom:gastrointestinal-sensations-pain",
+      "label": "Symptom",
+      "name": "Gastrointestinal sensations (pain",
+      "document_id": "ICMR_STW_somatoform-disorders_2dbbac47",
+      "guideline_title": "Somatoform Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_somatoform-disorders_2dbbac47",
+          "guideline_title": "Somatoform Disorders",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "2. Gastrointestinal sensations (pain, belching,"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "symptom:belching",
+      "label": "Symptom",
+      "name": "belching",
+      "document_id": "ICMR_STW_somatoform-disorders_2dbbac47",
+      "guideline_title": "Somatoform Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_somatoform-disorders_2dbbac47",
+          "guideline_title": "Somatoform Disorders",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "2. Gastrointestinal sensations (pain, belching,"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "symptom:vomiting",
+      "label": "Symptom",
+      "name": "vomiting",
+      "document_id": "ICMR_STW_somatoform-disorders_2dbbac47",
+      "guideline_title": "Somatoform Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_somatoform-disorders_2dbbac47",
+          "guideline_title": "Somatoform Disorders",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "regurgitation, vomiting, nausea)"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "symptom:nausea",
+      "label": "Symptom",
+      "name": "nausea",
+      "document_id": "ICMR_STW_somatoform-disorders_2dbbac47",
+      "guideline_title": "Somatoform Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_somatoform-disorders_2dbbac47",
+          "guideline_title": "Somatoform Disorders",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "regurgitation, vomiting, nausea)"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "symptom:itching",
+      "label": "Symptom",
+      "name": "itching",
+      "document_id": "ICMR_STW_somatoform-disorders_2dbbac47",
+      "guideline_title": "Somatoform Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_somatoform-disorders_2dbbac47",
+          "guideline_title": "Somatoform Disorders",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Abnormal skin sensations (itching, burning,"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "symptom:abnormal-skin-sensations-itching",
+      "label": "Symptom",
+      "name": "Abnormal skin sensations (itching",
+      "document_id": "ICMR_STW_somatoform-disorders_2dbbac47",
+      "guideline_title": "Somatoform Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_somatoform-disorders_2dbbac47",
+          "guideline_title": "Somatoform Disorders",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "3. Abnormal skin sensations (itching, burning,"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "symptom:burning",
+      "label": "Symptom",
+      "name": "burning",
+      "document_id": "ICMR_STW_somatoform-disorders_2dbbac47",
+      "guideline_title": "Somatoform Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_somatoform-disorders_2dbbac47",
+          "guideline_title": "Somatoform Disorders",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "3. Abnormal skin sensations (itching, burning,"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "symptom:sexual-and-menstrual-complaints",
+      "label": "Symptom",
+      "name": "Sexual and menstrual complaints",
+      "document_id": "ICMR_STW_somatoform-disorders_2dbbac47",
+      "guideline_title": "Somatoform Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_somatoform-disorders_2dbbac47",
+          "guideline_title": "Somatoform Disorders",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "4. Sexual and menstrual complaints"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "symptom:fatigue",
+      "label": "Symptom",
+      "name": "fatigue",
+      "document_id": "ICMR_STW_somatoform-disorders_2dbbac47",
+      "guideline_title": "Somatoform Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_somatoform-disorders_2dbbac47",
+          "guideline_title": "Somatoform Disorders",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Fatigue and"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "recommendation:158815e777255ae9baa2b3c8",
+      "label": "Recommendation",
+      "name": "∙ Use 2nd line medications – SSRIs (Escitalopram 10-20",
+      "document_id": "ICMR_STW_somatoform-disorders_2dbbac47",
+      "guideline_title": "Somatoform Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_somatoform-disorders_2dbbac47",
+          "guideline_title": "Somatoform Disorders",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "∙ Use 2nd line medications – SSRIs (Escitalopram 10-20"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "recommendation:3240a1dd590348b9e86e261d",
+      "label": "Recommendation",
+      "name": "anticonvulsants ( Lamotrigine, Pregabalin). Use of Gabapentin,",
+      "document_id": "ICMR_STW_somatoform-disorders_2dbbac47",
+      "guideline_title": "Somatoform Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_somatoform-disorders_2dbbac47",
+          "guideline_title": "Somatoform Disorders",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "anticonvulsants ( Lamotrigine, Pregabalin). Use of Gabapentin,"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "medication:carbamazepine",
+      "label": "Medication",
+      "name": "carbamazepine",
+      "document_id": "ICMR_STW_somatoform-disorders_2dbbac47",
+      "guideline_title": "Somatoform Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_somatoform-disorders_2dbbac47",
+          "guideline_title": "Somatoform Disorders",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Carbamazepine if chronic pain symptom predominates"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "recommendation:2118937bfffe07d5d0b60bf6",
+      "label": "Recommendation",
+      "name": "∙ Use of alternative medicine approach – Yoga",
+      "document_id": "ICMR_STW_somatoform-disorders_2dbbac47",
+      "guideline_title": "Somatoform Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_somatoform-disorders_2dbbac47",
+          "guideline_title": "Somatoform Disorders",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "∙ Use of alternative medicine approach – Yoga"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "treatment:physiotherapy",
+      "label": "Treatment",
+      "name": "physiotherapy",
+      "document_id": "ICMR_STW_somatoform-disorders_2dbbac47",
+      "guideline_title": "Somatoform Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_somatoform-disorders_2dbbac47",
+          "guideline_title": "Somatoform Disorders",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "∙ Physical therapies – guided exercise and physiotherapy"
+        }
+      ],
+      "properties": {}
+    }
+  ],
+  "relationships": [
+    {
+      "id": "db7d7407b5e626b30ceec78a3569514299b4ae31aa4d2f4d940d0a924cae1ccf",
+      "type": "PUBLISHED_BY",
+      "source_id": "guideline:somatoform-disorders",
+      "source_label": "Guideline",
+      "target_id": "organization:indian-council-of-medical-research",
+      "target_label": "Organization",
+      "document_id": "ICMR_STW_somatoform-disorders_2dbbac47",
+      "guideline_title": "Somatoform Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_somatoform-disorders_2dbbac47",
+        "guideline_title": "Somatoform Disorders",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "© Indian Council of Medical Research and Department of Health Research, Ministry of Health & Family Welfare, Government of India."
+      },
+      "source_text": "© Indian Council of Medical Research and Department of Health Research, Ministry of Health & Family Welfare, Government of India."
+    },
+    {
+      "id": "db8ed6de6fab74f4c38d3d302ca6df5fec9598fd3c47d2d7548b360c4129a320",
+      "type": "PUBLISHED_BY",
+      "source_id": "guideline:somatoform-disorders",
+      "source_label": "Guideline",
+      "target_id": "organization:department-of-health-research",
+      "target_label": "Organization",
+      "document_id": "ICMR_STW_somatoform-disorders_2dbbac47",
+      "guideline_title": "Somatoform Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_somatoform-disorders_2dbbac47",
+        "guideline_title": "Somatoform Disorders",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "© Indian Council of Medical Research and Department of Health Research, Ministry of Health & Family Welfare, Government of India."
+      },
+      "source_text": "© Indian Council of Medical Research and Department of Health Research, Ministry of Health & Family Welfare, Government of India."
+    },
+    {
+      "id": "56beeefad2f744e67d4ad03d755b653d1e3d8b0aecc57deb4ca139a4c7c10d18",
+      "type": "PART_OF_GUIDELINE",
+      "source_id": "workflow:somatoform-disorder-sd",
+      "source_label": "Workflow",
+      "target_id": "guideline:somatoform-disorders",
+      "target_label": "Guideline",
+      "document_id": "ICMR_STW_somatoform-disorders_2dbbac47",
+      "guideline_title": "Somatoform Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_somatoform-disorders_2dbbac47",
+        "guideline_title": "Somatoform Disorders",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "SOMATOFORM DISORDER (SD)"
+      },
+      "source_text": "SOMATOFORM DISORDER (SD)"
+    },
+    {
+      "id": "7238ad41010dacd6869e8cb4e4208e1999ad68db81ab50e2f8074c73afd67969",
+      "type": "MENTIONS",
+      "source_id": "workflow:somatoform-disorder-sd",
+      "source_label": "Workflow",
+      "target_id": "disease:somatoform-disorder-sd",
+      "target_label": "Disease",
+      "document_id": "ICMR_STW_somatoform-disorders_2dbbac47",
+      "guideline_title": "Somatoform Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_somatoform-disorders_2dbbac47",
+        "guideline_title": "Somatoform Disorders",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "SOMATOFORM DISORDER (SD)"
+      },
+      "source_text": "SOMATOFORM DISORDER (SD)"
+    },
+    {
+      "id": "f1ed3c0a470f682df6d94366f6cf6813da087b0a0d26654b0dd06a8375f0a403",
+      "type": "HAS_SECTION",
+      "source_id": "workflow:somatoform-disorder-sd",
+      "source_label": "Workflow",
+      "target_id": "section:somatoform-disorder-sd-management",
+      "target_label": "Section",
+      "document_id": "ICMR_STW_somatoform-disorders_2dbbac47",
+      "guideline_title": "Somatoform Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_somatoform-disorders_2dbbac47",
+        "guideline_title": "Somatoform Disorders",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "MANAGEMENT"
+      },
+      "source_text": "MANAGEMENT"
+    },
+    {
+      "id": "bc07c793d133faa29365fae8dcb82ee92364e8385945bbc9a2673667f49abcd8",
+      "type": "HAS_SECTION",
+      "source_id": "workflow:somatoform-disorder-sd",
+      "source_label": "Workflow",
+      "target_id": "section:somatoform-disorder-sd-primary-care",
+      "target_label": "Section",
+      "document_id": "ICMR_STW_somatoform-disorders_2dbbac47",
+      "guideline_title": "Somatoform Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_somatoform-disorders_2dbbac47",
+        "guideline_title": "Somatoform Disorders",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "PRIMARY CARE"
+      },
+      "source_text": "PRIMARY CARE"
+    },
+    {
+      "id": "d65e73d3c9071b6f799ce4be893491e0df07928c0015efb75022da924051bab4",
+      "type": "HAS_SECTION",
+      "source_id": "workflow:somatoform-disorder-sd",
+      "source_label": "Workflow",
+      "target_id": "section:somatoform-disorder-sd-treatment",
+      "target_label": "Section",
+      "document_id": "ICMR_STW_somatoform-disorders_2dbbac47",
+      "guideline_title": "Somatoform Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_somatoform-disorders_2dbbac47",
+        "guideline_title": "Somatoform Disorders",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "treatment"
+      },
+      "source_text": "treatment"
+    },
+    {
+      "id": "9cee14fb093d8e1f037e27ab81bd2de44410ac9430bdc2ff83296eb0178d7a08",
+      "type": "HAS_SECTION",
+      "source_id": "workflow:somatoform-disorder-sd",
+      "source_label": "Workflow",
+      "target_id": "section:somatoform-disorder-sd-symptoms",
+      "target_label": "Section",
+      "document_id": "ICMR_STW_somatoform-disorders_2dbbac47",
+      "guideline_title": "Somatoform Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_somatoform-disorders_2dbbac47",
+        "guideline_title": "Somatoform Disorders",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "symptoms"
+      },
+      "source_text": "symptoms"
+    },
+    {
+      "id": "5f221e09312ab8a7caa96ef7dcde185893ea4d1a33922b4920c40a10b5357f73",
+      "type": "HAS_SECTION",
+      "source_id": "workflow:somatoform-disorder-sd",
+      "source_label": "Workflow",
+      "target_id": "section:somatoform-disorder-sd-secondary-care",
+      "target_label": "Section",
+      "document_id": "ICMR_STW_somatoform-disorders_2dbbac47",
+      "guideline_title": "Somatoform Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_somatoform-disorders_2dbbac47",
+        "guideline_title": "Somatoform Disorders",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "SECONDARY CARE"
+      },
+      "source_text": "SECONDARY CARE"
+    },
+    {
+      "id": "b6e7cffddf66afd9a2769199cd46ec8db7096317267c9c3f7913651b80cea7b8",
+      "type": "HAS_SECTION",
+      "source_id": "workflow:somatoform-disorder-sd",
+      "source_label": "Workflow",
+      "target_id": "section:somatoform-disorder-sd-tertiary-care",
+      "target_label": "Section",
+      "document_id": "ICMR_STW_somatoform-disorders_2dbbac47",
+      "guideline_title": "Somatoform Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_somatoform-disorders_2dbbac47",
+        "guideline_title": "Somatoform Disorders",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "TERTIARY CARE"
+      },
+      "source_text": "TERTIARY CARE"
+    },
+    {
+      "id": "135d9ab80eae76bfd4aa8668fa79c3773de6bc9c3bcb76081122b3c75146212a",
+      "type": "HAS_CHUNK",
+      "source_id": "workflow:somatoform-disorder-sd",
+      "source_label": "Workflow",
+      "target_id": "clinicalchunk:3a97121d261bab73aa8a71be",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_somatoform-disorders_2dbbac47",
+      "guideline_title": "Somatoform Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_somatoform-disorders_2dbbac47",
+        "guideline_title": "Somatoform Disorders",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Standard Treatment Workﬂow (STW) for the Management of SOMATOFORM DISORDER (SD) ICD10-F45 KEEP A HIGH THRESHOLD FOR INVASIVE PROCEDURES REFERENCES ∙ Desai G & Chaturvedi SK. Medically Unexplained Somatic Symptoms & Chronic Pain – assessment & management. A primer for Healthcare professionals. 1st Edition 2017. Paras medical publisher, Hyderabad, India. ∙ World Health Organization. ( 2017) . mhGAP training manuals for the mhGAP intervention guide for mental, neurological and substance use disorde"
+      },
+      "source_text": "Standard Treatment Workﬂow (STW) for the Management of SOMATOFORM DISORDER (SD) ICD10-F45 KEEP A HIGH THRESHOLD FOR INVASIVE PROCEDURES REFERENCES ∙ Desai G & Chaturvedi SK. Medically Unexplained Somatic Symptoms & Chronic Pain – assessment & management. A primer for Healthcare professionals. 1st Edition 2017. Paras medical publisher, Hyderabad, India. ∙ World Health Organization. ( 2017) . mhGAP training manuals for the mhGAP intervention guide for mental, neurological and substance use disorde"
+    },
+    {
+      "id": "d74a7b3337b56200e3b4b358d8c89719bac18ca50da2096bb227135008f70301",
+      "type": "HAS_CHUNK",
+      "source_id": "workflow:somatoform-disorder-sd",
+      "source_label": "Workflow",
+      "target_id": "clinicalchunk:07cf3858b3eaae93e7b4a8d9",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_somatoform-disorders_2dbbac47",
+      "guideline_title": "Somatoform Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_somatoform-disorders_2dbbac47",
+        "guideline_title": "Somatoform Disorders",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "- https://www.rcpsych.ac.uk/pdf/CHECKED%20MUS%20Guidance_A4_4pp_6.pdf ∙ Jacob KS. A simple protocol to manage patients with unexplained somatic symptoms in medical practice. Natl. Med. J. India. 2004; 17: 326-8 MANAGEMENT DIAGNOSTIC CRITERIA DIAGNOSTIC CRITERIA PRIMARY CARE ∙ Detailed physical examination ∙ Management of anemia and nutritional deﬁciencies ∙ Avoid irrational use of pain medications ∙ Low dose of antidepressant medications – Amitriptyline 12.5 mg to 50 mg (max) night dose ∙ Explai"
+      },
+      "source_text": "- https://www.rcpsych.ac.uk/pdf/CHECKED%20MUS%20Guidance_A4_4pp_6.pdf ∙ Jacob KS. A simple protocol to manage patients with unexplained somatic symptoms in medical practice. Natl. Med. J. India. 2004; 17: 326-8 MANAGEMENT DIAGNOSTIC CRITERIA DIAGNOSTIC CRITERIA PRIMARY CARE ∙ Detailed physical examination ∙ Management of anemia and nutritional deﬁciencies ∙ Avoid irrational use of pain medications ∙ Low dose of antidepressant medications – Amitriptyline 12.5 mg to 50 mg (max) night dose ∙ Explai"
+    },
+    {
+      "id": "e452391db55eb26531bbab51db3e9b6482af12c4be3be2bd9c7ffd551e7839b7",
+      "type": "HAS_CHUNK",
+      "source_id": "section:somatoform-disorder-sd-management",
+      "source_label": "Section",
+      "target_id": "clinicalchunk:07cf3858b3eaae93e7b4a8d9",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_somatoform-disorders_2dbbac47",
+      "guideline_title": "Somatoform Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_somatoform-disorders_2dbbac47",
+        "guideline_title": "Somatoform Disorders",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "- https://www.rcpsych.ac.uk/pdf/CHECKED%20MUS%20Guidance_A4_4pp_6.pdf ∙ Jacob KS. A simple protocol to manage patients with unexplained somatic symptoms in medical practice. Natl. Med. J. India. 2004; 17: 326-8 MANAGEMENT DIAGNOSTIC CRITERIA DIAGNOSTIC CRITERIA PRIMARY CARE ∙ Detailed physical examination ∙ Management of anemia and nutritional deﬁciencies ∙ Avoid irrational use of pain medications ∙ Low dose of antidepressant medications – Amitriptyline 12.5 mg to 50 mg (max) night dose ∙ Explai"
+      },
+      "source_text": "- https://www.rcpsych.ac.uk/pdf/CHECKED%20MUS%20Guidance_A4_4pp_6.pdf ∙ Jacob KS. A simple protocol to manage patients with unexplained somatic symptoms in medical practice. Natl. Med. J. India. 2004; 17: 326-8 MANAGEMENT DIAGNOSTIC CRITERIA DIAGNOSTIC CRITERIA PRIMARY CARE ∙ Detailed physical examination ∙ Management of anemia and nutritional deﬁciencies ∙ Avoid irrational use of pain medications ∙ Low dose of antidepressant medications – Amitriptyline 12.5 mg to 50 mg (max) night dose ∙ Explai"
+    },
+    {
+      "id": "65d6aac90a68b3216c6db1e85ae162c5368189e877a1f4e45a8f95891b8163e4",
+      "type": "HAS_CHUNK",
+      "source_id": "section:somatoform-disorder-sd-primary-care",
+      "source_label": "Section",
+      "target_id": "clinicalchunk:07cf3858b3eaae93e7b4a8d9",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_somatoform-disorders_2dbbac47",
+      "guideline_title": "Somatoform Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_somatoform-disorders_2dbbac47",
+        "guideline_title": "Somatoform Disorders",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "- https://www.rcpsych.ac.uk/pdf/CHECKED%20MUS%20Guidance_A4_4pp_6.pdf ∙ Jacob KS. A simple protocol to manage patients with unexplained somatic symptoms in medical practice. Natl. Med. J. India. 2004; 17: 326-8 MANAGEMENT DIAGNOSTIC CRITERIA DIAGNOSTIC CRITERIA PRIMARY CARE ∙ Detailed physical examination ∙ Management of anemia and nutritional deﬁciencies ∙ Avoid irrational use of pain medications ∙ Low dose of antidepressant medications – Amitriptyline 12.5 mg to 50 mg (max) night dose ∙ Explai"
+      },
+      "source_text": "- https://www.rcpsych.ac.uk/pdf/CHECKED%20MUS%20Guidance_A4_4pp_6.pdf ∙ Jacob KS. A simple protocol to manage patients with unexplained somatic symptoms in medical practice. Natl. Med. J. India. 2004; 17: 326-8 MANAGEMENT DIAGNOSTIC CRITERIA DIAGNOSTIC CRITERIA PRIMARY CARE ∙ Detailed physical examination ∙ Management of anemia and nutritional deﬁciencies ∙ Avoid irrational use of pain medications ∙ Low dose of antidepressant medications – Amitriptyline 12.5 mg to 50 mg (max) night dose ∙ Explai"
+    },
+    {
+      "id": "d461f8c13d26d6276c0c774ed05b4f2b85187e6653254480039ae4e803a91ec4",
+      "type": "HAS_CHUNK",
+      "source_id": "section:somatoform-disorder-sd-treatment",
+      "source_label": "Section",
+      "target_id": "clinicalchunk:07cf3858b3eaae93e7b4a8d9",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_somatoform-disorders_2dbbac47",
+      "guideline_title": "Somatoform Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_somatoform-disorders_2dbbac47",
+        "guideline_title": "Somatoform Disorders",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "- https://www.rcpsych.ac.uk/pdf/CHECKED%20MUS%20Guidance_A4_4pp_6.pdf ∙ Jacob KS. A simple protocol to manage patients with unexplained somatic symptoms in medical practice. Natl. Med. J. India. 2004; 17: 326-8 MANAGEMENT DIAGNOSTIC CRITERIA DIAGNOSTIC CRITERIA PRIMARY CARE ∙ Detailed physical examination ∙ Management of anemia and nutritional deﬁciencies ∙ Avoid irrational use of pain medications ∙ Low dose of antidepressant medications – Amitriptyline 12.5 mg to 50 mg (max) night dose ∙ Explai"
+      },
+      "source_text": "- https://www.rcpsych.ac.uk/pdf/CHECKED%20MUS%20Guidance_A4_4pp_6.pdf ∙ Jacob KS. A simple protocol to manage patients with unexplained somatic symptoms in medical practice. Natl. Med. J. India. 2004; 17: 326-8 MANAGEMENT DIAGNOSTIC CRITERIA DIAGNOSTIC CRITERIA PRIMARY CARE ∙ Detailed physical examination ∙ Management of anemia and nutritional deﬁciencies ∙ Avoid irrational use of pain medications ∙ Low dose of antidepressant medications – Amitriptyline 12.5 mg to 50 mg (max) night dose ∙ Explai"
+    },
+    {
+      "id": "93644dbebd02a49a42d6ca0bb0b6e73f5f2885e75e8624bb5013a3072a92df79",
+      "type": "HAS_CHUNK",
+      "source_id": "section:somatoform-disorder-sd-treatment",
+      "source_label": "Section",
+      "target_id": "clinicalchunk:b1a6e3ae0fef56394dcc2cd7",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_somatoform-disorders_2dbbac47",
+      "guideline_title": "Somatoform Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_somatoform-disorders_2dbbac47",
+        "guideline_title": "Somatoform Disorders",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "counselling/ psychotherapy 4. Diﬃcult patients A. One or more somatic symptoms that are distressing or result in signiﬁcant disruption of daily life. B. Excessive thoughts, feelings, or behaviours related to the somatic symptoms or associated health concerns as manifested by at least one of the following: 1. Disproportionate and persistent thoughts about the seriousness of one’s symptoms 2. Persistently high level of anxiety about health or symptoms 3. Excessive time and energy devoted to these "
+      },
+      "source_text": "counselling/ psychotherapy 4. Diﬃcult patients A. One or more somatic symptoms that are distressing or result in signiﬁcant disruption of daily life. B. Excessive thoughts, feelings, or behaviours related to the somatic symptoms or associated health concerns as manifested by at least one of the following: 1. Disproportionate and persistent thoughts about the seriousness of one’s symptoms 2. Persistently high level of anxiety about health or symptoms 3. Excessive time and energy devoted to these "
+    },
+    {
+      "id": "8c3918e58d9250927f81ac18a25f9d83ced41d73c4d8116f303377d61f2a50cf",
+      "type": "HAS_CHUNK",
+      "source_id": "section:somatoform-disorder-sd-treatment",
+      "source_label": "Section",
+      "target_id": "clinicalchunk:adb7f85eec5a7edf1e0bf913",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_somatoform-disorders_2dbbac47",
+      "guideline_title": "Somatoform Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_somatoform-disorders_2dbbac47",
+        "guideline_title": "Somatoform Disorders",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "ptoms speciﬁed in criterion B is fulﬁlled Severe – Two or more of the symptoms speciﬁed in criterion B are fulﬁlled, plus there are multiple somatic symptoms (or one very severe somatic symptom) Following list include the commonest symptoms 1. Pain symptoms at multiple sites (such as abdominal, back, chest, dysmenorrhea, dysuria, extremity, head, joint, rectal) is often present 2. Gastrointestinal sensations (pain, belching, regurgitation, vomiting, nausea) 3. Abnormal skin sensations (itching, "
+      },
+      "source_text": "ptoms speciﬁed in criterion B is fulﬁlled Severe – Two or more of the symptoms speciﬁed in criterion B are fulﬁlled, plus there are multiple somatic symptoms (or one very severe somatic symptom) Following list include the commonest symptoms 1. Pain symptoms at multiple sites (such as abdominal, back, chest, dysmenorrhea, dysuria, extremity, head, joint, rectal) is often present 2. Gastrointestinal sensations (pain, belching, regurgitation, vomiting, nausea) 3. Abnormal skin sensations (itching, "
+    },
+    {
+      "id": "b23962de67b5645696836d4eb497783b7e44ef262e6f01ee4b66b36da452e3de",
+      "type": "HAS_CHUNK",
+      "source_id": "section:somatoform-disorder-sd-symptoms",
+      "source_label": "Section",
+      "target_id": "clinicalchunk:adb7f85eec5a7edf1e0bf913",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_somatoform-disorders_2dbbac47",
+      "guideline_title": "Somatoform Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_somatoform-disorders_2dbbac47",
+        "guideline_title": "Somatoform Disorders",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "ptoms speciﬁed in criterion B is fulﬁlled Severe – Two or more of the symptoms speciﬁed in criterion B are fulﬁlled, plus there are multiple somatic symptoms (or one very severe somatic symptom) Following list include the commonest symptoms 1. Pain symptoms at multiple sites (such as abdominal, back, chest, dysmenorrhea, dysuria, extremity, head, joint, rectal) is often present 2. Gastrointestinal sensations (pain, belching, regurgitation, vomiting, nausea) 3. Abnormal skin sensations (itching, "
+      },
+      "source_text": "ptoms speciﬁed in criterion B is fulﬁlled Severe – Two or more of the symptoms speciﬁed in criterion B are fulﬁlled, plus there are multiple somatic symptoms (or one very severe somatic symptom) Following list include the commonest symptoms 1. Pain symptoms at multiple sites (such as abdominal, back, chest, dysmenorrhea, dysuria, extremity, head, joint, rectal) is often present 2. Gastrointestinal sensations (pain, belching, regurgitation, vomiting, nausea) 3. Abnormal skin sensations (itching, "
+    },
+    {
+      "id": "d49f9331a1b29ba2fa618a15755fd346a37629cda33c5ad6652d35345d4741a0",
+      "type": "HAS_CHUNK",
+      "source_id": "section:somatoform-disorder-sd-symptoms",
+      "source_label": "Section",
+      "target_id": "clinicalchunk:a28a10931caa0f18282a087d",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_somatoform-disorders_2dbbac47",
+      "guideline_title": "Somatoform Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_somatoform-disorders_2dbbac47",
+        "guideline_title": "Somatoform Disorders",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "ing and relieving factors ∙ Assessment for any other psychiatric illness such as depression or anxiety disorders PSYCHOSOCIAL ASSESSMENT ∙ Encourage to talk about psychosocial stressors if any ∙ Individual factors – poor copying skills, anxiety, life events, health anxiety, medical illnesses ∙ Family related factors – Substance use in family, interpersonal relationship with family, ﬁnancial status ∙ Environmental factors – support system, peer relationship, work environment SOMATIZATION DISORDER"
+      },
+      "source_text": "ing and relieving factors ∙ Assessment for any other psychiatric illness such as depression or anxiety disorders PSYCHOSOCIAL ASSESSMENT ∙ Encourage to talk about psychosocial stressors if any ∙ Individual factors – poor copying skills, anxiety, life events, health anxiety, medical illnesses ∙ Family related factors – Substance use in family, interpersonal relationship with family, ﬁnancial status ∙ Environmental factors – support system, peer relationship, work environment SOMATIZATION DISORDER"
+    },
+    {
+      "id": "8a77dbb4200f30b1370b0b2a43eaa5e98b26be5befcee4688aa5562515b15530",
+      "type": "HAS_CHUNK",
+      "source_id": "section:somatoform-disorder-sd-symptoms",
+      "source_label": "Section",
+      "target_id": "clinicalchunk:bbfa13ad2e3a6c2088f79285",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_somatoform-disorders_2dbbac47",
+      "guideline_title": "Somatoform Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_somatoform-disorders_2dbbac47",
+        "guideline_title": "Somatoform Disorders",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "e treating physician. There will be no indemnity for direct or indirect consequences. Kindly visit our web portal (stw.icmr.org.in) for more information. © Indian Council of Medical Research and Department of Health Research, Ministry of Health & Family Welfare, Government of India. Repeated subjective experience of physical symptoms which are not explained by any recognizable physical disease Bodily complaints are often the most common reason for consultation with health professionals ∙ Repeate"
+      },
+      "source_text": "e treating physician. There will be no indemnity for direct or indirect consequences. Kindly visit our web portal (stw.icmr.org.in) for more information. © Indian Council of Medical Research and Department of Health Research, Ministry of Health & Family Welfare, Government of India. Repeated subjective experience of physical symptoms which are not explained by any recognizable physical disease Bodily complaints are often the most common reason for consultation with health professionals ∙ Repeate"
+    },
+    {
+      "id": "0d689141ac4c7a5a2a1b13045e82430b0cb6fa1bdccb53f27338e11c39fcfc1f",
+      "type": "HAS_CHUNK",
+      "source_id": "section:somatoform-disorder-sd-symptoms",
+      "source_label": "Section",
+      "target_id": "clinicalchunk:7b325db4a439ca3631138b32",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_somatoform-disorders_2dbbac47",
+      "guideline_title": "Somatoform Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_somatoform-disorders_2dbbac47",
+        "guideline_title": "Somatoform Disorders",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "ARY CARE IF REFER TO TERTIARY CARE IF 1. Diﬃculty in making diagnosis 2. No improvement after 4 weeks of treatment with ﬁrst line medications 3. Comorbid medical illness 4. Suicidal risk 5. Comorbid psychiatric illness SECONDARY CARE ∙ Investigations – to rule out any medical illnesses that might explain the symptoms ∙ Complete history with behavioural observation ∙ Use 2nd line medications – SSRIs (Escitalopram 10-20 mg, Sertraline 50-100 mg, Fluoxetine 20 mg) and SNRIs (Venlafaxine 75 – 150 mg"
+      },
+      "source_text": "ARY CARE IF REFER TO TERTIARY CARE IF 1. Diﬃculty in making diagnosis 2. No improvement after 4 weeks of treatment with ﬁrst line medications 3. Comorbid medical illness 4. Suicidal risk 5. Comorbid psychiatric illness SECONDARY CARE ∙ Investigations – to rule out any medical illnesses that might explain the symptoms ∙ Complete history with behavioural observation ∙ Use 2nd line medications – SSRIs (Escitalopram 10-20 mg, Sertraline 50-100 mg, Fluoxetine 20 mg) and SNRIs (Venlafaxine 75 – 150 mg"
+    },
+    {
+      "id": "61a6a4df3cd9956d57c148ac69a3f11bf33dab7fb55ccf494ee909e7f91a684c",
+      "type": "HAS_CHUNK",
+      "source_id": "section:somatoform-disorder-sd-secondary-care",
+      "source_label": "Section",
+      "target_id": "clinicalchunk:7b325db4a439ca3631138b32",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_somatoform-disorders_2dbbac47",
+      "guideline_title": "Somatoform Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_somatoform-disorders_2dbbac47",
+        "guideline_title": "Somatoform Disorders",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "ARY CARE IF REFER TO TERTIARY CARE IF 1. Diﬃculty in making diagnosis 2. No improvement after 4 weeks of treatment with ﬁrst line medications 3. Comorbid medical illness 4. Suicidal risk 5. Comorbid psychiatric illness SECONDARY CARE ∙ Investigations – to rule out any medical illnesses that might explain the symptoms ∙ Complete history with behavioural observation ∙ Use 2nd line medications – SSRIs (Escitalopram 10-20 mg, Sertraline 50-100 mg, Fluoxetine 20 mg) and SNRIs (Venlafaxine 75 – 150 mg"
+      },
+      "source_text": "ARY CARE IF REFER TO TERTIARY CARE IF 1. Diﬃculty in making diagnosis 2. No improvement after 4 weeks of treatment with ﬁrst line medications 3. Comorbid medical illness 4. Suicidal risk 5. Comorbid psychiatric illness SECONDARY CARE ∙ Investigations – to rule out any medical illnesses that might explain the symptoms ∙ Complete history with behavioural observation ∙ Use 2nd line medications – SSRIs (Escitalopram 10-20 mg, Sertraline 50-100 mg, Fluoxetine 20 mg) and SNRIs (Venlafaxine 75 – 150 mg"
+    },
+    {
+      "id": "17d2819437c5d411bbb327b396b28d0d3050e3c10b9c9cb42ed9fc548d31b878",
+      "type": "HAS_CHUNK",
+      "source_id": "section:somatoform-disorder-sd-tertiary-care",
+      "source_label": "Section",
+      "target_id": "clinicalchunk:7b325db4a439ca3631138b32",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_somatoform-disorders_2dbbac47",
+      "guideline_title": "Somatoform Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_somatoform-disorders_2dbbac47",
+        "guideline_title": "Somatoform Disorders",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "ARY CARE IF REFER TO TERTIARY CARE IF 1. Diﬃculty in making diagnosis 2. No improvement after 4 weeks of treatment with ﬁrst line medications 3. Comorbid medical illness 4. Suicidal risk 5. Comorbid psychiatric illness SECONDARY CARE ∙ Investigations – to rule out any medical illnesses that might explain the symptoms ∙ Complete history with behavioural observation ∙ Use 2nd line medications – SSRIs (Escitalopram 10-20 mg, Sertraline 50-100 mg, Fluoxetine 20 mg) and SNRIs (Venlafaxine 75 – 150 mg"
+      },
+      "source_text": "ARY CARE IF REFER TO TERTIARY CARE IF 1. Diﬃculty in making diagnosis 2. No improvement after 4 weeks of treatment with ﬁrst line medications 3. Comorbid medical illness 4. Suicidal risk 5. Comorbid psychiatric illness SECONDARY CARE ∙ Investigations – to rule out any medical illnesses that might explain the symptoms ∙ Complete history with behavioural observation ∙ Use 2nd line medications – SSRIs (Escitalopram 10-20 mg, Sertraline 50-100 mg, Fluoxetine 20 mg) and SNRIs (Venlafaxine 75 – 150 mg"
+    },
+    {
+      "id": "48000be42f30cee9742ccaf8cdf59db997a431885278fd6b1253e322e7abb0d8",
+      "type": "HAS_CHUNK",
+      "source_id": "section:somatoform-disorder-sd-tertiary-care",
+      "source_label": "Section",
+      "target_id": "clinicalchunk:adfd8b74b33b1ac92ecf02b2",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_somatoform-disorders_2dbbac47",
+      "guideline_title": "Somatoform Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_somatoform-disorders_2dbbac47",
+        "guideline_title": "Somatoform Disorders",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "on second and third line medications – Duloxetine, Mirtazapine, anticonvulsants ( Lamotrigine, Pregabalin). Use of Gabapentin, Carbamazepine if chronic pain symptom predominates ∙ Structured Cognitive Behavioural Therapy, Cognitive restructuring, Mindfulness and acceptance based approach ∙ Use of alternative medicine approach – Yoga ∙ Collaborative approach – involve Physician, Neurology team and Pain Clinic referral (where indicated) ∙ Vocational rehabilitation if needed ∙ Physical therapies – "
+      },
+      "source_text": "on second and third line medications – Duloxetine, Mirtazapine, anticonvulsants ( Lamotrigine, Pregabalin). Use of Gabapentin, Carbamazepine if chronic pain symptom predominates ∙ Structured Cognitive Behavioural Therapy, Cognitive restructuring, Mindfulness and acceptance based approach ∙ Use of alternative medicine approach – Yoga ∙ Collaborative approach – involve Physician, Neurology team and Pain Clinic referral (where indicated) ∙ Vocational rehabilitation if needed ∙ Physical therapies – "
+    },
+    {
+      "id": "b8c40e9cb5f268ed5e6e2ea9ee0e0018589096f7da7ef663409f7405708dddbc",
+      "type": "SUPPORTED_BY",
+      "source_id": "icd10code:f45",
+      "source_label": "ICD10Code",
+      "target_id": "clinicalchunk:3a97121d261bab73aa8a71be",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_somatoform-disorders_2dbbac47",
+      "guideline_title": "Somatoform Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_somatoform-disorders_2dbbac47",
+        "guideline_title": "Somatoform Disorders",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "ICD10-F45"
+      },
+      "source_text": "ICD10-F45"
+    },
+    {
+      "id": "d3b933e74eb2cf5590d86efb3ec52e04ee4b687f523017bfc554d47ef9864b43",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:3a97121d261bab73aa8a71be",
+      "source_label": "ClinicalChunk",
+      "target_id": "icd10code:f45",
+      "target_label": "ICD10Code",
+      "document_id": "ICMR_STW_somatoform-disorders_2dbbac47",
+      "guideline_title": "Somatoform Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_somatoform-disorders_2dbbac47",
+        "guideline_title": "Somatoform Disorders",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "ICD10-F45"
+      },
+      "source_text": "ICD10-F45"
+    },
+    {
+      "id": "3401aeddaaa0f6c4970eedcc22908dc4e216eb40d2f22c07b47dbf3542a89914",
+      "type": "MENTIONS",
+      "source_id": "disease:somatoform-disorder-sd",
+      "source_label": "Disease",
+      "target_id": "icd10code:f45",
+      "target_label": "ICD10Code",
+      "document_id": "ICMR_STW_somatoform-disorders_2dbbac47",
+      "guideline_title": "Somatoform Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_somatoform-disorders_2dbbac47",
+        "guideline_title": "Somatoform Disorders",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "ICD10-F45"
+      },
+      "source_text": "ICD10-F45"
+    },
+    {
+      "id": "75b763b83b6b96095c1c43ac7978952cc6fe0398f293931cc760cd53c4c69fe6",
+      "type": "SUPPORTED_BY",
+      "source_id": "clinicalfinding:anaemia",
+      "source_label": "ClinicalFinding",
+      "target_id": "clinicalchunk:07cf3858b3eaae93e7b4a8d9",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_somatoform-disorders_2dbbac47",
+      "guideline_title": "Somatoform Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_somatoform-disorders_2dbbac47",
+        "guideline_title": "Somatoform Disorders",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "∙ Management of anemia and nutritional deficiencies"
+      },
+      "source_text": "∙ Management of anemia and nutritional deficiencies"
+    },
+    {
+      "id": "2a3fdb2329461708cf0043044b2b62a297252895b500485ab899f15814a9dd8a",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:07cf3858b3eaae93e7b4a8d9",
+      "source_label": "ClinicalChunk",
+      "target_id": "clinicalfinding:anaemia",
+      "target_label": "ClinicalFinding",
+      "document_id": "ICMR_STW_somatoform-disorders_2dbbac47",
+      "guideline_title": "Somatoform Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_somatoform-disorders_2dbbac47",
+        "guideline_title": "Somatoform Disorders",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "∙ Management of anemia and nutritional deficiencies"
+      },
+      "source_text": "∙ Management of anemia and nutritional deficiencies"
+    },
+    {
+      "id": "e1119fb66d6be777a873a0486f7f9715343998238159a0ed188e988b94ea50f8",
+      "type": "HAS_FINDING",
+      "source_id": "disease:somatoform-disorder-sd",
+      "source_label": "Disease",
+      "target_id": "clinicalfinding:anaemia",
+      "target_label": "ClinicalFinding",
+      "document_id": "ICMR_STW_somatoform-disorders_2dbbac47",
+      "guideline_title": "Somatoform Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_somatoform-disorders_2dbbac47",
+        "guideline_title": "Somatoform Disorders",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "∙ Management of anemia and nutritional deficiencies"
+      },
+      "source_text": "∙ Management of anemia and nutritional deficiencies"
+    },
+    {
+      "id": "2fe409662a6e39a369abcdbf219d8fbcf6702dde3fcbca92fd341ad8c5c25e9a",
+      "type": "SUPPORTED_BY",
+      "source_id": "disease:anemia",
+      "source_label": "Disease",
+      "target_id": "clinicalchunk:07cf3858b3eaae93e7b4a8d9",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_somatoform-disorders_2dbbac47",
+      "guideline_title": "Somatoform Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_somatoform-disorders_2dbbac47",
+        "guideline_title": "Somatoform Disorders",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "∙ Management of anemia and nutritional deficiencies"
+      },
+      "source_text": "∙ Management of anemia and nutritional deficiencies"
+    },
+    {
+      "id": "e75ebfbaa3e2cbc0f10bc6af2fc89639465ef7b1de08d73655b8f01d229f941b",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:07cf3858b3eaae93e7b4a8d9",
+      "source_label": "ClinicalChunk",
+      "target_id": "disease:anemia",
+      "target_label": "Disease",
+      "document_id": "ICMR_STW_somatoform-disorders_2dbbac47",
+      "guideline_title": "Somatoform Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_somatoform-disorders_2dbbac47",
+        "guideline_title": "Somatoform Disorders",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "∙ Management of anemia and nutritional deficiencies"
+      },
+      "source_text": "∙ Management of anemia and nutritional deficiencies"
+    },
+    {
+      "id": "841a3c62d89938e98ea60a0ed007978d9e3cc31b3fdcebd1c867cd163b887e3a",
+      "type": "HAS_RECOMMENDATION",
+      "source_id": "section:somatoform-disorder-sd-primary-care",
+      "source_label": "Section",
+      "target_id": "recommendation:11475ddcaa73f23c74476a00",
+      "target_label": "Recommendation",
+      "document_id": "ICMR_STW_somatoform-disorders_2dbbac47",
+      "guideline_title": "Somatoform Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_somatoform-disorders_2dbbac47",
+        "guideline_title": "Somatoform Disorders",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "∙ Avoid irrational use of pain medications"
+      },
+      "source_text": "∙ Avoid irrational use of pain medications"
+    },
+    {
+      "id": "e1f2ca029a5ad89725d295c9b58f14ab2976b791ee2086384bd4fa82c9cf2239",
+      "type": "SUPPORTED_BY",
+      "source_id": "recommendation:11475ddcaa73f23c74476a00",
+      "source_label": "Recommendation",
+      "target_id": "clinicalchunk:07cf3858b3eaae93e7b4a8d9",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_somatoform-disorders_2dbbac47",
+      "guideline_title": "Somatoform Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_somatoform-disorders_2dbbac47",
+        "guideline_title": "Somatoform Disorders",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "∙ Avoid irrational use of pain medications"
+      },
+      "source_text": "∙ Avoid irrational use of pain medications"
+    },
+    {
+      "id": "4b17badd0649d7c27ffda62bc5e610193507f291ddcf723289042197d53f2ff5",
+      "type": "HAS_RECOMMENDATION",
+      "source_id": "disease:somatoform-disorder-sd",
+      "source_label": "Disease",
+      "target_id": "recommendation:11475ddcaa73f23c74476a00",
+      "target_label": "Recommendation",
+      "document_id": "ICMR_STW_somatoform-disorders_2dbbac47",
+      "guideline_title": "Somatoform Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_somatoform-disorders_2dbbac47",
+        "guideline_title": "Somatoform Disorders",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "∙ Avoid irrational use of pain medications"
+      },
+      "source_text": "∙ Avoid irrational use of pain medications"
+    },
+    {
+      "id": "322882f3d19c1374dc7f61d1d8ba9c622fd72284e14bed82d99685d4035d9cdd",
+      "type": "HAS_RECOMMENDATION",
+      "source_id": "section:somatoform-disorder-sd-primary-care",
+      "source_label": "Section",
+      "target_id": "recommendation:690c71d1cb193e7b28e71f5d",
+      "target_label": "Recommendation",
+      "document_id": "ICMR_STW_somatoform-disorders_2dbbac47",
+      "guideline_title": "Somatoform Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_somatoform-disorders_2dbbac47",
+        "guideline_title": "Somatoform Disorders",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "1. No improvement in 2nd line"
+      },
+      "source_text": "1. No improvement in 2nd line"
+    },
+    {
+      "id": "2cdad4021d70d69e812f4cb00fa3977bb0fcf31c68abb3a9ae7d3f9e1ff82378",
+      "type": "SUPPORTED_BY",
+      "source_id": "recommendation:690c71d1cb193e7b28e71f5d",
+      "source_label": "Recommendation",
+      "target_id": "clinicalchunk:07cf3858b3eaae93e7b4a8d9",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_somatoform-disorders_2dbbac47",
+      "guideline_title": "Somatoform Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_somatoform-disorders_2dbbac47",
+        "guideline_title": "Somatoform Disorders",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "1. No improvement in 2nd line"
+      },
+      "source_text": "1. No improvement in 2nd line"
+    },
+    {
+      "id": "c37ef384de80a5441537ffaeda20142642def25fa995205215ca1abda60a4a18",
+      "type": "HAS_RECOMMENDATION",
+      "source_id": "disease:somatoform-disorder-sd",
+      "source_label": "Disease",
+      "target_id": "recommendation:690c71d1cb193e7b28e71f5d",
+      "target_label": "Recommendation",
+      "document_id": "ICMR_STW_somatoform-disorders_2dbbac47",
+      "guideline_title": "Somatoform Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_somatoform-disorders_2dbbac47",
+        "guideline_title": "Somatoform Disorders",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "1. No improvement in 2nd line"
+      },
+      "source_text": "1. No improvement in 2nd line"
+    },
+    {
+      "id": "7bcc249dcc1605f054fb32e0f58a44f0b8e295afbcd41d029c1542a0533a88d7",
+      "type": "SUPPORTED_BY",
+      "source_id": "treatment:high-suicidal-risk",
+      "source_label": "Treatment",
+      "target_id": "clinicalchunk:07cf3858b3eaae93e7b4a8d9",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_somatoform-disorders_2dbbac47",
+      "guideline_title": "Somatoform Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_somatoform-disorders_2dbbac47",
+        "guideline_title": "Somatoform Disorders",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "2. High suicidal risk"
+      },
+      "source_text": "2. High suicidal risk"
+    },
+    {
+      "id": "251e1f6f4cf0070d01063d508610fd36bc8888b629caa97426c5613f6d5aa2cb",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:07cf3858b3eaae93e7b4a8d9",
+      "source_label": "ClinicalChunk",
+      "target_id": "treatment:high-suicidal-risk",
+      "target_label": "Treatment",
+      "document_id": "ICMR_STW_somatoform-disorders_2dbbac47",
+      "guideline_title": "Somatoform Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_somatoform-disorders_2dbbac47",
+        "guideline_title": "Somatoform Disorders",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "2. High suicidal risk"
+      },
+      "source_text": "2. High suicidal risk"
+    },
+    {
+      "id": "9bf39a3fca6470025166c347855ade7f69094293cb870da3f5af07bea218afc5",
+      "type": "TREATED_WITH",
+      "source_id": "disease:somatoform-disorder-sd",
+      "source_label": "Disease",
+      "target_id": "treatment:high-suicidal-risk",
+      "target_label": "Treatment",
+      "document_id": "ICMR_STW_somatoform-disorders_2dbbac47",
+      "guideline_title": "Somatoform Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_somatoform-disorders_2dbbac47",
+        "guideline_title": "Somatoform Disorders",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "2. High suicidal risk"
+      },
+      "source_text": "2. High suicidal risk"
+    },
+    {
+      "id": "0fdb2efc642bd38d507f67e3cbe1417aae112aac93e26f84fa81a6c0b3eec05d",
+      "type": "SUPPORTED_BY",
+      "source_id": "treatment:needing-intense-counselling",
+      "source_label": "Treatment",
+      "target_id": "clinicalchunk:3a97121d261bab73aa8a71be",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_somatoform-disorders_2dbbac47",
+      "guideline_title": "Somatoform Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_somatoform-disorders_2dbbac47",
+        "guideline_title": "Somatoform Disorders",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "3. Needing intense counselling/"
+      },
+      "source_text": "3. Needing intense counselling/"
+    },
+    {
+      "id": "3193c2ab2b4c3d0c4c0f3ad94fbaaebe42878cd4089b41e49d08471b1ef954b3",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:3a97121d261bab73aa8a71be",
+      "source_label": "ClinicalChunk",
+      "target_id": "treatment:needing-intense-counselling",
+      "target_label": "Treatment",
+      "document_id": "ICMR_STW_somatoform-disorders_2dbbac47",
+      "guideline_title": "Somatoform Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_somatoform-disorders_2dbbac47",
+        "guideline_title": "Somatoform Disorders",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "3. Needing intense counselling/"
+      },
+      "source_text": "3. Needing intense counselling/"
+    },
+    {
+      "id": "2830873f89b58c6e70212c058b4ac7dfbaa52b86d6ef38bc3a9d10eee6efa638",
+      "type": "TREATED_WITH",
+      "source_id": "disease:somatoform-disorder-sd",
+      "source_label": "Disease",
+      "target_id": "treatment:needing-intense-counselling",
+      "target_label": "Treatment",
+      "document_id": "ICMR_STW_somatoform-disorders_2dbbac47",
+      "guideline_title": "Somatoform Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_somatoform-disorders_2dbbac47",
+        "guideline_title": "Somatoform Disorders",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "3. Needing intense counselling/"
+      },
+      "source_text": "3. Needing intense counselling/"
+    },
+    {
+      "id": "c349e2b504c6cb529b60bc26c924f95b3f0c708ecc551071ae294356ba090735",
+      "type": "SUPPORTED_BY",
+      "source_id": "treatment:difficult-patients",
+      "source_label": "Treatment",
+      "target_id": "clinicalchunk:b1a6e3ae0fef56394dcc2cd7",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_somatoform-disorders_2dbbac47",
+      "guideline_title": "Somatoform Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_somatoform-disorders_2dbbac47",
+        "guideline_title": "Somatoform Disorders",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "4. Diﬃcult patients"
+      },
+      "source_text": "4. Diﬃcult patients"
+    },
+    {
+      "id": "922dcd0c9b46ae102203d50143dea9596dc6653657e44931afafe8192affe8de",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:b1a6e3ae0fef56394dcc2cd7",
+      "source_label": "ClinicalChunk",
+      "target_id": "treatment:difficult-patients",
+      "target_label": "Treatment",
+      "document_id": "ICMR_STW_somatoform-disorders_2dbbac47",
+      "guideline_title": "Somatoform Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_somatoform-disorders_2dbbac47",
+        "guideline_title": "Somatoform Disorders",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "4. Diﬃcult patients"
+      },
+      "source_text": "4. Diﬃcult patients"
+    },
+    {
+      "id": "0d13ed8447c906110b448484b466e1ddec82cccde9a84569f6a306e2300b122f",
+      "type": "TREATED_WITH",
+      "source_id": "disease:somatoform-disorder-sd",
+      "source_label": "Disease",
+      "target_id": "treatment:difficult-patients",
+      "target_label": "Treatment",
+      "document_id": "ICMR_STW_somatoform-disorders_2dbbac47",
+      "guideline_title": "Somatoform Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_somatoform-disorders_2dbbac47",
+        "guideline_title": "Somatoform Disorders",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "4. Diﬃcult patients"
+      },
+      "source_text": "4. Diﬃcult patients"
+    },
+    {
+      "id": "f780d67d512c3fcb2364fc1c6c09453cf7f05818277df13b27efcab1c174b7d0",
+      "type": "SUPPORTED_BY",
+      "source_id": "treatment:disproportionate-and-persistent-thoughts-about-the-seriousness-of-ones-symptoms",
+      "source_label": "Treatment",
+      "target_id": "clinicalchunk:b1a6e3ae0fef56394dcc2cd7",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_somatoform-disorders_2dbbac47",
+      "guideline_title": "Somatoform Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_somatoform-disorders_2dbbac47",
+        "guideline_title": "Somatoform Disorders",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "1. Disproportionate and persistent thoughts about the seriousness of one’s symptoms"
+      },
+      "source_text": "1. Disproportionate and persistent thoughts about the seriousness of one’s symptoms"
+    },
+    {
+      "id": "2a34bf97bf9ad9eae199a9fb3db57b702ee904b7ad154ee2c70612e6499c5f04",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:b1a6e3ae0fef56394dcc2cd7",
+      "source_label": "ClinicalChunk",
+      "target_id": "treatment:disproportionate-and-persistent-thoughts-about-the-seriousness-of-ones-symptoms",
+      "target_label": "Treatment",
+      "document_id": "ICMR_STW_somatoform-disorders_2dbbac47",
+      "guideline_title": "Somatoform Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_somatoform-disorders_2dbbac47",
+        "guideline_title": "Somatoform Disorders",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "1. Disproportionate and persistent thoughts about the seriousness of one’s symptoms"
+      },
+      "source_text": "1. Disproportionate and persistent thoughts about the seriousness of one’s symptoms"
+    },
+    {
+      "id": "34d99fd995afbcd63f9028d85bec1db78988636d334117ce00c4a1efe9ab222b",
+      "type": "TREATED_WITH",
+      "source_id": "disease:somatoform-disorder-sd",
+      "source_label": "Disease",
+      "target_id": "treatment:disproportionate-and-persistent-thoughts-about-the-seriousness-of-ones-symptoms",
+      "target_label": "Treatment",
+      "document_id": "ICMR_STW_somatoform-disorders_2dbbac47",
+      "guideline_title": "Somatoform Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_somatoform-disorders_2dbbac47",
+        "guideline_title": "Somatoform Disorders",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "1. Disproportionate and persistent thoughts about the seriousness of one’s symptoms"
+      },
+      "source_text": "1. Disproportionate and persistent thoughts about the seriousness of one’s symptoms"
+    },
+    {
+      "id": "997512b9e54bc1d15795c72f3ac13eddeb133d09d68ef8e892803f985d4e3e8e",
+      "type": "SUPPORTED_BY",
+      "source_id": "treatment:persistently-high-level-of-anxiety-about-health-or-symptoms",
+      "source_label": "Treatment",
+      "target_id": "clinicalchunk:b1a6e3ae0fef56394dcc2cd7",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_somatoform-disorders_2dbbac47",
+      "guideline_title": "Somatoform Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_somatoform-disorders_2dbbac47",
+        "guideline_title": "Somatoform Disorders",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "2. Persistently high level of anxiety about health or symptoms"
+      },
+      "source_text": "2. Persistently high level of anxiety about health or symptoms"
+    },
+    {
+      "id": "5a384bca8b7681096615be3cab2e06587b0a8a91fa55473f3f525dfa0a5d8283",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:b1a6e3ae0fef56394dcc2cd7",
+      "source_label": "ClinicalChunk",
+      "target_id": "treatment:persistently-high-level-of-anxiety-about-health-or-symptoms",
+      "target_label": "Treatment",
+      "document_id": "ICMR_STW_somatoform-disorders_2dbbac47",
+      "guideline_title": "Somatoform Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_somatoform-disorders_2dbbac47",
+        "guideline_title": "Somatoform Disorders",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "2. Persistently high level of anxiety about health or symptoms"
+      },
+      "source_text": "2. Persistently high level of anxiety about health or symptoms"
+    },
+    {
+      "id": "017dcc2bdb2199265ada39c53e26d8e8cab5c7ae13aab775d021674f69e6275e",
+      "type": "TREATED_WITH",
+      "source_id": "disease:somatoform-disorder-sd",
+      "source_label": "Disease",
+      "target_id": "treatment:persistently-high-level-of-anxiety-about-health-or-symptoms",
+      "target_label": "Treatment",
+      "document_id": "ICMR_STW_somatoform-disorders_2dbbac47",
+      "guideline_title": "Somatoform Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_somatoform-disorders_2dbbac47",
+        "guideline_title": "Somatoform Disorders",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "2. Persistently high level of anxiety about health or symptoms"
+      },
+      "source_text": "2. Persistently high level of anxiety about health or symptoms"
+    },
+    {
+      "id": "f5822027b40d4d4bc6f928c6aae388e4c371f8a6215cd790b5a36b08ba719e08",
+      "type": "SUPPORTED_BY",
+      "source_id": "treatment:excessive-time-and-energy-devoted-to-these-symptoms-or-health-concerns",
+      "source_label": "Treatment",
+      "target_id": "clinicalchunk:b1a6e3ae0fef56394dcc2cd7",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_somatoform-disorders_2dbbac47",
+      "guideline_title": "Somatoform Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_somatoform-disorders_2dbbac47",
+        "guideline_title": "Somatoform Disorders",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "3. Excessive time and energy devoted to these symptoms or health concerns"
+      },
+      "source_text": "3. Excessive time and energy devoted to these symptoms or health concerns"
+    },
+    {
+      "id": "9ce907996a200ec49251630816163ea6d3f7961aeffaddb755128f4089608f3b",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:b1a6e3ae0fef56394dcc2cd7",
+      "source_label": "ClinicalChunk",
+      "target_id": "treatment:excessive-time-and-energy-devoted-to-these-symptoms-or-health-concerns",
+      "target_label": "Treatment",
+      "document_id": "ICMR_STW_somatoform-disorders_2dbbac47",
+      "guideline_title": "Somatoform Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_somatoform-disorders_2dbbac47",
+        "guideline_title": "Somatoform Disorders",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "3. Excessive time and energy devoted to these symptoms or health concerns"
+      },
+      "source_text": "3. Excessive time and energy devoted to these symptoms or health concerns"
+    },
+    {
+      "id": "0ad0a8756dde7adeb54e9d220fcbb940796e2c208f37a59185a890932644203f",
+      "type": "TREATED_WITH",
+      "source_id": "disease:somatoform-disorder-sd",
+      "source_label": "Disease",
+      "target_id": "treatment:excessive-time-and-energy-devoted-to-these-symptoms-or-health-concerns",
+      "target_label": "Treatment",
+      "document_id": "ICMR_STW_somatoform-disorders_2dbbac47",
+      "guideline_title": "Somatoform Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_somatoform-disorders_2dbbac47",
+        "guideline_title": "Somatoform Disorders",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "3. Excessive time and energy devoted to these symptoms or health concerns"
+      },
+      "source_text": "3. Excessive time and energy devoted to these symptoms or health concerns"
+    },
+    {
+      "id": "f9e2bd0148fc22eea9bdf97f236cd71ac75d2b6e0d611784f6a3dd5bb736d3f1",
+      "type": "SUPPORTED_BY",
+      "source_id": "symptom:pain-symptoms-at-multiple-sites-such-as",
+      "source_label": "Symptom",
+      "target_id": "clinicalchunk:adb7f85eec5a7edf1e0bf913",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_somatoform-disorders_2dbbac47",
+      "guideline_title": "Somatoform Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_somatoform-disorders_2dbbac47",
+        "guideline_title": "Somatoform Disorders",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "1. Pain symptoms at multiple sites (such as"
+      },
+      "source_text": "1. Pain symptoms at multiple sites (such as"
+    },
+    {
+      "id": "670448eb664ec97c3e077ac0de699ba83390cdb485427ee3f9532608b5b1e9c6",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:adb7f85eec5a7edf1e0bf913",
+      "source_label": "ClinicalChunk",
+      "target_id": "symptom:pain-symptoms-at-multiple-sites-such-as",
+      "target_label": "Symptom",
+      "document_id": "ICMR_STW_somatoform-disorders_2dbbac47",
+      "guideline_title": "Somatoform Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_somatoform-disorders_2dbbac47",
+        "guideline_title": "Somatoform Disorders",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "1. Pain symptoms at multiple sites (such as"
+      },
+      "source_text": "1. Pain symptoms at multiple sites (such as"
+    },
+    {
+      "id": "0a790a3f82d8eba7e49b70939d96f4bb3b421e48c019535e99c8275f5c69301f",
+      "type": "HAS_SYMPTOM",
+      "source_id": "disease:somatoform-disorder-sd",
+      "source_label": "Disease",
+      "target_id": "symptom:pain-symptoms-at-multiple-sites-such-as",
+      "target_label": "Symptom",
+      "document_id": "ICMR_STW_somatoform-disorders_2dbbac47",
+      "guideline_title": "Somatoform Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_somatoform-disorders_2dbbac47",
+        "guideline_title": "Somatoform Disorders",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "1. Pain symptoms at multiple sites (such as"
+      },
+      "source_text": "1. Pain symptoms at multiple sites (such as"
+    },
+    {
+      "id": "3fd987f7bdc30fec1a113a1c12c4c02f3f3a531e8413c054e95df800e5c0ef4b",
+      "type": "SUPPORTED_BY",
+      "source_id": "symptom:painful-urination",
+      "source_label": "Symptom",
+      "target_id": "clinicalchunk:adb7f85eec5a7edf1e0bf913",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_somatoform-disorders_2dbbac47",
+      "guideline_title": "Somatoform Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_somatoform-disorders_2dbbac47",
+        "guideline_title": "Somatoform Disorders",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "dysuria, extremity, head, joint, rectal) is often"
+      },
+      "source_text": "dysuria, extremity, head, joint, rectal) is often"
+    },
+    {
+      "id": "f79d0b1e3f739fc8e8cc3771f253f84d5d46a5616db16d32a351eb74b4524906",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:adb7f85eec5a7edf1e0bf913",
+      "source_label": "ClinicalChunk",
+      "target_id": "symptom:painful-urination",
+      "target_label": "Symptom",
+      "document_id": "ICMR_STW_somatoform-disorders_2dbbac47",
+      "guideline_title": "Somatoform Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_somatoform-disorders_2dbbac47",
+        "guideline_title": "Somatoform Disorders",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "dysuria, extremity, head, joint, rectal) is often"
+      },
+      "source_text": "dysuria, extremity, head, joint, rectal) is often"
+    },
+    {
+      "id": "75d43b0d6c798fca7dd8e5cded43bfac3ab72c00b34bf67d4e189dfa00f86667",
+      "type": "HAS_SYMPTOM",
+      "source_id": "disease:somatoform-disorder-sd",
+      "source_label": "Disease",
+      "target_id": "symptom:painful-urination",
+      "target_label": "Symptom",
+      "document_id": "ICMR_STW_somatoform-disorders_2dbbac47",
+      "guideline_title": "Somatoform Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_somatoform-disorders_2dbbac47",
+        "guideline_title": "Somatoform Disorders",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "dysuria, extremity, head, joint, rectal) is often"
+      },
+      "source_text": "dysuria, extremity, head, joint, rectal) is often"
+    },
+    {
+      "id": "4ab8a92889d52437bb473ae522d3ea43f0c88c0919b7e44a9c65eb5bf4e39047",
+      "type": "SUPPORTED_BY",
+      "source_id": "symptom:gastrointestinal-sensations-pain",
+      "source_label": "Symptom",
+      "target_id": "clinicalchunk:adb7f85eec5a7edf1e0bf913",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_somatoform-disorders_2dbbac47",
+      "guideline_title": "Somatoform Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_somatoform-disorders_2dbbac47",
+        "guideline_title": "Somatoform Disorders",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "2. Gastrointestinal sensations (pain, belching,"
+      },
+      "source_text": "2. Gastrointestinal sensations (pain, belching,"
+    },
+    {
+      "id": "9d561252da99081fe1f4a6352204532d945164f7cc979cb9fa8afea7758978e1",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:adb7f85eec5a7edf1e0bf913",
+      "source_label": "ClinicalChunk",
+      "target_id": "symptom:gastrointestinal-sensations-pain",
+      "target_label": "Symptom",
+      "document_id": "ICMR_STW_somatoform-disorders_2dbbac47",
+      "guideline_title": "Somatoform Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_somatoform-disorders_2dbbac47",
+        "guideline_title": "Somatoform Disorders",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "2. Gastrointestinal sensations (pain, belching,"
+      },
+      "source_text": "2. Gastrointestinal sensations (pain, belching,"
+    },
+    {
+      "id": "ff715c04a2309e72feff88c734de8dbd24992ea1fd92d68daea4793dbd4f8dd6",
+      "type": "HAS_SYMPTOM",
+      "source_id": "disease:somatoform-disorder-sd",
+      "source_label": "Disease",
+      "target_id": "symptom:gastrointestinal-sensations-pain",
+      "target_label": "Symptom",
+      "document_id": "ICMR_STW_somatoform-disorders_2dbbac47",
+      "guideline_title": "Somatoform Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_somatoform-disorders_2dbbac47",
+        "guideline_title": "Somatoform Disorders",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "2. Gastrointestinal sensations (pain, belching,"
+      },
+      "source_text": "2. Gastrointestinal sensations (pain, belching,"
+    },
+    {
+      "id": "1c935cce6cf0c050546aca3a0af5433dc6c8c82ef2d2d6787581b3377490c7ea",
+      "type": "SUPPORTED_BY",
+      "source_id": "symptom:belching",
+      "source_label": "Symptom",
+      "target_id": "clinicalchunk:adb7f85eec5a7edf1e0bf913",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_somatoform-disorders_2dbbac47",
+      "guideline_title": "Somatoform Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_somatoform-disorders_2dbbac47",
+        "guideline_title": "Somatoform Disorders",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "2. Gastrointestinal sensations (pain, belching,"
+      },
+      "source_text": "2. Gastrointestinal sensations (pain, belching,"
+    },
+    {
+      "id": "1cafe0d119415328179452bf9679e9b362b8521eff1428ca52b895d255bbb09a",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:adb7f85eec5a7edf1e0bf913",
+      "source_label": "ClinicalChunk",
+      "target_id": "symptom:belching",
+      "target_label": "Symptom",
+      "document_id": "ICMR_STW_somatoform-disorders_2dbbac47",
+      "guideline_title": "Somatoform Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_somatoform-disorders_2dbbac47",
+        "guideline_title": "Somatoform Disorders",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "2. Gastrointestinal sensations (pain, belching,"
+      },
+      "source_text": "2. Gastrointestinal sensations (pain, belching,"
+    },
+    {
+      "id": "aa0491bb31375159889026a28a20b2582209769166e2a04b4be50dc5c2474278",
+      "type": "HAS_SYMPTOM",
+      "source_id": "disease:somatoform-disorder-sd",
+      "source_label": "Disease",
+      "target_id": "symptom:belching",
+      "target_label": "Symptom",
+      "document_id": "ICMR_STW_somatoform-disorders_2dbbac47",
+      "guideline_title": "Somatoform Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_somatoform-disorders_2dbbac47",
+        "guideline_title": "Somatoform Disorders",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "2. Gastrointestinal sensations (pain, belching,"
+      },
+      "source_text": "2. Gastrointestinal sensations (pain, belching,"
+    },
+    {
+      "id": "d769e4bf7d501815ab2a68b8be7363a6456bb8b7775325a0b1fb3b0f7f8c55fe",
+      "type": "SUPPORTED_BY",
+      "source_id": "symptom:vomiting",
+      "source_label": "Symptom",
+      "target_id": "clinicalchunk:adb7f85eec5a7edf1e0bf913",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_somatoform-disorders_2dbbac47",
+      "guideline_title": "Somatoform Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_somatoform-disorders_2dbbac47",
+        "guideline_title": "Somatoform Disorders",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "regurgitation, vomiting, nausea)"
+      },
+      "source_text": "regurgitation, vomiting, nausea)"
+    },
+    {
+      "id": "1aee69bd5c2f4c848ed21059fb23e5cdcd4f185bec6ab742399dc81b72ae5586",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:adb7f85eec5a7edf1e0bf913",
+      "source_label": "ClinicalChunk",
+      "target_id": "symptom:vomiting",
+      "target_label": "Symptom",
+      "document_id": "ICMR_STW_somatoform-disorders_2dbbac47",
+      "guideline_title": "Somatoform Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_somatoform-disorders_2dbbac47",
+        "guideline_title": "Somatoform Disorders",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "regurgitation, vomiting, nausea)"
+      },
+      "source_text": "regurgitation, vomiting, nausea)"
+    },
+    {
+      "id": "55e578108fb609faf35b62604662280d9f7e001b76074b125e4183b8d1f90805",
+      "type": "HAS_SYMPTOM",
+      "source_id": "disease:somatoform-disorder-sd",
+      "source_label": "Disease",
+      "target_id": "symptom:vomiting",
+      "target_label": "Symptom",
+      "document_id": "ICMR_STW_somatoform-disorders_2dbbac47",
+      "guideline_title": "Somatoform Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_somatoform-disorders_2dbbac47",
+        "guideline_title": "Somatoform Disorders",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "regurgitation, vomiting, nausea)"
+      },
+      "source_text": "regurgitation, vomiting, nausea)"
+    },
+    {
+      "id": "87ac77d8e9147890e21f2fdeff77b217aef080ecaaf4a6b48d24b8e9af3b0471",
+      "type": "SUPPORTED_BY",
+      "source_id": "symptom:nausea",
+      "source_label": "Symptom",
+      "target_id": "clinicalchunk:adb7f85eec5a7edf1e0bf913",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_somatoform-disorders_2dbbac47",
+      "guideline_title": "Somatoform Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_somatoform-disorders_2dbbac47",
+        "guideline_title": "Somatoform Disorders",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "regurgitation, vomiting, nausea)"
+      },
+      "source_text": "regurgitation, vomiting, nausea)"
+    },
+    {
+      "id": "db7fe0405d559ad0571e52ec2a1164e86e76b49dceb3d37500dc7d748b015ca5",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:adb7f85eec5a7edf1e0bf913",
+      "source_label": "ClinicalChunk",
+      "target_id": "symptom:nausea",
+      "target_label": "Symptom",
+      "document_id": "ICMR_STW_somatoform-disorders_2dbbac47",
+      "guideline_title": "Somatoform Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_somatoform-disorders_2dbbac47",
+        "guideline_title": "Somatoform Disorders",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "regurgitation, vomiting, nausea)"
+      },
+      "source_text": "regurgitation, vomiting, nausea)"
+    },
+    {
+      "id": "c5564077b632e651b99438590496ff55baaef159cf9d16e4dda7691cf1752999",
+      "type": "HAS_SYMPTOM",
+      "source_id": "disease:somatoform-disorder-sd",
+      "source_label": "Disease",
+      "target_id": "symptom:nausea",
+      "target_label": "Symptom",
+      "document_id": "ICMR_STW_somatoform-disorders_2dbbac47",
+      "guideline_title": "Somatoform Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_somatoform-disorders_2dbbac47",
+        "guideline_title": "Somatoform Disorders",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "regurgitation, vomiting, nausea)"
+      },
+      "source_text": "regurgitation, vomiting, nausea)"
+    },
+    {
+      "id": "278711b2584b08f9b3618ef033fe63bd50dfee3d71a975bac32000d76ca4d163",
+      "type": "SUPPORTED_BY",
+      "source_id": "symptom:itching",
+      "source_label": "Symptom",
+      "target_id": "clinicalchunk:adb7f85eec5a7edf1e0bf913",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_somatoform-disorders_2dbbac47",
+      "guideline_title": "Somatoform Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_somatoform-disorders_2dbbac47",
+        "guideline_title": "Somatoform Disorders",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Abnormal skin sensations (itching, burning,"
+      },
+      "source_text": "Abnormal skin sensations (itching, burning,"
+    },
+    {
+      "id": "9c5af4171c0aaf554d7ae9ed100e6d1c362fe614cad675ca5c7f57fbca04141c",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:adb7f85eec5a7edf1e0bf913",
+      "source_label": "ClinicalChunk",
+      "target_id": "symptom:itching",
+      "target_label": "Symptom",
+      "document_id": "ICMR_STW_somatoform-disorders_2dbbac47",
+      "guideline_title": "Somatoform Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_somatoform-disorders_2dbbac47",
+        "guideline_title": "Somatoform Disorders",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Abnormal skin sensations (itching, burning,"
+      },
+      "source_text": "Abnormal skin sensations (itching, burning,"
+    },
+    {
+      "id": "586318fd6c270ea86b52afe53c080912ca36424a7704d86e4c6101e2994847c0",
+      "type": "HAS_SYMPTOM",
+      "source_id": "disease:somatoform-disorder-sd",
+      "source_label": "Disease",
+      "target_id": "symptom:itching",
+      "target_label": "Symptom",
+      "document_id": "ICMR_STW_somatoform-disorders_2dbbac47",
+      "guideline_title": "Somatoform Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_somatoform-disorders_2dbbac47",
+        "guideline_title": "Somatoform Disorders",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Abnormal skin sensations (itching, burning,"
+      },
+      "source_text": "Abnormal skin sensations (itching, burning,"
+    },
+    {
+      "id": "ee5dd0963e6cf7bba345599fc09772846e7c3a6d860b347ba29a17064ff213fb",
+      "type": "SUPPORTED_BY",
+      "source_id": "symptom:abnormal-skin-sensations-itching",
+      "source_label": "Symptom",
+      "target_id": "clinicalchunk:adb7f85eec5a7edf1e0bf913",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_somatoform-disorders_2dbbac47",
+      "guideline_title": "Somatoform Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_somatoform-disorders_2dbbac47",
+        "guideline_title": "Somatoform Disorders",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "3. Abnormal skin sensations (itching, burning,"
+      },
+      "source_text": "3. Abnormal skin sensations (itching, burning,"
+    },
+    {
+      "id": "d250cd745fbae204124df4f989ef88ce5ee5597e14bc0b1ac3e4859ab40442c4",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:adb7f85eec5a7edf1e0bf913",
+      "source_label": "ClinicalChunk",
+      "target_id": "symptom:abnormal-skin-sensations-itching",
+      "target_label": "Symptom",
+      "document_id": "ICMR_STW_somatoform-disorders_2dbbac47",
+      "guideline_title": "Somatoform Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_somatoform-disorders_2dbbac47",
+        "guideline_title": "Somatoform Disorders",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "3. Abnormal skin sensations (itching, burning,"
+      },
+      "source_text": "3. Abnormal skin sensations (itching, burning,"
+    },
+    {
+      "id": "c0a3b626e09b0cc0fd37e44886ee643d8a4c8a912e186d4c0cc80c50063cdb7c",
+      "type": "HAS_SYMPTOM",
+      "source_id": "disease:somatoform-disorder-sd",
+      "source_label": "Disease",
+      "target_id": "symptom:abnormal-skin-sensations-itching",
+      "target_label": "Symptom",
+      "document_id": "ICMR_STW_somatoform-disorders_2dbbac47",
+      "guideline_title": "Somatoform Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_somatoform-disorders_2dbbac47",
+        "guideline_title": "Somatoform Disorders",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "3. Abnormal skin sensations (itching, burning,"
+      },
+      "source_text": "3. Abnormal skin sensations (itching, burning,"
+    },
+    {
+      "id": "db7aa297ae6cff9a73329333196162a8bbd54af0c72a82184c67e6b833d2a3db",
+      "type": "SUPPORTED_BY",
+      "source_id": "symptom:burning",
+      "source_label": "Symptom",
+      "target_id": "clinicalchunk:adb7f85eec5a7edf1e0bf913",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_somatoform-disorders_2dbbac47",
+      "guideline_title": "Somatoform Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_somatoform-disorders_2dbbac47",
+        "guideline_title": "Somatoform Disorders",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "3. Abnormal skin sensations (itching, burning,"
+      },
+      "source_text": "3. Abnormal skin sensations (itching, burning,"
+    },
+    {
+      "id": "966e42ebfdd9128297d70106a6342eee96abd929c7070c7bb5a2f2a6129d4d15",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:adb7f85eec5a7edf1e0bf913",
+      "source_label": "ClinicalChunk",
+      "target_id": "symptom:burning",
+      "target_label": "Symptom",
+      "document_id": "ICMR_STW_somatoform-disorders_2dbbac47",
+      "guideline_title": "Somatoform Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_somatoform-disorders_2dbbac47",
+        "guideline_title": "Somatoform Disorders",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "3. Abnormal skin sensations (itching, burning,"
+      },
+      "source_text": "3. Abnormal skin sensations (itching, burning,"
+    },
+    {
+      "id": "5e54d7eaee3483b689caa855e6f3d586915d23a8553872904785ffde1050ef7d",
+      "type": "HAS_SYMPTOM",
+      "source_id": "disease:somatoform-disorder-sd",
+      "source_label": "Disease",
+      "target_id": "symptom:burning",
+      "target_label": "Symptom",
+      "document_id": "ICMR_STW_somatoform-disorders_2dbbac47",
+      "guideline_title": "Somatoform Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_somatoform-disorders_2dbbac47",
+        "guideline_title": "Somatoform Disorders",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "3. Abnormal skin sensations (itching, burning,"
+      },
+      "source_text": "3. Abnormal skin sensations (itching, burning,"
+    },
+    {
+      "id": "78031342ff0030986cd625cc6309a397111337bf8fee3063856e2670acc8a3ec",
+      "type": "SUPPORTED_BY",
+      "source_id": "symptom:sexual-and-menstrual-complaints",
+      "source_label": "Symptom",
+      "target_id": "clinicalchunk:adb7f85eec5a7edf1e0bf913",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_somatoform-disorders_2dbbac47",
+      "guideline_title": "Somatoform Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_somatoform-disorders_2dbbac47",
+        "guideline_title": "Somatoform Disorders",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "4. Sexual and menstrual complaints"
+      },
+      "source_text": "4. Sexual and menstrual complaints"
+    },
+    {
+      "id": "00bce03960968109ddbeb5cce4d60e6a5e90d36f547ec599f5e077e9d4659a9e",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:adb7f85eec5a7edf1e0bf913",
+      "source_label": "ClinicalChunk",
+      "target_id": "symptom:sexual-and-menstrual-complaints",
+      "target_label": "Symptom",
+      "document_id": "ICMR_STW_somatoform-disorders_2dbbac47",
+      "guideline_title": "Somatoform Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_somatoform-disorders_2dbbac47",
+        "guideline_title": "Somatoform Disorders",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "4. Sexual and menstrual complaints"
+      },
+      "source_text": "4. Sexual and menstrual complaints"
+    },
+    {
+      "id": "33d13bae92eab595373e654d5e349bf8788ff0897c239e10faee2ac438cae658",
+      "type": "HAS_SYMPTOM",
+      "source_id": "disease:somatoform-disorder-sd",
+      "source_label": "Disease",
+      "target_id": "symptom:sexual-and-menstrual-complaints",
+      "target_label": "Symptom",
+      "document_id": "ICMR_STW_somatoform-disorders_2dbbac47",
+      "guideline_title": "Somatoform Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_somatoform-disorders_2dbbac47",
+        "guideline_title": "Somatoform Disorders",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "4. Sexual and menstrual complaints"
+      },
+      "source_text": "4. Sexual and menstrual complaints"
+    },
+    {
+      "id": "0968fc1ead06b131a857f95f66e1f6669f4934c2f1a2402895cc6533c80e912a",
+      "type": "SUPPORTED_BY",
+      "source_id": "symptom:fatigue",
+      "source_label": "Symptom",
+      "target_id": "clinicalchunk:bbfa13ad2e3a6c2088f79285",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_somatoform-disorders_2dbbac47",
+      "guideline_title": "Somatoform Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_somatoform-disorders_2dbbac47",
+        "guideline_title": "Somatoform Disorders",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Fatigue and"
+      },
+      "source_text": "Fatigue and"
+    },
+    {
+      "id": "8ca41c5f2b048b222f4294f0746759860315648c536160ea0f59b2f3b84748d9",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:bbfa13ad2e3a6c2088f79285",
+      "source_label": "ClinicalChunk",
+      "target_id": "symptom:fatigue",
+      "target_label": "Symptom",
+      "document_id": "ICMR_STW_somatoform-disorders_2dbbac47",
+      "guideline_title": "Somatoform Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_somatoform-disorders_2dbbac47",
+        "guideline_title": "Somatoform Disorders",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Fatigue and"
+      },
+      "source_text": "Fatigue and"
+    },
+    {
+      "id": "25c7aef055348034c96b9e5cbd9d42a812155bf454e8163bcd44e81431b06fca",
+      "type": "HAS_SYMPTOM",
+      "source_id": "disease:somatoform-disorder-sd",
+      "source_label": "Disease",
+      "target_id": "symptom:fatigue",
+      "target_label": "Symptom",
+      "document_id": "ICMR_STW_somatoform-disorders_2dbbac47",
+      "guideline_title": "Somatoform Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_somatoform-disorders_2dbbac47",
+        "guideline_title": "Somatoform Disorders",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Fatigue and"
+      },
+      "source_text": "Fatigue and"
+    },
+    {
+      "id": "b379312b7144466bf5e2551ed02ed8c257871e10df4ce64ed0f17c67aa69fee8",
+      "type": "HAS_RECOMMENDATION",
+      "source_id": "section:somatoform-disorder-sd-secondary-care",
+      "source_label": "Section",
+      "target_id": "recommendation:158815e777255ae9baa2b3c8",
+      "target_label": "Recommendation",
+      "document_id": "ICMR_STW_somatoform-disorders_2dbbac47",
+      "guideline_title": "Somatoform Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_somatoform-disorders_2dbbac47",
+        "guideline_title": "Somatoform Disorders",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "∙ Use 2nd line medications – SSRIs (Escitalopram 10-20"
+      },
+      "source_text": "∙ Use 2nd line medications – SSRIs (Escitalopram 10-20"
+    },
+    {
+      "id": "eef6c6ec513529341495a8272fecee066afc0fa51fc8ced75917b1226f6ddac8",
+      "type": "SUPPORTED_BY",
+      "source_id": "recommendation:158815e777255ae9baa2b3c8",
+      "source_label": "Recommendation",
+      "target_id": "clinicalchunk:7b325db4a439ca3631138b32",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_somatoform-disorders_2dbbac47",
+      "guideline_title": "Somatoform Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_somatoform-disorders_2dbbac47",
+        "guideline_title": "Somatoform Disorders",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "∙ Use 2nd line medications – SSRIs (Escitalopram 10-20"
+      },
+      "source_text": "∙ Use 2nd line medications – SSRIs (Escitalopram 10-20"
+    },
+    {
+      "id": "8e40b0756515ff6b387040b85613bd492b8883463637ad31fdf8c6d5982ebc78",
+      "type": "HAS_RECOMMENDATION",
+      "source_id": "disease:somatoform-disorder-sd",
+      "source_label": "Disease",
+      "target_id": "recommendation:158815e777255ae9baa2b3c8",
+      "target_label": "Recommendation",
+      "document_id": "ICMR_STW_somatoform-disorders_2dbbac47",
+      "guideline_title": "Somatoform Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_somatoform-disorders_2dbbac47",
+        "guideline_title": "Somatoform Disorders",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "∙ Use 2nd line medications – SSRIs (Escitalopram 10-20"
+      },
+      "source_text": "∙ Use 2nd line medications – SSRIs (Escitalopram 10-20"
+    },
+    {
+      "id": "c087b79a1a2ac452472406c3bc0707d640d10977100ea003522e7e75156fbe0c",
+      "type": "HAS_RECOMMENDATION",
+      "source_id": "section:somatoform-disorder-sd-tertiary-care",
+      "source_label": "Section",
+      "target_id": "recommendation:3240a1dd590348b9e86e261d",
+      "target_label": "Recommendation",
+      "document_id": "ICMR_STW_somatoform-disorders_2dbbac47",
+      "guideline_title": "Somatoform Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_somatoform-disorders_2dbbac47",
+        "guideline_title": "Somatoform Disorders",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "anticonvulsants ( Lamotrigine, Pregabalin). Use of Gabapentin,"
+      },
+      "source_text": "anticonvulsants ( Lamotrigine, Pregabalin). Use of Gabapentin,"
+    },
+    {
+      "id": "7f41bfdf9297a6c5963a2aca47766212e6046ce12fd5fe17a0258135f0f855f4",
+      "type": "SUPPORTED_BY",
+      "source_id": "recommendation:3240a1dd590348b9e86e261d",
+      "source_label": "Recommendation",
+      "target_id": "clinicalchunk:adfd8b74b33b1ac92ecf02b2",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_somatoform-disorders_2dbbac47",
+      "guideline_title": "Somatoform Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_somatoform-disorders_2dbbac47",
+        "guideline_title": "Somatoform Disorders",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "anticonvulsants ( Lamotrigine, Pregabalin). Use of Gabapentin,"
+      },
+      "source_text": "anticonvulsants ( Lamotrigine, Pregabalin). Use of Gabapentin,"
+    },
+    {
+      "id": "aa2394e5d318b46d6d752b764527c8f73ec707afd2c20a49fa79f916c6a10985",
+      "type": "HAS_RECOMMENDATION",
+      "source_id": "disease:somatoform-disorder-sd",
+      "source_label": "Disease",
+      "target_id": "recommendation:3240a1dd590348b9e86e261d",
+      "target_label": "Recommendation",
+      "document_id": "ICMR_STW_somatoform-disorders_2dbbac47",
+      "guideline_title": "Somatoform Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_somatoform-disorders_2dbbac47",
+        "guideline_title": "Somatoform Disorders",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "anticonvulsants ( Lamotrigine, Pregabalin). Use of Gabapentin,"
+      },
+      "source_text": "anticonvulsants ( Lamotrigine, Pregabalin). Use of Gabapentin,"
+    },
+    {
+      "id": "9671f09d09cc88ab4efb3fb6404711a8bea8cd4b8aeefbb419e6a4ea7c910a56",
+      "type": "SUPPORTED_BY",
+      "source_id": "medication:carbamazepine",
+      "source_label": "Medication",
+      "target_id": "clinicalchunk:adfd8b74b33b1ac92ecf02b2",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_somatoform-disorders_2dbbac47",
+      "guideline_title": "Somatoform Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_somatoform-disorders_2dbbac47",
+        "guideline_title": "Somatoform Disorders",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Carbamazepine if chronic pain symptom predominates"
+      },
+      "source_text": "Carbamazepine if chronic pain symptom predominates"
+    },
+    {
+      "id": "973c426984fd2e0feb096398e9ec9d71df14e191cd630882767eb826ce161d1d",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:adfd8b74b33b1ac92ecf02b2",
+      "source_label": "ClinicalChunk",
+      "target_id": "medication:carbamazepine",
+      "target_label": "Medication",
+      "document_id": "ICMR_STW_somatoform-disorders_2dbbac47",
+      "guideline_title": "Somatoform Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_somatoform-disorders_2dbbac47",
+        "guideline_title": "Somatoform Disorders",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Carbamazepine if chronic pain symptom predominates"
+      },
+      "source_text": "Carbamazepine if chronic pain symptom predominates"
+    },
+    {
+      "id": "9ae09b134c4edb2e4100bdc978618c87672598e5b2a674e519458286a948994c",
+      "type": "TREATED_WITH",
+      "source_id": "disease:somatoform-disorder-sd",
+      "source_label": "Disease",
+      "target_id": "medication:carbamazepine",
+      "target_label": "Medication",
+      "document_id": "ICMR_STW_somatoform-disorders_2dbbac47",
+      "guideline_title": "Somatoform Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_somatoform-disorders_2dbbac47",
+        "guideline_title": "Somatoform Disorders",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Carbamazepine if chronic pain symptom predominates"
+      },
+      "source_text": "Carbamazepine if chronic pain symptom predominates"
+    },
+    {
+      "id": "6a0e1f1edd00d309dcb735fc48ca249e5f5baa4619a0aa8111c9ea173601d590",
+      "type": "HAS_RECOMMENDATION",
+      "source_id": "section:somatoform-disorder-sd-tertiary-care",
+      "source_label": "Section",
+      "target_id": "recommendation:2118937bfffe07d5d0b60bf6",
+      "target_label": "Recommendation",
+      "document_id": "ICMR_STW_somatoform-disorders_2dbbac47",
+      "guideline_title": "Somatoform Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_somatoform-disorders_2dbbac47",
+        "guideline_title": "Somatoform Disorders",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "∙ Use of alternative medicine approach – Yoga"
+      },
+      "source_text": "∙ Use of alternative medicine approach – Yoga"
+    },
+    {
+      "id": "5fbd064b365fa4e6424599be47261552a3a8ce8c7b5356ac483a4af6cedaac1c",
+      "type": "SUPPORTED_BY",
+      "source_id": "recommendation:2118937bfffe07d5d0b60bf6",
+      "source_label": "Recommendation",
+      "target_id": "clinicalchunk:adfd8b74b33b1ac92ecf02b2",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_somatoform-disorders_2dbbac47",
+      "guideline_title": "Somatoform Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_somatoform-disorders_2dbbac47",
+        "guideline_title": "Somatoform Disorders",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "∙ Use of alternative medicine approach – Yoga"
+      },
+      "source_text": "∙ Use of alternative medicine approach – Yoga"
+    },
+    {
+      "id": "8f30d29647fbddb547248fcd6c70aad9f4e54d8c72e2a2a425c036a4aee3cc64",
+      "type": "HAS_RECOMMENDATION",
+      "source_id": "disease:somatoform-disorder-sd",
+      "source_label": "Disease",
+      "target_id": "recommendation:2118937bfffe07d5d0b60bf6",
+      "target_label": "Recommendation",
+      "document_id": "ICMR_STW_somatoform-disorders_2dbbac47",
+      "guideline_title": "Somatoform Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_somatoform-disorders_2dbbac47",
+        "guideline_title": "Somatoform Disorders",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "∙ Use of alternative medicine approach – Yoga"
+      },
+      "source_text": "∙ Use of alternative medicine approach – Yoga"
+    },
+    {
+      "id": "0cb90e004c28baa67aba3a812c9a542f4689e62fb38147c262fd6b6ed9716a94",
+      "type": "SUPPORTED_BY",
+      "source_id": "treatment:physiotherapy",
+      "source_label": "Treatment",
+      "target_id": "clinicalchunk:adfd8b74b33b1ac92ecf02b2",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_somatoform-disorders_2dbbac47",
+      "guideline_title": "Somatoform Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_somatoform-disorders_2dbbac47",
+        "guideline_title": "Somatoform Disorders",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "∙ Physical therapies – guided exercise and physiotherapy"
+      },
+      "source_text": "∙ Physical therapies – guided exercise and physiotherapy"
+    },
+    {
+      "id": "6558856d4976232036c42587683dd5937de5b9be6f71a30567c9b9988bfd0517",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:adfd8b74b33b1ac92ecf02b2",
+      "source_label": "ClinicalChunk",
+      "target_id": "treatment:physiotherapy",
+      "target_label": "Treatment",
+      "document_id": "ICMR_STW_somatoform-disorders_2dbbac47",
+      "guideline_title": "Somatoform Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_somatoform-disorders_2dbbac47",
+        "guideline_title": "Somatoform Disorders",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "∙ Physical therapies – guided exercise and physiotherapy"
+      },
+      "source_text": "∙ Physical therapies – guided exercise and physiotherapy"
+    },
+    {
+      "id": "6dd9b91678aa07cd7f69dde16651900bef15a966ec3ec0ea412d5be00da84a9f",
+      "type": "TREATED_WITH",
+      "source_id": "disease:somatoform-disorder-sd",
+      "source_label": "Disease",
+      "target_id": "treatment:physiotherapy",
+      "target_label": "Treatment",
+      "document_id": "ICMR_STW_somatoform-disorders_2dbbac47",
+      "guideline_title": "Somatoform Disorders",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_somatoform-disorders_2dbbac47",
+        "guideline_title": "Somatoform Disorders",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "∙ Physical therapies – guided exercise and physiotherapy"
+      },
+      "source_text": "∙ Physical therapies – guided exercise and physiotherapy"
+    }
+  ]
+}

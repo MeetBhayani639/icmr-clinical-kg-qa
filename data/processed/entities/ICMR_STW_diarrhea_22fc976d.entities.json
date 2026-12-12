@@ -1,0 +1,3742 @@
+{
+  "document_id": "ICMR_STW_diarrhea_22fc976d",
+  "guideline_title": "Diarrhea",
+  "source_checksum": "22a2fcdfb18c7a5c1fce3c366090d4b34041a9ba8cd4372683e1cc7e96ca7b38",
+  "extraction_method": "rule_nlp_extracted",
+  "node_count": 56,
+  "relationship_count": 122,
+  "nodes": [
+    {
+      "id": "guideline:diarrhea",
+      "label": "Guideline",
+      "name": "Diarrhea",
+      "document_id": "ICMR_STW_diarrhea_22fc976d",
+      "guideline_title": "Diarrhea",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_diarrhea_22fc976d",
+          "guideline_title": "Diarrhea",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Diarrhea"
+        }
+      ],
+      "properties": {
+        "source_url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1725952338_paediatrics_diarrhea.pdf",
+        "original_filename": "ICMR_STW_diarrhea_22fc976d.pdf",
+        "specialty": "Paediatrics"
+      }
+    },
+    {
+      "id": "organization:indian-council-of-medical-research",
+      "label": "Organization",
+      "name": "Indian Council of Medical Research",
+      "document_id": "ICMR_STW_diarrhea_22fc976d",
+      "guideline_title": "Diarrhea",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_diarrhea_22fc976d",
+          "guideline_title": "Diarrhea",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "© Indian Council of Medical Research and Department of Health Research, Ministry of Health & Family Welfare, Government of India."
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "organization:department-of-health-research",
+      "label": "Organization",
+      "name": "Department of Health Research",
+      "document_id": "ICMR_STW_diarrhea_22fc976d",
+      "guideline_title": "Diarrhea",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_diarrhea_22fc976d",
+          "guideline_title": "Diarrhea",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Department of Health Research"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "disease:acute-diarrhea",
+      "label": "Disease",
+      "name": "ACUTE DIARRHEA",
+      "document_id": "ICMR_STW_diarrhea_22fc976d",
+      "guideline_title": "Diarrhea",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_diarrhea_22fc976d",
+          "guideline_title": "Diarrhea",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "ACUTE DIARRHEA"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "workflow:acute-diarrhea",
+      "label": "Workflow",
+      "name": "ACUTE DIARRHEA",
+      "document_id": "ICMR_STW_diarrhea_22fc976d",
+      "guideline_title": "Diarrhea",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_diarrhea_22fc976d",
+          "guideline_title": "Diarrhea",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "ACUTE DIARRHEA"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "section:acute-diarrhea-clinical-findings",
+      "label": "Section",
+      "name": "ACUTE DIARRHEA — Clinical Findings",
+      "document_id": "ICMR_STW_diarrhea_22fc976d",
+      "guideline_title": "Diarrhea",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_diarrhea_22fc976d",
+          "guideline_title": "Diarrhea",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "EXAMINATION"
+        }
+      ],
+      "properties": {
+        "section_type": "Clinical Findings"
+      }
+    },
+    {
+      "id": "section:acute-diarrhea-management",
+      "label": "Section",
+      "name": "ACUTE DIARRHEA — Management",
+      "document_id": "ICMR_STW_diarrhea_22fc976d",
+      "guideline_title": "Diarrhea",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_diarrhea_22fc976d",
+          "guideline_title": "Diarrhea",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "MANAGEMENT"
+        }
+      ],
+      "properties": {
+        "section_type": "Management"
+      }
+    },
+    {
+      "id": "section:acute-diarrhea-investigations",
+      "label": "Section",
+      "name": "ACUTE DIARRHEA — Investigations",
+      "document_id": "ICMR_STW_diarrhea_22fc976d",
+      "guideline_title": "Diarrhea",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_diarrhea_22fc976d",
+          "guideline_title": "Diarrhea",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "INVESTIGATIONS"
+        }
+      ],
+      "properties": {
+        "section_type": "Investigations"
+      }
+    },
+    {
+      "id": "section:acute-diarrhea-discharge-criteria",
+      "label": "Section",
+      "name": "ACUTE DIARRHEA — Discharge Criteria",
+      "document_id": "ICMR_STW_diarrhea_22fc976d",
+      "guideline_title": "Diarrhea",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_diarrhea_22fc976d",
+          "guideline_title": "Diarrhea",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "DISCHARGE CRITERIA"
+        }
+      ],
+      "properties": {
+        "section_type": "Discharge Criteria"
+      }
+    },
+    {
+      "id": "clinicalchunk:3d8edc29f4dd991118df912e",
+      "label": "ClinicalChunk",
+      "name": "Standard Treatment Workflow (STW) for the Management of ACUTE DIARRHEA ICD-10-R19.7 DIARRHEA IS • >3 loose or watery stools/ day • Acute Diarrhea <14 days • Persistent diarrhea >14 days • Dysentery – blood in stools SKIN PINCH TEST • Locate the area on the child’s abdomen halfway between the umbilicus and the side of the abdomen. • Use thumb and first finger to pinch and not finger tips. • The fold of the skin should be in a line up and down the child’s body. • Firmly pick up all layers of the skin and tissue under them. • Pinch the skin for one second and then release it. Look to see if the skin pinch goes back: • Very slowly (longer than 2 seconds) • Slowly (skin stays up even for a brief instant) • Immediately (normal) ASK FOR • Duration • Blood in stool • Vomiting, fever, cough, recent measles, HIV status (if known) • Immunization status and pre illness feeding practices • Fluids/ food/",
+      "document_id": "ICMR_STW_diarrhea_22fc976d",
+      "guideline_title": "Diarrhea",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_diarrhea_22fc976d",
+          "guideline_title": "Diarrhea",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Standard Treatment Workﬂow (STW) for the Management of ACUTE DIARRHEA ICD-10-R19.7 DIARRHEA IS • >3 loose or watery stools/ day • Acute Diarrhea <14 days • Persistent diarrhea >14 days • Dysentery – blood in stools SKIN PINCH TEST • Locate the area on the child’s abdomen halfway between the umbilicus and the side of the abdomen. • Use thumb and ﬁrst ﬁnger to pinch and not ﬁnger tips. • The fold of the skin should be in a line up and down the child’s body. • Firmly pick up all layers of the skin "
+        }
+      ],
+      "properties": {
+        "text": "Standard Treatment Workﬂow (STW) for the Management of ACUTE DIARRHEA ICD-10-R19.7 DIARRHEA IS • >3 loose or watery stools/ day • Acute Diarrhea <14 days • Persistent diarrhea >14 days • Dysentery – blood in stools SKIN PINCH TEST • Locate the area on the child’s abdomen halfway between the umbilicus and the side of the abdomen. • Use thumb and ﬁrst ﬁnger to pinch and not ﬁnger tips. • The fold of the skin should be in a line up and down the child’s body. • Firmly pick up all layers of the skin and tissue under them. • Pinch the skin for one second and then release it. Look to see if the skin pinch goes back: • Very slowly (longer than 2 seconds) • Slowly (skin stays up even for a brief instant) • Immediately (normal) ASK FOR • Duration • Blood in stool • Vomiting, fever, cough, recent measles, HIV status (if known) • Immunization status and pre illness feeding practices • Fluids/ food/",
+        "status": "extracted"
+      }
+    },
+    {
+      "id": "clinicalchunk:ee58acc437e671109c7675bd",
+      "label": "ClinicalChunk",
+      "name": "drugs and other remedies taken during illness EXAMINATION • General condition of child • Nutritional status (weight /weight for height / MUAC) • Classify malnutrition if any • Signs of dehydration & classify dehydration KEEP A HIGH THRESHOLD FOR INVASIVE PROCEDURES 1. IMCI (WHO) module on Diarrhea 2014. 2. WHO Treatment for Diarrhea - A manual for physicians and other senior health workers 2005. 3. WHO GLOBAL TASK FORCE ON CHOLERA CONTROL 2010. REFERENCES MANAGEMENT REFER TO HOSPITAL • Severe malnutrition/ HIV • Severe dehydration • Hypernatremic (Na >145mmol/L) / hyponatremic dehydration (Na <135 mmol/L) • Dysentery with age <1 yr/ measles in past 6 weeks/ dehydration/ sick • Dysentery with no improvement on antibiotics • Persistent diarrhea with dehydration • Persistent diarrhea with serious systemic infection such as pneumonia, sepsis, infants <4 months of age, or when there is no imp",
+      "document_id": "ICMR_STW_diarrhea_22fc976d",
+      "guideline_title": "Diarrhea",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_diarrhea_22fc976d",
+          "guideline_title": "Diarrhea",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "drugs and other remedies taken during illness EXAMINATION • General condition of child • Nutritional status (weight /weight for height / MUAC) • Classify malnutrition if any • Signs of dehydration & classify dehydration KEEP A HIGH THRESHOLD FOR INVASIVE PROCEDURES 1. IMCI (WHO) module on Diarrhea 2014. 2. WHO Treatment for Diarrhea - A manual for physicians and other senior health workers 2005. 3. WHO GLOBAL TASK FORCE ON CHOLERA CONTROL 2010. REFERENCES MANAGEMENT REFER TO HOSPITAL • Severe ma"
+        }
+      ],
+      "properties": {
+        "text": "drugs and other remedies taken during illness EXAMINATION • General condition of child • Nutritional status (weight /weight for height / MUAC) • Classify malnutrition if any • Signs of dehydration & classify dehydration KEEP A HIGH THRESHOLD FOR INVASIVE PROCEDURES 1. IMCI (WHO) module on Diarrhea 2014. 2. WHO Treatment for Diarrhea - A manual for physicians and other senior health workers 2005. 3. WHO GLOBAL TASK FORCE ON CHOLERA CONTROL 2010. REFERENCES MANAGEMENT REFER TO HOSPITAL • Severe malnutrition/ HIV • Severe dehydration • Hypernatremic (Na >145mmol/L) / hyponatremic dehydration (Na <135 mmol/L) • Dysentery with age <1 yr/ measles in past 6 weeks/ dehydration/ sick • Dysentery with no improvement on antibiotics • Persistent diarrhea with dehydration • Persistent diarrhea with serious systemic infection such as pneumonia, sepsis, infants <4 months of age, or when there is no imp",
+        "status": "extracted"
+      }
+    },
+    {
+      "id": "clinicalchunk:3aa40968f70905f4eabf1476",
+      "label": "ClinicalChunk",
+      "name": "rovement with treatment over 5 days NO DEHYDRATION: PLAN A • Fluids • Give extra fluids (as much as child will take) until diarrhea stops. • Use WHO ORS after each loose stool (in addition to usual fluid intake) • Upto 2 yrs → 50 -100 ml • 2 yrs or more → 100 -200ml • On ORS packet check whether 200ml or 1 litre of clean water is needed • Frequent small sips with spoon or cup. • If child vomits, wait 10 minutes then continue slowly. • Homemade fluids- salted rice water, salted yogurt drink, vegetable or chicken soup with salt and clean water, unsweetened fresh fruit juice and coconut water • Unsuitable fluids - carbonated beverages, commercial fruit juice, sweetened tea & coffee, other medicinal teas / infusions. • Zinc supplement (Zinc sulphate/ carbonate / acetate) • 2-6 months → 10mg/day x 2weeks • >6 months → 20mg/day x 2weeks • Counsel Mother/ Attender • Feeding advise • Infants on brea",
+      "document_id": "ICMR_STW_diarrhea_22fc976d",
+      "guideline_title": "Diarrhea",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_diarrhea_22fc976d",
+          "guideline_title": "Diarrhea",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "rovement with treatment over 5 days NO DEHYDRATION: PLAN A • Fluids • Give extra ﬂuids (as much as child will take) until diarrhea stops. • Use WHO ORS after each loose stool (in addition to usual ﬂuid intake) • Upto 2 yrs → 50 -100 ml • 2 yrs or more → 100 -200ml • On ORS packet check whether 200ml or 1 litre of clean water is needed • Frequent small sips with spoon or cup. • If child vomits, wait 10 minutes then continue slowly. • Homemade ﬂuids- salted rice water, salted yogurt drink, vegetab"
+        }
+      ],
+      "properties": {
+        "text": "rovement with treatment over 5 days NO DEHYDRATION: PLAN A • Fluids • Give extra ﬂuids (as much as child will take) until diarrhea stops. • Use WHO ORS after each loose stool (in addition to usual ﬂuid intake) • Upto 2 yrs → 50 -100 ml • 2 yrs or more → 100 -200ml • On ORS packet check whether 200ml or 1 litre of clean water is needed • Frequent small sips with spoon or cup. • If child vomits, wait 10 minutes then continue slowly. • Homemade ﬂuids- salted rice water, salted yogurt drink, vegetable or chicken soup with salt and clean water, unsweetened fresh fruit juice and coconut water • Unsuitable ﬂuids - carbonated beverages, commercial fruit juice, sweetened tea & coffee, other medicinal teas / infusions. • Zinc supplement (Zinc sulphate/ carbonate / acetate) • 2-6 months → 10mg/day x 2weeks • >6 months → 20mg/day x 2weeks • Counsel Mother/ Attender • Feeding advise • Infants on brea",
+        "status": "extracted"
+      }
+    },
+    {
+      "id": "clinicalchunk:60e297cbf3dffaffbd11a136",
+      "label": "ClinicalChunk",
+      "name": "st feed, to continue more frequent breast feeding than usual. • Those not on breast feed to continue their usual milk feed/ formula at least once in 3 hours. • Give age appropriate foods to >6 months old based on their pre illness feeding pattern DYSENTERY • Treat dehydration according to assessment. • Ciprofloxacin 15mg/kg twice a day and reassess after 2 days. Improvement: 3 days of treatment • No improvement → Cefixime 10 mg//kg/d, 2 div doses. Reassess after 2 days. If better complete 3 -5 days of treatment. • If stool routine positive for Ameobiasis : Metronidazole 10mg/kg/dose 8 hourly x 7 days (10 days in severe cases) • Refer to hospital (See box) • Urgent referral to hospital • Mother to continue rehydration by giving frequent sips of ORS during transport or use NG tube when possible in patients with poor drinking PATIENT EDUCATION • Danger signs* • Hygiene practices • Hand washin",
+      "document_id": "ICMR_STW_diarrhea_22fc976d",
+      "guideline_title": "Diarrhea",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_diarrhea_22fc976d",
+          "guideline_title": "Diarrhea",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "st feed, to continue more frequent breast feeding than usual. • Those not on breast feed to continue their usual milk feed/ formula at least once in 3 hours. • Give age appropriate foods to >6 months old based on their pre illness feeding pattern DYSENTERY • Treat dehydration according to assessment. • Ciproﬂoxacin 15mg/kg twice a day and reassess after 2 days. Improvement: 3 days of treatment • No improvement → Ceﬁxime 10 mg//kg/d, 2 div doses. Reassess after 2 days. If better complete 3 -5 day"
+        }
+      ],
+      "properties": {
+        "text": "st feed, to continue more frequent breast feeding than usual. • Those not on breast feed to continue their usual milk feed/ formula at least once in 3 hours. • Give age appropriate foods to >6 months old based on their pre illness feeding pattern DYSENTERY • Treat dehydration according to assessment. • Ciproﬂoxacin 15mg/kg twice a day and reassess after 2 days. Improvement: 3 days of treatment • No improvement → Ceﬁxime 10 mg//kg/d, 2 div doses. Reassess after 2 days. If better complete 3 -5 days of treatment. • If stool routine positive for Ameobiasis : Metronidazole 10mg/kg/dose 8 hourly x 7 days (10 days in severe cases) • Refer to hospital (See box) • Urgent referral to hospital • Mother to continue rehydration by giving frequent sips of ORS during transport or use NG tube when possible in patients with poor drinking PATIENT EDUCATION • Danger signs* • Hygiene practices • Hand washin",
+        "status": "extracted"
+      }
+    },
+    {
+      "id": "clinicalchunk:8f1c2ccda61e25b092a67208",
+      "label": "ClinicalChunk",
+      "name": "g , proper disposal of excreta • Safe drinking water • Appropriate feeding practices • Vaccination as per IAP guidelines INVESTIGATIONS • Some dehydration: Preferable Tests- electrolytes • Severe dehydration: Essential tests- CBC, electrolytes Preferable Tests- Renal Function Tests, VBG • In suspected cholera cases: Preferable tests- stool for hanging drop and stool culture • Dysentery: (no response to antibiotic in 2 days) Preferable test- stool culture & stool routine for trophozoites of Ameoba • Persistent diarrhea: Preferable test- stool routine microscopy, urine routine microscopy, urine culture , sepsis screen SOME DEHYDRATION: PLAN B • Manage in clinic /daycare facility with recommended amount of ORS (75ml /kg) over 4hour period • If weight is not known • After 4 hours reassess the child, classify dehydration and select appropriate plan (A /B/C) • Give extra fluids, zinc supplement",
+      "document_id": "ICMR_STW_diarrhea_22fc976d",
+      "guideline_title": "Diarrhea",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_diarrhea_22fc976d",
+          "guideline_title": "Diarrhea",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "g , proper disposal of excreta • Safe drinking water • Appropriate feeding practices • Vaccination as per IAP guidelines INVESTIGATIONS • Some dehydration: Preferable Tests- electrolytes • Severe dehydration: Essential tests- CBC, electrolytes Preferable Tests- Renal Function Tests, VBG • In suspected cholera cases: Preferable tests- stool for hanging drop and stool culture • Dysentery: (no response to antibiotic in 2 days) Preferable test- stool culture & stool routine for trophozoites of Ameob"
+        }
+      ],
+      "properties": {
+        "text": "g , proper disposal of excreta • Safe drinking water • Appropriate feeding practices • Vaccination as per IAP guidelines INVESTIGATIONS • Some dehydration: Preferable Tests- electrolytes • Severe dehydration: Essential tests- CBC, electrolytes Preferable Tests- Renal Function Tests, VBG • In suspected cholera cases: Preferable tests- stool for hanging drop and stool culture • Dysentery: (no response to antibiotic in 2 days) Preferable test- stool culture & stool routine for trophozoites of Ameoba • Persistent diarrhea: Preferable test- stool routine microscopy, urine routine microscopy, urine culture , sepsis screen SOME DEHYDRATION: PLAN B • Manage in clinic /daycare facility with recommended amount of ORS (75ml /kg) over 4hour period • If weight is not known • After 4 hours reassess the child, classify dehydration and select appropriate plan (A /B/C) • Give extra ﬂuids, zinc supplement",
+        "status": "extracted"
+      }
+    },
+    {
+      "id": "clinicalchunk:dd841633f099c438f13ff453",
+      "label": "ClinicalChunk",
+      "name": ", feeding advise and counseling regarding danger signs* as in plan A • Follow up in 5 days if no improvement AGE < 4 months 4 -11 months 12 -23 months 2 – 4 years 5-14 years 15 years or older WEIGHT IN mL <5kg 5 – 7.9 kg 8 - 10.9 kg 11 – 15.9 kg 16 – 29.9 kg 30 kg or more 200 - 400 400 - 600 600 - 800 800 - 1200 1200 - 2200 2200 - 4000 • Start IV fluid immediately • Ideal fluid is Ringer lactate solution / Normal saline (DNS in malnourished) • If child can drink, give ORS by mouth while the drip is set up • Assess heart rate/ respiratory rate/ BP/ CFT/ consciousness and recognize early shock • Refer for hospitalization • If prevalance of cholera – Doxycycline single dose 300mg or Tetracycline 12.5mg/kg 4 times a day x 3 days. For young children Erythromycin 12.5mg/kg 4 times a day x 3 days • Associated vomitings – Ondanstetron 0.15 mg/kg/dose IV/oral in addition to rehydration therapy • Re",
+      "document_id": "ICMR_STW_diarrhea_22fc976d",
+      "guideline_title": "Diarrhea",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_diarrhea_22fc976d",
+          "guideline_title": "Diarrhea",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": ", feeding advise and counseling regarding danger signs* as in plan A • Follow up in 5 days if no improvement AGE < 4 months 4 -11 months 12 -23 months 2 – 4 years 5-14 years 15 years or older WEIGHT IN mL <5kg 5 – 7.9 kg 8 - 10.9 kg 11 – 15.9 kg 16 – 29.9 kg 30 kg or more 200 - 400 400 - 600 600 - 800 800 - 1200 1200 - 2200 2200 - 4000 • Start IV ﬂuid immediately • Ideal ﬂuid is Ringer lactate solution / Normal saline (DNS in malnourished) • If child can drink, give ORS by mouth while the drip i"
+        }
+      ],
+      "properties": {
+        "text": ", feeding advise and counseling regarding danger signs* as in plan A • Follow up in 5 days if no improvement AGE < 4 months 4 -11 months 12 -23 months 2 – 4 years 5-14 years 15 years or older WEIGHT IN mL <5kg 5 – 7.9 kg 8 - 10.9 kg 11 – 15.9 kg 16 – 29.9 kg 30 kg or more 200 - 400 400 - 600 600 - 800 800 - 1200 1200 - 2200 2200 - 4000 • Start IV ﬂuid immediately • Ideal ﬂuid is Ringer lactate solution / Normal saline (DNS in malnourished) • If child can drink, give ORS by mouth while the drip is set up • Assess heart rate/ respiratory rate/ BP/ CFT/ consciousness and recognize early shock • Refer for hospitalization • If prevalance of cholera – Doxycycline single dose 300mg or Tetracycline 12.5mg/kg 4 times a day x 3 days. For young children Erythromycin 12.5mg/kg 4 times a day x 3 days • Associated vomitings – Ondanstetron 0.15 mg/kg/dose IV/oral in addition to rehydration therapy • Re",
+        "status": "extracted"
+      }
+    },
+    {
+      "id": "clinicalchunk:954a25cf390b4b98a21841a8",
+      "label": "ClinicalChunk",
+      "name": "assess every 15-30 minutes till a strong radial pulse is present and then every hour If hydration status is not improving, give IV drip more rapidly • After 6 hours (infants) and 3 hours (older patients) - evaluate for dehydration and choose the appropriate plan (A, B, or C) to continue treatment • Give ORS (about 5 ml/kg/hour) as soon as the child can drink: usually after 3-4 hours (infants) or 1-2 hours (children) • Observe for 6 hours after the child has been fully rehydrated. • In hypernatremic and hyponatremic dehydration child appears relatively less ill / more ill respectively and needs to be referred for hospitalization DISCHARGE CRITERIA • Suffcient rehydration (indicated by wt gain &/or clinical status) • IV fluids no longer needed • Oral intake = / > losses • Medical f/u available AGE Infant (< 12 months) Older FIRST GIVE 30 ML/KG IN THEN GIVE 70 ML/KG IN 1 hour 30 minutes 2.5",
+      "document_id": "ICMR_STW_diarrhea_22fc976d",
+      "guideline_title": "Diarrhea",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_diarrhea_22fc976d",
+          "guideline_title": "Diarrhea",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "assess every 15-30 minutes till a strong radial pulse is present and then every hour If hydration status is not improving, give IV drip more rapidly • After 6 hours (infants) and 3 hours (older patients) - evaluate for dehydration and choose the appropriate plan (A, B, or C) to continue treatment • Give ORS (about 5 ml/kg/hour) as soon as the child can drink: usually after 3-4 hours (infants) or 1-2 hours (children) • Observe for 6 hours after the child has been fully rehydrated. • In hypernatre"
+        }
+      ],
+      "properties": {
+        "text": "assess every 15-30 minutes till a strong radial pulse is present and then every hour If hydration status is not improving, give IV drip more rapidly • After 6 hours (infants) and 3 hours (older patients) - evaluate for dehydration and choose the appropriate plan (A, B, or C) to continue treatment • Give ORS (about 5 ml/kg/hour) as soon as the child can drink: usually after 3-4 hours (infants) or 1-2 hours (children) • Observe for 6 hours after the child has been fully rehydrated. • In hypernatremic and hyponatremic dehydration child appears relatively less ill / more ill respectively and needs to be referred for hospitalization DISCHARGE CRITERIA • Suffcient rehydration (indicated by wt gain &/or clinical status) • IV ﬂuids no longer needed • Oral intake = / > losses • Medical f/u available AGE Infant (< 12 months) Older FIRST GIVE 30 ML/KG IN THEN GIVE 70 ML/KG IN 1 hour 30 minutes 2.5",
+        "status": "extracted"
+      }
+    },
+    {
+      "id": "clinicalchunk:56fb8c30a9f76a854bd394cf",
+      "label": "ClinicalChunk",
+      "name": "hours 5 hours SEVERE DEHYDRATION: PLAN C NO NO CAN YOU GIVE INTRAVENOUS (IV) FLUIDS IMMEDIATELY? CLASSIFY DEHYDRATION 2 of following: a) Lethargy / unconscious b) Sunken eyes c) Not able to drink/ drinking poorly d) Skin pinch - goes back slowly 2 of following: a) Restless , irritable b) Sunken eyes c) Drinks eagerly, thirsty d) Skin pinch - goes back very slowly Not enough signs to classify some or severe dehydration PERSISTENT DIARRHEA • Appropriate fluids to prevent or treat dehydration • Nutrition: • If breastfeeding, give more frequent, longer breastfeeds, day and night. • Other milk: replace with increased breastfeeding, or with fermented milk products, such as yogurt, or half the milk with nutrient-rich semi-solid food. • For other foods, follow feeding recommendations for the child’s age: give small, frequent meals (at least 6 times a day), and avoid very sweet foods or drinks. •",
+      "document_id": "ICMR_STW_diarrhea_22fc976d",
+      "guideline_title": "Diarrhea",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_diarrhea_22fc976d",
+          "guideline_title": "Diarrhea",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "hours 5 hours SEVERE DEHYDRATION: PLAN C NO NO CAN YOU GIVE INTRAVENOUS (IV) FLUIDS IMMEDIATELY? CLASSIFY DEHYDRATION 2 of following: a) Lethargy / unconscious b) Sunken eyes c) Not able to drink/ drinking poorly d) Skin pinch - goes back slowly 2 of following: a) Restless , irritable b) Sunken eyes c) Drinks eagerly, thirsty d) Skin pinch - goes back very slowly Not enough signs to classify some or severe dehydration PERSISTENT DIARRHEA • Appropriate ﬂuids to prevent or treat dehydration • Nutr"
+        }
+      ],
+      "properties": {
+        "text": "hours 5 hours SEVERE DEHYDRATION: PLAN C NO NO CAN YOU GIVE INTRAVENOUS (IV) FLUIDS IMMEDIATELY? CLASSIFY DEHYDRATION 2 of following: a) Lethargy / unconscious b) Sunken eyes c) Not able to drink/ drinking poorly d) Skin pinch - goes back slowly 2 of following: a) Restless , irritable b) Sunken eyes c) Drinks eagerly, thirsty d) Skin pinch - goes back very slowly Not enough signs to classify some or severe dehydration PERSISTENT DIARRHEA • Appropriate ﬂuids to prevent or treat dehydration • Nutrition: • If breastfeeding, give more frequent, longer breastfeeds, day and night. • Other milk: replace with increased breastfeeding, or with fermented milk products, such as yogurt, or half the milk with nutrient-rich semi-solid food. • For other foods, follow feeding recommendations for the child’s age: give small, frequent meals (at least 6 times a day), and avoid very sweet foods or drinks. •",
+        "status": "extracted"
+      }
+    },
+    {
+      "id": "clinicalchunk:9dbaf07983b98e50d68537f7",
+      "label": "ClinicalChunk",
+      "name": "Zinc for 14 days • Supplement vitamins / minerals • Antimicrobial to treat diagnosed infection A) Intestinal infection: • If blood in stool: Treat like dysentery • If stool routine suggestive of Amoebiasis: Treat for it • If stool suggestive of cyst/ Trophozoite of Giardia: Give Metronidazole 5mg/kg/dose x 8hrly x 5 -7 days B) Treat Non intestinal such as UTI / Otitis Media • Follow up in 5 days • Refer to hospital (See box) WHEN CONSIDERING ALTERNATIVE DIAGNOSIS OF PERSISTENT DIARRHEA AND DYSENTRY • Danger signs (return immediately) • Passing many watery stools • Repeated vomitings / very thirsty • Eating / drinking poorly • Develops fever / blood in stools • Follow up in 5 days if no improvement Department of Health Research Ministry of Health and Family Welfare, Government of India October/ 2019 This STW has been prepared by national experts of India with feasibility considerations fo",
+      "document_id": "ICMR_STW_diarrhea_22fc976d",
+      "guideline_title": "Diarrhea",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_diarrhea_22fc976d",
+          "guideline_title": "Diarrhea",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Zinc for 14 days • Supplement vitamins / minerals • Antimicrobial to treat diagnosed infection A) Intestinal infection: • If blood in stool: Treat like dysentery • If stool routine suggestive of Amoebiasis: Treat for it • If stool suggestive of cyst/ Trophozoite of Giardia: Give Metronidazole 5mg/kg/dose x 8hrly x 5 -7 days B) Treat Non intestinal such as UTI / Otitis Media • Follow up in 5 days • Refer to hospital (See box) WHEN CONSIDERING ALTERNATIVE DIAGNOSIS OF PERSISTENT DIARRHEA AND DYSEN"
+        }
+      ],
+      "properties": {
+        "text": "Zinc for 14 days • Supplement vitamins / minerals • Antimicrobial to treat diagnosed infection A) Intestinal infection: • If blood in stool: Treat like dysentery • If stool routine suggestive of Amoebiasis: Treat for it • If stool suggestive of cyst/ Trophozoite of Giardia: Give Metronidazole 5mg/kg/dose x 8hrly x 5 -7 days B) Treat Non intestinal such as UTI / Otitis Media • Follow up in 5 days • Refer to hospital (See box) WHEN CONSIDERING ALTERNATIVE DIAGNOSIS OF PERSISTENT DIARRHEA AND DYSENTRY • Danger signs (return immediately) • Passing many watery stools • Repeated vomitings / very thirsty • Eating / drinking poorly • Develops fever / blood in stools • Follow up in 5 days if no improvement Department of Health Research Ministry of Health and Family Welfare, Government of India October/ 2019 This STW has been prepared by national experts of India with feasibility considerations fo",
+        "status": "extracted"
+      }
+    },
+    {
+      "id": "clinicalchunk:420798f185a35e959cfd4fce",
+      "label": "ClinicalChunk",
+      "name": "r various levels of healthcare system in the country. These broad guidelines are advisory, and are based on expert opinions and available scientific evidence. There may be variations in the management of an individual patient based on his/her specific condition, as decided by the treating physician. There will be no indemnity for direct or indirect consequences. Kindly visit our web portal (stw.icmr.org.in) for more information. © Indian Council of Medical Research and Department of Health Research, Ministry of Health & Family Welfare, Government of India. stw.icmr.org.in",
+      "document_id": "ICMR_STW_diarrhea_22fc976d",
+      "guideline_title": "Diarrhea",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_diarrhea_22fc976d",
+          "guideline_title": "Diarrhea",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "r various levels of healthcare system in the country. These broad guidelines are advisory, and are based on expert opinions and available scientiﬁc evidence. There may be variations in the management of an individual patient based on his/her speciﬁc condition, as decided by the treating physician. There will be no indemnity for direct or indirect consequences. Kindly visit our web portal (stw.icmr.org.in) for more information. © Indian Council of Medical Research and Department of Health Researc"
+        }
+      ],
+      "properties": {
+        "text": "r various levels of healthcare system in the country. These broad guidelines are advisory, and are based on expert opinions and available scientiﬁc evidence. There may be variations in the management of an individual patient based on his/her speciﬁc condition, as decided by the treating physician. There will be no indemnity for direct or indirect consequences. Kindly visit our web portal (stw.icmr.org.in) for more information. © Indian Council of Medical Research and Department of Health Research, Ministry of Health & Family Welfare, Government of India. stw.icmr.org.in",
+        "status": "extracted"
+      }
+    },
+    {
+      "id": "icd10code:r19-7",
+      "label": "ICD10Code",
+      "name": "R19.7",
+      "document_id": "ICMR_STW_diarrhea_22fc976d",
+      "guideline_title": "Diarrhea",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_diarrhea_22fc976d",
+          "guideline_title": "Diarrhea",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "ICD-10-R19.7"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "symptom:diarrhoea",
+      "label": "Symptom",
+      "name": "diarrhoea",
+      "document_id": "ICMR_STW_diarrhea_22fc976d",
+      "guideline_title": "Diarrhea",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_diarrhea_22fc976d",
+          "guideline_title": "Diarrhea",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Acute Diarrhea"
+        },
+        {
+          "document_id": "ICMR_STW_diarrhea_22fc976d",
+          "guideline_title": "Diarrhea",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Persistent diarrhea"
+        },
+        {
+          "document_id": "ICMR_STW_diarrhea_22fc976d",
+          "guideline_title": "Diarrhea",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "IMCI (WHO) module on Diarrhea 2014."
+        },
+        {
+          "document_id": "ICMR_STW_diarrhea_22fc976d",
+          "guideline_title": "Diarrhea",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "WHO Treatment for Diarrhea - A manual for physicians and other senior health workers 2005."
+        },
+        {
+          "document_id": "ICMR_STW_diarrhea_22fc976d",
+          "guideline_title": "Diarrhea",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Persistent diarrhea with"
+        },
+        {
+          "document_id": "ICMR_STW_diarrhea_22fc976d",
+          "guideline_title": "Diarrhea",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Persistent diarrhea with serious"
+        },
+        {
+          "document_id": "ICMR_STW_diarrhea_22fc976d",
+          "guideline_title": "Diarrhea",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "will take) until diarrhea stops."
+        },
+        {
+          "document_id": "ICMR_STW_diarrhea_22fc976d",
+          "guideline_title": "Diarrhea",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Persistent diarrhea:"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "symptom:fever",
+      "label": "Symptom",
+      "name": "fever",
+      "document_id": "ICMR_STW_diarrhea_22fc976d",
+      "guideline_title": "Diarrhea",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_diarrhea_22fc976d",
+          "guideline_title": "Diarrhea",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Vomiting, fever, cough, recent"
+        },
+        {
+          "document_id": "ICMR_STW_diarrhea_22fc976d",
+          "guideline_title": "Diarrhea",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Develops fever / blood in stools"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "symptom:cough",
+      "label": "Symptom",
+      "name": "cough",
+      "document_id": "ICMR_STW_diarrhea_22fc976d",
+      "guideline_title": "Diarrhea",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_diarrhea_22fc976d",
+          "guideline_title": "Diarrhea",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Vomiting, fever, cough, recent"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "symptom:vomiting",
+      "label": "Symptom",
+      "name": "vomiting",
+      "document_id": "ICMR_STW_diarrhea_22fc976d",
+      "guideline_title": "Diarrhea",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_diarrhea_22fc976d",
+          "guideline_title": "Diarrhea",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Vomiting, fever, cough, recent"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "clinicalfinding:general-condition-of-child",
+      "label": "ClinicalFinding",
+      "name": "General condition of child",
+      "document_id": "ICMR_STW_diarrhea_22fc976d",
+      "guideline_title": "Diarrhea",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_diarrhea_22fc976d",
+          "guideline_title": "Diarrhea",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "• General condition of child"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "clinicalfinding:nutritional-status-weight",
+      "label": "ClinicalFinding",
+      "name": "Nutritional status (weight",
+      "document_id": "ICMR_STW_diarrhea_22fc976d",
+      "guideline_title": "Diarrhea",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_diarrhea_22fc976d",
+          "guideline_title": "Diarrhea",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "• Nutritional status (weight"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "clinicalfinding:classify-malnutrition-if-any",
+      "label": "ClinicalFinding",
+      "name": "Classify malnutrition if any",
+      "document_id": "ICMR_STW_diarrhea_22fc976d",
+      "guideline_title": "Diarrhea",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_diarrhea_22fc976d",
+          "guideline_title": "Diarrhea",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "• Classify malnutrition if any"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "clinicalfinding:dehydration",
+      "label": "ClinicalFinding",
+      "name": "dehydration",
+      "document_id": "ICMR_STW_diarrhea_22fc976d",
+      "guideline_title": "Diarrhea",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_diarrhea_22fc976d",
+          "guideline_title": "Diarrhea",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Signs of dehydration &"
+        },
+        {
+          "document_id": "ICMR_STW_diarrhea_22fc976d",
+          "guideline_title": "Diarrhea",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "classify dehydration"
+        },
+        {
+          "document_id": "ICMR_STW_diarrhea_22fc976d",
+          "guideline_title": "Diarrhea",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Severe dehydration"
+        },
+        {
+          "document_id": "ICMR_STW_diarrhea_22fc976d",
+          "guideline_title": "Diarrhea",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "/ hyponatremic dehydration (Na"
+        },
+        {
+          "document_id": "ICMR_STW_diarrhea_22fc976d",
+          "guideline_title": "Diarrhea",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "in past 6 weeks/ dehydration/"
+        },
+        {
+          "document_id": "ICMR_STW_diarrhea_22fc976d",
+          "guideline_title": "Diarrhea",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "dehydration"
+        },
+        {
+          "document_id": "ICMR_STW_diarrhea_22fc976d",
+          "guideline_title": "Diarrhea",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Treat dehydration according to assessment."
+        },
+        {
+          "document_id": "ICMR_STW_diarrhea_22fc976d",
+          "guideline_title": "Diarrhea",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Some dehydration:"
+        },
+        {
+          "document_id": "ICMR_STW_diarrhea_22fc976d",
+          "guideline_title": "Diarrhea",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Severe dehydration:"
+        },
+        {
+          "document_id": "ICMR_STW_diarrhea_22fc976d",
+          "guideline_title": "Diarrhea",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "After 4 hours reassess the child, classify dehydration"
+        },
+        {
+          "document_id": "ICMR_STW_diarrhea_22fc976d",
+          "guideline_title": "Diarrhea",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "patients) - evaluate for dehydration and"
+        },
+        {
+          "document_id": "ICMR_STW_diarrhea_22fc976d",
+          "guideline_title": "Diarrhea",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "dehydration child appears relatively less ill /"
+        },
+        {
+          "document_id": "ICMR_STW_diarrhea_22fc976d",
+          "guideline_title": "Diarrhea",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "severe dehydration"
+        },
+        {
+          "document_id": "ICMR_STW_diarrhea_22fc976d",
+          "guideline_title": "Diarrhea",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Appropriate fluids to prevent or treat dehydration"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "clinicalfinding:signs-of-dehydration",
+      "label": "ClinicalFinding",
+      "name": "Signs of dehydration &",
+      "document_id": "ICMR_STW_diarrhea_22fc976d",
+      "guideline_title": "Diarrhea",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_diarrhea_22fc976d",
+          "guideline_title": "Diarrhea",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "• Signs of dehydration &"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "treatment:severe-malnutrition-hiv",
+      "label": "Treatment",
+      "name": "Severe malnutrition/ HIV",
+      "document_id": "ICMR_STW_diarrhea_22fc976d",
+      "guideline_title": "Diarrhea",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_diarrhea_22fc976d",
+          "guideline_title": "Diarrhea",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "• Severe malnutrition/ HIV"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "treatment:severe-dehydration",
+      "label": "Treatment",
+      "name": "Severe dehydration",
+      "document_id": "ICMR_STW_diarrhea_22fc976d",
+      "guideline_title": "Diarrhea",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_diarrhea_22fc976d",
+          "guideline_title": "Diarrhea",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "• Severe dehydration"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "treatment:hypernatremic-na-145mmol-l",
+      "label": "Treatment",
+      "name": "Hypernatremic (Na >145mmol/L)",
+      "document_id": "ICMR_STW_diarrhea_22fc976d",
+      "guideline_title": "Diarrhea",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_diarrhea_22fc976d",
+          "guideline_title": "Diarrhea",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "• Hypernatremic (Na >145mmol/L)"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "treatment:dysentery-with-age-1-yr-measles",
+      "label": "Treatment",
+      "name": "Dysentery with age <1 yr/ measles",
+      "document_id": "ICMR_STW_diarrhea_22fc976d",
+      "guideline_title": "Diarrhea",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_diarrhea_22fc976d",
+          "guideline_title": "Diarrhea",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "• Dysentery with age <1 yr/ measles"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "treatment:dysentery-with-no-improvement",
+      "label": "Treatment",
+      "name": "Dysentery with no improvement",
+      "document_id": "ICMR_STW_diarrhea_22fc976d",
+      "guideline_title": "Diarrhea",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_diarrhea_22fc976d",
+          "guideline_title": "Diarrhea",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "• Dysentery with no improvement"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "treatment:persistent-diarrhea-with",
+      "label": "Treatment",
+      "name": "Persistent diarrhea with",
+      "document_id": "ICMR_STW_diarrhea_22fc976d",
+      "guideline_title": "Diarrhea",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_diarrhea_22fc976d",
+          "guideline_title": "Diarrhea",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "• Persistent diarrhea with"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "treatment:persistent-diarrhea-with-serious",
+      "label": "Treatment",
+      "name": "Persistent diarrhea with serious",
+      "document_id": "ICMR_STW_diarrhea_22fc976d",
+      "guideline_title": "Diarrhea",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_diarrhea_22fc976d",
+          "guideline_title": "Diarrhea",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "• Persistent diarrhea with serious"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "disease:pneumonia",
+      "label": "Disease",
+      "name": "pneumonia",
+      "document_id": "ICMR_STW_diarrhea_22fc976d",
+      "guideline_title": "Diarrhea",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_diarrhea_22fc976d",
+          "guideline_title": "Diarrhea",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "pneumonia, sepsis, infants <4"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "disease:sepsis",
+      "label": "Disease",
+      "name": "sepsis",
+      "document_id": "ICMR_STW_diarrhea_22fc976d",
+      "guideline_title": "Diarrhea",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_diarrhea_22fc976d",
+          "guideline_title": "Diarrhea",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "pneumonia, sepsis, infants <4"
+        },
+        {
+          "document_id": "ICMR_STW_diarrhea_22fc976d",
+          "guideline_title": "Diarrhea",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "sepsis screen"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "medication:ciprofloxacin",
+      "label": "Medication",
+      "name": "ciprofloxacin",
+      "document_id": "ICMR_STW_diarrhea_22fc976d",
+      "guideline_title": "Diarrhea",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_diarrhea_22fc976d",
+          "guideline_title": "Diarrhea",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Ciprofloxacin 15mg/kg twice a day and"
+        }
+      ],
+      "properties": {
+        "dosage_mentions": [
+          "15mg/kg"
+        ]
+      }
+    },
+    {
+      "id": "medication:cefixime",
+      "label": "Medication",
+      "name": "cefixime",
+      "document_id": "ICMR_STW_diarrhea_22fc976d",
+      "guideline_title": "Diarrhea",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_diarrhea_22fc976d",
+          "guideline_title": "Diarrhea",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "No improvement → Cefixime 10 mg//kg/d, 2"
+        }
+      ],
+      "properties": {
+        "dosage_mentions": [
+          "10 mg"
+        ]
+      }
+    },
+    {
+      "id": "medication:metronidazole",
+      "label": "Medication",
+      "name": "metronidazole",
+      "document_id": "ICMR_STW_diarrhea_22fc976d",
+      "guideline_title": "Diarrhea",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_diarrhea_22fc976d",
+          "guideline_title": "Diarrhea",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Metronidazole 10mg/kg/dose 8 hourly x 7"
+        },
+        {
+          "document_id": "ICMR_STW_diarrhea_22fc976d",
+          "guideline_title": "Diarrhea",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "If stool suggestive of cyst/ Trophozoite of Giardia: Give Metronidazole"
+        }
+      ],
+      "properties": {
+        "dosage_mentions": [
+          "10mg/kg"
+        ]
+      }
+    },
+    {
+      "id": "diagnostictest:some-dehydration",
+      "label": "DiagnosticTest",
+      "name": "Some dehydration",
+      "document_id": "ICMR_STW_diarrhea_22fc976d",
+      "guideline_title": "Diarrhea",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_diarrhea_22fc976d",
+          "guideline_title": "Diarrhea",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "• Some dehydration:"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "diagnostictest:severe-dehydration",
+      "label": "DiagnosticTest",
+      "name": "Severe dehydration",
+      "document_id": "ICMR_STW_diarrhea_22fc976d",
+      "guideline_title": "Diarrhea",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_diarrhea_22fc976d",
+          "guideline_title": "Diarrhea",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "• Severe dehydration:"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "diagnostictest:complete-blood-count",
+      "label": "DiagnosticTest",
+      "name": "complete blood count",
+      "document_id": "ICMR_STW_diarrhea_22fc976d",
+      "guideline_title": "Diarrhea",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_diarrhea_22fc976d",
+          "guideline_title": "Diarrhea",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Essential tests- CBC, electrolytes"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "diagnostictest:in-suspected-cholera-cases",
+      "label": "DiagnosticTest",
+      "name": "In suspected cholera cases",
+      "document_id": "ICMR_STW_diarrhea_22fc976d",
+      "guideline_title": "Diarrhea",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_diarrhea_22fc976d",
+          "guideline_title": "Diarrhea",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "• In suspected cholera cases:"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "diagnostictest:dysentery-no-response-to-antibiotic-in-2",
+      "label": "DiagnosticTest",
+      "name": "Dysentery: (no response to antibiotic in 2",
+      "document_id": "ICMR_STW_diarrhea_22fc976d",
+      "guideline_title": "Diarrhea",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_diarrhea_22fc976d",
+          "guideline_title": "Diarrhea",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "• Dysentery: (no response to antibiotic in 2"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "diagnostictest:persistent-diarrhea",
+      "label": "DiagnosticTest",
+      "name": "Persistent diarrhea",
+      "document_id": "ICMR_STW_diarrhea_22fc976d",
+      "guideline_title": "Diarrhea",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_diarrhea_22fc976d",
+          "guideline_title": "Diarrhea",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "• Persistent diarrhea:"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "diagnostictest:urine-culture",
+      "label": "DiagnosticTest",
+      "name": "urine culture",
+      "document_id": "ICMR_STW_diarrhea_22fc976d",
+      "guideline_title": "Diarrhea",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_diarrhea_22fc976d",
+          "guideline_title": "Diarrhea",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "urine routine microscopy, urine culture ,"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "diagnostictest:urinalysis",
+      "label": "DiagnosticTest",
+      "name": "urinalysis",
+      "document_id": "ICMR_STW_diarrhea_22fc976d",
+      "guideline_title": "Diarrhea",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_diarrhea_22fc976d",
+          "guideline_title": "Diarrhea",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "urine routine microscopy, urine culture ,"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "clinicalfinding:shock",
+      "label": "ClinicalFinding",
+      "name": "shock",
+      "document_id": "ICMR_STW_diarrhea_22fc976d",
+      "guideline_title": "Diarrhea",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_diarrhea_22fc976d",
+          "guideline_title": "Diarrhea",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "consciousness and recognize early shock"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "medication:doxycycline",
+      "label": "Medication",
+      "name": "doxycycline",
+      "document_id": "ICMR_STW_diarrhea_22fc976d",
+      "guideline_title": "Diarrhea",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_diarrhea_22fc976d",
+          "guideline_title": "Diarrhea",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Doxycycline single dose 300mg or"
+        }
+      ],
+      "properties": {
+        "dosage_mentions": [
+          "300mg"
+        ]
+      }
+    },
+    {
+      "id": "treatment:breastfeeding",
+      "label": "Treatment",
+      "name": "breastfeeding",
+      "document_id": "ICMR_STW_diarrhea_22fc976d",
+      "guideline_title": "Diarrhea",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_diarrhea_22fc976d",
+          "guideline_title": "Diarrhea",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "If breastfeeding, give more frequent, longer breastfeeds, day and night."
+        },
+        {
+          "document_id": "ICMR_STW_diarrhea_22fc976d",
+          "guideline_title": "Diarrhea",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Other milk: replace with increased breastfeeding, or with fermented milk"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "referralcriteria:refer-to-hospital",
+      "label": "ReferralCriteria",
+      "name": "REFER TO HOSPITAL",
+      "document_id": "ICMR_STW_diarrhea_22fc976d",
+      "guideline_title": "Diarrhea",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_diarrhea_22fc976d",
+          "guideline_title": "Diarrhea",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "REFER TO HOSPITAL"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "referralcriteria:refer-to-hospital-see-box",
+      "label": "ReferralCriteria",
+      "name": "Refer to hospital (See box)",
+      "document_id": "ICMR_STW_diarrhea_22fc976d",
+      "guideline_title": "Diarrhea",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_diarrhea_22fc976d",
+          "guideline_title": "Diarrhea",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Refer to hospital (See box)"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "referralcriteria:urgent-referral-to-hospital",
+      "label": "ReferralCriteria",
+      "name": "Urgent referral to hospital",
+      "document_id": "ICMR_STW_diarrhea_22fc976d",
+      "guideline_title": "Diarrhea",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_diarrhea_22fc976d",
+          "guideline_title": "Diarrhea",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Urgent referral to hospital"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "referralcriteria:refer-for-hospitalization",
+      "label": "ReferralCriteria",
+      "name": "Refer for hospitalization",
+      "document_id": "ICMR_STW_diarrhea_22fc976d",
+      "guideline_title": "Diarrhea",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_diarrhea_22fc976d",
+          "guideline_title": "Diarrhea",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Refer for hospitalization"
+        }
+      ],
+      "properties": {}
+    }
+  ],
+  "relationships": [
+    {
+      "id": "ea1c8abe934f4b27aebf8213ea837f7f781add626868b5d6097faf079ac9fa97",
+      "type": "PUBLISHED_BY",
+      "source_id": "guideline:diarrhea",
+      "source_label": "Guideline",
+      "target_id": "organization:indian-council-of-medical-research",
+      "target_label": "Organization",
+      "document_id": "ICMR_STW_diarrhea_22fc976d",
+      "guideline_title": "Diarrhea",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_diarrhea_22fc976d",
+        "guideline_title": "Diarrhea",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "© Indian Council of Medical Research and Department of Health Research, Ministry of Health & Family Welfare, Government of India."
+      },
+      "source_text": "© Indian Council of Medical Research and Department of Health Research, Ministry of Health & Family Welfare, Government of India."
+    },
+    {
+      "id": "83683daef890f4e9eab76a76d29b7b9a2505f0bee33aaf6a05884393221f639a",
+      "type": "PUBLISHED_BY",
+      "source_id": "guideline:diarrhea",
+      "source_label": "Guideline",
+      "target_id": "organization:department-of-health-research",
+      "target_label": "Organization",
+      "document_id": "ICMR_STW_diarrhea_22fc976d",
+      "guideline_title": "Diarrhea",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_diarrhea_22fc976d",
+        "guideline_title": "Diarrhea",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Department of Health Research"
+      },
+      "source_text": "Department of Health Research"
+    },
+    {
+      "id": "aca8a30ab5ea2f24d21649f88202ee6872e24749bc982c15611af7d0792fc522",
+      "type": "PART_OF_GUIDELINE",
+      "source_id": "workflow:acute-diarrhea",
+      "source_label": "Workflow",
+      "target_id": "guideline:diarrhea",
+      "target_label": "Guideline",
+      "document_id": "ICMR_STW_diarrhea_22fc976d",
+      "guideline_title": "Diarrhea",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_diarrhea_22fc976d",
+        "guideline_title": "Diarrhea",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "ACUTE DIARRHEA"
+      },
+      "source_text": "ACUTE DIARRHEA"
+    },
+    {
+      "id": "6a422088b98754558edd0a3769bbd35e30fc0deeadbae15d40ed6eb9214bc81d",
+      "type": "MENTIONS",
+      "source_id": "workflow:acute-diarrhea",
+      "source_label": "Workflow",
+      "target_id": "disease:acute-diarrhea",
+      "target_label": "Disease",
+      "document_id": "ICMR_STW_diarrhea_22fc976d",
+      "guideline_title": "Diarrhea",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_diarrhea_22fc976d",
+        "guideline_title": "Diarrhea",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "ACUTE DIARRHEA"
+      },
+      "source_text": "ACUTE DIARRHEA"
+    },
+    {
+      "id": "74c54949fcb7c799beb8e1da27e6b5a30d6ef18099010e3d4655a006653d64a2",
+      "type": "HAS_SECTION",
+      "source_id": "workflow:acute-diarrhea",
+      "source_label": "Workflow",
+      "target_id": "section:acute-diarrhea-clinical-findings",
+      "target_label": "Section",
+      "document_id": "ICMR_STW_diarrhea_22fc976d",
+      "guideline_title": "Diarrhea",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_diarrhea_22fc976d",
+        "guideline_title": "Diarrhea",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "EXAMINATION"
+      },
+      "source_text": "EXAMINATION"
+    },
+    {
+      "id": "84fd1028f7a05f7d06b6f64849533ce8dd718057ecf367f6b263f785ee7c1dc7",
+      "type": "HAS_SECTION",
+      "source_id": "workflow:acute-diarrhea",
+      "source_label": "Workflow",
+      "target_id": "section:acute-diarrhea-management",
+      "target_label": "Section",
+      "document_id": "ICMR_STW_diarrhea_22fc976d",
+      "guideline_title": "Diarrhea",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_diarrhea_22fc976d",
+        "guideline_title": "Diarrhea",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "MANAGEMENT"
+      },
+      "source_text": "MANAGEMENT"
+    },
+    {
+      "id": "3eee746e5919970738a221a3ea75d428957c7ba8b74df605da9d35c47562a9aa",
+      "type": "HAS_SECTION",
+      "source_id": "workflow:acute-diarrhea",
+      "source_label": "Workflow",
+      "target_id": "section:acute-diarrhea-investigations",
+      "target_label": "Section",
+      "document_id": "ICMR_STW_diarrhea_22fc976d",
+      "guideline_title": "Diarrhea",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_diarrhea_22fc976d",
+        "guideline_title": "Diarrhea",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "INVESTIGATIONS"
+      },
+      "source_text": "INVESTIGATIONS"
+    },
+    {
+      "id": "b5811b72e18c51c00cc439951e3dd0b05418b4f1756ed3f5c9bed2aeaf0d24cf",
+      "type": "HAS_SECTION",
+      "source_id": "workflow:acute-diarrhea",
+      "source_label": "Workflow",
+      "target_id": "section:acute-diarrhea-discharge-criteria",
+      "target_label": "Section",
+      "document_id": "ICMR_STW_diarrhea_22fc976d",
+      "guideline_title": "Diarrhea",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_diarrhea_22fc976d",
+        "guideline_title": "Diarrhea",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "DISCHARGE CRITERIA"
+      },
+      "source_text": "DISCHARGE CRITERIA"
+    },
+    {
+      "id": "3b1da3275fd8d0d6ec3e433ba69e4de044e92bda48d79a9139047b13e715f4e4",
+      "type": "HAS_CHUNK",
+      "source_id": "workflow:acute-diarrhea",
+      "source_label": "Workflow",
+      "target_id": "clinicalchunk:3d8edc29f4dd991118df912e",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_diarrhea_22fc976d",
+      "guideline_title": "Diarrhea",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_diarrhea_22fc976d",
+        "guideline_title": "Diarrhea",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Standard Treatment Workﬂow (STW) for the Management of ACUTE DIARRHEA ICD-10-R19.7 DIARRHEA IS • >3 loose or watery stools/ day • Acute Diarrhea <14 days • Persistent diarrhea >14 days • Dysentery – blood in stools SKIN PINCH TEST • Locate the area on the child’s abdomen halfway between the umbilicus and the side of the abdomen. • Use thumb and ﬁrst ﬁnger to pinch and not ﬁnger tips. • The fold of the skin should be in a line up and down the child’s body. • Firmly pick up all layers of the skin "
+      },
+      "source_text": "Standard Treatment Workﬂow (STW) for the Management of ACUTE DIARRHEA ICD-10-R19.7 DIARRHEA IS • >3 loose or watery stools/ day • Acute Diarrhea <14 days • Persistent diarrhea >14 days • Dysentery – blood in stools SKIN PINCH TEST • Locate the area on the child’s abdomen halfway between the umbilicus and the side of the abdomen. • Use thumb and ﬁrst ﬁnger to pinch and not ﬁnger tips. • The fold of the skin should be in a line up and down the child’s body. • Firmly pick up all layers of the skin "
+    },
+    {
+      "id": "65b0d817b2496e320c4b1e81a41325fde08e26df7ad6ba39ba6d613929905127",
+      "type": "HAS_CHUNK",
+      "source_id": "workflow:acute-diarrhea",
+      "source_label": "Workflow",
+      "target_id": "clinicalchunk:ee58acc437e671109c7675bd",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_diarrhea_22fc976d",
+      "guideline_title": "Diarrhea",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_diarrhea_22fc976d",
+        "guideline_title": "Diarrhea",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "drugs and other remedies taken during illness EXAMINATION • General condition of child • Nutritional status (weight /weight for height / MUAC) • Classify malnutrition if any • Signs of dehydration & classify dehydration KEEP A HIGH THRESHOLD FOR INVASIVE PROCEDURES 1. IMCI (WHO) module on Diarrhea 2014. 2. WHO Treatment for Diarrhea - A manual for physicians and other senior health workers 2005. 3. WHO GLOBAL TASK FORCE ON CHOLERA CONTROL 2010. REFERENCES MANAGEMENT REFER TO HOSPITAL • Severe ma"
+      },
+      "source_text": "drugs and other remedies taken during illness EXAMINATION • General condition of child • Nutritional status (weight /weight for height / MUAC) • Classify malnutrition if any • Signs of dehydration & classify dehydration KEEP A HIGH THRESHOLD FOR INVASIVE PROCEDURES 1. IMCI (WHO) module on Diarrhea 2014. 2. WHO Treatment for Diarrhea - A manual for physicians and other senior health workers 2005. 3. WHO GLOBAL TASK FORCE ON CHOLERA CONTROL 2010. REFERENCES MANAGEMENT REFER TO HOSPITAL • Severe ma"
+    },
+    {
+      "id": "b6c157a20ea5f9adb1ff5864d1da4fe4c023726890402735aa1f78689883dcc7",
+      "type": "HAS_CHUNK",
+      "source_id": "section:acute-diarrhea-clinical-findings",
+      "source_label": "Section",
+      "target_id": "clinicalchunk:ee58acc437e671109c7675bd",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_diarrhea_22fc976d",
+      "guideline_title": "Diarrhea",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_diarrhea_22fc976d",
+        "guideline_title": "Diarrhea",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "drugs and other remedies taken during illness EXAMINATION • General condition of child • Nutritional status (weight /weight for height / MUAC) • Classify malnutrition if any • Signs of dehydration & classify dehydration KEEP A HIGH THRESHOLD FOR INVASIVE PROCEDURES 1. IMCI (WHO) module on Diarrhea 2014. 2. WHO Treatment for Diarrhea - A manual for physicians and other senior health workers 2005. 3. WHO GLOBAL TASK FORCE ON CHOLERA CONTROL 2010. REFERENCES MANAGEMENT REFER TO HOSPITAL • Severe ma"
+      },
+      "source_text": "drugs and other remedies taken during illness EXAMINATION • General condition of child • Nutritional status (weight /weight for height / MUAC) • Classify malnutrition if any • Signs of dehydration & classify dehydration KEEP A HIGH THRESHOLD FOR INVASIVE PROCEDURES 1. IMCI (WHO) module on Diarrhea 2014. 2. WHO Treatment for Diarrhea - A manual for physicians and other senior health workers 2005. 3. WHO GLOBAL TASK FORCE ON CHOLERA CONTROL 2010. REFERENCES MANAGEMENT REFER TO HOSPITAL • Severe ma"
+    },
+    {
+      "id": "645c8cb294171bc78a18fcd507801e3cbaeb9a1b506ab002c2b5dc9acfae9334",
+      "type": "HAS_CHUNK",
+      "source_id": "section:acute-diarrhea-management",
+      "source_label": "Section",
+      "target_id": "clinicalchunk:ee58acc437e671109c7675bd",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_diarrhea_22fc976d",
+      "guideline_title": "Diarrhea",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_diarrhea_22fc976d",
+        "guideline_title": "Diarrhea",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "drugs and other remedies taken during illness EXAMINATION • General condition of child • Nutritional status (weight /weight for height / MUAC) • Classify malnutrition if any • Signs of dehydration & classify dehydration KEEP A HIGH THRESHOLD FOR INVASIVE PROCEDURES 1. IMCI (WHO) module on Diarrhea 2014. 2. WHO Treatment for Diarrhea - A manual for physicians and other senior health workers 2005. 3. WHO GLOBAL TASK FORCE ON CHOLERA CONTROL 2010. REFERENCES MANAGEMENT REFER TO HOSPITAL • Severe ma"
+      },
+      "source_text": "drugs and other remedies taken during illness EXAMINATION • General condition of child • Nutritional status (weight /weight for height / MUAC) • Classify malnutrition if any • Signs of dehydration & classify dehydration KEEP A HIGH THRESHOLD FOR INVASIVE PROCEDURES 1. IMCI (WHO) module on Diarrhea 2014. 2. WHO Treatment for Diarrhea - A manual for physicians and other senior health workers 2005. 3. WHO GLOBAL TASK FORCE ON CHOLERA CONTROL 2010. REFERENCES MANAGEMENT REFER TO HOSPITAL • Severe ma"
+    },
+    {
+      "id": "4f62e136419b102a948529971f0243d34a17088ce324f46423478c80fc0c41fe",
+      "type": "HAS_CHUNK",
+      "source_id": "section:acute-diarrhea-management",
+      "source_label": "Section",
+      "target_id": "clinicalchunk:3aa40968f70905f4eabf1476",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_diarrhea_22fc976d",
+      "guideline_title": "Diarrhea",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_diarrhea_22fc976d",
+        "guideline_title": "Diarrhea",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "rovement with treatment over 5 days NO DEHYDRATION: PLAN A • Fluids • Give extra ﬂuids (as much as child will take) until diarrhea stops. • Use WHO ORS after each loose stool (in addition to usual ﬂuid intake) • Upto 2 yrs → 50 -100 ml • 2 yrs or more → 100 -200ml • On ORS packet check whether 200ml or 1 litre of clean water is needed • Frequent small sips with spoon or cup. • If child vomits, wait 10 minutes then continue slowly. • Homemade ﬂuids- salted rice water, salted yogurt drink, vegetab"
+      },
+      "source_text": "rovement with treatment over 5 days NO DEHYDRATION: PLAN A • Fluids • Give extra ﬂuids (as much as child will take) until diarrhea stops. • Use WHO ORS after each loose stool (in addition to usual ﬂuid intake) • Upto 2 yrs → 50 -100 ml • 2 yrs or more → 100 -200ml • On ORS packet check whether 200ml or 1 litre of clean water is needed • Frequent small sips with spoon or cup. • If child vomits, wait 10 minutes then continue slowly. • Homemade ﬂuids- salted rice water, salted yogurt drink, vegetab"
+    },
+    {
+      "id": "6998b0e6eb9b8684eebe9787489d5cb098d8943a7b0ced4246f71ff067f3530f",
+      "type": "HAS_CHUNK",
+      "source_id": "section:acute-diarrhea-management",
+      "source_label": "Section",
+      "target_id": "clinicalchunk:60e297cbf3dffaffbd11a136",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_diarrhea_22fc976d",
+      "guideline_title": "Diarrhea",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_diarrhea_22fc976d",
+        "guideline_title": "Diarrhea",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "st feed, to continue more frequent breast feeding than usual. • Those not on breast feed to continue their usual milk feed/ formula at least once in 3 hours. • Give age appropriate foods to >6 months old based on their pre illness feeding pattern DYSENTERY • Treat dehydration according to assessment. • Ciproﬂoxacin 15mg/kg twice a day and reassess after 2 days. Improvement: 3 days of treatment • No improvement → Ceﬁxime 10 mg//kg/d, 2 div doses. Reassess after 2 days. If better complete 3 -5 day"
+      },
+      "source_text": "st feed, to continue more frequent breast feeding than usual. • Those not on breast feed to continue their usual milk feed/ formula at least once in 3 hours. • Give age appropriate foods to >6 months old based on their pre illness feeding pattern DYSENTERY • Treat dehydration according to assessment. • Ciproﬂoxacin 15mg/kg twice a day and reassess after 2 days. Improvement: 3 days of treatment • No improvement → Ceﬁxime 10 mg//kg/d, 2 div doses. Reassess after 2 days. If better complete 3 -5 day"
+    },
+    {
+      "id": "817351af53e0c2d1409b659c66b162d7a5baae23544e8eabd8fd09a9adb714d4",
+      "type": "HAS_CHUNK",
+      "source_id": "section:acute-diarrhea-management",
+      "source_label": "Section",
+      "target_id": "clinicalchunk:8f1c2ccda61e25b092a67208",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_diarrhea_22fc976d",
+      "guideline_title": "Diarrhea",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_diarrhea_22fc976d",
+        "guideline_title": "Diarrhea",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "g , proper disposal of excreta • Safe drinking water • Appropriate feeding practices • Vaccination as per IAP guidelines INVESTIGATIONS • Some dehydration: Preferable Tests- electrolytes • Severe dehydration: Essential tests- CBC, electrolytes Preferable Tests- Renal Function Tests, VBG • In suspected cholera cases: Preferable tests- stool for hanging drop and stool culture • Dysentery: (no response to antibiotic in 2 days) Preferable test- stool culture & stool routine for trophozoites of Ameob"
+      },
+      "source_text": "g , proper disposal of excreta • Safe drinking water • Appropriate feeding practices • Vaccination as per IAP guidelines INVESTIGATIONS • Some dehydration: Preferable Tests- electrolytes • Severe dehydration: Essential tests- CBC, electrolytes Preferable Tests- Renal Function Tests, VBG • In suspected cholera cases: Preferable tests- stool for hanging drop and stool culture • Dysentery: (no response to antibiotic in 2 days) Preferable test- stool culture & stool routine for trophozoites of Ameob"
+    },
+    {
+      "id": "1588da55afbb38afa1c78926fda2d0d02f3ad57d602117f87d526de43eb96b47",
+      "type": "HAS_CHUNK",
+      "source_id": "section:acute-diarrhea-investigations",
+      "source_label": "Section",
+      "target_id": "clinicalchunk:8f1c2ccda61e25b092a67208",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_diarrhea_22fc976d",
+      "guideline_title": "Diarrhea",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_diarrhea_22fc976d",
+        "guideline_title": "Diarrhea",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "g , proper disposal of excreta • Safe drinking water • Appropriate feeding practices • Vaccination as per IAP guidelines INVESTIGATIONS • Some dehydration: Preferable Tests- electrolytes • Severe dehydration: Essential tests- CBC, electrolytes Preferable Tests- Renal Function Tests, VBG • In suspected cholera cases: Preferable tests- stool for hanging drop and stool culture • Dysentery: (no response to antibiotic in 2 days) Preferable test- stool culture & stool routine for trophozoites of Ameob"
+      },
+      "source_text": "g , proper disposal of excreta • Safe drinking water • Appropriate feeding practices • Vaccination as per IAP guidelines INVESTIGATIONS • Some dehydration: Preferable Tests- electrolytes • Severe dehydration: Essential tests- CBC, electrolytes Preferable Tests- Renal Function Tests, VBG • In suspected cholera cases: Preferable tests- stool for hanging drop and stool culture • Dysentery: (no response to antibiotic in 2 days) Preferable test- stool culture & stool routine for trophozoites of Ameob"
+    },
+    {
+      "id": "0e6b7f56cbb3f2ddd901e4d535ff00248bec8d36fa39b5ba399f4e251947c77e",
+      "type": "HAS_CHUNK",
+      "source_id": "section:acute-diarrhea-investigations",
+      "source_label": "Section",
+      "target_id": "clinicalchunk:dd841633f099c438f13ff453",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_diarrhea_22fc976d",
+      "guideline_title": "Diarrhea",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_diarrhea_22fc976d",
+        "guideline_title": "Diarrhea",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": ", feeding advise and counseling regarding danger signs* as in plan A • Follow up in 5 days if no improvement AGE < 4 months 4 -11 months 12 -23 months 2 – 4 years 5-14 years 15 years or older WEIGHT IN mL <5kg 5 – 7.9 kg 8 - 10.9 kg 11 – 15.9 kg 16 – 29.9 kg 30 kg or more 200 - 400 400 - 600 600 - 800 800 - 1200 1200 - 2200 2200 - 4000 • Start IV ﬂuid immediately • Ideal ﬂuid is Ringer lactate solution / Normal saline (DNS in malnourished) • If child can drink, give ORS by mouth while the drip i"
+      },
+      "source_text": ", feeding advise and counseling regarding danger signs* as in plan A • Follow up in 5 days if no improvement AGE < 4 months 4 -11 months 12 -23 months 2 – 4 years 5-14 years 15 years or older WEIGHT IN mL <5kg 5 – 7.9 kg 8 - 10.9 kg 11 – 15.9 kg 16 – 29.9 kg 30 kg or more 200 - 400 400 - 600 600 - 800 800 - 1200 1200 - 2200 2200 - 4000 • Start IV ﬂuid immediately • Ideal ﬂuid is Ringer lactate solution / Normal saline (DNS in malnourished) • If child can drink, give ORS by mouth while the drip i"
+    },
+    {
+      "id": "ca5acf973b7b379a91242ddf0ac21b7e8ff727d632d1d2d1a95abb95d928be53",
+      "type": "HAS_CHUNK",
+      "source_id": "section:acute-diarrhea-investigations",
+      "source_label": "Section",
+      "target_id": "clinicalchunk:954a25cf390b4b98a21841a8",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_diarrhea_22fc976d",
+      "guideline_title": "Diarrhea",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_diarrhea_22fc976d",
+        "guideline_title": "Diarrhea",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "assess every 15-30 minutes till a strong radial pulse is present and then every hour If hydration status is not improving, give IV drip more rapidly • After 6 hours (infants) and 3 hours (older patients) - evaluate for dehydration and choose the appropriate plan (A, B, or C) to continue treatment • Give ORS (about 5 ml/kg/hour) as soon as the child can drink: usually after 3-4 hours (infants) or 1-2 hours (children) • Observe for 6 hours after the child has been fully rehydrated. • In hypernatre"
+      },
+      "source_text": "assess every 15-30 minutes till a strong radial pulse is present and then every hour If hydration status is not improving, give IV drip more rapidly • After 6 hours (infants) and 3 hours (older patients) - evaluate for dehydration and choose the appropriate plan (A, B, or C) to continue treatment • Give ORS (about 5 ml/kg/hour) as soon as the child can drink: usually after 3-4 hours (infants) or 1-2 hours (children) • Observe for 6 hours after the child has been fully rehydrated. • In hypernatre"
+    },
+    {
+      "id": "5f3d0a47880a0c5132604d4bae823395bd1405d86df67f13c2dde16e914c61c1",
+      "type": "HAS_CHUNK",
+      "source_id": "section:acute-diarrhea-discharge-criteria",
+      "source_label": "Section",
+      "target_id": "clinicalchunk:954a25cf390b4b98a21841a8",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_diarrhea_22fc976d",
+      "guideline_title": "Diarrhea",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_diarrhea_22fc976d",
+        "guideline_title": "Diarrhea",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "assess every 15-30 minutes till a strong radial pulse is present and then every hour If hydration status is not improving, give IV drip more rapidly • After 6 hours (infants) and 3 hours (older patients) - evaluate for dehydration and choose the appropriate plan (A, B, or C) to continue treatment • Give ORS (about 5 ml/kg/hour) as soon as the child can drink: usually after 3-4 hours (infants) or 1-2 hours (children) • Observe for 6 hours after the child has been fully rehydrated. • In hypernatre"
+      },
+      "source_text": "assess every 15-30 minutes till a strong radial pulse is present and then every hour If hydration status is not improving, give IV drip more rapidly • After 6 hours (infants) and 3 hours (older patients) - evaluate for dehydration and choose the appropriate plan (A, B, or C) to continue treatment • Give ORS (about 5 ml/kg/hour) as soon as the child can drink: usually after 3-4 hours (infants) or 1-2 hours (children) • Observe for 6 hours after the child has been fully rehydrated. • In hypernatre"
+    },
+    {
+      "id": "530bad1d5ed28863e93124575fe23252006f4d26d90aaefbec2ea2313f223805",
+      "type": "HAS_CHUNK",
+      "source_id": "section:acute-diarrhea-discharge-criteria",
+      "source_label": "Section",
+      "target_id": "clinicalchunk:56fb8c30a9f76a854bd394cf",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_diarrhea_22fc976d",
+      "guideline_title": "Diarrhea",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_diarrhea_22fc976d",
+        "guideline_title": "Diarrhea",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "hours 5 hours SEVERE DEHYDRATION: PLAN C NO NO CAN YOU GIVE INTRAVENOUS (IV) FLUIDS IMMEDIATELY? CLASSIFY DEHYDRATION 2 of following: a) Lethargy / unconscious b) Sunken eyes c) Not able to drink/ drinking poorly d) Skin pinch - goes back slowly 2 of following: a) Restless , irritable b) Sunken eyes c) Drinks eagerly, thirsty d) Skin pinch - goes back very slowly Not enough signs to classify some or severe dehydration PERSISTENT DIARRHEA • Appropriate ﬂuids to prevent or treat dehydration • Nutr"
+      },
+      "source_text": "hours 5 hours SEVERE DEHYDRATION: PLAN C NO NO CAN YOU GIVE INTRAVENOUS (IV) FLUIDS IMMEDIATELY? CLASSIFY DEHYDRATION 2 of following: a) Lethargy / unconscious b) Sunken eyes c) Not able to drink/ drinking poorly d) Skin pinch - goes back slowly 2 of following: a) Restless , irritable b) Sunken eyes c) Drinks eagerly, thirsty d) Skin pinch - goes back very slowly Not enough signs to classify some or severe dehydration PERSISTENT DIARRHEA • Appropriate ﬂuids to prevent or treat dehydration • Nutr"
+    },
+    {
+      "id": "ee55afa1528229cb0767034017803f8cb73611e70f8a4baf196f50c7aad8852c",
+      "type": "HAS_CHUNK",
+      "source_id": "section:acute-diarrhea-discharge-criteria",
+      "source_label": "Section",
+      "target_id": "clinicalchunk:9dbaf07983b98e50d68537f7",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_diarrhea_22fc976d",
+      "guideline_title": "Diarrhea",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_diarrhea_22fc976d",
+        "guideline_title": "Diarrhea",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Zinc for 14 days • Supplement vitamins / minerals • Antimicrobial to treat diagnosed infection A) Intestinal infection: • If blood in stool: Treat like dysentery • If stool routine suggestive of Amoebiasis: Treat for it • If stool suggestive of cyst/ Trophozoite of Giardia: Give Metronidazole 5mg/kg/dose x 8hrly x 5 -7 days B) Treat Non intestinal such as UTI / Otitis Media • Follow up in 5 days • Refer to hospital (See box) WHEN CONSIDERING ALTERNATIVE DIAGNOSIS OF PERSISTENT DIARRHEA AND DYSEN"
+      },
+      "source_text": "Zinc for 14 days • Supplement vitamins / minerals • Antimicrobial to treat diagnosed infection A) Intestinal infection: • If blood in stool: Treat like dysentery • If stool routine suggestive of Amoebiasis: Treat for it • If stool suggestive of cyst/ Trophozoite of Giardia: Give Metronidazole 5mg/kg/dose x 8hrly x 5 -7 days B) Treat Non intestinal such as UTI / Otitis Media • Follow up in 5 days • Refer to hospital (See box) WHEN CONSIDERING ALTERNATIVE DIAGNOSIS OF PERSISTENT DIARRHEA AND DYSEN"
+    },
+    {
+      "id": "8126b1734bec7d89d98b2ba9637aebec564e791af3de497ee3072adccd10921c",
+      "type": "HAS_CHUNK",
+      "source_id": "section:acute-diarrhea-discharge-criteria",
+      "source_label": "Section",
+      "target_id": "clinicalchunk:420798f185a35e959cfd4fce",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_diarrhea_22fc976d",
+      "guideline_title": "Diarrhea",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_diarrhea_22fc976d",
+        "guideline_title": "Diarrhea",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "r various levels of healthcare system in the country. These broad guidelines are advisory, and are based on expert opinions and available scientiﬁc evidence. There may be variations in the management of an individual patient based on his/her speciﬁc condition, as decided by the treating physician. There will be no indemnity for direct or indirect consequences. Kindly visit our web portal (stw.icmr.org.in) for more information. © Indian Council of Medical Research and Department of Health Researc"
+      },
+      "source_text": "r various levels of healthcare system in the country. These broad guidelines are advisory, and are based on expert opinions and available scientiﬁc evidence. There may be variations in the management of an individual patient based on his/her speciﬁc condition, as decided by the treating physician. There will be no indemnity for direct or indirect consequences. Kindly visit our web portal (stw.icmr.org.in) for more information. © Indian Council of Medical Research and Department of Health Researc"
+    },
+    {
+      "id": "3518eb738af1c407b85d81ea191d08540977349b061d14d2cac26fecabead400",
+      "type": "SUPPORTED_BY",
+      "source_id": "icd10code:r19-7",
+      "source_label": "ICD10Code",
+      "target_id": "clinicalchunk:3d8edc29f4dd991118df912e",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_diarrhea_22fc976d",
+      "guideline_title": "Diarrhea",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_diarrhea_22fc976d",
+        "guideline_title": "Diarrhea",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "ICD-10-R19.7"
+      },
+      "source_text": "ICD-10-R19.7"
+    },
+    {
+      "id": "b5b337924278e900767ad89ccdbdea3ec5c82ef2571fd25f82daca250a027988",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:3d8edc29f4dd991118df912e",
+      "source_label": "ClinicalChunk",
+      "target_id": "icd10code:r19-7",
+      "target_label": "ICD10Code",
+      "document_id": "ICMR_STW_diarrhea_22fc976d",
+      "guideline_title": "Diarrhea",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_diarrhea_22fc976d",
+        "guideline_title": "Diarrhea",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "ICD-10-R19.7"
+      },
+      "source_text": "ICD-10-R19.7"
+    },
+    {
+      "id": "dd39c8a432e83e4b91742a34539bf0531bc2d007d1c10e9f0fcd5bd8cbe040bb",
+      "type": "MENTIONS",
+      "source_id": "disease:acute-diarrhea",
+      "source_label": "Disease",
+      "target_id": "icd10code:r19-7",
+      "target_label": "ICD10Code",
+      "document_id": "ICMR_STW_diarrhea_22fc976d",
+      "guideline_title": "Diarrhea",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_diarrhea_22fc976d",
+        "guideline_title": "Diarrhea",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "ICD-10-R19.7"
+      },
+      "source_text": "ICD-10-R19.7"
+    },
+    {
+      "id": "471cd865bb9b3ab7834a6ea5f275fe401ecfa51065ce872ed79138872221a979",
+      "type": "SUPPORTED_BY",
+      "source_id": "symptom:diarrhoea",
+      "source_label": "Symptom",
+      "target_id": "clinicalchunk:3d8edc29f4dd991118df912e",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_diarrhea_22fc976d",
+      "guideline_title": "Diarrhea",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_diarrhea_22fc976d",
+        "guideline_title": "Diarrhea",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Acute Diarrhea"
+      },
+      "source_text": "Acute Diarrhea"
+    },
+    {
+      "id": "af33d3a423f7a39dc6d0304299316f7b570d26c96dc1323a25fb3806f4210256",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:3d8edc29f4dd991118df912e",
+      "source_label": "ClinicalChunk",
+      "target_id": "symptom:diarrhoea",
+      "target_label": "Symptom",
+      "document_id": "ICMR_STW_diarrhea_22fc976d",
+      "guideline_title": "Diarrhea",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_diarrhea_22fc976d",
+        "guideline_title": "Diarrhea",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Acute Diarrhea"
+      },
+      "source_text": "Acute Diarrhea"
+    },
+    {
+      "id": "948ce48868cddc15abf101e571d5f4eb7ede87908cf52c7c97ff55f8174c6277",
+      "type": "HAS_SYMPTOM",
+      "source_id": "disease:acute-diarrhea",
+      "source_label": "Disease",
+      "target_id": "symptom:diarrhoea",
+      "target_label": "Symptom",
+      "document_id": "ICMR_STW_diarrhea_22fc976d",
+      "guideline_title": "Diarrhea",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_diarrhea_22fc976d",
+        "guideline_title": "Diarrhea",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Acute Diarrhea"
+      },
+      "source_text": "Acute Diarrhea"
+    },
+    {
+      "id": "b1f9c61c309504167938bb6705fbb20c75a3f9b34efdb72914ae04806d9c2d76",
+      "type": "SUPPORTED_BY",
+      "source_id": "symptom:fever",
+      "source_label": "Symptom",
+      "target_id": "clinicalchunk:3d8edc29f4dd991118df912e",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_diarrhea_22fc976d",
+      "guideline_title": "Diarrhea",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_diarrhea_22fc976d",
+        "guideline_title": "Diarrhea",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Vomiting, fever, cough, recent"
+      },
+      "source_text": "Vomiting, fever, cough, recent"
+    },
+    {
+      "id": "e29fd59ad58a0b747a2aa562f18b20ffce9a9e2b62d667863afd7b061c86ddd7",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:3d8edc29f4dd991118df912e",
+      "source_label": "ClinicalChunk",
+      "target_id": "symptom:fever",
+      "target_label": "Symptom",
+      "document_id": "ICMR_STW_diarrhea_22fc976d",
+      "guideline_title": "Diarrhea",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_diarrhea_22fc976d",
+        "guideline_title": "Diarrhea",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Vomiting, fever, cough, recent"
+      },
+      "source_text": "Vomiting, fever, cough, recent"
+    },
+    {
+      "id": "956e02188ca7d3e1b3afb5ab6923dea998872fb47b907079c0768280b29fef01",
+      "type": "HAS_SYMPTOM",
+      "source_id": "disease:acute-diarrhea",
+      "source_label": "Disease",
+      "target_id": "symptom:fever",
+      "target_label": "Symptom",
+      "document_id": "ICMR_STW_diarrhea_22fc976d",
+      "guideline_title": "Diarrhea",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_diarrhea_22fc976d",
+        "guideline_title": "Diarrhea",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Vomiting, fever, cough, recent"
+      },
+      "source_text": "Vomiting, fever, cough, recent"
+    },
+    {
+      "id": "8cf4878f2072cc906144e396253ca12a6c7de9c042ba1a1b9ccaf4dcc0a1c206",
+      "type": "SUPPORTED_BY",
+      "source_id": "symptom:cough",
+      "source_label": "Symptom",
+      "target_id": "clinicalchunk:3d8edc29f4dd991118df912e",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_diarrhea_22fc976d",
+      "guideline_title": "Diarrhea",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_diarrhea_22fc976d",
+        "guideline_title": "Diarrhea",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Vomiting, fever, cough, recent"
+      },
+      "source_text": "Vomiting, fever, cough, recent"
+    },
+    {
+      "id": "480fabd390241a79f6f6856a94a7fe52bbefe6a0c64ee521f956f1cd965b51a2",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:3d8edc29f4dd991118df912e",
+      "source_label": "ClinicalChunk",
+      "target_id": "symptom:cough",
+      "target_label": "Symptom",
+      "document_id": "ICMR_STW_diarrhea_22fc976d",
+      "guideline_title": "Diarrhea",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_diarrhea_22fc976d",
+        "guideline_title": "Diarrhea",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Vomiting, fever, cough, recent"
+      },
+      "source_text": "Vomiting, fever, cough, recent"
+    },
+    {
+      "id": "e08b1bbafe922d74b9121d1ad86db9b404da4b9f77bfbfba74367a78ede3f9ec",
+      "type": "HAS_SYMPTOM",
+      "source_id": "disease:acute-diarrhea",
+      "source_label": "Disease",
+      "target_id": "symptom:cough",
+      "target_label": "Symptom",
+      "document_id": "ICMR_STW_diarrhea_22fc976d",
+      "guideline_title": "Diarrhea",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_diarrhea_22fc976d",
+        "guideline_title": "Diarrhea",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Vomiting, fever, cough, recent"
+      },
+      "source_text": "Vomiting, fever, cough, recent"
+    },
+    {
+      "id": "7fb0d0fcd574c03aa27c1e93ef7a29c07e0144426d3b62685c9491aa332a9d03",
+      "type": "SUPPORTED_BY",
+      "source_id": "symptom:vomiting",
+      "source_label": "Symptom",
+      "target_id": "clinicalchunk:3d8edc29f4dd991118df912e",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_diarrhea_22fc976d",
+      "guideline_title": "Diarrhea",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_diarrhea_22fc976d",
+        "guideline_title": "Diarrhea",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Vomiting, fever, cough, recent"
+      },
+      "source_text": "Vomiting, fever, cough, recent"
+    },
+    {
+      "id": "86d6c5005630219c13ef8d7d642464cc1b5bf999e497dae66fdf8102a3319454",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:3d8edc29f4dd991118df912e",
+      "source_label": "ClinicalChunk",
+      "target_id": "symptom:vomiting",
+      "target_label": "Symptom",
+      "document_id": "ICMR_STW_diarrhea_22fc976d",
+      "guideline_title": "Diarrhea",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_diarrhea_22fc976d",
+        "guideline_title": "Diarrhea",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Vomiting, fever, cough, recent"
+      },
+      "source_text": "Vomiting, fever, cough, recent"
+    },
+    {
+      "id": "41901d0a5f762399e588621285868c8fdd2e141dcc1981f8a36a646e4bd38482",
+      "type": "HAS_SYMPTOM",
+      "source_id": "disease:acute-diarrhea",
+      "source_label": "Disease",
+      "target_id": "symptom:vomiting",
+      "target_label": "Symptom",
+      "document_id": "ICMR_STW_diarrhea_22fc976d",
+      "guideline_title": "Diarrhea",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_diarrhea_22fc976d",
+        "guideline_title": "Diarrhea",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Vomiting, fever, cough, recent"
+      },
+      "source_text": "Vomiting, fever, cough, recent"
+    },
+    {
+      "id": "457f0c174af94aa0fc58b7c33a4c0e5064601b9e735eecfb57f42fbcc7775a32",
+      "type": "SUPPORTED_BY",
+      "source_id": "clinicalfinding:general-condition-of-child",
+      "source_label": "ClinicalFinding",
+      "target_id": "clinicalchunk:ee58acc437e671109c7675bd",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_diarrhea_22fc976d",
+      "guideline_title": "Diarrhea",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_diarrhea_22fc976d",
+        "guideline_title": "Diarrhea",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• General condition of child"
+      },
+      "source_text": "• General condition of child"
+    },
+    {
+      "id": "4afc6bb3d5099fac98dbe1c6e20a15807db4fb5e5b367e1557208db19fad40e5",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:ee58acc437e671109c7675bd",
+      "source_label": "ClinicalChunk",
+      "target_id": "clinicalfinding:general-condition-of-child",
+      "target_label": "ClinicalFinding",
+      "document_id": "ICMR_STW_diarrhea_22fc976d",
+      "guideline_title": "Diarrhea",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_diarrhea_22fc976d",
+        "guideline_title": "Diarrhea",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• General condition of child"
+      },
+      "source_text": "• General condition of child"
+    },
+    {
+      "id": "0883c9bddcb6fd9e6cde419c1f5ac2953fc69764bf9df7475da382a09a73be6f",
+      "type": "HAS_FINDING",
+      "source_id": "disease:acute-diarrhea",
+      "source_label": "Disease",
+      "target_id": "clinicalfinding:general-condition-of-child",
+      "target_label": "ClinicalFinding",
+      "document_id": "ICMR_STW_diarrhea_22fc976d",
+      "guideline_title": "Diarrhea",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_diarrhea_22fc976d",
+        "guideline_title": "Diarrhea",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• General condition of child"
+      },
+      "source_text": "• General condition of child"
+    },
+    {
+      "id": "412d8b94e23c060ebd9ba979677191c53734c85df1e3df25e71135c0bb0b70be",
+      "type": "SUPPORTED_BY",
+      "source_id": "clinicalfinding:nutritional-status-weight",
+      "source_label": "ClinicalFinding",
+      "target_id": "clinicalchunk:ee58acc437e671109c7675bd",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_diarrhea_22fc976d",
+      "guideline_title": "Diarrhea",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_diarrhea_22fc976d",
+        "guideline_title": "Diarrhea",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Nutritional status (weight"
+      },
+      "source_text": "• Nutritional status (weight"
+    },
+    {
+      "id": "2965c7ccc176328f258c05c2fcefefc1c61b42e6c35ba34a36fa995f755b1499",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:ee58acc437e671109c7675bd",
+      "source_label": "ClinicalChunk",
+      "target_id": "clinicalfinding:nutritional-status-weight",
+      "target_label": "ClinicalFinding",
+      "document_id": "ICMR_STW_diarrhea_22fc976d",
+      "guideline_title": "Diarrhea",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_diarrhea_22fc976d",
+        "guideline_title": "Diarrhea",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Nutritional status (weight"
+      },
+      "source_text": "• Nutritional status (weight"
+    },
+    {
+      "id": "195bcb3682673e8c7c461e92b00af922e33617ebab79d52943bd34226d4e091a",
+      "type": "HAS_FINDING",
+      "source_id": "disease:acute-diarrhea",
+      "source_label": "Disease",
+      "target_id": "clinicalfinding:nutritional-status-weight",
+      "target_label": "ClinicalFinding",
+      "document_id": "ICMR_STW_diarrhea_22fc976d",
+      "guideline_title": "Diarrhea",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_diarrhea_22fc976d",
+        "guideline_title": "Diarrhea",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Nutritional status (weight"
+      },
+      "source_text": "• Nutritional status (weight"
+    },
+    {
+      "id": "39189feadfd035e1ca46f7b85465320106f40b0badc4b81075ceb2adce91d3b2",
+      "type": "SUPPORTED_BY",
+      "source_id": "clinicalfinding:classify-malnutrition-if-any",
+      "source_label": "ClinicalFinding",
+      "target_id": "clinicalchunk:ee58acc437e671109c7675bd",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_diarrhea_22fc976d",
+      "guideline_title": "Diarrhea",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_diarrhea_22fc976d",
+        "guideline_title": "Diarrhea",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Classify malnutrition if any"
+      },
+      "source_text": "• Classify malnutrition if any"
+    },
+    {
+      "id": "21792e6c91968b85fd3216beb2a84a394642d67271ae5ec3810de11b5a6b1163",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:ee58acc437e671109c7675bd",
+      "source_label": "ClinicalChunk",
+      "target_id": "clinicalfinding:classify-malnutrition-if-any",
+      "target_label": "ClinicalFinding",
+      "document_id": "ICMR_STW_diarrhea_22fc976d",
+      "guideline_title": "Diarrhea",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_diarrhea_22fc976d",
+        "guideline_title": "Diarrhea",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Classify malnutrition if any"
+      },
+      "source_text": "• Classify malnutrition if any"
+    },
+    {
+      "id": "f7c4e2f44e0ab43f11e0f4e5c39decc16d2ebe70a30904fe4f24aa6304470a03",
+      "type": "HAS_FINDING",
+      "source_id": "disease:acute-diarrhea",
+      "source_label": "Disease",
+      "target_id": "clinicalfinding:classify-malnutrition-if-any",
+      "target_label": "ClinicalFinding",
+      "document_id": "ICMR_STW_diarrhea_22fc976d",
+      "guideline_title": "Diarrhea",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_diarrhea_22fc976d",
+        "guideline_title": "Diarrhea",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Classify malnutrition if any"
+      },
+      "source_text": "• Classify malnutrition if any"
+    },
+    {
+      "id": "399023ebeb8bcb53cc0d4aa8088e0d78b2cbd22cb89318e2dee8222bee5f40b4",
+      "type": "SUPPORTED_BY",
+      "source_id": "clinicalfinding:dehydration",
+      "source_label": "ClinicalFinding",
+      "target_id": "clinicalchunk:ee58acc437e671109c7675bd",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_diarrhea_22fc976d",
+      "guideline_title": "Diarrhea",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_diarrhea_22fc976d",
+        "guideline_title": "Diarrhea",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Signs of dehydration &"
+      },
+      "source_text": "Signs of dehydration &"
+    },
+    {
+      "id": "b51eba577d8520386231bceefb9c7a8908ffa7279c42ec89f36c56f5dc343694",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:ee58acc437e671109c7675bd",
+      "source_label": "ClinicalChunk",
+      "target_id": "clinicalfinding:dehydration",
+      "target_label": "ClinicalFinding",
+      "document_id": "ICMR_STW_diarrhea_22fc976d",
+      "guideline_title": "Diarrhea",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_diarrhea_22fc976d",
+        "guideline_title": "Diarrhea",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Signs of dehydration &"
+      },
+      "source_text": "Signs of dehydration &"
+    },
+    {
+      "id": "b9ef4e3575caabda09f7a3ca734c5cd32f604fd67390eb5d99d929bed1117259",
+      "type": "HAS_FINDING",
+      "source_id": "disease:acute-diarrhea",
+      "source_label": "Disease",
+      "target_id": "clinicalfinding:dehydration",
+      "target_label": "ClinicalFinding",
+      "document_id": "ICMR_STW_diarrhea_22fc976d",
+      "guideline_title": "Diarrhea",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_diarrhea_22fc976d",
+        "guideline_title": "Diarrhea",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Signs of dehydration &"
+      },
+      "source_text": "Signs of dehydration &"
+    },
+    {
+      "id": "82b28fc4f53ac20086122860d3dc23e1da411f3aaff633e2fde36d4755392dd3",
+      "type": "SUPPORTED_BY",
+      "source_id": "clinicalfinding:signs-of-dehydration",
+      "source_label": "ClinicalFinding",
+      "target_id": "clinicalchunk:ee58acc437e671109c7675bd",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_diarrhea_22fc976d",
+      "guideline_title": "Diarrhea",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_diarrhea_22fc976d",
+        "guideline_title": "Diarrhea",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Signs of dehydration &"
+      },
+      "source_text": "• Signs of dehydration &"
+    },
+    {
+      "id": "39d900e436dd5d951afa438944035c41ace8d9b5848cc6c924aa2f6e15a808b1",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:ee58acc437e671109c7675bd",
+      "source_label": "ClinicalChunk",
+      "target_id": "clinicalfinding:signs-of-dehydration",
+      "target_label": "ClinicalFinding",
+      "document_id": "ICMR_STW_diarrhea_22fc976d",
+      "guideline_title": "Diarrhea",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_diarrhea_22fc976d",
+        "guideline_title": "Diarrhea",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Signs of dehydration &"
+      },
+      "source_text": "• Signs of dehydration &"
+    },
+    {
+      "id": "085abcfd22ffa794cf75da2108d3a891f768928fee76c1c00334e7736b6b49df",
+      "type": "HAS_FINDING",
+      "source_id": "disease:acute-diarrhea",
+      "source_label": "Disease",
+      "target_id": "clinicalfinding:signs-of-dehydration",
+      "target_label": "ClinicalFinding",
+      "document_id": "ICMR_STW_diarrhea_22fc976d",
+      "guideline_title": "Diarrhea",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_diarrhea_22fc976d",
+        "guideline_title": "Diarrhea",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Signs of dehydration &"
+      },
+      "source_text": "• Signs of dehydration &"
+    },
+    {
+      "id": "5fb8dc3aae48e25a232664e0bc855043ba8544d5a59579d914ace7f872904491",
+      "type": "SUPPORTED_BY",
+      "source_id": "treatment:severe-malnutrition-hiv",
+      "source_label": "Treatment",
+      "target_id": "clinicalchunk:ee58acc437e671109c7675bd",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_diarrhea_22fc976d",
+      "guideline_title": "Diarrhea",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_diarrhea_22fc976d",
+        "guideline_title": "Diarrhea",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Severe malnutrition/ HIV"
+      },
+      "source_text": "• Severe malnutrition/ HIV"
+    },
+    {
+      "id": "3aff86da8b86007668e72e06807998781827900de1397206e1d1df838635fb13",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:ee58acc437e671109c7675bd",
+      "source_label": "ClinicalChunk",
+      "target_id": "treatment:severe-malnutrition-hiv",
+      "target_label": "Treatment",
+      "document_id": "ICMR_STW_diarrhea_22fc976d",
+      "guideline_title": "Diarrhea",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_diarrhea_22fc976d",
+        "guideline_title": "Diarrhea",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Severe malnutrition/ HIV"
+      },
+      "source_text": "• Severe malnutrition/ HIV"
+    },
+    {
+      "id": "3d95aee74bb84bed538ecc9aec6c1314c6257baa34a5f889a2d2d22a41f1d866",
+      "type": "TREATED_WITH",
+      "source_id": "disease:acute-diarrhea",
+      "source_label": "Disease",
+      "target_id": "treatment:severe-malnutrition-hiv",
+      "target_label": "Treatment",
+      "document_id": "ICMR_STW_diarrhea_22fc976d",
+      "guideline_title": "Diarrhea",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_diarrhea_22fc976d",
+        "guideline_title": "Diarrhea",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Severe malnutrition/ HIV"
+      },
+      "source_text": "• Severe malnutrition/ HIV"
+    },
+    {
+      "id": "9d3e15cdaf96a8ef77421a55267da9f1383467f1bff34fa2ea15654b4a383c77",
+      "type": "SUPPORTED_BY",
+      "source_id": "treatment:severe-dehydration",
+      "source_label": "Treatment",
+      "target_id": "clinicalchunk:ee58acc437e671109c7675bd",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_diarrhea_22fc976d",
+      "guideline_title": "Diarrhea",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_diarrhea_22fc976d",
+        "guideline_title": "Diarrhea",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Severe dehydration"
+      },
+      "source_text": "• Severe dehydration"
+    },
+    {
+      "id": "d6510122574d9cf89f538db66e544ad75f04335450de87cd62c9eaa54a30d5ce",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:ee58acc437e671109c7675bd",
+      "source_label": "ClinicalChunk",
+      "target_id": "treatment:severe-dehydration",
+      "target_label": "Treatment",
+      "document_id": "ICMR_STW_diarrhea_22fc976d",
+      "guideline_title": "Diarrhea",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_diarrhea_22fc976d",
+        "guideline_title": "Diarrhea",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Severe dehydration"
+      },
+      "source_text": "• Severe dehydration"
+    },
+    {
+      "id": "80415cb187d31c99ee88fe777c5d988c0ee4bf05bebc616e8bb8400b39689d41",
+      "type": "TREATED_WITH",
+      "source_id": "disease:acute-diarrhea",
+      "source_label": "Disease",
+      "target_id": "treatment:severe-dehydration",
+      "target_label": "Treatment",
+      "document_id": "ICMR_STW_diarrhea_22fc976d",
+      "guideline_title": "Diarrhea",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_diarrhea_22fc976d",
+        "guideline_title": "Diarrhea",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Severe dehydration"
+      },
+      "source_text": "• Severe dehydration"
+    },
+    {
+      "id": "21667a31d2291616152116c2d3cb03de295d393ad670c911e4c618cd2f34486d",
+      "type": "SUPPORTED_BY",
+      "source_id": "treatment:hypernatremic-na-145mmol-l",
+      "source_label": "Treatment",
+      "target_id": "clinicalchunk:ee58acc437e671109c7675bd",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_diarrhea_22fc976d",
+      "guideline_title": "Diarrhea",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_diarrhea_22fc976d",
+        "guideline_title": "Diarrhea",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Hypernatremic (Na >145mmol/L)"
+      },
+      "source_text": "• Hypernatremic (Na >145mmol/L)"
+    },
+    {
+      "id": "9332fa9058a8d8c388a7ad515bd303404142c0f655bcb64e973417611a34d367",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:ee58acc437e671109c7675bd",
+      "source_label": "ClinicalChunk",
+      "target_id": "treatment:hypernatremic-na-145mmol-l",
+      "target_label": "Treatment",
+      "document_id": "ICMR_STW_diarrhea_22fc976d",
+      "guideline_title": "Diarrhea",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_diarrhea_22fc976d",
+        "guideline_title": "Diarrhea",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Hypernatremic (Na >145mmol/L)"
+      },
+      "source_text": "• Hypernatremic (Na >145mmol/L)"
+    },
+    {
+      "id": "eb9762a788306a375eeb0c4ca72d2675e5ec80e722bc428aa4b8c2e63bfd30ae",
+      "type": "TREATED_WITH",
+      "source_id": "disease:acute-diarrhea",
+      "source_label": "Disease",
+      "target_id": "treatment:hypernatremic-na-145mmol-l",
+      "target_label": "Treatment",
+      "document_id": "ICMR_STW_diarrhea_22fc976d",
+      "guideline_title": "Diarrhea",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_diarrhea_22fc976d",
+        "guideline_title": "Diarrhea",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Hypernatremic (Na >145mmol/L)"
+      },
+      "source_text": "• Hypernatremic (Na >145mmol/L)"
+    },
+    {
+      "id": "9bb915a839d8d686dd14d6dbc43683dea63761097dd3cfd457efb656b7ac2094",
+      "type": "SUPPORTED_BY",
+      "source_id": "treatment:dysentery-with-age-1-yr-measles",
+      "source_label": "Treatment",
+      "target_id": "clinicalchunk:ee58acc437e671109c7675bd",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_diarrhea_22fc976d",
+      "guideline_title": "Diarrhea",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_diarrhea_22fc976d",
+        "guideline_title": "Diarrhea",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Dysentery with age <1 yr/ measles"
+      },
+      "source_text": "• Dysentery with age <1 yr/ measles"
+    },
+    {
+      "id": "72bd5e4aec7569cd65e92e9a90b30ec5bf741ff1da5e73bc15d2f6e2f725f601",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:ee58acc437e671109c7675bd",
+      "source_label": "ClinicalChunk",
+      "target_id": "treatment:dysentery-with-age-1-yr-measles",
+      "target_label": "Treatment",
+      "document_id": "ICMR_STW_diarrhea_22fc976d",
+      "guideline_title": "Diarrhea",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_diarrhea_22fc976d",
+        "guideline_title": "Diarrhea",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Dysentery with age <1 yr/ measles"
+      },
+      "source_text": "• Dysentery with age <1 yr/ measles"
+    },
+    {
+      "id": "ab6be2d2a8901e093df77bde46c5ab43689acbcc034c22751d6aec83fe1b51dd",
+      "type": "TREATED_WITH",
+      "source_id": "disease:acute-diarrhea",
+      "source_label": "Disease",
+      "target_id": "treatment:dysentery-with-age-1-yr-measles",
+      "target_label": "Treatment",
+      "document_id": "ICMR_STW_diarrhea_22fc976d",
+      "guideline_title": "Diarrhea",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_diarrhea_22fc976d",
+        "guideline_title": "Diarrhea",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Dysentery with age <1 yr/ measles"
+      },
+      "source_text": "• Dysentery with age <1 yr/ measles"
+    },
+    {
+      "id": "c329ae8e0200d9afc34d55b69d5a4f27dca16b1c69d40523427dc4ad69f1d613",
+      "type": "SUPPORTED_BY",
+      "source_id": "treatment:dysentery-with-no-improvement",
+      "source_label": "Treatment",
+      "target_id": "clinicalchunk:ee58acc437e671109c7675bd",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_diarrhea_22fc976d",
+      "guideline_title": "Diarrhea",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_diarrhea_22fc976d",
+        "guideline_title": "Diarrhea",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Dysentery with no improvement"
+      },
+      "source_text": "• Dysentery with no improvement"
+    },
+    {
+      "id": "12b34485cc04ebee88268ca4465fabcf2de62eb36d36221c3bf9990f1b1c39d0",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:ee58acc437e671109c7675bd",
+      "source_label": "ClinicalChunk",
+      "target_id": "treatment:dysentery-with-no-improvement",
+      "target_label": "Treatment",
+      "document_id": "ICMR_STW_diarrhea_22fc976d",
+      "guideline_title": "Diarrhea",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_diarrhea_22fc976d",
+        "guideline_title": "Diarrhea",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Dysentery with no improvement"
+      },
+      "source_text": "• Dysentery with no improvement"
+    },
+    {
+      "id": "a5e6545a9d645341ec51651c2c83ce0545a820b5494f2af34200a521f357c318",
+      "type": "TREATED_WITH",
+      "source_id": "disease:acute-diarrhea",
+      "source_label": "Disease",
+      "target_id": "treatment:dysentery-with-no-improvement",
+      "target_label": "Treatment",
+      "document_id": "ICMR_STW_diarrhea_22fc976d",
+      "guideline_title": "Diarrhea",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_diarrhea_22fc976d",
+        "guideline_title": "Diarrhea",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Dysentery with no improvement"
+      },
+      "source_text": "• Dysentery with no improvement"
+    },
+    {
+      "id": "333c7674f6ff765732c5ba4944f1596968932ceff98f8e4ca54c528afe337cb7",
+      "type": "SUPPORTED_BY",
+      "source_id": "treatment:persistent-diarrhea-with",
+      "source_label": "Treatment",
+      "target_id": "clinicalchunk:ee58acc437e671109c7675bd",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_diarrhea_22fc976d",
+      "guideline_title": "Diarrhea",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_diarrhea_22fc976d",
+        "guideline_title": "Diarrhea",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Persistent diarrhea with"
+      },
+      "source_text": "• Persistent diarrhea with"
+    },
+    {
+      "id": "2eb0fa5004db0c2e1ede95b639439742834e744a07a98419cfd96312ce740eaf",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:ee58acc437e671109c7675bd",
+      "source_label": "ClinicalChunk",
+      "target_id": "treatment:persistent-diarrhea-with",
+      "target_label": "Treatment",
+      "document_id": "ICMR_STW_diarrhea_22fc976d",
+      "guideline_title": "Diarrhea",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_diarrhea_22fc976d",
+        "guideline_title": "Diarrhea",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Persistent diarrhea with"
+      },
+      "source_text": "• Persistent diarrhea with"
+    },
+    {
+      "id": "b7e6d45a937b6a1d787c48307cffcb235fc74b69bafff1b2838434f0580673be",
+      "type": "TREATED_WITH",
+      "source_id": "disease:acute-diarrhea",
+      "source_label": "Disease",
+      "target_id": "treatment:persistent-diarrhea-with",
+      "target_label": "Treatment",
+      "document_id": "ICMR_STW_diarrhea_22fc976d",
+      "guideline_title": "Diarrhea",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_diarrhea_22fc976d",
+        "guideline_title": "Diarrhea",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Persistent diarrhea with"
+      },
+      "source_text": "• Persistent diarrhea with"
+    },
+    {
+      "id": "1170edc8c52c2c2385b2f46d45ef7ed3e5dfa25d21c64d4b6688aa2a52d75e6c",
+      "type": "SUPPORTED_BY",
+      "source_id": "treatment:persistent-diarrhea-with-serious",
+      "source_label": "Treatment",
+      "target_id": "clinicalchunk:ee58acc437e671109c7675bd",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_diarrhea_22fc976d",
+      "guideline_title": "Diarrhea",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_diarrhea_22fc976d",
+        "guideline_title": "Diarrhea",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Persistent diarrhea with serious"
+      },
+      "source_text": "• Persistent diarrhea with serious"
+    },
+    {
+      "id": "0812447c889fce35efb3174e59b92c69d30a8aef0b68a87cf3e720a62a65aa97",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:ee58acc437e671109c7675bd",
+      "source_label": "ClinicalChunk",
+      "target_id": "treatment:persistent-diarrhea-with-serious",
+      "target_label": "Treatment",
+      "document_id": "ICMR_STW_diarrhea_22fc976d",
+      "guideline_title": "Diarrhea",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_diarrhea_22fc976d",
+        "guideline_title": "Diarrhea",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Persistent diarrhea with serious"
+      },
+      "source_text": "• Persistent diarrhea with serious"
+    },
+    {
+      "id": "759a5aaa3d07834e90faf41eec0e66e308de234f24f0bbf2f88a759ac1a887cd",
+      "type": "TREATED_WITH",
+      "source_id": "disease:acute-diarrhea",
+      "source_label": "Disease",
+      "target_id": "treatment:persistent-diarrhea-with-serious",
+      "target_label": "Treatment",
+      "document_id": "ICMR_STW_diarrhea_22fc976d",
+      "guideline_title": "Diarrhea",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_diarrhea_22fc976d",
+        "guideline_title": "Diarrhea",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Persistent diarrhea with serious"
+      },
+      "source_text": "• Persistent diarrhea with serious"
+    },
+    {
+      "id": "bdf436b2de2fc0f2bf5315663fb1487da26cf965eb41fba2c31d9d921611630a",
+      "type": "SUPPORTED_BY",
+      "source_id": "disease:pneumonia",
+      "source_label": "Disease",
+      "target_id": "clinicalchunk:ee58acc437e671109c7675bd",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_diarrhea_22fc976d",
+      "guideline_title": "Diarrhea",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_diarrhea_22fc976d",
+        "guideline_title": "Diarrhea",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "pneumonia, sepsis, infants <4"
+      },
+      "source_text": "pneumonia, sepsis, infants <4"
+    },
+    {
+      "id": "003573896c5bcb8d03b8690f25b1370b3a55df0cf529aef576d10ee2a1b818ef",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:ee58acc437e671109c7675bd",
+      "source_label": "ClinicalChunk",
+      "target_id": "disease:pneumonia",
+      "target_label": "Disease",
+      "document_id": "ICMR_STW_diarrhea_22fc976d",
+      "guideline_title": "Diarrhea",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_diarrhea_22fc976d",
+        "guideline_title": "Diarrhea",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "pneumonia, sepsis, infants <4"
+      },
+      "source_text": "pneumonia, sepsis, infants <4"
+    },
+    {
+      "id": "18cd2d10a9c54f52f7a4dfeb149a042d9f201f53cf3a1ca8fb15e6c4af45b2b8",
+      "type": "SUPPORTED_BY",
+      "source_id": "disease:sepsis",
+      "source_label": "Disease",
+      "target_id": "clinicalchunk:ee58acc437e671109c7675bd",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_diarrhea_22fc976d",
+      "guideline_title": "Diarrhea",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_diarrhea_22fc976d",
+        "guideline_title": "Diarrhea",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "pneumonia, sepsis, infants <4"
+      },
+      "source_text": "pneumonia, sepsis, infants <4"
+    },
+    {
+      "id": "6f3cdd70d8b7bba5bd70b92d7a4af8613a0344ac7d4c275a1daeb0146bf40e9c",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:ee58acc437e671109c7675bd",
+      "source_label": "ClinicalChunk",
+      "target_id": "disease:sepsis",
+      "target_label": "Disease",
+      "document_id": "ICMR_STW_diarrhea_22fc976d",
+      "guideline_title": "Diarrhea",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_diarrhea_22fc976d",
+        "guideline_title": "Diarrhea",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "pneumonia, sepsis, infants <4"
+      },
+      "source_text": "pneumonia, sepsis, infants <4"
+    },
+    {
+      "id": "df7b6179a6d9428813e86222b462296b5977fba54884c8026ced381c82ff5deb",
+      "type": "SUPPORTED_BY",
+      "source_id": "medication:ciprofloxacin",
+      "source_label": "Medication",
+      "target_id": "clinicalchunk:60e297cbf3dffaffbd11a136",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_diarrhea_22fc976d",
+      "guideline_title": "Diarrhea",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_diarrhea_22fc976d",
+        "guideline_title": "Diarrhea",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Ciprofloxacin 15mg/kg twice a day and"
+      },
+      "source_text": "Ciprofloxacin 15mg/kg twice a day and"
+    },
+    {
+      "id": "f3634cc9c64508595a75f80a2c9c1e36f092bb548f5ec978c27947414518f328",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:60e297cbf3dffaffbd11a136",
+      "source_label": "ClinicalChunk",
+      "target_id": "medication:ciprofloxacin",
+      "target_label": "Medication",
+      "document_id": "ICMR_STW_diarrhea_22fc976d",
+      "guideline_title": "Diarrhea",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_diarrhea_22fc976d",
+        "guideline_title": "Diarrhea",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Ciprofloxacin 15mg/kg twice a day and"
+      },
+      "source_text": "Ciprofloxacin 15mg/kg twice a day and"
+    },
+    {
+      "id": "458d6d0e7ef84d92b36f7b60c6d8f9b8f174885e137528dc21452e71617a6c39",
+      "type": "SUPPORTED_BY",
+      "source_id": "medication:cefixime",
+      "source_label": "Medication",
+      "target_id": "clinicalchunk:60e297cbf3dffaffbd11a136",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_diarrhea_22fc976d",
+      "guideline_title": "Diarrhea",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_diarrhea_22fc976d",
+        "guideline_title": "Diarrhea",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "No improvement → Cefixime 10 mg//kg/d, 2"
+      },
+      "source_text": "No improvement → Cefixime 10 mg//kg/d, 2"
+    },
+    {
+      "id": "84f7b13a4591606174c7d60977a368daaa45ac6323415656dcc4231286fe9344",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:60e297cbf3dffaffbd11a136",
+      "source_label": "ClinicalChunk",
+      "target_id": "medication:cefixime",
+      "target_label": "Medication",
+      "document_id": "ICMR_STW_diarrhea_22fc976d",
+      "guideline_title": "Diarrhea",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_diarrhea_22fc976d",
+        "guideline_title": "Diarrhea",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "No improvement → Cefixime 10 mg//kg/d, 2"
+      },
+      "source_text": "No improvement → Cefixime 10 mg//kg/d, 2"
+    },
+    {
+      "id": "fdeb6527a27397eb465a6cfc7ab7591b4ebcf9a5a100698c88e058bd3729515a",
+      "type": "SUPPORTED_BY",
+      "source_id": "medication:metronidazole",
+      "source_label": "Medication",
+      "target_id": "clinicalchunk:60e297cbf3dffaffbd11a136",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_diarrhea_22fc976d",
+      "guideline_title": "Diarrhea",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_diarrhea_22fc976d",
+        "guideline_title": "Diarrhea",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Metronidazole 10mg/kg/dose 8 hourly x 7"
+      },
+      "source_text": "Metronidazole 10mg/kg/dose 8 hourly x 7"
+    },
+    {
+      "id": "419c7366f38a5063bd3fdd50753cbd888fb3ee119ef42b88cfedf768f0694255",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:60e297cbf3dffaffbd11a136",
+      "source_label": "ClinicalChunk",
+      "target_id": "medication:metronidazole",
+      "target_label": "Medication",
+      "document_id": "ICMR_STW_diarrhea_22fc976d",
+      "guideline_title": "Diarrhea",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_diarrhea_22fc976d",
+        "guideline_title": "Diarrhea",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Metronidazole 10mg/kg/dose 8 hourly x 7"
+      },
+      "source_text": "Metronidazole 10mg/kg/dose 8 hourly x 7"
+    },
+    {
+      "id": "60ac34d29aaa4d6dfda41760e8290ead77999ee9205dff2b5051771199d832c5",
+      "type": "SUPPORTED_BY",
+      "source_id": "diagnostictest:some-dehydration",
+      "source_label": "DiagnosticTest",
+      "target_id": "clinicalchunk:8f1c2ccda61e25b092a67208",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_diarrhea_22fc976d",
+      "guideline_title": "Diarrhea",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_diarrhea_22fc976d",
+        "guideline_title": "Diarrhea",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Some dehydration:"
+      },
+      "source_text": "• Some dehydration:"
+    },
+    {
+      "id": "1508661d3fd459ebbb256b48793be3c4fd66913b7fa84b711f7f53b4c8eedf7e",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:8f1c2ccda61e25b092a67208",
+      "source_label": "ClinicalChunk",
+      "target_id": "diagnostictest:some-dehydration",
+      "target_label": "DiagnosticTest",
+      "document_id": "ICMR_STW_diarrhea_22fc976d",
+      "guideline_title": "Diarrhea",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_diarrhea_22fc976d",
+        "guideline_title": "Diarrhea",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Some dehydration:"
+      },
+      "source_text": "• Some dehydration:"
+    },
+    {
+      "id": "490e01ce4fd0f6d2c5f29c57daa41d3940fb2c083fc4bfca75fa7dfebaf8e57f",
+      "type": "REQUIRES_TEST",
+      "source_id": "disease:acute-diarrhea",
+      "source_label": "Disease",
+      "target_id": "diagnostictest:some-dehydration",
+      "target_label": "DiagnosticTest",
+      "document_id": "ICMR_STW_diarrhea_22fc976d",
+      "guideline_title": "Diarrhea",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_diarrhea_22fc976d",
+        "guideline_title": "Diarrhea",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Some dehydration:"
+      },
+      "source_text": "• Some dehydration:"
+    },
+    {
+      "id": "45ddbfb4199dec34b9d95434e943da5a1ec17069d3285ce7888ecb671a7c2db2",
+      "type": "SUPPORTED_BY",
+      "source_id": "diagnostictest:severe-dehydration",
+      "source_label": "DiagnosticTest",
+      "target_id": "clinicalchunk:8f1c2ccda61e25b092a67208",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_diarrhea_22fc976d",
+      "guideline_title": "Diarrhea",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_diarrhea_22fc976d",
+        "guideline_title": "Diarrhea",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Severe dehydration:"
+      },
+      "source_text": "• Severe dehydration:"
+    },
+    {
+      "id": "cc30b136be5cf1eeacfe07d3479db09ed20f033ecac368baae6a832fb2d55355",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:8f1c2ccda61e25b092a67208",
+      "source_label": "ClinicalChunk",
+      "target_id": "diagnostictest:severe-dehydration",
+      "target_label": "DiagnosticTest",
+      "document_id": "ICMR_STW_diarrhea_22fc976d",
+      "guideline_title": "Diarrhea",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_diarrhea_22fc976d",
+        "guideline_title": "Diarrhea",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Severe dehydration:"
+      },
+      "source_text": "• Severe dehydration:"
+    },
+    {
+      "id": "c1900c63432bfbd9a6598ca345edd5c53abf9fccd1e9a1c9870859e335db951f",
+      "type": "REQUIRES_TEST",
+      "source_id": "disease:acute-diarrhea",
+      "source_label": "Disease",
+      "target_id": "diagnostictest:severe-dehydration",
+      "target_label": "DiagnosticTest",
+      "document_id": "ICMR_STW_diarrhea_22fc976d",
+      "guideline_title": "Diarrhea",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_diarrhea_22fc976d",
+        "guideline_title": "Diarrhea",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Severe dehydration:"
+      },
+      "source_text": "• Severe dehydration:"
+    },
+    {
+      "id": "49f0da81b5bd6c1f3437b27066754ce3969f96e1813db1ba1a152f2dc435ca69",
+      "type": "SUPPORTED_BY",
+      "source_id": "diagnostictest:complete-blood-count",
+      "source_label": "DiagnosticTest",
+      "target_id": "clinicalchunk:8f1c2ccda61e25b092a67208",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_diarrhea_22fc976d",
+      "guideline_title": "Diarrhea",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_diarrhea_22fc976d",
+        "guideline_title": "Diarrhea",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Essential tests- CBC, electrolytes"
+      },
+      "source_text": "Essential tests- CBC, electrolytes"
+    },
+    {
+      "id": "d0a513f8bb86d89c0ce44193b155449c1e67c9d8af2c4c7147858535ebd1689c",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:8f1c2ccda61e25b092a67208",
+      "source_label": "ClinicalChunk",
+      "target_id": "diagnostictest:complete-blood-count",
+      "target_label": "DiagnosticTest",
+      "document_id": "ICMR_STW_diarrhea_22fc976d",
+      "guideline_title": "Diarrhea",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_diarrhea_22fc976d",
+        "guideline_title": "Diarrhea",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Essential tests- CBC, electrolytes"
+      },
+      "source_text": "Essential tests- CBC, electrolytes"
+    },
+    {
+      "id": "591550c86b784897766b4366248f7df29622d77ed08d2089dfe7578f0d0e20fe",
+      "type": "REQUIRES_TEST",
+      "source_id": "disease:acute-diarrhea",
+      "source_label": "Disease",
+      "target_id": "diagnostictest:complete-blood-count",
+      "target_label": "DiagnosticTest",
+      "document_id": "ICMR_STW_diarrhea_22fc976d",
+      "guideline_title": "Diarrhea",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_diarrhea_22fc976d",
+        "guideline_title": "Diarrhea",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Essential tests- CBC, electrolytes"
+      },
+      "source_text": "Essential tests- CBC, electrolytes"
+    },
+    {
+      "id": "b51463053ba7ad7a3f05cde9cc18a2336c30c3ff1ea52ef1028262513d97d75a",
+      "type": "SUPPORTED_BY",
+      "source_id": "diagnostictest:in-suspected-cholera-cases",
+      "source_label": "DiagnosticTest",
+      "target_id": "clinicalchunk:8f1c2ccda61e25b092a67208",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_diarrhea_22fc976d",
+      "guideline_title": "Diarrhea",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_diarrhea_22fc976d",
+        "guideline_title": "Diarrhea",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• In suspected cholera cases:"
+      },
+      "source_text": "• In suspected cholera cases:"
+    },
+    {
+      "id": "64c33c15d8c7dfb14f618143a5b454b97a04e864000584ab351121ce7da04ef6",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:8f1c2ccda61e25b092a67208",
+      "source_label": "ClinicalChunk",
+      "target_id": "diagnostictest:in-suspected-cholera-cases",
+      "target_label": "DiagnosticTest",
+      "document_id": "ICMR_STW_diarrhea_22fc976d",
+      "guideline_title": "Diarrhea",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_diarrhea_22fc976d",
+        "guideline_title": "Diarrhea",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• In suspected cholera cases:"
+      },
+      "source_text": "• In suspected cholera cases:"
+    },
+    {
+      "id": "f30e94661713da0f93c3eececaa81063882a7498cc1549ceb0589d4ee1710cb4",
+      "type": "REQUIRES_TEST",
+      "source_id": "disease:acute-diarrhea",
+      "source_label": "Disease",
+      "target_id": "diagnostictest:in-suspected-cholera-cases",
+      "target_label": "DiagnosticTest",
+      "document_id": "ICMR_STW_diarrhea_22fc976d",
+      "guideline_title": "Diarrhea",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_diarrhea_22fc976d",
+        "guideline_title": "Diarrhea",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• In suspected cholera cases:"
+      },
+      "source_text": "• In suspected cholera cases:"
+    },
+    {
+      "id": "c5502a6fd30840156e348223b597e4e64c4a7841f569ffe727fc65bbb8e03387",
+      "type": "SUPPORTED_BY",
+      "source_id": "diagnostictest:dysentery-no-response-to-antibiotic-in-2",
+      "source_label": "DiagnosticTest",
+      "target_id": "clinicalchunk:8f1c2ccda61e25b092a67208",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_diarrhea_22fc976d",
+      "guideline_title": "Diarrhea",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_diarrhea_22fc976d",
+        "guideline_title": "Diarrhea",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Dysentery: (no response to antibiotic in 2"
+      },
+      "source_text": "• Dysentery: (no response to antibiotic in 2"
+    },
+    {
+      "id": "fbc6dbbc3d608b0995431504ce0eb0a9d1880f919ec14e1d2e3fed16477d8bcb",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:8f1c2ccda61e25b092a67208",
+      "source_label": "ClinicalChunk",
+      "target_id": "diagnostictest:dysentery-no-response-to-antibiotic-in-2",
+      "target_label": "DiagnosticTest",
+      "document_id": "ICMR_STW_diarrhea_22fc976d",
+      "guideline_title": "Diarrhea",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_diarrhea_22fc976d",
+        "guideline_title": "Diarrhea",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Dysentery: (no response to antibiotic in 2"
+      },
+      "source_text": "• Dysentery: (no response to antibiotic in 2"
+    },
+    {
+      "id": "5a39e32a327e1babe45a916da8414a5f310ecc2316fc94ea8a61a9f04007b285",
+      "type": "REQUIRES_TEST",
+      "source_id": "disease:acute-diarrhea",
+      "source_label": "Disease",
+      "target_id": "diagnostictest:dysentery-no-response-to-antibiotic-in-2",
+      "target_label": "DiagnosticTest",
+      "document_id": "ICMR_STW_diarrhea_22fc976d",
+      "guideline_title": "Diarrhea",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_diarrhea_22fc976d",
+        "guideline_title": "Diarrhea",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Dysentery: (no response to antibiotic in 2"
+      },
+      "source_text": "• Dysentery: (no response to antibiotic in 2"
+    },
+    {
+      "id": "e7072d9bbaec3eddaab425d506fc385d33675a7746a4be8899350f9d43e38b85",
+      "type": "SUPPORTED_BY",
+      "source_id": "diagnostictest:persistent-diarrhea",
+      "source_label": "DiagnosticTest",
+      "target_id": "clinicalchunk:8f1c2ccda61e25b092a67208",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_diarrhea_22fc976d",
+      "guideline_title": "Diarrhea",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_diarrhea_22fc976d",
+        "guideline_title": "Diarrhea",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Persistent diarrhea:"
+      },
+      "source_text": "• Persistent diarrhea:"
+    },
+    {
+      "id": "c94aa94684c3631d60c10f35a0a44b1510b480a8d01b96b3f9d38960c13f7c21",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:8f1c2ccda61e25b092a67208",
+      "source_label": "ClinicalChunk",
+      "target_id": "diagnostictest:persistent-diarrhea",
+      "target_label": "DiagnosticTest",
+      "document_id": "ICMR_STW_diarrhea_22fc976d",
+      "guideline_title": "Diarrhea",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_diarrhea_22fc976d",
+        "guideline_title": "Diarrhea",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Persistent diarrhea:"
+      },
+      "source_text": "• Persistent diarrhea:"
+    },
+    {
+      "id": "1078272b786db2d4cba2a6e0f5d9a7acebec13b9f2df577a81a96544f952f303",
+      "type": "REQUIRES_TEST",
+      "source_id": "disease:acute-diarrhea",
+      "source_label": "Disease",
+      "target_id": "diagnostictest:persistent-diarrhea",
+      "target_label": "DiagnosticTest",
+      "document_id": "ICMR_STW_diarrhea_22fc976d",
+      "guideline_title": "Diarrhea",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_diarrhea_22fc976d",
+        "guideline_title": "Diarrhea",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Persistent diarrhea:"
+      },
+      "source_text": "• Persistent diarrhea:"
+    },
+    {
+      "id": "2f88d9e99953a562cf25d81e72c1efd0ad50a0a64f94cf39c2aac4130e338269",
+      "type": "SUPPORTED_BY",
+      "source_id": "diagnostictest:urine-culture",
+      "source_label": "DiagnosticTest",
+      "target_id": "clinicalchunk:8f1c2ccda61e25b092a67208",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_diarrhea_22fc976d",
+      "guideline_title": "Diarrhea",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_diarrhea_22fc976d",
+        "guideline_title": "Diarrhea",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "urine routine microscopy, urine culture ,"
+      },
+      "source_text": "urine routine microscopy, urine culture ,"
+    },
+    {
+      "id": "8a4d75837083d83641e1bc1e9b848cd25f5beac4a4f4057542e3cb8e98971978",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:8f1c2ccda61e25b092a67208",
+      "source_label": "ClinicalChunk",
+      "target_id": "diagnostictest:urine-culture",
+      "target_label": "DiagnosticTest",
+      "document_id": "ICMR_STW_diarrhea_22fc976d",
+      "guideline_title": "Diarrhea",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_diarrhea_22fc976d",
+        "guideline_title": "Diarrhea",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "urine routine microscopy, urine culture ,"
+      },
+      "source_text": "urine routine microscopy, urine culture ,"
+    },
+    {
+      "id": "d9425a02743d8540ea41b7d60c55bd793227c41d153f17ccad677bbcfe587a46",
+      "type": "REQUIRES_TEST",
+      "source_id": "disease:acute-diarrhea",
+      "source_label": "Disease",
+      "target_id": "diagnostictest:urine-culture",
+      "target_label": "DiagnosticTest",
+      "document_id": "ICMR_STW_diarrhea_22fc976d",
+      "guideline_title": "Diarrhea",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_diarrhea_22fc976d",
+        "guideline_title": "Diarrhea",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "urine routine microscopy, urine culture ,"
+      },
+      "source_text": "urine routine microscopy, urine culture ,"
+    },
+    {
+      "id": "8e7d42f6df9694366680f32b39f2531d0b0b23e7b6c3fc8fbecfa53ee5154bff",
+      "type": "SUPPORTED_BY",
+      "source_id": "diagnostictest:urinalysis",
+      "source_label": "DiagnosticTest",
+      "target_id": "clinicalchunk:8f1c2ccda61e25b092a67208",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_diarrhea_22fc976d",
+      "guideline_title": "Diarrhea",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_diarrhea_22fc976d",
+        "guideline_title": "Diarrhea",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "urine routine microscopy, urine culture ,"
+      },
+      "source_text": "urine routine microscopy, urine culture ,"
+    },
+    {
+      "id": "f3d9a308a5b4b046ad7b407e1c251126066971b47c8d7d55dd5811ba7419074b",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:8f1c2ccda61e25b092a67208",
+      "source_label": "ClinicalChunk",
+      "target_id": "diagnostictest:urinalysis",
+      "target_label": "DiagnosticTest",
+      "document_id": "ICMR_STW_diarrhea_22fc976d",
+      "guideline_title": "Diarrhea",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_diarrhea_22fc976d",
+        "guideline_title": "Diarrhea",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "urine routine microscopy, urine culture ,"
+      },
+      "source_text": "urine routine microscopy, urine culture ,"
+    },
+    {
+      "id": "e5aecc9e8d2aa05e8087062b362357ba0857f3587d785b9cabf4369bfe6da4b7",
+      "type": "REQUIRES_TEST",
+      "source_id": "disease:acute-diarrhea",
+      "source_label": "Disease",
+      "target_id": "diagnostictest:urinalysis",
+      "target_label": "DiagnosticTest",
+      "document_id": "ICMR_STW_diarrhea_22fc976d",
+      "guideline_title": "Diarrhea",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_diarrhea_22fc976d",
+        "guideline_title": "Diarrhea",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "urine routine microscopy, urine culture ,"
+      },
+      "source_text": "urine routine microscopy, urine culture ,"
+    },
+    {
+      "id": "a178870d60692f10b1f41a4476af9d789e2eb4b2d46dac897e561e4c6aa7c95a",
+      "type": "SUPPORTED_BY",
+      "source_id": "clinicalfinding:shock",
+      "source_label": "ClinicalFinding",
+      "target_id": "clinicalchunk:dd841633f099c438f13ff453",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_diarrhea_22fc976d",
+      "guideline_title": "Diarrhea",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_diarrhea_22fc976d",
+        "guideline_title": "Diarrhea",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "consciousness and recognize early shock"
+      },
+      "source_text": "consciousness and recognize early shock"
+    },
+    {
+      "id": "14ddef782eed671c4cca10a5af80cce017e5465ac7538627fe235787a389975a",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:dd841633f099c438f13ff453",
+      "source_label": "ClinicalChunk",
+      "target_id": "clinicalfinding:shock",
+      "target_label": "ClinicalFinding",
+      "document_id": "ICMR_STW_diarrhea_22fc976d",
+      "guideline_title": "Diarrhea",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_diarrhea_22fc976d",
+        "guideline_title": "Diarrhea",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "consciousness and recognize early shock"
+      },
+      "source_text": "consciousness and recognize early shock"
+    },
+    {
+      "id": "462479aad1ea51d0fd5bed7c0399100bbcfd89a324d0cfa8f2ae81dd5a0d9c8d",
+      "type": "HAS_FINDING",
+      "source_id": "disease:acute-diarrhea",
+      "source_label": "Disease",
+      "target_id": "clinicalfinding:shock",
+      "target_label": "ClinicalFinding",
+      "document_id": "ICMR_STW_diarrhea_22fc976d",
+      "guideline_title": "Diarrhea",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_diarrhea_22fc976d",
+        "guideline_title": "Diarrhea",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "consciousness and recognize early shock"
+      },
+      "source_text": "consciousness and recognize early shock"
+    },
+    {
+      "id": "eb289993e1f0c3dc20ca4d58528586e5911280a3608f22363b3278809fe0d573",
+      "type": "SUPPORTED_BY",
+      "source_id": "medication:doxycycline",
+      "source_label": "Medication",
+      "target_id": "clinicalchunk:dd841633f099c438f13ff453",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_diarrhea_22fc976d",
+      "guideline_title": "Diarrhea",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_diarrhea_22fc976d",
+        "guideline_title": "Diarrhea",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Doxycycline single dose 300mg or"
+      },
+      "source_text": "Doxycycline single dose 300mg or"
+    },
+    {
+      "id": "3b64979cada1bdf2829eeac3fa362cf6cfa9e86b37c808351e4339512fe625ca",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:dd841633f099c438f13ff453",
+      "source_label": "ClinicalChunk",
+      "target_id": "medication:doxycycline",
+      "target_label": "Medication",
+      "document_id": "ICMR_STW_diarrhea_22fc976d",
+      "guideline_title": "Diarrhea",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_diarrhea_22fc976d",
+        "guideline_title": "Diarrhea",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Doxycycline single dose 300mg or"
+      },
+      "source_text": "Doxycycline single dose 300mg or"
+    },
+    {
+      "id": "0d99f48080217ec1a60e55098f0230cb440b5b4c5a98c64d1653fee6200139e3",
+      "type": "SUPPORTED_BY",
+      "source_id": "treatment:breastfeeding",
+      "source_label": "Treatment",
+      "target_id": "clinicalchunk:56fb8c30a9f76a854bd394cf",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_diarrhea_22fc976d",
+      "guideline_title": "Diarrhea",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_diarrhea_22fc976d",
+        "guideline_title": "Diarrhea",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "If breastfeeding, give more frequent, longer breastfeeds, day and night."
+      },
+      "source_text": "If breastfeeding, give more frequent, longer breastfeeds, day and night."
+    },
+    {
+      "id": "09a6c0fe26bb3706ca8667f8544ef09e1dd61353ff65090c239ffca560d8c634",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:56fb8c30a9f76a854bd394cf",
+      "source_label": "ClinicalChunk",
+      "target_id": "treatment:breastfeeding",
+      "target_label": "Treatment",
+      "document_id": "ICMR_STW_diarrhea_22fc976d",
+      "guideline_title": "Diarrhea",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_diarrhea_22fc976d",
+        "guideline_title": "Diarrhea",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "If breastfeeding, give more frequent, longer breastfeeds, day and night."
+      },
+      "source_text": "If breastfeeding, give more frequent, longer breastfeeds, day and night."
+    },
+    {
+      "id": "275d5ed8db23c0385dfaa6426e4502c8e7c0da11403b4bd67ba491cc26d54e4f",
+      "type": "SUPPORTED_BY",
+      "source_id": "referralcriteria:refer-to-hospital",
+      "source_label": "ReferralCriteria",
+      "target_id": "clinicalchunk:ee58acc437e671109c7675bd",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_diarrhea_22fc976d",
+      "guideline_title": "Diarrhea",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_diarrhea_22fc976d",
+        "guideline_title": "Diarrhea",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "REFER TO HOSPITAL"
+      },
+      "source_text": "REFER TO HOSPITAL"
+    },
+    {
+      "id": "4348a0d6372a62c670baea972ead39a3caf1eda729c7ae43e0845696da765033",
+      "type": "REFER_IF",
+      "source_id": "disease:acute-diarrhea",
+      "source_label": "Disease",
+      "target_id": "referralcriteria:refer-to-hospital",
+      "target_label": "ReferralCriteria",
+      "document_id": "ICMR_STW_diarrhea_22fc976d",
+      "guideline_title": "Diarrhea",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_diarrhea_22fc976d",
+        "guideline_title": "Diarrhea",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "REFER TO HOSPITAL"
+      },
+      "source_text": "REFER TO HOSPITAL"
+    },
+    {
+      "id": "3947383c2671d0f86384038af711300c3b27aacfbf23871037493cf16aa992c1",
+      "type": "SUPPORTED_BY",
+      "source_id": "referralcriteria:refer-to-hospital-see-box",
+      "source_label": "ReferralCriteria",
+      "target_id": "clinicalchunk:60e297cbf3dffaffbd11a136",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_diarrhea_22fc976d",
+      "guideline_title": "Diarrhea",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_diarrhea_22fc976d",
+        "guideline_title": "Diarrhea",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Refer to hospital (See box)"
+      },
+      "source_text": "Refer to hospital (See box)"
+    },
+    {
+      "id": "043088c02457af029d8c647ad8bd8c17bb133c8eb8588fb73578925f241a9dd4",
+      "type": "REFER_IF",
+      "source_id": "disease:acute-diarrhea",
+      "source_label": "Disease",
+      "target_id": "referralcriteria:refer-to-hospital-see-box",
+      "target_label": "ReferralCriteria",
+      "document_id": "ICMR_STW_diarrhea_22fc976d",
+      "guideline_title": "Diarrhea",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_diarrhea_22fc976d",
+        "guideline_title": "Diarrhea",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Refer to hospital (See box)"
+      },
+      "source_text": "Refer to hospital (See box)"
+    },
+    {
+      "id": "beb0197956fddb33d4935f6d495aee9a3040b4682b51aede1082ac46d30ba322",
+      "type": "SUPPORTED_BY",
+      "source_id": "referralcriteria:urgent-referral-to-hospital",
+      "source_label": "ReferralCriteria",
+      "target_id": "clinicalchunk:60e297cbf3dffaffbd11a136",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_diarrhea_22fc976d",
+      "guideline_title": "Diarrhea",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_diarrhea_22fc976d",
+        "guideline_title": "Diarrhea",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Urgent referral to hospital"
+      },
+      "source_text": "Urgent referral to hospital"
+    },
+    {
+      "id": "1c93d59bcca782ddd34c8e9cdd473009c71efdf7d65a370b5c3ec2a55cc0f8af",
+      "type": "REFER_IF",
+      "source_id": "disease:acute-diarrhea",
+      "source_label": "Disease",
+      "target_id": "referralcriteria:urgent-referral-to-hospital",
+      "target_label": "ReferralCriteria",
+      "document_id": "ICMR_STW_diarrhea_22fc976d",
+      "guideline_title": "Diarrhea",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_diarrhea_22fc976d",
+        "guideline_title": "Diarrhea",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Urgent referral to hospital"
+      },
+      "source_text": "Urgent referral to hospital"
+    },
+    {
+      "id": "f931bac93074037935c536b52353939b00d3f62d473f103a7a82dde648e861bc",
+      "type": "SUPPORTED_BY",
+      "source_id": "referralcriteria:refer-for-hospitalization",
+      "source_label": "ReferralCriteria",
+      "target_id": "clinicalchunk:dd841633f099c438f13ff453",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_diarrhea_22fc976d",
+      "guideline_title": "Diarrhea",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_diarrhea_22fc976d",
+        "guideline_title": "Diarrhea",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Refer for hospitalization"
+      },
+      "source_text": "Refer for hospitalization"
+    },
+    {
+      "id": "a8163026fe8aeb16631ebae01db1678c98a349dd83c2e68d4ef40a57764ee116",
+      "type": "REFER_IF",
+      "source_id": "disease:acute-diarrhea",
+      "source_label": "Disease",
+      "target_id": "referralcriteria:refer-for-hospitalization",
+      "target_label": "ReferralCriteria",
+      "document_id": "ICMR_STW_diarrhea_22fc976d",
+      "guideline_title": "Diarrhea",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_diarrhea_22fc976d",
+        "guideline_title": "Diarrhea",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Refer for hospitalization"
+      },
+      "source_text": "Refer for hospitalization"
+    }
+  ]
+}

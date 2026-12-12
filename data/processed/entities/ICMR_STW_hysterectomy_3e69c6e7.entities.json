@@ -1,0 +1,2111 @@
+{
+  "document_id": "ICMR_STW_hysterectomy_3e69c6e7",
+  "guideline_title": "Hysterectomy",
+  "source_checksum": "1dcf42caae76e96f85468b426d558a1723be4ba45a156f4a2733059ae0b1fbf3",
+  "extraction_method": "rule_nlp_extracted",
+  "node_count": 32,
+  "relationship_count": 72,
+  "nodes": [
+    {
+      "id": "guideline:hysterectomy",
+      "label": "Guideline",
+      "name": "Hysterectomy",
+      "document_id": "ICMR_STW_hysterectomy_3e69c6e7",
+      "guideline_title": "Hysterectomy",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_hysterectomy_3e69c6e7",
+          "guideline_title": "Hysterectomy",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Hysterectomy"
+        }
+      ],
+      "properties": {
+        "source_url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1768382528_updatedhysterectomyforbenigngynaecologicalconditions.pdf",
+        "original_filename": "ICMR_STW_hysterectomy_3e69c6e7.pdf",
+        "specialty": "Obstetrics & Gynecology"
+      }
+    },
+    {
+      "id": "organization:indian-council-of-medical-research",
+      "label": "Organization",
+      "name": "Indian Council of Medical Research",
+      "document_id": "ICMR_STW_hysterectomy_3e69c6e7",
+      "guideline_title": "Hysterectomy",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_hysterectomy_3e69c6e7",
+          "guideline_title": "Hysterectomy",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "© Indian Council of Medical Research and Department of Health Research, Ministry of Health & Family Welfare, Government of India."
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "organization:department-of-health-research",
+      "label": "Organization",
+      "name": "Department of Health Research",
+      "document_id": "ICMR_STW_hysterectomy_3e69c6e7",
+      "guideline_title": "Hysterectomy",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_hysterectomy_3e69c6e7",
+          "guideline_title": "Hysterectomy",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "© Indian Council of Medical Research and Department of Health Research, Ministry of Health & Family Welfare, Government of India."
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "disease:for",
+      "label": "Disease",
+      "name": "for",
+      "document_id": "ICMR_STW_hysterectomy_3e69c6e7",
+      "guideline_title": "Hysterectomy",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_hysterectomy_3e69c6e7",
+          "guideline_title": "Hysterectomy",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "for"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "workflow:for",
+      "label": "Workflow",
+      "name": "for",
+      "document_id": "ICMR_STW_hysterectomy_3e69c6e7",
+      "guideline_title": "Hysterectomy",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_hysterectomy_3e69c6e7",
+          "guideline_title": "Hysterectomy",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "for"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "section:for-management",
+      "label": "Section",
+      "name": "for — Management",
+      "document_id": "ICMR_STW_hysterectomy_3e69c6e7",
+      "guideline_title": "Hysterectomy",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_hysterectomy_3e69c6e7",
+          "guideline_title": "Hysterectomy",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "management"
+        }
+      ],
+      "properties": {
+        "section_type": "Management"
+      }
+    },
+    {
+      "id": "section:for-follow-up",
+      "label": "Section",
+      "name": "for — Follow-up",
+      "document_id": "ICMR_STW_hysterectomy_3e69c6e7",
+      "guideline_title": "Hysterectomy",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_hysterectomy_3e69c6e7",
+          "guideline_title": "Hysterectomy",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "FOLLOW UP"
+        }
+      ],
+      "properties": {
+        "section_type": "Follow-up"
+      }
+    },
+    {
+      "id": "clinicalchunk:995060ece95b7f433bc908f2",
+      "label": "ClinicalChunk",
+      "name": "HYSTERECTOMY TO BE CONSIDERED ONLY WHEN CHILD BEARING IS COMPLETED AND IT WILL IMPROVE QUALITY OF LIFE OF WOMAN • Symptomatic fibroids especially if not responding to medical management • Asymptomatic fibroids greater than or equal to 14 weeks uterine size • Fibroid causing hydroureteronephrosis • Rapidly enlarging fibroids • Any fibroid causing severe anemia Failed medical treatment • Failed medical treatment • Causing hydroureteronephrosis • Recurrence after medical/conservative surgical management • Endometrial hyperplasia without atypia with failed medical treatment • Endometrial hyperplasia with atypia. • CIN II with poor compliance or CIN III IN WOMEN AGED LESS THAN 40 AND/OR LOW PARITY IT IS MANDATORY TO HAVE A SECOND OPINION FROM A QUALIFIED GYNAECOLOGIST LEIOMYOMA ENDOMETRIOSIS PROLAPSE Third or fourth degree utero vaginal prolapse PRE - INVASIVE DISEASES OTHERS Standard Treatment W",
+      "document_id": "ICMR_STW_hysterectomy_3e69c6e7",
+      "guideline_title": "Hysterectomy",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_hysterectomy_3e69c6e7",
+          "guideline_title": "Hysterectomy",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "HYSTERECTOMY TO BE CONSIDERED ONLY WHEN CHILD BEARING IS COMPLETED AND IT WILL IMPROVE QUALITY OF LIFE OF WOMAN • Symptomatic ﬁbroids especially if not responding to medical management • Asymptomatic ﬁbroids greater than or equal to 14 weeks uterine size • Fibroid causing hydroureteronephrosis • Rapidly enlarging ﬁbroids • Any ﬁbroid causing severe anemia Failed medical treatment • Failed medical treatment • Causing hydroureteronephrosis • Recurrence after medical/conservative surgical managemen"
+        }
+      ],
+      "properties": {
+        "text": "HYSTERECTOMY TO BE CONSIDERED ONLY WHEN CHILD BEARING IS COMPLETED AND IT WILL IMPROVE QUALITY OF LIFE OF WOMAN • Symptomatic ﬁbroids especially if not responding to medical management • Asymptomatic ﬁbroids greater than or equal to 14 weeks uterine size • Fibroid causing hydroureteronephrosis • Rapidly enlarging ﬁbroids • Any ﬁbroid causing severe anemia Failed medical treatment • Failed medical treatment • Causing hydroureteronephrosis • Recurrence after medical/conservative surgical management • Endometrial hyperplasia without atypia with failed medical treatment • Endometrial hyperplasia with atypia. • CIN II with poor compliance or CIN III IN WOMEN AGED LESS THAN 40 AND/OR LOW PARITY IT IS MANDATORY TO HAVE A SECOND OPINION FROM A QUALIFIED GYNAECOLOGIST LEIOMYOMA ENDOMETRIOSIS PROLAPSE Third or fourth degree utero vaginal prolapse PRE - INVASIVE DISEASES OTHERS Standard Treatment W",
+        "status": "extracted"
+      }
+    },
+    {
+      "id": "clinicalchunk:b71205deac5bb6f75c3e3a47",
+      "label": "ClinicalChunk",
+      "name": "orkflow (STW) for HYSTERECTOMY FOR BENIGN GYNAECOLOGICAL CONDITIONS HEAVY MENSTRUAL BLEEDING ROUTES OF HYSTERECTOMY • ABDOMINAL • VAGINAL • LAPAROSCOPIC Simple ovarian cysts less than 5 cm in size and without other significant/ suspicious features should be kept on observation and reviewed after 6 months 1,2 INDICATIONS : ∙ Need for hysterectomy ∙ Alternative treatment options ∙ Risks and benefits ∙ Potential complications of the procedure ∙ Removal/ conservation of ovaries & tubes ∙ Route of hysterectomy ∙ Possible need for post operative Hormone therapy in selected cases ∙ Complete Blood Count • Blood grouping & cross matching ∙ Fasting & Post Prandial Blood Sugar ∙ Renal Function Test ∙ Liver Function Test ∙ Urine Routine & Microscopy ∙ Electrocardiogram ∙ X ray chest ∙ Pre-anesthetic checkup (PAC) COMPONENTS OF PRE OPERATIVE COUNSELLING AND INFORMED CONSENT PREOP INVESTIGATIONS HYSTEREC",
+      "document_id": "ICMR_STW_hysterectomy_3e69c6e7",
+      "guideline_title": "Hysterectomy",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_hysterectomy_3e69c6e7",
+          "guideline_title": "Hysterectomy",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "orkﬂow (STW) for HYSTERECTOMY FOR BENIGN GYNAECOLOGICAL CONDITIONS HEAVY MENSTRUAL BLEEDING ROUTES OF HYSTERECTOMY • ABDOMINAL • VAGINAL • LAPAROSCOPIC Simple ovarian cysts less than 5 cm in size and without other signiﬁcant/ suspicious features should be kept on observation and reviewed after 6 months 1,2 INDICATIONS : ∙ Need for hysterectomy ∙ Alternative treatment options ∙ Risks and beneﬁts ∙ Potential complications of the procedure ∙ Removal/ conservation of ovaries & tubes ∙ Route of hyste"
+        }
+      ],
+      "properties": {
+        "text": "orkﬂow (STW) for HYSTERECTOMY FOR BENIGN GYNAECOLOGICAL CONDITIONS HEAVY MENSTRUAL BLEEDING ROUTES OF HYSTERECTOMY • ABDOMINAL • VAGINAL • LAPAROSCOPIC Simple ovarian cysts less than 5 cm in size and without other signiﬁcant/ suspicious features should be kept on observation and reviewed after 6 months 1,2 INDICATIONS : ∙ Need for hysterectomy ∙ Alternative treatment options ∙ Risks and beneﬁts ∙ Potential complications of the procedure ∙ Removal/ conservation of ovaries & tubes ∙ Route of hysterectomy ∙ Possible need for post operative Hormone therapy in selected cases ∙ Complete Blood Count • Blood grouping & cross matching ∙ Fasting & Post Prandial Blood Sugar ∙ Renal Function Test ∙ Liver Function Test ∙ Urine Routine & Microscopy ∙ Electrocardiogram ∙ X ray chest ∙ Pre-anesthetic checkup (PAC) COMPONENTS OF PRE OPERATIVE COUNSELLING AND INFORMED CONSENT PREOP INVESTIGATIONS HYSTEREC",
+        "status": "extracted"
+      }
+    },
+    {
+      "id": "clinicalchunk:0de6160c29afbaf098267ede",
+      "label": "ClinicalChunk",
+      "name": "TOMY SHOULD NOT BE DONE FOR White discharge per vaginum Cervicitis COMPLICATIONS TO BE EXPLAINED • Risk of Infection • Bleeding (primary/reactionary/secondary) • Injury to bladder/bowel/ ureter • Pain • Fever • Hernia (rare and late complication) Non specific abdominal or pelvic pain Minor degree of utero vaginal prolapse Fibroids which are small (less than 5 cm) or Asymptomatic (less than12 weeks size uterus) Simple ovarian cyst less than or equal to 5 cm FOLLOW UP • Discharge summary with operative details • Review for histopathology report • Report if there is fever, bleeding or any other symptoms • Avoid lifting heavy weight for 8 weeks • Abstinence for eight weeks • Evaluate need for hormone therapy in selected patients COUNSELLING IS AN IMPORTANT ADJUNCT TO MANAGEMENT • Adnexal masses : Need for hysterectomy to be individualised and justified • Recurrent post-menopausal bleeding (eve",
+      "document_id": "ICMR_STW_hysterectomy_3e69c6e7",
+      "guideline_title": "Hysterectomy",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_hysterectomy_3e69c6e7",
+          "guideline_title": "Hysterectomy",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "TOMY SHOULD NOT BE DONE FOR White discharge per vaginum Cervicitis COMPLICATIONS TO BE EXPLAINED • Risk of Infection • Bleeding (primary/reactionary/secondary) • Injury to bladder/bowel/ ureter • Pain • Fever • Hernia (rare and late complication) Non speciﬁc abdominal or pelvic pain Minor degree of utero vaginal prolapse Fibroids which are small (less than 5 cm) or Asymptomatic (less than12 weeks size uterus) Simple ovarian cyst less than or equal to 5 cm FOLLOW UP • Discharge summary with opera"
+        }
+      ],
+      "properties": {
+        "text": "TOMY SHOULD NOT BE DONE FOR White discharge per vaginum Cervicitis COMPLICATIONS TO BE EXPLAINED • Risk of Infection • Bleeding (primary/reactionary/secondary) • Injury to bladder/bowel/ ureter • Pain • Fever • Hernia (rare and late complication) Non speciﬁc abdominal or pelvic pain Minor degree of utero vaginal prolapse Fibroids which are small (less than 5 cm) or Asymptomatic (less than12 weeks size uterus) Simple ovarian cyst less than or equal to 5 cm FOLLOW UP • Discharge summary with operative details • Review for histopathology report • Report if there is fever, bleeding or any other symptoms • Avoid lifting heavy weight for 8 weeks • Abstinence for eight weeks • Evaluate need for hormone therapy in selected patients COUNSELLING IS AN IMPORTANT ADJUNCT TO MANAGEMENT • Adnexal masses : Need for hysterectomy to be individualised and justiﬁed • Recurrent post-menopausal bleeding (eve",
+        "status": "extracted"
+      }
+    },
+    {
+      "id": "clinicalchunk:60427059261a9c07d00643e5",
+      "label": "ClinicalChunk",
+      "name": "n in the absence of malignancy) This STW has been prepared by national experts of India with feasibility considerations for various levels of healthcare system in the country. These broad guidelines are advisory, and are based on expert opinions and available scientific evidence. There may be variations in the management of an individual patient based on his/her specific condition, as decided by the treating physician. There will be no indemnity for direct or indirect consequences. Kindly visit our web portal (stw.icmr.org.in) for more information. © Indian Council of Medical Research and Department of Health Research, Ministry of Health & Family Welfare, Government of India. December/ 2025 • Adequate iron and calcium & Vitamin D3 supplements • Ovaries should be preserved in most pre-menopausal women unless diseased or removal specifically indicated • While doing hysterectomy for benign gyn",
+      "document_id": "ICMR_STW_hysterectomy_3e69c6e7",
+      "guideline_title": "Hysterectomy",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_hysterectomy_3e69c6e7",
+          "guideline_title": "Hysterectomy",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "n in the absence of malignancy) This STW has been prepared by national experts of India with feasibility considerations for various levels of healthcare system in the country. These broad guidelines are advisory, and are based on expert opinions and available scientiﬁc evidence. There may be variations in the management of an individual patient based on his/her speciﬁc condition, as decided by the treating physician. There will be no indemnity for direct or indirect consequences. Kindly visit ou"
+        }
+      ],
+      "properties": {
+        "text": "n in the absence of malignancy) This STW has been prepared by national experts of India with feasibility considerations for various levels of healthcare system in the country. These broad guidelines are advisory, and are based on expert opinions and available scientiﬁc evidence. There may be variations in the management of an individual patient based on his/her speciﬁc condition, as decided by the treating physician. There will be no indemnity for direct or indirect consequences. Kindly visit our web portal (stw.icmr.org.in) for more information. © Indian Council of Medical Research and Department of Health Research, Ministry of Health & Family Welfare, Government of India. December/ 2025 • Adequate iron and calcium & Vitamin D3 supplements • Ovaries should be preserved in most pre-menopausal women unless diseased or removal speciﬁcally indicated • While doing hysterectomy for benign gyn",
+        "status": "extracted"
+      }
+    },
+    {
+      "id": "clinicalchunk:c515e91067f101275ab43f15",
+      "label": "ClinicalChunk",
+      "name": "aecological conditions in pre-menopausal women, it is recommended to combine it with bilateral salpingectomy with a view to minimise the risk of subsequent development of ovarian malignancy Department of Health Research Ministry of Health and Family Welfare, Government of India • In appropriately selected patients where expertise and equipments are available • Pelvic organ prolapse • Non descent hysterectomy IMPORTANT PROCEDURE IN APPROPRIATELY SELECTED CASES REFERENCES",
+      "document_id": "ICMR_STW_hysterectomy_3e69c6e7",
+      "guideline_title": "Hysterectomy",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_hysterectomy_3e69c6e7",
+          "guideline_title": "Hysterectomy",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "aecological conditions in pre-menopausal women, it is recommended to combine it with bilateral salpingectomy with a view to minimise the risk of subsequent development of ovarian malignancy Department of Health Research Ministry of Health and Family Welfare, Government of India • In appropriately selected patients where expertise and equipments are available • Pelvic organ prolapse • Non descent hysterectomy IMPORTANT PROCEDURE IN APPROPRIATELY SELECTED CASES REFERENCES"
+        }
+      ],
+      "properties": {
+        "text": "aecological conditions in pre-menopausal women, it is recommended to combine it with bilateral salpingectomy with a view to minimise the risk of subsequent development of ovarian malignancy Department of Health Research Ministry of Health and Family Welfare, Government of India • In appropriately selected patients where expertise and equipments are available • Pelvic organ prolapse • Non descent hysterectomy IMPORTANT PROCEDURE IN APPROPRIATELY SELECTED CASES REFERENCES",
+        "status": "extracted"
+      }
+    },
+    {
+      "id": "treatment:asymptomatic-fibroids-greater-than-or-equal-to-14-weeks",
+      "label": "Treatment",
+      "name": "Asymptomatic fibroids greater than or equal to 14 weeks",
+      "document_id": "ICMR_STW_hysterectomy_3e69c6e7",
+      "guideline_title": "Hysterectomy",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_hysterectomy_3e69c6e7",
+          "guideline_title": "Hysterectomy",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "• Asymptomatic ﬁbroids greater than or equal to 14 weeks"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "treatment:fibroid-causing-hydroureteronephrosis",
+      "label": "Treatment",
+      "name": "Fibroid causing hydroureteronephrosis",
+      "document_id": "ICMR_STW_hysterectomy_3e69c6e7",
+      "guideline_title": "Hysterectomy",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_hysterectomy_3e69c6e7",
+          "guideline_title": "Hysterectomy",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "• Fibroid causing hydroureteronephrosis"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "treatment:rapidly-enlarging-fibroids",
+      "label": "Treatment",
+      "name": "Rapidly enlarging fibroids",
+      "document_id": "ICMR_STW_hysterectomy_3e69c6e7",
+      "guideline_title": "Hysterectomy",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_hysterectomy_3e69c6e7",
+          "guideline_title": "Hysterectomy",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "• Rapidly enlarging ﬁbroids"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "clinicalfinding:anaemia",
+      "label": "ClinicalFinding",
+      "name": "anaemia",
+      "document_id": "ICMR_STW_hysterectomy_3e69c6e7",
+      "guideline_title": "Hysterectomy",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_hysterectomy_3e69c6e7",
+          "guideline_title": "Hysterectomy",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Any fibroid causing severe anemia"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "disease:anemia",
+      "label": "Disease",
+      "name": "anemia",
+      "document_id": "ICMR_STW_hysterectomy_3e69c6e7",
+      "guideline_title": "Hysterectomy",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_hysterectomy_3e69c6e7",
+          "guideline_title": "Hysterectomy",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Any fibroid causing severe anemia"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "treatment:any-fibroid-causing-severe-anemia",
+      "label": "Treatment",
+      "name": "Any fibroid causing severe anemia",
+      "document_id": "ICMR_STW_hysterectomy_3e69c6e7",
+      "guideline_title": "Hysterectomy",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_hysterectomy_3e69c6e7",
+          "guideline_title": "Hysterectomy",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "• Any ﬁbroid causing severe anemia"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "treatment:failed-medical-treatment",
+      "label": "Treatment",
+      "name": "Failed medical treatment",
+      "document_id": "ICMR_STW_hysterectomy_3e69c6e7",
+      "guideline_title": "Hysterectomy",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_hysterectomy_3e69c6e7",
+          "guideline_title": "Hysterectomy",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "• Failed medical treatment"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "treatment:causing-hydroureteronephrosis",
+      "label": "Treatment",
+      "name": "Causing hydroureteronephrosis",
+      "document_id": "ICMR_STW_hysterectomy_3e69c6e7",
+      "guideline_title": "Hysterectomy",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_hysterectomy_3e69c6e7",
+          "guideline_title": "Hysterectomy",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "• Causing hydroureteronephrosis"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "treatment:recurrence-after-medical-conservative",
+      "label": "Treatment",
+      "name": "Recurrence after medical/conservative",
+      "document_id": "ICMR_STW_hysterectomy_3e69c6e7",
+      "guideline_title": "Hysterectomy",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_hysterectomy_3e69c6e7",
+          "guideline_title": "Hysterectomy",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "• Recurrence after medical/conservative"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "treatment:endometrial-hyperplasia-without-atypia-with-failed",
+      "label": "Treatment",
+      "name": "Endometrial hyperplasia without atypia with failed",
+      "document_id": "ICMR_STW_hysterectomy_3e69c6e7",
+      "guideline_title": "Hysterectomy",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_hysterectomy_3e69c6e7",
+          "guideline_title": "Hysterectomy",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "• Endometrial hyperplasia without atypia with failed"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "treatment:endometrial-hyperplasia-with-atypia",
+      "label": "Treatment",
+      "name": "Endometrial hyperplasia with atypia",
+      "document_id": "ICMR_STW_hysterectomy_3e69c6e7",
+      "guideline_title": "Hysterectomy",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_hysterectomy_3e69c6e7",
+          "guideline_title": "Hysterectomy",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "• Endometrial hyperplasia with atypia."
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "treatment:cin-ii-with-poor-compliance-or-cin-iii",
+      "label": "Treatment",
+      "name": "CIN II with poor compliance or CIN III",
+      "document_id": "ICMR_STW_hysterectomy_3e69c6e7",
+      "guideline_title": "Hysterectomy",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_hysterectomy_3e69c6e7",
+          "guideline_title": "Hysterectomy",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "• CIN II with poor compliance or CIN III"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "symptom:bleeding",
+      "label": "Symptom",
+      "name": "bleeding",
+      "document_id": "ICMR_STW_hysterectomy_3e69c6e7",
+      "guideline_title": "Hysterectomy",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_hysterectomy_3e69c6e7",
+          "guideline_title": "Hysterectomy",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "BLEEDING"
+        },
+        {
+          "document_id": "ICMR_STW_hysterectomy_3e69c6e7",
+          "guideline_title": "Hysterectomy",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Bleeding (primary/reactionary/secondary)"
+        },
+        {
+          "document_id": "ICMR_STW_hysterectomy_3e69c6e7",
+          "guideline_title": "Hysterectomy",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Report if there is fever, bleeding or any other symptoms"
+        },
+        {
+          "document_id": "ICMR_STW_hysterectomy_3e69c6e7",
+          "guideline_title": "Hysterectomy",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Recurrent post-menopausal bleeding (even in the absence"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "diagnostictest:complete-blood-count",
+      "label": "DiagnosticTest",
+      "name": "complete blood count",
+      "document_id": "ICMR_STW_hysterectomy_3e69c6e7",
+      "guideline_title": "Hysterectomy",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_hysterectomy_3e69c6e7",
+          "guideline_title": "Hysterectomy",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "∙ Complete Blood Count"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "diagnostictest:blood-glucose",
+      "label": "DiagnosticTest",
+      "name": "blood glucose",
+      "document_id": "ICMR_STW_hysterectomy_3e69c6e7",
+      "guideline_title": "Hysterectomy",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_hysterectomy_3e69c6e7",
+          "guideline_title": "Hysterectomy",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "∙ Fasting & Post Prandial Blood Sugar"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "diagnostictest:renal-function-test",
+      "label": "DiagnosticTest",
+      "name": "renal function test",
+      "document_id": "ICMR_STW_hysterectomy_3e69c6e7",
+      "guideline_title": "Hysterectomy",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_hysterectomy_3e69c6e7",
+          "guideline_title": "Hysterectomy",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "∙ Renal Function Test"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "diagnostictest:liver-function-test",
+      "label": "DiagnosticTest",
+      "name": "liver function test",
+      "document_id": "ICMR_STW_hysterectomy_3e69c6e7",
+      "guideline_title": "Hysterectomy",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_hysterectomy_3e69c6e7",
+          "guideline_title": "Hysterectomy",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "∙ Liver Function Test"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "diagnostictest:urinalysis",
+      "label": "DiagnosticTest",
+      "name": "urinalysis",
+      "document_id": "ICMR_STW_hysterectomy_3e69c6e7",
+      "guideline_title": "Hysterectomy",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_hysterectomy_3e69c6e7",
+          "guideline_title": "Hysterectomy",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "∙ Urine Routine & Microscopy"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "diagnostictest:electrocardiogram",
+      "label": "DiagnosticTest",
+      "name": "electrocardiogram",
+      "document_id": "ICMR_STW_hysterectomy_3e69c6e7",
+      "guideline_title": "Hysterectomy",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_hysterectomy_3e69c6e7",
+          "guideline_title": "Hysterectomy",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "∙ Electrocardiogram"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "symptom:fever",
+      "label": "Symptom",
+      "name": "fever",
+      "document_id": "ICMR_STW_hysterectomy_3e69c6e7",
+      "guideline_title": "Hysterectomy",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_hysterectomy_3e69c6e7",
+          "guideline_title": "Hysterectomy",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Fever"
+        },
+        {
+          "document_id": "ICMR_STW_hysterectomy_3e69c6e7",
+          "guideline_title": "Hysterectomy",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Report if there is fever, bleeding or any other symptoms"
+        }
+      ],
+      "properties": {}
+    }
+  ],
+  "relationships": [
+    {
+      "id": "4e9ba1d5112c9d10db60284a65222d51b601716d1905945a83e6ddb600c6f2af",
+      "type": "PUBLISHED_BY",
+      "source_id": "guideline:hysterectomy",
+      "source_label": "Guideline",
+      "target_id": "organization:indian-council-of-medical-research",
+      "target_label": "Organization",
+      "document_id": "ICMR_STW_hysterectomy_3e69c6e7",
+      "guideline_title": "Hysterectomy",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_hysterectomy_3e69c6e7",
+        "guideline_title": "Hysterectomy",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "© Indian Council of Medical Research and Department of Health Research, Ministry of Health & Family Welfare, Government of India."
+      },
+      "source_text": "© Indian Council of Medical Research and Department of Health Research, Ministry of Health & Family Welfare, Government of India."
+    },
+    {
+      "id": "1fd9ecc840e409089e25f1ce2a4cb1d8dd35e24471c8a1576e1dc5a34bcd9826",
+      "type": "PUBLISHED_BY",
+      "source_id": "guideline:hysterectomy",
+      "source_label": "Guideline",
+      "target_id": "organization:department-of-health-research",
+      "target_label": "Organization",
+      "document_id": "ICMR_STW_hysterectomy_3e69c6e7",
+      "guideline_title": "Hysterectomy",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_hysterectomy_3e69c6e7",
+        "guideline_title": "Hysterectomy",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "© Indian Council of Medical Research and Department of Health Research, Ministry of Health & Family Welfare, Government of India."
+      },
+      "source_text": "© Indian Council of Medical Research and Department of Health Research, Ministry of Health & Family Welfare, Government of India."
+    },
+    {
+      "id": "856416afc2c3b8b3df749beb969d6dd83f0a38c6b0ba391bf5162966d37a9aad",
+      "type": "PART_OF_GUIDELINE",
+      "source_id": "workflow:for",
+      "source_label": "Workflow",
+      "target_id": "guideline:hysterectomy",
+      "target_label": "Guideline",
+      "document_id": "ICMR_STW_hysterectomy_3e69c6e7",
+      "guideline_title": "Hysterectomy",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_hysterectomy_3e69c6e7",
+        "guideline_title": "Hysterectomy",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "for"
+      },
+      "source_text": "for"
+    },
+    {
+      "id": "302073e0f7049060e2511e2411c48c2d5b1df36b9d11c66766dadfc08dd41871",
+      "type": "MENTIONS",
+      "source_id": "workflow:for",
+      "source_label": "Workflow",
+      "target_id": "disease:for",
+      "target_label": "Disease",
+      "document_id": "ICMR_STW_hysterectomy_3e69c6e7",
+      "guideline_title": "Hysterectomy",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_hysterectomy_3e69c6e7",
+        "guideline_title": "Hysterectomy",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "for"
+      },
+      "source_text": "for"
+    },
+    {
+      "id": "c13fc4bd4d61b80ab2f0df8f84ead0530007acfe317b94df77e2b8edcf22e87d",
+      "type": "HAS_SECTION",
+      "source_id": "workflow:for",
+      "source_label": "Workflow",
+      "target_id": "section:for-management",
+      "target_label": "Section",
+      "document_id": "ICMR_STW_hysterectomy_3e69c6e7",
+      "guideline_title": "Hysterectomy",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_hysterectomy_3e69c6e7",
+        "guideline_title": "Hysterectomy",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "management"
+      },
+      "source_text": "management"
+    },
+    {
+      "id": "a9f59fc0765e043bd8ef936350fd00bd1ad524eaa889d1c7ae1a2d21c7d53ada",
+      "type": "HAS_SECTION",
+      "source_id": "workflow:for",
+      "source_label": "Workflow",
+      "target_id": "section:for-follow-up",
+      "target_label": "Section",
+      "document_id": "ICMR_STW_hysterectomy_3e69c6e7",
+      "guideline_title": "Hysterectomy",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_hysterectomy_3e69c6e7",
+        "guideline_title": "Hysterectomy",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "FOLLOW UP"
+      },
+      "source_text": "FOLLOW UP"
+    },
+    {
+      "id": "0b58b89e2784e22ec49b761eb816dd6b0afd4283d78652c6ab323a28bc51b5db",
+      "type": "HAS_CHUNK",
+      "source_id": "workflow:for",
+      "source_label": "Workflow",
+      "target_id": "clinicalchunk:995060ece95b7f433bc908f2",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_hysterectomy_3e69c6e7",
+      "guideline_title": "Hysterectomy",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_hysterectomy_3e69c6e7",
+        "guideline_title": "Hysterectomy",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "HYSTERECTOMY TO BE CONSIDERED ONLY WHEN CHILD BEARING IS COMPLETED AND IT WILL IMPROVE QUALITY OF LIFE OF WOMAN • Symptomatic ﬁbroids especially if not responding to medical management • Asymptomatic ﬁbroids greater than or equal to 14 weeks uterine size • Fibroid causing hydroureteronephrosis • Rapidly enlarging ﬁbroids • Any ﬁbroid causing severe anemia Failed medical treatment • Failed medical treatment • Causing hydroureteronephrosis • Recurrence after medical/conservative surgical managemen"
+      },
+      "source_text": "HYSTERECTOMY TO BE CONSIDERED ONLY WHEN CHILD BEARING IS COMPLETED AND IT WILL IMPROVE QUALITY OF LIFE OF WOMAN • Symptomatic ﬁbroids especially if not responding to medical management • Asymptomatic ﬁbroids greater than or equal to 14 weeks uterine size • Fibroid causing hydroureteronephrosis • Rapidly enlarging ﬁbroids • Any ﬁbroid causing severe anemia Failed medical treatment • Failed medical treatment • Causing hydroureteronephrosis • Recurrence after medical/conservative surgical managemen"
+    },
+    {
+      "id": "77ea8bb76b2b917b9691eeda8167fcd0b0ead7684401f885481380bbe2dc7346",
+      "type": "HAS_CHUNK",
+      "source_id": "section:for-management",
+      "source_label": "Section",
+      "target_id": "clinicalchunk:995060ece95b7f433bc908f2",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_hysterectomy_3e69c6e7",
+      "guideline_title": "Hysterectomy",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_hysterectomy_3e69c6e7",
+        "guideline_title": "Hysterectomy",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "HYSTERECTOMY TO BE CONSIDERED ONLY WHEN CHILD BEARING IS COMPLETED AND IT WILL IMPROVE QUALITY OF LIFE OF WOMAN • Symptomatic ﬁbroids especially if not responding to medical management • Asymptomatic ﬁbroids greater than or equal to 14 weeks uterine size • Fibroid causing hydroureteronephrosis • Rapidly enlarging ﬁbroids • Any ﬁbroid causing severe anemia Failed medical treatment • Failed medical treatment • Causing hydroureteronephrosis • Recurrence after medical/conservative surgical managemen"
+      },
+      "source_text": "HYSTERECTOMY TO BE CONSIDERED ONLY WHEN CHILD BEARING IS COMPLETED AND IT WILL IMPROVE QUALITY OF LIFE OF WOMAN • Symptomatic ﬁbroids especially if not responding to medical management • Asymptomatic ﬁbroids greater than or equal to 14 weeks uterine size • Fibroid causing hydroureteronephrosis • Rapidly enlarging ﬁbroids • Any ﬁbroid causing severe anemia Failed medical treatment • Failed medical treatment • Causing hydroureteronephrosis • Recurrence after medical/conservative surgical managemen"
+    },
+    {
+      "id": "ccf5a494b99f5701df92b1139e8f632d5d9ff9abbcd8a5f4ee1fe23bf23f5ff5",
+      "type": "HAS_CHUNK",
+      "source_id": "section:for-management",
+      "source_label": "Section",
+      "target_id": "clinicalchunk:b71205deac5bb6f75c3e3a47",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_hysterectomy_3e69c6e7",
+      "guideline_title": "Hysterectomy",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_hysterectomy_3e69c6e7",
+        "guideline_title": "Hysterectomy",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "orkﬂow (STW) for HYSTERECTOMY FOR BENIGN GYNAECOLOGICAL CONDITIONS HEAVY MENSTRUAL BLEEDING ROUTES OF HYSTERECTOMY • ABDOMINAL • VAGINAL • LAPAROSCOPIC Simple ovarian cysts less than 5 cm in size and without other signiﬁcant/ suspicious features should be kept on observation and reviewed after 6 months 1,2 INDICATIONS : ∙ Need for hysterectomy ∙ Alternative treatment options ∙ Risks and beneﬁts ∙ Potential complications of the procedure ∙ Removal/ conservation of ovaries & tubes ∙ Route of hyste"
+      },
+      "source_text": "orkﬂow (STW) for HYSTERECTOMY FOR BENIGN GYNAECOLOGICAL CONDITIONS HEAVY MENSTRUAL BLEEDING ROUTES OF HYSTERECTOMY • ABDOMINAL • VAGINAL • LAPAROSCOPIC Simple ovarian cysts less than 5 cm in size and without other signiﬁcant/ suspicious features should be kept on observation and reviewed after 6 months 1,2 INDICATIONS : ∙ Need for hysterectomy ∙ Alternative treatment options ∙ Risks and beneﬁts ∙ Potential complications of the procedure ∙ Removal/ conservation of ovaries & tubes ∙ Route of hyste"
+    },
+    {
+      "id": "06b7be27433dffbbc9f70fbd3a47a5eda5903a04bddf1a8da1b282f30f39edf6",
+      "type": "HAS_CHUNK",
+      "source_id": "section:for-management",
+      "source_label": "Section",
+      "target_id": "clinicalchunk:0de6160c29afbaf098267ede",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_hysterectomy_3e69c6e7",
+      "guideline_title": "Hysterectomy",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_hysterectomy_3e69c6e7",
+        "guideline_title": "Hysterectomy",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "TOMY SHOULD NOT BE DONE FOR White discharge per vaginum Cervicitis COMPLICATIONS TO BE EXPLAINED • Risk of Infection • Bleeding (primary/reactionary/secondary) • Injury to bladder/bowel/ ureter • Pain • Fever • Hernia (rare and late complication) Non speciﬁc abdominal or pelvic pain Minor degree of utero vaginal prolapse Fibroids which are small (less than 5 cm) or Asymptomatic (less than12 weeks size uterus) Simple ovarian cyst less than or equal to 5 cm FOLLOW UP • Discharge summary with opera"
+      },
+      "source_text": "TOMY SHOULD NOT BE DONE FOR White discharge per vaginum Cervicitis COMPLICATIONS TO BE EXPLAINED • Risk of Infection • Bleeding (primary/reactionary/secondary) • Injury to bladder/bowel/ ureter • Pain • Fever • Hernia (rare and late complication) Non speciﬁc abdominal or pelvic pain Minor degree of utero vaginal prolapse Fibroids which are small (less than 5 cm) or Asymptomatic (less than12 weeks size uterus) Simple ovarian cyst less than or equal to 5 cm FOLLOW UP • Discharge summary with opera"
+    },
+    {
+      "id": "fc5575fa34d22c5ea5dbf9a6470baa5d5154596fa0d35b5abbd225979080581c",
+      "type": "HAS_CHUNK",
+      "source_id": "section:for-follow-up",
+      "source_label": "Section",
+      "target_id": "clinicalchunk:0de6160c29afbaf098267ede",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_hysterectomy_3e69c6e7",
+      "guideline_title": "Hysterectomy",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_hysterectomy_3e69c6e7",
+        "guideline_title": "Hysterectomy",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "TOMY SHOULD NOT BE DONE FOR White discharge per vaginum Cervicitis COMPLICATIONS TO BE EXPLAINED • Risk of Infection • Bleeding (primary/reactionary/secondary) • Injury to bladder/bowel/ ureter • Pain • Fever • Hernia (rare and late complication) Non speciﬁc abdominal or pelvic pain Minor degree of utero vaginal prolapse Fibroids which are small (less than 5 cm) or Asymptomatic (less than12 weeks size uterus) Simple ovarian cyst less than or equal to 5 cm FOLLOW UP • Discharge summary with opera"
+      },
+      "source_text": "TOMY SHOULD NOT BE DONE FOR White discharge per vaginum Cervicitis COMPLICATIONS TO BE EXPLAINED • Risk of Infection • Bleeding (primary/reactionary/secondary) • Injury to bladder/bowel/ ureter • Pain • Fever • Hernia (rare and late complication) Non speciﬁc abdominal or pelvic pain Minor degree of utero vaginal prolapse Fibroids which are small (less than 5 cm) or Asymptomatic (less than12 weeks size uterus) Simple ovarian cyst less than or equal to 5 cm FOLLOW UP • Discharge summary with opera"
+    },
+    {
+      "id": "b37e81dc9eec19cc0b75b3d61a62a1f9894c91033a6382995bbfb385837aec47",
+      "type": "HAS_CHUNK",
+      "source_id": "section:for-follow-up",
+      "source_label": "Section",
+      "target_id": "clinicalchunk:60427059261a9c07d00643e5",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_hysterectomy_3e69c6e7",
+      "guideline_title": "Hysterectomy",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_hysterectomy_3e69c6e7",
+        "guideline_title": "Hysterectomy",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "n in the absence of malignancy) This STW has been prepared by national experts of India with feasibility considerations for various levels of healthcare system in the country. These broad guidelines are advisory, and are based on expert opinions and available scientiﬁc evidence. There may be variations in the management of an individual patient based on his/her speciﬁc condition, as decided by the treating physician. There will be no indemnity for direct or indirect consequences. Kindly visit ou"
+      },
+      "source_text": "n in the absence of malignancy) This STW has been prepared by national experts of India with feasibility considerations for various levels of healthcare system in the country. These broad guidelines are advisory, and are based on expert opinions and available scientiﬁc evidence. There may be variations in the management of an individual patient based on his/her speciﬁc condition, as decided by the treating physician. There will be no indemnity for direct or indirect consequences. Kindly visit ou"
+    },
+    {
+      "id": "6cd4dc0cc145ebebcb24355057a0decb80c574651dde2c289d9a6ef9dd635dfe",
+      "type": "HAS_CHUNK",
+      "source_id": "section:for-follow-up",
+      "source_label": "Section",
+      "target_id": "clinicalchunk:c515e91067f101275ab43f15",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_hysterectomy_3e69c6e7",
+      "guideline_title": "Hysterectomy",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_hysterectomy_3e69c6e7",
+        "guideline_title": "Hysterectomy",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "aecological conditions in pre-menopausal women, it is recommended to combine it with bilateral salpingectomy with a view to minimise the risk of subsequent development of ovarian malignancy Department of Health Research Ministry of Health and Family Welfare, Government of India • In appropriately selected patients where expertise and equipments are available • Pelvic organ prolapse • Non descent hysterectomy IMPORTANT PROCEDURE IN APPROPRIATELY SELECTED CASES REFERENCES"
+      },
+      "source_text": "aecological conditions in pre-menopausal women, it is recommended to combine it with bilateral salpingectomy with a view to minimise the risk of subsequent development of ovarian malignancy Department of Health Research Ministry of Health and Family Welfare, Government of India • In appropriately selected patients where expertise and equipments are available • Pelvic organ prolapse • Non descent hysterectomy IMPORTANT PROCEDURE IN APPROPRIATELY SELECTED CASES REFERENCES"
+    },
+    {
+      "id": "aa5e93b82b10ef6299c32a77eb36061b999c4d8b7a1f92e92efb013508fc8922",
+      "type": "SUPPORTED_BY",
+      "source_id": "treatment:asymptomatic-fibroids-greater-than-or-equal-to-14-weeks",
+      "source_label": "Treatment",
+      "target_id": "clinicalchunk:995060ece95b7f433bc908f2",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_hysterectomy_3e69c6e7",
+      "guideline_title": "Hysterectomy",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_hysterectomy_3e69c6e7",
+        "guideline_title": "Hysterectomy",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Asymptomatic ﬁbroids greater than or equal to 14 weeks"
+      },
+      "source_text": "• Asymptomatic ﬁbroids greater than or equal to 14 weeks"
+    },
+    {
+      "id": "c2cc918485662ba199f0f333d461937fa04835f9f90f4c2e48f94ce1ef5e4f91",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:995060ece95b7f433bc908f2",
+      "source_label": "ClinicalChunk",
+      "target_id": "treatment:asymptomatic-fibroids-greater-than-or-equal-to-14-weeks",
+      "target_label": "Treatment",
+      "document_id": "ICMR_STW_hysterectomy_3e69c6e7",
+      "guideline_title": "Hysterectomy",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_hysterectomy_3e69c6e7",
+        "guideline_title": "Hysterectomy",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Asymptomatic ﬁbroids greater than or equal to 14 weeks"
+      },
+      "source_text": "• Asymptomatic ﬁbroids greater than or equal to 14 weeks"
+    },
+    {
+      "id": "f74ef9437d372da0c9aac07adbed40d11575d5a7df3e6951b5082e89221e81ad",
+      "type": "TREATED_WITH",
+      "source_id": "disease:for",
+      "source_label": "Disease",
+      "target_id": "treatment:asymptomatic-fibroids-greater-than-or-equal-to-14-weeks",
+      "target_label": "Treatment",
+      "document_id": "ICMR_STW_hysterectomy_3e69c6e7",
+      "guideline_title": "Hysterectomy",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_hysterectomy_3e69c6e7",
+        "guideline_title": "Hysterectomy",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Asymptomatic ﬁbroids greater than or equal to 14 weeks"
+      },
+      "source_text": "• Asymptomatic ﬁbroids greater than or equal to 14 weeks"
+    },
+    {
+      "id": "bdea09100ff8c5c14bcbcacbab739b3c0df514fc31db0f79ed890007be0f78e7",
+      "type": "SUPPORTED_BY",
+      "source_id": "treatment:fibroid-causing-hydroureteronephrosis",
+      "source_label": "Treatment",
+      "target_id": "clinicalchunk:995060ece95b7f433bc908f2",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_hysterectomy_3e69c6e7",
+      "guideline_title": "Hysterectomy",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_hysterectomy_3e69c6e7",
+        "guideline_title": "Hysterectomy",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Fibroid causing hydroureteronephrosis"
+      },
+      "source_text": "• Fibroid causing hydroureteronephrosis"
+    },
+    {
+      "id": "0c8792458e0211982f8a476fa17ee08cc5bd4a965462066ddeb26f116558f386",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:995060ece95b7f433bc908f2",
+      "source_label": "ClinicalChunk",
+      "target_id": "treatment:fibroid-causing-hydroureteronephrosis",
+      "target_label": "Treatment",
+      "document_id": "ICMR_STW_hysterectomy_3e69c6e7",
+      "guideline_title": "Hysterectomy",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_hysterectomy_3e69c6e7",
+        "guideline_title": "Hysterectomy",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Fibroid causing hydroureteronephrosis"
+      },
+      "source_text": "• Fibroid causing hydroureteronephrosis"
+    },
+    {
+      "id": "93625ebcb00ad3280940db1c6e6eef35aea7d0bb6241e89bded63afc9d7a05b1",
+      "type": "TREATED_WITH",
+      "source_id": "disease:for",
+      "source_label": "Disease",
+      "target_id": "treatment:fibroid-causing-hydroureteronephrosis",
+      "target_label": "Treatment",
+      "document_id": "ICMR_STW_hysterectomy_3e69c6e7",
+      "guideline_title": "Hysterectomy",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_hysterectomy_3e69c6e7",
+        "guideline_title": "Hysterectomy",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Fibroid causing hydroureteronephrosis"
+      },
+      "source_text": "• Fibroid causing hydroureteronephrosis"
+    },
+    {
+      "id": "ad17d19b6203ffdeffb343c3199b91244dade6aeac522b92735884d1109a6f4f",
+      "type": "SUPPORTED_BY",
+      "source_id": "treatment:rapidly-enlarging-fibroids",
+      "source_label": "Treatment",
+      "target_id": "clinicalchunk:995060ece95b7f433bc908f2",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_hysterectomy_3e69c6e7",
+      "guideline_title": "Hysterectomy",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_hysterectomy_3e69c6e7",
+        "guideline_title": "Hysterectomy",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Rapidly enlarging ﬁbroids"
+      },
+      "source_text": "• Rapidly enlarging ﬁbroids"
+    },
+    {
+      "id": "eb1388a64823285d093c6bcdb3e43b802d97d7e9f5a1f80b81cb910d0ef18a2e",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:995060ece95b7f433bc908f2",
+      "source_label": "ClinicalChunk",
+      "target_id": "treatment:rapidly-enlarging-fibroids",
+      "target_label": "Treatment",
+      "document_id": "ICMR_STW_hysterectomy_3e69c6e7",
+      "guideline_title": "Hysterectomy",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_hysterectomy_3e69c6e7",
+        "guideline_title": "Hysterectomy",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Rapidly enlarging ﬁbroids"
+      },
+      "source_text": "• Rapidly enlarging ﬁbroids"
+    },
+    {
+      "id": "da89446c1bebc1defe66d9a7a2be7d7cc08a4104443e34d3baf0a4f77d3a8ed0",
+      "type": "TREATED_WITH",
+      "source_id": "disease:for",
+      "source_label": "Disease",
+      "target_id": "treatment:rapidly-enlarging-fibroids",
+      "target_label": "Treatment",
+      "document_id": "ICMR_STW_hysterectomy_3e69c6e7",
+      "guideline_title": "Hysterectomy",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_hysterectomy_3e69c6e7",
+        "guideline_title": "Hysterectomy",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Rapidly enlarging ﬁbroids"
+      },
+      "source_text": "• Rapidly enlarging ﬁbroids"
+    },
+    {
+      "id": "867d250dabf8bc5917da19f58f7cc47946a31e44a2c89b65a45afa49ebcd3e1d",
+      "type": "SUPPORTED_BY",
+      "source_id": "clinicalfinding:anaemia",
+      "source_label": "ClinicalFinding",
+      "target_id": "clinicalchunk:995060ece95b7f433bc908f2",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_hysterectomy_3e69c6e7",
+      "guideline_title": "Hysterectomy",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_hysterectomy_3e69c6e7",
+        "guideline_title": "Hysterectomy",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Any fibroid causing severe anemia"
+      },
+      "source_text": "Any fibroid causing severe anemia"
+    },
+    {
+      "id": "425f986dfa10657887e290ba4c256eacd6e561de830798176bc11e40ce368fd9",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:995060ece95b7f433bc908f2",
+      "source_label": "ClinicalChunk",
+      "target_id": "clinicalfinding:anaemia",
+      "target_label": "ClinicalFinding",
+      "document_id": "ICMR_STW_hysterectomy_3e69c6e7",
+      "guideline_title": "Hysterectomy",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_hysterectomy_3e69c6e7",
+        "guideline_title": "Hysterectomy",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Any fibroid causing severe anemia"
+      },
+      "source_text": "Any fibroid causing severe anemia"
+    },
+    {
+      "id": "4dd56d216efcda7a31367f900236c28697ccf05d5c15a271b104d23a92185565",
+      "type": "HAS_FINDING",
+      "source_id": "disease:for",
+      "source_label": "Disease",
+      "target_id": "clinicalfinding:anaemia",
+      "target_label": "ClinicalFinding",
+      "document_id": "ICMR_STW_hysterectomy_3e69c6e7",
+      "guideline_title": "Hysterectomy",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_hysterectomy_3e69c6e7",
+        "guideline_title": "Hysterectomy",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Any fibroid causing severe anemia"
+      },
+      "source_text": "Any fibroid causing severe anemia"
+    },
+    {
+      "id": "ee2874c582e64745d6d76b1dcd73cba79a1de10bedf3e713deab72fcd4a72897",
+      "type": "SUPPORTED_BY",
+      "source_id": "disease:anemia",
+      "source_label": "Disease",
+      "target_id": "clinicalchunk:995060ece95b7f433bc908f2",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_hysterectomy_3e69c6e7",
+      "guideline_title": "Hysterectomy",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_hysterectomy_3e69c6e7",
+        "guideline_title": "Hysterectomy",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Any fibroid causing severe anemia"
+      },
+      "source_text": "Any fibroid causing severe anemia"
+    },
+    {
+      "id": "ff9580ac7c189acbcac4aad039b13ff0151e1ae676bd4872c74bee5b552a2524",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:995060ece95b7f433bc908f2",
+      "source_label": "ClinicalChunk",
+      "target_id": "disease:anemia",
+      "target_label": "Disease",
+      "document_id": "ICMR_STW_hysterectomy_3e69c6e7",
+      "guideline_title": "Hysterectomy",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_hysterectomy_3e69c6e7",
+        "guideline_title": "Hysterectomy",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Any fibroid causing severe anemia"
+      },
+      "source_text": "Any fibroid causing severe anemia"
+    },
+    {
+      "id": "b115ff92d2e60bbe38f45539668355ebac54ff77d7676938f0220391e4f1ed45",
+      "type": "SUPPORTED_BY",
+      "source_id": "treatment:any-fibroid-causing-severe-anemia",
+      "source_label": "Treatment",
+      "target_id": "clinicalchunk:995060ece95b7f433bc908f2",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_hysterectomy_3e69c6e7",
+      "guideline_title": "Hysterectomy",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_hysterectomy_3e69c6e7",
+        "guideline_title": "Hysterectomy",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Any ﬁbroid causing severe anemia"
+      },
+      "source_text": "• Any ﬁbroid causing severe anemia"
+    },
+    {
+      "id": "d3f3aa4f67fc3102e1752e5cc2e8ebe58abb450483eb8d7722175e1efb9c2725",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:995060ece95b7f433bc908f2",
+      "source_label": "ClinicalChunk",
+      "target_id": "treatment:any-fibroid-causing-severe-anemia",
+      "target_label": "Treatment",
+      "document_id": "ICMR_STW_hysterectomy_3e69c6e7",
+      "guideline_title": "Hysterectomy",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_hysterectomy_3e69c6e7",
+        "guideline_title": "Hysterectomy",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Any ﬁbroid causing severe anemia"
+      },
+      "source_text": "• Any ﬁbroid causing severe anemia"
+    },
+    {
+      "id": "072b52fac8523ef3c51fa773db5647016db98479b6d8643e258f3f20bd55249b",
+      "type": "TREATED_WITH",
+      "source_id": "disease:for",
+      "source_label": "Disease",
+      "target_id": "treatment:any-fibroid-causing-severe-anemia",
+      "target_label": "Treatment",
+      "document_id": "ICMR_STW_hysterectomy_3e69c6e7",
+      "guideline_title": "Hysterectomy",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_hysterectomy_3e69c6e7",
+        "guideline_title": "Hysterectomy",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Any ﬁbroid causing severe anemia"
+      },
+      "source_text": "• Any ﬁbroid causing severe anemia"
+    },
+    {
+      "id": "43de4fc7ee1bfe6b42bf52df47c13b8fd1a7e77972135a8e7f2dbb228ea5551f",
+      "type": "SUPPORTED_BY",
+      "source_id": "treatment:failed-medical-treatment",
+      "source_label": "Treatment",
+      "target_id": "clinicalchunk:995060ece95b7f433bc908f2",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_hysterectomy_3e69c6e7",
+      "guideline_title": "Hysterectomy",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_hysterectomy_3e69c6e7",
+        "guideline_title": "Hysterectomy",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Failed medical treatment"
+      },
+      "source_text": "• Failed medical treatment"
+    },
+    {
+      "id": "a244657fa9159a63211bf89970914f4fc25b33c214f912c660a8aadf6007eb16",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:995060ece95b7f433bc908f2",
+      "source_label": "ClinicalChunk",
+      "target_id": "treatment:failed-medical-treatment",
+      "target_label": "Treatment",
+      "document_id": "ICMR_STW_hysterectomy_3e69c6e7",
+      "guideline_title": "Hysterectomy",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_hysterectomy_3e69c6e7",
+        "guideline_title": "Hysterectomy",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Failed medical treatment"
+      },
+      "source_text": "• Failed medical treatment"
+    },
+    {
+      "id": "0664840f063e52d61fafd5c8bb86d55add5191a864dc3d88517dee71d178b54b",
+      "type": "TREATED_WITH",
+      "source_id": "disease:for",
+      "source_label": "Disease",
+      "target_id": "treatment:failed-medical-treatment",
+      "target_label": "Treatment",
+      "document_id": "ICMR_STW_hysterectomy_3e69c6e7",
+      "guideline_title": "Hysterectomy",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_hysterectomy_3e69c6e7",
+        "guideline_title": "Hysterectomy",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Failed medical treatment"
+      },
+      "source_text": "• Failed medical treatment"
+    },
+    {
+      "id": "1057d2f1042817ecd9a9712f3fb20bb0597941de92aa4f53b5d4253f14705646",
+      "type": "SUPPORTED_BY",
+      "source_id": "treatment:causing-hydroureteronephrosis",
+      "source_label": "Treatment",
+      "target_id": "clinicalchunk:995060ece95b7f433bc908f2",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_hysterectomy_3e69c6e7",
+      "guideline_title": "Hysterectomy",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_hysterectomy_3e69c6e7",
+        "guideline_title": "Hysterectomy",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Causing hydroureteronephrosis"
+      },
+      "source_text": "• Causing hydroureteronephrosis"
+    },
+    {
+      "id": "48cd7b28810f5d5e0c78295323ada0ff79af2e309309f2ec7c3fbd74f7fe5dab",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:995060ece95b7f433bc908f2",
+      "source_label": "ClinicalChunk",
+      "target_id": "treatment:causing-hydroureteronephrosis",
+      "target_label": "Treatment",
+      "document_id": "ICMR_STW_hysterectomy_3e69c6e7",
+      "guideline_title": "Hysterectomy",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_hysterectomy_3e69c6e7",
+        "guideline_title": "Hysterectomy",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Causing hydroureteronephrosis"
+      },
+      "source_text": "• Causing hydroureteronephrosis"
+    },
+    {
+      "id": "c1dcf428b349dbb64fabcbf8025af8704e4f1b674c95cc41d608a2f33660e2a5",
+      "type": "TREATED_WITH",
+      "source_id": "disease:for",
+      "source_label": "Disease",
+      "target_id": "treatment:causing-hydroureteronephrosis",
+      "target_label": "Treatment",
+      "document_id": "ICMR_STW_hysterectomy_3e69c6e7",
+      "guideline_title": "Hysterectomy",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_hysterectomy_3e69c6e7",
+        "guideline_title": "Hysterectomy",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Causing hydroureteronephrosis"
+      },
+      "source_text": "• Causing hydroureteronephrosis"
+    },
+    {
+      "id": "1f4cde8e5a2c798960d1a77a278bc262d7c498fa865f0d499ed9d375e808cfb1",
+      "type": "SUPPORTED_BY",
+      "source_id": "treatment:recurrence-after-medical-conservative",
+      "source_label": "Treatment",
+      "target_id": "clinicalchunk:995060ece95b7f433bc908f2",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_hysterectomy_3e69c6e7",
+      "guideline_title": "Hysterectomy",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_hysterectomy_3e69c6e7",
+        "guideline_title": "Hysterectomy",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Recurrence after medical/conservative"
+      },
+      "source_text": "• Recurrence after medical/conservative"
+    },
+    {
+      "id": "fbc0b45cbe23c39afc51c1aaf2a697e1bc9aa79724a976a4759f0ca952b7b86a",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:995060ece95b7f433bc908f2",
+      "source_label": "ClinicalChunk",
+      "target_id": "treatment:recurrence-after-medical-conservative",
+      "target_label": "Treatment",
+      "document_id": "ICMR_STW_hysterectomy_3e69c6e7",
+      "guideline_title": "Hysterectomy",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_hysterectomy_3e69c6e7",
+        "guideline_title": "Hysterectomy",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Recurrence after medical/conservative"
+      },
+      "source_text": "• Recurrence after medical/conservative"
+    },
+    {
+      "id": "ff81262512e15d631ce4c2a8615e1247b1203f146e1ba4f3bd37fa48cfbc737a",
+      "type": "TREATED_WITH",
+      "source_id": "disease:for",
+      "source_label": "Disease",
+      "target_id": "treatment:recurrence-after-medical-conservative",
+      "target_label": "Treatment",
+      "document_id": "ICMR_STW_hysterectomy_3e69c6e7",
+      "guideline_title": "Hysterectomy",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_hysterectomy_3e69c6e7",
+        "guideline_title": "Hysterectomy",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Recurrence after medical/conservative"
+      },
+      "source_text": "• Recurrence after medical/conservative"
+    },
+    {
+      "id": "dbca486490b748b5bed403bc0c48d62c24b5e4952cec004d3e1f33166cb0d6ba",
+      "type": "SUPPORTED_BY",
+      "source_id": "treatment:endometrial-hyperplasia-without-atypia-with-failed",
+      "source_label": "Treatment",
+      "target_id": "clinicalchunk:995060ece95b7f433bc908f2",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_hysterectomy_3e69c6e7",
+      "guideline_title": "Hysterectomy",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_hysterectomy_3e69c6e7",
+        "guideline_title": "Hysterectomy",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Endometrial hyperplasia without atypia with failed"
+      },
+      "source_text": "• Endometrial hyperplasia without atypia with failed"
+    },
+    {
+      "id": "91bfa8c5d9619ea4e9cc86f4c51ff8d2deeb4d70763eacba67e740bcd6a3729f",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:995060ece95b7f433bc908f2",
+      "source_label": "ClinicalChunk",
+      "target_id": "treatment:endometrial-hyperplasia-without-atypia-with-failed",
+      "target_label": "Treatment",
+      "document_id": "ICMR_STW_hysterectomy_3e69c6e7",
+      "guideline_title": "Hysterectomy",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_hysterectomy_3e69c6e7",
+        "guideline_title": "Hysterectomy",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Endometrial hyperplasia without atypia with failed"
+      },
+      "source_text": "• Endometrial hyperplasia without atypia with failed"
+    },
+    {
+      "id": "dfd9d3cace9bb3ebd69b69f3e650b8049d0194a537686ba8452b81fbf2f63eb3",
+      "type": "TREATED_WITH",
+      "source_id": "disease:for",
+      "source_label": "Disease",
+      "target_id": "treatment:endometrial-hyperplasia-without-atypia-with-failed",
+      "target_label": "Treatment",
+      "document_id": "ICMR_STW_hysterectomy_3e69c6e7",
+      "guideline_title": "Hysterectomy",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_hysterectomy_3e69c6e7",
+        "guideline_title": "Hysterectomy",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Endometrial hyperplasia without atypia with failed"
+      },
+      "source_text": "• Endometrial hyperplasia without atypia with failed"
+    },
+    {
+      "id": "14afbd444b37cae6d2049f68d44372ef600b3de79edc7e654ad967d813f76d4a",
+      "type": "SUPPORTED_BY",
+      "source_id": "treatment:endometrial-hyperplasia-with-atypia",
+      "source_label": "Treatment",
+      "target_id": "clinicalchunk:995060ece95b7f433bc908f2",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_hysterectomy_3e69c6e7",
+      "guideline_title": "Hysterectomy",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_hysterectomy_3e69c6e7",
+        "guideline_title": "Hysterectomy",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Endometrial hyperplasia with atypia."
+      },
+      "source_text": "• Endometrial hyperplasia with atypia."
+    },
+    {
+      "id": "872c683a13a9b274d8b0a67af64e1ae386f2cdab556ebd3458f267ad80d4ba50",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:995060ece95b7f433bc908f2",
+      "source_label": "ClinicalChunk",
+      "target_id": "treatment:endometrial-hyperplasia-with-atypia",
+      "target_label": "Treatment",
+      "document_id": "ICMR_STW_hysterectomy_3e69c6e7",
+      "guideline_title": "Hysterectomy",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_hysterectomy_3e69c6e7",
+        "guideline_title": "Hysterectomy",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Endometrial hyperplasia with atypia."
+      },
+      "source_text": "• Endometrial hyperplasia with atypia."
+    },
+    {
+      "id": "ca800ac8332a0103ce72281c9944cecc35edf3828c3faaeb15104a81de31f4f5",
+      "type": "TREATED_WITH",
+      "source_id": "disease:for",
+      "source_label": "Disease",
+      "target_id": "treatment:endometrial-hyperplasia-with-atypia",
+      "target_label": "Treatment",
+      "document_id": "ICMR_STW_hysterectomy_3e69c6e7",
+      "guideline_title": "Hysterectomy",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_hysterectomy_3e69c6e7",
+        "guideline_title": "Hysterectomy",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Endometrial hyperplasia with atypia."
+      },
+      "source_text": "• Endometrial hyperplasia with atypia."
+    },
+    {
+      "id": "8ab2c1e7c7bcd0161d7c74455102133e5d9f62e048ceb14653e2d24dd4f372e4",
+      "type": "SUPPORTED_BY",
+      "source_id": "treatment:cin-ii-with-poor-compliance-or-cin-iii",
+      "source_label": "Treatment",
+      "target_id": "clinicalchunk:995060ece95b7f433bc908f2",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_hysterectomy_3e69c6e7",
+      "guideline_title": "Hysterectomy",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_hysterectomy_3e69c6e7",
+        "guideline_title": "Hysterectomy",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• CIN II with poor compliance or CIN III"
+      },
+      "source_text": "• CIN II with poor compliance or CIN III"
+    },
+    {
+      "id": "3e46235be1ba7bc6c8a52e5e8be3b0fc0cc544aa32990543d8646ac9db44cdf2",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:995060ece95b7f433bc908f2",
+      "source_label": "ClinicalChunk",
+      "target_id": "treatment:cin-ii-with-poor-compliance-or-cin-iii",
+      "target_label": "Treatment",
+      "document_id": "ICMR_STW_hysterectomy_3e69c6e7",
+      "guideline_title": "Hysterectomy",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_hysterectomy_3e69c6e7",
+        "guideline_title": "Hysterectomy",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• CIN II with poor compliance or CIN III"
+      },
+      "source_text": "• CIN II with poor compliance or CIN III"
+    },
+    {
+      "id": "c9a0d3da4dda0adbd412d7f6e7a8f5040d4b9ec8decadf2583a36490a6d8e08d",
+      "type": "TREATED_WITH",
+      "source_id": "disease:for",
+      "source_label": "Disease",
+      "target_id": "treatment:cin-ii-with-poor-compliance-or-cin-iii",
+      "target_label": "Treatment",
+      "document_id": "ICMR_STW_hysterectomy_3e69c6e7",
+      "guideline_title": "Hysterectomy",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_hysterectomy_3e69c6e7",
+        "guideline_title": "Hysterectomy",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• CIN II with poor compliance or CIN III"
+      },
+      "source_text": "• CIN II with poor compliance or CIN III"
+    },
+    {
+      "id": "0e60f12aaf4e0700889788d54f00a73a613df3624d9d86a4713efb96aad8bc22",
+      "type": "SUPPORTED_BY",
+      "source_id": "symptom:bleeding",
+      "source_label": "Symptom",
+      "target_id": "clinicalchunk:b71205deac5bb6f75c3e3a47",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_hysterectomy_3e69c6e7",
+      "guideline_title": "Hysterectomy",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_hysterectomy_3e69c6e7",
+        "guideline_title": "Hysterectomy",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "BLEEDING"
+      },
+      "source_text": "BLEEDING"
+    },
+    {
+      "id": "b23d0b074121532805f00a97c66ae8e21d7a9194fef73918d6c3a7e013b59305",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:b71205deac5bb6f75c3e3a47",
+      "source_label": "ClinicalChunk",
+      "target_id": "symptom:bleeding",
+      "target_label": "Symptom",
+      "document_id": "ICMR_STW_hysterectomy_3e69c6e7",
+      "guideline_title": "Hysterectomy",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_hysterectomy_3e69c6e7",
+        "guideline_title": "Hysterectomy",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "BLEEDING"
+      },
+      "source_text": "BLEEDING"
+    },
+    {
+      "id": "b6ee303fe0df71b65a2e488ecb79896fab41621363201aeee534f458948a192a",
+      "type": "HAS_SYMPTOM",
+      "source_id": "disease:for",
+      "source_label": "Disease",
+      "target_id": "symptom:bleeding",
+      "target_label": "Symptom",
+      "document_id": "ICMR_STW_hysterectomy_3e69c6e7",
+      "guideline_title": "Hysterectomy",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_hysterectomy_3e69c6e7",
+        "guideline_title": "Hysterectomy",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "BLEEDING"
+      },
+      "source_text": "BLEEDING"
+    },
+    {
+      "id": "e2b659b2f312069acb83c614de3c8f9f94044db728e8b1c5916b9c8e15c6ede7",
+      "type": "SUPPORTED_BY",
+      "source_id": "diagnostictest:complete-blood-count",
+      "source_label": "DiagnosticTest",
+      "target_id": "clinicalchunk:b71205deac5bb6f75c3e3a47",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_hysterectomy_3e69c6e7",
+      "guideline_title": "Hysterectomy",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_hysterectomy_3e69c6e7",
+        "guideline_title": "Hysterectomy",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "∙ Complete Blood Count"
+      },
+      "source_text": "∙ Complete Blood Count"
+    },
+    {
+      "id": "18419e2903c3198cb10ffd294e0afe07eed7265acd543fc21c95b26f9d6296e6",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:b71205deac5bb6f75c3e3a47",
+      "source_label": "ClinicalChunk",
+      "target_id": "diagnostictest:complete-blood-count",
+      "target_label": "DiagnosticTest",
+      "document_id": "ICMR_STW_hysterectomy_3e69c6e7",
+      "guideline_title": "Hysterectomy",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_hysterectomy_3e69c6e7",
+        "guideline_title": "Hysterectomy",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "∙ Complete Blood Count"
+      },
+      "source_text": "∙ Complete Blood Count"
+    },
+    {
+      "id": "02a4ad1f0e5c2f400de2bbf640eb4e0f045310d1fdba23da118e6892bb0a355a",
+      "type": "REQUIRES_TEST",
+      "source_id": "disease:for",
+      "source_label": "Disease",
+      "target_id": "diagnostictest:complete-blood-count",
+      "target_label": "DiagnosticTest",
+      "document_id": "ICMR_STW_hysterectomy_3e69c6e7",
+      "guideline_title": "Hysterectomy",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_hysterectomy_3e69c6e7",
+        "guideline_title": "Hysterectomy",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "∙ Complete Blood Count"
+      },
+      "source_text": "∙ Complete Blood Count"
+    },
+    {
+      "id": "c4992296bb115b4647f99277de4a7bb7ce3085ad8664c1ec8087a782ac6e839c",
+      "type": "SUPPORTED_BY",
+      "source_id": "diagnostictest:blood-glucose",
+      "source_label": "DiagnosticTest",
+      "target_id": "clinicalchunk:b71205deac5bb6f75c3e3a47",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_hysterectomy_3e69c6e7",
+      "guideline_title": "Hysterectomy",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_hysterectomy_3e69c6e7",
+        "guideline_title": "Hysterectomy",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "∙ Fasting & Post Prandial Blood Sugar"
+      },
+      "source_text": "∙ Fasting & Post Prandial Blood Sugar"
+    },
+    {
+      "id": "1661a9f99190e918d2a941e7c3f23d104628ed553feaf7f20c94a31b67b3d1cd",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:b71205deac5bb6f75c3e3a47",
+      "source_label": "ClinicalChunk",
+      "target_id": "diagnostictest:blood-glucose",
+      "target_label": "DiagnosticTest",
+      "document_id": "ICMR_STW_hysterectomy_3e69c6e7",
+      "guideline_title": "Hysterectomy",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_hysterectomy_3e69c6e7",
+        "guideline_title": "Hysterectomy",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "∙ Fasting & Post Prandial Blood Sugar"
+      },
+      "source_text": "∙ Fasting & Post Prandial Blood Sugar"
+    },
+    {
+      "id": "861a8757b1139216ef2b8e61391c58b844767278752385a232bfcd729232b369",
+      "type": "REQUIRES_TEST",
+      "source_id": "disease:for",
+      "source_label": "Disease",
+      "target_id": "diagnostictest:blood-glucose",
+      "target_label": "DiagnosticTest",
+      "document_id": "ICMR_STW_hysterectomy_3e69c6e7",
+      "guideline_title": "Hysterectomy",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_hysterectomy_3e69c6e7",
+        "guideline_title": "Hysterectomy",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "∙ Fasting & Post Prandial Blood Sugar"
+      },
+      "source_text": "∙ Fasting & Post Prandial Blood Sugar"
+    },
+    {
+      "id": "efd1bfc1e9f6eb8399ce318c6d3605c5b4784f025fc8ced1fc472b9d355b5796",
+      "type": "SUPPORTED_BY",
+      "source_id": "diagnostictest:renal-function-test",
+      "source_label": "DiagnosticTest",
+      "target_id": "clinicalchunk:b71205deac5bb6f75c3e3a47",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_hysterectomy_3e69c6e7",
+      "guideline_title": "Hysterectomy",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_hysterectomy_3e69c6e7",
+        "guideline_title": "Hysterectomy",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "∙ Renal Function Test"
+      },
+      "source_text": "∙ Renal Function Test"
+    },
+    {
+      "id": "8b4c7f73e7ccaaf3aa96f179ad548b1a5e7ca4d8bfa3993bc8ffd044afd237c4",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:b71205deac5bb6f75c3e3a47",
+      "source_label": "ClinicalChunk",
+      "target_id": "diagnostictest:renal-function-test",
+      "target_label": "DiagnosticTest",
+      "document_id": "ICMR_STW_hysterectomy_3e69c6e7",
+      "guideline_title": "Hysterectomy",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_hysterectomy_3e69c6e7",
+        "guideline_title": "Hysterectomy",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "∙ Renal Function Test"
+      },
+      "source_text": "∙ Renal Function Test"
+    },
+    {
+      "id": "5f9eeb34cd5ecb123e76294d279a040ad13134b5fc3c1b63ea04f4e59faf5a2f",
+      "type": "REQUIRES_TEST",
+      "source_id": "disease:for",
+      "source_label": "Disease",
+      "target_id": "diagnostictest:renal-function-test",
+      "target_label": "DiagnosticTest",
+      "document_id": "ICMR_STW_hysterectomy_3e69c6e7",
+      "guideline_title": "Hysterectomy",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_hysterectomy_3e69c6e7",
+        "guideline_title": "Hysterectomy",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "∙ Renal Function Test"
+      },
+      "source_text": "∙ Renal Function Test"
+    },
+    {
+      "id": "b052c3ad23c20a33d2e5eca33a5f0b621ba37991db0dd08415e4460083cc727f",
+      "type": "SUPPORTED_BY",
+      "source_id": "diagnostictest:liver-function-test",
+      "source_label": "DiagnosticTest",
+      "target_id": "clinicalchunk:b71205deac5bb6f75c3e3a47",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_hysterectomy_3e69c6e7",
+      "guideline_title": "Hysterectomy",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_hysterectomy_3e69c6e7",
+        "guideline_title": "Hysterectomy",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "∙ Liver Function Test"
+      },
+      "source_text": "∙ Liver Function Test"
+    },
+    {
+      "id": "b55ae7228eee1b00fcf393acb8df4a8a5852c07e677ed2461240516c6afec8eb",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:b71205deac5bb6f75c3e3a47",
+      "source_label": "ClinicalChunk",
+      "target_id": "diagnostictest:liver-function-test",
+      "target_label": "DiagnosticTest",
+      "document_id": "ICMR_STW_hysterectomy_3e69c6e7",
+      "guideline_title": "Hysterectomy",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_hysterectomy_3e69c6e7",
+        "guideline_title": "Hysterectomy",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "∙ Liver Function Test"
+      },
+      "source_text": "∙ Liver Function Test"
+    },
+    {
+      "id": "74dd4f4edf439aeeda92bd9d6b9d1d43a6f5d531c909e225f3e9cb5760ab9867",
+      "type": "REQUIRES_TEST",
+      "source_id": "disease:for",
+      "source_label": "Disease",
+      "target_id": "diagnostictest:liver-function-test",
+      "target_label": "DiagnosticTest",
+      "document_id": "ICMR_STW_hysterectomy_3e69c6e7",
+      "guideline_title": "Hysterectomy",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_hysterectomy_3e69c6e7",
+        "guideline_title": "Hysterectomy",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "∙ Liver Function Test"
+      },
+      "source_text": "∙ Liver Function Test"
+    },
+    {
+      "id": "860ae6aadd11490dd669106f1a58f2d861f28c11cc7db527dd63258adcc84d47",
+      "type": "SUPPORTED_BY",
+      "source_id": "diagnostictest:urinalysis",
+      "source_label": "DiagnosticTest",
+      "target_id": "clinicalchunk:b71205deac5bb6f75c3e3a47",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_hysterectomy_3e69c6e7",
+      "guideline_title": "Hysterectomy",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_hysterectomy_3e69c6e7",
+        "guideline_title": "Hysterectomy",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "∙ Urine Routine & Microscopy"
+      },
+      "source_text": "∙ Urine Routine & Microscopy"
+    },
+    {
+      "id": "3e4efaab712db9174a3d6c2ed9bafd463969ac9353073f2452b3b53ba8fb5724",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:b71205deac5bb6f75c3e3a47",
+      "source_label": "ClinicalChunk",
+      "target_id": "diagnostictest:urinalysis",
+      "target_label": "DiagnosticTest",
+      "document_id": "ICMR_STW_hysterectomy_3e69c6e7",
+      "guideline_title": "Hysterectomy",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_hysterectomy_3e69c6e7",
+        "guideline_title": "Hysterectomy",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "∙ Urine Routine & Microscopy"
+      },
+      "source_text": "∙ Urine Routine & Microscopy"
+    },
+    {
+      "id": "220e5a8d862d9e58cb4c2b25094584263e52fc7ebac55c66f7bc0086abac730f",
+      "type": "REQUIRES_TEST",
+      "source_id": "disease:for",
+      "source_label": "Disease",
+      "target_id": "diagnostictest:urinalysis",
+      "target_label": "DiagnosticTest",
+      "document_id": "ICMR_STW_hysterectomy_3e69c6e7",
+      "guideline_title": "Hysterectomy",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_hysterectomy_3e69c6e7",
+        "guideline_title": "Hysterectomy",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "∙ Urine Routine & Microscopy"
+      },
+      "source_text": "∙ Urine Routine & Microscopy"
+    },
+    {
+      "id": "352db7de72cc566cc0f8377babe9a91df14579a8225e6bb5af784fb09526ae76",
+      "type": "SUPPORTED_BY",
+      "source_id": "diagnostictest:electrocardiogram",
+      "source_label": "DiagnosticTest",
+      "target_id": "clinicalchunk:b71205deac5bb6f75c3e3a47",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_hysterectomy_3e69c6e7",
+      "guideline_title": "Hysterectomy",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_hysterectomy_3e69c6e7",
+        "guideline_title": "Hysterectomy",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "∙ Electrocardiogram"
+      },
+      "source_text": "∙ Electrocardiogram"
+    },
+    {
+      "id": "fcc71dd86d7aa9a7d55ae844a22becc4880c11ab4ffd69ebfe9252fd4909034c",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:b71205deac5bb6f75c3e3a47",
+      "source_label": "ClinicalChunk",
+      "target_id": "diagnostictest:electrocardiogram",
+      "target_label": "DiagnosticTest",
+      "document_id": "ICMR_STW_hysterectomy_3e69c6e7",
+      "guideline_title": "Hysterectomy",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_hysterectomy_3e69c6e7",
+        "guideline_title": "Hysterectomy",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "∙ Electrocardiogram"
+      },
+      "source_text": "∙ Electrocardiogram"
+    },
+    {
+      "id": "58ac8f4b834e0a79a3ad40f92fd51330b189e71a931f3a56cde6028cea2a33de",
+      "type": "REQUIRES_TEST",
+      "source_id": "disease:for",
+      "source_label": "Disease",
+      "target_id": "diagnostictest:electrocardiogram",
+      "target_label": "DiagnosticTest",
+      "document_id": "ICMR_STW_hysterectomy_3e69c6e7",
+      "guideline_title": "Hysterectomy",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_hysterectomy_3e69c6e7",
+        "guideline_title": "Hysterectomy",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "∙ Electrocardiogram"
+      },
+      "source_text": "∙ Electrocardiogram"
+    },
+    {
+      "id": "4b9443b9f2d82d6b57b88a7f3204b0d10046aaed2f72f1472db11d90ca3821ac",
+      "type": "SUPPORTED_BY",
+      "source_id": "symptom:fever",
+      "source_label": "Symptom",
+      "target_id": "clinicalchunk:0de6160c29afbaf098267ede",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_hysterectomy_3e69c6e7",
+      "guideline_title": "Hysterectomy",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_hysterectomy_3e69c6e7",
+        "guideline_title": "Hysterectomy",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Fever"
+      },
+      "source_text": "Fever"
+    },
+    {
+      "id": "b109a4a3c7de914c636a9b4171dd832199a029dd616bbe3329f050dc09c5d022",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:0de6160c29afbaf098267ede",
+      "source_label": "ClinicalChunk",
+      "target_id": "symptom:fever",
+      "target_label": "Symptom",
+      "document_id": "ICMR_STW_hysterectomy_3e69c6e7",
+      "guideline_title": "Hysterectomy",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_hysterectomy_3e69c6e7",
+        "guideline_title": "Hysterectomy",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Fever"
+      },
+      "source_text": "Fever"
+    },
+    {
+      "id": "ba0ed3bf04f6d6f3872df9f1dc72830cd40b6c936e295f4fb38f3bfc40745910",
+      "type": "HAS_SYMPTOM",
+      "source_id": "disease:for",
+      "source_label": "Disease",
+      "target_id": "symptom:fever",
+      "target_label": "Symptom",
+      "document_id": "ICMR_STW_hysterectomy_3e69c6e7",
+      "guideline_title": "Hysterectomy",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_hysterectomy_3e69c6e7",
+        "guideline_title": "Hysterectomy",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Fever"
+      },
+      "source_text": "Fever"
+    }
+  ]
+}

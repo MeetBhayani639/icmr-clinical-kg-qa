@@ -1,0 +1,2759 @@
+{
+  "document_id": "ICMR_STW_gastrointestinal-bleed-part-a_1065fc5d",
+  "guideline_title": "Gastrointestinal Bleed Part A",
+  "source_checksum": "5ffc0c6bff9eb451051d3583e92f2b63da8ec22f3509730ee15e9e2726d19120",
+  "extraction_method": "rule_nlp_extracted",
+  "node_count": 42,
+  "relationship_count": 92,
+  "nodes": [
+    {
+      "id": "guideline:gastrointestinal-bleed-part-a",
+      "label": "Guideline",
+      "name": "Gastrointestinal Bleed Part A",
+      "document_id": "ICMR_STW_gastrointestinal-bleed-part-a_1065fc5d",
+      "guideline_title": "Gastrointestinal Bleed Part A",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_gastrointestinal-bleed-part-a_1065fc5d",
+          "guideline_title": "Gastrointestinal Bleed Part A",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Gastrointestinal Bleed Part A"
+        }
+      ],
+      "properties": {
+        "source_url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1726567564_gastrointestinal_bleed_part_a.pdf",
+        "original_filename": "ICMR_STW_gastrointestinal-bleed-part-a_1065fc5d.pdf",
+        "specialty": "Gastroenterology"
+      }
+    },
+    {
+      "id": "organization:department-of-health-research",
+      "label": "Organization",
+      "name": "Department of Health Research",
+      "document_id": "ICMR_STW_gastrointestinal-bleed-part-a_1065fc5d",
+      "guideline_title": "Gastrointestinal Bleed Part A",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_gastrointestinal-bleed-part-a_1065fc5d",
+          "guideline_title": "Gastrointestinal Bleed Part A",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "©Department of Health Research, Ministry of Health & Family Welfare, Government of India."
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "disease:acute-gastrointestinal-bleed-in-adults-part-a",
+      "label": "Disease",
+      "name": "ACUTE GASTROINTESTINAL BLEED IN ADULTS - PART A",
+      "document_id": "ICMR_STW_gastrointestinal-bleed-part-a_1065fc5d",
+      "guideline_title": "Gastrointestinal Bleed Part A",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_gastrointestinal-bleed-part-a_1065fc5d",
+          "guideline_title": "Gastrointestinal Bleed Part A",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "ACUTE GASTROINTESTINAL BLEED IN ADULTS - PART A"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "workflow:acute-gastrointestinal-bleed-in-adults-part-a",
+      "label": "Workflow",
+      "name": "ACUTE GASTROINTESTINAL BLEED IN ADULTS - PART A",
+      "document_id": "ICMR_STW_gastrointestinal-bleed-part-a_1065fc5d",
+      "guideline_title": "Gastrointestinal Bleed Part A",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_gastrointestinal-bleed-part-a_1065fc5d",
+          "guideline_title": "Gastrointestinal Bleed Part A",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "ACUTE GASTROINTESTINAL BLEED IN ADULTS - PART A"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "section:acute-gastrointestinal-bleed-in-adults-part-a-diagnosis",
+      "label": "Section",
+      "name": "ACUTE GASTROINTESTINAL BLEED IN ADULTS - PART A — Diagnosis",
+      "document_id": "ICMR_STW_gastrointestinal-bleed-part-a_1065fc5d",
+      "guideline_title": "Gastrointestinal Bleed Part A",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_gastrointestinal-bleed-part-a_1065fc5d",
+          "guideline_title": "Gastrointestinal Bleed Part A",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Diagnosis"
+        }
+      ],
+      "properties": {
+        "section_type": "Diagnosis"
+      }
+    },
+    {
+      "id": "section:acute-gastrointestinal-bleed-in-adults-part-a-investigations",
+      "label": "Section",
+      "name": "ACUTE GASTROINTESTINAL BLEED IN ADULTS - PART A — Investigations",
+      "document_id": "ICMR_STW_gastrointestinal-bleed-part-a_1065fc5d",
+      "guideline_title": "Gastrointestinal Bleed Part A",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_gastrointestinal-bleed-part-a_1065fc5d",
+          "guideline_title": "Gastrointestinal Bleed Part A",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "INVESTIGATIONS"
+        }
+      ],
+      "properties": {
+        "section_type": "Investigations"
+      }
+    },
+    {
+      "id": "section:acute-gastrointestinal-bleed-in-adults-part-a-management",
+      "label": "Section",
+      "name": "ACUTE GASTROINTESTINAL BLEED IN ADULTS - PART A — Management",
+      "document_id": "ICMR_STW_gastrointestinal-bleed-part-a_1065fc5d",
+      "guideline_title": "Gastrointestinal Bleed Part A",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_gastrointestinal-bleed-part-a_1065fc5d",
+          "guideline_title": "Gastrointestinal Bleed Part A",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "MANAGEMENT"
+        }
+      ],
+      "properties": {
+        "section_type": "Management"
+      }
+    },
+    {
+      "id": "clinicalchunk:9d1fde2d8c5ad9e3f2b9f42c",
+      "label": "ClinicalChunk",
+      "name": "Standard Treatment Workflow (STW) ACUTE GASTROINTESTINAL BLEED IN ADULTS - PART A ICD-10-K92.2 Diagnose Acute GI Bleed if there is history of Vomiting of blood (Hematemesis) CLINICAL EVALUATION Assess for History and examination Points towards Upper GI bleed Lower/Upper GI bleed Site of bleed Hematemesis/ blood in NG tube/ melena Fresh blood per rectum/ maroon stools Rapid blood loss Rate of blood loss Large volume hematemesis/ fresh blood/ frequent melena/ postural giddiness/ breathlessness/ hypotension Stop all precipitants Precipitants Aspirin/ NSAIDs/ antiplatelets/ anticoagulants Assess functional status Co-morbid conditions Cardiovascular disease/ renal disease/ malignancy Diagnosis Class of drugs Administration regimen Inj. Pantoprazole or Esomeprazole 80 mg I.V. stat, followed by 40 mg 12 hourly; if I.V. not available, give oral Pantoprazole/ Esomeprazole. Stop if variceal bleed i",
+      "document_id": "ICMR_STW_gastrointestinal-bleed-part-a_1065fc5d",
+      "guideline_title": "Gastrointestinal Bleed Part A",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_gastrointestinal-bleed-part-a_1065fc5d",
+          "guideline_title": "Gastrointestinal Bleed Part A",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Standard Treatment Workﬂow (STW) ACUTE GASTROINTESTINAL BLEED IN ADULTS - PART A ICD-10-K92.2 Diagnose Acute GI Bleed if there is history of Vomiting of blood (Hematemesis) CLINICAL EVALUATION Assess for History and examination Points towards Upper GI bleed Lower/Upper GI bleed Site of bleed Hematemesis/ blood in NG tube/ melena Fresh blood per rectum/ maroon stools Rapid blood loss Rate of blood loss Large volume hematemesis/ fresh blood/ frequent melena/ postural giddiness/ breathlessness/ hyp"
+        }
+      ],
+      "properties": {
+        "text": "Standard Treatment Workﬂow (STW) ACUTE GASTROINTESTINAL BLEED IN ADULTS - PART A ICD-10-K92.2 Diagnose Acute GI Bleed if there is history of Vomiting of blood (Hematemesis) CLINICAL EVALUATION Assess for History and examination Points towards Upper GI bleed Lower/Upper GI bleed Site of bleed Hematemesis/ blood in NG tube/ melena Fresh blood per rectum/ maroon stools Rapid blood loss Rate of blood loss Large volume hematemesis/ fresh blood/ frequent melena/ postural giddiness/ breathlessness/ hypotension Stop all precipitants Precipitants Aspirin/ NSAIDs/ antiplatelets/ anticoagulants Assess functional status Co-morbid conditions Cardiovascular disease/ renal disease/ malignancy Diagnosis Class of drugs Administration regimen Inj. Pantoprazole or Esomeprazole 80 mg I.V. stat, followed by 40 mg 12 hourly; if I.V. not available, give oral Pantoprazole/ Esomeprazole. Stop if variceal bleed i",
+        "status": "extracted"
+      }
+    },
+    {
+      "id": "clinicalchunk:2b8c938cbf19c788b9c4f281",
+      "label": "ClinicalChunk",
+      "name": "s documented Inj Terlipressin* 2 mg I.V. stat, followed by Terlipressin 1 mg 6 hourly X 3-5 days OR Inj. Somatostatin 250 μg I.V. stat, followed by 250 μg/ hr infusion X 3-5 days OR Inj. Octreotide 50 μg stat I.V. followed by 50 μg/ hr infusion X 3-5 days PPIs Vasoconstrictors Suspected variceal bleed Antibiotics Antibiotics All patients Lower GI bleed with fever * Avoid Terlipressin in patients with suspected heart disease or peripheral vascular disease. if patient is on Terlipressin examine for signs of peripheral/ cardiac ischemia regularly Inj Ceftriaxone I.V. 1 g 12 hourly x 3-5 days OR Inj Cefotaxime I.V. 1 g 8 hourly X 3-5 days Inj Ceftriaxone 2g I.V. 12 hourly AND Inj Metronidazole 500 mg I.V. 8 hourly Bleeding per rectum (Hematochezia) Black tarry stools (Melena) Blood in nasogastric tube (NG) (Active GI bleed) Hemoglobin, platelets, TLC, PTL, INR Blood grouping and cross matchi",
+      "document_id": "ICMR_STW_gastrointestinal-bleed-part-a_1065fc5d",
+      "guideline_title": "Gastrointestinal Bleed Part A",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_gastrointestinal-bleed-part-a_1065fc5d",
+          "guideline_title": "Gastrointestinal Bleed Part A",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "s documented Inj Terlipressin* 2 mg I.V. stat, followed by Terlipressin 1 mg 6 hourly X 3-5 days OR Inj. Somatostatin 250 μg I.V. stat, followed by 250 μg/ hr infusion X 3-5 days OR Inj. Octreotide 50 μg stat I.V. followed by 50 μg/ hr infusion X 3-5 days PPIs Vasoconstrictors Suspected variceal bleed Antibiotics Antibiotics All patients Lower GI bleed with fever * Avoid Terlipressin in patients with suspected heart disease or peripheral vascular disease. if patient is on Terlipressin examine fo"
+        }
+      ],
+      "properties": {
+        "text": "s documented Inj Terlipressin* 2 mg I.V. stat, followed by Terlipressin 1 mg 6 hourly X 3-5 days OR Inj. Somatostatin 250 μg I.V. stat, followed by 250 μg/ hr infusion X 3-5 days OR Inj. Octreotide 50 μg stat I.V. followed by 50 μg/ hr infusion X 3-5 days PPIs Vasoconstrictors Suspected variceal bleed Antibiotics Antibiotics All patients Lower GI bleed with fever * Avoid Terlipressin in patients with suspected heart disease or peripheral vascular disease. if patient is on Terlipressin examine for signs of peripheral/ cardiac ischemia regularly Inj Ceftriaxone I.V. 1 g 12 hourly x 3-5 days OR Inj Cefotaxime I.V. 1 g 8 hourly X 3-5 days Inj Ceftriaxone 2g I.V. 12 hourly AND Inj Metronidazole 500 mg I.V. 8 hourly Bleeding per rectum (Hematochezia) Black tarry stools (Melena) Blood in nasogastric tube (NG) (Active GI bleed) Hemoglobin, platelets, TLC, PTL, INR Blood grouping and cross matchi",
+        "status": "extracted"
+      }
+    },
+    {
+      "id": "clinicalchunk:46a9f12505b4105fbd8e42a3",
+      "label": "ClinicalChunk",
+      "name": "ng to arrange blood INVESTIGATIONS Desirable Tests: Prothrombin time/ INR, liver function tests, blood urea and creatinine, HBsAg, Anti HCV ultrasound abdomen X 5 days Systolic BP <90 mmHg H/O Syncope Altered sensorium Oxygen saturation <90% Age >60 years and/ or significant co-morbid conditions ASSESS FOR HIGH RISK (Classify as high risk if any of these are present) Pulse rate >100/min Refer all high risk cases after initial resuscitation Start supplemental oxygen at 2 L/min in high risk cases and those in shock Place a NG tube and perform lavage Stop antiplatelets and anticoagulants. If H/o recent myocardial infarction or stent placed, consult a cardiologist RESUSCITATE Place atleast one IV cannula (minimum 18 G) and start crystalloids (Ringer’s lactate or normal saline) Systolic BP >90 mmHg Pulse rate <100/ min Oxygen saturation >90% Hemoglobin >7 g/dL (in case of heart disease >9g/dL)",
+      "document_id": "ICMR_STW_gastrointestinal-bleed-part-a_1065fc5d",
+      "guideline_title": "Gastrointestinal Bleed Part A",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_gastrointestinal-bleed-part-a_1065fc5d",
+          "guideline_title": "Gastrointestinal Bleed Part A",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "ng to arrange blood INVESTIGATIONS Desirable Tests: Prothrombin time/ INR, liver function tests, blood urea and creatinine, HBsAg, Anti HCV ultrasound abdomen X 5 days Systolic BP <90 mmHg H/O Syncope Altered sensorium Oxygen saturation <90% Age >60 years and/ or signiﬁcant co-morbid conditions ASSESS FOR HIGH RISK (Classify as high risk if any of these are present) Pulse rate >100/min Refer all high risk cases after initial resuscitation Start supplemental oxygen at 2 L/min in high risk cases a"
+        }
+      ],
+      "properties": {
+        "text": "ng to arrange blood INVESTIGATIONS Desirable Tests: Prothrombin time/ INR, liver function tests, blood urea and creatinine, HBsAg, Anti HCV ultrasound abdomen X 5 days Systolic BP <90 mmHg H/O Syncope Altered sensorium Oxygen saturation <90% Age >60 years and/ or signiﬁcant co-morbid conditions ASSESS FOR HIGH RISK (Classify as high risk if any of these are present) Pulse rate >100/min Refer all high risk cases after initial resuscitation Start supplemental oxygen at 2 L/min in high risk cases and those in shock Place a NG tube and perform lavage Stop antiplatelets and anticoagulants. If H/o recent myocardial infarction or stent placed, consult a cardiologist RESUSCITATE Place atleast one IV cannula (minimum 18 G) and start crystalloids (Ringer’s lactate or normal saline) Systolic BP >90 mmHg Pulse rate <100/ min Oxygen saturation >90% Hemoglobin >7 g/dL (in case of heart disease >9g/dL)",
+        "status": "extracted"
+      }
+    },
+    {
+      "id": "clinicalchunk:9a2783db6975310b929ae0ef",
+      "label": "ClinicalChunk",
+      "name": "TARGETS REFER TO PART B OF TREATMENT WORKFLOW FOR ENDOSCOPIC THERAPY AND/ OR SURGERY ABBREVIATIONS RED STOOLS BLACK STOOLS PHARMACOTHERAPY H/o - alcohol intake/ jaundice/ blood transfusion O/E - jaundice/ ascites/ splenomegaly H/o epigastric pain/ NSAID intake/ antiplatelets If lower GI Bleed: H/o fever/ diarrhea Variceal bleed Ulcer bleed Infective causes (eg: Typhoid) Etiology H/o bleeding per rectum with concomitant yellow stools Hemorrhoids/ rectal lesion This STW has been prepared by national experts of India with feasibility considerations for various levels of healthcare system in the country. These broad guidelines are advisory, and are based on expert opinions and available scientific evidence. There may be variations in the management of an individual patient based on his/her specific condition, as decided by the treating physician. There will be no indemnity for direct or indir",
+      "document_id": "ICMR_STW_gastrointestinal-bleed-part-a_1065fc5d",
+      "guideline_title": "Gastrointestinal Bleed Part A",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_gastrointestinal-bleed-part-a_1065fc5d",
+          "guideline_title": "Gastrointestinal Bleed Part A",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "TARGETS REFER TO PART B OF TREATMENT WORKFLOW FOR ENDOSCOPIC THERAPY AND/ OR SURGERY ABBREVIATIONS RED STOOLS BLACK STOOLS PHARMACOTHERAPY H/o - alcohol intake/ jaundice/ blood transfusion O/E - jaundice/ ascites/ splenomegaly H/o epigastric pain/ NSAID intake/ antiplatelets If lower GI Bleed: H/o fever/ diarrhea Variceal bleed Ulcer bleed Infective causes (eg: Typhoid) Etiology H/o bleeding per rectum with concomitant yellow stools Hemorrhoids/ rectal lesion This STW has been prepared by nation"
+        }
+      ],
+      "properties": {
+        "text": "TARGETS REFER TO PART B OF TREATMENT WORKFLOW FOR ENDOSCOPIC THERAPY AND/ OR SURGERY ABBREVIATIONS RED STOOLS BLACK STOOLS PHARMACOTHERAPY H/o - alcohol intake/ jaundice/ blood transfusion O/E - jaundice/ ascites/ splenomegaly H/o epigastric pain/ NSAID intake/ antiplatelets If lower GI Bleed: H/o fever/ diarrhea Variceal bleed Ulcer bleed Infective causes (eg: Typhoid) Etiology H/o bleeding per rectum with concomitant yellow stools Hemorrhoids/ rectal lesion This STW has been prepared by national experts of India with feasibility considerations for various levels of healthcare system in the country. These broad guidelines are advisory, and are based on expert opinions and available scientiﬁc evidence. There may be variations in the management of an individual patient based on his/her speciﬁc condition, as decided by the treating physician. There will be no indemnity for direct or indir",
+        "status": "extracted"
+      }
+    },
+    {
+      "id": "clinicalchunk:93a681c8305fe96164b12b99",
+      "label": "ClinicalChunk",
+      "name": "ect consequences. Kindly visit the website of DHR for more information: (stw.icmr.org.in) for more information. ©Department of Health Research, Ministry of Health & Family Welfare, Government of India. July/ 2020 Department of Health Research Ministry of Health and Family Welfare, Government of India MANAGEMENT Blood transfusion Give packed RBC/ whole blood if Hb <7 g/dL (or Hb <9 g/dL in case pre-existing heart disease) Patient may need ICU care depending on the overall general condition. If patient is in altered sensorium and bleeding actively secure airway Continue resuscitation (As detailed above) All cases of acute GI Bleed must undergo endoscopy within 24 hours of initial stabilisation. Patients with active ongoing bleed may require an earlier endoscopy. Appropriate informed consent to be taken prior to endoscopy. HCV: Hepatitis C virus INR: International normalized ratio NG: Nasog",
+      "document_id": "ICMR_STW_gastrointestinal-bleed-part-a_1065fc5d",
+      "guideline_title": "Gastrointestinal Bleed Part A",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_gastrointestinal-bleed-part-a_1065fc5d",
+          "guideline_title": "Gastrointestinal Bleed Part A",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "ect consequences. Kindly visit the website of DHR for more information: (stw.icmr.org.in) for more information. ©Department of Health Research, Ministry of Health & Family Welfare, Government of India. July/ 2020 Department of Health Research Ministry of Health and Family Welfare, Government of India MANAGEMENT Blood transfusion Give packed RBC/ whole blood if Hb <7 g/dL (or Hb <9 g/dL in case pre-existing heart disease) Patient may need ICU care depending on the overall general condition. If pa"
+        }
+      ],
+      "properties": {
+        "text": "ect consequences. Kindly visit the website of DHR for more information: (stw.icmr.org.in) for more information. ©Department of Health Research, Ministry of Health & Family Welfare, Government of India. July/ 2020 Department of Health Research Ministry of Health and Family Welfare, Government of India MANAGEMENT Blood transfusion Give packed RBC/ whole blood if Hb <7 g/dL (or Hb <9 g/dL in case pre-existing heart disease) Patient may need ICU care depending on the overall general condition. If patient is in altered sensorium and bleeding actively secure airway Continue resuscitation (As detailed above) All cases of acute GI Bleed must undergo endoscopy within 24 hours of initial stabilisation. Patients with active ongoing bleed may require an earlier endoscopy. Appropriate informed consent to be taken prior to endoscopy. HCV: Hepatitis C virus INR: International normalized ratio NG: Nasog",
+        "status": "extracted"
+      }
+    },
+    {
+      "id": "clinicalchunk:42c847743f8cd10828e4a16a",
+      "label": "ClinicalChunk",
+      "name": "astric NSAID: Nonsteroidal anti-inflammatory drugs PPIs: Proton pump inhibitors PTL: Platelet count RBC: Red blood cell TLC: Total leukocyte count",
+      "document_id": "ICMR_STW_gastrointestinal-bleed-part-a_1065fc5d",
+      "guideline_title": "Gastrointestinal Bleed Part A",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_gastrointestinal-bleed-part-a_1065fc5d",
+          "guideline_title": "Gastrointestinal Bleed Part A",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "astric NSAID: Nonsteroidal anti-inﬂammatory drugs PPIs: Proton pump inhibitors PTL: Platelet count RBC: Red blood cell TLC: Total leukocyte count"
+        }
+      ],
+      "properties": {
+        "text": "astric NSAID: Nonsteroidal anti-inﬂammatory drugs PPIs: Proton pump inhibitors PTL: Platelet count RBC: Red blood cell TLC: Total leukocyte count",
+        "status": "extracted"
+      }
+    },
+    {
+      "id": "icd10code:k92-2",
+      "label": "ICD10Code",
+      "name": "K92.2",
+      "document_id": "ICMR_STW_gastrointestinal-bleed-part-a_1065fc5d",
+      "guideline_title": "Gastrointestinal Bleed Part A",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_gastrointestinal-bleed-part-a_1065fc5d",
+          "guideline_title": "Gastrointestinal Bleed Part A",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "ICD-10-K92.2"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "symptom:vomiting",
+      "label": "Symptom",
+      "name": "vomiting",
+      "document_id": "ICMR_STW_gastrointestinal-bleed-part-a_1065fc5d",
+      "guideline_title": "Gastrointestinal Bleed Part A",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_gastrointestinal-bleed-part-a_1065fc5d",
+          "guideline_title": "Gastrointestinal Bleed Part A",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Vomiting of blood"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "symptom:shortness-of-breath",
+      "label": "Symptom",
+      "name": "shortness of breath",
+      "document_id": "ICMR_STW_gastrointestinal-bleed-part-a_1065fc5d",
+      "guideline_title": "Gastrointestinal Bleed Part A",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_gastrointestinal-bleed-part-a_1065fc5d",
+          "guideline_title": "Gastrointestinal Bleed Part A",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "melena/ postural giddiness/ breathlessness/ hypotension"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "clinicalfinding:hypotension",
+      "label": "ClinicalFinding",
+      "name": "hypotension",
+      "document_id": "ICMR_STW_gastrointestinal-bleed-part-a_1065fc5d",
+      "guideline_title": "Gastrointestinal Bleed Part A",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_gastrointestinal-bleed-part-a_1065fc5d",
+          "guideline_title": "Gastrointestinal Bleed Part A",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "melena/ postural giddiness/ breathlessness/ hypotension"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "medication:aspirin",
+      "label": "Medication",
+      "name": "aspirin",
+      "document_id": "ICMR_STW_gastrointestinal-bleed-part-a_1065fc5d",
+      "guideline_title": "Gastrointestinal Bleed Part A",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_gastrointestinal-bleed-part-a_1065fc5d",
+          "guideline_title": "Gastrointestinal Bleed Part A",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Aspirin/ NSAIDs/ antiplatelets/ anticoagulants"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "medication:pantoprazole",
+      "label": "Medication",
+      "name": "pantoprazole",
+      "document_id": "ICMR_STW_gastrointestinal-bleed-part-a_1065fc5d",
+      "guideline_title": "Gastrointestinal Bleed Part A",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_gastrointestinal-bleed-part-a_1065fc5d",
+          "guideline_title": "Gastrointestinal Bleed Part A",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Inj. Pantoprazole or Esomeprazole 80 mg I.V. stat, followed by 40 mg 12 hourly; if I.V."
+        },
+        {
+          "document_id": "ICMR_STW_gastrointestinal-bleed-part-a_1065fc5d",
+          "guideline_title": "Gastrointestinal Bleed Part A",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "not available, give oral Pantoprazole/ Esomeprazole. Stop if variceal bleed is documented"
+        }
+      ],
+      "properties": {
+        "dosage_mentions": [
+          "80 mg",
+          "40 mg"
+        ]
+      }
+    },
+    {
+      "id": "symptom:fever",
+      "label": "Symptom",
+      "name": "fever",
+      "document_id": "ICMR_STW_gastrointestinal-bleed-part-a_1065fc5d",
+      "guideline_title": "Gastrointestinal Bleed Part A",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_gastrointestinal-bleed-part-a_1065fc5d",
+          "guideline_title": "Gastrointestinal Bleed Part A",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "with fever"
+        },
+        {
+          "document_id": "ICMR_STW_gastrointestinal-bleed-part-a_1065fc5d",
+          "guideline_title": "Gastrointestinal Bleed Part A",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "If lower GI Bleed: H/o fever/ diarrhea"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "diagnostictest:avoid-terlipressin-in-patients-with-suspected-heart-disease-or",
+      "label": "DiagnosticTest",
+      "name": "Avoid Terlipressin in patients with suspected heart disease or",
+      "document_id": "ICMR_STW_gastrointestinal-bleed-part-a_1065fc5d",
+      "guideline_title": "Gastrointestinal Bleed Part A",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_gastrointestinal-bleed-part-a_1065fc5d",
+          "guideline_title": "Gastrointestinal Bleed Part A",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "* Avoid Terlipressin in patients with suspected heart disease or"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "medication:ceftriaxone",
+      "label": "Medication",
+      "name": "ceftriaxone",
+      "document_id": "ICMR_STW_gastrointestinal-bleed-part-a_1065fc5d",
+      "guideline_title": "Gastrointestinal Bleed Part A",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_gastrointestinal-bleed-part-a_1065fc5d",
+          "guideline_title": "Gastrointestinal Bleed Part A",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Inj Ceftriaxone I.V. 1 g 12 hourly x 3-5 days"
+        },
+        {
+          "document_id": "ICMR_STW_gastrointestinal-bleed-part-a_1065fc5d",
+          "guideline_title": "Gastrointestinal Bleed Part A",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Inj Ceftriaxone 2g I.V. 12 hourly"
+        }
+      ],
+      "properties": {
+        "dosage_mentions": [
+          "1 g",
+          "2g"
+        ]
+      }
+    },
+    {
+      "id": "medication:cefotaxime",
+      "label": "Medication",
+      "name": "cefotaxime",
+      "document_id": "ICMR_STW_gastrointestinal-bleed-part-a_1065fc5d",
+      "guideline_title": "Gastrointestinal Bleed Part A",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_gastrointestinal-bleed-part-a_1065fc5d",
+          "guideline_title": "Gastrointestinal Bleed Part A",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Inj Cefotaxime I.V. 1 g 8 hourly X 3-5 days"
+        }
+      ],
+      "properties": {
+        "dosage_mentions": [
+          "1 g"
+        ]
+      }
+    },
+    {
+      "id": "medication:metronidazole",
+      "label": "Medication",
+      "name": "metronidazole",
+      "document_id": "ICMR_STW_gastrointestinal-bleed-part-a_1065fc5d",
+      "guideline_title": "Gastrointestinal Bleed Part A",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_gastrointestinal-bleed-part-a_1065fc5d",
+          "guideline_title": "Gastrointestinal Bleed Part A",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Inj Metronidazole 500 mg I.V. 8 hourly"
+        }
+      ],
+      "properties": {
+        "dosage_mentions": [
+          "500 mg"
+        ]
+      }
+    },
+    {
+      "id": "symptom:bleeding",
+      "label": "Symptom",
+      "name": "bleeding",
+      "document_id": "ICMR_STW_gastrointestinal-bleed-part-a_1065fc5d",
+      "guideline_title": "Gastrointestinal Bleed Part A",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_gastrointestinal-bleed-part-a_1065fc5d",
+          "guideline_title": "Gastrointestinal Bleed Part A",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Bleeding per rectum"
+        },
+        {
+          "document_id": "ICMR_STW_gastrointestinal-bleed-part-a_1065fc5d",
+          "guideline_title": "Gastrointestinal Bleed Part A",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "H/o bleeding per rectum with concomitant yellow stools"
+        },
+        {
+          "document_id": "ICMR_STW_gastrointestinal-bleed-part-a_1065fc5d",
+          "guideline_title": "Gastrointestinal Bleed Part A",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "altered sensorium and bleeding actively"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "diagnostictest:haemoglobin",
+      "label": "DiagnosticTest",
+      "name": "haemoglobin",
+      "document_id": "ICMR_STW_gastrointestinal-bleed-part-a_1065fc5d",
+      "guideline_title": "Gastrointestinal Bleed Part A",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_gastrointestinal-bleed-part-a_1065fc5d",
+          "guideline_title": "Gastrointestinal Bleed Part A",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Hemoglobin,"
+        },
+        {
+          "document_id": "ICMR_STW_gastrointestinal-bleed-part-a_1065fc5d",
+          "guideline_title": "Gastrointestinal Bleed Part A",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Hemoglobin >7 g/dL"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "diagnostictest:blood-urea",
+      "label": "DiagnosticTest",
+      "name": "blood urea",
+      "document_id": "ICMR_STW_gastrointestinal-bleed-part-a_1065fc5d",
+      "guideline_title": "Gastrointestinal Bleed Part A",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_gastrointestinal-bleed-part-a_1065fc5d",
+          "guideline_title": "Gastrointestinal Bleed Part A",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "blood urea and"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "diagnostictest:serum-creatinine",
+      "label": "DiagnosticTest",
+      "name": "serum creatinine",
+      "document_id": "ICMR_STW_gastrointestinal-bleed-part-a_1065fc5d",
+      "guideline_title": "Gastrointestinal Bleed Part A",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_gastrointestinal-bleed-part-a_1065fc5d",
+          "guideline_title": "Gastrointestinal Bleed Part A",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "creatinine,"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "diagnostictest:ultrasonography",
+      "label": "DiagnosticTest",
+      "name": "ultrasonography",
+      "document_id": "ICMR_STW_gastrointestinal-bleed-part-a_1065fc5d",
+      "guideline_title": "Gastrointestinal Bleed Part A",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_gastrointestinal-bleed-part-a_1065fc5d",
+          "guideline_title": "Gastrointestinal Bleed Part A",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "ultrasound abdomen"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "symptom:syncope",
+      "label": "Symptom",
+      "name": "syncope",
+      "document_id": "ICMR_STW_gastrointestinal-bleed-part-a_1065fc5d",
+      "guideline_title": "Gastrointestinal Bleed Part A",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_gastrointestinal-bleed-part-a_1065fc5d",
+          "guideline_title": "Gastrointestinal Bleed Part A",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "H/O Syncope"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "clinicalfinding:altered-sensorium",
+      "label": "ClinicalFinding",
+      "name": "altered sensorium",
+      "document_id": "ICMR_STW_gastrointestinal-bleed-part-a_1065fc5d",
+      "guideline_title": "Gastrointestinal Bleed Part A",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_gastrointestinal-bleed-part-a_1065fc5d",
+          "guideline_title": "Gastrointestinal Bleed Part A",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Altered sensorium"
+        },
+        {
+          "document_id": "ICMR_STW_gastrointestinal-bleed-part-a_1065fc5d",
+          "guideline_title": "Gastrointestinal Bleed Part A",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "altered sensorium and bleeding actively"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "clinicalfinding:shock",
+      "label": "ClinicalFinding",
+      "name": "shock",
+      "document_id": "ICMR_STW_gastrointestinal-bleed-part-a_1065fc5d",
+      "guideline_title": "Gastrointestinal Bleed Part A",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_gastrointestinal-bleed-part-a_1065fc5d",
+          "guideline_title": "Gastrointestinal Bleed Part A",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "in high risk cases and those in shock"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "disease:myocardial-infarction",
+      "label": "Disease",
+      "name": "myocardial infarction",
+      "document_id": "ICMR_STW_gastrointestinal-bleed-part-a_1065fc5d",
+      "guideline_title": "Gastrointestinal Bleed Part A",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_gastrointestinal-bleed-part-a_1065fc5d",
+          "guideline_title": "Gastrointestinal Bleed Part A",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "If H/o recent myocardial infarction or"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "clinicalfinding:jaundice",
+      "label": "ClinicalFinding",
+      "name": "jaundice",
+      "document_id": "ICMR_STW_gastrointestinal-bleed-part-a_1065fc5d",
+      "guideline_title": "Gastrointestinal Bleed Part A",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_gastrointestinal-bleed-part-a_1065fc5d",
+          "guideline_title": "Gastrointestinal Bleed Part A",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "H/o - alcohol intake/ jaundice/ blood transfusion"
+        },
+        {
+          "document_id": "ICMR_STW_gastrointestinal-bleed-part-a_1065fc5d",
+          "guideline_title": "Gastrointestinal Bleed Part A",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "O/E - jaundice/ ascites/ splenomegaly"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "treatment:blood-transfusion",
+      "label": "Treatment",
+      "name": "blood transfusion",
+      "document_id": "ICMR_STW_gastrointestinal-bleed-part-a_1065fc5d",
+      "guideline_title": "Gastrointestinal Bleed Part A",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_gastrointestinal-bleed-part-a_1065fc5d",
+          "guideline_title": "Gastrointestinal Bleed Part A",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "H/o - alcohol intake/ jaundice/ blood transfusion"
+        },
+        {
+          "document_id": "ICMR_STW_gastrointestinal-bleed-part-a_1065fc5d",
+          "guideline_title": "Gastrointestinal Bleed Part A",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Blood transfusion"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "clinicalfinding:splenomegaly",
+      "label": "ClinicalFinding",
+      "name": "splenomegaly",
+      "document_id": "ICMR_STW_gastrointestinal-bleed-part-a_1065fc5d",
+      "guideline_title": "Gastrointestinal Bleed Part A",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_gastrointestinal-bleed-part-a_1065fc5d",
+          "guideline_title": "Gastrointestinal Bleed Part A",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "O/E - jaundice/ ascites/ splenomegaly"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "symptom:diarrhoea",
+      "label": "Symptom",
+      "name": "diarrhoea",
+      "document_id": "ICMR_STW_gastrointestinal-bleed-part-a_1065fc5d",
+      "guideline_title": "Gastrointestinal Bleed Part A",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_gastrointestinal-bleed-part-a_1065fc5d",
+          "guideline_title": "Gastrointestinal Bleed Part A",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "If lower GI Bleed: H/o fever/ diarrhea"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "recommendation:44221bb1ce8d2969ff970783",
+      "label": "Recommendation",
+      "name": "Give packed RBC/ whole blood if Hb <7 g/dL",
+      "document_id": "ICMR_STW_gastrointestinal-bleed-part-a_1065fc5d",
+      "guideline_title": "Gastrointestinal Bleed Part A",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_gastrointestinal-bleed-part-a_1065fc5d",
+          "guideline_title": "Gastrointestinal Bleed Part A",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Give packed RBC/ whole blood if Hb <7 g/dL"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "recommendation:492a298488a153823da6bbef",
+      "label": "Recommendation",
+      "name": "All cases of acute GI Bleed must undergo endoscopy within 24 hours of initial stabilisation.",
+      "document_id": "ICMR_STW_gastrointestinal-bleed-part-a_1065fc5d",
+      "guideline_title": "Gastrointestinal Bleed Part A",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_gastrointestinal-bleed-part-a_1065fc5d",
+          "guideline_title": "Gastrointestinal Bleed Part A",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "All cases of acute GI Bleed must undergo endoscopy within 24 hours of initial stabilisation."
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "disease:hepatitis",
+      "label": "Disease",
+      "name": "hepatitis",
+      "document_id": "ICMR_STW_gastrointestinal-bleed-part-a_1065fc5d",
+      "guideline_title": "Gastrointestinal Bleed Part A",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_gastrointestinal-bleed-part-a_1065fc5d",
+          "guideline_title": "Gastrointestinal Bleed Part A",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "HCV: Hepatitis C virus"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "referralcriteria:refer-all-high-risk-cases-after-initial",
+      "label": "ReferralCriteria",
+      "name": "Refer all high risk cases after initial",
+      "document_id": "ICMR_STW_gastrointestinal-bleed-part-a_1065fc5d",
+      "guideline_title": "Gastrointestinal Bleed Part A",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_gastrointestinal-bleed-part-a_1065fc5d",
+          "guideline_title": "Gastrointestinal Bleed Part A",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Refer all high risk cases after initial"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "referralcriteria:refer-to-part-b-of-treatment-workflow-for-endoscopic-therapy-and-or-surgery",
+      "label": "ReferralCriteria",
+      "name": "REFER TO PART B OF TREATMENT WORKFLOW FOR ENDOSCOPIC THERAPY AND/ OR SURGERY",
+      "document_id": "ICMR_STW_gastrointestinal-bleed-part-a_1065fc5d",
+      "guideline_title": "Gastrointestinal Bleed Part A",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_gastrointestinal-bleed-part-a_1065fc5d",
+          "guideline_title": "Gastrointestinal Bleed Part A",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "REFER TO PART B OF TREATMENT WORKFLOW FOR ENDOSCOPIC THERAPY AND/ OR SURGERY"
+        }
+      ],
+      "properties": {}
+    }
+  ],
+  "relationships": [
+    {
+      "id": "31f485a74c85bce777af1d8c4b5fcd7949d6103ae5b450be2eecd354939c5a9c",
+      "type": "PUBLISHED_BY",
+      "source_id": "guideline:gastrointestinal-bleed-part-a",
+      "source_label": "Guideline",
+      "target_id": "organization:department-of-health-research",
+      "target_label": "Organization",
+      "document_id": "ICMR_STW_gastrointestinal-bleed-part-a_1065fc5d",
+      "guideline_title": "Gastrointestinal Bleed Part A",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_gastrointestinal-bleed-part-a_1065fc5d",
+        "guideline_title": "Gastrointestinal Bleed Part A",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "©Department of Health Research, Ministry of Health & Family Welfare, Government of India."
+      },
+      "source_text": "©Department of Health Research, Ministry of Health & Family Welfare, Government of India."
+    },
+    {
+      "id": "6f41a453190120c3e93782ef5e84c167afc3e5837a30708479d7324551859cf6",
+      "type": "PART_OF_GUIDELINE",
+      "source_id": "workflow:acute-gastrointestinal-bleed-in-adults-part-a",
+      "source_label": "Workflow",
+      "target_id": "guideline:gastrointestinal-bleed-part-a",
+      "target_label": "Guideline",
+      "document_id": "ICMR_STW_gastrointestinal-bleed-part-a_1065fc5d",
+      "guideline_title": "Gastrointestinal Bleed Part A",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_gastrointestinal-bleed-part-a_1065fc5d",
+        "guideline_title": "Gastrointestinal Bleed Part A",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "ACUTE GASTROINTESTINAL BLEED IN ADULTS - PART A"
+      },
+      "source_text": "ACUTE GASTROINTESTINAL BLEED IN ADULTS - PART A"
+    },
+    {
+      "id": "ddfa79a5ccd9221b367745ac915fbf8d89d5581b44d2ac70b2daf442c07c7e52",
+      "type": "MENTIONS",
+      "source_id": "workflow:acute-gastrointestinal-bleed-in-adults-part-a",
+      "source_label": "Workflow",
+      "target_id": "disease:acute-gastrointestinal-bleed-in-adults-part-a",
+      "target_label": "Disease",
+      "document_id": "ICMR_STW_gastrointestinal-bleed-part-a_1065fc5d",
+      "guideline_title": "Gastrointestinal Bleed Part A",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_gastrointestinal-bleed-part-a_1065fc5d",
+        "guideline_title": "Gastrointestinal Bleed Part A",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "ACUTE GASTROINTESTINAL BLEED IN ADULTS - PART A"
+      },
+      "source_text": "ACUTE GASTROINTESTINAL BLEED IN ADULTS - PART A"
+    },
+    {
+      "id": "f927bbf959d4561ef99d2cbe8dffe735a5f44e4e44a1250822f0db77dd76e09a",
+      "type": "HAS_SECTION",
+      "source_id": "workflow:acute-gastrointestinal-bleed-in-adults-part-a",
+      "source_label": "Workflow",
+      "target_id": "section:acute-gastrointestinal-bleed-in-adults-part-a-diagnosis",
+      "target_label": "Section",
+      "document_id": "ICMR_STW_gastrointestinal-bleed-part-a_1065fc5d",
+      "guideline_title": "Gastrointestinal Bleed Part A",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_gastrointestinal-bleed-part-a_1065fc5d",
+        "guideline_title": "Gastrointestinal Bleed Part A",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Diagnosis"
+      },
+      "source_text": "Diagnosis"
+    },
+    {
+      "id": "9cff52d8a864fa07635b31c25c4271c0e6eeee51bd4246ac861d963ff02a2c68",
+      "type": "HAS_SECTION",
+      "source_id": "workflow:acute-gastrointestinal-bleed-in-adults-part-a",
+      "source_label": "Workflow",
+      "target_id": "section:acute-gastrointestinal-bleed-in-adults-part-a-investigations",
+      "target_label": "Section",
+      "document_id": "ICMR_STW_gastrointestinal-bleed-part-a_1065fc5d",
+      "guideline_title": "Gastrointestinal Bleed Part A",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_gastrointestinal-bleed-part-a_1065fc5d",
+        "guideline_title": "Gastrointestinal Bleed Part A",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "INVESTIGATIONS"
+      },
+      "source_text": "INVESTIGATIONS"
+    },
+    {
+      "id": "a3099da2c92efc87978cdcd6f0966159ebe76f265bdaca9748e9234e0ef59529",
+      "type": "HAS_SECTION",
+      "source_id": "workflow:acute-gastrointestinal-bleed-in-adults-part-a",
+      "source_label": "Workflow",
+      "target_id": "section:acute-gastrointestinal-bleed-in-adults-part-a-management",
+      "target_label": "Section",
+      "document_id": "ICMR_STW_gastrointestinal-bleed-part-a_1065fc5d",
+      "guideline_title": "Gastrointestinal Bleed Part A",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_gastrointestinal-bleed-part-a_1065fc5d",
+        "guideline_title": "Gastrointestinal Bleed Part A",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "MANAGEMENT"
+      },
+      "source_text": "MANAGEMENT"
+    },
+    {
+      "id": "92a99f5131c6151c79d60083ac66e1340af4d9c53976d324d224280c91a4c301",
+      "type": "HAS_CHUNK",
+      "source_id": "workflow:acute-gastrointestinal-bleed-in-adults-part-a",
+      "source_label": "Workflow",
+      "target_id": "clinicalchunk:9d1fde2d8c5ad9e3f2b9f42c",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_gastrointestinal-bleed-part-a_1065fc5d",
+      "guideline_title": "Gastrointestinal Bleed Part A",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_gastrointestinal-bleed-part-a_1065fc5d",
+        "guideline_title": "Gastrointestinal Bleed Part A",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Standard Treatment Workﬂow (STW) ACUTE GASTROINTESTINAL BLEED IN ADULTS - PART A ICD-10-K92.2 Diagnose Acute GI Bleed if there is history of Vomiting of blood (Hematemesis) CLINICAL EVALUATION Assess for History and examination Points towards Upper GI bleed Lower/Upper GI bleed Site of bleed Hematemesis/ blood in NG tube/ melena Fresh blood per rectum/ maroon stools Rapid blood loss Rate of blood loss Large volume hematemesis/ fresh blood/ frequent melena/ postural giddiness/ breathlessness/ hyp"
+      },
+      "source_text": "Standard Treatment Workﬂow (STW) ACUTE GASTROINTESTINAL BLEED IN ADULTS - PART A ICD-10-K92.2 Diagnose Acute GI Bleed if there is history of Vomiting of blood (Hematemesis) CLINICAL EVALUATION Assess for History and examination Points towards Upper GI bleed Lower/Upper GI bleed Site of bleed Hematemesis/ blood in NG tube/ melena Fresh blood per rectum/ maroon stools Rapid blood loss Rate of blood loss Large volume hematemesis/ fresh blood/ frequent melena/ postural giddiness/ breathlessness/ hyp"
+    },
+    {
+      "id": "79780a8b9d187813f1f6928ed58144420a9124d6cd95853cd1bb5d20295501d7",
+      "type": "HAS_CHUNK",
+      "source_id": "section:acute-gastrointestinal-bleed-in-adults-part-a-diagnosis",
+      "source_label": "Section",
+      "target_id": "clinicalchunk:9d1fde2d8c5ad9e3f2b9f42c",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_gastrointestinal-bleed-part-a_1065fc5d",
+      "guideline_title": "Gastrointestinal Bleed Part A",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_gastrointestinal-bleed-part-a_1065fc5d",
+        "guideline_title": "Gastrointestinal Bleed Part A",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Standard Treatment Workﬂow (STW) ACUTE GASTROINTESTINAL BLEED IN ADULTS - PART A ICD-10-K92.2 Diagnose Acute GI Bleed if there is history of Vomiting of blood (Hematemesis) CLINICAL EVALUATION Assess for History and examination Points towards Upper GI bleed Lower/Upper GI bleed Site of bleed Hematemesis/ blood in NG tube/ melena Fresh blood per rectum/ maroon stools Rapid blood loss Rate of blood loss Large volume hematemesis/ fresh blood/ frequent melena/ postural giddiness/ breathlessness/ hyp"
+      },
+      "source_text": "Standard Treatment Workﬂow (STW) ACUTE GASTROINTESTINAL BLEED IN ADULTS - PART A ICD-10-K92.2 Diagnose Acute GI Bleed if there is history of Vomiting of blood (Hematemesis) CLINICAL EVALUATION Assess for History and examination Points towards Upper GI bleed Lower/Upper GI bleed Site of bleed Hematemesis/ blood in NG tube/ melena Fresh blood per rectum/ maroon stools Rapid blood loss Rate of blood loss Large volume hematemesis/ fresh blood/ frequent melena/ postural giddiness/ breathlessness/ hyp"
+    },
+    {
+      "id": "a6f1b3a0a77a47e64a2ab104c4b384325571a0d3c236e2b3ccc01a0fd29d2aa5",
+      "type": "HAS_CHUNK",
+      "source_id": "section:acute-gastrointestinal-bleed-in-adults-part-a-diagnosis",
+      "source_label": "Section",
+      "target_id": "clinicalchunk:2b8c938cbf19c788b9c4f281",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_gastrointestinal-bleed-part-a_1065fc5d",
+      "guideline_title": "Gastrointestinal Bleed Part A",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_gastrointestinal-bleed-part-a_1065fc5d",
+        "guideline_title": "Gastrointestinal Bleed Part A",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "s documented Inj Terlipressin* 2 mg I.V. stat, followed by Terlipressin 1 mg 6 hourly X 3-5 days OR Inj. Somatostatin 250 μg I.V. stat, followed by 250 μg/ hr infusion X 3-5 days OR Inj. Octreotide 50 μg stat I.V. followed by 50 μg/ hr infusion X 3-5 days PPIs Vasoconstrictors Suspected variceal bleed Antibiotics Antibiotics All patients Lower GI bleed with fever * Avoid Terlipressin in patients with suspected heart disease or peripheral vascular disease. if patient is on Terlipressin examine fo"
+      },
+      "source_text": "s documented Inj Terlipressin* 2 mg I.V. stat, followed by Terlipressin 1 mg 6 hourly X 3-5 days OR Inj. Somatostatin 250 μg I.V. stat, followed by 250 μg/ hr infusion X 3-5 days OR Inj. Octreotide 50 μg stat I.V. followed by 50 μg/ hr infusion X 3-5 days PPIs Vasoconstrictors Suspected variceal bleed Antibiotics Antibiotics All patients Lower GI bleed with fever * Avoid Terlipressin in patients with suspected heart disease or peripheral vascular disease. if patient is on Terlipressin examine fo"
+    },
+    {
+      "id": "83f6e16d4044c67219c2868182ebb8d060e7e2ce89d618fb8e1997afbb973cf1",
+      "type": "HAS_CHUNK",
+      "source_id": "section:acute-gastrointestinal-bleed-in-adults-part-a-diagnosis",
+      "source_label": "Section",
+      "target_id": "clinicalchunk:46a9f12505b4105fbd8e42a3",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_gastrointestinal-bleed-part-a_1065fc5d",
+      "guideline_title": "Gastrointestinal Bleed Part A",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_gastrointestinal-bleed-part-a_1065fc5d",
+        "guideline_title": "Gastrointestinal Bleed Part A",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "ng to arrange blood INVESTIGATIONS Desirable Tests: Prothrombin time/ INR, liver function tests, blood urea and creatinine, HBsAg, Anti HCV ultrasound abdomen X 5 days Systolic BP <90 mmHg H/O Syncope Altered sensorium Oxygen saturation <90% Age >60 years and/ or signiﬁcant co-morbid conditions ASSESS FOR HIGH RISK (Classify as high risk if any of these are present) Pulse rate >100/min Refer all high risk cases after initial resuscitation Start supplemental oxygen at 2 L/min in high risk cases a"
+      },
+      "source_text": "ng to arrange blood INVESTIGATIONS Desirable Tests: Prothrombin time/ INR, liver function tests, blood urea and creatinine, HBsAg, Anti HCV ultrasound abdomen X 5 days Systolic BP <90 mmHg H/O Syncope Altered sensorium Oxygen saturation <90% Age >60 years and/ or signiﬁcant co-morbid conditions ASSESS FOR HIGH RISK (Classify as high risk if any of these are present) Pulse rate >100/min Refer all high risk cases after initial resuscitation Start supplemental oxygen at 2 L/min in high risk cases a"
+    },
+    {
+      "id": "48bd466ef2590d237f962cc59ef797280a8451e39c3331b85af0b5ec3ae55e9b",
+      "type": "HAS_CHUNK",
+      "source_id": "section:acute-gastrointestinal-bleed-in-adults-part-a-investigations",
+      "source_label": "Section",
+      "target_id": "clinicalchunk:46a9f12505b4105fbd8e42a3",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_gastrointestinal-bleed-part-a_1065fc5d",
+      "guideline_title": "Gastrointestinal Bleed Part A",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_gastrointestinal-bleed-part-a_1065fc5d",
+        "guideline_title": "Gastrointestinal Bleed Part A",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "ng to arrange blood INVESTIGATIONS Desirable Tests: Prothrombin time/ INR, liver function tests, blood urea and creatinine, HBsAg, Anti HCV ultrasound abdomen X 5 days Systolic BP <90 mmHg H/O Syncope Altered sensorium Oxygen saturation <90% Age >60 years and/ or signiﬁcant co-morbid conditions ASSESS FOR HIGH RISK (Classify as high risk if any of these are present) Pulse rate >100/min Refer all high risk cases after initial resuscitation Start supplemental oxygen at 2 L/min in high risk cases a"
+      },
+      "source_text": "ng to arrange blood INVESTIGATIONS Desirable Tests: Prothrombin time/ INR, liver function tests, blood urea and creatinine, HBsAg, Anti HCV ultrasound abdomen X 5 days Systolic BP <90 mmHg H/O Syncope Altered sensorium Oxygen saturation <90% Age >60 years and/ or signiﬁcant co-morbid conditions ASSESS FOR HIGH RISK (Classify as high risk if any of these are present) Pulse rate >100/min Refer all high risk cases after initial resuscitation Start supplemental oxygen at 2 L/min in high risk cases a"
+    },
+    {
+      "id": "7bf969a096cb282ba7239af603b496775d7502906dcf286ac80c5223f0714996",
+      "type": "HAS_CHUNK",
+      "source_id": "section:acute-gastrointestinal-bleed-in-adults-part-a-investigations",
+      "source_label": "Section",
+      "target_id": "clinicalchunk:9a2783db6975310b929ae0ef",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_gastrointestinal-bleed-part-a_1065fc5d",
+      "guideline_title": "Gastrointestinal Bleed Part A",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_gastrointestinal-bleed-part-a_1065fc5d",
+        "guideline_title": "Gastrointestinal Bleed Part A",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "TARGETS REFER TO PART B OF TREATMENT WORKFLOW FOR ENDOSCOPIC THERAPY AND/ OR SURGERY ABBREVIATIONS RED STOOLS BLACK STOOLS PHARMACOTHERAPY H/o - alcohol intake/ jaundice/ blood transfusion O/E - jaundice/ ascites/ splenomegaly H/o epigastric pain/ NSAID intake/ antiplatelets If lower GI Bleed: H/o fever/ diarrhea Variceal bleed Ulcer bleed Infective causes (eg: Typhoid) Etiology H/o bleeding per rectum with concomitant yellow stools Hemorrhoids/ rectal lesion This STW has been prepared by nation"
+      },
+      "source_text": "TARGETS REFER TO PART B OF TREATMENT WORKFLOW FOR ENDOSCOPIC THERAPY AND/ OR SURGERY ABBREVIATIONS RED STOOLS BLACK STOOLS PHARMACOTHERAPY H/o - alcohol intake/ jaundice/ blood transfusion O/E - jaundice/ ascites/ splenomegaly H/o epigastric pain/ NSAID intake/ antiplatelets If lower GI Bleed: H/o fever/ diarrhea Variceal bleed Ulcer bleed Infective causes (eg: Typhoid) Etiology H/o bleeding per rectum with concomitant yellow stools Hemorrhoids/ rectal lesion This STW has been prepared by nation"
+    },
+    {
+      "id": "1579e47695e2e99268909046d33cd2df94f7fb7b9c87efbe0fee93eb6462ca2e",
+      "type": "HAS_CHUNK",
+      "source_id": "section:acute-gastrointestinal-bleed-in-adults-part-a-investigations",
+      "source_label": "Section",
+      "target_id": "clinicalchunk:93a681c8305fe96164b12b99",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_gastrointestinal-bleed-part-a_1065fc5d",
+      "guideline_title": "Gastrointestinal Bleed Part A",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_gastrointestinal-bleed-part-a_1065fc5d",
+        "guideline_title": "Gastrointestinal Bleed Part A",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "ect consequences. Kindly visit the website of DHR for more information: (stw.icmr.org.in) for more information. ©Department of Health Research, Ministry of Health & Family Welfare, Government of India. July/ 2020 Department of Health Research Ministry of Health and Family Welfare, Government of India MANAGEMENT Blood transfusion Give packed RBC/ whole blood if Hb <7 g/dL (or Hb <9 g/dL in case pre-existing heart disease) Patient may need ICU care depending on the overall general condition. If pa"
+      },
+      "source_text": "ect consequences. Kindly visit the website of DHR for more information: (stw.icmr.org.in) for more information. ©Department of Health Research, Ministry of Health & Family Welfare, Government of India. July/ 2020 Department of Health Research Ministry of Health and Family Welfare, Government of India MANAGEMENT Blood transfusion Give packed RBC/ whole blood if Hb <7 g/dL (or Hb <9 g/dL in case pre-existing heart disease) Patient may need ICU care depending on the overall general condition. If pa"
+    },
+    {
+      "id": "178c638b0354126994c3d95d34e73415e2b466b9519cfaff083e174bb26db120",
+      "type": "HAS_CHUNK",
+      "source_id": "section:acute-gastrointestinal-bleed-in-adults-part-a-management",
+      "source_label": "Section",
+      "target_id": "clinicalchunk:93a681c8305fe96164b12b99",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_gastrointestinal-bleed-part-a_1065fc5d",
+      "guideline_title": "Gastrointestinal Bleed Part A",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_gastrointestinal-bleed-part-a_1065fc5d",
+        "guideline_title": "Gastrointestinal Bleed Part A",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "ect consequences. Kindly visit the website of DHR for more information: (stw.icmr.org.in) for more information. ©Department of Health Research, Ministry of Health & Family Welfare, Government of India. July/ 2020 Department of Health Research Ministry of Health and Family Welfare, Government of India MANAGEMENT Blood transfusion Give packed RBC/ whole blood if Hb <7 g/dL (or Hb <9 g/dL in case pre-existing heart disease) Patient may need ICU care depending on the overall general condition. If pa"
+      },
+      "source_text": "ect consequences. Kindly visit the website of DHR for more information: (stw.icmr.org.in) for more information. ©Department of Health Research, Ministry of Health & Family Welfare, Government of India. July/ 2020 Department of Health Research Ministry of Health and Family Welfare, Government of India MANAGEMENT Blood transfusion Give packed RBC/ whole blood if Hb <7 g/dL (or Hb <9 g/dL in case pre-existing heart disease) Patient may need ICU care depending on the overall general condition. If pa"
+    },
+    {
+      "id": "f1104e1eff839534992af7b9ca927ae369f81884ed2b0e23e69ae2d0d513af34",
+      "type": "HAS_CHUNK",
+      "source_id": "section:acute-gastrointestinal-bleed-in-adults-part-a-management",
+      "source_label": "Section",
+      "target_id": "clinicalchunk:42c847743f8cd10828e4a16a",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_gastrointestinal-bleed-part-a_1065fc5d",
+      "guideline_title": "Gastrointestinal Bleed Part A",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_gastrointestinal-bleed-part-a_1065fc5d",
+        "guideline_title": "Gastrointestinal Bleed Part A",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "astric NSAID: Nonsteroidal anti-inﬂammatory drugs PPIs: Proton pump inhibitors PTL: Platelet count RBC: Red blood cell TLC: Total leukocyte count"
+      },
+      "source_text": "astric NSAID: Nonsteroidal anti-inﬂammatory drugs PPIs: Proton pump inhibitors PTL: Platelet count RBC: Red blood cell TLC: Total leukocyte count"
+    },
+    {
+      "id": "850fc45c95195f76d1f476788c3702c172dafbc11d25b40b021b8d510d214d63",
+      "type": "SUPPORTED_BY",
+      "source_id": "icd10code:k92-2",
+      "source_label": "ICD10Code",
+      "target_id": "clinicalchunk:9d1fde2d8c5ad9e3f2b9f42c",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_gastrointestinal-bleed-part-a_1065fc5d",
+      "guideline_title": "Gastrointestinal Bleed Part A",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_gastrointestinal-bleed-part-a_1065fc5d",
+        "guideline_title": "Gastrointestinal Bleed Part A",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "ICD-10-K92.2"
+      },
+      "source_text": "ICD-10-K92.2"
+    },
+    {
+      "id": "ac6e3752855801651ee901501f271fcde6cabb21750f126e18771467ecd91cb7",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:9d1fde2d8c5ad9e3f2b9f42c",
+      "source_label": "ClinicalChunk",
+      "target_id": "icd10code:k92-2",
+      "target_label": "ICD10Code",
+      "document_id": "ICMR_STW_gastrointestinal-bleed-part-a_1065fc5d",
+      "guideline_title": "Gastrointestinal Bleed Part A",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_gastrointestinal-bleed-part-a_1065fc5d",
+        "guideline_title": "Gastrointestinal Bleed Part A",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "ICD-10-K92.2"
+      },
+      "source_text": "ICD-10-K92.2"
+    },
+    {
+      "id": "4e468b8ca1d70c208c4539e7faf4693315f9e076ce8e67c421ae0d4c4b261e2a",
+      "type": "MENTIONS",
+      "source_id": "disease:acute-gastrointestinal-bleed-in-adults-part-a",
+      "source_label": "Disease",
+      "target_id": "icd10code:k92-2",
+      "target_label": "ICD10Code",
+      "document_id": "ICMR_STW_gastrointestinal-bleed-part-a_1065fc5d",
+      "guideline_title": "Gastrointestinal Bleed Part A",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_gastrointestinal-bleed-part-a_1065fc5d",
+        "guideline_title": "Gastrointestinal Bleed Part A",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "ICD-10-K92.2"
+      },
+      "source_text": "ICD-10-K92.2"
+    },
+    {
+      "id": "8bb4d684de3f948e57299523fca28104b9a70b000e75c7647068b678a98a6156",
+      "type": "SUPPORTED_BY",
+      "source_id": "symptom:vomiting",
+      "source_label": "Symptom",
+      "target_id": "clinicalchunk:9d1fde2d8c5ad9e3f2b9f42c",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_gastrointestinal-bleed-part-a_1065fc5d",
+      "guideline_title": "Gastrointestinal Bleed Part A",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_gastrointestinal-bleed-part-a_1065fc5d",
+        "guideline_title": "Gastrointestinal Bleed Part A",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Vomiting of blood"
+      },
+      "source_text": "Vomiting of blood"
+    },
+    {
+      "id": "98caeb72b46918a92de56c2078e5b728d1fcfbfcbe6ea5adfbe8a593f0ad84e4",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:9d1fde2d8c5ad9e3f2b9f42c",
+      "source_label": "ClinicalChunk",
+      "target_id": "symptom:vomiting",
+      "target_label": "Symptom",
+      "document_id": "ICMR_STW_gastrointestinal-bleed-part-a_1065fc5d",
+      "guideline_title": "Gastrointestinal Bleed Part A",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_gastrointestinal-bleed-part-a_1065fc5d",
+        "guideline_title": "Gastrointestinal Bleed Part A",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Vomiting of blood"
+      },
+      "source_text": "Vomiting of blood"
+    },
+    {
+      "id": "7e7f68f1d00660fdf98f5c0cf807a7e040084d3499b3310da32b2b952131c07e",
+      "type": "HAS_SYMPTOM",
+      "source_id": "disease:acute-gastrointestinal-bleed-in-adults-part-a",
+      "source_label": "Disease",
+      "target_id": "symptom:vomiting",
+      "target_label": "Symptom",
+      "document_id": "ICMR_STW_gastrointestinal-bleed-part-a_1065fc5d",
+      "guideline_title": "Gastrointestinal Bleed Part A",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_gastrointestinal-bleed-part-a_1065fc5d",
+        "guideline_title": "Gastrointestinal Bleed Part A",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Vomiting of blood"
+      },
+      "source_text": "Vomiting of blood"
+    },
+    {
+      "id": "a81be9773922cabd48eb3869391644ac44aeb6649d21e24098286b936df34a98",
+      "type": "SUPPORTED_BY",
+      "source_id": "symptom:shortness-of-breath",
+      "source_label": "Symptom",
+      "target_id": "clinicalchunk:9d1fde2d8c5ad9e3f2b9f42c",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_gastrointestinal-bleed-part-a_1065fc5d",
+      "guideline_title": "Gastrointestinal Bleed Part A",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_gastrointestinal-bleed-part-a_1065fc5d",
+        "guideline_title": "Gastrointestinal Bleed Part A",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "melena/ postural giddiness/ breathlessness/ hypotension"
+      },
+      "source_text": "melena/ postural giddiness/ breathlessness/ hypotension"
+    },
+    {
+      "id": "c43b6d20cda5e6fc282d94b121d643db06dab9a13294aa04e9383be686132765",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:9d1fde2d8c5ad9e3f2b9f42c",
+      "source_label": "ClinicalChunk",
+      "target_id": "symptom:shortness-of-breath",
+      "target_label": "Symptom",
+      "document_id": "ICMR_STW_gastrointestinal-bleed-part-a_1065fc5d",
+      "guideline_title": "Gastrointestinal Bleed Part A",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_gastrointestinal-bleed-part-a_1065fc5d",
+        "guideline_title": "Gastrointestinal Bleed Part A",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "melena/ postural giddiness/ breathlessness/ hypotension"
+      },
+      "source_text": "melena/ postural giddiness/ breathlessness/ hypotension"
+    },
+    {
+      "id": "c325384fce9841512f2c279e2f2f73aa1afeaa73553d76b630b7702b5abafc70",
+      "type": "HAS_SYMPTOM",
+      "source_id": "disease:acute-gastrointestinal-bleed-in-adults-part-a",
+      "source_label": "Disease",
+      "target_id": "symptom:shortness-of-breath",
+      "target_label": "Symptom",
+      "document_id": "ICMR_STW_gastrointestinal-bleed-part-a_1065fc5d",
+      "guideline_title": "Gastrointestinal Bleed Part A",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_gastrointestinal-bleed-part-a_1065fc5d",
+        "guideline_title": "Gastrointestinal Bleed Part A",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "melena/ postural giddiness/ breathlessness/ hypotension"
+      },
+      "source_text": "melena/ postural giddiness/ breathlessness/ hypotension"
+    },
+    {
+      "id": "35f0c224e900b9f98b72eca50bcf21e5c772f0f6e931d084a71403795636d626",
+      "type": "SUPPORTED_BY",
+      "source_id": "clinicalfinding:hypotension",
+      "source_label": "ClinicalFinding",
+      "target_id": "clinicalchunk:9d1fde2d8c5ad9e3f2b9f42c",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_gastrointestinal-bleed-part-a_1065fc5d",
+      "guideline_title": "Gastrointestinal Bleed Part A",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_gastrointestinal-bleed-part-a_1065fc5d",
+        "guideline_title": "Gastrointestinal Bleed Part A",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "melena/ postural giddiness/ breathlessness/ hypotension"
+      },
+      "source_text": "melena/ postural giddiness/ breathlessness/ hypotension"
+    },
+    {
+      "id": "439289bf55b72dcf9f1cc71ee6120db825db0b1f9e99b18f61a3113ba1cf5fe2",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:9d1fde2d8c5ad9e3f2b9f42c",
+      "source_label": "ClinicalChunk",
+      "target_id": "clinicalfinding:hypotension",
+      "target_label": "ClinicalFinding",
+      "document_id": "ICMR_STW_gastrointestinal-bleed-part-a_1065fc5d",
+      "guideline_title": "Gastrointestinal Bleed Part A",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_gastrointestinal-bleed-part-a_1065fc5d",
+        "guideline_title": "Gastrointestinal Bleed Part A",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "melena/ postural giddiness/ breathlessness/ hypotension"
+      },
+      "source_text": "melena/ postural giddiness/ breathlessness/ hypotension"
+    },
+    {
+      "id": "7f40ef4ac8c9511755c197de42b6b97321cc4ebd20d73a48b19de2745bf78ef7",
+      "type": "HAS_FINDING",
+      "source_id": "disease:acute-gastrointestinal-bleed-in-adults-part-a",
+      "source_label": "Disease",
+      "target_id": "clinicalfinding:hypotension",
+      "target_label": "ClinicalFinding",
+      "document_id": "ICMR_STW_gastrointestinal-bleed-part-a_1065fc5d",
+      "guideline_title": "Gastrointestinal Bleed Part A",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_gastrointestinal-bleed-part-a_1065fc5d",
+        "guideline_title": "Gastrointestinal Bleed Part A",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "melena/ postural giddiness/ breathlessness/ hypotension"
+      },
+      "source_text": "melena/ postural giddiness/ breathlessness/ hypotension"
+    },
+    {
+      "id": "09a34e80d539a8e6bfe5ddbce9ca576e310c60cc613aaa47cb9c65c3a28ac04b",
+      "type": "SUPPORTED_BY",
+      "source_id": "medication:aspirin",
+      "source_label": "Medication",
+      "target_id": "clinicalchunk:9d1fde2d8c5ad9e3f2b9f42c",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_gastrointestinal-bleed-part-a_1065fc5d",
+      "guideline_title": "Gastrointestinal Bleed Part A",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_gastrointestinal-bleed-part-a_1065fc5d",
+        "guideline_title": "Gastrointestinal Bleed Part A",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Aspirin/ NSAIDs/ antiplatelets/ anticoagulants"
+      },
+      "source_text": "Aspirin/ NSAIDs/ antiplatelets/ anticoagulants"
+    },
+    {
+      "id": "4980f9481b33b608946ffdae266a41007e573057d292fec128c52e97823934cd",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:9d1fde2d8c5ad9e3f2b9f42c",
+      "source_label": "ClinicalChunk",
+      "target_id": "medication:aspirin",
+      "target_label": "Medication",
+      "document_id": "ICMR_STW_gastrointestinal-bleed-part-a_1065fc5d",
+      "guideline_title": "Gastrointestinal Bleed Part A",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_gastrointestinal-bleed-part-a_1065fc5d",
+        "guideline_title": "Gastrointestinal Bleed Part A",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Aspirin/ NSAIDs/ antiplatelets/ anticoagulants"
+      },
+      "source_text": "Aspirin/ NSAIDs/ antiplatelets/ anticoagulants"
+    },
+    {
+      "id": "82ba9714a95739a8930e90f83adfd4cf441ba46df479c1ed75187be7a56e3bbb",
+      "type": "SUPPORTED_BY",
+      "source_id": "medication:pantoprazole",
+      "source_label": "Medication",
+      "target_id": "clinicalchunk:9d1fde2d8c5ad9e3f2b9f42c",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_gastrointestinal-bleed-part-a_1065fc5d",
+      "guideline_title": "Gastrointestinal Bleed Part A",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_gastrointestinal-bleed-part-a_1065fc5d",
+        "guideline_title": "Gastrointestinal Bleed Part A",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Inj. Pantoprazole or Esomeprazole 80 mg I.V. stat, followed by 40 mg 12 hourly; if I.V."
+      },
+      "source_text": "Inj. Pantoprazole or Esomeprazole 80 mg I.V. stat, followed by 40 mg 12 hourly; if I.V."
+    },
+    {
+      "id": "6ed98ccd9b57d31808c0675538551a055f56bdc72eff4fb4e0905da42a928ee6",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:9d1fde2d8c5ad9e3f2b9f42c",
+      "source_label": "ClinicalChunk",
+      "target_id": "medication:pantoprazole",
+      "target_label": "Medication",
+      "document_id": "ICMR_STW_gastrointestinal-bleed-part-a_1065fc5d",
+      "guideline_title": "Gastrointestinal Bleed Part A",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_gastrointestinal-bleed-part-a_1065fc5d",
+        "guideline_title": "Gastrointestinal Bleed Part A",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Inj. Pantoprazole or Esomeprazole 80 mg I.V. stat, followed by 40 mg 12 hourly; if I.V."
+      },
+      "source_text": "Inj. Pantoprazole or Esomeprazole 80 mg I.V. stat, followed by 40 mg 12 hourly; if I.V."
+    },
+    {
+      "id": "2e0e8b572d4dbdae17db37056be611c76ecaf7382c38d6ecdc3d1ddc8b4e4922",
+      "type": "SUPPORTED_BY",
+      "source_id": "symptom:fever",
+      "source_label": "Symptom",
+      "target_id": "clinicalchunk:2b8c938cbf19c788b9c4f281",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_gastrointestinal-bleed-part-a_1065fc5d",
+      "guideline_title": "Gastrointestinal Bleed Part A",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_gastrointestinal-bleed-part-a_1065fc5d",
+        "guideline_title": "Gastrointestinal Bleed Part A",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "with fever"
+      },
+      "source_text": "with fever"
+    },
+    {
+      "id": "c2dcc370281014a024aabd969a3326c36eec048ac27818f4fd5a56e128f61afe",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:2b8c938cbf19c788b9c4f281",
+      "source_label": "ClinicalChunk",
+      "target_id": "symptom:fever",
+      "target_label": "Symptom",
+      "document_id": "ICMR_STW_gastrointestinal-bleed-part-a_1065fc5d",
+      "guideline_title": "Gastrointestinal Bleed Part A",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_gastrointestinal-bleed-part-a_1065fc5d",
+        "guideline_title": "Gastrointestinal Bleed Part A",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "with fever"
+      },
+      "source_text": "with fever"
+    },
+    {
+      "id": "571495b748287b7a82d4a8021ef10b094447260da4bec710906b9ede2d2e0cc4",
+      "type": "HAS_SYMPTOM",
+      "source_id": "disease:acute-gastrointestinal-bleed-in-adults-part-a",
+      "source_label": "Disease",
+      "target_id": "symptom:fever",
+      "target_label": "Symptom",
+      "document_id": "ICMR_STW_gastrointestinal-bleed-part-a_1065fc5d",
+      "guideline_title": "Gastrointestinal Bleed Part A",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_gastrointestinal-bleed-part-a_1065fc5d",
+        "guideline_title": "Gastrointestinal Bleed Part A",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "with fever"
+      },
+      "source_text": "with fever"
+    },
+    {
+      "id": "0ad7ab76445548757cdbeb27ec958ec1c05350aa26fb192e6d473427a69b6e04",
+      "type": "SUPPORTED_BY",
+      "source_id": "diagnostictest:avoid-terlipressin-in-patients-with-suspected-heart-disease-or",
+      "source_label": "DiagnosticTest",
+      "target_id": "clinicalchunk:2b8c938cbf19c788b9c4f281",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_gastrointestinal-bleed-part-a_1065fc5d",
+      "guideline_title": "Gastrointestinal Bleed Part A",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_gastrointestinal-bleed-part-a_1065fc5d",
+        "guideline_title": "Gastrointestinal Bleed Part A",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "* Avoid Terlipressin in patients with suspected heart disease or"
+      },
+      "source_text": "* Avoid Terlipressin in patients with suspected heart disease or"
+    },
+    {
+      "id": "05e6ed692f031cb2922503fa7ded95cdd247a952fc9d6c39fd0fb047fe870751",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:2b8c938cbf19c788b9c4f281",
+      "source_label": "ClinicalChunk",
+      "target_id": "diagnostictest:avoid-terlipressin-in-patients-with-suspected-heart-disease-or",
+      "target_label": "DiagnosticTest",
+      "document_id": "ICMR_STW_gastrointestinal-bleed-part-a_1065fc5d",
+      "guideline_title": "Gastrointestinal Bleed Part A",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_gastrointestinal-bleed-part-a_1065fc5d",
+        "guideline_title": "Gastrointestinal Bleed Part A",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "* Avoid Terlipressin in patients with suspected heart disease or"
+      },
+      "source_text": "* Avoid Terlipressin in patients with suspected heart disease or"
+    },
+    {
+      "id": "6b2f1b29d6e2f12ad43fe7666c1da39b1a7b0af69ace2866edef6ac730fd4616",
+      "type": "DIAGNOSED_BY",
+      "source_id": "disease:acute-gastrointestinal-bleed-in-adults-part-a",
+      "source_label": "Disease",
+      "target_id": "diagnostictest:avoid-terlipressin-in-patients-with-suspected-heart-disease-or",
+      "target_label": "DiagnosticTest",
+      "document_id": "ICMR_STW_gastrointestinal-bleed-part-a_1065fc5d",
+      "guideline_title": "Gastrointestinal Bleed Part A",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_gastrointestinal-bleed-part-a_1065fc5d",
+        "guideline_title": "Gastrointestinal Bleed Part A",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "* Avoid Terlipressin in patients with suspected heart disease or"
+      },
+      "source_text": "* Avoid Terlipressin in patients with suspected heart disease or"
+    },
+    {
+      "id": "ff260275f059de7f7afd7c3043febb76bc404ea9fa020e225da7551d9245e0dc",
+      "type": "SUPPORTED_BY",
+      "source_id": "medication:ceftriaxone",
+      "source_label": "Medication",
+      "target_id": "clinicalchunk:2b8c938cbf19c788b9c4f281",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_gastrointestinal-bleed-part-a_1065fc5d",
+      "guideline_title": "Gastrointestinal Bleed Part A",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_gastrointestinal-bleed-part-a_1065fc5d",
+        "guideline_title": "Gastrointestinal Bleed Part A",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Inj Ceftriaxone I.V. 1 g 12 hourly x 3-5 days"
+      },
+      "source_text": "Inj Ceftriaxone I.V. 1 g 12 hourly x 3-5 days"
+    },
+    {
+      "id": "12ed6a6fdb14d184d141f16602186dff20ffe7f3f55f583e650509127a5bd232",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:2b8c938cbf19c788b9c4f281",
+      "source_label": "ClinicalChunk",
+      "target_id": "medication:ceftriaxone",
+      "target_label": "Medication",
+      "document_id": "ICMR_STW_gastrointestinal-bleed-part-a_1065fc5d",
+      "guideline_title": "Gastrointestinal Bleed Part A",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_gastrointestinal-bleed-part-a_1065fc5d",
+        "guideline_title": "Gastrointestinal Bleed Part A",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Inj Ceftriaxone I.V. 1 g 12 hourly x 3-5 days"
+      },
+      "source_text": "Inj Ceftriaxone I.V. 1 g 12 hourly x 3-5 days"
+    },
+    {
+      "id": "29ce711fcf22543e980c2748645972342e7166bfa341fab414ff5b8e241791f0",
+      "type": "SUPPORTED_BY",
+      "source_id": "medication:cefotaxime",
+      "source_label": "Medication",
+      "target_id": "clinicalchunk:2b8c938cbf19c788b9c4f281",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_gastrointestinal-bleed-part-a_1065fc5d",
+      "guideline_title": "Gastrointestinal Bleed Part A",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_gastrointestinal-bleed-part-a_1065fc5d",
+        "guideline_title": "Gastrointestinal Bleed Part A",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Inj Cefotaxime I.V. 1 g 8 hourly X 3-5 days"
+      },
+      "source_text": "Inj Cefotaxime I.V. 1 g 8 hourly X 3-5 days"
+    },
+    {
+      "id": "ffaac1feab555b7333f5a32da0d3386c65464cc3264ba5e6c77f879b9c24e119",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:2b8c938cbf19c788b9c4f281",
+      "source_label": "ClinicalChunk",
+      "target_id": "medication:cefotaxime",
+      "target_label": "Medication",
+      "document_id": "ICMR_STW_gastrointestinal-bleed-part-a_1065fc5d",
+      "guideline_title": "Gastrointestinal Bleed Part A",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_gastrointestinal-bleed-part-a_1065fc5d",
+        "guideline_title": "Gastrointestinal Bleed Part A",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Inj Cefotaxime I.V. 1 g 8 hourly X 3-5 days"
+      },
+      "source_text": "Inj Cefotaxime I.V. 1 g 8 hourly X 3-5 days"
+    },
+    {
+      "id": "973e215f4efab0684a5b969be4873975ce67425963fc39a10ccbd55a2653b67e",
+      "type": "SUPPORTED_BY",
+      "source_id": "medication:metronidazole",
+      "source_label": "Medication",
+      "target_id": "clinicalchunk:2b8c938cbf19c788b9c4f281",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_gastrointestinal-bleed-part-a_1065fc5d",
+      "guideline_title": "Gastrointestinal Bleed Part A",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_gastrointestinal-bleed-part-a_1065fc5d",
+        "guideline_title": "Gastrointestinal Bleed Part A",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Inj Metronidazole 500 mg I.V. 8 hourly"
+      },
+      "source_text": "Inj Metronidazole 500 mg I.V. 8 hourly"
+    },
+    {
+      "id": "d71d5ae64bce2e7031db94c23d463f8f12a96315a29faa9530e057552a91ed70",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:2b8c938cbf19c788b9c4f281",
+      "source_label": "ClinicalChunk",
+      "target_id": "medication:metronidazole",
+      "target_label": "Medication",
+      "document_id": "ICMR_STW_gastrointestinal-bleed-part-a_1065fc5d",
+      "guideline_title": "Gastrointestinal Bleed Part A",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_gastrointestinal-bleed-part-a_1065fc5d",
+        "guideline_title": "Gastrointestinal Bleed Part A",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Inj Metronidazole 500 mg I.V. 8 hourly"
+      },
+      "source_text": "Inj Metronidazole 500 mg I.V. 8 hourly"
+    },
+    {
+      "id": "4fd967ce88a29b18684039652b76160d7ceb37fdd672ff8d8ead7ef957a27ac7",
+      "type": "SUPPORTED_BY",
+      "source_id": "symptom:bleeding",
+      "source_label": "Symptom",
+      "target_id": "clinicalchunk:2b8c938cbf19c788b9c4f281",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_gastrointestinal-bleed-part-a_1065fc5d",
+      "guideline_title": "Gastrointestinal Bleed Part A",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_gastrointestinal-bleed-part-a_1065fc5d",
+        "guideline_title": "Gastrointestinal Bleed Part A",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Bleeding per rectum"
+      },
+      "source_text": "Bleeding per rectum"
+    },
+    {
+      "id": "15c0b6c4bbc266ec78c88e8996fd871ebe889cdd53c91a50d44a42ce68f6db81",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:2b8c938cbf19c788b9c4f281",
+      "source_label": "ClinicalChunk",
+      "target_id": "symptom:bleeding",
+      "target_label": "Symptom",
+      "document_id": "ICMR_STW_gastrointestinal-bleed-part-a_1065fc5d",
+      "guideline_title": "Gastrointestinal Bleed Part A",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_gastrointestinal-bleed-part-a_1065fc5d",
+        "guideline_title": "Gastrointestinal Bleed Part A",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Bleeding per rectum"
+      },
+      "source_text": "Bleeding per rectum"
+    },
+    {
+      "id": "5257cc2f6192e4a4a3884350a8422ca515531abdd03011dfa2cb040776a3bb74",
+      "type": "HAS_SYMPTOM",
+      "source_id": "disease:acute-gastrointestinal-bleed-in-adults-part-a",
+      "source_label": "Disease",
+      "target_id": "symptom:bleeding",
+      "target_label": "Symptom",
+      "document_id": "ICMR_STW_gastrointestinal-bleed-part-a_1065fc5d",
+      "guideline_title": "Gastrointestinal Bleed Part A",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_gastrointestinal-bleed-part-a_1065fc5d",
+        "guideline_title": "Gastrointestinal Bleed Part A",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Bleeding per rectum"
+      },
+      "source_text": "Bleeding per rectum"
+    },
+    {
+      "id": "ae1d79fef7ffd6b00a5ee8bf3afd4441afa2547e15307dbd7395b72ae3e244de",
+      "type": "SUPPORTED_BY",
+      "source_id": "diagnostictest:haemoglobin",
+      "source_label": "DiagnosticTest",
+      "target_id": "clinicalchunk:2b8c938cbf19c788b9c4f281",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_gastrointestinal-bleed-part-a_1065fc5d",
+      "guideline_title": "Gastrointestinal Bleed Part A",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_gastrointestinal-bleed-part-a_1065fc5d",
+        "guideline_title": "Gastrointestinal Bleed Part A",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Hemoglobin,"
+      },
+      "source_text": "Hemoglobin,"
+    },
+    {
+      "id": "01509e3daae8a6791847aabe04d13b7bd41409df3a880223432e7d4eb5e35e09",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:2b8c938cbf19c788b9c4f281",
+      "source_label": "ClinicalChunk",
+      "target_id": "diagnostictest:haemoglobin",
+      "target_label": "DiagnosticTest",
+      "document_id": "ICMR_STW_gastrointestinal-bleed-part-a_1065fc5d",
+      "guideline_title": "Gastrointestinal Bleed Part A",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_gastrointestinal-bleed-part-a_1065fc5d",
+        "guideline_title": "Gastrointestinal Bleed Part A",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Hemoglobin,"
+      },
+      "source_text": "Hemoglobin,"
+    },
+    {
+      "id": "fe7e278c3a6378cdcf4d20ab582f02ad656d1f4ea240ca5e8b2d9e9d63638b10",
+      "type": "DIAGNOSED_BY",
+      "source_id": "disease:acute-gastrointestinal-bleed-in-adults-part-a",
+      "source_label": "Disease",
+      "target_id": "diagnostictest:haemoglobin",
+      "target_label": "DiagnosticTest",
+      "document_id": "ICMR_STW_gastrointestinal-bleed-part-a_1065fc5d",
+      "guideline_title": "Gastrointestinal Bleed Part A",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_gastrointestinal-bleed-part-a_1065fc5d",
+        "guideline_title": "Gastrointestinal Bleed Part A",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Hemoglobin,"
+      },
+      "source_text": "Hemoglobin,"
+    },
+    {
+      "id": "3c828b73bdd418d4bac81c181bc92ba9276c637eba05f41cf2b2180b3452ad91",
+      "type": "SUPPORTED_BY",
+      "source_id": "diagnostictest:blood-urea",
+      "source_label": "DiagnosticTest",
+      "target_id": "clinicalchunk:46a9f12505b4105fbd8e42a3",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_gastrointestinal-bleed-part-a_1065fc5d",
+      "guideline_title": "Gastrointestinal Bleed Part A",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_gastrointestinal-bleed-part-a_1065fc5d",
+        "guideline_title": "Gastrointestinal Bleed Part A",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "blood urea and"
+      },
+      "source_text": "blood urea and"
+    },
+    {
+      "id": "ee4675cbc640d8782b0dde57bad9bd211230f41824f70909252db1313871fc2c",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:46a9f12505b4105fbd8e42a3",
+      "source_label": "ClinicalChunk",
+      "target_id": "diagnostictest:blood-urea",
+      "target_label": "DiagnosticTest",
+      "document_id": "ICMR_STW_gastrointestinal-bleed-part-a_1065fc5d",
+      "guideline_title": "Gastrointestinal Bleed Part A",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_gastrointestinal-bleed-part-a_1065fc5d",
+        "guideline_title": "Gastrointestinal Bleed Part A",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "blood urea and"
+      },
+      "source_text": "blood urea and"
+    },
+    {
+      "id": "e4bd2840ea36bdd7e97812c3ef90b33f858e0773778a5eba3788c69c7a07c377",
+      "type": "REQUIRES_TEST",
+      "source_id": "disease:acute-gastrointestinal-bleed-in-adults-part-a",
+      "source_label": "Disease",
+      "target_id": "diagnostictest:blood-urea",
+      "target_label": "DiagnosticTest",
+      "document_id": "ICMR_STW_gastrointestinal-bleed-part-a_1065fc5d",
+      "guideline_title": "Gastrointestinal Bleed Part A",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_gastrointestinal-bleed-part-a_1065fc5d",
+        "guideline_title": "Gastrointestinal Bleed Part A",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "blood urea and"
+      },
+      "source_text": "blood urea and"
+    },
+    {
+      "id": "4be69dd827252a5fa5d619c45cd3f708123ca449c4f0d0cf2d6d90329d5c0857",
+      "type": "SUPPORTED_BY",
+      "source_id": "diagnostictest:serum-creatinine",
+      "source_label": "DiagnosticTest",
+      "target_id": "clinicalchunk:46a9f12505b4105fbd8e42a3",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_gastrointestinal-bleed-part-a_1065fc5d",
+      "guideline_title": "Gastrointestinal Bleed Part A",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_gastrointestinal-bleed-part-a_1065fc5d",
+        "guideline_title": "Gastrointestinal Bleed Part A",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "creatinine,"
+      },
+      "source_text": "creatinine,"
+    },
+    {
+      "id": "507668a7cc1435d9908249e6a6c28b45bbc64da41d21b73c3982bcccf2a9a697",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:46a9f12505b4105fbd8e42a3",
+      "source_label": "ClinicalChunk",
+      "target_id": "diagnostictest:serum-creatinine",
+      "target_label": "DiagnosticTest",
+      "document_id": "ICMR_STW_gastrointestinal-bleed-part-a_1065fc5d",
+      "guideline_title": "Gastrointestinal Bleed Part A",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_gastrointestinal-bleed-part-a_1065fc5d",
+        "guideline_title": "Gastrointestinal Bleed Part A",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "creatinine,"
+      },
+      "source_text": "creatinine,"
+    },
+    {
+      "id": "8f0a3c63ea015990b2eef734ca018d6ac5c2779a7c27aceec60980a4fff0fe59",
+      "type": "REQUIRES_TEST",
+      "source_id": "disease:acute-gastrointestinal-bleed-in-adults-part-a",
+      "source_label": "Disease",
+      "target_id": "diagnostictest:serum-creatinine",
+      "target_label": "DiagnosticTest",
+      "document_id": "ICMR_STW_gastrointestinal-bleed-part-a_1065fc5d",
+      "guideline_title": "Gastrointestinal Bleed Part A",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_gastrointestinal-bleed-part-a_1065fc5d",
+        "guideline_title": "Gastrointestinal Bleed Part A",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "creatinine,"
+      },
+      "source_text": "creatinine,"
+    },
+    {
+      "id": "5ec4793a35de8818049a6932e636de474c4547eba4eaddbeaed6ffd29cf1eb87",
+      "type": "SUPPORTED_BY",
+      "source_id": "diagnostictest:ultrasonography",
+      "source_label": "DiagnosticTest",
+      "target_id": "clinicalchunk:46a9f12505b4105fbd8e42a3",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_gastrointestinal-bleed-part-a_1065fc5d",
+      "guideline_title": "Gastrointestinal Bleed Part A",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_gastrointestinal-bleed-part-a_1065fc5d",
+        "guideline_title": "Gastrointestinal Bleed Part A",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "ultrasound abdomen"
+      },
+      "source_text": "ultrasound abdomen"
+    },
+    {
+      "id": "a6da1947a63ec37215e654f6793805b0b886b11d874191cba1fc428df2dd6699",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:46a9f12505b4105fbd8e42a3",
+      "source_label": "ClinicalChunk",
+      "target_id": "diagnostictest:ultrasonography",
+      "target_label": "DiagnosticTest",
+      "document_id": "ICMR_STW_gastrointestinal-bleed-part-a_1065fc5d",
+      "guideline_title": "Gastrointestinal Bleed Part A",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_gastrointestinal-bleed-part-a_1065fc5d",
+        "guideline_title": "Gastrointestinal Bleed Part A",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "ultrasound abdomen"
+      },
+      "source_text": "ultrasound abdomen"
+    },
+    {
+      "id": "2dee47628256c6fec6f79620cd74d898aad904ebff0c60eaf6f5d9a4d56341fc",
+      "type": "REQUIRES_TEST",
+      "source_id": "disease:acute-gastrointestinal-bleed-in-adults-part-a",
+      "source_label": "Disease",
+      "target_id": "diagnostictest:ultrasonography",
+      "target_label": "DiagnosticTest",
+      "document_id": "ICMR_STW_gastrointestinal-bleed-part-a_1065fc5d",
+      "guideline_title": "Gastrointestinal Bleed Part A",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_gastrointestinal-bleed-part-a_1065fc5d",
+        "guideline_title": "Gastrointestinal Bleed Part A",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "ultrasound abdomen"
+      },
+      "source_text": "ultrasound abdomen"
+    },
+    {
+      "id": "3349a4148f4979ee407acd4c4e69d7f5cbb23fa40358fe5b8a4b09b73c36c23a",
+      "type": "SUPPORTED_BY",
+      "source_id": "symptom:syncope",
+      "source_label": "Symptom",
+      "target_id": "clinicalchunk:46a9f12505b4105fbd8e42a3",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_gastrointestinal-bleed-part-a_1065fc5d",
+      "guideline_title": "Gastrointestinal Bleed Part A",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_gastrointestinal-bleed-part-a_1065fc5d",
+        "guideline_title": "Gastrointestinal Bleed Part A",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "H/O Syncope"
+      },
+      "source_text": "H/O Syncope"
+    },
+    {
+      "id": "09f6827a2e7bcbb6839839773ce0b20505db6474441f268a9d6c71aceb95f86f",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:46a9f12505b4105fbd8e42a3",
+      "source_label": "ClinicalChunk",
+      "target_id": "symptom:syncope",
+      "target_label": "Symptom",
+      "document_id": "ICMR_STW_gastrointestinal-bleed-part-a_1065fc5d",
+      "guideline_title": "Gastrointestinal Bleed Part A",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_gastrointestinal-bleed-part-a_1065fc5d",
+        "guideline_title": "Gastrointestinal Bleed Part A",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "H/O Syncope"
+      },
+      "source_text": "H/O Syncope"
+    },
+    {
+      "id": "3a4c3fe4b692db793efa824ba35fd43e4ef3635d940d9933d7429376e38f72d2",
+      "type": "HAS_SYMPTOM",
+      "source_id": "disease:acute-gastrointestinal-bleed-in-adults-part-a",
+      "source_label": "Disease",
+      "target_id": "symptom:syncope",
+      "target_label": "Symptom",
+      "document_id": "ICMR_STW_gastrointestinal-bleed-part-a_1065fc5d",
+      "guideline_title": "Gastrointestinal Bleed Part A",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_gastrointestinal-bleed-part-a_1065fc5d",
+        "guideline_title": "Gastrointestinal Bleed Part A",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "H/O Syncope"
+      },
+      "source_text": "H/O Syncope"
+    },
+    {
+      "id": "738f68b0559037fda16c43e74ca0e088e395d2c138ea90bd5b6df770c2d81f51",
+      "type": "SUPPORTED_BY",
+      "source_id": "clinicalfinding:altered-sensorium",
+      "source_label": "ClinicalFinding",
+      "target_id": "clinicalchunk:46a9f12505b4105fbd8e42a3",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_gastrointestinal-bleed-part-a_1065fc5d",
+      "guideline_title": "Gastrointestinal Bleed Part A",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_gastrointestinal-bleed-part-a_1065fc5d",
+        "guideline_title": "Gastrointestinal Bleed Part A",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Altered sensorium"
+      },
+      "source_text": "Altered sensorium"
+    },
+    {
+      "id": "442f886a5a3d1f761d19c5b9011d4fb9acee1ef6f1309016c1f232e117b82f13",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:46a9f12505b4105fbd8e42a3",
+      "source_label": "ClinicalChunk",
+      "target_id": "clinicalfinding:altered-sensorium",
+      "target_label": "ClinicalFinding",
+      "document_id": "ICMR_STW_gastrointestinal-bleed-part-a_1065fc5d",
+      "guideline_title": "Gastrointestinal Bleed Part A",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_gastrointestinal-bleed-part-a_1065fc5d",
+        "guideline_title": "Gastrointestinal Bleed Part A",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Altered sensorium"
+      },
+      "source_text": "Altered sensorium"
+    },
+    {
+      "id": "8c7cec76ce13fee9f90c7d60ab9073e70de6a24d1af449545f23eac91807a6be",
+      "type": "HAS_FINDING",
+      "source_id": "disease:acute-gastrointestinal-bleed-in-adults-part-a",
+      "source_label": "Disease",
+      "target_id": "clinicalfinding:altered-sensorium",
+      "target_label": "ClinicalFinding",
+      "document_id": "ICMR_STW_gastrointestinal-bleed-part-a_1065fc5d",
+      "guideline_title": "Gastrointestinal Bleed Part A",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_gastrointestinal-bleed-part-a_1065fc5d",
+        "guideline_title": "Gastrointestinal Bleed Part A",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Altered sensorium"
+      },
+      "source_text": "Altered sensorium"
+    },
+    {
+      "id": "f93921cafe47474b063144e0d8bf93e4d0bf1e977b9446ecbb0ded98edf18079",
+      "type": "SUPPORTED_BY",
+      "source_id": "clinicalfinding:shock",
+      "source_label": "ClinicalFinding",
+      "target_id": "clinicalchunk:46a9f12505b4105fbd8e42a3",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_gastrointestinal-bleed-part-a_1065fc5d",
+      "guideline_title": "Gastrointestinal Bleed Part A",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_gastrointestinal-bleed-part-a_1065fc5d",
+        "guideline_title": "Gastrointestinal Bleed Part A",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "in high risk cases and those in shock"
+      },
+      "source_text": "in high risk cases and those in shock"
+    },
+    {
+      "id": "c0a96b869bd0fba34e1db9e0b7031d7aef2e15a582ed792e8d933f3ca6491fcc",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:46a9f12505b4105fbd8e42a3",
+      "source_label": "ClinicalChunk",
+      "target_id": "clinicalfinding:shock",
+      "target_label": "ClinicalFinding",
+      "document_id": "ICMR_STW_gastrointestinal-bleed-part-a_1065fc5d",
+      "guideline_title": "Gastrointestinal Bleed Part A",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_gastrointestinal-bleed-part-a_1065fc5d",
+        "guideline_title": "Gastrointestinal Bleed Part A",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "in high risk cases and those in shock"
+      },
+      "source_text": "in high risk cases and those in shock"
+    },
+    {
+      "id": "945c214c9282d2ccced55b344e9f627e57e457eb4eb7b3f141702cd08f0d7045",
+      "type": "HAS_FINDING",
+      "source_id": "disease:acute-gastrointestinal-bleed-in-adults-part-a",
+      "source_label": "Disease",
+      "target_id": "clinicalfinding:shock",
+      "target_label": "ClinicalFinding",
+      "document_id": "ICMR_STW_gastrointestinal-bleed-part-a_1065fc5d",
+      "guideline_title": "Gastrointestinal Bleed Part A",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_gastrointestinal-bleed-part-a_1065fc5d",
+        "guideline_title": "Gastrointestinal Bleed Part A",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "in high risk cases and those in shock"
+      },
+      "source_text": "in high risk cases and those in shock"
+    },
+    {
+      "id": "888bf49040aa302b1de1cd81deec9cc96a66d02d420514d49fb81eaeb5e4fe8a",
+      "type": "SUPPORTED_BY",
+      "source_id": "disease:myocardial-infarction",
+      "source_label": "Disease",
+      "target_id": "clinicalchunk:46a9f12505b4105fbd8e42a3",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_gastrointestinal-bleed-part-a_1065fc5d",
+      "guideline_title": "Gastrointestinal Bleed Part A",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_gastrointestinal-bleed-part-a_1065fc5d",
+        "guideline_title": "Gastrointestinal Bleed Part A",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "If H/o recent myocardial infarction or"
+      },
+      "source_text": "If H/o recent myocardial infarction or"
+    },
+    {
+      "id": "1c011bb8ce42b5a7d01c63c25d9527421257e32b8f6945809cc0ff520002f341",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:46a9f12505b4105fbd8e42a3",
+      "source_label": "ClinicalChunk",
+      "target_id": "disease:myocardial-infarction",
+      "target_label": "Disease",
+      "document_id": "ICMR_STW_gastrointestinal-bleed-part-a_1065fc5d",
+      "guideline_title": "Gastrointestinal Bleed Part A",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_gastrointestinal-bleed-part-a_1065fc5d",
+        "guideline_title": "Gastrointestinal Bleed Part A",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "If H/o recent myocardial infarction or"
+      },
+      "source_text": "If H/o recent myocardial infarction or"
+    },
+    {
+      "id": "4994702e31045870e4f818cad7cbad328b2fa9c96b4799bd37f06a3cbf87f416",
+      "type": "SUPPORTED_BY",
+      "source_id": "clinicalfinding:jaundice",
+      "source_label": "ClinicalFinding",
+      "target_id": "clinicalchunk:9a2783db6975310b929ae0ef",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_gastrointestinal-bleed-part-a_1065fc5d",
+      "guideline_title": "Gastrointestinal Bleed Part A",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_gastrointestinal-bleed-part-a_1065fc5d",
+        "guideline_title": "Gastrointestinal Bleed Part A",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "H/o - alcohol intake/ jaundice/ blood transfusion"
+      },
+      "source_text": "H/o - alcohol intake/ jaundice/ blood transfusion"
+    },
+    {
+      "id": "528d9c3d3a9f66f291e3c3206edba79f2d5e5c27f68ecbe57340d49bc9134b4d",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:9a2783db6975310b929ae0ef",
+      "source_label": "ClinicalChunk",
+      "target_id": "clinicalfinding:jaundice",
+      "target_label": "ClinicalFinding",
+      "document_id": "ICMR_STW_gastrointestinal-bleed-part-a_1065fc5d",
+      "guideline_title": "Gastrointestinal Bleed Part A",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_gastrointestinal-bleed-part-a_1065fc5d",
+        "guideline_title": "Gastrointestinal Bleed Part A",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "H/o - alcohol intake/ jaundice/ blood transfusion"
+      },
+      "source_text": "H/o - alcohol intake/ jaundice/ blood transfusion"
+    },
+    {
+      "id": "d7d92e1de9a738315cc6a0f4afdb4d365a6c3b8a78ed296648173098a61af632",
+      "type": "HAS_FINDING",
+      "source_id": "disease:acute-gastrointestinal-bleed-in-adults-part-a",
+      "source_label": "Disease",
+      "target_id": "clinicalfinding:jaundice",
+      "target_label": "ClinicalFinding",
+      "document_id": "ICMR_STW_gastrointestinal-bleed-part-a_1065fc5d",
+      "guideline_title": "Gastrointestinal Bleed Part A",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_gastrointestinal-bleed-part-a_1065fc5d",
+        "guideline_title": "Gastrointestinal Bleed Part A",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "H/o - alcohol intake/ jaundice/ blood transfusion"
+      },
+      "source_text": "H/o - alcohol intake/ jaundice/ blood transfusion"
+    },
+    {
+      "id": "24cdb0ea6e334afe9894003eeffee2a07be7b1edaf88408d9ea293ed16f57279",
+      "type": "SUPPORTED_BY",
+      "source_id": "treatment:blood-transfusion",
+      "source_label": "Treatment",
+      "target_id": "clinicalchunk:9a2783db6975310b929ae0ef",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_gastrointestinal-bleed-part-a_1065fc5d",
+      "guideline_title": "Gastrointestinal Bleed Part A",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_gastrointestinal-bleed-part-a_1065fc5d",
+        "guideline_title": "Gastrointestinal Bleed Part A",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "H/o - alcohol intake/ jaundice/ blood transfusion"
+      },
+      "source_text": "H/o - alcohol intake/ jaundice/ blood transfusion"
+    },
+    {
+      "id": "d0441caa6ac166943be8832f067db10e92821db39f1365564205c4ba510f4070",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:9a2783db6975310b929ae0ef",
+      "source_label": "ClinicalChunk",
+      "target_id": "treatment:blood-transfusion",
+      "target_label": "Treatment",
+      "document_id": "ICMR_STW_gastrointestinal-bleed-part-a_1065fc5d",
+      "guideline_title": "Gastrointestinal Bleed Part A",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_gastrointestinal-bleed-part-a_1065fc5d",
+        "guideline_title": "Gastrointestinal Bleed Part A",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "H/o - alcohol intake/ jaundice/ blood transfusion"
+      },
+      "source_text": "H/o - alcohol intake/ jaundice/ blood transfusion"
+    },
+    {
+      "id": "6b5d87c45731d1e62dbd1e73bb8e65fa71800ff0403e684746995c581f73b79e",
+      "type": "SUPPORTED_BY",
+      "source_id": "clinicalfinding:splenomegaly",
+      "source_label": "ClinicalFinding",
+      "target_id": "clinicalchunk:9a2783db6975310b929ae0ef",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_gastrointestinal-bleed-part-a_1065fc5d",
+      "guideline_title": "Gastrointestinal Bleed Part A",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_gastrointestinal-bleed-part-a_1065fc5d",
+        "guideline_title": "Gastrointestinal Bleed Part A",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "O/E - jaundice/ ascites/ splenomegaly"
+      },
+      "source_text": "O/E - jaundice/ ascites/ splenomegaly"
+    },
+    {
+      "id": "e78faf30930b0f6b50823a1994c5ef528e5039be5f2a47e4e2e875851bffa1d8",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:9a2783db6975310b929ae0ef",
+      "source_label": "ClinicalChunk",
+      "target_id": "clinicalfinding:splenomegaly",
+      "target_label": "ClinicalFinding",
+      "document_id": "ICMR_STW_gastrointestinal-bleed-part-a_1065fc5d",
+      "guideline_title": "Gastrointestinal Bleed Part A",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_gastrointestinal-bleed-part-a_1065fc5d",
+        "guideline_title": "Gastrointestinal Bleed Part A",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "O/E - jaundice/ ascites/ splenomegaly"
+      },
+      "source_text": "O/E - jaundice/ ascites/ splenomegaly"
+    },
+    {
+      "id": "fb084cb7dfd60d664c2de3de4ad3972ce7545904fce4d418553b481ae440d301",
+      "type": "HAS_FINDING",
+      "source_id": "disease:acute-gastrointestinal-bleed-in-adults-part-a",
+      "source_label": "Disease",
+      "target_id": "clinicalfinding:splenomegaly",
+      "target_label": "ClinicalFinding",
+      "document_id": "ICMR_STW_gastrointestinal-bleed-part-a_1065fc5d",
+      "guideline_title": "Gastrointestinal Bleed Part A",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_gastrointestinal-bleed-part-a_1065fc5d",
+        "guideline_title": "Gastrointestinal Bleed Part A",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "O/E - jaundice/ ascites/ splenomegaly"
+      },
+      "source_text": "O/E - jaundice/ ascites/ splenomegaly"
+    },
+    {
+      "id": "314994c0eebc368f0240f036d4a1192cfad08865b2a1d3d45ca3e7da0e975fe3",
+      "type": "SUPPORTED_BY",
+      "source_id": "symptom:diarrhoea",
+      "source_label": "Symptom",
+      "target_id": "clinicalchunk:9a2783db6975310b929ae0ef",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_gastrointestinal-bleed-part-a_1065fc5d",
+      "guideline_title": "Gastrointestinal Bleed Part A",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_gastrointestinal-bleed-part-a_1065fc5d",
+        "guideline_title": "Gastrointestinal Bleed Part A",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "If lower GI Bleed: H/o fever/ diarrhea"
+      },
+      "source_text": "If lower GI Bleed: H/o fever/ diarrhea"
+    },
+    {
+      "id": "aa18833437cfc953324fdf9ed30bc5d8c8bcddff03e84b593cceac345796db5e",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:9a2783db6975310b929ae0ef",
+      "source_label": "ClinicalChunk",
+      "target_id": "symptom:diarrhoea",
+      "target_label": "Symptom",
+      "document_id": "ICMR_STW_gastrointestinal-bleed-part-a_1065fc5d",
+      "guideline_title": "Gastrointestinal Bleed Part A",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_gastrointestinal-bleed-part-a_1065fc5d",
+        "guideline_title": "Gastrointestinal Bleed Part A",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "If lower GI Bleed: H/o fever/ diarrhea"
+      },
+      "source_text": "If lower GI Bleed: H/o fever/ diarrhea"
+    },
+    {
+      "id": "8365dce188f346f9561425ad6dffadba410a772ca758e4778109884585f6cc8f",
+      "type": "HAS_SYMPTOM",
+      "source_id": "disease:acute-gastrointestinal-bleed-in-adults-part-a",
+      "source_label": "Disease",
+      "target_id": "symptom:diarrhoea",
+      "target_label": "Symptom",
+      "document_id": "ICMR_STW_gastrointestinal-bleed-part-a_1065fc5d",
+      "guideline_title": "Gastrointestinal Bleed Part A",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_gastrointestinal-bleed-part-a_1065fc5d",
+        "guideline_title": "Gastrointestinal Bleed Part A",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "If lower GI Bleed: H/o fever/ diarrhea"
+      },
+      "source_text": "If lower GI Bleed: H/o fever/ diarrhea"
+    },
+    {
+      "id": "64cbcdb6d0a397ee0e43b3c287af58c66c264b965d96a7801385494f4003baa6",
+      "type": "HAS_RECOMMENDATION",
+      "source_id": "section:acute-gastrointestinal-bleed-in-adults-part-a-management",
+      "source_label": "Section",
+      "target_id": "recommendation:44221bb1ce8d2969ff970783",
+      "target_label": "Recommendation",
+      "document_id": "ICMR_STW_gastrointestinal-bleed-part-a_1065fc5d",
+      "guideline_title": "Gastrointestinal Bleed Part A",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_gastrointestinal-bleed-part-a_1065fc5d",
+        "guideline_title": "Gastrointestinal Bleed Part A",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Give packed RBC/ whole blood if Hb <7 g/dL"
+      },
+      "source_text": "Give packed RBC/ whole blood if Hb <7 g/dL"
+    },
+    {
+      "id": "aa2f8e19575db3868b9a6f040272e639c45aca032574709e07580e88ea90ebd6",
+      "type": "SUPPORTED_BY",
+      "source_id": "recommendation:44221bb1ce8d2969ff970783",
+      "source_label": "Recommendation",
+      "target_id": "clinicalchunk:93a681c8305fe96164b12b99",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_gastrointestinal-bleed-part-a_1065fc5d",
+      "guideline_title": "Gastrointestinal Bleed Part A",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_gastrointestinal-bleed-part-a_1065fc5d",
+        "guideline_title": "Gastrointestinal Bleed Part A",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Give packed RBC/ whole blood if Hb <7 g/dL"
+      },
+      "source_text": "Give packed RBC/ whole blood if Hb <7 g/dL"
+    },
+    {
+      "id": "9c3e17d74caa0c8da2b0bafe906e737a3fcca6c51379201d07df0fd95f84ccae",
+      "type": "HAS_RECOMMENDATION",
+      "source_id": "disease:acute-gastrointestinal-bleed-in-adults-part-a",
+      "source_label": "Disease",
+      "target_id": "recommendation:44221bb1ce8d2969ff970783",
+      "target_label": "Recommendation",
+      "document_id": "ICMR_STW_gastrointestinal-bleed-part-a_1065fc5d",
+      "guideline_title": "Gastrointestinal Bleed Part A",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_gastrointestinal-bleed-part-a_1065fc5d",
+        "guideline_title": "Gastrointestinal Bleed Part A",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Give packed RBC/ whole blood if Hb <7 g/dL"
+      },
+      "source_text": "Give packed RBC/ whole blood if Hb <7 g/dL"
+    },
+    {
+      "id": "16040d81eb0b2391707fafd73d6b427e84390afbd4081b08969d9ae3e44e6769",
+      "type": "HAS_RECOMMENDATION",
+      "source_id": "section:acute-gastrointestinal-bleed-in-adults-part-a-management",
+      "source_label": "Section",
+      "target_id": "recommendation:492a298488a153823da6bbef",
+      "target_label": "Recommendation",
+      "document_id": "ICMR_STW_gastrointestinal-bleed-part-a_1065fc5d",
+      "guideline_title": "Gastrointestinal Bleed Part A",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_gastrointestinal-bleed-part-a_1065fc5d",
+        "guideline_title": "Gastrointestinal Bleed Part A",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "All cases of acute GI Bleed must undergo endoscopy within 24 hours of initial stabilisation."
+      },
+      "source_text": "All cases of acute GI Bleed must undergo endoscopy within 24 hours of initial stabilisation."
+    },
+    {
+      "id": "7e8f5d9a777ebc5356dea544a4bab4ac02f3498f7d293c79f31190911a1ce354",
+      "type": "SUPPORTED_BY",
+      "source_id": "recommendation:492a298488a153823da6bbef",
+      "source_label": "Recommendation",
+      "target_id": "clinicalchunk:93a681c8305fe96164b12b99",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_gastrointestinal-bleed-part-a_1065fc5d",
+      "guideline_title": "Gastrointestinal Bleed Part A",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_gastrointestinal-bleed-part-a_1065fc5d",
+        "guideline_title": "Gastrointestinal Bleed Part A",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "All cases of acute GI Bleed must undergo endoscopy within 24 hours of initial stabilisation."
+      },
+      "source_text": "All cases of acute GI Bleed must undergo endoscopy within 24 hours of initial stabilisation."
+    },
+    {
+      "id": "7c131b1725b3d41c738a7b5bbc05e2a5eeccb04bd36cf39695713bf3aacc860e",
+      "type": "HAS_RECOMMENDATION",
+      "source_id": "disease:acute-gastrointestinal-bleed-in-adults-part-a",
+      "source_label": "Disease",
+      "target_id": "recommendation:492a298488a153823da6bbef",
+      "target_label": "Recommendation",
+      "document_id": "ICMR_STW_gastrointestinal-bleed-part-a_1065fc5d",
+      "guideline_title": "Gastrointestinal Bleed Part A",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_gastrointestinal-bleed-part-a_1065fc5d",
+        "guideline_title": "Gastrointestinal Bleed Part A",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "All cases of acute GI Bleed must undergo endoscopy within 24 hours of initial stabilisation."
+      },
+      "source_text": "All cases of acute GI Bleed must undergo endoscopy within 24 hours of initial stabilisation."
+    },
+    {
+      "id": "4f9de1c9c5040c400fcd3716c8444e3ea16e3f8182313f310a865884b68afe3b",
+      "type": "SUPPORTED_BY",
+      "source_id": "disease:hepatitis",
+      "source_label": "Disease",
+      "target_id": "clinicalchunk:93a681c8305fe96164b12b99",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_gastrointestinal-bleed-part-a_1065fc5d",
+      "guideline_title": "Gastrointestinal Bleed Part A",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_gastrointestinal-bleed-part-a_1065fc5d",
+        "guideline_title": "Gastrointestinal Bleed Part A",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "HCV: Hepatitis C virus"
+      },
+      "source_text": "HCV: Hepatitis C virus"
+    },
+    {
+      "id": "3e2253b8e6fc17a23f6aadd6608aa94ace770a3b9c1b13975780946350b0ccba",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:93a681c8305fe96164b12b99",
+      "source_label": "ClinicalChunk",
+      "target_id": "disease:hepatitis",
+      "target_label": "Disease",
+      "document_id": "ICMR_STW_gastrointestinal-bleed-part-a_1065fc5d",
+      "guideline_title": "Gastrointestinal Bleed Part A",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_gastrointestinal-bleed-part-a_1065fc5d",
+        "guideline_title": "Gastrointestinal Bleed Part A",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "HCV: Hepatitis C virus"
+      },
+      "source_text": "HCV: Hepatitis C virus"
+    },
+    {
+      "id": "0de410ecb422c4ed64c158384a483b1e9513b07b7f5ab5564e8b9338a04de950",
+      "type": "SUPPORTED_BY",
+      "source_id": "referralcriteria:refer-all-high-risk-cases-after-initial",
+      "source_label": "ReferralCriteria",
+      "target_id": "clinicalchunk:46a9f12505b4105fbd8e42a3",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_gastrointestinal-bleed-part-a_1065fc5d",
+      "guideline_title": "Gastrointestinal Bleed Part A",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_gastrointestinal-bleed-part-a_1065fc5d",
+        "guideline_title": "Gastrointestinal Bleed Part A",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Refer all high risk cases after initial"
+      },
+      "source_text": "Refer all high risk cases after initial"
+    },
+    {
+      "id": "3bc627e5ab386bc386cbb39307c0f8e0f787f230f5d0c189307d07d29d431974",
+      "type": "REFER_IF",
+      "source_id": "disease:acute-gastrointestinal-bleed-in-adults-part-a",
+      "source_label": "Disease",
+      "target_id": "referralcriteria:refer-all-high-risk-cases-after-initial",
+      "target_label": "ReferralCriteria",
+      "document_id": "ICMR_STW_gastrointestinal-bleed-part-a_1065fc5d",
+      "guideline_title": "Gastrointestinal Bleed Part A",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_gastrointestinal-bleed-part-a_1065fc5d",
+        "guideline_title": "Gastrointestinal Bleed Part A",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Refer all high risk cases after initial"
+      },
+      "source_text": "Refer all high risk cases after initial"
+    },
+    {
+      "id": "8040838ea537fe4f60b82a70028ed1f4875d0a63379ac710da353a6b6be84eee",
+      "type": "SUPPORTED_BY",
+      "source_id": "referralcriteria:refer-to-part-b-of-treatment-workflow-for-endoscopic-therapy-and-or-surgery",
+      "source_label": "ReferralCriteria",
+      "target_id": "clinicalchunk:9a2783db6975310b929ae0ef",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_gastrointestinal-bleed-part-a_1065fc5d",
+      "guideline_title": "Gastrointestinal Bleed Part A",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_gastrointestinal-bleed-part-a_1065fc5d",
+        "guideline_title": "Gastrointestinal Bleed Part A",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "REFER TO PART B OF TREATMENT WORKFLOW FOR ENDOSCOPIC THERAPY AND/ OR SURGERY"
+      },
+      "source_text": "REFER TO PART B OF TREATMENT WORKFLOW FOR ENDOSCOPIC THERAPY AND/ OR SURGERY"
+    },
+    {
+      "id": "8fb60657be34b65cf7c6ea3f1a72b8d9057b1ec7808ca22e23f030152ceaf375",
+      "type": "REFER_IF",
+      "source_id": "disease:acute-gastrointestinal-bleed-in-adults-part-a",
+      "source_label": "Disease",
+      "target_id": "referralcriteria:refer-to-part-b-of-treatment-workflow-for-endoscopic-therapy-and-or-surgery",
+      "target_label": "ReferralCriteria",
+      "document_id": "ICMR_STW_gastrointestinal-bleed-part-a_1065fc5d",
+      "guideline_title": "Gastrointestinal Bleed Part A",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_gastrointestinal-bleed-part-a_1065fc5d",
+        "guideline_title": "Gastrointestinal Bleed Part A",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "REFER TO PART B OF TREATMENT WORKFLOW FOR ENDOSCOPIC THERAPY AND/ OR SURGERY"
+      },
+      "source_text": "REFER TO PART B OF TREATMENT WORKFLOW FOR ENDOSCOPIC THERAPY AND/ OR SURGERY"
+    }
+  ]
+}

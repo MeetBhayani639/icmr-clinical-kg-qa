@@ -1,0 +1,3106 @@
+{
+  "document_id": "ICMR_STW_acute-paralysis_2b5cb3aa",
+  "guideline_title": "Acute paralysis",
+  "source_checksum": "85c8759ab6297174d0f54007884e2fbeecf8e1c285d5fbcdb0918ff9c41f74fc",
+  "extraction_method": "rule_nlp_extracted",
+  "node_count": 45,
+  "relationship_count": 108,
+  "nodes": [
+    {
+      "id": "guideline:acute-paralysis",
+      "label": "Guideline",
+      "name": "Acute paralysis",
+      "document_id": "ICMR_STW_acute-paralysis_2b5cb3aa",
+      "guideline_title": "Acute paralysis",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_acute-paralysis_2b5cb3aa",
+          "guideline_title": "Acute paralysis",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Acute paralysis"
+        }
+      ],
+      "properties": {
+        "source_url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1725952346_neurology_acute_paralysis.pdf",
+        "original_filename": "ICMR_STW_acute-paralysis_2b5cb3aa.pdf",
+        "specialty": "Neurology"
+      }
+    },
+    {
+      "id": "organization:indian-council-of-medical-research",
+      "label": "Organization",
+      "name": "Indian Council of Medical Research",
+      "document_id": "ICMR_STW_acute-paralysis_2b5cb3aa",
+      "guideline_title": "Acute paralysis",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_acute-paralysis_2b5cb3aa",
+          "guideline_title": "Acute paralysis",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "© Indian Council of Medical Research and Department of Health Research, Ministry of Health & Family Welfare, Government of India."
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "organization:department-of-health-research",
+      "label": "Organization",
+      "name": "Department of Health Research",
+      "document_id": "ICMR_STW_acute-paralysis_2b5cb3aa",
+      "guideline_title": "Acute paralysis",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_acute-paralysis_2b5cb3aa",
+          "guideline_title": "Acute paralysis",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Department of Health Research"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "disease:for-the",
+      "label": "Disease",
+      "name": "for the",
+      "document_id": "ICMR_STW_acute-paralysis_2b5cb3aa",
+      "guideline_title": "Acute paralysis",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_acute-paralysis_2b5cb3aa",
+          "guideline_title": "Acute paralysis",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "for the"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "workflow:for-the",
+      "label": "Workflow",
+      "name": "for the",
+      "document_id": "ICMR_STW_acute-paralysis_2b5cb3aa",
+      "guideline_title": "Acute paralysis",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_acute-paralysis_2b5cb3aa",
+          "guideline_title": "Acute paralysis",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "for the"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "section:for-the-management",
+      "label": "Section",
+      "name": "for the — Management",
+      "document_id": "ICMR_STW_acute-paralysis_2b5cb3aa",
+      "guideline_title": "Acute paralysis",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_acute-paralysis_2b5cb3aa",
+          "guideline_title": "Acute paralysis",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "MANAGEMENT"
+        }
+      ],
+      "properties": {
+        "section_type": "Management"
+      }
+    },
+    {
+      "id": "section:for-the-discharge-criteria",
+      "label": "Section",
+      "name": "for the — Discharge Criteria",
+      "document_id": "ICMR_STW_acute-paralysis_2b5cb3aa",
+      "guideline_title": "Acute paralysis",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_acute-paralysis_2b5cb3aa",
+          "guideline_title": "Acute paralysis",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "DISCHARGE CRITERIA"
+        }
+      ],
+      "properties": {
+        "section_type": "Discharge Criteria"
+      }
+    },
+    {
+      "id": "clinicalchunk:29a9a56a5240a0d1fbd56f2c",
+      "label": "ClinicalChunk",
+      "name": "Standard Treatment Workflow (STW) for the APPROACH TO ACUTE PARALYSIS ICD 10 G82, G83 PRESENTATION WITH ACUTE ONSET (WITHIN HOURS TO DAYS) PARAPLEGIA OR QUADRIPLEGIA Are There Any Signs Of Upper Motor Neuron (UMN) Involvement? • Brisk reflexes • Extensor plantar • Increased tone • Sensory level • Bladder or bowel incontinence NO YES Is the weakness predominantly proximal or distal? Likely to be : ∙ Acute myelopathy like tuberculosis ∙ Trauma ∙ Tumor ∙ Transverse myelitis ∙ Epidural abscess ∙ Spinal cord stroke KEEP A HIGH THRESHOLD FOR INVASIVE PROCEDURES Likely to be : • Guillain Barre Syndrome (GBS) or • Hypokalemic periodic paralysis. Presence of Lower Motor Neuron (LMN) signs like wasting, absent reflexes and sensory impairment WEAKNESS PROXIMAL WEAKNESS DISTAL • Transfer/ refer to nearest district hospital/ medical college with NCS and EMG facilities. • CSF for cells and biochemistry •",
+      "document_id": "ICMR_STW_acute-paralysis_2b5cb3aa",
+      "guideline_title": "Acute paralysis",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_acute-paralysis_2b5cb3aa",
+          "guideline_title": "Acute paralysis",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Standard Treatment Workﬂow (STW) for the APPROACH TO ACUTE PARALYSIS ICD 10 G82, G83 PRESENTATION WITH ACUTE ONSET (WITHIN HOURS TO DAYS) PARAPLEGIA OR QUADRIPLEGIA Are There Any Signs Of Upper Motor Neuron (UMN) Involvement? • Brisk reﬂexes • Extensor plantar • Increased tone • Sensory level • Bladder or bowel incontinence NO YES Is the weakness predominantly proximal or distal? Likely to be : ∙ Acute myelopathy like tuberculosis ∙ Trauma ∙ Tumor ∙ Transverse myelitis ∙ Epidural abscess ∙ Spina"
+        }
+      ],
+      "properties": {
+        "text": "Standard Treatment Workﬂow (STW) for the APPROACH TO ACUTE PARALYSIS ICD 10 G82, G83 PRESENTATION WITH ACUTE ONSET (WITHIN HOURS TO DAYS) PARAPLEGIA OR QUADRIPLEGIA Are There Any Signs Of Upper Motor Neuron (UMN) Involvement? • Brisk reﬂexes • Extensor plantar • Increased tone • Sensory level • Bladder or bowel incontinence NO YES Is the weakness predominantly proximal or distal? Likely to be : ∙ Acute myelopathy like tuberculosis ∙ Trauma ∙ Tumor ∙ Transverse myelitis ∙ Epidural abscess ∙ Spinal cord stroke KEEP A HIGH THRESHOLD FOR INVASIVE PROCEDURES Likely to be : • Guillain Barre Syndrome (GBS) or • Hypokalemic periodic paralysis. Presence of Lower Motor Neuron (LMN) signs like wasting, absent reﬂexes and sensory impairment WEAKNESS PROXIMAL WEAKNESS DISTAL • Transfer/ refer to nearest district hospital/ medical college with NCS and EMG facilities. • CSF for cells and biochemistry •",
+        "status": "extracted"
+      }
+    },
+    {
+      "id": "clinicalchunk:c4aa729559f59d041135e277",
+      "label": "ClinicalChunk",
+      "name": "Treatment as per diagnosis • After treatment follow up at CHC for medications and rehabilitation MANAGEMENT REFLEXES ABSENT REFLEXES PRESENT • Check pulse BP and respiration • Check serum K+ levels • Intubate if unable to complete sentences, single breath count low and breath holding time low and chest expansion poor • Transfer/ refer to nearest District Hospital/ medical college with facility for doing plasma exchange or giving IVIg and presence of ventilator. • After treatment follow up at CHC for medications and rehabilitation MANAGEMENT • Check pulse, BP and respiration • If retention of urine present then catheterize • Transfer/ refer to nearest district hospital/ medical college with MRI facility • Treatment will depend on MRI and other investigation • After treatment follow up at CHC for medications and rehabilitation MANAGEMENT If the weakness is fatigable or If extra ocular mov",
+      "document_id": "ICMR_STW_acute-paralysis_2b5cb3aa",
+      "guideline_title": "Acute paralysis",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_acute-paralysis_2b5cb3aa",
+          "guideline_title": "Acute paralysis",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Treatment as per diagnosis • After treatment follow up at CHC for medications and rehabilitation MANAGEMENT REFLEXES ABSENT REFLEXES PRESENT • Check pulse BP and respiration • Check serum K+ levels • Intubate if unable to complete sentences, single breath count low and breath holding time low and chest expansion poor • Transfer/ refer to nearest District Hospital/ medical college with facility for doing plasma exchange or giving IVIg and presence of ventilator. • After treatment follow up at CHC"
+        }
+      ],
+      "properties": {
+        "text": "Treatment as per diagnosis • After treatment follow up at CHC for medications and rehabilitation MANAGEMENT REFLEXES ABSENT REFLEXES PRESENT • Check pulse BP and respiration • Check serum K+ levels • Intubate if unable to complete sentences, single breath count low and breath holding time low and chest expansion poor • Transfer/ refer to nearest District Hospital/ medical college with facility for doing plasma exchange or giving IVIg and presence of ventilator. • After treatment follow up at CHC for medications and rehabilitation MANAGEMENT • Check pulse, BP and respiration • If retention of urine present then catheterize • Transfer/ refer to nearest district hospital/ medical college with MRI facility • Treatment will depend on MRI and other investigation • After treatment follow up at CHC for medications and rehabilitation MANAGEMENT If the weakness is fatigable or If extra ocular mov",
+        "status": "extracted"
+      }
+    },
+    {
+      "id": "clinicalchunk:99968b8194169c3d74b404eb",
+      "label": "ClinicalChunk",
+      "name": "ements are affected • Check pulse, BP and respiration • Intubate if unable to complete sentences, single breath count low and breath holding time low and chest expansion poor • Transfer/ refer to nearest district hospital/ medical college with facility for doing NCS, plasma exchange or giving IVIg and presence of ventilator. • After treatment follow up at CHC for medications and rehabilitation MANAGEMENT If no sensory impairment and normal extra ocular movements Likely to be : • Myopathy (eg polymyositis) MANAGEMENT • Check pulse, BP and respiration • Check serum electrolytes, creatine kinase • Transfer/ refer to nearest district hospital/ medical college with facility for NCS & EMG • After treatment follow up at CHC for medications and rehabilitation Likely to be : • Myasthenia gravis or • Snake bite Likely to be : Acute onset peripheral neuropathy (due to toxin/drug) ADMISSION CRITERIA",
+      "document_id": "ICMR_STW_acute-paralysis_2b5cb3aa",
+      "guideline_title": "Acute paralysis",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_acute-paralysis_2b5cb3aa",
+          "guideline_title": "Acute paralysis",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "ements are affected • Check pulse, BP and respiration • Intubate if unable to complete sentences, single breath count low and breath holding time low and chest expansion poor • Transfer/ refer to nearest district hospital/ medical college with facility for doing NCS, plasma exchange or giving IVIg and presence of ventilator. • After treatment follow up at CHC for medications and rehabilitation MANAGEMENT If no sensory impairment and normal extra ocular movements Likely to be : • Myopathy (eg pol"
+        }
+      ],
+      "properties": {
+        "text": "ements are affected • Check pulse, BP and respiration • Intubate if unable to complete sentences, single breath count low and breath holding time low and chest expansion poor • Transfer/ refer to nearest district hospital/ medical college with facility for doing NCS, plasma exchange or giving IVIg and presence of ventilator. • After treatment follow up at CHC for medications and rehabilitation MANAGEMENT If no sensory impairment and normal extra ocular movements Likely to be : • Myopathy (eg polymyositis) MANAGEMENT • Check pulse, BP and respiration • Check serum electrolytes, creatine kinase • Transfer/ refer to nearest district hospital/ medical college with facility for NCS & EMG • After treatment follow up at CHC for medications and rehabilitation Likely to be : • Myasthenia gravis or • Snake bite Likely to be : Acute onset peripheral neuropathy (due to toxin/drug) ADMISSION CRITERIA",
+        "status": "extracted"
+      }
+    },
+    {
+      "id": "clinicalchunk:469366716069f659df39e23b",
+      "label": "ClinicalChunk",
+      "name": "• Any progressive weakness • Unable to walk • Unable to swallow or choking while drinking water • Evidence of respiratory distress like unable to complete sentences, falling serial single breath count, respiratory rate >20 or SaO2 levels < 95% • Persistent tachycardia >100 • Fever • Bowel and bladder involvement DISCHARGE CRITERIA • Cause of acute paralysis established • Progression of weakness has stopped • Able to breathe on his own • If present care of tracheostomy taught to care giver • If not swallowing- Ryles tube in place and care giver has been taught feeding • Care of urinary catheter and constant turning taught to the patient • Caregiver trained for physiotherapy at home Department of Health Research Ministry of Health and Family Welfare, Government of India October/ 2019 This STW has been prepared by national experts of India with feasibility considerations for various levels",
+      "document_id": "ICMR_STW_acute-paralysis_2b5cb3aa",
+      "guideline_title": "Acute paralysis",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_acute-paralysis_2b5cb3aa",
+          "guideline_title": "Acute paralysis",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "• Any progressive weakness • Unable to walk • Unable to swallow or choking while drinking water • Evidence of respiratory distress like unable to complete sentences, falling serial single breath count, respiratory rate >20 or SaO2 levels < 95% • Persistent tachycardia >100 • Fever • Bowel and bladder involvement DISCHARGE CRITERIA • Cause of acute paralysis established • Progression of weakness has stopped • Able to breathe on his own • If present care of tracheostomy taught to care giver • If n"
+        }
+      ],
+      "properties": {
+        "text": "• Any progressive weakness • Unable to walk • Unable to swallow or choking while drinking water • Evidence of respiratory distress like unable to complete sentences, falling serial single breath count, respiratory rate >20 or SaO2 levels < 95% • Persistent tachycardia >100 • Fever • Bowel and bladder involvement DISCHARGE CRITERIA • Cause of acute paralysis established • Progression of weakness has stopped • Able to breathe on his own • If present care of tracheostomy taught to care giver • If not swallowing- Ryles tube in place and care giver has been taught feeding • Care of urinary catheter and constant turning taught to the patient • Caregiver trained for physiotherapy at home Department of Health Research Ministry of Health and Family Welfare, Government of India October/ 2019 This STW has been prepared by national experts of India with feasibility considerations for various levels",
+        "status": "extracted"
+      }
+    },
+    {
+      "id": "clinicalchunk:bdb3d93fe6a7086eb0042a4a",
+      "label": "ClinicalChunk",
+      "name": "of healthcare system in the country. These broad guidelines are advisory, and are based on expert opinions and available scientific evidence. There may be variations in the management of an individual patient based on his/her specific condition, as decided by the treating physician. There will be no indemnity for direct or indirect consequences. Kindly visit our web portal (stw.icmr.org.in) for more information. © Indian Council of Medical Research and Department of Health Research, Ministry of Health & Family Welfare, Government of India. stw.icmr.org.in",
+      "document_id": "ICMR_STW_acute-paralysis_2b5cb3aa",
+      "guideline_title": "Acute paralysis",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_acute-paralysis_2b5cb3aa",
+          "guideline_title": "Acute paralysis",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "of healthcare system in the country. These broad guidelines are advisory, and are based on expert opinions and available scientiﬁc evidence. There may be variations in the management of an individual patient based on his/her speciﬁc condition, as decided by the treating physician. There will be no indemnity for direct or indirect consequences. Kindly visit our web portal (stw.icmr.org.in) for more information. © Indian Council of Medical Research and Department of Health Research, Ministry of He"
+        }
+      ],
+      "properties": {
+        "text": "of healthcare system in the country. These broad guidelines are advisory, and are based on expert opinions and available scientiﬁc evidence. There may be variations in the management of an individual patient based on his/her speciﬁc condition, as decided by the treating physician. There will be no indemnity for direct or indirect consequences. Kindly visit our web portal (stw.icmr.org.in) for more information. © Indian Council of Medical Research and Department of Health Research, Ministry of Health & Family Welfare, Government of India. stw.icmr.org.in",
+        "status": "extracted"
+      }
+    },
+    {
+      "id": "symptom:weakness",
+      "label": "Symptom",
+      "name": "weakness",
+      "document_id": "ICMR_STW_acute-paralysis_2b5cb3aa",
+      "guideline_title": "Acute paralysis",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_acute-paralysis_2b5cb3aa",
+          "guideline_title": "Acute paralysis",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Is the weakness predominantly"
+        },
+        {
+          "document_id": "ICMR_STW_acute-paralysis_2b5cb3aa",
+          "guideline_title": "Acute paralysis",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "WEAKNESS"
+        },
+        {
+          "document_id": "ICMR_STW_acute-paralysis_2b5cb3aa",
+          "guideline_title": "Acute paralysis",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "If the weakness is fatigable"
+        },
+        {
+          "document_id": "ICMR_STW_acute-paralysis_2b5cb3aa",
+          "guideline_title": "Acute paralysis",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Any progressive weakness"
+        },
+        {
+          "document_id": "ICMR_STW_acute-paralysis_2b5cb3aa",
+          "guideline_title": "Acute paralysis",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Progression of weakness has stopped"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "disease:tuberculosis",
+      "label": "Disease",
+      "name": "tuberculosis",
+      "document_id": "ICMR_STW_acute-paralysis_2b5cb3aa",
+      "guideline_title": "Acute paralysis",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_acute-paralysis_2b5cb3aa",
+          "guideline_title": "Acute paralysis",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "tuberculosis"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "disease:stroke",
+      "label": "Disease",
+      "name": "stroke",
+      "document_id": "ICMR_STW_acute-paralysis_2b5cb3aa",
+      "guideline_title": "Acute paralysis",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_acute-paralysis_2b5cb3aa",
+          "guideline_title": "Acute paralysis",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "∙ Spinal cord stroke"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "treatment:check-pulse-bp-and-respiration",
+      "label": "Treatment",
+      "name": "Check pulse BP and respiration",
+      "document_id": "ICMR_STW_acute-paralysis_2b5cb3aa",
+      "guideline_title": "Acute paralysis",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_acute-paralysis_2b5cb3aa",
+          "guideline_title": "Acute paralysis",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "• Check pulse BP and respiration"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "recommendation:90e01e3843a3878a9541a029",
+      "label": "Recommendation",
+      "name": "Check pulse BP and respiration",
+      "document_id": "ICMR_STW_acute-paralysis_2b5cb3aa",
+      "guideline_title": "Acute paralysis",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_acute-paralysis_2b5cb3aa",
+          "guideline_title": "Acute paralysis",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "• Check pulse BP and respiration"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "treatment:check-serum-k-levels",
+      "label": "Treatment",
+      "name": "Check serum K+ levels",
+      "document_id": "ICMR_STW_acute-paralysis_2b5cb3aa",
+      "guideline_title": "Acute paralysis",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_acute-paralysis_2b5cb3aa",
+          "guideline_title": "Acute paralysis",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "• Check serum K+ levels"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "treatment:intubate-if-unable-to-complete",
+      "label": "Treatment",
+      "name": "Intubate if unable to complete",
+      "document_id": "ICMR_STW_acute-paralysis_2b5cb3aa",
+      "guideline_title": "Acute paralysis",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_acute-paralysis_2b5cb3aa",
+          "guideline_title": "Acute paralysis",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "• Intubate if unable to complete"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "treatment:transfer-refer-to-nearest-district",
+      "label": "Treatment",
+      "name": "Transfer/ refer to nearest District",
+      "document_id": "ICMR_STW_acute-paralysis_2b5cb3aa",
+      "guideline_title": "Acute paralysis",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_acute-paralysis_2b5cb3aa",
+          "guideline_title": "Acute paralysis",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "• Transfer/ refer to nearest District"
+        },
+        {
+          "document_id": "ICMR_STW_acute-paralysis_2b5cb3aa",
+          "guideline_title": "Acute paralysis",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "• Transfer/ refer to nearest district"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "recommendation:481254360523e805e088ea50",
+      "label": "Recommendation",
+      "name": "Transfer/ refer to nearest District",
+      "document_id": "ICMR_STW_acute-paralysis_2b5cb3aa",
+      "guideline_title": "Acute paralysis",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_acute-paralysis_2b5cb3aa",
+          "guideline_title": "Acute paralysis",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "• Transfer/ refer to nearest District"
+        },
+        {
+          "document_id": "ICMR_STW_acute-paralysis_2b5cb3aa",
+          "guideline_title": "Acute paralysis",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "• Transfer/ refer to nearest district"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "treatment:after-treatment-follow-up-at-chc",
+      "label": "Treatment",
+      "name": "After treatment follow up at CHC",
+      "document_id": "ICMR_STW_acute-paralysis_2b5cb3aa",
+      "guideline_title": "Acute paralysis",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_acute-paralysis_2b5cb3aa",
+          "guideline_title": "Acute paralysis",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "• After treatment follow up at CHC"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "recommendation:6ae23fe166be00bac907130a",
+      "label": "Recommendation",
+      "name": "After treatment follow up at CHC",
+      "document_id": "ICMR_STW_acute-paralysis_2b5cb3aa",
+      "guideline_title": "Acute paralysis",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_acute-paralysis_2b5cb3aa",
+          "guideline_title": "Acute paralysis",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "• After treatment follow up at CHC"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "treatment:check-pulse",
+      "label": "Treatment",
+      "name": "Check pulse",
+      "document_id": "ICMR_STW_acute-paralysis_2b5cb3aa",
+      "guideline_title": "Acute paralysis",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_acute-paralysis_2b5cb3aa",
+          "guideline_title": "Acute paralysis",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "• Check pulse, BP and respiration"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "treatment:bp-and-respiration",
+      "label": "Treatment",
+      "name": "BP and respiration",
+      "document_id": "ICMR_STW_acute-paralysis_2b5cb3aa",
+      "guideline_title": "Acute paralysis",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_acute-paralysis_2b5cb3aa",
+          "guideline_title": "Acute paralysis",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "• Check pulse, BP and respiration"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "recommendation:880d376ee85745e7021d2173",
+      "label": "Recommendation",
+      "name": "Check pulse, BP and respiration",
+      "document_id": "ICMR_STW_acute-paralysis_2b5cb3aa",
+      "guideline_title": "Acute paralysis",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_acute-paralysis_2b5cb3aa",
+          "guideline_title": "Acute paralysis",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "• Check pulse, BP and respiration"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "treatment:if-retention-of-urine-present",
+      "label": "Treatment",
+      "name": "If retention of urine present",
+      "document_id": "ICMR_STW_acute-paralysis_2b5cb3aa",
+      "guideline_title": "Acute paralysis",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_acute-paralysis_2b5cb3aa",
+          "guideline_title": "Acute paralysis",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "• If retention of urine present"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "diagnostictest:magnetic-resonance-imaging",
+      "label": "DiagnosticTest",
+      "name": "magnetic resonance imaging",
+      "document_id": "ICMR_STW_acute-paralysis_2b5cb3aa",
+      "guideline_title": "Acute paralysis",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_acute-paralysis_2b5cb3aa",
+          "guideline_title": "Acute paralysis",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "MRI facility"
+        },
+        {
+          "document_id": "ICMR_STW_acute-paralysis_2b5cb3aa",
+          "guideline_title": "Acute paralysis",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Treatment will depend on MRI"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "treatment:treatment-will-depend-on-mri",
+      "label": "Treatment",
+      "name": "Treatment will depend on MRI",
+      "document_id": "ICMR_STW_acute-paralysis_2b5cb3aa",
+      "guideline_title": "Acute paralysis",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_acute-paralysis_2b5cb3aa",
+          "guideline_title": "Acute paralysis",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "• Treatment will depend on MRI"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "treatment:after-treatment-follow-up-at",
+      "label": "Treatment",
+      "name": "After treatment follow up at",
+      "document_id": "ICMR_STW_acute-paralysis_2b5cb3aa",
+      "guideline_title": "Acute paralysis",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_acute-paralysis_2b5cb3aa",
+          "guideline_title": "Acute paralysis",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "• After treatment follow up at"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "recommendation:32b28c44f77b9e2facf8999a",
+      "label": "Recommendation",
+      "name": "After treatment follow up at",
+      "document_id": "ICMR_STW_acute-paralysis_2b5cb3aa",
+      "guideline_title": "Acute paralysis",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_acute-paralysis_2b5cb3aa",
+          "guideline_title": "Acute paralysis",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "• After treatment follow up at"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "treatment:after-treatment-follow-up-at-chc-for",
+      "label": "Treatment",
+      "name": "After treatment follow up at CHC for",
+      "document_id": "ICMR_STW_acute-paralysis_2b5cb3aa",
+      "guideline_title": "Acute paralysis",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_acute-paralysis_2b5cb3aa",
+          "guideline_title": "Acute paralysis",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "• After treatment follow up at CHC for"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "recommendation:3c5bb1d929f7d5f3c76b1f80",
+      "label": "Recommendation",
+      "name": "After treatment follow up at CHC for",
+      "document_id": "ICMR_STW_acute-paralysis_2b5cb3aa",
+      "guideline_title": "Acute paralysis",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_acute-paralysis_2b5cb3aa",
+          "guideline_title": "Acute paralysis",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "• After treatment follow up at CHC for"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "treatment:myopathy-eg-polymyositis",
+      "label": "Treatment",
+      "name": "Myopathy (eg polymyositis)",
+      "document_id": "ICMR_STW_acute-paralysis_2b5cb3aa",
+      "guideline_title": "Acute paralysis",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_acute-paralysis_2b5cb3aa",
+          "guideline_title": "Acute paralysis",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "• Myopathy (eg polymyositis)"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "diagnostictest:serum-electrolytes",
+      "label": "DiagnosticTest",
+      "name": "serum electrolytes",
+      "document_id": "ICMR_STW_acute-paralysis_2b5cb3aa",
+      "guideline_title": "Acute paralysis",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_acute-paralysis_2b5cb3aa",
+          "guideline_title": "Acute paralysis",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Check serum electrolytes, creatine"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "treatment:check-serum-electrolytes",
+      "label": "Treatment",
+      "name": "Check serum electrolytes",
+      "document_id": "ICMR_STW_acute-paralysis_2b5cb3aa",
+      "guideline_title": "Acute paralysis",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_acute-paralysis_2b5cb3aa",
+          "guideline_title": "Acute paralysis",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "• Check serum electrolytes, creatine"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "treatment:creatine",
+      "label": "Treatment",
+      "name": "creatine",
+      "document_id": "ICMR_STW_acute-paralysis_2b5cb3aa",
+      "guideline_title": "Acute paralysis",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_acute-paralysis_2b5cb3aa",
+          "guideline_title": "Acute paralysis",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "• Check serum electrolytes, creatine"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "recommendation:c250c0d4620335426d3214d3",
+      "label": "Recommendation",
+      "name": "Check serum electrolytes, creatine",
+      "document_id": "ICMR_STW_acute-paralysis_2b5cb3aa",
+      "guideline_title": "Acute paralysis",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_acute-paralysis_2b5cb3aa",
+          "guideline_title": "Acute paralysis",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "• Check serum electrolytes, creatine"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "treatment:myasthenia-gravis-or",
+      "label": "Treatment",
+      "name": "Myasthenia gravis or",
+      "document_id": "ICMR_STW_acute-paralysis_2b5cb3aa",
+      "guideline_title": "Acute paralysis",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_acute-paralysis_2b5cb3aa",
+          "guideline_title": "Acute paralysis",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "• Myasthenia gravis or"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "treatment:snake-bite",
+      "label": "Treatment",
+      "name": "Snake bite",
+      "document_id": "ICMR_STW_acute-paralysis_2b5cb3aa",
+      "guideline_title": "Acute paralysis",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_acute-paralysis_2b5cb3aa",
+          "guideline_title": "Acute paralysis",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "• Snake bite"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "clinicalfinding:respiratory-distress",
+      "label": "ClinicalFinding",
+      "name": "respiratory distress",
+      "document_id": "ICMR_STW_acute-paralysis_2b5cb3aa",
+      "guideline_title": "Acute paralysis",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_acute-paralysis_2b5cb3aa",
+          "guideline_title": "Acute paralysis",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Evidence of respiratory distress like unable"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "clinicalfinding:tachycardia",
+      "label": "ClinicalFinding",
+      "name": "tachycardia",
+      "document_id": "ICMR_STW_acute-paralysis_2b5cb3aa",
+      "guideline_title": "Acute paralysis",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_acute-paralysis_2b5cb3aa",
+          "guideline_title": "Acute paralysis",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Persistent tachycardia >100"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "symptom:fever",
+      "label": "Symptom",
+      "name": "fever",
+      "document_id": "ICMR_STW_acute-paralysis_2b5cb3aa",
+      "guideline_title": "Acute paralysis",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_acute-paralysis_2b5cb3aa",
+          "guideline_title": "Acute paralysis",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Fever"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "treatment:physiotherapy",
+      "label": "Treatment",
+      "name": "physiotherapy",
+      "document_id": "ICMR_STW_acute-paralysis_2b5cb3aa",
+      "guideline_title": "Acute paralysis",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_acute-paralysis_2b5cb3aa",
+          "guideline_title": "Acute paralysis",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Caregiver trained for physiotherapy at"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "referralcriteria:transfer-refer-to-nearest-district",
+      "label": "ReferralCriteria",
+      "name": "Transfer/ refer to nearest district",
+      "document_id": "ICMR_STW_acute-paralysis_2b5cb3aa",
+      "guideline_title": "Acute paralysis",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_acute-paralysis_2b5cb3aa",
+          "guideline_title": "Acute paralysis",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Transfer/ refer to nearest district"
+        },
+        {
+          "document_id": "ICMR_STW_acute-paralysis_2b5cb3aa",
+          "guideline_title": "Acute paralysis",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Transfer/ refer to nearest District"
+        }
+      ],
+      "properties": {}
+    }
+  ],
+  "relationships": [
+    {
+      "id": "2bd9ace2341b4fe5eba29a64281590e763c6b38ce2bbc4bb896d7dc8d706806e",
+      "type": "PUBLISHED_BY",
+      "source_id": "guideline:acute-paralysis",
+      "source_label": "Guideline",
+      "target_id": "organization:indian-council-of-medical-research",
+      "target_label": "Organization",
+      "document_id": "ICMR_STW_acute-paralysis_2b5cb3aa",
+      "guideline_title": "Acute paralysis",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_acute-paralysis_2b5cb3aa",
+        "guideline_title": "Acute paralysis",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "© Indian Council of Medical Research and Department of Health Research, Ministry of Health & Family Welfare, Government of India."
+      },
+      "source_text": "© Indian Council of Medical Research and Department of Health Research, Ministry of Health & Family Welfare, Government of India."
+    },
+    {
+      "id": "0b827c1e989a8bb3199b97bf536d3c752ce6a0394c604d2e59795ad608515ca2",
+      "type": "PUBLISHED_BY",
+      "source_id": "guideline:acute-paralysis",
+      "source_label": "Guideline",
+      "target_id": "organization:department-of-health-research",
+      "target_label": "Organization",
+      "document_id": "ICMR_STW_acute-paralysis_2b5cb3aa",
+      "guideline_title": "Acute paralysis",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_acute-paralysis_2b5cb3aa",
+        "guideline_title": "Acute paralysis",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Department of Health Research"
+      },
+      "source_text": "Department of Health Research"
+    },
+    {
+      "id": "03d5bff8f97baba6558584553b6f237a071a401c4b32dae6b5f036740435ac93",
+      "type": "PART_OF_GUIDELINE",
+      "source_id": "workflow:for-the",
+      "source_label": "Workflow",
+      "target_id": "guideline:acute-paralysis",
+      "target_label": "Guideline",
+      "document_id": "ICMR_STW_acute-paralysis_2b5cb3aa",
+      "guideline_title": "Acute paralysis",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_acute-paralysis_2b5cb3aa",
+        "guideline_title": "Acute paralysis",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "for the"
+      },
+      "source_text": "for the"
+    },
+    {
+      "id": "e603a686b643d947be967feaa1bbea50076174e0f8c51d5b84e08f75f5f86970",
+      "type": "MENTIONS",
+      "source_id": "workflow:for-the",
+      "source_label": "Workflow",
+      "target_id": "disease:for-the",
+      "target_label": "Disease",
+      "document_id": "ICMR_STW_acute-paralysis_2b5cb3aa",
+      "guideline_title": "Acute paralysis",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_acute-paralysis_2b5cb3aa",
+        "guideline_title": "Acute paralysis",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "for the"
+      },
+      "source_text": "for the"
+    },
+    {
+      "id": "b30df2beb86765b843b3199b7f684636938c680e44d577539f4f3a12509a0f03",
+      "type": "HAS_SECTION",
+      "source_id": "workflow:for-the",
+      "source_label": "Workflow",
+      "target_id": "section:for-the-management",
+      "target_label": "Section",
+      "document_id": "ICMR_STW_acute-paralysis_2b5cb3aa",
+      "guideline_title": "Acute paralysis",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_acute-paralysis_2b5cb3aa",
+        "guideline_title": "Acute paralysis",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "MANAGEMENT"
+      },
+      "source_text": "MANAGEMENT"
+    },
+    {
+      "id": "59332c4002f08baba64a345afbbbaff7a428df6aac7fc6fdc97e4fb25ad402db",
+      "type": "HAS_SECTION",
+      "source_id": "workflow:for-the",
+      "source_label": "Workflow",
+      "target_id": "section:for-the-discharge-criteria",
+      "target_label": "Section",
+      "document_id": "ICMR_STW_acute-paralysis_2b5cb3aa",
+      "guideline_title": "Acute paralysis",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_acute-paralysis_2b5cb3aa",
+        "guideline_title": "Acute paralysis",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "DISCHARGE CRITERIA"
+      },
+      "source_text": "DISCHARGE CRITERIA"
+    },
+    {
+      "id": "9f8f47cef5a9a6770c7be7680261c9be968aa7c9b66b7dd7f2fb206b9e5c3caa",
+      "type": "HAS_CHUNK",
+      "source_id": "workflow:for-the",
+      "source_label": "Workflow",
+      "target_id": "clinicalchunk:29a9a56a5240a0d1fbd56f2c",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_acute-paralysis_2b5cb3aa",
+      "guideline_title": "Acute paralysis",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_acute-paralysis_2b5cb3aa",
+        "guideline_title": "Acute paralysis",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Standard Treatment Workﬂow (STW) for the APPROACH TO ACUTE PARALYSIS ICD 10 G82, G83 PRESENTATION WITH ACUTE ONSET (WITHIN HOURS TO DAYS) PARAPLEGIA OR QUADRIPLEGIA Are There Any Signs Of Upper Motor Neuron (UMN) Involvement? • Brisk reﬂexes • Extensor plantar • Increased tone • Sensory level • Bladder or bowel incontinence NO YES Is the weakness predominantly proximal or distal? Likely to be : ∙ Acute myelopathy like tuberculosis ∙ Trauma ∙ Tumor ∙ Transverse myelitis ∙ Epidural abscess ∙ Spina"
+      },
+      "source_text": "Standard Treatment Workﬂow (STW) for the APPROACH TO ACUTE PARALYSIS ICD 10 G82, G83 PRESENTATION WITH ACUTE ONSET (WITHIN HOURS TO DAYS) PARAPLEGIA OR QUADRIPLEGIA Are There Any Signs Of Upper Motor Neuron (UMN) Involvement? • Brisk reﬂexes • Extensor plantar • Increased tone • Sensory level • Bladder or bowel incontinence NO YES Is the weakness predominantly proximal or distal? Likely to be : ∙ Acute myelopathy like tuberculosis ∙ Trauma ∙ Tumor ∙ Transverse myelitis ∙ Epidural abscess ∙ Spina"
+    },
+    {
+      "id": "d911ac18decb0f102390f88d2fab93bcd0c4e4b8e406121bef2babb0353346bd",
+      "type": "HAS_CHUNK",
+      "source_id": "workflow:for-the",
+      "source_label": "Workflow",
+      "target_id": "clinicalchunk:c4aa729559f59d041135e277",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_acute-paralysis_2b5cb3aa",
+      "guideline_title": "Acute paralysis",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_acute-paralysis_2b5cb3aa",
+        "guideline_title": "Acute paralysis",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Treatment as per diagnosis • After treatment follow up at CHC for medications and rehabilitation MANAGEMENT REFLEXES ABSENT REFLEXES PRESENT • Check pulse BP and respiration • Check serum K+ levels • Intubate if unable to complete sentences, single breath count low and breath holding time low and chest expansion poor • Transfer/ refer to nearest District Hospital/ medical college with facility for doing plasma exchange or giving IVIg and presence of ventilator. • After treatment follow up at CHC"
+      },
+      "source_text": "Treatment as per diagnosis • After treatment follow up at CHC for medications and rehabilitation MANAGEMENT REFLEXES ABSENT REFLEXES PRESENT • Check pulse BP and respiration • Check serum K+ levels • Intubate if unable to complete sentences, single breath count low and breath holding time low and chest expansion poor • Transfer/ refer to nearest District Hospital/ medical college with facility for doing plasma exchange or giving IVIg and presence of ventilator. • After treatment follow up at CHC"
+    },
+    {
+      "id": "bcb8ac56253f5ba9389cba271ea4f96cba30fbfed36c71d2098733b70f6829f6",
+      "type": "HAS_CHUNK",
+      "source_id": "section:for-the-management",
+      "source_label": "Section",
+      "target_id": "clinicalchunk:c4aa729559f59d041135e277",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_acute-paralysis_2b5cb3aa",
+      "guideline_title": "Acute paralysis",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_acute-paralysis_2b5cb3aa",
+        "guideline_title": "Acute paralysis",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Treatment as per diagnosis • After treatment follow up at CHC for medications and rehabilitation MANAGEMENT REFLEXES ABSENT REFLEXES PRESENT • Check pulse BP and respiration • Check serum K+ levels • Intubate if unable to complete sentences, single breath count low and breath holding time low and chest expansion poor • Transfer/ refer to nearest District Hospital/ medical college with facility for doing plasma exchange or giving IVIg and presence of ventilator. • After treatment follow up at CHC"
+      },
+      "source_text": "Treatment as per diagnosis • After treatment follow up at CHC for medications and rehabilitation MANAGEMENT REFLEXES ABSENT REFLEXES PRESENT • Check pulse BP and respiration • Check serum K+ levels • Intubate if unable to complete sentences, single breath count low and breath holding time low and chest expansion poor • Transfer/ refer to nearest District Hospital/ medical college with facility for doing plasma exchange or giving IVIg and presence of ventilator. • After treatment follow up at CHC"
+    },
+    {
+      "id": "ac43e8ca4fa699656445dac229a66a7aa6c19682fc7aea527563be602acd49f1",
+      "type": "HAS_CHUNK",
+      "source_id": "section:for-the-management",
+      "source_label": "Section",
+      "target_id": "clinicalchunk:99968b8194169c3d74b404eb",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_acute-paralysis_2b5cb3aa",
+      "guideline_title": "Acute paralysis",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_acute-paralysis_2b5cb3aa",
+        "guideline_title": "Acute paralysis",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "ements are affected • Check pulse, BP and respiration • Intubate if unable to complete sentences, single breath count low and breath holding time low and chest expansion poor • Transfer/ refer to nearest district hospital/ medical college with facility for doing NCS, plasma exchange or giving IVIg and presence of ventilator. • After treatment follow up at CHC for medications and rehabilitation MANAGEMENT If no sensory impairment and normal extra ocular movements Likely to be : • Myopathy (eg pol"
+      },
+      "source_text": "ements are affected • Check pulse, BP and respiration • Intubate if unable to complete sentences, single breath count low and breath holding time low and chest expansion poor • Transfer/ refer to nearest district hospital/ medical college with facility for doing NCS, plasma exchange or giving IVIg and presence of ventilator. • After treatment follow up at CHC for medications and rehabilitation MANAGEMENT If no sensory impairment and normal extra ocular movements Likely to be : • Myopathy (eg pol"
+    },
+    {
+      "id": "17516f13999c2571df571764e0b8b6b67628ce9d0a52cec6bcf3bf897033a1f0",
+      "type": "HAS_CHUNK",
+      "source_id": "section:for-the-management",
+      "source_label": "Section",
+      "target_id": "clinicalchunk:469366716069f659df39e23b",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_acute-paralysis_2b5cb3aa",
+      "guideline_title": "Acute paralysis",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_acute-paralysis_2b5cb3aa",
+        "guideline_title": "Acute paralysis",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Any progressive weakness • Unable to walk • Unable to swallow or choking while drinking water • Evidence of respiratory distress like unable to complete sentences, falling serial single breath count, respiratory rate >20 or SaO2 levels < 95% • Persistent tachycardia >100 • Fever • Bowel and bladder involvement DISCHARGE CRITERIA • Cause of acute paralysis established • Progression of weakness has stopped • Able to breathe on his own • If present care of tracheostomy taught to care giver • If n"
+      },
+      "source_text": "• Any progressive weakness • Unable to walk • Unable to swallow or choking while drinking water • Evidence of respiratory distress like unable to complete sentences, falling serial single breath count, respiratory rate >20 or SaO2 levels < 95% • Persistent tachycardia >100 • Fever • Bowel and bladder involvement DISCHARGE CRITERIA • Cause of acute paralysis established • Progression of weakness has stopped • Able to breathe on his own • If present care of tracheostomy taught to care giver • If n"
+    },
+    {
+      "id": "af54d30831c8584a7d1717f67fc6bb74176eab6e31a82aa4037e6109ff8ba053",
+      "type": "HAS_CHUNK",
+      "source_id": "section:for-the-discharge-criteria",
+      "source_label": "Section",
+      "target_id": "clinicalchunk:469366716069f659df39e23b",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_acute-paralysis_2b5cb3aa",
+      "guideline_title": "Acute paralysis",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_acute-paralysis_2b5cb3aa",
+        "guideline_title": "Acute paralysis",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Any progressive weakness • Unable to walk • Unable to swallow or choking while drinking water • Evidence of respiratory distress like unable to complete sentences, falling serial single breath count, respiratory rate >20 or SaO2 levels < 95% • Persistent tachycardia >100 • Fever • Bowel and bladder involvement DISCHARGE CRITERIA • Cause of acute paralysis established • Progression of weakness has stopped • Able to breathe on his own • If present care of tracheostomy taught to care giver • If n"
+      },
+      "source_text": "• Any progressive weakness • Unable to walk • Unable to swallow or choking while drinking water • Evidence of respiratory distress like unable to complete sentences, falling serial single breath count, respiratory rate >20 or SaO2 levels < 95% • Persistent tachycardia >100 • Fever • Bowel and bladder involvement DISCHARGE CRITERIA • Cause of acute paralysis established • Progression of weakness has stopped • Able to breathe on his own • If present care of tracheostomy taught to care giver • If n"
+    },
+    {
+      "id": "8130a63ac72f94d50c96e188b60b04aa2de622fb713ae393880dde7a115daf44",
+      "type": "HAS_CHUNK",
+      "source_id": "section:for-the-discharge-criteria",
+      "source_label": "Section",
+      "target_id": "clinicalchunk:bdb3d93fe6a7086eb0042a4a",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_acute-paralysis_2b5cb3aa",
+      "guideline_title": "Acute paralysis",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_acute-paralysis_2b5cb3aa",
+        "guideline_title": "Acute paralysis",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "of healthcare system in the country. These broad guidelines are advisory, and are based on expert opinions and available scientiﬁc evidence. There may be variations in the management of an individual patient based on his/her speciﬁc condition, as decided by the treating physician. There will be no indemnity for direct or indirect consequences. Kindly visit our web portal (stw.icmr.org.in) for more information. © Indian Council of Medical Research and Department of Health Research, Ministry of He"
+      },
+      "source_text": "of healthcare system in the country. These broad guidelines are advisory, and are based on expert opinions and available scientiﬁc evidence. There may be variations in the management of an individual patient based on his/her speciﬁc condition, as decided by the treating physician. There will be no indemnity for direct or indirect consequences. Kindly visit our web portal (stw.icmr.org.in) for more information. © Indian Council of Medical Research and Department of Health Research, Ministry of He"
+    },
+    {
+      "id": "ea06ca522f6e14b0ef1bd45b88c6cec345ff3c813d40ee06d3c70bcecb2c3473",
+      "type": "SUPPORTED_BY",
+      "source_id": "symptom:weakness",
+      "source_label": "Symptom",
+      "target_id": "clinicalchunk:29a9a56a5240a0d1fbd56f2c",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_acute-paralysis_2b5cb3aa",
+      "guideline_title": "Acute paralysis",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_acute-paralysis_2b5cb3aa",
+        "guideline_title": "Acute paralysis",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Is the weakness predominantly"
+      },
+      "source_text": "Is the weakness predominantly"
+    },
+    {
+      "id": "fd4585c1f04ceaed87a122094e7d5403cb99fbf675ba072ceeb55467e320e117",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:29a9a56a5240a0d1fbd56f2c",
+      "source_label": "ClinicalChunk",
+      "target_id": "symptom:weakness",
+      "target_label": "Symptom",
+      "document_id": "ICMR_STW_acute-paralysis_2b5cb3aa",
+      "guideline_title": "Acute paralysis",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_acute-paralysis_2b5cb3aa",
+        "guideline_title": "Acute paralysis",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Is the weakness predominantly"
+      },
+      "source_text": "Is the weakness predominantly"
+    },
+    {
+      "id": "3b02dcddf87183ea8e3a6cfd1f66291b32cff04caca34f067dbe52ab56000760",
+      "type": "HAS_SYMPTOM",
+      "source_id": "disease:for-the",
+      "source_label": "Disease",
+      "target_id": "symptom:weakness",
+      "target_label": "Symptom",
+      "document_id": "ICMR_STW_acute-paralysis_2b5cb3aa",
+      "guideline_title": "Acute paralysis",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_acute-paralysis_2b5cb3aa",
+        "guideline_title": "Acute paralysis",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Is the weakness predominantly"
+      },
+      "source_text": "Is the weakness predominantly"
+    },
+    {
+      "id": "0f17b74d81564a93d5e43bd7920fbe79882cc1882cd27465fc99b62fe9cc30e4",
+      "type": "SUPPORTED_BY",
+      "source_id": "disease:tuberculosis",
+      "source_label": "Disease",
+      "target_id": "clinicalchunk:29a9a56a5240a0d1fbd56f2c",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_acute-paralysis_2b5cb3aa",
+      "guideline_title": "Acute paralysis",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_acute-paralysis_2b5cb3aa",
+        "guideline_title": "Acute paralysis",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "tuberculosis"
+      },
+      "source_text": "tuberculosis"
+    },
+    {
+      "id": "94ee24bd74f26abaa7729243429b8c8ae192c9843daddcaf9a6477f46f8f89e1",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:29a9a56a5240a0d1fbd56f2c",
+      "source_label": "ClinicalChunk",
+      "target_id": "disease:tuberculosis",
+      "target_label": "Disease",
+      "document_id": "ICMR_STW_acute-paralysis_2b5cb3aa",
+      "guideline_title": "Acute paralysis",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_acute-paralysis_2b5cb3aa",
+        "guideline_title": "Acute paralysis",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "tuberculosis"
+      },
+      "source_text": "tuberculosis"
+    },
+    {
+      "id": "97d1f259db8b707a50645d5a1d6dbb9c75a00f361402df77f4150006bb5eac98",
+      "type": "SUPPORTED_BY",
+      "source_id": "disease:stroke",
+      "source_label": "Disease",
+      "target_id": "clinicalchunk:29a9a56a5240a0d1fbd56f2c",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_acute-paralysis_2b5cb3aa",
+      "guideline_title": "Acute paralysis",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_acute-paralysis_2b5cb3aa",
+        "guideline_title": "Acute paralysis",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "∙ Spinal cord stroke"
+      },
+      "source_text": "∙ Spinal cord stroke"
+    },
+    {
+      "id": "e037ef3e78e8b12a444a81efbbce2e2f9948c08d32b1a545fb0d9eeb2ed9568f",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:29a9a56a5240a0d1fbd56f2c",
+      "source_label": "ClinicalChunk",
+      "target_id": "disease:stroke",
+      "target_label": "Disease",
+      "document_id": "ICMR_STW_acute-paralysis_2b5cb3aa",
+      "guideline_title": "Acute paralysis",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_acute-paralysis_2b5cb3aa",
+        "guideline_title": "Acute paralysis",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "∙ Spinal cord stroke"
+      },
+      "source_text": "∙ Spinal cord stroke"
+    },
+    {
+      "id": "57de2f809b5dcfdcbd86a26fba6c6a38c616a26701b5637114c531a29107cd11",
+      "type": "SUPPORTED_BY",
+      "source_id": "treatment:check-pulse-bp-and-respiration",
+      "source_label": "Treatment",
+      "target_id": "clinicalchunk:c4aa729559f59d041135e277",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_acute-paralysis_2b5cb3aa",
+      "guideline_title": "Acute paralysis",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_acute-paralysis_2b5cb3aa",
+        "guideline_title": "Acute paralysis",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Check pulse BP and respiration"
+      },
+      "source_text": "• Check pulse BP and respiration"
+    },
+    {
+      "id": "e9dd3aae21ed3f10b5ae89a8cb4de2ed8d0dcaa5ceb7d62b69f0e8c51665f80c",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:c4aa729559f59d041135e277",
+      "source_label": "ClinicalChunk",
+      "target_id": "treatment:check-pulse-bp-and-respiration",
+      "target_label": "Treatment",
+      "document_id": "ICMR_STW_acute-paralysis_2b5cb3aa",
+      "guideline_title": "Acute paralysis",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_acute-paralysis_2b5cb3aa",
+        "guideline_title": "Acute paralysis",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Check pulse BP and respiration"
+      },
+      "source_text": "• Check pulse BP and respiration"
+    },
+    {
+      "id": "aff94e8bbc398294b1ef0679dfee595a5e396a63f0f97dc9d3eedad2855e1aee",
+      "type": "TREATED_WITH",
+      "source_id": "disease:for-the",
+      "source_label": "Disease",
+      "target_id": "treatment:check-pulse-bp-and-respiration",
+      "target_label": "Treatment",
+      "document_id": "ICMR_STW_acute-paralysis_2b5cb3aa",
+      "guideline_title": "Acute paralysis",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_acute-paralysis_2b5cb3aa",
+        "guideline_title": "Acute paralysis",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Check pulse BP and respiration"
+      },
+      "source_text": "• Check pulse BP and respiration"
+    },
+    {
+      "id": "f25ccd039801e1312998f0de843f1e22859cd34b44b8289b999e0e2d7c946176",
+      "type": "HAS_RECOMMENDATION",
+      "source_id": "section:for-the-management",
+      "source_label": "Section",
+      "target_id": "recommendation:90e01e3843a3878a9541a029",
+      "target_label": "Recommendation",
+      "document_id": "ICMR_STW_acute-paralysis_2b5cb3aa",
+      "guideline_title": "Acute paralysis",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_acute-paralysis_2b5cb3aa",
+        "guideline_title": "Acute paralysis",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Check pulse BP and respiration"
+      },
+      "source_text": "• Check pulse BP and respiration"
+    },
+    {
+      "id": "927887def0b8f8b87ab73fa550d94a0f2488bf6f28e64e7fae1d45d826f9bc74",
+      "type": "SUPPORTED_BY",
+      "source_id": "recommendation:90e01e3843a3878a9541a029",
+      "source_label": "Recommendation",
+      "target_id": "clinicalchunk:c4aa729559f59d041135e277",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_acute-paralysis_2b5cb3aa",
+      "guideline_title": "Acute paralysis",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_acute-paralysis_2b5cb3aa",
+        "guideline_title": "Acute paralysis",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Check pulse BP and respiration"
+      },
+      "source_text": "• Check pulse BP and respiration"
+    },
+    {
+      "id": "61183c8f9cc536655a797a61b7275569a55e04fb9846e122a66e66efd60e2a54",
+      "type": "HAS_RECOMMENDATION",
+      "source_id": "disease:for-the",
+      "source_label": "Disease",
+      "target_id": "recommendation:90e01e3843a3878a9541a029",
+      "target_label": "Recommendation",
+      "document_id": "ICMR_STW_acute-paralysis_2b5cb3aa",
+      "guideline_title": "Acute paralysis",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_acute-paralysis_2b5cb3aa",
+        "guideline_title": "Acute paralysis",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Check pulse BP and respiration"
+      },
+      "source_text": "• Check pulse BP and respiration"
+    },
+    {
+      "id": "f0c851208c4b56703f863577ae44515ad4ead7a6d26881f2e0df196eb70064ca",
+      "type": "SUPPORTED_BY",
+      "source_id": "treatment:check-serum-k-levels",
+      "source_label": "Treatment",
+      "target_id": "clinicalchunk:c4aa729559f59d041135e277",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_acute-paralysis_2b5cb3aa",
+      "guideline_title": "Acute paralysis",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_acute-paralysis_2b5cb3aa",
+        "guideline_title": "Acute paralysis",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Check serum K+ levels"
+      },
+      "source_text": "• Check serum K+ levels"
+    },
+    {
+      "id": "54dcb14db61d727fc871cb6352e3af2cbf7fdf9e902f9bc33fd95ea89de56c2a",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:c4aa729559f59d041135e277",
+      "source_label": "ClinicalChunk",
+      "target_id": "treatment:check-serum-k-levels",
+      "target_label": "Treatment",
+      "document_id": "ICMR_STW_acute-paralysis_2b5cb3aa",
+      "guideline_title": "Acute paralysis",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_acute-paralysis_2b5cb3aa",
+        "guideline_title": "Acute paralysis",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Check serum K+ levels"
+      },
+      "source_text": "• Check serum K+ levels"
+    },
+    {
+      "id": "3264e1405f72224632e666d2c6d5e17ed516a93e614e2a18bfcc0f86381db5af",
+      "type": "TREATED_WITH",
+      "source_id": "disease:for-the",
+      "source_label": "Disease",
+      "target_id": "treatment:check-serum-k-levels",
+      "target_label": "Treatment",
+      "document_id": "ICMR_STW_acute-paralysis_2b5cb3aa",
+      "guideline_title": "Acute paralysis",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_acute-paralysis_2b5cb3aa",
+        "guideline_title": "Acute paralysis",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Check serum K+ levels"
+      },
+      "source_text": "• Check serum K+ levels"
+    },
+    {
+      "id": "c7621b27908ad020ee838de35de98c914023a92f4ae9e03248d0b9b28de8fa39",
+      "type": "SUPPORTED_BY",
+      "source_id": "treatment:intubate-if-unable-to-complete",
+      "source_label": "Treatment",
+      "target_id": "clinicalchunk:c4aa729559f59d041135e277",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_acute-paralysis_2b5cb3aa",
+      "guideline_title": "Acute paralysis",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_acute-paralysis_2b5cb3aa",
+        "guideline_title": "Acute paralysis",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Intubate if unable to complete"
+      },
+      "source_text": "• Intubate if unable to complete"
+    },
+    {
+      "id": "0507d2244a365c9b34574396a885534d16d89931ff9c79b05a36d90dfacf1593",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:c4aa729559f59d041135e277",
+      "source_label": "ClinicalChunk",
+      "target_id": "treatment:intubate-if-unable-to-complete",
+      "target_label": "Treatment",
+      "document_id": "ICMR_STW_acute-paralysis_2b5cb3aa",
+      "guideline_title": "Acute paralysis",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_acute-paralysis_2b5cb3aa",
+        "guideline_title": "Acute paralysis",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Intubate if unable to complete"
+      },
+      "source_text": "• Intubate if unable to complete"
+    },
+    {
+      "id": "d1e299f27875759ad0e5f208841c0554bec2a65573c620599aabec025323bd8a",
+      "type": "TREATED_WITH",
+      "source_id": "disease:for-the",
+      "source_label": "Disease",
+      "target_id": "treatment:intubate-if-unable-to-complete",
+      "target_label": "Treatment",
+      "document_id": "ICMR_STW_acute-paralysis_2b5cb3aa",
+      "guideline_title": "Acute paralysis",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_acute-paralysis_2b5cb3aa",
+        "guideline_title": "Acute paralysis",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Intubate if unable to complete"
+      },
+      "source_text": "• Intubate if unable to complete"
+    },
+    {
+      "id": "9901281aff9c27e1892041cbf91fa31e82ec63a389fa930140ce5a2b0bbac3d4",
+      "type": "SUPPORTED_BY",
+      "source_id": "treatment:transfer-refer-to-nearest-district",
+      "source_label": "Treatment",
+      "target_id": "clinicalchunk:29a9a56a5240a0d1fbd56f2c",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_acute-paralysis_2b5cb3aa",
+      "guideline_title": "Acute paralysis",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_acute-paralysis_2b5cb3aa",
+        "guideline_title": "Acute paralysis",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Transfer/ refer to nearest District"
+      },
+      "source_text": "• Transfer/ refer to nearest District"
+    },
+    {
+      "id": "bdd39fc7f0df93521dd6ef3e54f349b1338b1f33c51ab272036ba378bbb9616f",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:29a9a56a5240a0d1fbd56f2c",
+      "source_label": "ClinicalChunk",
+      "target_id": "treatment:transfer-refer-to-nearest-district",
+      "target_label": "Treatment",
+      "document_id": "ICMR_STW_acute-paralysis_2b5cb3aa",
+      "guideline_title": "Acute paralysis",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_acute-paralysis_2b5cb3aa",
+        "guideline_title": "Acute paralysis",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Transfer/ refer to nearest District"
+      },
+      "source_text": "• Transfer/ refer to nearest District"
+    },
+    {
+      "id": "72d64f2f5cf2a6b57219e80d8436a02dd110b14aca1d52cb92716d73e2aca43b",
+      "type": "TREATED_WITH",
+      "source_id": "disease:for-the",
+      "source_label": "Disease",
+      "target_id": "treatment:transfer-refer-to-nearest-district",
+      "target_label": "Treatment",
+      "document_id": "ICMR_STW_acute-paralysis_2b5cb3aa",
+      "guideline_title": "Acute paralysis",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_acute-paralysis_2b5cb3aa",
+        "guideline_title": "Acute paralysis",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Transfer/ refer to nearest District"
+      },
+      "source_text": "• Transfer/ refer to nearest District"
+    },
+    {
+      "id": "e84ecb42c77843d51e623760e43b61abbe0f7d419342587ce47d583f3f820399",
+      "type": "HAS_RECOMMENDATION",
+      "source_id": "section:for-the-management",
+      "source_label": "Section",
+      "target_id": "recommendation:481254360523e805e088ea50",
+      "target_label": "Recommendation",
+      "document_id": "ICMR_STW_acute-paralysis_2b5cb3aa",
+      "guideline_title": "Acute paralysis",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_acute-paralysis_2b5cb3aa",
+        "guideline_title": "Acute paralysis",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Transfer/ refer to nearest District"
+      },
+      "source_text": "• Transfer/ refer to nearest District"
+    },
+    {
+      "id": "d696e7fe4f768e0a0a76c178d16694299badf31b3e7a54502106ca9f940dc659",
+      "type": "SUPPORTED_BY",
+      "source_id": "recommendation:481254360523e805e088ea50",
+      "source_label": "Recommendation",
+      "target_id": "clinicalchunk:29a9a56a5240a0d1fbd56f2c",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_acute-paralysis_2b5cb3aa",
+      "guideline_title": "Acute paralysis",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_acute-paralysis_2b5cb3aa",
+        "guideline_title": "Acute paralysis",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Transfer/ refer to nearest District"
+      },
+      "source_text": "• Transfer/ refer to nearest District"
+    },
+    {
+      "id": "47c30cf0ec5f1af4b92495720b8510537da2ce107213f7dcdc5948cf4b822ba8",
+      "type": "HAS_RECOMMENDATION",
+      "source_id": "disease:for-the",
+      "source_label": "Disease",
+      "target_id": "recommendation:481254360523e805e088ea50",
+      "target_label": "Recommendation",
+      "document_id": "ICMR_STW_acute-paralysis_2b5cb3aa",
+      "guideline_title": "Acute paralysis",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_acute-paralysis_2b5cb3aa",
+        "guideline_title": "Acute paralysis",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Transfer/ refer to nearest District"
+      },
+      "source_text": "• Transfer/ refer to nearest District"
+    },
+    {
+      "id": "d9310152e5fff285e981b510afa1129a7c02f34a222fd6bf52e13611d7697941",
+      "type": "SUPPORTED_BY",
+      "source_id": "treatment:after-treatment-follow-up-at-chc",
+      "source_label": "Treatment",
+      "target_id": "clinicalchunk:c4aa729559f59d041135e277",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_acute-paralysis_2b5cb3aa",
+      "guideline_title": "Acute paralysis",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_acute-paralysis_2b5cb3aa",
+        "guideline_title": "Acute paralysis",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• After treatment follow up at CHC"
+      },
+      "source_text": "• After treatment follow up at CHC"
+    },
+    {
+      "id": "e0ea359e92065a277e10208537299872380b53ee88ced23dcafe2ed07319e0fa",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:c4aa729559f59d041135e277",
+      "source_label": "ClinicalChunk",
+      "target_id": "treatment:after-treatment-follow-up-at-chc",
+      "target_label": "Treatment",
+      "document_id": "ICMR_STW_acute-paralysis_2b5cb3aa",
+      "guideline_title": "Acute paralysis",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_acute-paralysis_2b5cb3aa",
+        "guideline_title": "Acute paralysis",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• After treatment follow up at CHC"
+      },
+      "source_text": "• After treatment follow up at CHC"
+    },
+    {
+      "id": "3b89fc5aa68ea52247804907075b28cf5361a09c75e9bd57b7f9314a935acaeb",
+      "type": "TREATED_WITH",
+      "source_id": "disease:for-the",
+      "source_label": "Disease",
+      "target_id": "treatment:after-treatment-follow-up-at-chc",
+      "target_label": "Treatment",
+      "document_id": "ICMR_STW_acute-paralysis_2b5cb3aa",
+      "guideline_title": "Acute paralysis",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_acute-paralysis_2b5cb3aa",
+        "guideline_title": "Acute paralysis",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• After treatment follow up at CHC"
+      },
+      "source_text": "• After treatment follow up at CHC"
+    },
+    {
+      "id": "84864a9b1ae7981dd6c6cbea5e693b6d9f6bca191b401f519d4bd765379b3f28",
+      "type": "HAS_RECOMMENDATION",
+      "source_id": "section:for-the-management",
+      "source_label": "Section",
+      "target_id": "recommendation:6ae23fe166be00bac907130a",
+      "target_label": "Recommendation",
+      "document_id": "ICMR_STW_acute-paralysis_2b5cb3aa",
+      "guideline_title": "Acute paralysis",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_acute-paralysis_2b5cb3aa",
+        "guideline_title": "Acute paralysis",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• After treatment follow up at CHC"
+      },
+      "source_text": "• After treatment follow up at CHC"
+    },
+    {
+      "id": "87cf0b5d4f62c682ec4c0c75e58b712190fd39f47a0606c2f1669f4fd92721be",
+      "type": "SUPPORTED_BY",
+      "source_id": "recommendation:6ae23fe166be00bac907130a",
+      "source_label": "Recommendation",
+      "target_id": "clinicalchunk:c4aa729559f59d041135e277",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_acute-paralysis_2b5cb3aa",
+      "guideline_title": "Acute paralysis",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_acute-paralysis_2b5cb3aa",
+        "guideline_title": "Acute paralysis",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• After treatment follow up at CHC"
+      },
+      "source_text": "• After treatment follow up at CHC"
+    },
+    {
+      "id": "2af96d2297b4192150d375fc3a41fda2eeb957c252b57d0a49b4dc71ada81352",
+      "type": "HAS_RECOMMENDATION",
+      "source_id": "disease:for-the",
+      "source_label": "Disease",
+      "target_id": "recommendation:6ae23fe166be00bac907130a",
+      "target_label": "Recommendation",
+      "document_id": "ICMR_STW_acute-paralysis_2b5cb3aa",
+      "guideline_title": "Acute paralysis",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_acute-paralysis_2b5cb3aa",
+        "guideline_title": "Acute paralysis",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• After treatment follow up at CHC"
+      },
+      "source_text": "• After treatment follow up at CHC"
+    },
+    {
+      "id": "6878a576b4a38d26a774d17f77ee65f9525d505cbf1e70c27d3789dee13ce11b",
+      "type": "SUPPORTED_BY",
+      "source_id": "treatment:check-pulse",
+      "source_label": "Treatment",
+      "target_id": "clinicalchunk:c4aa729559f59d041135e277",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_acute-paralysis_2b5cb3aa",
+      "guideline_title": "Acute paralysis",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_acute-paralysis_2b5cb3aa",
+        "guideline_title": "Acute paralysis",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Check pulse, BP and respiration"
+      },
+      "source_text": "• Check pulse, BP and respiration"
+    },
+    {
+      "id": "ba734794c94d2e57cb11e3f2662bff1581cb6b4bc3c9d8622964c805954c3a1c",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:c4aa729559f59d041135e277",
+      "source_label": "ClinicalChunk",
+      "target_id": "treatment:check-pulse",
+      "target_label": "Treatment",
+      "document_id": "ICMR_STW_acute-paralysis_2b5cb3aa",
+      "guideline_title": "Acute paralysis",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_acute-paralysis_2b5cb3aa",
+        "guideline_title": "Acute paralysis",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Check pulse, BP and respiration"
+      },
+      "source_text": "• Check pulse, BP and respiration"
+    },
+    {
+      "id": "23aa3e46f3c27145d4b4a700370a22e6d6c3937ac1abed82805fb2a8e1acc952",
+      "type": "TREATED_WITH",
+      "source_id": "disease:for-the",
+      "source_label": "Disease",
+      "target_id": "treatment:check-pulse",
+      "target_label": "Treatment",
+      "document_id": "ICMR_STW_acute-paralysis_2b5cb3aa",
+      "guideline_title": "Acute paralysis",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_acute-paralysis_2b5cb3aa",
+        "guideline_title": "Acute paralysis",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Check pulse, BP and respiration"
+      },
+      "source_text": "• Check pulse, BP and respiration"
+    },
+    {
+      "id": "caad580e63de3a3d1cc4cb7f4063378c60b70351ca46dbbd15a7a9c50c45cbc0",
+      "type": "SUPPORTED_BY",
+      "source_id": "treatment:bp-and-respiration",
+      "source_label": "Treatment",
+      "target_id": "clinicalchunk:c4aa729559f59d041135e277",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_acute-paralysis_2b5cb3aa",
+      "guideline_title": "Acute paralysis",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_acute-paralysis_2b5cb3aa",
+        "guideline_title": "Acute paralysis",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Check pulse, BP and respiration"
+      },
+      "source_text": "• Check pulse, BP and respiration"
+    },
+    {
+      "id": "4fd1f6f1a422c9a392eb4eae3c6a4b51b364eb35592733f2e263e580fc950840",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:c4aa729559f59d041135e277",
+      "source_label": "ClinicalChunk",
+      "target_id": "treatment:bp-and-respiration",
+      "target_label": "Treatment",
+      "document_id": "ICMR_STW_acute-paralysis_2b5cb3aa",
+      "guideline_title": "Acute paralysis",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_acute-paralysis_2b5cb3aa",
+        "guideline_title": "Acute paralysis",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Check pulse, BP and respiration"
+      },
+      "source_text": "• Check pulse, BP and respiration"
+    },
+    {
+      "id": "f184754682906cfc016f115c3385ccf12503d0fc05f7d5120c6fcaa57b67b840",
+      "type": "TREATED_WITH",
+      "source_id": "disease:for-the",
+      "source_label": "Disease",
+      "target_id": "treatment:bp-and-respiration",
+      "target_label": "Treatment",
+      "document_id": "ICMR_STW_acute-paralysis_2b5cb3aa",
+      "guideline_title": "Acute paralysis",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_acute-paralysis_2b5cb3aa",
+        "guideline_title": "Acute paralysis",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Check pulse, BP and respiration"
+      },
+      "source_text": "• Check pulse, BP and respiration"
+    },
+    {
+      "id": "31dac1a4746f63f66f041ca3ff8aca42f8bf1b29bd2625a3369462eb827b11db",
+      "type": "HAS_RECOMMENDATION",
+      "source_id": "section:for-the-management",
+      "source_label": "Section",
+      "target_id": "recommendation:880d376ee85745e7021d2173",
+      "target_label": "Recommendation",
+      "document_id": "ICMR_STW_acute-paralysis_2b5cb3aa",
+      "guideline_title": "Acute paralysis",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_acute-paralysis_2b5cb3aa",
+        "guideline_title": "Acute paralysis",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Check pulse, BP and respiration"
+      },
+      "source_text": "• Check pulse, BP and respiration"
+    },
+    {
+      "id": "f4a43b4960b6db2473eca70c9afdb0291abf60bcf988062246ae374ce7b89b82",
+      "type": "SUPPORTED_BY",
+      "source_id": "recommendation:880d376ee85745e7021d2173",
+      "source_label": "Recommendation",
+      "target_id": "clinicalchunk:c4aa729559f59d041135e277",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_acute-paralysis_2b5cb3aa",
+      "guideline_title": "Acute paralysis",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_acute-paralysis_2b5cb3aa",
+        "guideline_title": "Acute paralysis",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Check pulse, BP and respiration"
+      },
+      "source_text": "• Check pulse, BP and respiration"
+    },
+    {
+      "id": "b27eb444db7182c86e3df92b6460285f680f636d99a2117822a1e593aae64ef4",
+      "type": "HAS_RECOMMENDATION",
+      "source_id": "disease:for-the",
+      "source_label": "Disease",
+      "target_id": "recommendation:880d376ee85745e7021d2173",
+      "target_label": "Recommendation",
+      "document_id": "ICMR_STW_acute-paralysis_2b5cb3aa",
+      "guideline_title": "Acute paralysis",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_acute-paralysis_2b5cb3aa",
+        "guideline_title": "Acute paralysis",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Check pulse, BP and respiration"
+      },
+      "source_text": "• Check pulse, BP and respiration"
+    },
+    {
+      "id": "ef1f3fa7184c11ae957ec0252937f49c3b348e210d624220ebc0c9e80e54613e",
+      "type": "SUPPORTED_BY",
+      "source_id": "treatment:if-retention-of-urine-present",
+      "source_label": "Treatment",
+      "target_id": "clinicalchunk:c4aa729559f59d041135e277",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_acute-paralysis_2b5cb3aa",
+      "guideline_title": "Acute paralysis",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_acute-paralysis_2b5cb3aa",
+        "guideline_title": "Acute paralysis",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• If retention of urine present"
+      },
+      "source_text": "• If retention of urine present"
+    },
+    {
+      "id": "f1d83752d15742cf323ae556ece2585e93e4e43d2cdb8cac00d680280d09c4d0",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:c4aa729559f59d041135e277",
+      "source_label": "ClinicalChunk",
+      "target_id": "treatment:if-retention-of-urine-present",
+      "target_label": "Treatment",
+      "document_id": "ICMR_STW_acute-paralysis_2b5cb3aa",
+      "guideline_title": "Acute paralysis",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_acute-paralysis_2b5cb3aa",
+        "guideline_title": "Acute paralysis",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• If retention of urine present"
+      },
+      "source_text": "• If retention of urine present"
+    },
+    {
+      "id": "e8b7f526ef7bc7328600dd6df5607c766687a9066b85691bc7fc11b3d5f59ad3",
+      "type": "TREATED_WITH",
+      "source_id": "disease:for-the",
+      "source_label": "Disease",
+      "target_id": "treatment:if-retention-of-urine-present",
+      "target_label": "Treatment",
+      "document_id": "ICMR_STW_acute-paralysis_2b5cb3aa",
+      "guideline_title": "Acute paralysis",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_acute-paralysis_2b5cb3aa",
+        "guideline_title": "Acute paralysis",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• If retention of urine present"
+      },
+      "source_text": "• If retention of urine present"
+    },
+    {
+      "id": "f96557adb83e5501cae24c4b0763a24985ceffac0b7a8ce9b2b830b363f646fc",
+      "type": "SUPPORTED_BY",
+      "source_id": "diagnostictest:magnetic-resonance-imaging",
+      "source_label": "DiagnosticTest",
+      "target_id": "clinicalchunk:c4aa729559f59d041135e277",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_acute-paralysis_2b5cb3aa",
+      "guideline_title": "Acute paralysis",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_acute-paralysis_2b5cb3aa",
+        "guideline_title": "Acute paralysis",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "MRI facility"
+      },
+      "source_text": "MRI facility"
+    },
+    {
+      "id": "4491a1e23795de527126416518313cb84d6ac1807c0ab7c50ad18f84cb921a71",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:c4aa729559f59d041135e277",
+      "source_label": "ClinicalChunk",
+      "target_id": "diagnostictest:magnetic-resonance-imaging",
+      "target_label": "DiagnosticTest",
+      "document_id": "ICMR_STW_acute-paralysis_2b5cb3aa",
+      "guideline_title": "Acute paralysis",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_acute-paralysis_2b5cb3aa",
+        "guideline_title": "Acute paralysis",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "MRI facility"
+      },
+      "source_text": "MRI facility"
+    },
+    {
+      "id": "b7a66031411099412287e9b30f0cf60b5d337d15bddd9f61aea17cb4a72d26df",
+      "type": "REQUIRES_TEST",
+      "source_id": "disease:for-the",
+      "source_label": "Disease",
+      "target_id": "diagnostictest:magnetic-resonance-imaging",
+      "target_label": "DiagnosticTest",
+      "document_id": "ICMR_STW_acute-paralysis_2b5cb3aa",
+      "guideline_title": "Acute paralysis",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_acute-paralysis_2b5cb3aa",
+        "guideline_title": "Acute paralysis",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "MRI facility"
+      },
+      "source_text": "MRI facility"
+    },
+    {
+      "id": "0b447bdb3d080365bca9fa84c179cc44529ce974b5425e70041a1cff6040fc50",
+      "type": "SUPPORTED_BY",
+      "source_id": "treatment:treatment-will-depend-on-mri",
+      "source_label": "Treatment",
+      "target_id": "clinicalchunk:c4aa729559f59d041135e277",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_acute-paralysis_2b5cb3aa",
+      "guideline_title": "Acute paralysis",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_acute-paralysis_2b5cb3aa",
+        "guideline_title": "Acute paralysis",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Treatment will depend on MRI"
+      },
+      "source_text": "• Treatment will depend on MRI"
+    },
+    {
+      "id": "8ef2598590941abe71457da96902c60c5543508a7dce8055d05c13b20606ca35",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:c4aa729559f59d041135e277",
+      "source_label": "ClinicalChunk",
+      "target_id": "treatment:treatment-will-depend-on-mri",
+      "target_label": "Treatment",
+      "document_id": "ICMR_STW_acute-paralysis_2b5cb3aa",
+      "guideline_title": "Acute paralysis",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_acute-paralysis_2b5cb3aa",
+        "guideline_title": "Acute paralysis",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Treatment will depend on MRI"
+      },
+      "source_text": "• Treatment will depend on MRI"
+    },
+    {
+      "id": "44988fd4b1d65828bc89992cac4aee650bf54276ea9eeb742095ae1986aaaac8",
+      "type": "TREATED_WITH",
+      "source_id": "disease:for-the",
+      "source_label": "Disease",
+      "target_id": "treatment:treatment-will-depend-on-mri",
+      "target_label": "Treatment",
+      "document_id": "ICMR_STW_acute-paralysis_2b5cb3aa",
+      "guideline_title": "Acute paralysis",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_acute-paralysis_2b5cb3aa",
+        "guideline_title": "Acute paralysis",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Treatment will depend on MRI"
+      },
+      "source_text": "• Treatment will depend on MRI"
+    },
+    {
+      "id": "31871bcfb2952a9e3370401778aa766159d1d5ea48e618927d4316537fe5e8a3",
+      "type": "SUPPORTED_BY",
+      "source_id": "treatment:after-treatment-follow-up-at",
+      "source_label": "Treatment",
+      "target_id": "clinicalchunk:c4aa729559f59d041135e277",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_acute-paralysis_2b5cb3aa",
+      "guideline_title": "Acute paralysis",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_acute-paralysis_2b5cb3aa",
+        "guideline_title": "Acute paralysis",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• After treatment follow up at"
+      },
+      "source_text": "• After treatment follow up at"
+    },
+    {
+      "id": "f683072575081cf501f25e29bb6ba485d1d23481e1aa5c517156d4d56912f93d",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:c4aa729559f59d041135e277",
+      "source_label": "ClinicalChunk",
+      "target_id": "treatment:after-treatment-follow-up-at",
+      "target_label": "Treatment",
+      "document_id": "ICMR_STW_acute-paralysis_2b5cb3aa",
+      "guideline_title": "Acute paralysis",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_acute-paralysis_2b5cb3aa",
+        "guideline_title": "Acute paralysis",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• After treatment follow up at"
+      },
+      "source_text": "• After treatment follow up at"
+    },
+    {
+      "id": "e7e229c3d86939ca401f29356b6a3c21624802a91c3a1c68602d4b1691a17fb7",
+      "type": "TREATED_WITH",
+      "source_id": "disease:for-the",
+      "source_label": "Disease",
+      "target_id": "treatment:after-treatment-follow-up-at",
+      "target_label": "Treatment",
+      "document_id": "ICMR_STW_acute-paralysis_2b5cb3aa",
+      "guideline_title": "Acute paralysis",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_acute-paralysis_2b5cb3aa",
+        "guideline_title": "Acute paralysis",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• After treatment follow up at"
+      },
+      "source_text": "• After treatment follow up at"
+    },
+    {
+      "id": "ccdc9198c641b654800430731465e22f40cf39d02eccb8426c082bcbfc86e656",
+      "type": "HAS_RECOMMENDATION",
+      "source_id": "section:for-the-management",
+      "source_label": "Section",
+      "target_id": "recommendation:32b28c44f77b9e2facf8999a",
+      "target_label": "Recommendation",
+      "document_id": "ICMR_STW_acute-paralysis_2b5cb3aa",
+      "guideline_title": "Acute paralysis",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_acute-paralysis_2b5cb3aa",
+        "guideline_title": "Acute paralysis",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• After treatment follow up at"
+      },
+      "source_text": "• After treatment follow up at"
+    },
+    {
+      "id": "6319369e32176a32694dd3a805103ff01f4e05734ebe2524ff26d98e04094a74",
+      "type": "SUPPORTED_BY",
+      "source_id": "recommendation:32b28c44f77b9e2facf8999a",
+      "source_label": "Recommendation",
+      "target_id": "clinicalchunk:c4aa729559f59d041135e277",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_acute-paralysis_2b5cb3aa",
+      "guideline_title": "Acute paralysis",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_acute-paralysis_2b5cb3aa",
+        "guideline_title": "Acute paralysis",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• After treatment follow up at"
+      },
+      "source_text": "• After treatment follow up at"
+    },
+    {
+      "id": "84f6ee59812baf344207b372a33ed54b8420deccc2ffd4c045e625f80f5721ca",
+      "type": "HAS_RECOMMENDATION",
+      "source_id": "disease:for-the",
+      "source_label": "Disease",
+      "target_id": "recommendation:32b28c44f77b9e2facf8999a",
+      "target_label": "Recommendation",
+      "document_id": "ICMR_STW_acute-paralysis_2b5cb3aa",
+      "guideline_title": "Acute paralysis",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_acute-paralysis_2b5cb3aa",
+        "guideline_title": "Acute paralysis",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• After treatment follow up at"
+      },
+      "source_text": "• After treatment follow up at"
+    },
+    {
+      "id": "ef9b26f4515771fc82f5c229e63ed84330b688b1bfb94c5bd3c690196e49c5ec",
+      "type": "SUPPORTED_BY",
+      "source_id": "treatment:after-treatment-follow-up-at-chc-for",
+      "source_label": "Treatment",
+      "target_id": "clinicalchunk:c4aa729559f59d041135e277",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_acute-paralysis_2b5cb3aa",
+      "guideline_title": "Acute paralysis",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_acute-paralysis_2b5cb3aa",
+        "guideline_title": "Acute paralysis",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• After treatment follow up at CHC for"
+      },
+      "source_text": "• After treatment follow up at CHC for"
+    },
+    {
+      "id": "c6c7c62830c4caa8b0c9aa23db890cdee4a85b312e5c4909a54264fb41fcbfd4",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:c4aa729559f59d041135e277",
+      "source_label": "ClinicalChunk",
+      "target_id": "treatment:after-treatment-follow-up-at-chc-for",
+      "target_label": "Treatment",
+      "document_id": "ICMR_STW_acute-paralysis_2b5cb3aa",
+      "guideline_title": "Acute paralysis",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_acute-paralysis_2b5cb3aa",
+        "guideline_title": "Acute paralysis",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• After treatment follow up at CHC for"
+      },
+      "source_text": "• After treatment follow up at CHC for"
+    },
+    {
+      "id": "ab4f2ef74a80d029cad91753377f89849460da6a8578b681f147b96eb01fc5a7",
+      "type": "TREATED_WITH",
+      "source_id": "disease:for-the",
+      "source_label": "Disease",
+      "target_id": "treatment:after-treatment-follow-up-at-chc-for",
+      "target_label": "Treatment",
+      "document_id": "ICMR_STW_acute-paralysis_2b5cb3aa",
+      "guideline_title": "Acute paralysis",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_acute-paralysis_2b5cb3aa",
+        "guideline_title": "Acute paralysis",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• After treatment follow up at CHC for"
+      },
+      "source_text": "• After treatment follow up at CHC for"
+    },
+    {
+      "id": "b875d1994c601c46282e209256f0fb00378f882cb34bb0439b42716cc85ea040",
+      "type": "HAS_RECOMMENDATION",
+      "source_id": "section:for-the-management",
+      "source_label": "Section",
+      "target_id": "recommendation:3c5bb1d929f7d5f3c76b1f80",
+      "target_label": "Recommendation",
+      "document_id": "ICMR_STW_acute-paralysis_2b5cb3aa",
+      "guideline_title": "Acute paralysis",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_acute-paralysis_2b5cb3aa",
+        "guideline_title": "Acute paralysis",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• After treatment follow up at CHC for"
+      },
+      "source_text": "• After treatment follow up at CHC for"
+    },
+    {
+      "id": "8e19bfe3cba2c1b5296d7c2dcac233e5599917490b55de0c954c642f6cb57ca0",
+      "type": "SUPPORTED_BY",
+      "source_id": "recommendation:3c5bb1d929f7d5f3c76b1f80",
+      "source_label": "Recommendation",
+      "target_id": "clinicalchunk:c4aa729559f59d041135e277",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_acute-paralysis_2b5cb3aa",
+      "guideline_title": "Acute paralysis",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_acute-paralysis_2b5cb3aa",
+        "guideline_title": "Acute paralysis",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• After treatment follow up at CHC for"
+      },
+      "source_text": "• After treatment follow up at CHC for"
+    },
+    {
+      "id": "c804951c3cb626cbfec24fc641f0d0a296ef2c5ffe41d948a70429dd231b699f",
+      "type": "HAS_RECOMMENDATION",
+      "source_id": "disease:for-the",
+      "source_label": "Disease",
+      "target_id": "recommendation:3c5bb1d929f7d5f3c76b1f80",
+      "target_label": "Recommendation",
+      "document_id": "ICMR_STW_acute-paralysis_2b5cb3aa",
+      "guideline_title": "Acute paralysis",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_acute-paralysis_2b5cb3aa",
+        "guideline_title": "Acute paralysis",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• After treatment follow up at CHC for"
+      },
+      "source_text": "• After treatment follow up at CHC for"
+    },
+    {
+      "id": "06e9d5085d8101ab6fb08f917513941fa192100a6b5d0adb15e7094945ee730a",
+      "type": "SUPPORTED_BY",
+      "source_id": "treatment:myopathy-eg-polymyositis",
+      "source_label": "Treatment",
+      "target_id": "clinicalchunk:99968b8194169c3d74b404eb",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_acute-paralysis_2b5cb3aa",
+      "guideline_title": "Acute paralysis",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_acute-paralysis_2b5cb3aa",
+        "guideline_title": "Acute paralysis",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Myopathy (eg polymyositis)"
+      },
+      "source_text": "• Myopathy (eg polymyositis)"
+    },
+    {
+      "id": "98ba4e52d3b15e5ce22a3f976f16a97d84b928c0f6a222463643b0e419eb3069",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:99968b8194169c3d74b404eb",
+      "source_label": "ClinicalChunk",
+      "target_id": "treatment:myopathy-eg-polymyositis",
+      "target_label": "Treatment",
+      "document_id": "ICMR_STW_acute-paralysis_2b5cb3aa",
+      "guideline_title": "Acute paralysis",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_acute-paralysis_2b5cb3aa",
+        "guideline_title": "Acute paralysis",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Myopathy (eg polymyositis)"
+      },
+      "source_text": "• Myopathy (eg polymyositis)"
+    },
+    {
+      "id": "b91637626fc6b0259911dd9f4e9d5299197fbc1cbd4d77482dd5b1d5957cf44e",
+      "type": "TREATED_WITH",
+      "source_id": "disease:for-the",
+      "source_label": "Disease",
+      "target_id": "treatment:myopathy-eg-polymyositis",
+      "target_label": "Treatment",
+      "document_id": "ICMR_STW_acute-paralysis_2b5cb3aa",
+      "guideline_title": "Acute paralysis",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_acute-paralysis_2b5cb3aa",
+        "guideline_title": "Acute paralysis",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Myopathy (eg polymyositis)"
+      },
+      "source_text": "• Myopathy (eg polymyositis)"
+    },
+    {
+      "id": "5e5b42a3091e4a18378ff5a30ad8a4199cba5db171dc511ddfcb0195e0b42648",
+      "type": "SUPPORTED_BY",
+      "source_id": "diagnostictest:serum-electrolytes",
+      "source_label": "DiagnosticTest",
+      "target_id": "clinicalchunk:99968b8194169c3d74b404eb",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_acute-paralysis_2b5cb3aa",
+      "guideline_title": "Acute paralysis",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_acute-paralysis_2b5cb3aa",
+        "guideline_title": "Acute paralysis",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Check serum electrolytes, creatine"
+      },
+      "source_text": "Check serum electrolytes, creatine"
+    },
+    {
+      "id": "a0c4f5875c0be5f10aba337ea739ac2272250b36313f73381380336c4a2c6148",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:99968b8194169c3d74b404eb",
+      "source_label": "ClinicalChunk",
+      "target_id": "diagnostictest:serum-electrolytes",
+      "target_label": "DiagnosticTest",
+      "document_id": "ICMR_STW_acute-paralysis_2b5cb3aa",
+      "guideline_title": "Acute paralysis",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_acute-paralysis_2b5cb3aa",
+        "guideline_title": "Acute paralysis",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Check serum electrolytes, creatine"
+      },
+      "source_text": "Check serum electrolytes, creatine"
+    },
+    {
+      "id": "4c58f7dd9e70a7e2ba9109d44c648dfc56da4683432e757c9844c186c6800786",
+      "type": "REQUIRES_TEST",
+      "source_id": "disease:for-the",
+      "source_label": "Disease",
+      "target_id": "diagnostictest:serum-electrolytes",
+      "target_label": "DiagnosticTest",
+      "document_id": "ICMR_STW_acute-paralysis_2b5cb3aa",
+      "guideline_title": "Acute paralysis",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_acute-paralysis_2b5cb3aa",
+        "guideline_title": "Acute paralysis",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Check serum electrolytes, creatine"
+      },
+      "source_text": "Check serum electrolytes, creatine"
+    },
+    {
+      "id": "df20b241e8d09881ffbbc6b727949b0104d75e170aebeb05e1bf4958f60958c1",
+      "type": "SUPPORTED_BY",
+      "source_id": "treatment:check-serum-electrolytes",
+      "source_label": "Treatment",
+      "target_id": "clinicalchunk:99968b8194169c3d74b404eb",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_acute-paralysis_2b5cb3aa",
+      "guideline_title": "Acute paralysis",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_acute-paralysis_2b5cb3aa",
+        "guideline_title": "Acute paralysis",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Check serum electrolytes, creatine"
+      },
+      "source_text": "• Check serum electrolytes, creatine"
+    },
+    {
+      "id": "f0d09ab3a28b1cef4c3fe21f42ff819de5fea48a464a1eb4928c72ca0a76dd16",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:99968b8194169c3d74b404eb",
+      "source_label": "ClinicalChunk",
+      "target_id": "treatment:check-serum-electrolytes",
+      "target_label": "Treatment",
+      "document_id": "ICMR_STW_acute-paralysis_2b5cb3aa",
+      "guideline_title": "Acute paralysis",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_acute-paralysis_2b5cb3aa",
+        "guideline_title": "Acute paralysis",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Check serum electrolytes, creatine"
+      },
+      "source_text": "• Check serum electrolytes, creatine"
+    },
+    {
+      "id": "bc2e0a43341ef2e0e43660ab68104c13c2ba62726fc6878f1070319bc00b19f3",
+      "type": "TREATED_WITH",
+      "source_id": "disease:for-the",
+      "source_label": "Disease",
+      "target_id": "treatment:check-serum-electrolytes",
+      "target_label": "Treatment",
+      "document_id": "ICMR_STW_acute-paralysis_2b5cb3aa",
+      "guideline_title": "Acute paralysis",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_acute-paralysis_2b5cb3aa",
+        "guideline_title": "Acute paralysis",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Check serum electrolytes, creatine"
+      },
+      "source_text": "• Check serum electrolytes, creatine"
+    },
+    {
+      "id": "0d770348229b49e8d25acf630e478da942eb3e0ccc8be6717e18139414f29513",
+      "type": "SUPPORTED_BY",
+      "source_id": "treatment:creatine",
+      "source_label": "Treatment",
+      "target_id": "clinicalchunk:99968b8194169c3d74b404eb",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_acute-paralysis_2b5cb3aa",
+      "guideline_title": "Acute paralysis",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_acute-paralysis_2b5cb3aa",
+        "guideline_title": "Acute paralysis",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Check serum electrolytes, creatine"
+      },
+      "source_text": "• Check serum electrolytes, creatine"
+    },
+    {
+      "id": "94795b4aeaec50cfcd37e0881563972b0d52fc5ce5748b6d9233fca9045b158d",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:99968b8194169c3d74b404eb",
+      "source_label": "ClinicalChunk",
+      "target_id": "treatment:creatine",
+      "target_label": "Treatment",
+      "document_id": "ICMR_STW_acute-paralysis_2b5cb3aa",
+      "guideline_title": "Acute paralysis",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_acute-paralysis_2b5cb3aa",
+        "guideline_title": "Acute paralysis",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Check serum electrolytes, creatine"
+      },
+      "source_text": "• Check serum electrolytes, creatine"
+    },
+    {
+      "id": "5558cbb4e0d139e812f08a86bb0b993ff60ecbe7ff137915dbb8e572fadc792b",
+      "type": "TREATED_WITH",
+      "source_id": "disease:for-the",
+      "source_label": "Disease",
+      "target_id": "treatment:creatine",
+      "target_label": "Treatment",
+      "document_id": "ICMR_STW_acute-paralysis_2b5cb3aa",
+      "guideline_title": "Acute paralysis",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_acute-paralysis_2b5cb3aa",
+        "guideline_title": "Acute paralysis",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Check serum electrolytes, creatine"
+      },
+      "source_text": "• Check serum electrolytes, creatine"
+    },
+    {
+      "id": "be2b0bc737f39e8610a3498f0a44068352e15012d4eba60998b7552c400bfa1e",
+      "type": "HAS_RECOMMENDATION",
+      "source_id": "section:for-the-management",
+      "source_label": "Section",
+      "target_id": "recommendation:c250c0d4620335426d3214d3",
+      "target_label": "Recommendation",
+      "document_id": "ICMR_STW_acute-paralysis_2b5cb3aa",
+      "guideline_title": "Acute paralysis",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_acute-paralysis_2b5cb3aa",
+        "guideline_title": "Acute paralysis",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Check serum electrolytes, creatine"
+      },
+      "source_text": "• Check serum electrolytes, creatine"
+    },
+    {
+      "id": "72f00f4ecc5b58018d885847b63d6d177b2ccd5467ffd38b842b90a1307c28dc",
+      "type": "SUPPORTED_BY",
+      "source_id": "recommendation:c250c0d4620335426d3214d3",
+      "source_label": "Recommendation",
+      "target_id": "clinicalchunk:99968b8194169c3d74b404eb",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_acute-paralysis_2b5cb3aa",
+      "guideline_title": "Acute paralysis",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_acute-paralysis_2b5cb3aa",
+        "guideline_title": "Acute paralysis",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Check serum electrolytes, creatine"
+      },
+      "source_text": "• Check serum electrolytes, creatine"
+    },
+    {
+      "id": "48c9635a842872b58ca889ea957b1fec24a2dccd0670a3e8a4300dbde5f7e8f3",
+      "type": "HAS_RECOMMENDATION",
+      "source_id": "disease:for-the",
+      "source_label": "Disease",
+      "target_id": "recommendation:c250c0d4620335426d3214d3",
+      "target_label": "Recommendation",
+      "document_id": "ICMR_STW_acute-paralysis_2b5cb3aa",
+      "guideline_title": "Acute paralysis",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_acute-paralysis_2b5cb3aa",
+        "guideline_title": "Acute paralysis",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Check serum electrolytes, creatine"
+      },
+      "source_text": "• Check serum electrolytes, creatine"
+    },
+    {
+      "id": "5db0c728900be9cdb2c15ea4625620ce33ddc451bd8f9e1857f61c7e9ed27559",
+      "type": "SUPPORTED_BY",
+      "source_id": "treatment:myasthenia-gravis-or",
+      "source_label": "Treatment",
+      "target_id": "clinicalchunk:99968b8194169c3d74b404eb",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_acute-paralysis_2b5cb3aa",
+      "guideline_title": "Acute paralysis",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_acute-paralysis_2b5cb3aa",
+        "guideline_title": "Acute paralysis",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Myasthenia gravis or"
+      },
+      "source_text": "• Myasthenia gravis or"
+    },
+    {
+      "id": "0d4047684193e31d0e4e3b1fcddb6539e5a2b70a12deef98c6d483f6e84c34ad",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:99968b8194169c3d74b404eb",
+      "source_label": "ClinicalChunk",
+      "target_id": "treatment:myasthenia-gravis-or",
+      "target_label": "Treatment",
+      "document_id": "ICMR_STW_acute-paralysis_2b5cb3aa",
+      "guideline_title": "Acute paralysis",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_acute-paralysis_2b5cb3aa",
+        "guideline_title": "Acute paralysis",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Myasthenia gravis or"
+      },
+      "source_text": "• Myasthenia gravis or"
+    },
+    {
+      "id": "7341523ea497cfb7860411194a4d1476c1bd1684279393492f783f4594849502",
+      "type": "TREATED_WITH",
+      "source_id": "disease:for-the",
+      "source_label": "Disease",
+      "target_id": "treatment:myasthenia-gravis-or",
+      "target_label": "Treatment",
+      "document_id": "ICMR_STW_acute-paralysis_2b5cb3aa",
+      "guideline_title": "Acute paralysis",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_acute-paralysis_2b5cb3aa",
+        "guideline_title": "Acute paralysis",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Myasthenia gravis or"
+      },
+      "source_text": "• Myasthenia gravis or"
+    },
+    {
+      "id": "1aeecb71d52381936a86b48bea9f3bc7383b20d33f1e32ca9417986c87baef55",
+      "type": "SUPPORTED_BY",
+      "source_id": "treatment:snake-bite",
+      "source_label": "Treatment",
+      "target_id": "clinicalchunk:99968b8194169c3d74b404eb",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_acute-paralysis_2b5cb3aa",
+      "guideline_title": "Acute paralysis",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_acute-paralysis_2b5cb3aa",
+        "guideline_title": "Acute paralysis",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Snake bite"
+      },
+      "source_text": "• Snake bite"
+    },
+    {
+      "id": "30f8e9bb14f44023777ab43a51c11a8fb5983abecb0b49670ca0942f89f03f93",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:99968b8194169c3d74b404eb",
+      "source_label": "ClinicalChunk",
+      "target_id": "treatment:snake-bite",
+      "target_label": "Treatment",
+      "document_id": "ICMR_STW_acute-paralysis_2b5cb3aa",
+      "guideline_title": "Acute paralysis",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_acute-paralysis_2b5cb3aa",
+        "guideline_title": "Acute paralysis",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Snake bite"
+      },
+      "source_text": "• Snake bite"
+    },
+    {
+      "id": "9cfb21d7baeaceaef3ee01d0f51be2ecf59746909ea8571b033c3ead07b978af",
+      "type": "TREATED_WITH",
+      "source_id": "disease:for-the",
+      "source_label": "Disease",
+      "target_id": "treatment:snake-bite",
+      "target_label": "Treatment",
+      "document_id": "ICMR_STW_acute-paralysis_2b5cb3aa",
+      "guideline_title": "Acute paralysis",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_acute-paralysis_2b5cb3aa",
+        "guideline_title": "Acute paralysis",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Snake bite"
+      },
+      "source_text": "• Snake bite"
+    },
+    {
+      "id": "363aae5f3c0ed5989a54f577b250a6683229b4b78e04f1c6359928d4c763ff52",
+      "type": "SUPPORTED_BY",
+      "source_id": "clinicalfinding:respiratory-distress",
+      "source_label": "ClinicalFinding",
+      "target_id": "clinicalchunk:469366716069f659df39e23b",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_acute-paralysis_2b5cb3aa",
+      "guideline_title": "Acute paralysis",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_acute-paralysis_2b5cb3aa",
+        "guideline_title": "Acute paralysis",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Evidence of respiratory distress like unable"
+      },
+      "source_text": "Evidence of respiratory distress like unable"
+    },
+    {
+      "id": "a232521130e2e20f8b91292b914bead3a22ba1a4eb33cd8a31d38caf9f96f152",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:469366716069f659df39e23b",
+      "source_label": "ClinicalChunk",
+      "target_id": "clinicalfinding:respiratory-distress",
+      "target_label": "ClinicalFinding",
+      "document_id": "ICMR_STW_acute-paralysis_2b5cb3aa",
+      "guideline_title": "Acute paralysis",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_acute-paralysis_2b5cb3aa",
+        "guideline_title": "Acute paralysis",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Evidence of respiratory distress like unable"
+      },
+      "source_text": "Evidence of respiratory distress like unable"
+    },
+    {
+      "id": "d2f2196a508f9ce4b61e70fcd1c5ac57b35fe4ff9f3864d933c928396e670461",
+      "type": "HAS_FINDING",
+      "source_id": "disease:for-the",
+      "source_label": "Disease",
+      "target_id": "clinicalfinding:respiratory-distress",
+      "target_label": "ClinicalFinding",
+      "document_id": "ICMR_STW_acute-paralysis_2b5cb3aa",
+      "guideline_title": "Acute paralysis",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_acute-paralysis_2b5cb3aa",
+        "guideline_title": "Acute paralysis",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Evidence of respiratory distress like unable"
+      },
+      "source_text": "Evidence of respiratory distress like unable"
+    },
+    {
+      "id": "8a3e48cb454d7d22d1adf498fc5bfb742f232acfebf0ba455d8cad2c3a19ba01",
+      "type": "SUPPORTED_BY",
+      "source_id": "clinicalfinding:tachycardia",
+      "source_label": "ClinicalFinding",
+      "target_id": "clinicalchunk:469366716069f659df39e23b",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_acute-paralysis_2b5cb3aa",
+      "guideline_title": "Acute paralysis",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_acute-paralysis_2b5cb3aa",
+        "guideline_title": "Acute paralysis",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Persistent tachycardia >100"
+      },
+      "source_text": "Persistent tachycardia >100"
+    },
+    {
+      "id": "5569041c5105889cf8fef01286c46e5936efc9687765e1ea479907c49507ec50",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:469366716069f659df39e23b",
+      "source_label": "ClinicalChunk",
+      "target_id": "clinicalfinding:tachycardia",
+      "target_label": "ClinicalFinding",
+      "document_id": "ICMR_STW_acute-paralysis_2b5cb3aa",
+      "guideline_title": "Acute paralysis",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_acute-paralysis_2b5cb3aa",
+        "guideline_title": "Acute paralysis",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Persistent tachycardia >100"
+      },
+      "source_text": "Persistent tachycardia >100"
+    },
+    {
+      "id": "ce20346a4ff66735bbda8ce7391918c61b8da829f6c64245cde5359f5d464344",
+      "type": "HAS_FINDING",
+      "source_id": "disease:for-the",
+      "source_label": "Disease",
+      "target_id": "clinicalfinding:tachycardia",
+      "target_label": "ClinicalFinding",
+      "document_id": "ICMR_STW_acute-paralysis_2b5cb3aa",
+      "guideline_title": "Acute paralysis",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_acute-paralysis_2b5cb3aa",
+        "guideline_title": "Acute paralysis",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Persistent tachycardia >100"
+      },
+      "source_text": "Persistent tachycardia >100"
+    },
+    {
+      "id": "ba8fdaa7c682fe08729b1d6d6607ca44b2796bde240e764af7032c5aba3a5b86",
+      "type": "SUPPORTED_BY",
+      "source_id": "symptom:fever",
+      "source_label": "Symptom",
+      "target_id": "clinicalchunk:469366716069f659df39e23b",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_acute-paralysis_2b5cb3aa",
+      "guideline_title": "Acute paralysis",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_acute-paralysis_2b5cb3aa",
+        "guideline_title": "Acute paralysis",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Fever"
+      },
+      "source_text": "Fever"
+    },
+    {
+      "id": "fd6c9327f1ab91d3f5afac6233933335ffc323c897273336b28b655b9c01d191",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:469366716069f659df39e23b",
+      "source_label": "ClinicalChunk",
+      "target_id": "symptom:fever",
+      "target_label": "Symptom",
+      "document_id": "ICMR_STW_acute-paralysis_2b5cb3aa",
+      "guideline_title": "Acute paralysis",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_acute-paralysis_2b5cb3aa",
+        "guideline_title": "Acute paralysis",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Fever"
+      },
+      "source_text": "Fever"
+    },
+    {
+      "id": "a94ca005edc5fc4ee18ba99c42551f3b9d65cc7791c79597a9940f27aadfdf34",
+      "type": "HAS_SYMPTOM",
+      "source_id": "disease:for-the",
+      "source_label": "Disease",
+      "target_id": "symptom:fever",
+      "target_label": "Symptom",
+      "document_id": "ICMR_STW_acute-paralysis_2b5cb3aa",
+      "guideline_title": "Acute paralysis",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_acute-paralysis_2b5cb3aa",
+        "guideline_title": "Acute paralysis",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Fever"
+      },
+      "source_text": "Fever"
+    },
+    {
+      "id": "7d503611bb727ff567d9305c25d3e1f4d57355f395ce3bd1888397bb93c38b95",
+      "type": "SUPPORTED_BY",
+      "source_id": "treatment:physiotherapy",
+      "source_label": "Treatment",
+      "target_id": "clinicalchunk:469366716069f659df39e23b",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_acute-paralysis_2b5cb3aa",
+      "guideline_title": "Acute paralysis",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_acute-paralysis_2b5cb3aa",
+        "guideline_title": "Acute paralysis",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Caregiver trained for physiotherapy at"
+      },
+      "source_text": "Caregiver trained for physiotherapy at"
+    },
+    {
+      "id": "035e51045f36ceb75c0a51d07b81d2bd92d00364eb2a489f4b926a34b0c13678",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:469366716069f659df39e23b",
+      "source_label": "ClinicalChunk",
+      "target_id": "treatment:physiotherapy",
+      "target_label": "Treatment",
+      "document_id": "ICMR_STW_acute-paralysis_2b5cb3aa",
+      "guideline_title": "Acute paralysis",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_acute-paralysis_2b5cb3aa",
+        "guideline_title": "Acute paralysis",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Caregiver trained for physiotherapy at"
+      },
+      "source_text": "Caregiver trained for physiotherapy at"
+    },
+    {
+      "id": "3259a1c7f3e0a5beb8d9cdf549df995e91aecefba2649054aec88e35eb9ae885",
+      "type": "SUPPORTED_BY",
+      "source_id": "referralcriteria:transfer-refer-to-nearest-district",
+      "source_label": "ReferralCriteria",
+      "target_id": "clinicalchunk:29a9a56a5240a0d1fbd56f2c",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_acute-paralysis_2b5cb3aa",
+      "guideline_title": "Acute paralysis",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_acute-paralysis_2b5cb3aa",
+        "guideline_title": "Acute paralysis",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Transfer/ refer to nearest district"
+      },
+      "source_text": "Transfer/ refer to nearest district"
+    },
+    {
+      "id": "9cf979267926692dd4e8e3e196cada808ce466d7bda075fb8ff8c37b65f929b9",
+      "type": "REFER_IF",
+      "source_id": "disease:for-the",
+      "source_label": "Disease",
+      "target_id": "referralcriteria:transfer-refer-to-nearest-district",
+      "target_label": "ReferralCriteria",
+      "document_id": "ICMR_STW_acute-paralysis_2b5cb3aa",
+      "guideline_title": "Acute paralysis",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_acute-paralysis_2b5cb3aa",
+        "guideline_title": "Acute paralysis",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Transfer/ refer to nearest district"
+      },
+      "source_text": "Transfer/ refer to nearest district"
+    }
+  ]
+}

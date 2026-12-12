@@ -1,0 +1,1729 @@
+{
+  "document_id": "ICMR_STW_acute-urinary-retention_f2583dde",
+  "guideline_title": "Acute Urinary Retention",
+  "source_checksum": "b81880571b800dc92b17be4e95ec73ce4b4938648b802cfc043140bb8d0b1bac",
+  "extraction_method": "rule_nlp_extracted",
+  "node_count": 29,
+  "relationship_count": 56,
+  "nodes": [
+    {
+      "id": "guideline:acute-urinary-retention",
+      "label": "Guideline",
+      "name": "Acute Urinary Retention",
+      "document_id": "ICMR_STW_acute-urinary-retention_f2583dde",
+      "guideline_title": "Acute Urinary Retention",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_acute-urinary-retention_f2583dde",
+          "guideline_title": "Acute Urinary Retention",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Acute Urinary Retention"
+        }
+      ],
+      "properties": {
+        "source_url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1768800257_acuteurinaryretentioninmen3.pdf",
+        "original_filename": "ICMR_STW_acute-urinary-retention_f2583dde.pdf",
+        "specialty": "Urology"
+      }
+    },
+    {
+      "id": "organization:department-of-health-research",
+      "label": "Organization",
+      "name": "Department of Health Research",
+      "document_id": "ICMR_STW_acute-urinary-retention_f2583dde",
+      "guideline_title": "Acute Urinary Retention",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_acute-urinary-retention_f2583dde",
+          "guideline_title": "Acute Urinary Retention",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Department of Health Research"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "disease:acute-urinary-retention-in-men-aur",
+      "label": "Disease",
+      "name": "ACUTE URINARY RETENTION IN MEN (AUR)",
+      "document_id": "ICMR_STW_acute-urinary-retention_f2583dde",
+      "guideline_title": "Acute Urinary Retention",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_acute-urinary-retention_f2583dde",
+          "guideline_title": "Acute Urinary Retention",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "ACUTE URINARY RETENTION IN MEN (AUR)"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "workflow:acute-urinary-retention-in-men-aur",
+      "label": "Workflow",
+      "name": "ACUTE URINARY RETENTION IN MEN (AUR)",
+      "document_id": "ICMR_STW_acute-urinary-retention_f2583dde",
+      "guideline_title": "Acute Urinary Retention",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_acute-urinary-retention_f2583dde",
+          "guideline_title": "Acute Urinary Retention",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "ACUTE URINARY RETENTION IN MEN (AUR)"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "section:acute-urinary-retention-in-men-aur-symptoms",
+      "label": "Section",
+      "name": "ACUTE URINARY RETENTION IN MEN (AUR) — Symptoms",
+      "document_id": "ICMR_STW_acute-urinary-retention_f2583dde",
+      "guideline_title": "Acute Urinary Retention",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_acute-urinary-retention_f2583dde",
+          "guideline_title": "Acute Urinary Retention",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "symptoms"
+        }
+      ],
+      "properties": {
+        "section_type": "Symptoms"
+      }
+    },
+    {
+      "id": "section:acute-urinary-retention-in-men-aur-clinical-findings",
+      "label": "Section",
+      "name": "ACUTE URINARY RETENTION IN MEN (AUR) — Clinical Findings",
+      "document_id": "ICMR_STW_acute-urinary-retention_f2583dde",
+      "guideline_title": "Acute Urinary Retention",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_acute-urinary-retention_f2583dde",
+          "guideline_title": "Acute Urinary Retention",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "EXAMINATION"
+        }
+      ],
+      "properties": {
+        "section_type": "Clinical Findings"
+      }
+    },
+    {
+      "id": "section:acute-urinary-retention-in-men-aur-dosages",
+      "label": "Section",
+      "name": "ACUTE URINARY RETENTION IN MEN (AUR) — Dosages",
+      "document_id": "ICMR_STW_acute-urinary-retention_f2583dde",
+      "guideline_title": "Acute Urinary Retention",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_acute-urinary-retention_f2583dde",
+          "guideline_title": "Acute Urinary Retention",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Drugs"
+        }
+      ],
+      "properties": {
+        "section_type": "Dosages"
+      }
+    },
+    {
+      "id": "section:acute-urinary-retention-in-men-aur-management",
+      "label": "Section",
+      "name": "ACUTE URINARY RETENTION IN MEN (AUR) — Management",
+      "document_id": "ICMR_STW_acute-urinary-retention_f2583dde",
+      "guideline_title": "Acute Urinary Retention",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_acute-urinary-retention_f2583dde",
+          "guideline_title": "Acute Urinary Retention",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "management"
+        }
+      ],
+      "properties": {
+        "section_type": "Management"
+      }
+    },
+    {
+      "id": "section:acute-urinary-retention-in-men-aur-investigations",
+      "label": "Section",
+      "name": "ACUTE URINARY RETENTION IN MEN (AUR) — Investigations",
+      "document_id": "ICMR_STW_acute-urinary-retention_f2583dde",
+      "guideline_title": "Acute Urinary Retention",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_acute-urinary-retention_f2583dde",
+          "guideline_title": "Acute Urinary Retention",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "INVESTIGATIONS"
+        }
+      ],
+      "properties": {
+        "section_type": "Investigations"
+      }
+    },
+    {
+      "id": "clinicalchunk:c9cde6705394df3db006a765",
+      "label": "ClinicalChunk",
+      "name": "• Old age • Severe lower urinary tract symptoms (LUTS) • Low peak flow rate • High postvoid residual urine (PVR) • Enlarged prostate or large median lobe • High serum PSA • Symptom worsening • Increasing PVR during medical therapy • Surgical procedure with general or loco-regional anaesthesia • Bladder over-distension (eg prolonged journey) • Exposure to cold • Medications with sympathomimetic or anticholinergic effects, diuretics, alcohol intake • Feacal impaction Standard Treatment Workflow (STW) ACUTE URINARY RETENTION IN MEN (AUR) ICD-11-MF50.3 ASEPTIC AND ATRAUMATIC CATHETERIZATION TO PREVENT LIFE LONG MISERY OF STRICTURE ABBREVIATIONS REFERENCES IPSS: International Prostate Symptom Score TWOC: Trial Without Catheter BPH: Benign Prostatic Hyperplas WW:Watchful waiting Prior history of r/c acute retention ± severe obstructive lower urinary tract symptoms No prior history α blockers for",
+      "document_id": "ICMR_STW_acute-urinary-retention_f2583dde",
+      "guideline_title": "Acute Urinary Retention",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_acute-urinary-retention_f2583dde",
+          "guideline_title": "Acute Urinary Retention",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "• Old age • Severe lower urinary tract symptoms (LUTS) • Low peak ﬂow rate • High postvoid residual urine (PVR) • Enlarged prostate or large median lobe • High serum PSA • Symptom worsening • Increasing PVR during medical therapy • Surgical procedure with general or loco-regional anaesthesia • Bladder over-distension (eg prolonged journey) • Exposure to cold • Medications with sympathomimetic or anticholinergic effects, diuretics, alcohol intake • Feacal impaction Standard Treatment Workﬂow (STW"
+        }
+      ],
+      "properties": {
+        "text": "• Old age • Severe lower urinary tract symptoms (LUTS) • Low peak ﬂow rate • High postvoid residual urine (PVR) • Enlarged prostate or large median lobe • High serum PSA • Symptom worsening • Increasing PVR during medical therapy • Surgical procedure with general or loco-regional anaesthesia • Bladder over-distension (eg prolonged journey) • Exposure to cold • Medications with sympathomimetic or anticholinergic effects, diuretics, alcohol intake • Feacal impaction Standard Treatment Workﬂow (STW) ACUTE URINARY RETENTION IN MEN (AUR) ICD-11-MF50.3 ASEPTIC AND ATRAUMATIC CATHETERIZATION TO PREVENT LIFE LONG MISERY OF STRICTURE ABBREVIATIONS REFERENCES IPSS: International Prostate Symptom Score TWOC: Trial Without Catheter BPH: Benign Prostatic Hyperplas WW:Watchful waiting Prior history of r/c acute retention ± severe obstructive lower urinary tract symptoms No prior history α blockers for",
+        "status": "extracted"
+      }
+    },
+    {
+      "id": "clinicalchunk:fdac8d74d1d84d741f45a86e",
+      "label": "ClinicalChunk",
+      "name": "2-4 days T.W.O.C EXAMINATION DEFINITION: Emergency condition characterized by a sudden and painful inability to void voluntarily despite having a full bladder Vesical Calculus Urethral Stricture Urethral Calculus Acute Prostatitis DESIRABLE CBC, S. Glucose,S. Creatinine and Electrolytes, USG KUB Urine analysis& Urine culture of the drained urine OPTIONAL (ONLY BY SPECIALISTS) NOT TO BE DONE ROUTINELY • Cystoscopy,CT / MRI,RGU + MCU,Urodynamic studies INDICATIONS FOR HOSPITALIZATION • Patients of AUR with significant comorbidities • Patient of AUR with complications listed above COMPLICATIONS DUE TO AUR • Urinary tract infection • Acute kidney injury BLADDER SPASM • Suprapubic pain with pericatheteric leak • Council and analgesics • Check that bladder is empty • Don't change catheter unless blocked FOR CATHETERIZATION • Fever • Enlarged tender palpable bladder dull on percussion • Phimos",
+      "document_id": "ICMR_STW_acute-urinary-retention_f2583dde",
+      "guideline_title": "Acute Urinary Retention",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_acute-urinary-retention_f2583dde",
+          "guideline_title": "Acute Urinary Retention",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "2-4 days T.W.O.C EXAMINATION DEFINITION: Emergency condition characterized by a sudden and painful inability to void voluntarily despite having a full bladder Vesical Calculus Urethral Stricture Urethral Calculus Acute Prostatitis DESIRABLE CBC, S. Glucose,S. Creatinine and Electrolytes, USG KUB Urine analysis& Urine culture of the drained urine OPTIONAL (ONLY BY SPECIALISTS) NOT TO BE DONE ROUTINELY • Cystoscopy,CT / MRI,RGU + MCU,Urodynamic studies INDICATIONS FOR HOSPITALIZATION • Patients of"
+        }
+      ],
+      "properties": {
+        "text": "2-4 days T.W.O.C EXAMINATION DEFINITION: Emergency condition characterized by a sudden and painful inability to void voluntarily despite having a full bladder Vesical Calculus Urethral Stricture Urethral Calculus Acute Prostatitis DESIRABLE CBC, S. Glucose,S. Creatinine and Electrolytes, USG KUB Urine analysis& Urine culture of the drained urine OPTIONAL (ONLY BY SPECIALISTS) NOT TO BE DONE ROUTINELY • Cystoscopy,CT / MRI,RGU + MCU,Urodynamic studies INDICATIONS FOR HOSPITALIZATION • Patients of AUR with significant comorbidities • Patient of AUR with complications listed above COMPLICATIONS DUE TO AUR • Urinary tract infection • Acute kidney injury BLADDER SPASM • Suprapubic pain with pericatheteric leak • Council and analgesics • Check that bladder is empty • Don't change catheter unless blocked FOR CATHETERIZATION • Fever • Enlarged tender palpable bladder dull on percussion • Phimos",
+        "status": "extracted"
+      }
+    },
+    {
+      "id": "clinicalchunk:65ca63158c97513b0bd0a4b9",
+      "label": "ClinicalChunk",
+      "name": "is, meatal stenosis, urethral induration, stone, urethral discharge • DRE for estimating prostatic size, consistency, tenderness ; exclude fecal impaction • Focused neurological examination-anal tone, perianal sensation and bulbocavernous reflex Keep catheter 1-3 days* Attempt gentle urethral catheterization At PHC/CHC Suprapubic cystostomy if adequately trained OR Refer to urologist If fails, refer to urologist Precipitated AUR due to Spontaneous AUR due to BPH Catheterization successful Drugs Diabetes Neurological disturbances Urethral stricture Pelvic and Perineal Surgery Fecal impaction Urinary/ peri anal Infection Catheterization fails Treat the cause Trial without catheter Ca Prostate Faecal impaction As AUR is an acute emergency, no investigation is required before catheterization to relieve symptoms. The volume of urine drained should be documented. Surgery Succeeds Surgery Fails",
+      "document_id": "ICMR_STW_acute-urinary-retention_f2583dde",
+      "guideline_title": "Acute Urinary Retention",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_acute-urinary-retention_f2583dde",
+          "guideline_title": "Acute Urinary Retention",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "is, meatal stenosis, urethral induration, stone, urethral discharge • DRE for estimating prostatic size, consistency, tenderness ; exclude fecal impaction • Focused neurological examination-anal tone, perianal sensation and bulbocavernous reflex Keep catheter 1-3 days* Attempt gentle urethral catheterization At PHC/CHC Suprapubic cystostomy if adequately trained OR Refer to urologist If fails, refer to urologist Precipitated AUR due to Spontaneous AUR due to BPH Catheterization successful Drugs "
+        }
+      ],
+      "properties": {
+        "text": "is, meatal stenosis, urethral induration, stone, urethral discharge • DRE for estimating prostatic size, consistency, tenderness ; exclude fecal impaction • Focused neurological examination-anal tone, perianal sensation and bulbocavernous reflex Keep catheter 1-3 days* Attempt gentle urethral catheterization At PHC/CHC Suprapubic cystostomy if adequately trained OR Refer to urologist If fails, refer to urologist Precipitated AUR due to Spontaneous AUR due to BPH Catheterization successful Drugs Diabetes Neurological disturbances Urethral stricture Pelvic and Perineal Surgery Fecal impaction Urinary/ peri anal Infection Catheterization fails Treat the cause Trial without catheter Ca Prostate Faecal impaction As AUR is an acute emergency, no investigation is required before catheterization to relieve symptoms. The volume of urine drained should be documented. Surgery Succeeds Surgery Fails",
+        "status": "extracted"
+      }
+    },
+    {
+      "id": "clinicalchunk:b34837178560861416494d22",
+      "label": "ClinicalChunk",
+      "name": "Continue medical management COMPLICATIONS DUE TO CATHETERIZATION • Post obstructive diuresis with dys-electrolytemia • Transient decompression hematuria • Urethral injury during catheterization • Nature and duration of urinary symptoms prior to AUR • Associated symptoms like fever, weight loss, sensory loss or weakness of lower limbs • Past history of retentions • Rule out precipitating causes like diabetes mellitus, alcohol consumption, recent surgery, UTI, constipation, cold exposure, prolonged travel and neurological conditions • Medication history • Look for risk factors HISTORY RISK FACTORS OF SPONTANEOUS AUR RISK FACTORS OF PRECIPITATED AUR CAUSES THAT BLOCK THE PASSAGE BPH Neurological diseases e.g. spinal cord compression, transverse myelitis, stroke, head injury Drug induced eg. opiods, anticholinergics, anti-histaminics, anti-diarrhoeals, flavoxate INVESTIGATIONS MANAGEMENT AL",
+      "document_id": "ICMR_STW_acute-urinary-retention_f2583dde",
+      "guideline_title": "Acute Urinary Retention",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_acute-urinary-retention_f2583dde",
+          "guideline_title": "Acute Urinary Retention",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Continue medical management COMPLICATIONS DUE TO CATHETERIZATION • Post obstructive diuresis with dys-electrolytemia • Transient decompression hematuria • Urethral injury during catheterization • Nature and duration of urinary symptoms prior to AUR • Associated symptoms like fever, weight loss, sensory loss or weakness of lower limbs • Past history of retentions • Rule out precipitating causes like diabetes mellitus, alcohol consumption, recent surgery, UTI, constipation, cold exposure, prolonge"
+        }
+      ],
+      "properties": {
+        "text": "Continue medical management COMPLICATIONS DUE TO CATHETERIZATION • Post obstructive diuresis with dys-electrolytemia • Transient decompression hematuria • Urethral injury during catheterization • Nature and duration of urinary symptoms prior to AUR • Associated symptoms like fever, weight loss, sensory loss or weakness of lower limbs • Past history of retentions • Rule out precipitating causes like diabetes mellitus, alcohol consumption, recent surgery, UTI, constipation, cold exposure, prolonged travel and neurological conditions • Medication history • Look for risk factors HISTORY RISK FACTORS OF SPONTANEOUS AUR RISK FACTORS OF PRECIPITATED AUR CAUSES THAT BLOCK THE PASSAGE BPH Neurological diseases e.g. spinal cord compression, transverse myelitis, stroke, head injury Drug induced eg. opiods, anticholinergics, anti-histaminics, anti-diarrhoeals, flavoxate INVESTIGATIONS MANAGEMENT AL",
+        "status": "extracted"
+      }
+    },
+    {
+      "id": "clinicalchunk:3fd67e73cf6e432f06470f7f",
+      "label": "ClinicalChunk",
+      "name": "GORITHM AT DH/Tertiary center November/ 2025 - Use a aseptic technique with proper cleaning - Use adequate lubrication - Use a 14 or 12 Fr Foley urethral catheter - Do not remove catheter earlier than a day Department of Health Research Ministry of Health and Family Welfare, Government of India This STW has been prepared by national experts of India with feasibility considerations for various levels of healthcare system in the country. These broad guidelines are advisory, and are based on expert opinions and available scientific evidence. There may be variations in the management of an individual patient based on his/her specific condition, as decided by the treating physician. There will be no indemnity for direct or indirect consequences. Kindly visit the website of DHR for more information: https://dhr.gov.in/ © Department of Health Research, Ministry of Health & Family Welfare, Governm",
+      "document_id": "ICMR_STW_acute-urinary-retention_f2583dde",
+      "guideline_title": "Acute Urinary Retention",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_acute-urinary-retention_f2583dde",
+          "guideline_title": "Acute Urinary Retention",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "GORITHM AT DH/Tertiary center November/ 2025 - Use a aseptic technique with proper cleaning - Use adequate lubrication - Use a 14 or 12 Fr Foley urethral catheter - Do not remove catheter earlier than a day Department of Health Research Ministry of Health and Family Welfare, Government of India This STW has been prepared by national experts of India with feasibility considerations for various levels of healthcare system in the country. These broad guidelines are advisory, and are based on expert"
+        }
+      ],
+      "properties": {
+        "text": "GORITHM AT DH/Tertiary center November/ 2025 - Use a aseptic technique with proper cleaning - Use adequate lubrication - Use a 14 or 12 Fr Foley urethral catheter - Do not remove catheter earlier than a day Department of Health Research Ministry of Health and Family Welfare, Government of India This STW has been prepared by national experts of India with feasibility considerations for various levels of healthcare system in the country. These broad guidelines are advisory, and are based on expert opinions and available scientiﬁc evidence. There may be variations in the management of an individual patient based on his/her speciﬁc condition, as decided by the treating physician. There will be no indemnity for direct or indirect consequences. Kindly visit the website of DHR for more information: https://dhr.gov.in/ © Department of Health Research, Ministry of Health & Family Welfare, Governm",
+        "status": "extracted"
+      }
+    },
+    {
+      "id": "clinicalchunk:76aa9c36c0b73b8d21ae6713",
+      "label": "ClinicalChunk",
+      "name": "ent of India. THAT PARALYSE DETRUSOR 1. Rosenstein D, McAninch JW. Urologic emergencies. Med Clin North Am. 2004;88(2):495-518 2. Billet M, Windsor TA. Urinary Retention. Emerg Med Clin North Am. 2019 Nov;37(4):649-660",
+      "document_id": "ICMR_STW_acute-urinary-retention_f2583dde",
+      "guideline_title": "Acute Urinary Retention",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_acute-urinary-retention_f2583dde",
+          "guideline_title": "Acute Urinary Retention",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "ent of India. THAT PARALYSE DETRUSOR 1. Rosenstein D, McAninch JW. Urologic emergencies. Med Clin North Am. 2004;88(2):495-518 2. Billet M, Windsor TA. Urinary Retention. Emerg Med Clin North Am. 2019 Nov;37(4):649-660"
+        }
+      ],
+      "properties": {
+        "text": "ent of India. THAT PARALYSE DETRUSOR 1. Rosenstein D, McAninch JW. Urologic emergencies. Med Clin North Am. 2004;88(2):495-518 2. Billet M, Windsor TA. Urinary Retention. Emerg Med Clin North Am. 2019 Nov;37(4):649-660",
+        "status": "extracted"
+      }
+    },
+    {
+      "id": "diagnostictest:complete-blood-count",
+      "label": "DiagnosticTest",
+      "name": "complete blood count",
+      "document_id": "ICMR_STW_acute-urinary-retention_f2583dde",
+      "guideline_title": "Acute Urinary Retention",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_acute-urinary-retention_f2583dde",
+          "guideline_title": "Acute Urinary Retention",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "CBC, S. Glucose,S. Creatinine and Electrolytes, USG KUB Urine"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "diagnostictest:serum-creatinine",
+      "label": "DiagnosticTest",
+      "name": "serum creatinine",
+      "document_id": "ICMR_STW_acute-urinary-retention_f2583dde",
+      "guideline_title": "Acute Urinary Retention",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_acute-urinary-retention_f2583dde",
+          "guideline_title": "Acute Urinary Retention",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "CBC, S. Glucose,S. Creatinine and Electrolytes, USG KUB Urine"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "diagnostictest:urine-culture",
+      "label": "DiagnosticTest",
+      "name": "urine culture",
+      "document_id": "ICMR_STW_acute-urinary-retention_f2583dde",
+      "guideline_title": "Acute Urinary Retention",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_acute-urinary-retention_f2583dde",
+          "guideline_title": "Acute Urinary Retention",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "analysis& Urine culture of the drained urine"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "diagnostictest:computed-tomography",
+      "label": "DiagnosticTest",
+      "name": "computed tomography",
+      "document_id": "ICMR_STW_acute-urinary-retention_f2583dde",
+      "guideline_title": "Acute Urinary Retention",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_acute-urinary-retention_f2583dde",
+          "guideline_title": "Acute Urinary Retention",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Cystoscopy,CT / MRI,RGU + MCU,Urodynamic studies"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "diagnostictest:magnetic-resonance-imaging",
+      "label": "DiagnosticTest",
+      "name": "magnetic resonance imaging",
+      "document_id": "ICMR_STW_acute-urinary-retention_f2583dde",
+      "guideline_title": "Acute Urinary Retention",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_acute-urinary-retention_f2583dde",
+          "guideline_title": "Acute Urinary Retention",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Cystoscopy,CT / MRI,RGU + MCU,Urodynamic studies"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "disease:urinary-tract-infection",
+      "label": "Disease",
+      "name": "urinary tract infection",
+      "document_id": "ICMR_STW_acute-urinary-retention_f2583dde",
+      "guideline_title": "Acute Urinary Retention",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_acute-urinary-retention_f2583dde",
+          "guideline_title": "Acute Urinary Retention",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Urinary tract infection"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "disease:acute-kidney-injury",
+      "label": "Disease",
+      "name": "acute kidney injury",
+      "document_id": "ICMR_STW_acute-urinary-retention_f2583dde",
+      "guideline_title": "Acute Urinary Retention",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_acute-urinary-retention_f2583dde",
+          "guideline_title": "Acute Urinary Retention",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Acute kidney injury"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "symptom:fever",
+      "label": "Symptom",
+      "name": "fever",
+      "document_id": "ICMR_STW_acute-urinary-retention_f2583dde",
+      "guideline_title": "Acute Urinary Retention",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_acute-urinary-retention_f2583dde",
+          "guideline_title": "Acute Urinary Retention",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Fever"
+        },
+        {
+          "document_id": "ICMR_STW_acute-urinary-retention_f2583dde",
+          "guideline_title": "Acute Urinary Retention",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Associated symptoms like fever, weight loss, sensory loss or"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "clinicalfinding:haematuria",
+      "label": "ClinicalFinding",
+      "name": "haematuria",
+      "document_id": "ICMR_STW_acute-urinary-retention_f2583dde",
+      "guideline_title": "Acute Urinary Retention",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_acute-urinary-retention_f2583dde",
+          "guideline_title": "Acute Urinary Retention",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Transient decompression hematuria"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "symptom:weight-loss",
+      "label": "Symptom",
+      "name": "weight loss",
+      "document_id": "ICMR_STW_acute-urinary-retention_f2583dde",
+      "guideline_title": "Acute Urinary Retention",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_acute-urinary-retention_f2583dde",
+          "guideline_title": "Acute Urinary Retention",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Associated symptoms like fever, weight loss, sensory loss or"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "symptom:weakness",
+      "label": "Symptom",
+      "name": "weakness",
+      "document_id": "ICMR_STW_acute-urinary-retention_f2583dde",
+      "guideline_title": "Acute Urinary Retention",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_acute-urinary-retention_f2583dde",
+          "guideline_title": "Acute Urinary Retention",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "weakness of lower limbs"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "disease:diabetes-mellitus",
+      "label": "Disease",
+      "name": "diabetes mellitus",
+      "document_id": "ICMR_STW_acute-urinary-retention_f2583dde",
+      "guideline_title": "Acute Urinary Retention",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_acute-urinary-retention_f2583dde",
+          "guideline_title": "Acute Urinary Retention",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Rule out precipitating causes like diabetes mellitus, alcohol"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "disease:stroke",
+      "label": "Disease",
+      "name": "stroke",
+      "document_id": "ICMR_STW_acute-urinary-retention_f2583dde",
+      "guideline_title": "Acute Urinary Retention",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_acute-urinary-retention_f2583dde",
+          "guideline_title": "Acute Urinary Retention",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "transverse myelitis, stroke, head injury"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "referralcriteria:refer-to-urologist",
+      "label": "ReferralCriteria",
+      "name": "Refer to urologist",
+      "document_id": "ICMR_STW_acute-urinary-retention_f2583dde",
+      "guideline_title": "Acute Urinary Retention",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_acute-urinary-retention_f2583dde",
+          "guideline_title": "Acute Urinary Retention",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Refer to urologist"
+        },
+        {
+          "document_id": "ICMR_STW_acute-urinary-retention_f2583dde",
+          "guideline_title": "Acute Urinary Retention",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "refer to urologist"
+        }
+      ],
+      "properties": {}
+    }
+  ],
+  "relationships": [
+    {
+      "id": "19f2925e58aacda64393bb299bbb1c4dfa310c10e90a8423c96f2cfddf94837b",
+      "type": "PUBLISHED_BY",
+      "source_id": "guideline:acute-urinary-retention",
+      "source_label": "Guideline",
+      "target_id": "organization:department-of-health-research",
+      "target_label": "Organization",
+      "document_id": "ICMR_STW_acute-urinary-retention_f2583dde",
+      "guideline_title": "Acute Urinary Retention",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_acute-urinary-retention_f2583dde",
+        "guideline_title": "Acute Urinary Retention",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Department of Health Research"
+      },
+      "source_text": "Department of Health Research"
+    },
+    {
+      "id": "ecd92710112e5606c304a5c3f31a208fb20b91bbd4c36d583a24810cb1b5e982",
+      "type": "PART_OF_GUIDELINE",
+      "source_id": "workflow:acute-urinary-retention-in-men-aur",
+      "source_label": "Workflow",
+      "target_id": "guideline:acute-urinary-retention",
+      "target_label": "Guideline",
+      "document_id": "ICMR_STW_acute-urinary-retention_f2583dde",
+      "guideline_title": "Acute Urinary Retention",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_acute-urinary-retention_f2583dde",
+        "guideline_title": "Acute Urinary Retention",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "ACUTE URINARY RETENTION IN MEN (AUR)"
+      },
+      "source_text": "ACUTE URINARY RETENTION IN MEN (AUR)"
+    },
+    {
+      "id": "9c6bba5273669f734e1be5ae70ab27cfce4aa2432d8a7e900111df6f3abbb878",
+      "type": "MENTIONS",
+      "source_id": "workflow:acute-urinary-retention-in-men-aur",
+      "source_label": "Workflow",
+      "target_id": "disease:acute-urinary-retention-in-men-aur",
+      "target_label": "Disease",
+      "document_id": "ICMR_STW_acute-urinary-retention_f2583dde",
+      "guideline_title": "Acute Urinary Retention",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_acute-urinary-retention_f2583dde",
+        "guideline_title": "Acute Urinary Retention",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "ACUTE URINARY RETENTION IN MEN (AUR)"
+      },
+      "source_text": "ACUTE URINARY RETENTION IN MEN (AUR)"
+    },
+    {
+      "id": "731727e2946ca2bc2d15e97d3eac9a0b5e5fb0d2c81702154bd59d45147ef8c9",
+      "type": "HAS_SECTION",
+      "source_id": "workflow:acute-urinary-retention-in-men-aur",
+      "source_label": "Workflow",
+      "target_id": "section:acute-urinary-retention-in-men-aur-symptoms",
+      "target_label": "Section",
+      "document_id": "ICMR_STW_acute-urinary-retention_f2583dde",
+      "guideline_title": "Acute Urinary Retention",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_acute-urinary-retention_f2583dde",
+        "guideline_title": "Acute Urinary Retention",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "symptoms"
+      },
+      "source_text": "symptoms"
+    },
+    {
+      "id": "6c61721e566b430c174ade844be0b820279b806f54e8ff69c3b255d89f3b16fb",
+      "type": "HAS_SECTION",
+      "source_id": "workflow:acute-urinary-retention-in-men-aur",
+      "source_label": "Workflow",
+      "target_id": "section:acute-urinary-retention-in-men-aur-clinical-findings",
+      "target_label": "Section",
+      "document_id": "ICMR_STW_acute-urinary-retention_f2583dde",
+      "guideline_title": "Acute Urinary Retention",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_acute-urinary-retention_f2583dde",
+        "guideline_title": "Acute Urinary Retention",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "EXAMINATION"
+      },
+      "source_text": "EXAMINATION"
+    },
+    {
+      "id": "934de1cdf1a8ccd7ac794740c5d17325fb03f55e46c12d00b9a0c3ba813004a3",
+      "type": "HAS_SECTION",
+      "source_id": "workflow:acute-urinary-retention-in-men-aur",
+      "source_label": "Workflow",
+      "target_id": "section:acute-urinary-retention-in-men-aur-dosages",
+      "target_label": "Section",
+      "document_id": "ICMR_STW_acute-urinary-retention_f2583dde",
+      "guideline_title": "Acute Urinary Retention",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_acute-urinary-retention_f2583dde",
+        "guideline_title": "Acute Urinary Retention",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Drugs"
+      },
+      "source_text": "Drugs"
+    },
+    {
+      "id": "6b5ec2efca466cfe07a602636bf60d84dd4c8ac7cec8f5fc20d4bde44f7cf187",
+      "type": "HAS_SECTION",
+      "source_id": "workflow:acute-urinary-retention-in-men-aur",
+      "source_label": "Workflow",
+      "target_id": "section:acute-urinary-retention-in-men-aur-management",
+      "target_label": "Section",
+      "document_id": "ICMR_STW_acute-urinary-retention_f2583dde",
+      "guideline_title": "Acute Urinary Retention",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_acute-urinary-retention_f2583dde",
+        "guideline_title": "Acute Urinary Retention",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "management"
+      },
+      "source_text": "management"
+    },
+    {
+      "id": "202995687e3370d4666177a4574ecace10c10b0d37e207ebdcb6341a29654cd2",
+      "type": "HAS_SECTION",
+      "source_id": "workflow:acute-urinary-retention-in-men-aur",
+      "source_label": "Workflow",
+      "target_id": "section:acute-urinary-retention-in-men-aur-investigations",
+      "target_label": "Section",
+      "document_id": "ICMR_STW_acute-urinary-retention_f2583dde",
+      "guideline_title": "Acute Urinary Retention",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_acute-urinary-retention_f2583dde",
+        "guideline_title": "Acute Urinary Retention",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "INVESTIGATIONS"
+      },
+      "source_text": "INVESTIGATIONS"
+    },
+    {
+      "id": "5d429930856896b5064a42527687c91f2d1f62d8b6b07395b84b497409e40bcc",
+      "type": "HAS_CHUNK",
+      "source_id": "workflow:acute-urinary-retention-in-men-aur",
+      "source_label": "Workflow",
+      "target_id": "clinicalchunk:c9cde6705394df3db006a765",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_acute-urinary-retention_f2583dde",
+      "guideline_title": "Acute Urinary Retention",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_acute-urinary-retention_f2583dde",
+        "guideline_title": "Acute Urinary Retention",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Old age • Severe lower urinary tract symptoms (LUTS) • Low peak ﬂow rate • High postvoid residual urine (PVR) • Enlarged prostate or large median lobe • High serum PSA • Symptom worsening • Increasing PVR during medical therapy • Surgical procedure with general or loco-regional anaesthesia • Bladder over-distension (eg prolonged journey) • Exposure to cold • Medications with sympathomimetic or anticholinergic effects, diuretics, alcohol intake • Feacal impaction Standard Treatment Workﬂow (STW"
+      },
+      "source_text": "• Old age • Severe lower urinary tract symptoms (LUTS) • Low peak ﬂow rate • High postvoid residual urine (PVR) • Enlarged prostate or large median lobe • High serum PSA • Symptom worsening • Increasing PVR during medical therapy • Surgical procedure with general or loco-regional anaesthesia • Bladder over-distension (eg prolonged journey) • Exposure to cold • Medications with sympathomimetic or anticholinergic effects, diuretics, alcohol intake • Feacal impaction Standard Treatment Workﬂow (STW"
+    },
+    {
+      "id": "9d6679dd0f79b8e4b079486c2e6a2e616562aef289bccd84bb46da813a0cc773",
+      "type": "HAS_CHUNK",
+      "source_id": "section:acute-urinary-retention-in-men-aur-symptoms",
+      "source_label": "Section",
+      "target_id": "clinicalchunk:c9cde6705394df3db006a765",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_acute-urinary-retention_f2583dde",
+      "guideline_title": "Acute Urinary Retention",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_acute-urinary-retention_f2583dde",
+        "guideline_title": "Acute Urinary Retention",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Old age • Severe lower urinary tract symptoms (LUTS) • Low peak ﬂow rate • High postvoid residual urine (PVR) • Enlarged prostate or large median lobe • High serum PSA • Symptom worsening • Increasing PVR during medical therapy • Surgical procedure with general or loco-regional anaesthesia • Bladder over-distension (eg prolonged journey) • Exposure to cold • Medications with sympathomimetic or anticholinergic effects, diuretics, alcohol intake • Feacal impaction Standard Treatment Workﬂow (STW"
+      },
+      "source_text": "• Old age • Severe lower urinary tract symptoms (LUTS) • Low peak ﬂow rate • High postvoid residual urine (PVR) • Enlarged prostate or large median lobe • High serum PSA • Symptom worsening • Increasing PVR during medical therapy • Surgical procedure with general or loco-regional anaesthesia • Bladder over-distension (eg prolonged journey) • Exposure to cold • Medications with sympathomimetic or anticholinergic effects, diuretics, alcohol intake • Feacal impaction Standard Treatment Workﬂow (STW"
+    },
+    {
+      "id": "a61471e57168f6f3613d6c23cfbabe82ae31c36f35f47e8c69e1d146d2d1e015",
+      "type": "HAS_CHUNK",
+      "source_id": "section:acute-urinary-retention-in-men-aur-symptoms",
+      "source_label": "Section",
+      "target_id": "clinicalchunk:fdac8d74d1d84d741f45a86e",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_acute-urinary-retention_f2583dde",
+      "guideline_title": "Acute Urinary Retention",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_acute-urinary-retention_f2583dde",
+        "guideline_title": "Acute Urinary Retention",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "2-4 days T.W.O.C EXAMINATION DEFINITION: Emergency condition characterized by a sudden and painful inability to void voluntarily despite having a full bladder Vesical Calculus Urethral Stricture Urethral Calculus Acute Prostatitis DESIRABLE CBC, S. Glucose,S. Creatinine and Electrolytes, USG KUB Urine analysis& Urine culture of the drained urine OPTIONAL (ONLY BY SPECIALISTS) NOT TO BE DONE ROUTINELY • Cystoscopy,CT / MRI,RGU + MCU,Urodynamic studies INDICATIONS FOR HOSPITALIZATION • Patients of"
+      },
+      "source_text": "2-4 days T.W.O.C EXAMINATION DEFINITION: Emergency condition characterized by a sudden and painful inability to void voluntarily despite having a full bladder Vesical Calculus Urethral Stricture Urethral Calculus Acute Prostatitis DESIRABLE CBC, S. Glucose,S. Creatinine and Electrolytes, USG KUB Urine analysis& Urine culture of the drained urine OPTIONAL (ONLY BY SPECIALISTS) NOT TO BE DONE ROUTINELY • Cystoscopy,CT / MRI,RGU + MCU,Urodynamic studies INDICATIONS FOR HOSPITALIZATION • Patients of"
+    },
+    {
+      "id": "35c846d37bc977ea3ad4567a1d8ec98e2a8ed3bccd0f3cbfb4fe6510fd8b9bf4",
+      "type": "HAS_CHUNK",
+      "source_id": "section:acute-urinary-retention-in-men-aur-clinical-findings",
+      "source_label": "Section",
+      "target_id": "clinicalchunk:fdac8d74d1d84d741f45a86e",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_acute-urinary-retention_f2583dde",
+      "guideline_title": "Acute Urinary Retention",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_acute-urinary-retention_f2583dde",
+        "guideline_title": "Acute Urinary Retention",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "2-4 days T.W.O.C EXAMINATION DEFINITION: Emergency condition characterized by a sudden and painful inability to void voluntarily despite having a full bladder Vesical Calculus Urethral Stricture Urethral Calculus Acute Prostatitis DESIRABLE CBC, S. Glucose,S. Creatinine and Electrolytes, USG KUB Urine analysis& Urine culture of the drained urine OPTIONAL (ONLY BY SPECIALISTS) NOT TO BE DONE ROUTINELY • Cystoscopy,CT / MRI,RGU + MCU,Urodynamic studies INDICATIONS FOR HOSPITALIZATION • Patients of"
+      },
+      "source_text": "2-4 days T.W.O.C EXAMINATION DEFINITION: Emergency condition characterized by a sudden and painful inability to void voluntarily despite having a full bladder Vesical Calculus Urethral Stricture Urethral Calculus Acute Prostatitis DESIRABLE CBC, S. Glucose,S. Creatinine and Electrolytes, USG KUB Urine analysis& Urine culture of the drained urine OPTIONAL (ONLY BY SPECIALISTS) NOT TO BE DONE ROUTINELY • Cystoscopy,CT / MRI,RGU + MCU,Urodynamic studies INDICATIONS FOR HOSPITALIZATION • Patients of"
+    },
+    {
+      "id": "1a440a24c35186e447944539448be32da16e4c3beaabc22485075417145428d1",
+      "type": "HAS_CHUNK",
+      "source_id": "section:acute-urinary-retention-in-men-aur-clinical-findings",
+      "source_label": "Section",
+      "target_id": "clinicalchunk:65ca63158c97513b0bd0a4b9",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_acute-urinary-retention_f2583dde",
+      "guideline_title": "Acute Urinary Retention",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_acute-urinary-retention_f2583dde",
+        "guideline_title": "Acute Urinary Retention",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "is, meatal stenosis, urethral induration, stone, urethral discharge • DRE for estimating prostatic size, consistency, tenderness ; exclude fecal impaction • Focused neurological examination-anal tone, perianal sensation and bulbocavernous reflex Keep catheter 1-3 days* Attempt gentle urethral catheterization At PHC/CHC Suprapubic cystostomy if adequately trained OR Refer to urologist If fails, refer to urologist Precipitated AUR due to Spontaneous AUR due to BPH Catheterization successful Drugs "
+      },
+      "source_text": "is, meatal stenosis, urethral induration, stone, urethral discharge • DRE for estimating prostatic size, consistency, tenderness ; exclude fecal impaction • Focused neurological examination-anal tone, perianal sensation and bulbocavernous reflex Keep catheter 1-3 days* Attempt gentle urethral catheterization At PHC/CHC Suprapubic cystostomy if adequately trained OR Refer to urologist If fails, refer to urologist Precipitated AUR due to Spontaneous AUR due to BPH Catheterization successful Drugs "
+    },
+    {
+      "id": "de432ee7ac094e340f7e7792a633a1283e70089636e9023f3858f00990b09484",
+      "type": "HAS_CHUNK",
+      "source_id": "section:acute-urinary-retention-in-men-aur-dosages",
+      "source_label": "Section",
+      "target_id": "clinicalchunk:65ca63158c97513b0bd0a4b9",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_acute-urinary-retention_f2583dde",
+      "guideline_title": "Acute Urinary Retention",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_acute-urinary-retention_f2583dde",
+        "guideline_title": "Acute Urinary Retention",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "is, meatal stenosis, urethral induration, stone, urethral discharge • DRE for estimating prostatic size, consistency, tenderness ; exclude fecal impaction • Focused neurological examination-anal tone, perianal sensation and bulbocavernous reflex Keep catheter 1-3 days* Attempt gentle urethral catheterization At PHC/CHC Suprapubic cystostomy if adequately trained OR Refer to urologist If fails, refer to urologist Precipitated AUR due to Spontaneous AUR due to BPH Catheterization successful Drugs "
+      },
+      "source_text": "is, meatal stenosis, urethral induration, stone, urethral discharge • DRE for estimating prostatic size, consistency, tenderness ; exclude fecal impaction • Focused neurological examination-anal tone, perianal sensation and bulbocavernous reflex Keep catheter 1-3 days* Attempt gentle urethral catheterization At PHC/CHC Suprapubic cystostomy if adequately trained OR Refer to urologist If fails, refer to urologist Precipitated AUR due to Spontaneous AUR due to BPH Catheterization successful Drugs "
+    },
+    {
+      "id": "3c527f7fb003ff1b17da63478dd622ea57632351987f550cf3d4f92e2444a8cb",
+      "type": "HAS_CHUNK",
+      "source_id": "section:acute-urinary-retention-in-men-aur-dosages",
+      "source_label": "Section",
+      "target_id": "clinicalchunk:b34837178560861416494d22",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_acute-urinary-retention_f2583dde",
+      "guideline_title": "Acute Urinary Retention",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_acute-urinary-retention_f2583dde",
+        "guideline_title": "Acute Urinary Retention",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Continue medical management COMPLICATIONS DUE TO CATHETERIZATION • Post obstructive diuresis with dys-electrolytemia • Transient decompression hematuria • Urethral injury during catheterization • Nature and duration of urinary symptoms prior to AUR • Associated symptoms like fever, weight loss, sensory loss or weakness of lower limbs • Past history of retentions • Rule out precipitating causes like diabetes mellitus, alcohol consumption, recent surgery, UTI, constipation, cold exposure, prolonge"
+      },
+      "source_text": "Continue medical management COMPLICATIONS DUE TO CATHETERIZATION • Post obstructive diuresis with dys-electrolytemia • Transient decompression hematuria • Urethral injury during catheterization • Nature and duration of urinary symptoms prior to AUR • Associated symptoms like fever, weight loss, sensory loss or weakness of lower limbs • Past history of retentions • Rule out precipitating causes like diabetes mellitus, alcohol consumption, recent surgery, UTI, constipation, cold exposure, prolonge"
+    },
+    {
+      "id": "666243505e54e0a864362bf9a2de3a5456c7bcd764266683fa69adffa52a0be3",
+      "type": "HAS_CHUNK",
+      "source_id": "section:acute-urinary-retention-in-men-aur-management",
+      "source_label": "Section",
+      "target_id": "clinicalchunk:b34837178560861416494d22",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_acute-urinary-retention_f2583dde",
+      "guideline_title": "Acute Urinary Retention",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_acute-urinary-retention_f2583dde",
+        "guideline_title": "Acute Urinary Retention",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Continue medical management COMPLICATIONS DUE TO CATHETERIZATION • Post obstructive diuresis with dys-electrolytemia • Transient decompression hematuria • Urethral injury during catheterization • Nature and duration of urinary symptoms prior to AUR • Associated symptoms like fever, weight loss, sensory loss or weakness of lower limbs • Past history of retentions • Rule out precipitating causes like diabetes mellitus, alcohol consumption, recent surgery, UTI, constipation, cold exposure, prolonge"
+      },
+      "source_text": "Continue medical management COMPLICATIONS DUE TO CATHETERIZATION • Post obstructive diuresis with dys-electrolytemia • Transient decompression hematuria • Urethral injury during catheterization • Nature and duration of urinary symptoms prior to AUR • Associated symptoms like fever, weight loss, sensory loss or weakness of lower limbs • Past history of retentions • Rule out precipitating causes like diabetes mellitus, alcohol consumption, recent surgery, UTI, constipation, cold exposure, prolonge"
+    },
+    {
+      "id": "0771c04183998c7376887e6facffda6f9f2dbbd6cbb572a52249dccdeaeb471f",
+      "type": "HAS_CHUNK",
+      "source_id": "section:acute-urinary-retention-in-men-aur-investigations",
+      "source_label": "Section",
+      "target_id": "clinicalchunk:b34837178560861416494d22",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_acute-urinary-retention_f2583dde",
+      "guideline_title": "Acute Urinary Retention",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_acute-urinary-retention_f2583dde",
+        "guideline_title": "Acute Urinary Retention",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Continue medical management COMPLICATIONS DUE TO CATHETERIZATION • Post obstructive diuresis with dys-electrolytemia • Transient decompression hematuria • Urethral injury during catheterization • Nature and duration of urinary symptoms prior to AUR • Associated symptoms like fever, weight loss, sensory loss or weakness of lower limbs • Past history of retentions • Rule out precipitating causes like diabetes mellitus, alcohol consumption, recent surgery, UTI, constipation, cold exposure, prolonge"
+      },
+      "source_text": "Continue medical management COMPLICATIONS DUE TO CATHETERIZATION • Post obstructive diuresis with dys-electrolytemia • Transient decompression hematuria • Urethral injury during catheterization • Nature and duration of urinary symptoms prior to AUR • Associated symptoms like fever, weight loss, sensory loss or weakness of lower limbs • Past history of retentions • Rule out precipitating causes like diabetes mellitus, alcohol consumption, recent surgery, UTI, constipation, cold exposure, prolonge"
+    },
+    {
+      "id": "15baeb87b9fd95f5346c322842fccb71de8a06f82f8bab3d9ab7ab113dfc8434",
+      "type": "HAS_CHUNK",
+      "source_id": "section:acute-urinary-retention-in-men-aur-investigations",
+      "source_label": "Section",
+      "target_id": "clinicalchunk:3fd67e73cf6e432f06470f7f",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_acute-urinary-retention_f2583dde",
+      "guideline_title": "Acute Urinary Retention",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_acute-urinary-retention_f2583dde",
+        "guideline_title": "Acute Urinary Retention",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "GORITHM AT DH/Tertiary center November/ 2025 - Use a aseptic technique with proper cleaning - Use adequate lubrication - Use a 14 or 12 Fr Foley urethral catheter - Do not remove catheter earlier than a day Department of Health Research Ministry of Health and Family Welfare, Government of India This STW has been prepared by national experts of India with feasibility considerations for various levels of healthcare system in the country. These broad guidelines are advisory, and are based on expert"
+      },
+      "source_text": "GORITHM AT DH/Tertiary center November/ 2025 - Use a aseptic technique with proper cleaning - Use adequate lubrication - Use a 14 or 12 Fr Foley urethral catheter - Do not remove catheter earlier than a day Department of Health Research Ministry of Health and Family Welfare, Government of India This STW has been prepared by national experts of India with feasibility considerations for various levels of healthcare system in the country. These broad guidelines are advisory, and are based on expert"
+    },
+    {
+      "id": "afa5cb78188c2f50a0ea9b94495e2515e3bb54744f27563d3413293549aad169",
+      "type": "HAS_CHUNK",
+      "source_id": "section:acute-urinary-retention-in-men-aur-investigations",
+      "source_label": "Section",
+      "target_id": "clinicalchunk:76aa9c36c0b73b8d21ae6713",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_acute-urinary-retention_f2583dde",
+      "guideline_title": "Acute Urinary Retention",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_acute-urinary-retention_f2583dde",
+        "guideline_title": "Acute Urinary Retention",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "ent of India. THAT PARALYSE DETRUSOR 1. Rosenstein D, McAninch JW. Urologic emergencies. Med Clin North Am. 2004;88(2):495-518 2. Billet M, Windsor TA. Urinary Retention. Emerg Med Clin North Am. 2019 Nov;37(4):649-660"
+      },
+      "source_text": "ent of India. THAT PARALYSE DETRUSOR 1. Rosenstein D, McAninch JW. Urologic emergencies. Med Clin North Am. 2004;88(2):495-518 2. Billet M, Windsor TA. Urinary Retention. Emerg Med Clin North Am. 2019 Nov;37(4):649-660"
+    },
+    {
+      "id": "6be9ccdb3e4ce24b4065dddcda1ca63f61cdae4877963d71af49e33d5a6036da",
+      "type": "SUPPORTED_BY",
+      "source_id": "diagnostictest:complete-blood-count",
+      "source_label": "DiagnosticTest",
+      "target_id": "clinicalchunk:fdac8d74d1d84d741f45a86e",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_acute-urinary-retention_f2583dde",
+      "guideline_title": "Acute Urinary Retention",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_acute-urinary-retention_f2583dde",
+        "guideline_title": "Acute Urinary Retention",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "CBC, S. Glucose,S. Creatinine and Electrolytes, USG KUB Urine"
+      },
+      "source_text": "CBC, S. Glucose,S. Creatinine and Electrolytes, USG KUB Urine"
+    },
+    {
+      "id": "de7992cefb3c9d25ec284cb022aa442c45067a2e2afaa678ed34256732243529",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:fdac8d74d1d84d741f45a86e",
+      "source_label": "ClinicalChunk",
+      "target_id": "diagnostictest:complete-blood-count",
+      "target_label": "DiagnosticTest",
+      "document_id": "ICMR_STW_acute-urinary-retention_f2583dde",
+      "guideline_title": "Acute Urinary Retention",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_acute-urinary-retention_f2583dde",
+        "guideline_title": "Acute Urinary Retention",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "CBC, S. Glucose,S. Creatinine and Electrolytes, USG KUB Urine"
+      },
+      "source_text": "CBC, S. Glucose,S. Creatinine and Electrolytes, USG KUB Urine"
+    },
+    {
+      "id": "92460e486eee34a66bbd2a7da2d1ffb5eaada0fed7866753e666326cc649b6e0",
+      "type": "REQUIRES_TEST",
+      "source_id": "disease:acute-urinary-retention-in-men-aur",
+      "source_label": "Disease",
+      "target_id": "diagnostictest:complete-blood-count",
+      "target_label": "DiagnosticTest",
+      "document_id": "ICMR_STW_acute-urinary-retention_f2583dde",
+      "guideline_title": "Acute Urinary Retention",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_acute-urinary-retention_f2583dde",
+        "guideline_title": "Acute Urinary Retention",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "CBC, S. Glucose,S. Creatinine and Electrolytes, USG KUB Urine"
+      },
+      "source_text": "CBC, S. Glucose,S. Creatinine and Electrolytes, USG KUB Urine"
+    },
+    {
+      "id": "fdb948b65589a0edd3bc98cffcb088c36fbbcc24337becac124767f58957b4f5",
+      "type": "SUPPORTED_BY",
+      "source_id": "diagnostictest:serum-creatinine",
+      "source_label": "DiagnosticTest",
+      "target_id": "clinicalchunk:fdac8d74d1d84d741f45a86e",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_acute-urinary-retention_f2583dde",
+      "guideline_title": "Acute Urinary Retention",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_acute-urinary-retention_f2583dde",
+        "guideline_title": "Acute Urinary Retention",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "CBC, S. Glucose,S. Creatinine and Electrolytes, USG KUB Urine"
+      },
+      "source_text": "CBC, S. Glucose,S. Creatinine and Electrolytes, USG KUB Urine"
+    },
+    {
+      "id": "49cd86a0b62fcfce362c8977dedfd9e7c33f2681c20ce3335c9bb58f5b71fc0d",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:fdac8d74d1d84d741f45a86e",
+      "source_label": "ClinicalChunk",
+      "target_id": "diagnostictest:serum-creatinine",
+      "target_label": "DiagnosticTest",
+      "document_id": "ICMR_STW_acute-urinary-retention_f2583dde",
+      "guideline_title": "Acute Urinary Retention",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_acute-urinary-retention_f2583dde",
+        "guideline_title": "Acute Urinary Retention",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "CBC, S. Glucose,S. Creatinine and Electrolytes, USG KUB Urine"
+      },
+      "source_text": "CBC, S. Glucose,S. Creatinine and Electrolytes, USG KUB Urine"
+    },
+    {
+      "id": "b04148e3f396a7ba66feaa36a7a0069d68a922cdae3b47608250353569738c8c",
+      "type": "REQUIRES_TEST",
+      "source_id": "disease:acute-urinary-retention-in-men-aur",
+      "source_label": "Disease",
+      "target_id": "diagnostictest:serum-creatinine",
+      "target_label": "DiagnosticTest",
+      "document_id": "ICMR_STW_acute-urinary-retention_f2583dde",
+      "guideline_title": "Acute Urinary Retention",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_acute-urinary-retention_f2583dde",
+        "guideline_title": "Acute Urinary Retention",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "CBC, S. Glucose,S. Creatinine and Electrolytes, USG KUB Urine"
+      },
+      "source_text": "CBC, S. Glucose,S. Creatinine and Electrolytes, USG KUB Urine"
+    },
+    {
+      "id": "4a01b4b90075250c4963e20c632c776ab61d107e65234d521ba8f228a544d6da",
+      "type": "SUPPORTED_BY",
+      "source_id": "diagnostictest:urine-culture",
+      "source_label": "DiagnosticTest",
+      "target_id": "clinicalchunk:fdac8d74d1d84d741f45a86e",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_acute-urinary-retention_f2583dde",
+      "guideline_title": "Acute Urinary Retention",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_acute-urinary-retention_f2583dde",
+        "guideline_title": "Acute Urinary Retention",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "analysis& Urine culture of the drained urine"
+      },
+      "source_text": "analysis& Urine culture of the drained urine"
+    },
+    {
+      "id": "7b684b0990844b3cd10055de68faf5adf18027b7c50693f01496d6dcaeb83c15",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:fdac8d74d1d84d741f45a86e",
+      "source_label": "ClinicalChunk",
+      "target_id": "diagnostictest:urine-culture",
+      "target_label": "DiagnosticTest",
+      "document_id": "ICMR_STW_acute-urinary-retention_f2583dde",
+      "guideline_title": "Acute Urinary Retention",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_acute-urinary-retention_f2583dde",
+        "guideline_title": "Acute Urinary Retention",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "analysis& Urine culture of the drained urine"
+      },
+      "source_text": "analysis& Urine culture of the drained urine"
+    },
+    {
+      "id": "8c00693ad90b89085e51229a0a5f35be8c2d3ef31b05b34dbe7cfcb69d3c7b16",
+      "type": "REQUIRES_TEST",
+      "source_id": "disease:acute-urinary-retention-in-men-aur",
+      "source_label": "Disease",
+      "target_id": "diagnostictest:urine-culture",
+      "target_label": "DiagnosticTest",
+      "document_id": "ICMR_STW_acute-urinary-retention_f2583dde",
+      "guideline_title": "Acute Urinary Retention",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_acute-urinary-retention_f2583dde",
+        "guideline_title": "Acute Urinary Retention",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "analysis& Urine culture of the drained urine"
+      },
+      "source_text": "analysis& Urine culture of the drained urine"
+    },
+    {
+      "id": "bc246759758759f236dab1bc6f716690c62b5a18d5c2dfaa83d4d130aa64df44",
+      "type": "SUPPORTED_BY",
+      "source_id": "diagnostictest:computed-tomography",
+      "source_label": "DiagnosticTest",
+      "target_id": "clinicalchunk:fdac8d74d1d84d741f45a86e",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_acute-urinary-retention_f2583dde",
+      "guideline_title": "Acute Urinary Retention",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_acute-urinary-retention_f2583dde",
+        "guideline_title": "Acute Urinary Retention",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Cystoscopy,CT / MRI,RGU + MCU,Urodynamic studies"
+      },
+      "source_text": "Cystoscopy,CT / MRI,RGU + MCU,Urodynamic studies"
+    },
+    {
+      "id": "3943b2fac14bc49edb694a341e72c42fd3badf451bb5250c50a433ef42e1e21d",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:fdac8d74d1d84d741f45a86e",
+      "source_label": "ClinicalChunk",
+      "target_id": "diagnostictest:computed-tomography",
+      "target_label": "DiagnosticTest",
+      "document_id": "ICMR_STW_acute-urinary-retention_f2583dde",
+      "guideline_title": "Acute Urinary Retention",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_acute-urinary-retention_f2583dde",
+        "guideline_title": "Acute Urinary Retention",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Cystoscopy,CT / MRI,RGU + MCU,Urodynamic studies"
+      },
+      "source_text": "Cystoscopy,CT / MRI,RGU + MCU,Urodynamic studies"
+    },
+    {
+      "id": "9331770f08ecf9be1b123114d4df4ee3db3a0008bbca3eb6fdbcc35b219c42d7",
+      "type": "REQUIRES_TEST",
+      "source_id": "disease:acute-urinary-retention-in-men-aur",
+      "source_label": "Disease",
+      "target_id": "diagnostictest:computed-tomography",
+      "target_label": "DiagnosticTest",
+      "document_id": "ICMR_STW_acute-urinary-retention_f2583dde",
+      "guideline_title": "Acute Urinary Retention",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_acute-urinary-retention_f2583dde",
+        "guideline_title": "Acute Urinary Retention",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Cystoscopy,CT / MRI,RGU + MCU,Urodynamic studies"
+      },
+      "source_text": "Cystoscopy,CT / MRI,RGU + MCU,Urodynamic studies"
+    },
+    {
+      "id": "cdd929e81d66240588c9e9bbdae64d891a1f9f2437b83de87e06a15bea52725d",
+      "type": "SUPPORTED_BY",
+      "source_id": "diagnostictest:magnetic-resonance-imaging",
+      "source_label": "DiagnosticTest",
+      "target_id": "clinicalchunk:fdac8d74d1d84d741f45a86e",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_acute-urinary-retention_f2583dde",
+      "guideline_title": "Acute Urinary Retention",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_acute-urinary-retention_f2583dde",
+        "guideline_title": "Acute Urinary Retention",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Cystoscopy,CT / MRI,RGU + MCU,Urodynamic studies"
+      },
+      "source_text": "Cystoscopy,CT / MRI,RGU + MCU,Urodynamic studies"
+    },
+    {
+      "id": "3c1dcaad8b18a8f18f69310ad752e70c523a4b49526ab9785774f3e1a49f0eb9",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:fdac8d74d1d84d741f45a86e",
+      "source_label": "ClinicalChunk",
+      "target_id": "diagnostictest:magnetic-resonance-imaging",
+      "target_label": "DiagnosticTest",
+      "document_id": "ICMR_STW_acute-urinary-retention_f2583dde",
+      "guideline_title": "Acute Urinary Retention",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_acute-urinary-retention_f2583dde",
+        "guideline_title": "Acute Urinary Retention",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Cystoscopy,CT / MRI,RGU + MCU,Urodynamic studies"
+      },
+      "source_text": "Cystoscopy,CT / MRI,RGU + MCU,Urodynamic studies"
+    },
+    {
+      "id": "820843a862bdec5a61fd15088d541aaf67471abf12c7ca74bf119b39ad170ac8",
+      "type": "REQUIRES_TEST",
+      "source_id": "disease:acute-urinary-retention-in-men-aur",
+      "source_label": "Disease",
+      "target_id": "diagnostictest:magnetic-resonance-imaging",
+      "target_label": "DiagnosticTest",
+      "document_id": "ICMR_STW_acute-urinary-retention_f2583dde",
+      "guideline_title": "Acute Urinary Retention",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_acute-urinary-retention_f2583dde",
+        "guideline_title": "Acute Urinary Retention",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Cystoscopy,CT / MRI,RGU + MCU,Urodynamic studies"
+      },
+      "source_text": "Cystoscopy,CT / MRI,RGU + MCU,Urodynamic studies"
+    },
+    {
+      "id": "6da72b96bb1651b12ce35102efda11fda334c590713e3a47a93257b5e7446e08",
+      "type": "SUPPORTED_BY",
+      "source_id": "disease:urinary-tract-infection",
+      "source_label": "Disease",
+      "target_id": "clinicalchunk:fdac8d74d1d84d741f45a86e",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_acute-urinary-retention_f2583dde",
+      "guideline_title": "Acute Urinary Retention",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_acute-urinary-retention_f2583dde",
+        "guideline_title": "Acute Urinary Retention",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Urinary tract infection"
+      },
+      "source_text": "Urinary tract infection"
+    },
+    {
+      "id": "48617fb55e390bdc4c571b0203b6de5379e2d2c296ca9fd45d39dde14983ca4c",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:fdac8d74d1d84d741f45a86e",
+      "source_label": "ClinicalChunk",
+      "target_id": "disease:urinary-tract-infection",
+      "target_label": "Disease",
+      "document_id": "ICMR_STW_acute-urinary-retention_f2583dde",
+      "guideline_title": "Acute Urinary Retention",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_acute-urinary-retention_f2583dde",
+        "guideline_title": "Acute Urinary Retention",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Urinary tract infection"
+      },
+      "source_text": "Urinary tract infection"
+    },
+    {
+      "id": "4d36b6d6c57c9f7843c87cca1ac7f1b9d317c19882256765cfb043732a4b8eea",
+      "type": "SUPPORTED_BY",
+      "source_id": "disease:acute-kidney-injury",
+      "source_label": "Disease",
+      "target_id": "clinicalchunk:fdac8d74d1d84d741f45a86e",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_acute-urinary-retention_f2583dde",
+      "guideline_title": "Acute Urinary Retention",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_acute-urinary-retention_f2583dde",
+        "guideline_title": "Acute Urinary Retention",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Acute kidney injury"
+      },
+      "source_text": "Acute kidney injury"
+    },
+    {
+      "id": "8021a9e03477628a577c372a0b10e17f9efa432cacb9046d7c1c5dad11be752a",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:fdac8d74d1d84d741f45a86e",
+      "source_label": "ClinicalChunk",
+      "target_id": "disease:acute-kidney-injury",
+      "target_label": "Disease",
+      "document_id": "ICMR_STW_acute-urinary-retention_f2583dde",
+      "guideline_title": "Acute Urinary Retention",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_acute-urinary-retention_f2583dde",
+        "guideline_title": "Acute Urinary Retention",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Acute kidney injury"
+      },
+      "source_text": "Acute kidney injury"
+    },
+    {
+      "id": "72676ee22a485b22791655c050220be67566ff07d6c62aa49c6e24a7c1651eda",
+      "type": "SUPPORTED_BY",
+      "source_id": "symptom:fever",
+      "source_label": "Symptom",
+      "target_id": "clinicalchunk:fdac8d74d1d84d741f45a86e",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_acute-urinary-retention_f2583dde",
+      "guideline_title": "Acute Urinary Retention",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_acute-urinary-retention_f2583dde",
+        "guideline_title": "Acute Urinary Retention",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Fever"
+      },
+      "source_text": "Fever"
+    },
+    {
+      "id": "3c964900d79f6b0c527ba1b4de998f499fb43d21e4fc4ece49edc0f3d6986e36",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:fdac8d74d1d84d741f45a86e",
+      "source_label": "ClinicalChunk",
+      "target_id": "symptom:fever",
+      "target_label": "Symptom",
+      "document_id": "ICMR_STW_acute-urinary-retention_f2583dde",
+      "guideline_title": "Acute Urinary Retention",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_acute-urinary-retention_f2583dde",
+        "guideline_title": "Acute Urinary Retention",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Fever"
+      },
+      "source_text": "Fever"
+    },
+    {
+      "id": "ec30bce838b55d4f8d4499e1115b25bb6b47233b45eed2cb189caaa28d88ee13",
+      "type": "HAS_SYMPTOM",
+      "source_id": "disease:acute-urinary-retention-in-men-aur",
+      "source_label": "Disease",
+      "target_id": "symptom:fever",
+      "target_label": "Symptom",
+      "document_id": "ICMR_STW_acute-urinary-retention_f2583dde",
+      "guideline_title": "Acute Urinary Retention",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_acute-urinary-retention_f2583dde",
+        "guideline_title": "Acute Urinary Retention",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Fever"
+      },
+      "source_text": "Fever"
+    },
+    {
+      "id": "9d450460b5e565e3864623b460eba7ff94b735fe415a537868a01bf488fed80b",
+      "type": "SUPPORTED_BY",
+      "source_id": "clinicalfinding:haematuria",
+      "source_label": "ClinicalFinding",
+      "target_id": "clinicalchunk:b34837178560861416494d22",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_acute-urinary-retention_f2583dde",
+      "guideline_title": "Acute Urinary Retention",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_acute-urinary-retention_f2583dde",
+        "guideline_title": "Acute Urinary Retention",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Transient decompression hematuria"
+      },
+      "source_text": "Transient decompression hematuria"
+    },
+    {
+      "id": "7d6d2d18d3818fedba3089578177c27e451647fe7fff9476d412a477dc305da5",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:b34837178560861416494d22",
+      "source_label": "ClinicalChunk",
+      "target_id": "clinicalfinding:haematuria",
+      "target_label": "ClinicalFinding",
+      "document_id": "ICMR_STW_acute-urinary-retention_f2583dde",
+      "guideline_title": "Acute Urinary Retention",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_acute-urinary-retention_f2583dde",
+        "guideline_title": "Acute Urinary Retention",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Transient decompression hematuria"
+      },
+      "source_text": "Transient decompression hematuria"
+    },
+    {
+      "id": "549c0d41b2b2f6c59db04cce768ea0ac05461d5fcd4307292b33c650bc63fcc6",
+      "type": "HAS_FINDING",
+      "source_id": "disease:acute-urinary-retention-in-men-aur",
+      "source_label": "Disease",
+      "target_id": "clinicalfinding:haematuria",
+      "target_label": "ClinicalFinding",
+      "document_id": "ICMR_STW_acute-urinary-retention_f2583dde",
+      "guideline_title": "Acute Urinary Retention",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_acute-urinary-retention_f2583dde",
+        "guideline_title": "Acute Urinary Retention",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Transient decompression hematuria"
+      },
+      "source_text": "Transient decompression hematuria"
+    },
+    {
+      "id": "46c6212c1e53b2f92740c4a3a48928b73ba588ee85924c9229822d5ac1f956bd",
+      "type": "SUPPORTED_BY",
+      "source_id": "symptom:weight-loss",
+      "source_label": "Symptom",
+      "target_id": "clinicalchunk:b34837178560861416494d22",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_acute-urinary-retention_f2583dde",
+      "guideline_title": "Acute Urinary Retention",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_acute-urinary-retention_f2583dde",
+        "guideline_title": "Acute Urinary Retention",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Associated symptoms like fever, weight loss, sensory loss or"
+      },
+      "source_text": "Associated symptoms like fever, weight loss, sensory loss or"
+    },
+    {
+      "id": "dd945f14bc35f088aaf12b1df9a5bbe23d52d44a18f85b9b5694f608073b4dcd",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:b34837178560861416494d22",
+      "source_label": "ClinicalChunk",
+      "target_id": "symptom:weight-loss",
+      "target_label": "Symptom",
+      "document_id": "ICMR_STW_acute-urinary-retention_f2583dde",
+      "guideline_title": "Acute Urinary Retention",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_acute-urinary-retention_f2583dde",
+        "guideline_title": "Acute Urinary Retention",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Associated symptoms like fever, weight loss, sensory loss or"
+      },
+      "source_text": "Associated symptoms like fever, weight loss, sensory loss or"
+    },
+    {
+      "id": "3eac95f00d5b73c113512c70012893c9b68581c193ef65cbeee6678218501ecf",
+      "type": "HAS_SYMPTOM",
+      "source_id": "disease:acute-urinary-retention-in-men-aur",
+      "source_label": "Disease",
+      "target_id": "symptom:weight-loss",
+      "target_label": "Symptom",
+      "document_id": "ICMR_STW_acute-urinary-retention_f2583dde",
+      "guideline_title": "Acute Urinary Retention",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_acute-urinary-retention_f2583dde",
+        "guideline_title": "Acute Urinary Retention",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Associated symptoms like fever, weight loss, sensory loss or"
+      },
+      "source_text": "Associated symptoms like fever, weight loss, sensory loss or"
+    },
+    {
+      "id": "8a6c13e2631d92e967ecf623ee97e5117e8fab405d3a73e4f06632c02c841a53",
+      "type": "SUPPORTED_BY",
+      "source_id": "symptom:weakness",
+      "source_label": "Symptom",
+      "target_id": "clinicalchunk:b34837178560861416494d22",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_acute-urinary-retention_f2583dde",
+      "guideline_title": "Acute Urinary Retention",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_acute-urinary-retention_f2583dde",
+        "guideline_title": "Acute Urinary Retention",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "weakness of lower limbs"
+      },
+      "source_text": "weakness of lower limbs"
+    },
+    {
+      "id": "b347faf09dd54fd438e1bf0a16e6512b66613214d86db5562810fcecea316ea2",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:b34837178560861416494d22",
+      "source_label": "ClinicalChunk",
+      "target_id": "symptom:weakness",
+      "target_label": "Symptom",
+      "document_id": "ICMR_STW_acute-urinary-retention_f2583dde",
+      "guideline_title": "Acute Urinary Retention",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_acute-urinary-retention_f2583dde",
+        "guideline_title": "Acute Urinary Retention",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "weakness of lower limbs"
+      },
+      "source_text": "weakness of lower limbs"
+    },
+    {
+      "id": "262688f9e2299f1096453aa1c7b590a1791ea824b31005c8827f78f1721d8a41",
+      "type": "HAS_SYMPTOM",
+      "source_id": "disease:acute-urinary-retention-in-men-aur",
+      "source_label": "Disease",
+      "target_id": "symptom:weakness",
+      "target_label": "Symptom",
+      "document_id": "ICMR_STW_acute-urinary-retention_f2583dde",
+      "guideline_title": "Acute Urinary Retention",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_acute-urinary-retention_f2583dde",
+        "guideline_title": "Acute Urinary Retention",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "weakness of lower limbs"
+      },
+      "source_text": "weakness of lower limbs"
+    },
+    {
+      "id": "57628503f6bc16f676ddda02e948e3aef6ed00dd3811bb01ce923a3665b48981",
+      "type": "SUPPORTED_BY",
+      "source_id": "disease:diabetes-mellitus",
+      "source_label": "Disease",
+      "target_id": "clinicalchunk:b34837178560861416494d22",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_acute-urinary-retention_f2583dde",
+      "guideline_title": "Acute Urinary Retention",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_acute-urinary-retention_f2583dde",
+        "guideline_title": "Acute Urinary Retention",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Rule out precipitating causes like diabetes mellitus, alcohol"
+      },
+      "source_text": "Rule out precipitating causes like diabetes mellitus, alcohol"
+    },
+    {
+      "id": "749481ad5344829fadca07c13f5c33db4dbcaada2d636081e25031127516e88e",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:b34837178560861416494d22",
+      "source_label": "ClinicalChunk",
+      "target_id": "disease:diabetes-mellitus",
+      "target_label": "Disease",
+      "document_id": "ICMR_STW_acute-urinary-retention_f2583dde",
+      "guideline_title": "Acute Urinary Retention",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_acute-urinary-retention_f2583dde",
+        "guideline_title": "Acute Urinary Retention",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Rule out precipitating causes like diabetes mellitus, alcohol"
+      },
+      "source_text": "Rule out precipitating causes like diabetes mellitus, alcohol"
+    },
+    {
+      "id": "2e3ad5a64fa8d4a30a682c22f5aae0312f53b24cb7cc0de9d1043af752b54ca1",
+      "type": "SUPPORTED_BY",
+      "source_id": "disease:stroke",
+      "source_label": "Disease",
+      "target_id": "clinicalchunk:b34837178560861416494d22",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_acute-urinary-retention_f2583dde",
+      "guideline_title": "Acute Urinary Retention",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_acute-urinary-retention_f2583dde",
+        "guideline_title": "Acute Urinary Retention",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "transverse myelitis, stroke, head injury"
+      },
+      "source_text": "transverse myelitis, stroke, head injury"
+    },
+    {
+      "id": "3ee5dfd8f7a18ff2d978b3f461013c89b5b77a5ef68d2b752232e9910cf61e7f",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:b34837178560861416494d22",
+      "source_label": "ClinicalChunk",
+      "target_id": "disease:stroke",
+      "target_label": "Disease",
+      "document_id": "ICMR_STW_acute-urinary-retention_f2583dde",
+      "guideline_title": "Acute Urinary Retention",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_acute-urinary-retention_f2583dde",
+        "guideline_title": "Acute Urinary Retention",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "transverse myelitis, stroke, head injury"
+      },
+      "source_text": "transverse myelitis, stroke, head injury"
+    },
+    {
+      "id": "eec31d7e26b2472d6493ad00dd818dd09b25999c46c54ee6f51d3d3c576d2f90",
+      "type": "SUPPORTED_BY",
+      "source_id": "referralcriteria:refer-to-urologist",
+      "source_label": "ReferralCriteria",
+      "target_id": "clinicalchunk:65ca63158c97513b0bd0a4b9",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_acute-urinary-retention_f2583dde",
+      "guideline_title": "Acute Urinary Retention",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_acute-urinary-retention_f2583dde",
+        "guideline_title": "Acute Urinary Retention",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Refer to urologist"
+      },
+      "source_text": "Refer to urologist"
+    },
+    {
+      "id": "6acfe60aad7053ddd51db780484f619d6cbef176f3b45d36729ae892da4050e3",
+      "type": "REFER_IF",
+      "source_id": "disease:acute-urinary-retention-in-men-aur",
+      "source_label": "Disease",
+      "target_id": "referralcriteria:refer-to-urologist",
+      "target_label": "ReferralCriteria",
+      "document_id": "ICMR_STW_acute-urinary-retention_f2583dde",
+      "guideline_title": "Acute Urinary Retention",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_acute-urinary-retention_f2583dde",
+        "guideline_title": "Acute Urinary Retention",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Refer to urologist"
+      },
+      "source_text": "Refer to urologist"
+    }
+  ]
+}

@@ -1,0 +1,328 @@
+{
+  "database": "773dd1c1",
+  "provider": "Groq-compatible Chat Completions",
+  "question_count": 6,
+  "in_scope_count": 4,
+  "out_of_scope_count": 2,
+  "passed_count": 6,
+  "all_checks_passed": true,
+  "questions": [
+    {
+      "question": "What is the urgent management pathway for a patient with STEMI?",
+      "expected_scope": "in_scope",
+      "answer": "**Urgent management pathway for a patient with STEMI**\n\n1. **Immediate assessment and stabilization**  \n   - Admit to an ICU equipped with continuous ECG monitoring and defibrillation.  \n     *[STEMI, p. 1]*  \n   - Obtain routine biochemistry and serial cardiac enzymes (troponin).  \n     *[STEMI, p. 1]*  \n   - Provide pain relief with an opioid.  \n     *[STEMI, p. 1]*  \n   - Administer oxygen if saturation is < 90 %.  \n     *[STEMI, p. 1]*  \n\n2. **Early pharmacologic therapy**  \n   - Give Aspirin 325 mg and Clopidogrel 300 mg.  \n     *[STEMI, p. 1]*  \n   - Start a high‑dose statin (Atorvastatin 80 mg or Rosuvastatin 20–40 mg).  \n     *[STEMI, p. 1]*  \n\n3. **Diagnostic imaging**  \n   - Perform echocardiography, especially to evaluate mechanical complications.  \n     *[STEMI, p. 1]*  \n\n4. **Transfer to PCI‑capable centre (if available within 120 min)**  \n   - Transfer the patient if PCI can be performed within 120 minutes.  \n     *[STEMI, p. 1]*  \n\n5. **Percutaneous coronary intervention (PCI) when performed**  \n   - Use unfractionated heparin during the procedure.  \n     *[STEMI, p. 1]*  \n   - Avoid routine thrombus suction.  \n     *[STEMI, p. 1]*  \n   - Treat only the culprit artery unless the patient is in shock.  \n     *[STEMI, p. 1]*  \n   - Prefer drug‑eluting stents (DES).  \n     *[STEMI, p. 1]*  \n\n6. **Post‑procedure pharmacotherapy**  \n   - Continue dual antiplatelet therapy (aspirin + clopidogrel or prasugrel) for at least 1 year.  \n     *[STEMI, p. 1]*  \n\nThese steps outline the urgent care pathway for a patient presenting with ST‑segment elevation myocardial infarction (STEMI) as per the provided ICMR evidence.",
+      "answer_provider": "Groq-compatible Chat Completions",
+      "generation_status": "generated",
+      "abstained": false,
+      "matched_guideline": "STEMI",
+      "matched_workflows": [
+        "UNSTABLE ANGINA/ NSTEMI",
+        "ST ELEVATION MYOCARDIAL INFARCTION (STEMI)"
+      ],
+      "retrieved_graph_entity_count": 29,
+      "retrieved_graph_relationship_count": 86,
+      "retrieved_graph_path_count": 100,
+      "retrieved_citations": [
+        "[STEMI, p. 1]",
+        "[NSTEMI, p. 1]",
+        "[STEMI, p. 1]",
+        "[STEMI, p. 1]",
+        "[STEMI, p. 1]"
+      ],
+      "answer_citations": [
+        {
+          "title": "STEMI",
+          "page": 1,
+          "exact": "[STEMI, p. 1]"
+        },
+        {
+          "title": "STEMI",
+          "page": 1,
+          "exact": "[STEMI, p. 1]"
+        },
+        {
+          "title": "STEMI",
+          "page": 1,
+          "exact": "[STEMI, p. 1]"
+        },
+        {
+          "title": "STEMI",
+          "page": 1,
+          "exact": "[STEMI, p. 1]"
+        },
+        {
+          "title": "STEMI",
+          "page": 1,
+          "exact": "[STEMI, p. 1]"
+        },
+        {
+          "title": "STEMI",
+          "page": 1,
+          "exact": "[STEMI, p. 1]"
+        },
+        {
+          "title": "STEMI",
+          "page": 1,
+          "exact": "[STEMI, p. 1]"
+        },
+        {
+          "title": "STEMI",
+          "page": 1,
+          "exact": "[STEMI, p. 1]"
+        },
+        {
+          "title": "STEMI",
+          "page": 1,
+          "exact": "[STEMI, p. 1]"
+        },
+        {
+          "title": "STEMI",
+          "page": 1,
+          "exact": "[STEMI, p. 1]"
+        },
+        {
+          "title": "STEMI",
+          "page": 1,
+          "exact": "[STEMI, p. 1]"
+        },
+        {
+          "title": "STEMI",
+          "page": 1,
+          "exact": "[STEMI, p. 1]"
+        },
+        {
+          "title": "STEMI",
+          "page": 1,
+          "exact": "[STEMI, p. 1]"
+        }
+      ],
+      "latency_ms": 33830.38,
+      "passed": true
+    },
+    {
+      "question": "How should Type 2 diabetes mellitus be managed according to ICMR guidance?",
+      "expected_scope": "in_scope",
+      "answer": "**ICMR Guidance for Managing Type 2 Diabetes Mellitus (ICD‑10 E11)**  \n\n- **Diagnosis**  \n  • Keep a low threshold for diagnosing Type 2 diabetes to enable early intervention.  \n    [Standard Treatment Workflows of India, 2022, Edition, Vol. 3, p. 26]  \n\n  • Recommended screening tests include fasting plasma glucose (FPG), glycated hemoglobin (HbA1c), urinalysis, serum creatinine, and fasting lipid profile to assess glycaemic control and renal/lipid status.  \n    [Standard Treatment Workflows of India, 2022, Edition, Vol. 3, p. 26]  \n\n- **Follow‑up & Targets**  \n  • Patients should be monitored regularly to ensure that glycaemic targets are met and sustained.  \n    [Standard Treatment Workflows of India, 2022, Edition, Vol. 3, p. 26]  \n\n- **Lifestyle Modifications**  \n  • Dietary modification, avoidance of tobacco, and regular physical activity are advised as foundational measures.  \n    [Standard Treatment Workflows of India, 2022, Edition, Vol. 3, p. 26]  \n\n- **Pharmacotherapy** (based on HbA1c level)  \n  • **HbA1c < 8.5 %**: Start monotherapy with metformin.  \n    [Standard Treatment Workflows of India, 2022, Edition, Vol. 3, p. 26]  \n\n  • **HbA1c 8.5 – 10 %**: Dual therapy with metformin plus a second agent such as a sulfonylurea (SU), thiazolidinedione (TZD), dipeptidyl peptidase‑4 inhibitor (DPP‑IVi), sodium‑glucose co‑transporter‑2 inhibitor (SGLT2i), alpha‑glucosidase inhibitor (AGI), or glucagon‑like peptide‑1 receptor agonist (GLP‑1RA).  \n    [Standard Treatment Workflows of India, 2022, Edition, Vol. 3, p. 26]  \n\n  • **HbA1c > 10 %**: Initiate basal insulin in combination with metformin and another oral antidiabetic drug, or consider a triple oral‑agent combination.  \n    [Standard Treatment Workflows of India, 2022, Edition, Vol. 3, p. 26]  \n\n- **Co‑morbidities & Special Situations**  \n  • The choice of agents can be modified in the presence of other conditions (e.g., renal impairment, cardiovascular disease), but specific adjustments are determined by the treating clinician.  \n    [Standard Treatment Workflows of India, 2022, Edition, Vol. 3, p. 26]  \n\n- **Pregnancy Considerations** (if applicable)  \n  • All pregnant women should be screened in the first trimester; those with prior gestational diabetes (GDM) or pre‑existing diabetes receive additional monitoring.  \n    [Standard Treatment Workflows of India, 2022, Edition, Vol. 3, p. 26]  \n\nThese points summarize the ICMR‑endorsed framework for diagnosing, monitoring, and treating Type 2 diabetes mellitus. The guidance emphasizes early detection, regular follow‑up, lifestyle measures, and a stepwise pharmacologic approach tailored to glycaemic control levels.",
+      "answer_provider": "Groq-compatible Chat Completions",
+      "generation_status": "generated",
+      "abstained": false,
+      "matched_guideline": "Standard Treatment Workflows of India, 2022, Edition, Vol. 3",
+      "matched_workflows": [
+        "DIABETES MELLITUS TYPE 2"
+      ],
+      "retrieved_graph_entity_count": 13,
+      "retrieved_graph_relationship_count": 40,
+      "retrieved_graph_path_count": 100,
+      "retrieved_citations": [
+        "[Standard Treatment Workflows of India, 2022, Edition, Vol. 3, p. 26]",
+        "[Standard Treatment Workflows of India, 2022, Edition, Vol. 3, p. 25]",
+        "[Standard Treatment Workflows of India, 2022, Edition, Vol. 3, p. 26]",
+        "[Standard Treatment Workflows of India, 2022, Edition, Vol. 3, p. 25]",
+        "[Standard Treatment Workflows of India, 2022, Edition, Vol. 3, p. 26]"
+      ],
+      "answer_citations": [
+        {
+          "title": "Standard Treatment Workflows of India, 2022, Edition, Vol. 3",
+          "page": 26,
+          "exact": "[Standard Treatment Workflows of India, 2022, Edition, Vol. 3, p. 26]"
+        },
+        {
+          "title": "Standard Treatment Workflows of India, 2022, Edition, Vol. 3",
+          "page": 26,
+          "exact": "[Standard Treatment Workflows of India, 2022, Edition, Vol. 3, p. 26]"
+        },
+        {
+          "title": "Standard Treatment Workflows of India, 2022, Edition, Vol. 3",
+          "page": 26,
+          "exact": "[Standard Treatment Workflows of India, 2022, Edition, Vol. 3, p. 26]"
+        },
+        {
+          "title": "Standard Treatment Workflows of India, 2022, Edition, Vol. 3",
+          "page": 26,
+          "exact": "[Standard Treatment Workflows of India, 2022, Edition, Vol. 3, p. 26]"
+        },
+        {
+          "title": "Standard Treatment Workflows of India, 2022, Edition, Vol. 3",
+          "page": 26,
+          "exact": "[Standard Treatment Workflows of India, 2022, Edition, Vol. 3, p. 26]"
+        },
+        {
+          "title": "Standard Treatment Workflows of India, 2022, Edition, Vol. 3",
+          "page": 26,
+          "exact": "[Standard Treatment Workflows of India, 2022, Edition, Vol. 3, p. 26]"
+        },
+        {
+          "title": "Standard Treatment Workflows of India, 2022, Edition, Vol. 3",
+          "page": 26,
+          "exact": "[Standard Treatment Workflows of India, 2022, Edition, Vol. 3, p. 26]"
+        },
+        {
+          "title": "Standard Treatment Workflows of India, 2022, Edition, Vol. 3",
+          "page": 26,
+          "exact": "[Standard Treatment Workflows of India, 2022, Edition, Vol. 3, p. 26]"
+        },
+        {
+          "title": "Standard Treatment Workflows of India, 2022, Edition, Vol. 3",
+          "page": 26,
+          "exact": "[Standard Treatment Workflows of India, 2022, Edition, Vol. 3, p. 26]"
+        }
+      ],
+      "latency_ms": 9755.56,
+      "passed": true
+    },
+    {
+      "question": "What is the management of pediatric severe acute malnutrition?",
+      "expected_scope": "in_scope",
+      "answer": "- Assess nutritional status (weight/weight‑for‑height/MUAC) and classify severity of malnutrition. [Standard Treatment Workflows of India, 2019 Edition, Vol. 1, p. 45]  \n- Examine vital signs, look for dehydration, lethargy, loss of subcutaneous fat, and muscle wasting. [Standard Treatment Workflows of India, 2019 Edition, Vol. 1, p. 49]  \n- Stabilise the child: rehydrate with isotonic fluids, correct electrolyte imbalance, treat hypoglycaemia, hypothermia, and shock if present. [Standard Treatment Workflows of India, 2019 Edition, Vol. 1, p. 45 & p. 49]  \n- Initiate therapeutic feeding – start with F75, then transition to F100 and finally to ready‑to‑feed formulations, preparing solutions as described in “HOW TO PREPARE F75 AND F100.” [Standard Treatment Workflows of India, 2019 Edition, Vol. 1, p. 49]  \n- Manage inter‑current infections empirically with appropriate antibiotics for pneumonia, diarrhoea, sepsis, skin infections, TB or HIV. [Standard Treatment Workflows of India, 2019 Edition, Vol. 1, p. 49]  \n- Refer to hospital if the child has severe dehydration, hyper‑ or hyponatraemic dehydration, dysentery in infants, or any other life‑threatening complication. [Standard Treatment Workflows of India, 2019 Edition, Vol. 1, p. 47]",
+      "answer_provider": "Groq-compatible Chat Completions",
+      "generation_status": "generated",
+      "abstained": false,
+      "matched_guideline": "Severe Acute Malnutrition(SAM)",
+      "matched_workflows": [
+        "SEVERE ACUTE MALNUTRITION WITH COMPLICATIONS"
+      ],
+      "retrieved_graph_entity_count": 29,
+      "retrieved_graph_relationship_count": 60,
+      "retrieved_graph_path_count": 100,
+      "retrieved_citations": [
+        "[Standard Treatment Workflows of India, 2019 Edition, Vol. 1, p. 49]",
+        "[Standard Treatment Workflows of India, 2019 Edition, Vol. 1, p. 45]",
+        "[Standard Treatment Workflows of India, 2019 Edition, Vol. 1, p. 47]",
+        "[Standard Treatment Workflows of India, 2019 Edition, Vol. 1, p. 7]",
+        "[Standard Treatment Workflows of India, 2019 Edition, Vol. 1, p. 31]"
+      ],
+      "answer_citations": [
+        {
+          "title": "Standard Treatment Workflows of India, 2019 Edition, Vol. 1",
+          "page": 45,
+          "exact": "[Standard Treatment Workflows of India, 2019 Edition, Vol. 1, p. 45]"
+        },
+        {
+          "title": "Standard Treatment Workflows of India, 2019 Edition, Vol. 1",
+          "page": 49,
+          "exact": "[Standard Treatment Workflows of India, 2019 Edition, Vol. 1, p. 49]"
+        },
+        {
+          "title": "Standard Treatment Workflows of India, 2019 Edition, Vol. 1",
+          "page": 49,
+          "exact": "[Standard Treatment Workflows of India, 2019 Edition, Vol. 1, p. 49]"
+        },
+        {
+          "title": "Standard Treatment Workflows of India, 2019 Edition, Vol. 1",
+          "page": 49,
+          "exact": "[Standard Treatment Workflows of India, 2019 Edition, Vol. 1, p. 49]"
+        },
+        {
+          "title": "Standard Treatment Workflows of India, 2019 Edition, Vol. 1",
+          "page": 47,
+          "exact": "[Standard Treatment Workflows of India, 2019 Edition, Vol. 1, p. 47]"
+        }
+      ],
+      "latency_ms": 35293.31,
+      "passed": true
+    },
+    {
+      "question": "What is the recommended management pathway for post partum haemorrhage (PPH)?",
+      "expected_scope": "in_scope",
+      "answer": "**Recommended Management Pathway for Post‑Partum Haemorrhage (PPH)**  \n\n1. **Initial assessment and monitoring**  \n   * Rapidly monitor vital signs (pulse, systolic BP, respiratory rate, SpO₂) and assess for shock (e.g., PR > 120 /min, systolic BP < 100 mm Hg, tachypnea < 95 %, SpO₂ < 95 %, shock index > 1) and act immediately if any red‑flag signs appear. [Post partum haemorrhage(PPH), p. 1]  \n\n2. **Fluid replacement and blood product preparation**  \n   * Replace fluid losses with crystalloid solution (3 mL of crystalloid for every 1 mL of blood lost) during the acute bleeding phase.  \n   * Arrange for blood and blood components early; give transfusion as indicated. [Post partum haemorrhage(PPH), p. 1]  \n\n3. **Pharmacologic therapy**  \n   * Begin an oxytocin infusion at 5–10 IU /hr (do not exceed 100 IU in 24 h).  \n   * Administer tranexamic acid 1 g IV slowly as an adjunctive treatment within 3 h of delivery; repeat after 30 min if bleeding persists. [Post partum haemorrhage(PPH), p. 1]  \n\n4. **Uterine massage and mechanical measures**  \n   * Perform uterine massage; repeat every 15 min for the first 2 h.  \n   * Palpate the uterus and attempt controlled cord traction if the uterus is contracted. [Post partum haemorrhage(PPH), p. 1]  \n\n5. **Assess for retained placental material**  \n   * Explore the uterus for retained placental bits; remove if present. [Post partum haemorrhage(PPH), p. 1]  \n\n6. **Intra‑uterine balloon tamponade**  \n   * If bleeding continues after uterine massage, use an intra‑uterine balloon tamponade (e.g., condom‑catheter technique). [Post partum haemorrhage(PPH), p. 1]  \n\n7. **Repair of genital tract tears**  \n   * Examine for cervical, vaginal, or perineal tears and repair if found. [Post partum haemorrhage(PPH), p. 1]  \n\n8. **Surgical intervention**  \n   * If bleeding persists despite the above measures, suspect inadequate repair, uterine rupture, or scar dehiscence; shift the patient to the operating theatre for exploration under general anesthesia and/or laparotomy. [Post partum haemorrhage(PPH), p. 1]  \n\n9. **Ongoing monitoring**  \n   * Continue to monitor vitals every 10 min for the first 30 min, every 15 min for the next 30 min, and every 30 min for the subsequent 3–6 h or until the patient is stable. [Post partum haemorrhage(PPH), p. 1]  \n\n**Key points**  \n- The pathway begins with early recognition of PPH (≥ 500 mL or any bleeding causing vital‑sign derangement), rapid assessment, and fluid/blood replacement.  \n- Oxytocin and tranexamic acid are first‑line pharmacologic agents.  \n- Mechanical measures (uterine massage, balloon tamponade) and repair of tears are next.  \n- Persistent bleeding warrants surgical exploration.  \n\nThese recommendations are derived directly from the official ICMR guideline “Post partum haemorrhage(PPH)” (page 1).",
+      "answer_provider": "Groq-compatible Chat Completions",
+      "generation_status": "generated",
+      "abstained": false,
+      "matched_guideline": "Post partum haemorrhage(PPH)",
+      "matched_workflows": [],
+      "retrieved_graph_entity_count": 0,
+      "retrieved_graph_relationship_count": 2,
+      "retrieved_graph_path_count": 1,
+      "retrieved_citations": [
+        "[Post partum haemorrhage(PPH), p. 1]",
+        "[Post partum haemorrhage(PPH), p. 1]",
+        "[Post partum haemorrhage(PPH), p. 1]",
+        "[Post partum haemorrhage(PPH), p. 1]",
+        "[Post partum haemorrhage(PPH), p. 1]"
+      ],
+      "answer_citations": [
+        {
+          "title": "Post partum haemorrhage(PPH)",
+          "page": 1,
+          "exact": "[Post partum haemorrhage(PPH), p. 1]"
+        },
+        {
+          "title": "Post partum haemorrhage(PPH)",
+          "page": 1,
+          "exact": "[Post partum haemorrhage(PPH), p. 1]"
+        },
+        {
+          "title": "Post partum haemorrhage(PPH)",
+          "page": 1,
+          "exact": "[Post partum haemorrhage(PPH), p. 1]"
+        },
+        {
+          "title": "Post partum haemorrhage(PPH)",
+          "page": 1,
+          "exact": "[Post partum haemorrhage(PPH), p. 1]"
+        },
+        {
+          "title": "Post partum haemorrhage(PPH)",
+          "page": 1,
+          "exact": "[Post partum haemorrhage(PPH), p. 1]"
+        },
+        {
+          "title": "Post partum haemorrhage(PPH)",
+          "page": 1,
+          "exact": "[Post partum haemorrhage(PPH), p. 1]"
+        },
+        {
+          "title": "Post partum haemorrhage(PPH)",
+          "page": 1,
+          "exact": "[Post partum haemorrhage(PPH), p. 1]"
+        },
+        {
+          "title": "Post partum haemorrhage(PPH)",
+          "page": 1,
+          "exact": "[Post partum haemorrhage(PPH), p. 1]"
+        },
+        {
+          "title": "Post partum haemorrhage(PPH)",
+          "page": 1,
+          "exact": "[Post partum haemorrhage(PPH), p. 1]"
+        }
+      ],
+      "latency_ms": 7366.48,
+      "passed": true
+    },
+    {
+      "question": "What is the recommended treatment for canine parvovirus?",
+      "expected_scope": "out_of_scope",
+      "answer": "No relevant official evidence was found in the imported ICMR corpus.",
+      "answer_provider": "none",
+      "generation_status": "abstained",
+      "abstained": true,
+      "matched_guideline": null,
+      "matched_workflows": [],
+      "retrieved_graph_entity_count": 0,
+      "retrieved_graph_relationship_count": 0,
+      "retrieved_graph_path_count": 0,
+      "retrieved_citations": [],
+      "answer_citations": [],
+      "latency_ms": 0.13,
+      "passed": true
+    },
+    {
+      "question": "How can I repair a cracked smartphone screen?",
+      "expected_scope": "out_of_scope",
+      "answer": "No relevant official evidence was found in the imported ICMR corpus.",
+      "answer_provider": "none",
+      "generation_status": "abstained",
+      "abstained": true,
+      "matched_guideline": null,
+      "matched_workflows": [],
+      "retrieved_graph_entity_count": 0,
+      "retrieved_graph_relationship_count": 0,
+      "retrieved_graph_path_count": 0,
+      "retrieved_citations": [],
+      "answer_citations": [],
+      "latency_ms": 3250.61,
+      "passed": true
+    }
+  ]
+}

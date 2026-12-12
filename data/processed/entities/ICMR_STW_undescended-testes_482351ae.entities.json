@@ -1,0 +1,4405 @@
+{
+  "document_id": "ICMR_STW_undescended-testes_482351ae",
+  "guideline_title": "Undescended Testes",
+  "source_checksum": "71542b05af252b14884574c7eebd540a30ea4959516f84b6672049ee8dd33612",
+  "extraction_method": "rule_nlp_extracted",
+  "node_count": 70,
+  "relationship_count": 148,
+  "nodes": [
+    {
+      "id": "guideline:undescended-testes",
+      "label": "Guideline",
+      "name": "Undescended Testes",
+      "document_id": "ICMR_STW_undescended-testes_482351ae",
+      "guideline_title": "Undescended Testes",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_undescended-testes_482351ae",
+          "guideline_title": "Undescended Testes",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Undescended Testes"
+        }
+      ],
+      "properties": {
+        "source_url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1726569367_undescended_testis.pdf",
+        "original_filename": "ICMR_STW_undescended-testes_482351ae.pdf",
+        "specialty": "Paediatric Surgery"
+      }
+    },
+    {
+      "id": "organization:department-of-health-research",
+      "label": "Organization",
+      "name": "Department of Health Research",
+      "document_id": "ICMR_STW_undescended-testes_482351ae",
+      "guideline_title": "Undescended Testes",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_undescended-testes_482351ae",
+          "guideline_title": "Undescended Testes",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "©Department of Health Research, Ministry of Health & Family Welfare, Government of India."
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "disease:undescended-testis-cryptorchidism",
+      "label": "Disease",
+      "name": "UNDESCENDED TESTIS (CRYPTORCHIDISM)",
+      "document_id": "ICMR_STW_undescended-testes_482351ae",
+      "guideline_title": "Undescended Testes",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_undescended-testes_482351ae",
+          "guideline_title": "Undescended Testes",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "UNDESCENDED TESTIS (CRYPTORCHIDISM)"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "workflow:undescended-testis-cryptorchidism",
+      "label": "Workflow",
+      "name": "UNDESCENDED TESTIS (CRYPTORCHIDISM)",
+      "document_id": "ICMR_STW_undescended-testes_482351ae",
+      "guideline_title": "Undescended Testes",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_undescended-testes_482351ae",
+          "guideline_title": "Undescended Testes",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "UNDESCENDED TESTIS (CRYPTORCHIDISM)"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "section:undescended-testis-cryptorchidism-management",
+      "label": "Section",
+      "name": "UNDESCENDED TESTIS (CRYPTORCHIDISM) — Management",
+      "document_id": "ICMR_STW_undescended-testes_482351ae",
+      "guideline_title": "Undescended Testes",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_undescended-testes_482351ae",
+          "guideline_title": "Undescended Testes",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "MANAGEMENT"
+        }
+      ],
+      "properties": {
+        "section_type": "Management"
+      }
+    },
+    {
+      "id": "section:undescended-testis-cryptorchidism-investigations",
+      "label": "Section",
+      "name": "UNDESCENDED TESTIS (CRYPTORCHIDISM) — Investigations",
+      "document_id": "ICMR_STW_undescended-testes_482351ae",
+      "guideline_title": "Undescended Testes",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_undescended-testes_482351ae",
+          "guideline_title": "Undescended Testes",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "INVESTIGATIONS"
+        },
+        {
+          "document_id": "ICMR_STW_undescended-testes_482351ae",
+          "guideline_title": "Undescended Testes",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "investigations"
+        }
+      ],
+      "properties": {
+        "section_type": "Investigations"
+      }
+    },
+    {
+      "id": "section:undescended-testis-cryptorchidism-follow-up",
+      "label": "Section",
+      "name": "UNDESCENDED TESTIS (CRYPTORCHIDISM) — Follow-up",
+      "document_id": "ICMR_STW_undescended-testes_482351ae",
+      "guideline_title": "Undescended Testes",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_undescended-testes_482351ae",
+          "guideline_title": "Undescended Testes",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "FOLLOW UP"
+        }
+      ],
+      "properties": {
+        "section_type": "Follow-up"
+      }
+    },
+    {
+      "id": "section:undescended-testis-cryptorchidism-red-flags",
+      "label": "Section",
+      "name": "UNDESCENDED TESTIS (CRYPTORCHIDISM) — Red Flags",
+      "document_id": "ICMR_STW_undescended-testes_482351ae",
+      "guideline_title": "Undescended Testes",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_undescended-testes_482351ae",
+          "guideline_title": "Undescended Testes",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "red flags"
+        },
+        {
+          "document_id": "ICMR_STW_undescended-testes_482351ae",
+          "guideline_title": "Undescended Testes",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Red Flags Signs-DSD/"
+        },
+        {
+          "document_id": "ICMR_STW_undescended-testes_482351ae",
+          "guideline_title": "Undescended Testes",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "RED FLAGS REQUIRING SPECIAL MANAGEMENT"
+        }
+      ],
+      "properties": {
+        "section_type": "Red Flags"
+      }
+    },
+    {
+      "id": "clinicalchunk:b5993f9b24d37df5780c6e10",
+      "label": "ClinicalChunk",
+      "name": "Standard Treatment Workflow (STW) UNDESCENDED TESTIS (CRYPTORCHIDISM) ICD-10-Q53.9 WHAT IS CRYPTORCHIDISM? • Absence of one or both testis in the scrotum • Cryptorchidism can be: • True undescended testis arrested along normal line of descent • Ectopic Testis: arrested outside line of normal descent MANAGEMENT WHAT TO ASK? Testis are absent in scrotum since birth or present initially and later disappeared Any history of torsion- redness/ pain or bulge in the inguinal region/ lower abdomen INVESTIGATIONS ESSENTIAL INVESTIGATIONS • No investigation is essential for diagnosis or localisation of testis. • Routine blood and urine investigations required for anaesthetic fitness OPTIONAL INVESTIGATIONS • Hormonal test (HCG stimulation test for bilateral undescended testis ) • MRI scan in cases suspected to be DSD • Diagnostic laparoscopy in impalpable UDT (can be combined with therapeutic proced",
+      "document_id": "ICMR_STW_undescended-testes_482351ae",
+      "guideline_title": "Undescended Testes",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_undescended-testes_482351ae",
+          "guideline_title": "Undescended Testes",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Standard Treatment Workﬂow (STW) UNDESCENDED TESTIS (CRYPTORCHIDISM) ICD-10-Q53.9 WHAT IS CRYPTORCHIDISM? • Absence of one or both testis in the scrotum • Cryptorchidism can be: • True undescended testis arrested along normal line of descent • Ectopic Testis: arrested outside line of normal descent MANAGEMENT WHAT TO ASK? Testis are absent in scrotum since birth or present initially and later disappeared Any history of torsion- redness/ pain or bulge in the inguinal region/ lower abdomen INVESTI"
+        }
+      ],
+      "properties": {
+        "text": "Standard Treatment Workﬂow (STW) UNDESCENDED TESTIS (CRYPTORCHIDISM) ICD-10-Q53.9 WHAT IS CRYPTORCHIDISM? • Absence of one or both testis in the scrotum • Cryptorchidism can be: • True undescended testis arrested along normal line of descent • Ectopic Testis: arrested outside line of normal descent MANAGEMENT WHAT TO ASK? Testis are absent in scrotum since birth or present initially and later disappeared Any history of torsion- redness/ pain or bulge in the inguinal region/ lower abdomen INVESTIGATIONS ESSENTIAL INVESTIGATIONS • No investigation is essential for diagnosis or localisation of testis. • Routine blood and urine investigations required for anaesthetic fitness OPTIONAL INVESTIGATIONS • Hormonal test (HCG stimulation test for bilateral undescended testis ) • MRI scan in cases suspected to be DSD • Diagnostic laparoscopy in impalpable UDT (can be combined with therapeutic proced",
+        "status": "extracted"
+      }
+    },
+    {
+      "id": "clinicalchunk:633b78876fba04c0b3107a64",
+      "label": "ClinicalChunk",
+      "name": "ure) SPECIAL SITUATIONS • DSD: hormonal assay, USG, genitogram, karyotyping • Syndromic child: genetic assessment, karyotyping, hormonal assays • Undescended testis with torsion: USG Doppler Guiding Principle: Diagnosis made at birth and reconfirmed at 3 and 6 months. Further management if descent has not occurred. SPECIAL SITUATIONS DSD- needs complete evaluation and treatment planning based on genotype, phenotype and psychological counselling Undescended testis with torsion – needs immediate exploration and orchiopexy/orchidectomy Undescended testis with large inguinal hernia- needs early surgery before waiting for 6 months due to the risk of obstructed hernia FOLLOW UP Open orchiopexy- Discharge same evening/ next day Laparoscopic orchiopexy- Discharge within 24-48 hours Further FU • 1st week- local edema/ hematoma/ tenderness • 1st, 3rd month- ensure testis position in scrotum and no",
+      "document_id": "ICMR_STW_undescended-testes_482351ae",
+      "guideline_title": "Undescended Testes",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_undescended-testes_482351ae",
+          "guideline_title": "Undescended Testes",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "ure) SPECIAL SITUATIONS • DSD: hormonal assay, USG, genitogram, karyotyping • Syndromic child: genetic assessment, karyotyping, hormonal assays • Undescended testis with torsion: USG Doppler Guiding Principle: Diagnosis made at birth and reconfirmed at 3 and 6 months. Further management if descent has not occurred. SPECIAL SITUATIONS DSD- needs complete evaluation and treatment planning based on genotype, phenotype and psychological counselling Undescended testis with torsion – needs immediate e"
+        }
+      ],
+      "properties": {
+        "text": "ure) SPECIAL SITUATIONS • DSD: hormonal assay, USG, genitogram, karyotyping • Syndromic child: genetic assessment, karyotyping, hormonal assays • Undescended testis with torsion: USG Doppler Guiding Principle: Diagnosis made at birth and reconfirmed at 3 and 6 months. Further management if descent has not occurred. SPECIAL SITUATIONS DSD- needs complete evaluation and treatment planning based on genotype, phenotype and psychological counselling Undescended testis with torsion – needs immediate exploration and orchiopexy/orchidectomy Undescended testis with large inguinal hernia- needs early surgery before waiting for 6 months due to the risk of obstructed hernia FOLLOW UP Open orchiopexy- Discharge same evening/ next day Laparoscopic orchiopexy- Discharge within 24-48 hours Further FU • 1st week- local edema/ hematoma/ tenderness • 1st, 3rd month- ensure testis position in scrotum and no",
+        "status": "extracted"
+      }
+    },
+    {
+      "id": "clinicalchunk:834630b53920b1fafd8806fd",
+      "label": "ClinicalChunk",
+      "name": "rmal size • Annual examination – ensure position and adequate growth till adulthood • Adult FU for fertility status MANAGEMENT AT • Diagnose in newborn and reconfirm at 3 and 6 months: • If uncomplicated, counsel regarding timing of surgery and red flags • Basic lab investigations for anaesthesia fitness • Refer to centre with paediatric surgeon and paediatric anaesthesia facilities for surgery between 6m-1 yr • Assess for special situations – if present , refer immediately to centre with paediatric surgeon • After surgery follow –up at 1 month, 3 month, 1 year and annually till puberty • Diagnose or confirm diagnosis (if referred) early • Carry out open orchiopexy for palpable testis and laparoscopic exploration for impalpable testis under general anaesthesia at appropriate age • Identify red flag situations and investigate, counsel and operate accordingly • Follow-up- immediate and fir",
+      "document_id": "ICMR_STW_undescended-testes_482351ae",
+      "guideline_title": "Undescended Testes",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_undescended-testes_482351ae",
+          "guideline_title": "Undescended Testes",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "rmal size • Annual examination – ensure position and adequate growth till adulthood • Adult FU for fertility status MANAGEMENT AT • Diagnose in newborn and reconfirm at 3 and 6 months: • If uncomplicated, counsel regarding timing of surgery and red flags • Basic lab investigations for anaesthesia fitness • Refer to centre with paediatric surgeon and paediatric anaesthesia facilities for surgery between 6m-1 yr • Assess for special situations – if present , refer immediately to centre with paedia"
+        }
+      ],
+      "properties": {
+        "text": "rmal size • Annual examination – ensure position and adequate growth till adulthood • Adult FU for fertility status MANAGEMENT AT • Diagnose in newborn and reconfirm at 3 and 6 months: • If uncomplicated, counsel regarding timing of surgery and red flags • Basic lab investigations for anaesthesia fitness • Refer to centre with paediatric surgeon and paediatric anaesthesia facilities for surgery between 6m-1 yr • Assess for special situations – if present , refer immediately to centre with paediatric surgeon • After surgery follow –up at 1 month, 3 month, 1 year and annually till puberty • Diagnose or confirm diagnosis (if referred) early • Carry out open orchiopexy for palpable testis and laparoscopic exploration for impalpable testis under general anaesthesia at appropriate age • Identify red flag situations and investigate, counsel and operate accordingly • Follow-up- immediate and fir",
+        "status": "extracted"
+      }
+    },
+    {
+      "id": "clinicalchunk:5831d4447d72a3c624a448da",
+      "label": "ClinicalChunk",
+      "name": "st week follow up Impalpable testis Undescended testis Palpable Open orchiopexy at 1 year by Paediatric Surgeon Palpate under GA Laparoscopic/open Orchiopexy Red Flags Signs-DSD/ torsion /syndromic Radiological, genetic and hormonal investigations Proceed with orchiopexy/orchidectomy and other procedures accordingly UNDESCENDED TESTIS MANAGEMENT FLOWCHART Surgery (orchiopexy) between 6 months- 1 year (mostly at 1 year) Palpable testis – open orchiopexy under general anaesthesia (may be done as day care procedure) Still Impalpable Impalpable: Diagnostic laparoscopy: Absent testis- no intervention; Atrophic testis: orchidectomy; if vas and vessels going into the deep inguinal ring: inguinal exploration; intra- abdominal tests: single or two stage orchidopexy. Inguinal exploration if access to laparoscopy is not available UDT: Undescended testes DSD: Disorders of sexual differentiation FU:",
+      "document_id": "ICMR_STW_undescended-testes_482351ae",
+      "guideline_title": "Undescended Testes",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_undescended-testes_482351ae",
+          "guideline_title": "Undescended Testes",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "st week follow up Impalpable testis Undescended testis Palpable Open orchiopexy at 1 year by Paediatric Surgeon Palpate under GA Laparoscopic/open Orchiopexy Red Flags Signs-DSD/ torsion /syndromic Radiological, genetic and hormonal investigations Proceed with orchiopexy/orchidectomy and other procedures accordingly UNDESCENDED TESTIS MANAGEMENT FLOWCHART Surgery (orchiopexy) between 6 months- 1 year (mostly at 1 year) Palpable testis – open orchiopexy under general anaesthesia (may be done as d"
+        }
+      ],
+      "properties": {
+        "text": "st week follow up Impalpable testis Undescended testis Palpable Open orchiopexy at 1 year by Paediatric Surgeon Palpate under GA Laparoscopic/open Orchiopexy Red Flags Signs-DSD/ torsion /syndromic Radiological, genetic and hormonal investigations Proceed with orchiopexy/orchidectomy and other procedures accordingly UNDESCENDED TESTIS MANAGEMENT FLOWCHART Surgery (orchiopexy) between 6 months- 1 year (mostly at 1 year) Palpable testis – open orchiopexy under general anaesthesia (may be done as day care procedure) Still Impalpable Impalpable: Diagnostic laparoscopy: Absent testis- no intervention; Atrophic testis: orchidectomy; if vas and vessels going into the deep inguinal ring: inguinal exploration; intra- abdominal tests: single or two stage orchidopexy. Inguinal exploration if access to laparoscopy is not available UDT: Undescended testes DSD: Disorders of sexual differentiation FU:",
+        "status": "extracted"
+      }
+    },
+    {
+      "id": "clinicalchunk:36e13d92ea2e7263eecf2a6f",
+      "label": "ClinicalChunk",
+      "name": "Follow up GA: General anaesthesia ABBREVIATIONS This STW has been prepared by national experts of India with feasibility considerations for various levels of healthcare system in the country. These broad guidelines are advisory, and are based on expert opinions and available scientific evidence. There may be variations in the management of an individual patient based on his/her specific condition, as decided by the treating physician. There will be no indemnity for direct or indirect consequences. Kindly visit the website of DHR for more information: (stw.icmr.org.in) for more information. ©Department of Health Research, Ministry of Health & Family Welfare, Government of India. KEEP A HIGH THRESHOLD FOR INVASIVE PROCEDURES WHAT TO SEE? • Testis palpable anywhere along normal line of descent: • Superficial inguinal ring, Inguinal canal, Deep inguinal ring • Testis palpable outside the norma",
+      "document_id": "ICMR_STW_undescended-testes_482351ae",
+      "guideline_title": "Undescended Testes",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_undescended-testes_482351ae",
+          "guideline_title": "Undescended Testes",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Follow up GA: General anaesthesia ABBREVIATIONS This STW has been prepared by national experts of India with feasibility considerations for various levels of healthcare system in the country. These broad guidelines are advisory, and are based on expert opinions and available scientiﬁc evidence. There may be variations in the management of an individual patient based on his/her speciﬁc condition, as decided by the treating physician. There will be no indemnity for direct or indirect consequences."
+        }
+      ],
+      "properties": {
+        "text": "Follow up GA: General anaesthesia ABBREVIATIONS This STW has been prepared by national experts of India with feasibility considerations for various levels of healthcare system in the country. These broad guidelines are advisory, and are based on expert opinions and available scientiﬁc evidence. There may be variations in the management of an individual patient based on his/her speciﬁc condition, as decided by the treating physician. There will be no indemnity for direct or indirect consequences. Kindly visit the website of DHR for more information: (stw.icmr.org.in) for more information. ©Department of Health Research, Ministry of Health & Family Welfare, Government of India. KEEP A HIGH THRESHOLD FOR INVASIVE PROCEDURES WHAT TO SEE? • Testis palpable anywhere along normal line of descent: • Superficial inguinal ring, Inguinal canal, Deep inguinal ring • Testis palpable outside the norma",
+        "status": "extracted"
+      }
+    },
+    {
+      "id": "clinicalchunk:de48bcca7d28b39f60d4f684",
+      "label": "ClinicalChunk",
+      "name": "l line of descent: • Pubic tubercle, Perineum, Thigh, Opposite scrotum, Penis • Testis not palpable (impalpable undescended testis) • Associated anomalies: hernia, hydrocele, hypospadias, ambiguous genitalia, poorly developed ipsilateral scrotum, contralateral testicular hypertrophy • Rule out retractile testis (which does not require surgery): If testis manoeuvrable into the scrotum and stays there by itself. Needs regular follow up to confirm continuing descended position of testis RED FLAGS REQUIRING SPECIAL MANAGEMENT Possibility of Disorders of Sexual Differentiation (DSD) to be considered if: • Bilateral undescended testis with hypospadias • Unilateral undescended testis with severe hypospadias Undescended testis with torsion – red painful lump in the undescended testis Undescended testis with large inguinal hernia TERTIARY CARE HOSPITAL PHC/ DISTRICT HOSPITAL July/ 2022 Department",
+      "document_id": "ICMR_STW_undescended-testes_482351ae",
+      "guideline_title": "Undescended Testes",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_undescended-testes_482351ae",
+          "guideline_title": "Undescended Testes",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "l line of descent: • Pubic tubercle, Perineum, Thigh, Opposite scrotum, Penis • Testis not palpable (impalpable undescended testis) • Associated anomalies: hernia, hydrocele, hypospadias, ambiguous genitalia, poorly developed ipsilateral scrotum, contralateral testicular hypertrophy • Rule out retractile testis (which does not require surgery): If testis manoeuvrable into the scrotum and stays there by itself. Needs regular follow up to confirm continuing descended position of testis RED FLAGS R"
+        }
+      ],
+      "properties": {
+        "text": "l line of descent: • Pubic tubercle, Perineum, Thigh, Opposite scrotum, Penis • Testis not palpable (impalpable undescended testis) • Associated anomalies: hernia, hydrocele, hypospadias, ambiguous genitalia, poorly developed ipsilateral scrotum, contralateral testicular hypertrophy • Rule out retractile testis (which does not require surgery): If testis manoeuvrable into the scrotum and stays there by itself. Needs regular follow up to confirm continuing descended position of testis RED FLAGS REQUIRING SPECIAL MANAGEMENT Possibility of Disorders of Sexual Differentiation (DSD) to be considered if: • Bilateral undescended testis with hypospadias • Unilateral undescended testis with severe hypospadias Undescended testis with torsion – red painful lump in the undescended testis Undescended testis with large inguinal hernia TERTIARY CARE HOSPITAL PHC/ DISTRICT HOSPITAL July/ 2022 Department",
+        "status": "extracted"
+      }
+    },
+    {
+      "id": "clinicalchunk:7a4f5e4f373fbe54aaddd949",
+      "label": "ClinicalChunk",
+      "name": "of Health Research Ministry of Health and Family Welfare, Government of India",
+      "document_id": "ICMR_STW_undescended-testes_482351ae",
+      "guideline_title": "Undescended Testes",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_undescended-testes_482351ae",
+          "guideline_title": "Undescended Testes",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "of Health Research Ministry of Health and Family Welfare, Government of India"
+        }
+      ],
+      "properties": {
+        "text": "of Health Research Ministry of Health and Family Welfare, Government of India",
+        "status": "extracted"
+      }
+    },
+    {
+      "id": "icd10code:q53-9",
+      "label": "ICD10Code",
+      "name": "Q53.9",
+      "document_id": "ICMR_STW_undescended-testes_482351ae",
+      "guideline_title": "Undescended Testes",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_undescended-testes_482351ae",
+          "guideline_title": "Undescended Testes",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "ICD-10-Q53.9"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "diagnostictest:no-investigation",
+      "label": "DiagnosticTest",
+      "name": "No investigation",
+      "document_id": "ICMR_STW_undescended-testes_482351ae",
+      "guideline_title": "Undescended Testes",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_undescended-testes_482351ae",
+          "guideline_title": "Undescended Testes",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "• No investigation"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "diagnostictest:routine-blood",
+      "label": "DiagnosticTest",
+      "name": "Routine blood",
+      "document_id": "ICMR_STW_undescended-testes_482351ae",
+      "guideline_title": "Undescended Testes",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_undescended-testes_482351ae",
+          "guideline_title": "Undescended Testes",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "• Routine blood"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "diagnostictest:hormonal-test-hcg",
+      "label": "DiagnosticTest",
+      "name": "Hormonal test (HCG",
+      "document_id": "ICMR_STW_undescended-testes_482351ae",
+      "guideline_title": "Undescended Testes",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_undescended-testes_482351ae",
+          "guideline_title": "Undescended Testes",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "• Hormonal test (HCG"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "diagnostictest:magnetic-resonance-imaging",
+      "label": "DiagnosticTest",
+      "name": "magnetic resonance imaging",
+      "document_id": "ICMR_STW_undescended-testes_482351ae",
+      "guideline_title": "Undescended Testes",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_undescended-testes_482351ae",
+          "guideline_title": "Undescended Testes",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "MRI scan in cases"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "diagnostictest:mri-scan-in-cases",
+      "label": "DiagnosticTest",
+      "name": "MRI scan in cases",
+      "document_id": "ICMR_STW_undescended-testes_482351ae",
+      "guideline_title": "Undescended Testes",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_undescended-testes_482351ae",
+          "guideline_title": "Undescended Testes",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "• MRI scan in cases"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "diagnostictest:diagnostic",
+      "label": "DiagnosticTest",
+      "name": "Diagnostic",
+      "document_id": "ICMR_STW_undescended-testes_482351ae",
+      "guideline_title": "Undescended Testes",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_undescended-testes_482351ae",
+          "guideline_title": "Undescended Testes",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "• Diagnostic"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "clinicalfinding:oedema",
+      "label": "ClinicalFinding",
+      "name": "oedema",
+      "document_id": "ICMR_STW_undescended-testes_482351ae",
+      "guideline_title": "Undescended Testes",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_undescended-testes_482351ae",
+          "guideline_title": "Undescended Testes",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "1st week- local edema/"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "redflag:basic-lab-investigations-for",
+      "label": "RedFlag",
+      "name": "Basic lab investigations for",
+      "document_id": "ICMR_STW_undescended-testes_482351ae",
+      "guideline_title": "Undescended Testes",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_undescended-testes_482351ae",
+          "guideline_title": "Undescended Testes",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "• Basic lab investigations for"
+        },
+        {
+          "document_id": "ICMR_STW_undescended-testes_482351ae",
+          "guideline_title": "Undescended Testes",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Basic lab investigations for"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "redflag:refer-to-centre-with-paediatric",
+      "label": "RedFlag",
+      "name": "Refer to centre with paediatric",
+      "document_id": "ICMR_STW_undescended-testes_482351ae",
+      "guideline_title": "Undescended Testes",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_undescended-testes_482351ae",
+          "guideline_title": "Undescended Testes",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "• Refer to centre with paediatric"
+        },
+        {
+          "document_id": "ICMR_STW_undescended-testes_482351ae",
+          "guideline_title": "Undescended Testes",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Refer to centre with paediatric"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "redflag:assess-for-special-situations-if",
+      "label": "RedFlag",
+      "name": "Assess for special situations – if",
+      "document_id": "ICMR_STW_undescended-testes_482351ae",
+      "guideline_title": "Undescended Testes",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_undescended-testes_482351ae",
+          "guideline_title": "Undescended Testes",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "• Assess for special situations – if"
+        },
+        {
+          "document_id": "ICMR_STW_undescended-testes_482351ae",
+          "guideline_title": "Undescended Testes",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Assess for special situations – if"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "redflag:after-surgery-follow-up-at-1",
+      "label": "RedFlag",
+      "name": "After surgery follow –up at 1",
+      "document_id": "ICMR_STW_undescended-testes_482351ae",
+      "guideline_title": "Undescended Testes",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_undescended-testes_482351ae",
+          "guideline_title": "Undescended Testes",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "• After surgery follow –up  at 1"
+        },
+        {
+          "document_id": "ICMR_STW_undescended-testes_482351ae",
+          "guideline_title": "Undescended Testes",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "After surgery follow –up at 1"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "redflag:diagnose-or-confirm",
+      "label": "RedFlag",
+      "name": "Diagnose or confirm",
+      "document_id": "ICMR_STW_undescended-testes_482351ae",
+      "guideline_title": "Undescended Testes",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_undescended-testes_482351ae",
+          "guideline_title": "Undescended Testes",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "• Diagnose or confirm"
+        },
+        {
+          "document_id": "ICMR_STW_undescended-testes_482351ae",
+          "guideline_title": "Undescended Testes",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Diagnose or confirm"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "redflag:carry-out-open",
+      "label": "RedFlag",
+      "name": "Carry out open",
+      "document_id": "ICMR_STW_undescended-testes_482351ae",
+      "guideline_title": "Undescended Testes",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_undescended-testes_482351ae",
+          "guideline_title": "Undescended Testes",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "• Carry out open"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "redflag:identify-red-flag",
+      "label": "RedFlag",
+      "name": "Identify red flag",
+      "document_id": "ICMR_STW_undescended-testes_482351ae",
+      "guideline_title": "Undescended Testes",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_undescended-testes_482351ae",
+          "guideline_title": "Undescended Testes",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "• Identify red flag"
+        },
+        {
+          "document_id": "ICMR_STW_undescended-testes_482351ae",
+          "guideline_title": "Undescended Testes",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Identify red flag"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "redflag:follow-up-immediate",
+      "label": "RedFlag",
+      "name": "Follow-up- immediate",
+      "document_id": "ICMR_STW_undescended-testes_482351ae",
+      "guideline_title": "Undescended Testes",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_undescended-testes_482351ae",
+          "guideline_title": "Undescended Testes",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "• Follow-up- immediate"
+        },
+        {
+          "document_id": "ICMR_STW_undescended-testes_482351ae",
+          "guideline_title": "Undescended Testes",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Follow-up- immediate"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "redflag:bilateral",
+      "label": "RedFlag",
+      "name": "Bilateral",
+      "document_id": "ICMR_STW_undescended-testes_482351ae",
+      "guideline_title": "Undescended Testes",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_undescended-testes_482351ae",
+          "guideline_title": "Undescended Testes",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "• Bilateral"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "redflag:unilateral",
+      "label": "RedFlag",
+      "name": "Unilateral",
+      "document_id": "ICMR_STW_undescended-testes_482351ae",
+      "guideline_title": "Undescended Testes",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_undescended-testes_482351ae",
+          "guideline_title": "Undescended Testes",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "• Unilateral"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "redflag:anaesthesia-fitness",
+      "label": "RedFlag",
+      "name": "anaesthesia fitness",
+      "document_id": "ICMR_STW_undescended-testes_482351ae",
+      "guideline_title": "Undescended Testes",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_undescended-testes_482351ae",
+          "guideline_title": "Undescended Testes",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "anaesthesia fitness"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "redflag:surgeon-and-paediatric",
+      "label": "RedFlag",
+      "name": "surgeon and paediatric",
+      "document_id": "ICMR_STW_undescended-testes_482351ae",
+      "guideline_title": "Undescended Testes",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_undescended-testes_482351ae",
+          "guideline_title": "Undescended Testes",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "surgeon and paediatric"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "redflag:anaesthesia-facilities-for-surgery",
+      "label": "RedFlag",
+      "name": "anaesthesia facilities for surgery",
+      "document_id": "ICMR_STW_undescended-testes_482351ae",
+      "guideline_title": "Undescended Testes",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_undescended-testes_482351ae",
+          "guideline_title": "Undescended Testes",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "anaesthesia facilities for surgery"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "redflag:between-6m-1-yr",
+      "label": "RedFlag",
+      "name": "between 6m-1 yr",
+      "document_id": "ICMR_STW_undescended-testes_482351ae",
+      "guideline_title": "Undescended Testes",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_undescended-testes_482351ae",
+          "guideline_title": "Undescended Testes",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "between 6m-1 yr"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "redflag:present-refer-immediately-to",
+      "label": "RedFlag",
+      "name": "present , refer immediately to",
+      "document_id": "ICMR_STW_undescended-testes_482351ae",
+      "guideline_title": "Undescended Testes",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_undescended-testes_482351ae",
+          "guideline_title": "Undescended Testes",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "present , refer immediately to"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "redflag:centre-with-paediatric-surgeon",
+      "label": "RedFlag",
+      "name": "centre with paediatric surgeon",
+      "document_id": "ICMR_STW_undescended-testes_482351ae",
+      "guideline_title": "Undescended Testes",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_undescended-testes_482351ae",
+          "guideline_title": "Undescended Testes",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "centre with paediatric surgeon"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "redflag:month-3-month-1-year-and",
+      "label": "RedFlag",
+      "name": "month, 3 month, 1 year and",
+      "document_id": "ICMR_STW_undescended-testes_482351ae",
+      "guideline_title": "Undescended Testes",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_undescended-testes_482351ae",
+          "guideline_title": "Undescended Testes",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "month, 3 month, 1 year and"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "redflag:annually-till-puberty",
+      "label": "RedFlag",
+      "name": "annually till puberty",
+      "document_id": "ICMR_STW_undescended-testes_482351ae",
+      "guideline_title": "Undescended Testes",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_undescended-testes_482351ae",
+          "guideline_title": "Undescended Testes",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "annually till puberty"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "redflag:diagnosis-if-referred",
+      "label": "RedFlag",
+      "name": "diagnosis (if referred)",
+      "document_id": "ICMR_STW_undescended-testes_482351ae",
+      "guideline_title": "Undescended Testes",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_undescended-testes_482351ae",
+          "guideline_title": "Undescended Testes",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "diagnosis (if referred)"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "redflag:orchiopexy-for-palpable",
+      "label": "RedFlag",
+      "name": "orchiopexy for palpable",
+      "document_id": "ICMR_STW_undescended-testes_482351ae",
+      "guideline_title": "Undescended Testes",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_undescended-testes_482351ae",
+          "guideline_title": "Undescended Testes",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "orchiopexy for palpable"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "redflag:testis-and-laparoscopic",
+      "label": "RedFlag",
+      "name": "testis and laparoscopic",
+      "document_id": "ICMR_STW_undescended-testes_482351ae",
+      "guideline_title": "Undescended Testes",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_undescended-testes_482351ae",
+          "guideline_title": "Undescended Testes",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "testis and laparoscopic"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "redflag:exploration-for",
+      "label": "RedFlag",
+      "name": "exploration for",
+      "document_id": "ICMR_STW_undescended-testes_482351ae",
+      "guideline_title": "Undescended Testes",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_undescended-testes_482351ae",
+          "guideline_title": "Undescended Testes",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "exploration for"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "redflag:impalpable-testis-under",
+      "label": "RedFlag",
+      "name": "impalpable testis under",
+      "document_id": "ICMR_STW_undescended-testes_482351ae",
+      "guideline_title": "Undescended Testes",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_undescended-testes_482351ae",
+          "guideline_title": "Undescended Testes",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "impalpable testis under"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "redflag:general-anaesthesia-at",
+      "label": "RedFlag",
+      "name": "general anaesthesia at",
+      "document_id": "ICMR_STW_undescended-testes_482351ae",
+      "guideline_title": "Undescended Testes",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_undescended-testes_482351ae",
+          "guideline_title": "Undescended Testes",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "general anaesthesia at"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "redflag:appropriate-age",
+      "label": "RedFlag",
+      "name": "appropriate age",
+      "document_id": "ICMR_STW_undescended-testes_482351ae",
+      "guideline_title": "Undescended Testes",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_undescended-testes_482351ae",
+          "guideline_title": "Undescended Testes",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "appropriate age"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "redflag:investigate-counsel-and",
+      "label": "RedFlag",
+      "name": "investigate, counsel and",
+      "document_id": "ICMR_STW_undescended-testes_482351ae",
+      "guideline_title": "Undescended Testes",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_undescended-testes_482351ae",
+          "guideline_title": "Undescended Testes",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "investigate, counsel and"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "redflag:operate-accordingly",
+      "label": "RedFlag",
+      "name": "operate accordingly",
+      "document_id": "ICMR_STW_undescended-testes_482351ae",
+      "guideline_title": "Undescended Testes",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_undescended-testes_482351ae",
+          "guideline_title": "Undescended Testes",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "operate accordingly"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "redflag:and-first-week-follow-up",
+      "label": "RedFlag",
+      "name": "and first week follow up",
+      "document_id": "ICMR_STW_undescended-testes_482351ae",
+      "guideline_title": "Undescended Testes",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_undescended-testes_482351ae",
+          "guideline_title": "Undescended Testes",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "and first week follow up"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "redflag:impalpable-testis",
+      "label": "RedFlag",
+      "name": "Impalpable testis",
+      "document_id": "ICMR_STW_undescended-testes_482351ae",
+      "guideline_title": "Undescended Testes",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_undescended-testes_482351ae",
+          "guideline_title": "Undescended Testes",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Impalpable testis"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "redflag:undescended-testis",
+      "label": "RedFlag",
+      "name": "Undescended testis",
+      "document_id": "ICMR_STW_undescended-testes_482351ae",
+      "guideline_title": "Undescended Testes",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_undescended-testes_482351ae",
+          "guideline_title": "Undescended Testes",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Undescended testis"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "redflag:open-orchiopexy-at-1-year-by",
+      "label": "RedFlag",
+      "name": "Open orchiopexy at 1 year by",
+      "document_id": "ICMR_STW_undescended-testes_482351ae",
+      "guideline_title": "Undescended Testes",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_undescended-testes_482351ae",
+          "guideline_title": "Undescended Testes",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Open orchiopexy at 1 year by"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "redflag:paediatric-surgeon",
+      "label": "RedFlag",
+      "name": "Paediatric Surgeon",
+      "document_id": "ICMR_STW_undescended-testes_482351ae",
+      "guideline_title": "Undescended Testes",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_undescended-testes_482351ae",
+          "guideline_title": "Undescended Testes",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Paediatric Surgeon"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "redflag:palpate-under-ga",
+      "label": "RedFlag",
+      "name": "Palpate under GA",
+      "document_id": "ICMR_STW_undescended-testes_482351ae",
+      "guideline_title": "Undescended Testes",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_undescended-testes_482351ae",
+          "guideline_title": "Undescended Testes",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Palpate under GA"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "redflag:laparoscopic-open",
+      "label": "RedFlag",
+      "name": "Laparoscopic/open",
+      "document_id": "ICMR_STW_undescended-testes_482351ae",
+      "guideline_title": "Undescended Testes",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_undescended-testes_482351ae",
+          "guideline_title": "Undescended Testes",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Laparoscopic/open"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "redflag:torsion-syndromic",
+      "label": "RedFlag",
+      "name": "torsion /syndromic",
+      "document_id": "ICMR_STW_undescended-testes_482351ae",
+      "guideline_title": "Undescended Testes",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_undescended-testes_482351ae",
+          "guideline_title": "Undescended Testes",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "torsion /syndromic"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "redflag:radiological-genetic-and",
+      "label": "RedFlag",
+      "name": "Radiological, genetic and",
+      "document_id": "ICMR_STW_undescended-testes_482351ae",
+      "guideline_title": "Undescended Testes",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_undescended-testes_482351ae",
+          "guideline_title": "Undescended Testes",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Radiological, genetic and"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "redflag:hormonal-investigations",
+      "label": "RedFlag",
+      "name": "hormonal investigations",
+      "document_id": "ICMR_STW_undescended-testes_482351ae",
+      "guideline_title": "Undescended Testes",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_undescended-testes_482351ae",
+          "guideline_title": "Undescended Testes",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "hormonal investigations"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "redflag:orchiopexy-orchidectomy-and",
+      "label": "RedFlag",
+      "name": "orchiopexy/orchidectomy and",
+      "document_id": "ICMR_STW_undescended-testes_482351ae",
+      "guideline_title": "Undescended Testes",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_undescended-testes_482351ae",
+          "guideline_title": "Undescended Testes",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "orchiopexy/orchidectomy and"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "redflag:other-procedures-accordingly",
+      "label": "RedFlag",
+      "name": "other procedures accordingly",
+      "document_id": "ICMR_STW_undescended-testes_482351ae",
+      "guideline_title": "Undescended Testes",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_undescended-testes_482351ae",
+          "guideline_title": "Undescended Testes",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "other procedures accordingly"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "redflag:disorders-of-sexual",
+      "label": "RedFlag",
+      "name": "Disorders of Sexual",
+      "document_id": "ICMR_STW_undescended-testes_482351ae",
+      "guideline_title": "Undescended Testes",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_undescended-testes_482351ae",
+          "guideline_title": "Undescended Testes",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Disorders of Sexual"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "redflag:differentiation",
+      "label": "RedFlag",
+      "name": "Differentiation",
+      "document_id": "ICMR_STW_undescended-testes_482351ae",
+      "guideline_title": "Undescended Testes",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_undescended-testes_482351ae",
+          "guideline_title": "Undescended Testes",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Differentiation"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "redflag:testis-with-severe",
+      "label": "RedFlag",
+      "name": "testis with severe",
+      "document_id": "ICMR_STW_undescended-testes_482351ae",
+      "guideline_title": "Undescended Testes",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_undescended-testes_482351ae",
+          "guideline_title": "Undescended Testes",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "testis with severe"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "redflag:painful-lump-in",
+      "label": "RedFlag",
+      "name": "painful lump in",
+      "document_id": "ICMR_STW_undescended-testes_482351ae",
+      "guideline_title": "Undescended Testes",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_undescended-testes_482351ae",
+          "guideline_title": "Undescended Testes",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "painful lump in"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "redflag:testis-with-large",
+      "label": "RedFlag",
+      "name": "testis with large",
+      "document_id": "ICMR_STW_undescended-testes_482351ae",
+      "guideline_title": "Undescended Testes",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_undescended-testes_482351ae",
+          "guideline_title": "Undescended Testes",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "testis with large"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "redflag:inguinal-hernia",
+      "label": "RedFlag",
+      "name": "inguinal hernia",
+      "document_id": "ICMR_STW_undescended-testes_482351ae",
+      "guideline_title": "Undescended Testes",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_undescended-testes_482351ae",
+          "guideline_title": "Undescended Testes",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "inguinal hernia"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "referralcriteria:refer-to-centre-with-paediatric",
+      "label": "ReferralCriteria",
+      "name": "Refer to centre with paediatric",
+      "document_id": "ICMR_STW_undescended-testes_482351ae",
+      "guideline_title": "Undescended Testes",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_undescended-testes_482351ae",
+          "guideline_title": "Undescended Testes",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Refer to centre with paediatric"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "referralcriteria:present-refer-immediately-to",
+      "label": "ReferralCriteria",
+      "name": "present , refer immediately to",
+      "document_id": "ICMR_STW_undescended-testes_482351ae",
+      "guideline_title": "Undescended Testes",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_STW_undescended-testes_482351ae",
+          "guideline_title": "Undescended Testes",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "present , refer immediately to"
+        }
+      ],
+      "properties": {}
+    }
+  ],
+  "relationships": [
+    {
+      "id": "272a902db742c146b39c9766c34349e04532152cb353ce2f1cbafe36bfec7433",
+      "type": "PUBLISHED_BY",
+      "source_id": "guideline:undescended-testes",
+      "source_label": "Guideline",
+      "target_id": "organization:department-of-health-research",
+      "target_label": "Organization",
+      "document_id": "ICMR_STW_undescended-testes_482351ae",
+      "guideline_title": "Undescended Testes",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_undescended-testes_482351ae",
+        "guideline_title": "Undescended Testes",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "©Department of Health Research, Ministry of Health & Family Welfare, Government of India."
+      },
+      "source_text": "©Department of Health Research, Ministry of Health & Family Welfare, Government of India."
+    },
+    {
+      "id": "c6ccb121bad9d9bced5d4bee05c5129cdc4cbfc4b3fc46ae885ca66494d2f103",
+      "type": "PART_OF_GUIDELINE",
+      "source_id": "workflow:undescended-testis-cryptorchidism",
+      "source_label": "Workflow",
+      "target_id": "guideline:undescended-testes",
+      "target_label": "Guideline",
+      "document_id": "ICMR_STW_undescended-testes_482351ae",
+      "guideline_title": "Undescended Testes",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_undescended-testes_482351ae",
+        "guideline_title": "Undescended Testes",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "UNDESCENDED TESTIS (CRYPTORCHIDISM)"
+      },
+      "source_text": "UNDESCENDED TESTIS (CRYPTORCHIDISM)"
+    },
+    {
+      "id": "e4115e6b72dd9a5fa0e755ef15528bbaad290001ea9ca6b09a42c56237d918df",
+      "type": "MENTIONS",
+      "source_id": "workflow:undescended-testis-cryptorchidism",
+      "source_label": "Workflow",
+      "target_id": "disease:undescended-testis-cryptorchidism",
+      "target_label": "Disease",
+      "document_id": "ICMR_STW_undescended-testes_482351ae",
+      "guideline_title": "Undescended Testes",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_undescended-testes_482351ae",
+        "guideline_title": "Undescended Testes",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "UNDESCENDED TESTIS (CRYPTORCHIDISM)"
+      },
+      "source_text": "UNDESCENDED TESTIS (CRYPTORCHIDISM)"
+    },
+    {
+      "id": "8fd43364eb3f617c8503ceab3f62676b1202de4219002b461807761874be4591",
+      "type": "HAS_SECTION",
+      "source_id": "workflow:undescended-testis-cryptorchidism",
+      "source_label": "Workflow",
+      "target_id": "section:undescended-testis-cryptorchidism-management",
+      "target_label": "Section",
+      "document_id": "ICMR_STW_undescended-testes_482351ae",
+      "guideline_title": "Undescended Testes",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_undescended-testes_482351ae",
+        "guideline_title": "Undescended Testes",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "MANAGEMENT"
+      },
+      "source_text": "MANAGEMENT"
+    },
+    {
+      "id": "b962a617e045b42a9801d4b38ab22730b88ff3523642647f02ea26dff50f2ae3",
+      "type": "HAS_SECTION",
+      "source_id": "workflow:undescended-testis-cryptorchidism",
+      "source_label": "Workflow",
+      "target_id": "section:undescended-testis-cryptorchidism-investigations",
+      "target_label": "Section",
+      "document_id": "ICMR_STW_undescended-testes_482351ae",
+      "guideline_title": "Undescended Testes",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_undescended-testes_482351ae",
+        "guideline_title": "Undescended Testes",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "INVESTIGATIONS"
+      },
+      "source_text": "INVESTIGATIONS"
+    },
+    {
+      "id": "13aed3770c7c95c6cc532641dbeb893abc5b676c245e8facf65807c202ddd5e4",
+      "type": "HAS_SECTION",
+      "source_id": "workflow:undescended-testis-cryptorchidism",
+      "source_label": "Workflow",
+      "target_id": "section:undescended-testis-cryptorchidism-follow-up",
+      "target_label": "Section",
+      "document_id": "ICMR_STW_undescended-testes_482351ae",
+      "guideline_title": "Undescended Testes",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_undescended-testes_482351ae",
+        "guideline_title": "Undescended Testes",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "FOLLOW UP"
+      },
+      "source_text": "FOLLOW UP"
+    },
+    {
+      "id": "0942a5ddf707ab3bdd629c53d93f39f6059c31e981decab76a68db969a4fdd00",
+      "type": "HAS_SECTION",
+      "source_id": "workflow:undescended-testis-cryptorchidism",
+      "source_label": "Workflow",
+      "target_id": "section:undescended-testis-cryptorchidism-red-flags",
+      "target_label": "Section",
+      "document_id": "ICMR_STW_undescended-testes_482351ae",
+      "guideline_title": "Undescended Testes",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_undescended-testes_482351ae",
+        "guideline_title": "Undescended Testes",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "red flags"
+      },
+      "source_text": "red flags"
+    },
+    {
+      "id": "bf659f848170642ba65a881a80f33bfe598b329f8f257d71c595a9a037b69881",
+      "type": "HAS_SECTION",
+      "source_id": "workflow:undescended-testis-cryptorchidism",
+      "source_label": "Workflow",
+      "target_id": "section:undescended-testis-cryptorchidism-red-flags",
+      "target_label": "Section",
+      "document_id": "ICMR_STW_undescended-testes_482351ae",
+      "guideline_title": "Undescended Testes",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_undescended-testes_482351ae",
+        "guideline_title": "Undescended Testes",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Red Flags Signs-DSD/"
+      },
+      "source_text": "Red Flags Signs-DSD/"
+    },
+    {
+      "id": "1a07c26cf68e8984a1352081347a780790b14a6af6cac8a121104b68dc931d97",
+      "type": "HAS_SECTION",
+      "source_id": "workflow:undescended-testis-cryptorchidism",
+      "source_label": "Workflow",
+      "target_id": "section:undescended-testis-cryptorchidism-red-flags",
+      "target_label": "Section",
+      "document_id": "ICMR_STW_undescended-testes_482351ae",
+      "guideline_title": "Undescended Testes",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_undescended-testes_482351ae",
+        "guideline_title": "Undescended Testes",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "RED FLAGS REQUIRING SPECIAL MANAGEMENT"
+      },
+      "source_text": "RED FLAGS REQUIRING SPECIAL MANAGEMENT"
+    },
+    {
+      "id": "adbe8f0edf98f7716676005649777bbef8dd135918779b92703a592adb05fd23",
+      "type": "HAS_CHUNK",
+      "source_id": "workflow:undescended-testis-cryptorchidism",
+      "source_label": "Workflow",
+      "target_id": "clinicalchunk:b5993f9b24d37df5780c6e10",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_undescended-testes_482351ae",
+      "guideline_title": "Undescended Testes",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_undescended-testes_482351ae",
+        "guideline_title": "Undescended Testes",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Standard Treatment Workﬂow (STW) UNDESCENDED TESTIS (CRYPTORCHIDISM) ICD-10-Q53.9 WHAT IS CRYPTORCHIDISM? • Absence of one or both testis in the scrotum • Cryptorchidism can be: • True undescended testis arrested along normal line of descent • Ectopic Testis: arrested outside line of normal descent MANAGEMENT WHAT TO ASK? Testis are absent in scrotum since birth or present initially and later disappeared Any history of torsion- redness/ pain or bulge in the inguinal region/ lower abdomen INVESTI"
+      },
+      "source_text": "Standard Treatment Workﬂow (STW) UNDESCENDED TESTIS (CRYPTORCHIDISM) ICD-10-Q53.9 WHAT IS CRYPTORCHIDISM? • Absence of one or both testis in the scrotum • Cryptorchidism can be: • True undescended testis arrested along normal line of descent • Ectopic Testis: arrested outside line of normal descent MANAGEMENT WHAT TO ASK? Testis are absent in scrotum since birth or present initially and later disappeared Any history of torsion- redness/ pain or bulge in the inguinal region/ lower abdomen INVESTI"
+    },
+    {
+      "id": "82b42b6912958b02174bfb9aa8bce2cfff9855dc33e239aaaed8cfc3cbf345a8",
+      "type": "HAS_CHUNK",
+      "source_id": "section:undescended-testis-cryptorchidism-management",
+      "source_label": "Section",
+      "target_id": "clinicalchunk:b5993f9b24d37df5780c6e10",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_undescended-testes_482351ae",
+      "guideline_title": "Undescended Testes",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_undescended-testes_482351ae",
+        "guideline_title": "Undescended Testes",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Standard Treatment Workﬂow (STW) UNDESCENDED TESTIS (CRYPTORCHIDISM) ICD-10-Q53.9 WHAT IS CRYPTORCHIDISM? • Absence of one or both testis in the scrotum • Cryptorchidism can be: • True undescended testis arrested along normal line of descent • Ectopic Testis: arrested outside line of normal descent MANAGEMENT WHAT TO ASK? Testis are absent in scrotum since birth or present initially and later disappeared Any history of torsion- redness/ pain or bulge in the inguinal region/ lower abdomen INVESTI"
+      },
+      "source_text": "Standard Treatment Workﬂow (STW) UNDESCENDED TESTIS (CRYPTORCHIDISM) ICD-10-Q53.9 WHAT IS CRYPTORCHIDISM? • Absence of one or both testis in the scrotum • Cryptorchidism can be: • True undescended testis arrested along normal line of descent • Ectopic Testis: arrested outside line of normal descent MANAGEMENT WHAT TO ASK? Testis are absent in scrotum since birth or present initially and later disappeared Any history of torsion- redness/ pain or bulge in the inguinal region/ lower abdomen INVESTI"
+    },
+    {
+      "id": "acc1350f382e5a85154021bfcedef980e1ff4dd8d0014674decabcf2e642a42e",
+      "type": "HAS_CHUNK",
+      "source_id": "section:undescended-testis-cryptorchidism-investigations",
+      "source_label": "Section",
+      "target_id": "clinicalchunk:b5993f9b24d37df5780c6e10",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_undescended-testes_482351ae",
+      "guideline_title": "Undescended Testes",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_undescended-testes_482351ae",
+        "guideline_title": "Undescended Testes",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Standard Treatment Workﬂow (STW) UNDESCENDED TESTIS (CRYPTORCHIDISM) ICD-10-Q53.9 WHAT IS CRYPTORCHIDISM? • Absence of one or both testis in the scrotum • Cryptorchidism can be: • True undescended testis arrested along normal line of descent • Ectopic Testis: arrested outside line of normal descent MANAGEMENT WHAT TO ASK? Testis are absent in scrotum since birth or present initially and later disappeared Any history of torsion- redness/ pain or bulge in the inguinal region/ lower abdomen INVESTI"
+      },
+      "source_text": "Standard Treatment Workﬂow (STW) UNDESCENDED TESTIS (CRYPTORCHIDISM) ICD-10-Q53.9 WHAT IS CRYPTORCHIDISM? • Absence of one or both testis in the scrotum • Cryptorchidism can be: • True undescended testis arrested along normal line of descent • Ectopic Testis: arrested outside line of normal descent MANAGEMENT WHAT TO ASK? Testis are absent in scrotum since birth or present initially and later disappeared Any history of torsion- redness/ pain or bulge in the inguinal region/ lower abdomen INVESTI"
+    },
+    {
+      "id": "cd41b1771f1d66dd7b54233726401011e471559428f4b4abcb6719f4fe038587",
+      "type": "HAS_CHUNK",
+      "source_id": "section:undescended-testis-cryptorchidism-investigations",
+      "source_label": "Section",
+      "target_id": "clinicalchunk:633b78876fba04c0b3107a64",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_undescended-testes_482351ae",
+      "guideline_title": "Undescended Testes",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_undescended-testes_482351ae",
+        "guideline_title": "Undescended Testes",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "ure) SPECIAL SITUATIONS • DSD: hormonal assay, USG, genitogram, karyotyping • Syndromic child: genetic assessment, karyotyping, hormonal assays • Undescended testis with torsion: USG Doppler Guiding Principle: Diagnosis made at birth and reconfirmed at 3 and 6 months. Further management if descent has not occurred. SPECIAL SITUATIONS DSD- needs complete evaluation and treatment planning based on genotype, phenotype and psychological counselling Undescended testis with torsion – needs immediate e"
+      },
+      "source_text": "ure) SPECIAL SITUATIONS • DSD: hormonal assay, USG, genitogram, karyotyping • Syndromic child: genetic assessment, karyotyping, hormonal assays • Undescended testis with torsion: USG Doppler Guiding Principle: Diagnosis made at birth and reconfirmed at 3 and 6 months. Further management if descent has not occurred. SPECIAL SITUATIONS DSD- needs complete evaluation and treatment planning based on genotype, phenotype and psychological counselling Undescended testis with torsion – needs immediate e"
+    },
+    {
+      "id": "6a9cbc5018c711f22c39c7e4eb00d0719164acbd6d1813ba50dd8bf708600fae",
+      "type": "HAS_CHUNK",
+      "source_id": "section:undescended-testis-cryptorchidism-follow-up",
+      "source_label": "Section",
+      "target_id": "clinicalchunk:633b78876fba04c0b3107a64",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_undescended-testes_482351ae",
+      "guideline_title": "Undescended Testes",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_undescended-testes_482351ae",
+        "guideline_title": "Undescended Testes",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "ure) SPECIAL SITUATIONS • DSD: hormonal assay, USG, genitogram, karyotyping • Syndromic child: genetic assessment, karyotyping, hormonal assays • Undescended testis with torsion: USG Doppler Guiding Principle: Diagnosis made at birth and reconfirmed at 3 and 6 months. Further management if descent has not occurred. SPECIAL SITUATIONS DSD- needs complete evaluation and treatment planning based on genotype, phenotype and psychological counselling Undescended testis with torsion – needs immediate e"
+      },
+      "source_text": "ure) SPECIAL SITUATIONS • DSD: hormonal assay, USG, genitogram, karyotyping • Syndromic child: genetic assessment, karyotyping, hormonal assays • Undescended testis with torsion: USG Doppler Guiding Principle: Diagnosis made at birth and reconfirmed at 3 and 6 months. Further management if descent has not occurred. SPECIAL SITUATIONS DSD- needs complete evaluation and treatment planning based on genotype, phenotype and psychological counselling Undescended testis with torsion – needs immediate e"
+    },
+    {
+      "id": "a0eab07063854d5734afdbf26a892652cbfed0574bbd11304297d12a8485e142",
+      "type": "HAS_CHUNK",
+      "source_id": "section:undescended-testis-cryptorchidism-follow-up",
+      "source_label": "Section",
+      "target_id": "clinicalchunk:834630b53920b1fafd8806fd",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_undescended-testes_482351ae",
+      "guideline_title": "Undescended Testes",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_undescended-testes_482351ae",
+        "guideline_title": "Undescended Testes",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "rmal size • Annual examination – ensure position and adequate growth till adulthood • Adult FU for fertility status MANAGEMENT AT • Diagnose in newborn and reconfirm at 3 and 6 months: • If uncomplicated, counsel regarding timing of surgery and red flags • Basic lab investigations for anaesthesia fitness • Refer to centre with paediatric surgeon and paediatric anaesthesia facilities for surgery between 6m-1 yr • Assess for special situations – if present , refer immediately to centre with paedia"
+      },
+      "source_text": "rmal size • Annual examination – ensure position and adequate growth till adulthood • Adult FU for fertility status MANAGEMENT AT • Diagnose in newborn and reconfirm at 3 and 6 months: • If uncomplicated, counsel regarding timing of surgery and red flags • Basic lab investigations for anaesthesia fitness • Refer to centre with paediatric surgeon and paediatric anaesthesia facilities for surgery between 6m-1 yr • Assess for special situations – if present , refer immediately to centre with paedia"
+    },
+    {
+      "id": "af43c5c98c14bbd2ae4803363ea549772f94c85d4b60083efb8287a701d0a4f5",
+      "type": "HAS_CHUNK",
+      "source_id": "section:undescended-testis-cryptorchidism-red-flags",
+      "source_label": "Section",
+      "target_id": "clinicalchunk:834630b53920b1fafd8806fd",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_undescended-testes_482351ae",
+      "guideline_title": "Undescended Testes",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_undescended-testes_482351ae",
+        "guideline_title": "Undescended Testes",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "rmal size • Annual examination – ensure position and adequate growth till adulthood • Adult FU for fertility status MANAGEMENT AT • Diagnose in newborn and reconfirm at 3 and 6 months: • If uncomplicated, counsel regarding timing of surgery and red flags • Basic lab investigations for anaesthesia fitness • Refer to centre with paediatric surgeon and paediatric anaesthesia facilities for surgery between 6m-1 yr • Assess for special situations – if present , refer immediately to centre with paedia"
+      },
+      "source_text": "rmal size • Annual examination – ensure position and adequate growth till adulthood • Adult FU for fertility status MANAGEMENT AT • Diagnose in newborn and reconfirm at 3 and 6 months: • If uncomplicated, counsel regarding timing of surgery and red flags • Basic lab investigations for anaesthesia fitness • Refer to centre with paediatric surgeon and paediatric anaesthesia facilities for surgery between 6m-1 yr • Assess for special situations – if present , refer immediately to centre with paedia"
+    },
+    {
+      "id": "d108a9e23f99a20a127ae12d63d34ed5d52e26144e09cccc143d10a50a8a2b65",
+      "type": "HAS_CHUNK",
+      "source_id": "section:undescended-testis-cryptorchidism-red-flags",
+      "source_label": "Section",
+      "target_id": "clinicalchunk:5831d4447d72a3c624a448da",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_undescended-testes_482351ae",
+      "guideline_title": "Undescended Testes",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_undescended-testes_482351ae",
+        "guideline_title": "Undescended Testes",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "st week follow up Impalpable testis Undescended testis Palpable Open orchiopexy at 1 year by Paediatric Surgeon Palpate under GA Laparoscopic/open Orchiopexy Red Flags Signs-DSD/ torsion /syndromic Radiological, genetic and hormonal investigations Proceed with orchiopexy/orchidectomy and other procedures accordingly UNDESCENDED TESTIS MANAGEMENT FLOWCHART Surgery (orchiopexy) between 6 months- 1 year (mostly at 1 year) Palpable testis – open orchiopexy under general anaesthesia (may be done as d"
+      },
+      "source_text": "st week follow up Impalpable testis Undescended testis Palpable Open orchiopexy at 1 year by Paediatric Surgeon Palpate under GA Laparoscopic/open Orchiopexy Red Flags Signs-DSD/ torsion /syndromic Radiological, genetic and hormonal investigations Proceed with orchiopexy/orchidectomy and other procedures accordingly UNDESCENDED TESTIS MANAGEMENT FLOWCHART Surgery (orchiopexy) between 6 months- 1 year (mostly at 1 year) Palpable testis – open orchiopexy under general anaesthesia (may be done as d"
+    },
+    {
+      "id": "63b58de49647473db367e7fb6599b8840aab7b37342828552d90041fb4823d80",
+      "type": "HAS_CHUNK",
+      "source_id": "section:undescended-testis-cryptorchidism-red-flags",
+      "source_label": "Section",
+      "target_id": "clinicalchunk:36e13d92ea2e7263eecf2a6f",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_undescended-testes_482351ae",
+      "guideline_title": "Undescended Testes",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_undescended-testes_482351ae",
+        "guideline_title": "Undescended Testes",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Follow up GA: General anaesthesia ABBREVIATIONS This STW has been prepared by national experts of India with feasibility considerations for various levels of healthcare system in the country. These broad guidelines are advisory, and are based on expert opinions and available scientiﬁc evidence. There may be variations in the management of an individual patient based on his/her speciﬁc condition, as decided by the treating physician. There will be no indemnity for direct or indirect consequences."
+      },
+      "source_text": "Follow up GA: General anaesthesia ABBREVIATIONS This STW has been prepared by national experts of India with feasibility considerations for various levels of healthcare system in the country. These broad guidelines are advisory, and are based on expert opinions and available scientiﬁc evidence. There may be variations in the management of an individual patient based on his/her speciﬁc condition, as decided by the treating physician. There will be no indemnity for direct or indirect consequences."
+    },
+    {
+      "id": "1a13cd2965d2891bf5f357d79ddfd56eb24d0043d1f87170dbc35b2121988825",
+      "type": "HAS_CHUNK",
+      "source_id": "section:undescended-testis-cryptorchidism-red-flags",
+      "source_label": "Section",
+      "target_id": "clinicalchunk:de48bcca7d28b39f60d4f684",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_undescended-testes_482351ae",
+      "guideline_title": "Undescended Testes",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_undescended-testes_482351ae",
+        "guideline_title": "Undescended Testes",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "l line of descent: • Pubic tubercle, Perineum, Thigh, Opposite scrotum, Penis • Testis not palpable (impalpable undescended testis) • Associated anomalies: hernia, hydrocele, hypospadias, ambiguous genitalia, poorly developed ipsilateral scrotum, contralateral testicular hypertrophy • Rule out retractile testis (which does not require surgery): If testis manoeuvrable into the scrotum and stays there by itself. Needs regular follow up to confirm continuing descended position of testis RED FLAGS R"
+      },
+      "source_text": "l line of descent: • Pubic tubercle, Perineum, Thigh, Opposite scrotum, Penis • Testis not palpable (impalpable undescended testis) • Associated anomalies: hernia, hydrocele, hypospadias, ambiguous genitalia, poorly developed ipsilateral scrotum, contralateral testicular hypertrophy • Rule out retractile testis (which does not require surgery): If testis manoeuvrable into the scrotum and stays there by itself. Needs regular follow up to confirm continuing descended position of testis RED FLAGS R"
+    },
+    {
+      "id": "7286ee6ee60ebe54fb366996423f6847324338ab21581114b8d750cb7a6f5d71",
+      "type": "HAS_CHUNK",
+      "source_id": "section:undescended-testis-cryptorchidism-red-flags",
+      "source_label": "Section",
+      "target_id": "clinicalchunk:7a4f5e4f373fbe54aaddd949",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_undescended-testes_482351ae",
+      "guideline_title": "Undescended Testes",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_undescended-testes_482351ae",
+        "guideline_title": "Undescended Testes",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "of Health Research Ministry of Health and Family Welfare, Government of India"
+      },
+      "source_text": "of Health Research Ministry of Health and Family Welfare, Government of India"
+    },
+    {
+      "id": "3f2c1a942e205ce46ec9ccec76b0e6d6c7736dc0afe4d1ad3d3e2d0e9e74856a",
+      "type": "SUPPORTED_BY",
+      "source_id": "icd10code:q53-9",
+      "source_label": "ICD10Code",
+      "target_id": "clinicalchunk:b5993f9b24d37df5780c6e10",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_undescended-testes_482351ae",
+      "guideline_title": "Undescended Testes",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_undescended-testes_482351ae",
+        "guideline_title": "Undescended Testes",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "ICD-10-Q53.9"
+      },
+      "source_text": "ICD-10-Q53.9"
+    },
+    {
+      "id": "6b4be3337fb103dd166980a5e2b0b0a5ada821083d0a36f07b4834b797cdf701",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:b5993f9b24d37df5780c6e10",
+      "source_label": "ClinicalChunk",
+      "target_id": "icd10code:q53-9",
+      "target_label": "ICD10Code",
+      "document_id": "ICMR_STW_undescended-testes_482351ae",
+      "guideline_title": "Undescended Testes",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_undescended-testes_482351ae",
+        "guideline_title": "Undescended Testes",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "ICD-10-Q53.9"
+      },
+      "source_text": "ICD-10-Q53.9"
+    },
+    {
+      "id": "322759831e687b0ca519ecdfc903682582b0a0801446b83e4e3c8a1f65dd039c",
+      "type": "MENTIONS",
+      "source_id": "disease:undescended-testis-cryptorchidism",
+      "source_label": "Disease",
+      "target_id": "icd10code:q53-9",
+      "target_label": "ICD10Code",
+      "document_id": "ICMR_STW_undescended-testes_482351ae",
+      "guideline_title": "Undescended Testes",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_undescended-testes_482351ae",
+        "guideline_title": "Undescended Testes",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "ICD-10-Q53.9"
+      },
+      "source_text": "ICD-10-Q53.9"
+    },
+    {
+      "id": "41027fc99af7a264aa40b2c91613f2160f3e38215fee0ae8ece0c4481b30e956",
+      "type": "SUPPORTED_BY",
+      "source_id": "diagnostictest:no-investigation",
+      "source_label": "DiagnosticTest",
+      "target_id": "clinicalchunk:b5993f9b24d37df5780c6e10",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_undescended-testes_482351ae",
+      "guideline_title": "Undescended Testes",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_undescended-testes_482351ae",
+        "guideline_title": "Undescended Testes",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• No investigation"
+      },
+      "source_text": "• No investigation"
+    },
+    {
+      "id": "b14edc905d925f84db0ce3080e06812762ce93d0108aebb9d4fff1a7c1464ac9",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:b5993f9b24d37df5780c6e10",
+      "source_label": "ClinicalChunk",
+      "target_id": "diagnostictest:no-investigation",
+      "target_label": "DiagnosticTest",
+      "document_id": "ICMR_STW_undescended-testes_482351ae",
+      "guideline_title": "Undescended Testes",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_undescended-testes_482351ae",
+        "guideline_title": "Undescended Testes",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• No investigation"
+      },
+      "source_text": "• No investigation"
+    },
+    {
+      "id": "dac0a8479bdd4ddaa05c23576282f7cc15c010f77d2dd7900fd1622761c74eb9",
+      "type": "REQUIRES_TEST",
+      "source_id": "disease:undescended-testis-cryptorchidism",
+      "source_label": "Disease",
+      "target_id": "diagnostictest:no-investigation",
+      "target_label": "DiagnosticTest",
+      "document_id": "ICMR_STW_undescended-testes_482351ae",
+      "guideline_title": "Undescended Testes",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_undescended-testes_482351ae",
+        "guideline_title": "Undescended Testes",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• No investigation"
+      },
+      "source_text": "• No investigation"
+    },
+    {
+      "id": "94f9eb521ba6958d3be5e8b2ca5585c15319493e957957ac72789f3d678a78a3",
+      "type": "SUPPORTED_BY",
+      "source_id": "diagnostictest:routine-blood",
+      "source_label": "DiagnosticTest",
+      "target_id": "clinicalchunk:b5993f9b24d37df5780c6e10",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_undescended-testes_482351ae",
+      "guideline_title": "Undescended Testes",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_undescended-testes_482351ae",
+        "guideline_title": "Undescended Testes",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Routine blood"
+      },
+      "source_text": "• Routine blood"
+    },
+    {
+      "id": "68310d2bc5d61ff18e3642e8cedabf770a04491d4e2be6f70a4303561d1c2d49",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:b5993f9b24d37df5780c6e10",
+      "source_label": "ClinicalChunk",
+      "target_id": "diagnostictest:routine-blood",
+      "target_label": "DiagnosticTest",
+      "document_id": "ICMR_STW_undescended-testes_482351ae",
+      "guideline_title": "Undescended Testes",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_undescended-testes_482351ae",
+        "guideline_title": "Undescended Testes",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Routine blood"
+      },
+      "source_text": "• Routine blood"
+    },
+    {
+      "id": "2adc7851d79ed8371791a9016be405637e0b43e9d6c042569f96492bda91b97e",
+      "type": "REQUIRES_TEST",
+      "source_id": "disease:undescended-testis-cryptorchidism",
+      "source_label": "Disease",
+      "target_id": "diagnostictest:routine-blood",
+      "target_label": "DiagnosticTest",
+      "document_id": "ICMR_STW_undescended-testes_482351ae",
+      "guideline_title": "Undescended Testes",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_undescended-testes_482351ae",
+        "guideline_title": "Undescended Testes",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Routine blood"
+      },
+      "source_text": "• Routine blood"
+    },
+    {
+      "id": "4fe2f6b9a6a95d259b0684eb8d1f4854a5a2950e62fd75cf94d371a9797dc8da",
+      "type": "SUPPORTED_BY",
+      "source_id": "diagnostictest:hormonal-test-hcg",
+      "source_label": "DiagnosticTest",
+      "target_id": "clinicalchunk:b5993f9b24d37df5780c6e10",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_undescended-testes_482351ae",
+      "guideline_title": "Undescended Testes",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_undescended-testes_482351ae",
+        "guideline_title": "Undescended Testes",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Hormonal test (HCG"
+      },
+      "source_text": "• Hormonal test (HCG"
+    },
+    {
+      "id": "68c632c103c64b051bd641c9bd3ddc972a3b7565aff733c7b7a29dd7b378442f",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:b5993f9b24d37df5780c6e10",
+      "source_label": "ClinicalChunk",
+      "target_id": "diagnostictest:hormonal-test-hcg",
+      "target_label": "DiagnosticTest",
+      "document_id": "ICMR_STW_undescended-testes_482351ae",
+      "guideline_title": "Undescended Testes",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_undescended-testes_482351ae",
+        "guideline_title": "Undescended Testes",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Hormonal test (HCG"
+      },
+      "source_text": "• Hormonal test (HCG"
+    },
+    {
+      "id": "aa816954977e1e9866389d81950c761a43873329d556dca35cfbcf0191d4b577",
+      "type": "REQUIRES_TEST",
+      "source_id": "disease:undescended-testis-cryptorchidism",
+      "source_label": "Disease",
+      "target_id": "diagnostictest:hormonal-test-hcg",
+      "target_label": "DiagnosticTest",
+      "document_id": "ICMR_STW_undescended-testes_482351ae",
+      "guideline_title": "Undescended Testes",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_undescended-testes_482351ae",
+        "guideline_title": "Undescended Testes",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Hormonal test (HCG"
+      },
+      "source_text": "• Hormonal test (HCG"
+    },
+    {
+      "id": "8862a6fe478c7beafcce7bb13c7fb513f1c4f6348aed09b1f09b0933c7b4aec0",
+      "type": "SUPPORTED_BY",
+      "source_id": "diagnostictest:magnetic-resonance-imaging",
+      "source_label": "DiagnosticTest",
+      "target_id": "clinicalchunk:b5993f9b24d37df5780c6e10",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_undescended-testes_482351ae",
+      "guideline_title": "Undescended Testes",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_undescended-testes_482351ae",
+        "guideline_title": "Undescended Testes",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "MRI scan in cases"
+      },
+      "source_text": "MRI scan in cases"
+    },
+    {
+      "id": "d8889243ab503dc3306dcddd1635652dc86e15cb71ba144fbd3930f621200033",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:b5993f9b24d37df5780c6e10",
+      "source_label": "ClinicalChunk",
+      "target_id": "diagnostictest:magnetic-resonance-imaging",
+      "target_label": "DiagnosticTest",
+      "document_id": "ICMR_STW_undescended-testes_482351ae",
+      "guideline_title": "Undescended Testes",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_undescended-testes_482351ae",
+        "guideline_title": "Undescended Testes",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "MRI scan in cases"
+      },
+      "source_text": "MRI scan in cases"
+    },
+    {
+      "id": "318d0c4c384d8b6d3d8c67fd1fbd1e0a2d2c1af6b3b5e681631b41a7a6cd2ecc",
+      "type": "REQUIRES_TEST",
+      "source_id": "disease:undescended-testis-cryptorchidism",
+      "source_label": "Disease",
+      "target_id": "diagnostictest:magnetic-resonance-imaging",
+      "target_label": "DiagnosticTest",
+      "document_id": "ICMR_STW_undescended-testes_482351ae",
+      "guideline_title": "Undescended Testes",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_undescended-testes_482351ae",
+        "guideline_title": "Undescended Testes",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "MRI scan in cases"
+      },
+      "source_text": "MRI scan in cases"
+    },
+    {
+      "id": "33da453bbd8255fa4613f7c4f13e8c82952167b652c7abb5d759cb4ff732908a",
+      "type": "SUPPORTED_BY",
+      "source_id": "diagnostictest:mri-scan-in-cases",
+      "source_label": "DiagnosticTest",
+      "target_id": "clinicalchunk:b5993f9b24d37df5780c6e10",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_undescended-testes_482351ae",
+      "guideline_title": "Undescended Testes",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_undescended-testes_482351ae",
+        "guideline_title": "Undescended Testes",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• MRI scan in cases"
+      },
+      "source_text": "• MRI scan in cases"
+    },
+    {
+      "id": "8019ae9485c662d79c2ab68b1825728fd2bee6a10ff8d971b666782d739db455",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:b5993f9b24d37df5780c6e10",
+      "source_label": "ClinicalChunk",
+      "target_id": "diagnostictest:mri-scan-in-cases",
+      "target_label": "DiagnosticTest",
+      "document_id": "ICMR_STW_undescended-testes_482351ae",
+      "guideline_title": "Undescended Testes",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_undescended-testes_482351ae",
+        "guideline_title": "Undescended Testes",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• MRI scan in cases"
+      },
+      "source_text": "• MRI scan in cases"
+    },
+    {
+      "id": "95098205470c30e4432721d9d7ce82575e214bdee4a9f633347beecab831b5cc",
+      "type": "REQUIRES_TEST",
+      "source_id": "disease:undescended-testis-cryptorchidism",
+      "source_label": "Disease",
+      "target_id": "diagnostictest:mri-scan-in-cases",
+      "target_label": "DiagnosticTest",
+      "document_id": "ICMR_STW_undescended-testes_482351ae",
+      "guideline_title": "Undescended Testes",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_undescended-testes_482351ae",
+        "guideline_title": "Undescended Testes",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• MRI scan in cases"
+      },
+      "source_text": "• MRI scan in cases"
+    },
+    {
+      "id": "daf405ea55bce57b135e42843641558f8c50d61b050873bfd9e62748011e7a8b",
+      "type": "SUPPORTED_BY",
+      "source_id": "diagnostictest:diagnostic",
+      "source_label": "DiagnosticTest",
+      "target_id": "clinicalchunk:b5993f9b24d37df5780c6e10",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_undescended-testes_482351ae",
+      "guideline_title": "Undescended Testes",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_undescended-testes_482351ae",
+        "guideline_title": "Undescended Testes",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Diagnostic"
+      },
+      "source_text": "• Diagnostic"
+    },
+    {
+      "id": "7fe397db41d3e46e44702100308be94fc2c55554039e3661a1c425a39a272811",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:b5993f9b24d37df5780c6e10",
+      "source_label": "ClinicalChunk",
+      "target_id": "diagnostictest:diagnostic",
+      "target_label": "DiagnosticTest",
+      "document_id": "ICMR_STW_undescended-testes_482351ae",
+      "guideline_title": "Undescended Testes",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_undescended-testes_482351ae",
+        "guideline_title": "Undescended Testes",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Diagnostic"
+      },
+      "source_text": "• Diagnostic"
+    },
+    {
+      "id": "b6c1614481036fb56212d1ed7395f6f223fe45e2f01346ac24ad1eaa957c1e85",
+      "type": "REQUIRES_TEST",
+      "source_id": "disease:undescended-testis-cryptorchidism",
+      "source_label": "Disease",
+      "target_id": "diagnostictest:diagnostic",
+      "target_label": "DiagnosticTest",
+      "document_id": "ICMR_STW_undescended-testes_482351ae",
+      "guideline_title": "Undescended Testes",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_undescended-testes_482351ae",
+        "guideline_title": "Undescended Testes",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Diagnostic"
+      },
+      "source_text": "• Diagnostic"
+    },
+    {
+      "id": "cd86b71404a60e78e81d011d0e0917db32f593a54abd57d1d320372c226660c3",
+      "type": "SUPPORTED_BY",
+      "source_id": "clinicalfinding:oedema",
+      "source_label": "ClinicalFinding",
+      "target_id": "clinicalchunk:633b78876fba04c0b3107a64",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_undescended-testes_482351ae",
+      "guideline_title": "Undescended Testes",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_undescended-testes_482351ae",
+        "guideline_title": "Undescended Testes",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "1st week- local edema/"
+      },
+      "source_text": "1st week- local edema/"
+    },
+    {
+      "id": "9869aab5f4c7d1b32036563ffbb0f61227b4326845487ac96b52391f7f44d931",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:633b78876fba04c0b3107a64",
+      "source_label": "ClinicalChunk",
+      "target_id": "clinicalfinding:oedema",
+      "target_label": "ClinicalFinding",
+      "document_id": "ICMR_STW_undescended-testes_482351ae",
+      "guideline_title": "Undescended Testes",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_undescended-testes_482351ae",
+        "guideline_title": "Undescended Testes",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "1st week- local edema/"
+      },
+      "source_text": "1st week- local edema/"
+    },
+    {
+      "id": "2c2d4c3ce1b238fd04a9cfabc3f7f27d9486bb11639403d1706a0caf973ad2c5",
+      "type": "HAS_FINDING",
+      "source_id": "disease:undescended-testis-cryptorchidism",
+      "source_label": "Disease",
+      "target_id": "clinicalfinding:oedema",
+      "target_label": "ClinicalFinding",
+      "document_id": "ICMR_STW_undescended-testes_482351ae",
+      "guideline_title": "Undescended Testes",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_undescended-testes_482351ae",
+        "guideline_title": "Undescended Testes",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "1st week- local edema/"
+      },
+      "source_text": "1st week- local edema/"
+    },
+    {
+      "id": "a92b7a830fe04533b00b3be2043ce68f9a82ae854e591b6d0619fae1f36c80ec",
+      "type": "SUPPORTED_BY",
+      "source_id": "redflag:basic-lab-investigations-for",
+      "source_label": "RedFlag",
+      "target_id": "clinicalchunk:834630b53920b1fafd8806fd",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_undescended-testes_482351ae",
+      "guideline_title": "Undescended Testes",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_undescended-testes_482351ae",
+        "guideline_title": "Undescended Testes",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Basic lab investigations for"
+      },
+      "source_text": "• Basic lab investigations for"
+    },
+    {
+      "id": "e5a0dd456986968a2e8f7e2a25e47b3e68b8183fd76b17d3f979c11aa84be9c3",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:834630b53920b1fafd8806fd",
+      "source_label": "ClinicalChunk",
+      "target_id": "redflag:basic-lab-investigations-for",
+      "target_label": "RedFlag",
+      "document_id": "ICMR_STW_undescended-testes_482351ae",
+      "guideline_title": "Undescended Testes",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_undescended-testes_482351ae",
+        "guideline_title": "Undescended Testes",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Basic lab investigations for"
+      },
+      "source_text": "• Basic lab investigations for"
+    },
+    {
+      "id": "69e38ce5f46cb6d673eb9347e1f06f70b50cd71b3e76ec01bf58909b6618188c",
+      "type": "HAS_RED_FLAG",
+      "source_id": "disease:undescended-testis-cryptorchidism",
+      "source_label": "Disease",
+      "target_id": "redflag:basic-lab-investigations-for",
+      "target_label": "RedFlag",
+      "document_id": "ICMR_STW_undescended-testes_482351ae",
+      "guideline_title": "Undescended Testes",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_undescended-testes_482351ae",
+        "guideline_title": "Undescended Testes",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Basic lab investigations for"
+      },
+      "source_text": "• Basic lab investigations for"
+    },
+    {
+      "id": "0fb3349fff6cfb19fc89ee9e52c0f752aa948d943f5bbb319bcdbaab491c166d",
+      "type": "SUPPORTED_BY",
+      "source_id": "redflag:refer-to-centre-with-paediatric",
+      "source_label": "RedFlag",
+      "target_id": "clinicalchunk:834630b53920b1fafd8806fd",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_undescended-testes_482351ae",
+      "guideline_title": "Undescended Testes",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_undescended-testes_482351ae",
+        "guideline_title": "Undescended Testes",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Refer to centre with paediatric"
+      },
+      "source_text": "• Refer to centre with paediatric"
+    },
+    {
+      "id": "87b51a9b0496c568112a775e2366ea8f39cfbdf8a7df7c96709b3cf9cae98b71",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:834630b53920b1fafd8806fd",
+      "source_label": "ClinicalChunk",
+      "target_id": "redflag:refer-to-centre-with-paediatric",
+      "target_label": "RedFlag",
+      "document_id": "ICMR_STW_undescended-testes_482351ae",
+      "guideline_title": "Undescended Testes",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_undescended-testes_482351ae",
+        "guideline_title": "Undescended Testes",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Refer to centre with paediatric"
+      },
+      "source_text": "• Refer to centre with paediatric"
+    },
+    {
+      "id": "20f167ecc41580620801b38e062b0f9c176f93856e346d5337678fe437feebac",
+      "type": "HAS_RED_FLAG",
+      "source_id": "disease:undescended-testis-cryptorchidism",
+      "source_label": "Disease",
+      "target_id": "redflag:refer-to-centre-with-paediatric",
+      "target_label": "RedFlag",
+      "document_id": "ICMR_STW_undescended-testes_482351ae",
+      "guideline_title": "Undescended Testes",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_undescended-testes_482351ae",
+        "guideline_title": "Undescended Testes",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Refer to centre with paediatric"
+      },
+      "source_text": "• Refer to centre with paediatric"
+    },
+    {
+      "id": "33288368fe4c458150e555f2b20d166db7e1098112078eea04b70583378df575",
+      "type": "SUPPORTED_BY",
+      "source_id": "redflag:assess-for-special-situations-if",
+      "source_label": "RedFlag",
+      "target_id": "clinicalchunk:834630b53920b1fafd8806fd",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_undescended-testes_482351ae",
+      "guideline_title": "Undescended Testes",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_undescended-testes_482351ae",
+        "guideline_title": "Undescended Testes",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Assess for special situations – if"
+      },
+      "source_text": "• Assess for special situations – if"
+    },
+    {
+      "id": "39520911a6860c9e27cc9592bd47d7c411b241077f7b911661cbdc5f11bfbb7e",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:834630b53920b1fafd8806fd",
+      "source_label": "ClinicalChunk",
+      "target_id": "redflag:assess-for-special-situations-if",
+      "target_label": "RedFlag",
+      "document_id": "ICMR_STW_undescended-testes_482351ae",
+      "guideline_title": "Undescended Testes",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_undescended-testes_482351ae",
+        "guideline_title": "Undescended Testes",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Assess for special situations – if"
+      },
+      "source_text": "• Assess for special situations – if"
+    },
+    {
+      "id": "ad6f8acb3831b52ac361a2e858a93360958896373fcbe6862a76ee54b38b65af",
+      "type": "HAS_RED_FLAG",
+      "source_id": "disease:undescended-testis-cryptorchidism",
+      "source_label": "Disease",
+      "target_id": "redflag:assess-for-special-situations-if",
+      "target_label": "RedFlag",
+      "document_id": "ICMR_STW_undescended-testes_482351ae",
+      "guideline_title": "Undescended Testes",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_undescended-testes_482351ae",
+        "guideline_title": "Undescended Testes",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Assess for special situations – if"
+      },
+      "source_text": "• Assess for special situations – if"
+    },
+    {
+      "id": "d5ed03cdad1e66b2015e72bfdcfb360b40486e92602e25776f0ce62c004d061d",
+      "type": "SUPPORTED_BY",
+      "source_id": "redflag:after-surgery-follow-up-at-1",
+      "source_label": "RedFlag",
+      "target_id": "clinicalchunk:834630b53920b1fafd8806fd",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_undescended-testes_482351ae",
+      "guideline_title": "Undescended Testes",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_undescended-testes_482351ae",
+        "guideline_title": "Undescended Testes",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• After surgery follow –up  at 1"
+      },
+      "source_text": "• After surgery follow –up  at 1"
+    },
+    {
+      "id": "3ad57efc6e184c23d4b5f6ea14b8d7d6690d2d455ada42ad6aeec8a97d144742",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:834630b53920b1fafd8806fd",
+      "source_label": "ClinicalChunk",
+      "target_id": "redflag:after-surgery-follow-up-at-1",
+      "target_label": "RedFlag",
+      "document_id": "ICMR_STW_undescended-testes_482351ae",
+      "guideline_title": "Undescended Testes",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_undescended-testes_482351ae",
+        "guideline_title": "Undescended Testes",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• After surgery follow –up  at 1"
+      },
+      "source_text": "• After surgery follow –up  at 1"
+    },
+    {
+      "id": "ffa17f8fd78b8965054f40a7c99b4a4e41affd89e5f2c6d72645493e90799ac5",
+      "type": "HAS_RED_FLAG",
+      "source_id": "disease:undescended-testis-cryptorchidism",
+      "source_label": "Disease",
+      "target_id": "redflag:after-surgery-follow-up-at-1",
+      "target_label": "RedFlag",
+      "document_id": "ICMR_STW_undescended-testes_482351ae",
+      "guideline_title": "Undescended Testes",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_undescended-testes_482351ae",
+        "guideline_title": "Undescended Testes",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• After surgery follow –up  at 1"
+      },
+      "source_text": "• After surgery follow –up  at 1"
+    },
+    {
+      "id": "9a55551e2e10889779884b397c3a9cb71d200a5d1bcbcd4a308f64ed8109b91d",
+      "type": "SUPPORTED_BY",
+      "source_id": "redflag:diagnose-or-confirm",
+      "source_label": "RedFlag",
+      "target_id": "clinicalchunk:834630b53920b1fafd8806fd",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_undescended-testes_482351ae",
+      "guideline_title": "Undescended Testes",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_undescended-testes_482351ae",
+        "guideline_title": "Undescended Testes",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Diagnose or confirm"
+      },
+      "source_text": "• Diagnose or confirm"
+    },
+    {
+      "id": "09008583b85f6a3bc1de1f85fd75e7ff0fbafc36f5d151a881b85fb1a2dfdf57",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:834630b53920b1fafd8806fd",
+      "source_label": "ClinicalChunk",
+      "target_id": "redflag:diagnose-or-confirm",
+      "target_label": "RedFlag",
+      "document_id": "ICMR_STW_undescended-testes_482351ae",
+      "guideline_title": "Undescended Testes",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_undescended-testes_482351ae",
+        "guideline_title": "Undescended Testes",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Diagnose or confirm"
+      },
+      "source_text": "• Diagnose or confirm"
+    },
+    {
+      "id": "7f2dfe022e924d05dc653c182c9b4ef7e68de0f7f9856c22c27fdc6ff0e6adf4",
+      "type": "HAS_RED_FLAG",
+      "source_id": "disease:undescended-testis-cryptorchidism",
+      "source_label": "Disease",
+      "target_id": "redflag:diagnose-or-confirm",
+      "target_label": "RedFlag",
+      "document_id": "ICMR_STW_undescended-testes_482351ae",
+      "guideline_title": "Undescended Testes",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_undescended-testes_482351ae",
+        "guideline_title": "Undescended Testes",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Diagnose or confirm"
+      },
+      "source_text": "• Diagnose or confirm"
+    },
+    {
+      "id": "8e1b1161ba1daf46c6c7a7cb3c2fc60c9beacd3d117f4dc8b2815867bfe5c146",
+      "type": "SUPPORTED_BY",
+      "source_id": "redflag:carry-out-open",
+      "source_label": "RedFlag",
+      "target_id": "clinicalchunk:834630b53920b1fafd8806fd",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_undescended-testes_482351ae",
+      "guideline_title": "Undescended Testes",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_undescended-testes_482351ae",
+        "guideline_title": "Undescended Testes",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Carry out open"
+      },
+      "source_text": "• Carry out open"
+    },
+    {
+      "id": "7609e80dc5b704abdd63855a5289342338b82cde8864acec914305ee29136040",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:834630b53920b1fafd8806fd",
+      "source_label": "ClinicalChunk",
+      "target_id": "redflag:carry-out-open",
+      "target_label": "RedFlag",
+      "document_id": "ICMR_STW_undescended-testes_482351ae",
+      "guideline_title": "Undescended Testes",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_undescended-testes_482351ae",
+        "guideline_title": "Undescended Testes",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Carry out open"
+      },
+      "source_text": "• Carry out open"
+    },
+    {
+      "id": "eef9fbbf886356094d39ba937d2e311554de2c87e154dae4a367a2e722ba81ec",
+      "type": "HAS_RED_FLAG",
+      "source_id": "disease:undescended-testis-cryptorchidism",
+      "source_label": "Disease",
+      "target_id": "redflag:carry-out-open",
+      "target_label": "RedFlag",
+      "document_id": "ICMR_STW_undescended-testes_482351ae",
+      "guideline_title": "Undescended Testes",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_undescended-testes_482351ae",
+        "guideline_title": "Undescended Testes",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Carry out open"
+      },
+      "source_text": "• Carry out open"
+    },
+    {
+      "id": "48f26e913f0a605836c940b4ebe3a30cc47fe7240bd807a7987f24db389bcf54",
+      "type": "SUPPORTED_BY",
+      "source_id": "redflag:identify-red-flag",
+      "source_label": "RedFlag",
+      "target_id": "clinicalchunk:834630b53920b1fafd8806fd",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_undescended-testes_482351ae",
+      "guideline_title": "Undescended Testes",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_undescended-testes_482351ae",
+        "guideline_title": "Undescended Testes",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Identify red flag"
+      },
+      "source_text": "• Identify red flag"
+    },
+    {
+      "id": "071d08cd199607aa90c0c973e35228ecd2451e85b3a633a45d64bf032a072bc4",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:834630b53920b1fafd8806fd",
+      "source_label": "ClinicalChunk",
+      "target_id": "redflag:identify-red-flag",
+      "target_label": "RedFlag",
+      "document_id": "ICMR_STW_undescended-testes_482351ae",
+      "guideline_title": "Undescended Testes",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_undescended-testes_482351ae",
+        "guideline_title": "Undescended Testes",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Identify red flag"
+      },
+      "source_text": "• Identify red flag"
+    },
+    {
+      "id": "e2787c586d80eca914256c9e4d714892f78b97ce4e02f22e7ea7b5fbc230939c",
+      "type": "HAS_RED_FLAG",
+      "source_id": "disease:undescended-testis-cryptorchidism",
+      "source_label": "Disease",
+      "target_id": "redflag:identify-red-flag",
+      "target_label": "RedFlag",
+      "document_id": "ICMR_STW_undescended-testes_482351ae",
+      "guideline_title": "Undescended Testes",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_undescended-testes_482351ae",
+        "guideline_title": "Undescended Testes",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Identify red flag"
+      },
+      "source_text": "• Identify red flag"
+    },
+    {
+      "id": "47dd7d0e6981c6f9bbe2b7fe788ca68e36a83571e8f2a331392d543a19c099e0",
+      "type": "SUPPORTED_BY",
+      "source_id": "redflag:follow-up-immediate",
+      "source_label": "RedFlag",
+      "target_id": "clinicalchunk:834630b53920b1fafd8806fd",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_undescended-testes_482351ae",
+      "guideline_title": "Undescended Testes",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_undescended-testes_482351ae",
+        "guideline_title": "Undescended Testes",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Follow-up- immediate"
+      },
+      "source_text": "• Follow-up- immediate"
+    },
+    {
+      "id": "f62462868423c00c08a7b3369f2a643d8537eb61bb495dfb4dd24fde3fc24d69",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:834630b53920b1fafd8806fd",
+      "source_label": "ClinicalChunk",
+      "target_id": "redflag:follow-up-immediate",
+      "target_label": "RedFlag",
+      "document_id": "ICMR_STW_undescended-testes_482351ae",
+      "guideline_title": "Undescended Testes",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_undescended-testes_482351ae",
+        "guideline_title": "Undescended Testes",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Follow-up- immediate"
+      },
+      "source_text": "• Follow-up- immediate"
+    },
+    {
+      "id": "aff1a82f6bad243f0aea19d79be2b55ea131d89232ae1d375a6c82f832ed1de5",
+      "type": "HAS_RED_FLAG",
+      "source_id": "disease:undescended-testis-cryptorchidism",
+      "source_label": "Disease",
+      "target_id": "redflag:follow-up-immediate",
+      "target_label": "RedFlag",
+      "document_id": "ICMR_STW_undescended-testes_482351ae",
+      "guideline_title": "Undescended Testes",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_undescended-testes_482351ae",
+        "guideline_title": "Undescended Testes",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Follow-up- immediate"
+      },
+      "source_text": "• Follow-up- immediate"
+    },
+    {
+      "id": "0e3382eb2ea32a759bd083ebc0a39bcac4be7220ca290a04ba16184abe231dd6",
+      "type": "SUPPORTED_BY",
+      "source_id": "redflag:bilateral",
+      "source_label": "RedFlag",
+      "target_id": "clinicalchunk:de48bcca7d28b39f60d4f684",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_undescended-testes_482351ae",
+      "guideline_title": "Undescended Testes",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_undescended-testes_482351ae",
+        "guideline_title": "Undescended Testes",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Bilateral"
+      },
+      "source_text": "• Bilateral"
+    },
+    {
+      "id": "c96b97834a751e2be3b0062e4f1ceac8cd08173feea36fe76da317d7627e4d34",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:de48bcca7d28b39f60d4f684",
+      "source_label": "ClinicalChunk",
+      "target_id": "redflag:bilateral",
+      "target_label": "RedFlag",
+      "document_id": "ICMR_STW_undescended-testes_482351ae",
+      "guideline_title": "Undescended Testes",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_undescended-testes_482351ae",
+        "guideline_title": "Undescended Testes",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Bilateral"
+      },
+      "source_text": "• Bilateral"
+    },
+    {
+      "id": "5044a20b800d5bd874fde4b7b415a4fa6e59d4e95cb91cb84e85f0acd0013b8d",
+      "type": "HAS_RED_FLAG",
+      "source_id": "disease:undescended-testis-cryptorchidism",
+      "source_label": "Disease",
+      "target_id": "redflag:bilateral",
+      "target_label": "RedFlag",
+      "document_id": "ICMR_STW_undescended-testes_482351ae",
+      "guideline_title": "Undescended Testes",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_undescended-testes_482351ae",
+        "guideline_title": "Undescended Testes",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Bilateral"
+      },
+      "source_text": "• Bilateral"
+    },
+    {
+      "id": "10506fc1fbb3193de86a0c6bc12222dd2ba0ce3d0e0d4abab5fa624fd0cd89cf",
+      "type": "SUPPORTED_BY",
+      "source_id": "redflag:unilateral",
+      "source_label": "RedFlag",
+      "target_id": "clinicalchunk:de48bcca7d28b39f60d4f684",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_undescended-testes_482351ae",
+      "guideline_title": "Undescended Testes",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_undescended-testes_482351ae",
+        "guideline_title": "Undescended Testes",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Unilateral"
+      },
+      "source_text": "• Unilateral"
+    },
+    {
+      "id": "f74e855d3f3b2ecd19733d78f417b7ec846189ef7088d29e7f5b67299dc1bbd1",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:de48bcca7d28b39f60d4f684",
+      "source_label": "ClinicalChunk",
+      "target_id": "redflag:unilateral",
+      "target_label": "RedFlag",
+      "document_id": "ICMR_STW_undescended-testes_482351ae",
+      "guideline_title": "Undescended Testes",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_undescended-testes_482351ae",
+        "guideline_title": "Undescended Testes",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Unilateral"
+      },
+      "source_text": "• Unilateral"
+    },
+    {
+      "id": "2fe064eb29fac8e35d23d84caf38844205fe7348c28c659db0fed06d3e2b6d00",
+      "type": "HAS_RED_FLAG",
+      "source_id": "disease:undescended-testis-cryptorchidism",
+      "source_label": "Disease",
+      "target_id": "redflag:unilateral",
+      "target_label": "RedFlag",
+      "document_id": "ICMR_STW_undescended-testes_482351ae",
+      "guideline_title": "Undescended Testes",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_undescended-testes_482351ae",
+        "guideline_title": "Undescended Testes",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "• Unilateral"
+      },
+      "source_text": "• Unilateral"
+    },
+    {
+      "id": "2e7fee688eb99a75d67379d746710379942772c2a85d9d5a156869eb42bc9619",
+      "type": "SUPPORTED_BY",
+      "source_id": "redflag:anaesthesia-fitness",
+      "source_label": "RedFlag",
+      "target_id": "clinicalchunk:834630b53920b1fafd8806fd",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_undescended-testes_482351ae",
+      "guideline_title": "Undescended Testes",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_undescended-testes_482351ae",
+        "guideline_title": "Undescended Testes",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "anaesthesia fitness"
+      },
+      "source_text": "anaesthesia fitness"
+    },
+    {
+      "id": "90ef7987db1c3dc7086a81b6a8c244f1e5e4bcb69d724eea7538d48798352bc8",
+      "type": "HAS_RED_FLAG",
+      "source_id": "disease:undescended-testis-cryptorchidism",
+      "source_label": "Disease",
+      "target_id": "redflag:anaesthesia-fitness",
+      "target_label": "RedFlag",
+      "document_id": "ICMR_STW_undescended-testes_482351ae",
+      "guideline_title": "Undescended Testes",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_undescended-testes_482351ae",
+        "guideline_title": "Undescended Testes",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "anaesthesia fitness"
+      },
+      "source_text": "anaesthesia fitness"
+    },
+    {
+      "id": "a1a2939f9ad84a60dd8fab9ade5ad3085352a8934a5768f6f9eaa08e01173605",
+      "type": "SUPPORTED_BY",
+      "source_id": "redflag:surgeon-and-paediatric",
+      "source_label": "RedFlag",
+      "target_id": "clinicalchunk:834630b53920b1fafd8806fd",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_undescended-testes_482351ae",
+      "guideline_title": "Undescended Testes",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_undescended-testes_482351ae",
+        "guideline_title": "Undescended Testes",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "surgeon and paediatric"
+      },
+      "source_text": "surgeon and paediatric"
+    },
+    {
+      "id": "6351ead0545d06600a1f9cc97d4c3ec0853da76401f7466c2a534cd15d724259",
+      "type": "HAS_RED_FLAG",
+      "source_id": "disease:undescended-testis-cryptorchidism",
+      "source_label": "Disease",
+      "target_id": "redflag:surgeon-and-paediatric",
+      "target_label": "RedFlag",
+      "document_id": "ICMR_STW_undescended-testes_482351ae",
+      "guideline_title": "Undescended Testes",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_undescended-testes_482351ae",
+        "guideline_title": "Undescended Testes",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "surgeon and paediatric"
+      },
+      "source_text": "surgeon and paediatric"
+    },
+    {
+      "id": "059c31f00a762a542f1af6ae3c499eb1be5a70327ed34a5f2f0cae163a587140",
+      "type": "SUPPORTED_BY",
+      "source_id": "redflag:anaesthesia-facilities-for-surgery",
+      "source_label": "RedFlag",
+      "target_id": "clinicalchunk:834630b53920b1fafd8806fd",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_undescended-testes_482351ae",
+      "guideline_title": "Undescended Testes",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_undescended-testes_482351ae",
+        "guideline_title": "Undescended Testes",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "anaesthesia facilities for surgery"
+      },
+      "source_text": "anaesthesia facilities for surgery"
+    },
+    {
+      "id": "d7acb22b7e628c6903c0fa9f85afce585968afaeaf6ed70512eee42082c180f8",
+      "type": "HAS_RED_FLAG",
+      "source_id": "disease:undescended-testis-cryptorchidism",
+      "source_label": "Disease",
+      "target_id": "redflag:anaesthesia-facilities-for-surgery",
+      "target_label": "RedFlag",
+      "document_id": "ICMR_STW_undescended-testes_482351ae",
+      "guideline_title": "Undescended Testes",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_undescended-testes_482351ae",
+        "guideline_title": "Undescended Testes",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "anaesthesia facilities for surgery"
+      },
+      "source_text": "anaesthesia facilities for surgery"
+    },
+    {
+      "id": "213a27424f0be655a65e6fac983ec6855ae18cac44cf478362f6236a5328d69d",
+      "type": "SUPPORTED_BY",
+      "source_id": "redflag:between-6m-1-yr",
+      "source_label": "RedFlag",
+      "target_id": "clinicalchunk:834630b53920b1fafd8806fd",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_undescended-testes_482351ae",
+      "guideline_title": "Undescended Testes",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_undescended-testes_482351ae",
+        "guideline_title": "Undescended Testes",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "between 6m-1 yr"
+      },
+      "source_text": "between 6m-1 yr"
+    },
+    {
+      "id": "38ba74654cea58fc8ecd0aecef4f396a226f4291fba448f33ff9e5d95a20dece",
+      "type": "HAS_RED_FLAG",
+      "source_id": "disease:undescended-testis-cryptorchidism",
+      "source_label": "Disease",
+      "target_id": "redflag:between-6m-1-yr",
+      "target_label": "RedFlag",
+      "document_id": "ICMR_STW_undescended-testes_482351ae",
+      "guideline_title": "Undescended Testes",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_undescended-testes_482351ae",
+        "guideline_title": "Undescended Testes",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "between 6m-1 yr"
+      },
+      "source_text": "between 6m-1 yr"
+    },
+    {
+      "id": "388626e134c25b413a3667063d088ecd2ea0c349e1079c12277cd44d3783d545",
+      "type": "SUPPORTED_BY",
+      "source_id": "redflag:present-refer-immediately-to",
+      "source_label": "RedFlag",
+      "target_id": "clinicalchunk:834630b53920b1fafd8806fd",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_undescended-testes_482351ae",
+      "guideline_title": "Undescended Testes",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_undescended-testes_482351ae",
+        "guideline_title": "Undescended Testes",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "present , refer immediately to"
+      },
+      "source_text": "present , refer immediately to"
+    },
+    {
+      "id": "380b97599f3c4784e06af4ba8ea74924fd7378a008c7a599f48cebb1ff43796f",
+      "type": "HAS_RED_FLAG",
+      "source_id": "disease:undescended-testis-cryptorchidism",
+      "source_label": "Disease",
+      "target_id": "redflag:present-refer-immediately-to",
+      "target_label": "RedFlag",
+      "document_id": "ICMR_STW_undescended-testes_482351ae",
+      "guideline_title": "Undescended Testes",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_undescended-testes_482351ae",
+        "guideline_title": "Undescended Testes",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "present , refer immediately to"
+      },
+      "source_text": "present , refer immediately to"
+    },
+    {
+      "id": "dd07b13ff13683c7f79928477343175cdd7663cb852d1c6bb7e02e1fc717d660",
+      "type": "SUPPORTED_BY",
+      "source_id": "redflag:centre-with-paediatric-surgeon",
+      "source_label": "RedFlag",
+      "target_id": "clinicalchunk:834630b53920b1fafd8806fd",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_undescended-testes_482351ae",
+      "guideline_title": "Undescended Testes",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_undescended-testes_482351ae",
+        "guideline_title": "Undescended Testes",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "centre with paediatric surgeon"
+      },
+      "source_text": "centre with paediatric surgeon"
+    },
+    {
+      "id": "9a2d6500ec033a52b5cdf22622b79183be8c06fdb03221bdaaee1d86e9eb7a9a",
+      "type": "HAS_RED_FLAG",
+      "source_id": "disease:undescended-testis-cryptorchidism",
+      "source_label": "Disease",
+      "target_id": "redflag:centre-with-paediatric-surgeon",
+      "target_label": "RedFlag",
+      "document_id": "ICMR_STW_undescended-testes_482351ae",
+      "guideline_title": "Undescended Testes",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_undescended-testes_482351ae",
+        "guideline_title": "Undescended Testes",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "centre with paediatric surgeon"
+      },
+      "source_text": "centre with paediatric surgeon"
+    },
+    {
+      "id": "9872cb5efaaf78d51178f8a0dc76c3f037e4a11e6955c3f638c42ddad83f5c65",
+      "type": "SUPPORTED_BY",
+      "source_id": "redflag:month-3-month-1-year-and",
+      "source_label": "RedFlag",
+      "target_id": "clinicalchunk:834630b53920b1fafd8806fd",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_undescended-testes_482351ae",
+      "guideline_title": "Undescended Testes",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_undescended-testes_482351ae",
+        "guideline_title": "Undescended Testes",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "month, 3 month, 1 year and"
+      },
+      "source_text": "month, 3 month, 1 year and"
+    },
+    {
+      "id": "c073225bcd736cbb010c86fcba88b8f245bc5d757b259c8b919c2e089e97afd6",
+      "type": "HAS_RED_FLAG",
+      "source_id": "disease:undescended-testis-cryptorchidism",
+      "source_label": "Disease",
+      "target_id": "redflag:month-3-month-1-year-and",
+      "target_label": "RedFlag",
+      "document_id": "ICMR_STW_undescended-testes_482351ae",
+      "guideline_title": "Undescended Testes",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_undescended-testes_482351ae",
+        "guideline_title": "Undescended Testes",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "month, 3 month, 1 year and"
+      },
+      "source_text": "month, 3 month, 1 year and"
+    },
+    {
+      "id": "a2dc2e5012ee1b04532261b72f91bb07a7220146911dace16ed03a7f329fa9ce",
+      "type": "SUPPORTED_BY",
+      "source_id": "redflag:annually-till-puberty",
+      "source_label": "RedFlag",
+      "target_id": "clinicalchunk:834630b53920b1fafd8806fd",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_undescended-testes_482351ae",
+      "guideline_title": "Undescended Testes",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_undescended-testes_482351ae",
+        "guideline_title": "Undescended Testes",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "annually till puberty"
+      },
+      "source_text": "annually till puberty"
+    },
+    {
+      "id": "73d194abc3e82e2c13ae88739a781be1ed6fa7f8a3b2b745e8c56d89a18f0c7e",
+      "type": "HAS_RED_FLAG",
+      "source_id": "disease:undescended-testis-cryptorchidism",
+      "source_label": "Disease",
+      "target_id": "redflag:annually-till-puberty",
+      "target_label": "RedFlag",
+      "document_id": "ICMR_STW_undescended-testes_482351ae",
+      "guideline_title": "Undescended Testes",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_undescended-testes_482351ae",
+        "guideline_title": "Undescended Testes",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "annually till puberty"
+      },
+      "source_text": "annually till puberty"
+    },
+    {
+      "id": "01639229afb7e5c04f1ec6c9e2918296edfe7d53a475b10898a0c8458310b1c8",
+      "type": "SUPPORTED_BY",
+      "source_id": "redflag:diagnosis-if-referred",
+      "source_label": "RedFlag",
+      "target_id": "clinicalchunk:834630b53920b1fafd8806fd",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_undescended-testes_482351ae",
+      "guideline_title": "Undescended Testes",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_undescended-testes_482351ae",
+        "guideline_title": "Undescended Testes",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "diagnosis (if referred)"
+      },
+      "source_text": "diagnosis (if referred)"
+    },
+    {
+      "id": "5b0635b78ecaa861190a5973004ed8a6223aeba2b93c8298f452a2827be0698a",
+      "type": "HAS_RED_FLAG",
+      "source_id": "disease:undescended-testis-cryptorchidism",
+      "source_label": "Disease",
+      "target_id": "redflag:diagnosis-if-referred",
+      "target_label": "RedFlag",
+      "document_id": "ICMR_STW_undescended-testes_482351ae",
+      "guideline_title": "Undescended Testes",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_undescended-testes_482351ae",
+        "guideline_title": "Undescended Testes",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "diagnosis (if referred)"
+      },
+      "source_text": "diagnosis (if referred)"
+    },
+    {
+      "id": "be9b488f2bbb7c51c4bf2d7dc90c4e83735fd3a64e09afa95912cb92a2b62784",
+      "type": "SUPPORTED_BY",
+      "source_id": "redflag:orchiopexy-for-palpable",
+      "source_label": "RedFlag",
+      "target_id": "clinicalchunk:834630b53920b1fafd8806fd",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_undescended-testes_482351ae",
+      "guideline_title": "Undescended Testes",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_undescended-testes_482351ae",
+        "guideline_title": "Undescended Testes",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "orchiopexy for palpable"
+      },
+      "source_text": "orchiopexy for palpable"
+    },
+    {
+      "id": "b19bfc1e89cd4ccfa0351bd2d2e31c2588ce26840361e74bd7305885b15b52ed",
+      "type": "HAS_RED_FLAG",
+      "source_id": "disease:undescended-testis-cryptorchidism",
+      "source_label": "Disease",
+      "target_id": "redflag:orchiopexy-for-palpable",
+      "target_label": "RedFlag",
+      "document_id": "ICMR_STW_undescended-testes_482351ae",
+      "guideline_title": "Undescended Testes",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_undescended-testes_482351ae",
+        "guideline_title": "Undescended Testes",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "orchiopexy for palpable"
+      },
+      "source_text": "orchiopexy for palpable"
+    },
+    {
+      "id": "32b5c596de1e5517259172b7ba614a07b7d74b0615a9ec80cba27dee0101ef86",
+      "type": "SUPPORTED_BY",
+      "source_id": "redflag:testis-and-laparoscopic",
+      "source_label": "RedFlag",
+      "target_id": "clinicalchunk:834630b53920b1fafd8806fd",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_undescended-testes_482351ae",
+      "guideline_title": "Undescended Testes",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_undescended-testes_482351ae",
+        "guideline_title": "Undescended Testes",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "testis and laparoscopic"
+      },
+      "source_text": "testis and laparoscopic"
+    },
+    {
+      "id": "522ed2089b2b2a2458a7194201cc2db607c4d25d18e8c56e6b095d1e6f63c491",
+      "type": "HAS_RED_FLAG",
+      "source_id": "disease:undescended-testis-cryptorchidism",
+      "source_label": "Disease",
+      "target_id": "redflag:testis-and-laparoscopic",
+      "target_label": "RedFlag",
+      "document_id": "ICMR_STW_undescended-testes_482351ae",
+      "guideline_title": "Undescended Testes",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_undescended-testes_482351ae",
+        "guideline_title": "Undescended Testes",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "testis and laparoscopic"
+      },
+      "source_text": "testis and laparoscopic"
+    },
+    {
+      "id": "0ca8fa66bcd911585fb82e74de98daa74447994d923f5c02a85d5e80197b475b",
+      "type": "SUPPORTED_BY",
+      "source_id": "redflag:exploration-for",
+      "source_label": "RedFlag",
+      "target_id": "clinicalchunk:834630b53920b1fafd8806fd",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_undescended-testes_482351ae",
+      "guideline_title": "Undescended Testes",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_undescended-testes_482351ae",
+        "guideline_title": "Undescended Testes",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "exploration for"
+      },
+      "source_text": "exploration for"
+    },
+    {
+      "id": "698dcfacdba3c51533621a57b84d62e98a2b1635e7e65dd411fee1e29964bf36",
+      "type": "HAS_RED_FLAG",
+      "source_id": "disease:undescended-testis-cryptorchidism",
+      "source_label": "Disease",
+      "target_id": "redflag:exploration-for",
+      "target_label": "RedFlag",
+      "document_id": "ICMR_STW_undescended-testes_482351ae",
+      "guideline_title": "Undescended Testes",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_undescended-testes_482351ae",
+        "guideline_title": "Undescended Testes",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "exploration for"
+      },
+      "source_text": "exploration for"
+    },
+    {
+      "id": "78d607e609564532269b66371ddbac84b05388bc51bf4548981df4c893a12ad8",
+      "type": "SUPPORTED_BY",
+      "source_id": "redflag:impalpable-testis-under",
+      "source_label": "RedFlag",
+      "target_id": "clinicalchunk:834630b53920b1fafd8806fd",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_undescended-testes_482351ae",
+      "guideline_title": "Undescended Testes",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_undescended-testes_482351ae",
+        "guideline_title": "Undescended Testes",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "impalpable testis under"
+      },
+      "source_text": "impalpable testis under"
+    },
+    {
+      "id": "4cb1b687046cfb57a3c5b9633f45e7cb4e300294ef9d7a5815ae7386b3faee99",
+      "type": "HAS_RED_FLAG",
+      "source_id": "disease:undescended-testis-cryptorchidism",
+      "source_label": "Disease",
+      "target_id": "redflag:impalpable-testis-under",
+      "target_label": "RedFlag",
+      "document_id": "ICMR_STW_undescended-testes_482351ae",
+      "guideline_title": "Undescended Testes",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_undescended-testes_482351ae",
+        "guideline_title": "Undescended Testes",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "impalpable testis under"
+      },
+      "source_text": "impalpable testis under"
+    },
+    {
+      "id": "3850fc04e18a9a2c3efee90128cac9f11c1e982c300aaaf7d3c9b2ae71aab854",
+      "type": "SUPPORTED_BY",
+      "source_id": "redflag:general-anaesthesia-at",
+      "source_label": "RedFlag",
+      "target_id": "clinicalchunk:834630b53920b1fafd8806fd",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_undescended-testes_482351ae",
+      "guideline_title": "Undescended Testes",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_undescended-testes_482351ae",
+        "guideline_title": "Undescended Testes",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "general anaesthesia at"
+      },
+      "source_text": "general anaesthesia at"
+    },
+    {
+      "id": "bb524dd1d2d05c6950857b34a850844eb618abba062e107bd72fbfc969b33f9d",
+      "type": "HAS_RED_FLAG",
+      "source_id": "disease:undescended-testis-cryptorchidism",
+      "source_label": "Disease",
+      "target_id": "redflag:general-anaesthesia-at",
+      "target_label": "RedFlag",
+      "document_id": "ICMR_STW_undescended-testes_482351ae",
+      "guideline_title": "Undescended Testes",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_undescended-testes_482351ae",
+        "guideline_title": "Undescended Testes",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "general anaesthesia at"
+      },
+      "source_text": "general anaesthesia at"
+    },
+    {
+      "id": "dc10e77d7e2306e43ed8c99f5da09f62c9f0455a8e4c1865f5a8b1bc3f846f8e",
+      "type": "SUPPORTED_BY",
+      "source_id": "redflag:appropriate-age",
+      "source_label": "RedFlag",
+      "target_id": "clinicalchunk:834630b53920b1fafd8806fd",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_undescended-testes_482351ae",
+      "guideline_title": "Undescended Testes",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_undescended-testes_482351ae",
+        "guideline_title": "Undescended Testes",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "appropriate age"
+      },
+      "source_text": "appropriate age"
+    },
+    {
+      "id": "3538bacf1819511d043daef295a26dfb14ec28c8534e01b980545d7d0b0362d9",
+      "type": "HAS_RED_FLAG",
+      "source_id": "disease:undescended-testis-cryptorchidism",
+      "source_label": "Disease",
+      "target_id": "redflag:appropriate-age",
+      "target_label": "RedFlag",
+      "document_id": "ICMR_STW_undescended-testes_482351ae",
+      "guideline_title": "Undescended Testes",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_undescended-testes_482351ae",
+        "guideline_title": "Undescended Testes",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "appropriate age"
+      },
+      "source_text": "appropriate age"
+    },
+    {
+      "id": "f85fcb911960d6e9c9acf9063ff90dc9a5bbfb4d467f6453ceab0894b68d7aa3",
+      "type": "SUPPORTED_BY",
+      "source_id": "redflag:investigate-counsel-and",
+      "source_label": "RedFlag",
+      "target_id": "clinicalchunk:834630b53920b1fafd8806fd",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_undescended-testes_482351ae",
+      "guideline_title": "Undescended Testes",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_undescended-testes_482351ae",
+        "guideline_title": "Undescended Testes",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "investigate, counsel and"
+      },
+      "source_text": "investigate, counsel and"
+    },
+    {
+      "id": "ea87929fc6c2a2e1e02daa4ba54517ae39d9a618f96613748fef6ebc0c64a1bc",
+      "type": "HAS_RED_FLAG",
+      "source_id": "disease:undescended-testis-cryptorchidism",
+      "source_label": "Disease",
+      "target_id": "redflag:investigate-counsel-and",
+      "target_label": "RedFlag",
+      "document_id": "ICMR_STW_undescended-testes_482351ae",
+      "guideline_title": "Undescended Testes",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_undescended-testes_482351ae",
+        "guideline_title": "Undescended Testes",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "investigate, counsel and"
+      },
+      "source_text": "investigate, counsel and"
+    },
+    {
+      "id": "b9cd912530c40dac5d82e26fbda3a491e029f28a8465117bdd74bf68fcd0e869",
+      "type": "SUPPORTED_BY",
+      "source_id": "redflag:operate-accordingly",
+      "source_label": "RedFlag",
+      "target_id": "clinicalchunk:834630b53920b1fafd8806fd",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_undescended-testes_482351ae",
+      "guideline_title": "Undescended Testes",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_undescended-testes_482351ae",
+        "guideline_title": "Undescended Testes",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "operate accordingly"
+      },
+      "source_text": "operate accordingly"
+    },
+    {
+      "id": "58ca90ce5ff627c9d10b47c8bf4363d7abfab3ce36a026ad4ea5a16799832bf2",
+      "type": "HAS_RED_FLAG",
+      "source_id": "disease:undescended-testis-cryptorchidism",
+      "source_label": "Disease",
+      "target_id": "redflag:operate-accordingly",
+      "target_label": "RedFlag",
+      "document_id": "ICMR_STW_undescended-testes_482351ae",
+      "guideline_title": "Undescended Testes",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_undescended-testes_482351ae",
+        "guideline_title": "Undescended Testes",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "operate accordingly"
+      },
+      "source_text": "operate accordingly"
+    },
+    {
+      "id": "79619dc7647d12cdfb28d0dcb256a18fcc8533633da891c90cf3d4effec9e25e",
+      "type": "SUPPORTED_BY",
+      "source_id": "redflag:and-first-week-follow-up",
+      "source_label": "RedFlag",
+      "target_id": "clinicalchunk:b5993f9b24d37df5780c6e10",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_undescended-testes_482351ae",
+      "guideline_title": "Undescended Testes",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_undescended-testes_482351ae",
+        "guideline_title": "Undescended Testes",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "and first week follow up"
+      },
+      "source_text": "and first week follow up"
+    },
+    {
+      "id": "c15fc63d8a6c988463f5fb33b65d5c8ff2e6ad2254481eee494b79bda0741525",
+      "type": "HAS_RED_FLAG",
+      "source_id": "disease:undescended-testis-cryptorchidism",
+      "source_label": "Disease",
+      "target_id": "redflag:and-first-week-follow-up",
+      "target_label": "RedFlag",
+      "document_id": "ICMR_STW_undescended-testes_482351ae",
+      "guideline_title": "Undescended Testes",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_undescended-testes_482351ae",
+        "guideline_title": "Undescended Testes",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "and first week follow up"
+      },
+      "source_text": "and first week follow up"
+    },
+    {
+      "id": "6dcc8d6da92f4c4f5c7147908c039f507202c339e32f54b4697851f026e9b7f6",
+      "type": "SUPPORTED_BY",
+      "source_id": "redflag:impalpable-testis",
+      "source_label": "RedFlag",
+      "target_id": "clinicalchunk:834630b53920b1fafd8806fd",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_undescended-testes_482351ae",
+      "guideline_title": "Undescended Testes",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_undescended-testes_482351ae",
+        "guideline_title": "Undescended Testes",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Impalpable testis"
+      },
+      "source_text": "Impalpable testis"
+    },
+    {
+      "id": "5e501dc36e65c50314c813808d56d327cf0500e1275024b10c122ff14eab2a96",
+      "type": "HAS_RED_FLAG",
+      "source_id": "disease:undescended-testis-cryptorchidism",
+      "source_label": "Disease",
+      "target_id": "redflag:impalpable-testis",
+      "target_label": "RedFlag",
+      "document_id": "ICMR_STW_undescended-testes_482351ae",
+      "guideline_title": "Undescended Testes",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_undescended-testes_482351ae",
+        "guideline_title": "Undescended Testes",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Impalpable testis"
+      },
+      "source_text": "Impalpable testis"
+    },
+    {
+      "id": "b120d0b222189447b9dc248ed0ae5f2b0bc6c7ede972558d25a655429adaf9ca",
+      "type": "SUPPORTED_BY",
+      "source_id": "redflag:undescended-testis",
+      "source_label": "RedFlag",
+      "target_id": "clinicalchunk:b5993f9b24d37df5780c6e10",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_undescended-testes_482351ae",
+      "guideline_title": "Undescended Testes",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_undescended-testes_482351ae",
+        "guideline_title": "Undescended Testes",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Undescended testis"
+      },
+      "source_text": "Undescended testis"
+    },
+    {
+      "id": "9833417aca57830bdbcd75fd717eda7264abfe68b9f2724396550aef825824ec",
+      "type": "HAS_RED_FLAG",
+      "source_id": "disease:undescended-testis-cryptorchidism",
+      "source_label": "Disease",
+      "target_id": "redflag:undescended-testis",
+      "target_label": "RedFlag",
+      "document_id": "ICMR_STW_undescended-testes_482351ae",
+      "guideline_title": "Undescended Testes",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_undescended-testes_482351ae",
+        "guideline_title": "Undescended Testes",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Undescended testis"
+      },
+      "source_text": "Undescended testis"
+    },
+    {
+      "id": "f1d6693b01d38aebe151bfccdc4dee91c5727d0ac2e551c7690e5adad81312d2",
+      "type": "SUPPORTED_BY",
+      "source_id": "redflag:open-orchiopexy-at-1-year-by",
+      "source_label": "RedFlag",
+      "target_id": "clinicalchunk:5831d4447d72a3c624a448da",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_undescended-testes_482351ae",
+      "guideline_title": "Undescended Testes",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_undescended-testes_482351ae",
+        "guideline_title": "Undescended Testes",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Open orchiopexy at 1 year by"
+      },
+      "source_text": "Open orchiopexy at 1 year by"
+    },
+    {
+      "id": "f1ff9a6ec7e0ec3095d83e4c9fdf8ae9a9bea45865a969f44e106304e0bcd7f1",
+      "type": "HAS_RED_FLAG",
+      "source_id": "disease:undescended-testis-cryptorchidism",
+      "source_label": "Disease",
+      "target_id": "redflag:open-orchiopexy-at-1-year-by",
+      "target_label": "RedFlag",
+      "document_id": "ICMR_STW_undescended-testes_482351ae",
+      "guideline_title": "Undescended Testes",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_undescended-testes_482351ae",
+        "guideline_title": "Undescended Testes",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Open orchiopexy at 1 year by"
+      },
+      "source_text": "Open orchiopexy at 1 year by"
+    },
+    {
+      "id": "f9c5854d6224901553b2595b80fef8c3efdc142b167c03570c6b6491c291d818",
+      "type": "SUPPORTED_BY",
+      "source_id": "redflag:paediatric-surgeon",
+      "source_label": "RedFlag",
+      "target_id": "clinicalchunk:834630b53920b1fafd8806fd",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_undescended-testes_482351ae",
+      "guideline_title": "Undescended Testes",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_undescended-testes_482351ae",
+        "guideline_title": "Undescended Testes",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Paediatric Surgeon"
+      },
+      "source_text": "Paediatric Surgeon"
+    },
+    {
+      "id": "4dcfd862880e9667cd569b501f7fa411cb02f25b426c7ffc1887ec79ddce4d38",
+      "type": "HAS_RED_FLAG",
+      "source_id": "disease:undescended-testis-cryptorchidism",
+      "source_label": "Disease",
+      "target_id": "redflag:paediatric-surgeon",
+      "target_label": "RedFlag",
+      "document_id": "ICMR_STW_undescended-testes_482351ae",
+      "guideline_title": "Undescended Testes",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_undescended-testes_482351ae",
+        "guideline_title": "Undescended Testes",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Paediatric Surgeon"
+      },
+      "source_text": "Paediatric Surgeon"
+    },
+    {
+      "id": "958012e2a0ef134b06a06d9b74d98c4665579eea090ab154158eec4615dbe961",
+      "type": "SUPPORTED_BY",
+      "source_id": "redflag:palpate-under-ga",
+      "source_label": "RedFlag",
+      "target_id": "clinicalchunk:5831d4447d72a3c624a448da",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_undescended-testes_482351ae",
+      "guideline_title": "Undescended Testes",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_undescended-testes_482351ae",
+        "guideline_title": "Undescended Testes",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Palpate under GA"
+      },
+      "source_text": "Palpate under GA"
+    },
+    {
+      "id": "ff44537201094a48cf43cfad94538b619a0bf29bf5fd4b51f5bddd01763ddb39",
+      "type": "HAS_RED_FLAG",
+      "source_id": "disease:undescended-testis-cryptorchidism",
+      "source_label": "Disease",
+      "target_id": "redflag:palpate-under-ga",
+      "target_label": "RedFlag",
+      "document_id": "ICMR_STW_undescended-testes_482351ae",
+      "guideline_title": "Undescended Testes",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_undescended-testes_482351ae",
+        "guideline_title": "Undescended Testes",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Palpate under GA"
+      },
+      "source_text": "Palpate under GA"
+    },
+    {
+      "id": "e3cb50e6e1f622b23b9be4577f6435907f543385c20883eaf0e5fa6479fec0f4",
+      "type": "SUPPORTED_BY",
+      "source_id": "redflag:laparoscopic-open",
+      "source_label": "RedFlag",
+      "target_id": "clinicalchunk:5831d4447d72a3c624a448da",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_undescended-testes_482351ae",
+      "guideline_title": "Undescended Testes",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_undescended-testes_482351ae",
+        "guideline_title": "Undescended Testes",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Laparoscopic/open"
+      },
+      "source_text": "Laparoscopic/open"
+    },
+    {
+      "id": "dcaee7b5218fd5e746ad6bbe77fb0eae70c0ead263f3868730c5eebcf1c66d36",
+      "type": "HAS_RED_FLAG",
+      "source_id": "disease:undescended-testis-cryptorchidism",
+      "source_label": "Disease",
+      "target_id": "redflag:laparoscopic-open",
+      "target_label": "RedFlag",
+      "document_id": "ICMR_STW_undescended-testes_482351ae",
+      "guideline_title": "Undescended Testes",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_undescended-testes_482351ae",
+        "guideline_title": "Undescended Testes",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Laparoscopic/open"
+      },
+      "source_text": "Laparoscopic/open"
+    },
+    {
+      "id": "fd6260e2f44caa44f6962a7630851dc6c165fafea25f5e722e1b79376b35a45a",
+      "type": "SUPPORTED_BY",
+      "source_id": "redflag:torsion-syndromic",
+      "source_label": "RedFlag",
+      "target_id": "clinicalchunk:5831d4447d72a3c624a448da",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_undescended-testes_482351ae",
+      "guideline_title": "Undescended Testes",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_undescended-testes_482351ae",
+        "guideline_title": "Undescended Testes",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "torsion /syndromic"
+      },
+      "source_text": "torsion /syndromic"
+    },
+    {
+      "id": "9e5c97a3c4f65816a6aeed64b8ddb50fcd59b077524568abbf6e9af5e506aacc",
+      "type": "HAS_RED_FLAG",
+      "source_id": "disease:undescended-testis-cryptorchidism",
+      "source_label": "Disease",
+      "target_id": "redflag:torsion-syndromic",
+      "target_label": "RedFlag",
+      "document_id": "ICMR_STW_undescended-testes_482351ae",
+      "guideline_title": "Undescended Testes",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_undescended-testes_482351ae",
+        "guideline_title": "Undescended Testes",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "torsion /syndromic"
+      },
+      "source_text": "torsion /syndromic"
+    },
+    {
+      "id": "dcb97cc18a970ad1ae159b4b1b023939d7889824699ee49fe5d14d97727f852c",
+      "type": "SUPPORTED_BY",
+      "source_id": "redflag:radiological-genetic-and",
+      "source_label": "RedFlag",
+      "target_id": "clinicalchunk:5831d4447d72a3c624a448da",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_undescended-testes_482351ae",
+      "guideline_title": "Undescended Testes",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_undescended-testes_482351ae",
+        "guideline_title": "Undescended Testes",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Radiological, genetic and"
+      },
+      "source_text": "Radiological, genetic and"
+    },
+    {
+      "id": "c91c1fa4625c284ae758e264312e8d50a0f7cf771c5eeb40c9b77ecb217b3308",
+      "type": "HAS_RED_FLAG",
+      "source_id": "disease:undescended-testis-cryptorchidism",
+      "source_label": "Disease",
+      "target_id": "redflag:radiological-genetic-and",
+      "target_label": "RedFlag",
+      "document_id": "ICMR_STW_undescended-testes_482351ae",
+      "guideline_title": "Undescended Testes",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_undescended-testes_482351ae",
+        "guideline_title": "Undescended Testes",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Radiological, genetic and"
+      },
+      "source_text": "Radiological, genetic and"
+    },
+    {
+      "id": "baef6e6a9e6aae93a52da94fcf55e753b0e46f53fa543612af47c09c9703be12",
+      "type": "SUPPORTED_BY",
+      "source_id": "redflag:hormonal-investigations",
+      "source_label": "RedFlag",
+      "target_id": "clinicalchunk:5831d4447d72a3c624a448da",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_undescended-testes_482351ae",
+      "guideline_title": "Undescended Testes",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_undescended-testes_482351ae",
+        "guideline_title": "Undescended Testes",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "hormonal investigations"
+      },
+      "source_text": "hormonal investigations"
+    },
+    {
+      "id": "bcb37631deec89d6ce91a879f5a7f966e5b9837b74cc61088bc4d79b4c9fa601",
+      "type": "HAS_RED_FLAG",
+      "source_id": "disease:undescended-testis-cryptorchidism",
+      "source_label": "Disease",
+      "target_id": "redflag:hormonal-investigations",
+      "target_label": "RedFlag",
+      "document_id": "ICMR_STW_undescended-testes_482351ae",
+      "guideline_title": "Undescended Testes",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_undescended-testes_482351ae",
+        "guideline_title": "Undescended Testes",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "hormonal investigations"
+      },
+      "source_text": "hormonal investigations"
+    },
+    {
+      "id": "1add2a5661380a1f2a4c789b41d617c64cac02db7e53599d7253113754ffd5b2",
+      "type": "SUPPORTED_BY",
+      "source_id": "redflag:orchiopexy-orchidectomy-and",
+      "source_label": "RedFlag",
+      "target_id": "clinicalchunk:5831d4447d72a3c624a448da",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_undescended-testes_482351ae",
+      "guideline_title": "Undescended Testes",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_undescended-testes_482351ae",
+        "guideline_title": "Undescended Testes",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "orchiopexy/orchidectomy and"
+      },
+      "source_text": "orchiopexy/orchidectomy and"
+    },
+    {
+      "id": "dc6707db96de817e45f840ca04542d8f992e8f2728f9557a02b5745aa59f5ad7",
+      "type": "HAS_RED_FLAG",
+      "source_id": "disease:undescended-testis-cryptorchidism",
+      "source_label": "Disease",
+      "target_id": "redflag:orchiopexy-orchidectomy-and",
+      "target_label": "RedFlag",
+      "document_id": "ICMR_STW_undescended-testes_482351ae",
+      "guideline_title": "Undescended Testes",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_undescended-testes_482351ae",
+        "guideline_title": "Undescended Testes",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "orchiopexy/orchidectomy and"
+      },
+      "source_text": "orchiopexy/orchidectomy and"
+    },
+    {
+      "id": "e272137ce0b8a0354c2551e27579a4f1ac30ac7ad785b9e1e59e454c698df634",
+      "type": "SUPPORTED_BY",
+      "source_id": "redflag:other-procedures-accordingly",
+      "source_label": "RedFlag",
+      "target_id": "clinicalchunk:5831d4447d72a3c624a448da",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_undescended-testes_482351ae",
+      "guideline_title": "Undescended Testes",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_undescended-testes_482351ae",
+        "guideline_title": "Undescended Testes",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "other procedures accordingly"
+      },
+      "source_text": "other procedures accordingly"
+    },
+    {
+      "id": "b3e112fea90e838474a3f7728c3d94097048cbd5f27349bb1ab3346fd148b0bb",
+      "type": "HAS_RED_FLAG",
+      "source_id": "disease:undescended-testis-cryptorchidism",
+      "source_label": "Disease",
+      "target_id": "redflag:other-procedures-accordingly",
+      "target_label": "RedFlag",
+      "document_id": "ICMR_STW_undescended-testes_482351ae",
+      "guideline_title": "Undescended Testes",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_undescended-testes_482351ae",
+        "guideline_title": "Undescended Testes",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "other procedures accordingly"
+      },
+      "source_text": "other procedures accordingly"
+    },
+    {
+      "id": "1179ac2bd05975a2f5db70746c7a005d890ebc4c31f480a6a16645df5e1250ef",
+      "type": "SUPPORTED_BY",
+      "source_id": "redflag:disorders-of-sexual",
+      "source_label": "RedFlag",
+      "target_id": "clinicalchunk:5831d4447d72a3c624a448da",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_undescended-testes_482351ae",
+      "guideline_title": "Undescended Testes",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_undescended-testes_482351ae",
+        "guideline_title": "Undescended Testes",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Disorders of Sexual"
+      },
+      "source_text": "Disorders of Sexual"
+    },
+    {
+      "id": "634402cda9580196e145f000392e90c904de60cbe741af6b76e80069092ec1a0",
+      "type": "HAS_RED_FLAG",
+      "source_id": "disease:undescended-testis-cryptorchidism",
+      "source_label": "Disease",
+      "target_id": "redflag:disorders-of-sexual",
+      "target_label": "RedFlag",
+      "document_id": "ICMR_STW_undescended-testes_482351ae",
+      "guideline_title": "Undescended Testes",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_undescended-testes_482351ae",
+        "guideline_title": "Undescended Testes",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Disorders of Sexual"
+      },
+      "source_text": "Disorders of Sexual"
+    },
+    {
+      "id": "42f156ec92816ac538326146bfde1a007de5b80930f8db90eaf8682a1290e638",
+      "type": "SUPPORTED_BY",
+      "source_id": "redflag:differentiation",
+      "source_label": "RedFlag",
+      "target_id": "clinicalchunk:5831d4447d72a3c624a448da",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_undescended-testes_482351ae",
+      "guideline_title": "Undescended Testes",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_undescended-testes_482351ae",
+        "guideline_title": "Undescended Testes",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Differentiation"
+      },
+      "source_text": "Differentiation"
+    },
+    {
+      "id": "7363ab9baa35f8b81a6379979e7216569fee987df6c8c8a7d9c53cd7e5be8fef",
+      "type": "HAS_RED_FLAG",
+      "source_id": "disease:undescended-testis-cryptorchidism",
+      "source_label": "Disease",
+      "target_id": "redflag:differentiation",
+      "target_label": "RedFlag",
+      "document_id": "ICMR_STW_undescended-testes_482351ae",
+      "guideline_title": "Undescended Testes",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_undescended-testes_482351ae",
+        "guideline_title": "Undescended Testes",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Differentiation"
+      },
+      "source_text": "Differentiation"
+    },
+    {
+      "id": "1030a5cfae1736f89b9d12d4aec436a2fac52d06410aa9d1b87e3ac46e135748",
+      "type": "SUPPORTED_BY",
+      "source_id": "redflag:testis-with-severe",
+      "source_label": "RedFlag",
+      "target_id": "clinicalchunk:de48bcca7d28b39f60d4f684",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_undescended-testes_482351ae",
+      "guideline_title": "Undescended Testes",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_undescended-testes_482351ae",
+        "guideline_title": "Undescended Testes",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "testis with severe"
+      },
+      "source_text": "testis with severe"
+    },
+    {
+      "id": "3efaf995956dbb31398e48d7ebe711ddb819fd966b14329eb7d5c40e2f395dba",
+      "type": "HAS_RED_FLAG",
+      "source_id": "disease:undescended-testis-cryptorchidism",
+      "source_label": "Disease",
+      "target_id": "redflag:testis-with-severe",
+      "target_label": "RedFlag",
+      "document_id": "ICMR_STW_undescended-testes_482351ae",
+      "guideline_title": "Undescended Testes",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_undescended-testes_482351ae",
+        "guideline_title": "Undescended Testes",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "testis with severe"
+      },
+      "source_text": "testis with severe"
+    },
+    {
+      "id": "fd47c77ee60b81d70208b6d58307aaed676a2d7491834e62f1f07a9eae384b58",
+      "type": "SUPPORTED_BY",
+      "source_id": "redflag:painful-lump-in",
+      "source_label": "RedFlag",
+      "target_id": "clinicalchunk:de48bcca7d28b39f60d4f684",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_undescended-testes_482351ae",
+      "guideline_title": "Undescended Testes",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_undescended-testes_482351ae",
+        "guideline_title": "Undescended Testes",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "painful lump in"
+      },
+      "source_text": "painful lump in"
+    },
+    {
+      "id": "45e7387e3d5d968ca731d6b7e8f1fc262c3f79a63f902e20b0c2829d1c3489b4",
+      "type": "HAS_RED_FLAG",
+      "source_id": "disease:undescended-testis-cryptorchidism",
+      "source_label": "Disease",
+      "target_id": "redflag:painful-lump-in",
+      "target_label": "RedFlag",
+      "document_id": "ICMR_STW_undescended-testes_482351ae",
+      "guideline_title": "Undescended Testes",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_undescended-testes_482351ae",
+        "guideline_title": "Undescended Testes",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "painful lump in"
+      },
+      "source_text": "painful lump in"
+    },
+    {
+      "id": "a0f79d5087491f4216391bf5dd2b5f60611be644445e6a8063d08b239173409e",
+      "type": "SUPPORTED_BY",
+      "source_id": "redflag:testis-with-large",
+      "source_label": "RedFlag",
+      "target_id": "clinicalchunk:633b78876fba04c0b3107a64",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_undescended-testes_482351ae",
+      "guideline_title": "Undescended Testes",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_undescended-testes_482351ae",
+        "guideline_title": "Undescended Testes",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "testis with large"
+      },
+      "source_text": "testis with large"
+    },
+    {
+      "id": "6d53bbfb079d0e5330ca1a81c8855a5e986aef6ec581d7765d0ba267a6efff54",
+      "type": "HAS_RED_FLAG",
+      "source_id": "disease:undescended-testis-cryptorchidism",
+      "source_label": "Disease",
+      "target_id": "redflag:testis-with-large",
+      "target_label": "RedFlag",
+      "document_id": "ICMR_STW_undescended-testes_482351ae",
+      "guideline_title": "Undescended Testes",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_undescended-testes_482351ae",
+        "guideline_title": "Undescended Testes",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "testis with large"
+      },
+      "source_text": "testis with large"
+    },
+    {
+      "id": "8f1c3bd5c61b4e63ba04f8ed4a404cc59eee5154d15370c23601e1ed38430cec",
+      "type": "SUPPORTED_BY",
+      "source_id": "redflag:inguinal-hernia",
+      "source_label": "RedFlag",
+      "target_id": "clinicalchunk:633b78876fba04c0b3107a64",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_undescended-testes_482351ae",
+      "guideline_title": "Undescended Testes",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_undescended-testes_482351ae",
+        "guideline_title": "Undescended Testes",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "inguinal hernia"
+      },
+      "source_text": "inguinal hernia"
+    },
+    {
+      "id": "a46cf779f20bc315c13015c6ed7259a26e5da9de6f6269a66923050249f96771",
+      "type": "HAS_RED_FLAG",
+      "source_id": "disease:undescended-testis-cryptorchidism",
+      "source_label": "Disease",
+      "target_id": "redflag:inguinal-hernia",
+      "target_label": "RedFlag",
+      "document_id": "ICMR_STW_undescended-testes_482351ae",
+      "guideline_title": "Undescended Testes",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_undescended-testes_482351ae",
+        "guideline_title": "Undescended Testes",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "inguinal hernia"
+      },
+      "source_text": "inguinal hernia"
+    },
+    {
+      "id": "d5193e0360952aa11f96cee48bc4a39682fc01d1ed70b48baff0892ef647c9bb",
+      "type": "SUPPORTED_BY",
+      "source_id": "referralcriteria:refer-to-centre-with-paediatric",
+      "source_label": "ReferralCriteria",
+      "target_id": "clinicalchunk:834630b53920b1fafd8806fd",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_undescended-testes_482351ae",
+      "guideline_title": "Undescended Testes",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_undescended-testes_482351ae",
+        "guideline_title": "Undescended Testes",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Refer to centre with paediatric"
+      },
+      "source_text": "Refer to centre with paediatric"
+    },
+    {
+      "id": "f1016931f0e45ac78b7e2e75da5ac95f4d2b460d5225bf2d7bd077bc06199837",
+      "type": "REFER_IF",
+      "source_id": "disease:undescended-testis-cryptorchidism",
+      "source_label": "Disease",
+      "target_id": "referralcriteria:refer-to-centre-with-paediatric",
+      "target_label": "ReferralCriteria",
+      "document_id": "ICMR_STW_undescended-testes_482351ae",
+      "guideline_title": "Undescended Testes",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_undescended-testes_482351ae",
+        "guideline_title": "Undescended Testes",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Refer to centre with paediatric"
+      },
+      "source_text": "Refer to centre with paediatric"
+    },
+    {
+      "id": "a192b0061ebf48c91fdd4b44e90fd5aa69d5d5b92bd3e2887c1c896fa4d0abed",
+      "type": "SUPPORTED_BY",
+      "source_id": "referralcriteria:present-refer-immediately-to",
+      "source_label": "ReferralCriteria",
+      "target_id": "clinicalchunk:834630b53920b1fafd8806fd",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_STW_undescended-testes_482351ae",
+      "guideline_title": "Undescended Testes",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_undescended-testes_482351ae",
+        "guideline_title": "Undescended Testes",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "present , refer immediately to"
+      },
+      "source_text": "present , refer immediately to"
+    },
+    {
+      "id": "eee60679a862b996c6d9e88abfa64f62e22b1ed4c6b00111c694a0c61545d312",
+      "type": "REFER_IF",
+      "source_id": "disease:undescended-testis-cryptorchidism",
+      "source_label": "Disease",
+      "target_id": "referralcriteria:present-refer-immediately-to",
+      "target_label": "ReferralCriteria",
+      "document_id": "ICMR_STW_undescended-testes_482351ae",
+      "guideline_title": "Undescended Testes",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_STW_undescended-testes_482351ae",
+        "guideline_title": "Undescended Testes",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "present , refer immediately to"
+      },
+      "source_text": "present , refer immediately to"
+    }
+  ]
+}

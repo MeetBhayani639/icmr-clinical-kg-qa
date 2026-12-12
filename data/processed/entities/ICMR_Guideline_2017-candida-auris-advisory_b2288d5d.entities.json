@@ -1,0 +1,1761 @@
+{
+  "document_id": "ICMR_Guideline_2017-candida-auris-advisory_b2288d5d",
+  "guideline_title": "2017-Candida Auris Advisory",
+  "source_checksum": "c73123158c6ceb9ed8e907e75ee5ffafd202cb4d916e7e552e59345aa0e57196",
+  "extraction_method": "rule_nlp_extracted",
+  "node_count": 33,
+  "relationship_count": 50,
+  "nodes": [
+    {
+      "id": "guideline:2017-candida-auris-advisory",
+      "label": "Guideline",
+      "name": "2017-Candida Auris Advisory",
+      "document_id": "ICMR_Guideline_2017-candida-auris-advisory_b2288d5d",
+      "guideline_title": "2017-Candida Auris Advisory",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_Guideline_2017-candida-auris-advisory_b2288d5d",
+          "guideline_title": "2017-Candida Auris Advisory",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "2017-Candida Auris Advisory"
+        }
+      ],
+      "properties": {
+        "source_url": "https://www.icmr.gov.in/icmrobject/custom_data/pdf/resource-guidelines/candida_Auris.pdf",
+        "original_filename": "ICMR_Guideline_2017-candida-auris-advisory_b2288d5d.pdf",
+        "specialty": "Antimicrobial Resistance",
+        "publication_year": 2017,
+        "version": "2017"
+      }
+    },
+    {
+      "id": "organization:indian-council-of-medical-research",
+      "label": "Organization",
+      "name": "Indian Council of Medical Research",
+      "document_id": "ICMR_Guideline_2017-candida-auris-advisory_b2288d5d",
+      "guideline_title": "2017-Candida Auris Advisory",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_Guideline_2017-candida-auris-advisory_b2288d5d",
+          "guideline_title": "2017-Candida Auris Advisory",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "infections with high mortality. Indian Council of Medical Research(ICMR) is aware of the numerous"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "clinicalchunk:904d65742afb3789d94affc6",
+      "label": "ClinicalChunk",
+      "name": "1 Background: Candida auris, a multi-drug resistant yeast, has been reported to cause cutaneous and invasive infections with high mortality. Indian Council of Medical Research(ICMR) is aware of the numerous outbreaks of C. auris reported globally and from India. Since 2009, the infection has been reported globally from many countries within a short period of time [1-18]. The whole genome sequence analysis of the isolates collected from different geographical locations showed minimal difference among the isolatessuggesting simultaneous emergence of C. aurisinfection at multiple geographical location, rather than spread from one place to another [14]. The isolation of fungus from patients’ environment, hands of healthcare workers, and from skin and mucosa of the hospitalized patients indicate the agent is nosocomially spreading. C. auris forms non-dispersible cell aggregates and persists f",
+      "document_id": "ICMR_Guideline_2017-candida-auris-advisory_b2288d5d",
+      "guideline_title": "2017-Candida Auris Advisory",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_Guideline_2017-candida-auris-advisory_b2288d5d",
+          "guideline_title": "2017-Candida Auris Advisory",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "1 Background: Candida auris, a multi-drug resistant yeast, has been reported to cause cutaneous and invasive infections with high mortality. Indian Council of Medical Research(ICMR) is aware of the numerous outbreaks of C. auris reported globally and from India. Since 2009, the infection has been reported globally from many countries within a short period of time [1-18]. The whole genome sequence analysis of the isolates collected from different geographical locations showed minimal difference a"
+        }
+      ],
+      "properties": {
+        "text": "1 Background: Candida auris, a multi-drug resistant yeast, has been reported to cause cutaneous and invasive infections with high mortality. Indian Council of Medical Research(ICMR) is aware of the numerous outbreaks of C. auris reported globally and from India. Since 2009, the infection has been reported globally from many countries within a short period of time [1-18]. The whole genome sequence analysis of the isolates collected from different geographical locations showed minimal difference among the isolatessuggesting simultaneous emergence of C. aurisinfection at multiple geographical location, rather than spread from one place to another [14]. The isolation of fungus from patients’ environment, hands of healthcare workers, and from skin and mucosa of the hospitalized patients indicate the agent is nosocomially spreading. C. auris forms non-dispersible cell aggregates and persists f",
+        "status": "extracted"
+      }
+    },
+    {
+      "id": "clinicalchunk:b9aa87fa8e36cf700c30dc28",
+      "label": "ClinicalChunk",
+      "name": "or longer time in environment in addition to its thermotolerant and salt tolerant properties. It has the ability to adhere to polymeric surfaces forming biofilms and resist the activity of antifungal drugs. The yeast is misidentified by common phenotypic automated systems as C. haemulonii, C. famata, C. sake, Saccharomyces cerevisiae, Rhodotorulaglutinis, C. lusitaniae, C.guilliermondiior C. parapsilosis. [18, 19]. Definite confirmation of the species can be done by either MALDI-TOF with upgraded database or DNA sequencing, which are not frequently available in diagnostic laboratories.The high drug resistance and mortality (33-72%) are other challenges associated with C. auris candidemia. [11,18,19] Unlike other Candidaspecies, the fungus acquires rapid resistance to azoles, polyene and even echinocandin. C. auris infection has been reported from many hospitals across this country since",
+      "document_id": "ICMR_Guideline_2017-candida-auris-advisory_b2288d5d",
+      "guideline_title": "2017-Candida Auris Advisory",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_Guideline_2017-candida-auris-advisory_b2288d5d",
+          "guideline_title": "2017-Candida Auris Advisory",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "or longer time in environment in addition to its thermotolerant and salt tolerant properties. It has the ability to adhere to polymeric surfaces forming biofilms and resist the activity of antifungal drugs. The yeast is misidentified by common phenotypic automated systems as C. haemulonii, C. famata, C. sake, Saccharomyces cerevisiae, Rhodotorulaglutinis, C. lusitaniae, C.guilliermondiior C. parapsilosis. [18, 19]. Definite confirmation of the species can be done by either MALDI-TOF with upgrade"
+        }
+      ],
+      "properties": {
+        "text": "or longer time in environment in addition to its thermotolerant and salt tolerant properties. It has the ability to adhere to polymeric surfaces forming biofilms and resist the activity of antifungal drugs. The yeast is misidentified by common phenotypic automated systems as C. haemulonii, C. famata, C. sake, Saccharomyces cerevisiae, Rhodotorulaglutinis, C. lusitaniae, C.guilliermondiior C. parapsilosis. [18, 19]. Definite confirmation of the species can be done by either MALDI-TOF with upgraded database or DNA sequencing, which are not frequently available in diagnostic laboratories.The high drug resistance and mortality (33-72%) are other challenges associated with C. auris candidemia. [11,18,19] Unlike other Candidaspecies, the fungus acquires rapid resistance to azoles, polyene and even echinocandin. C. auris infection has been reported from many hospitals across this country since",
+        "status": "extracted"
+      }
+    },
+    {
+      "id": "clinicalchunk:8c936e4757cf1ea40c4ac168",
+      "label": "ClinicalChunk",
+      "name": "2011 [2, 3, 10]. The conventional phenotypic methods fail to identify the species and require molecular techniques. Globally several warnings and advisories have been provided : Centers for Disease Control and Prevention (CDC), Atlanta; Public Health England (PHE), London; European Centre for Disease Prevention and Control (ECDC), Europe. The present advisory note is for all hospitals of this country The emergence of C. auris in India was noted in sporadic outbreaks and in a multicentre study of candidemia across 27 ICUs in 2011 [2-3, 10-11].The fungus was the causative agent in 5.3% (74/1400) of these episodes, ranking fifth of the agents causing candidemia[10, 11]. The isolates from India had been found to be clonal and genotypically distinct from Japanese and Korean isolates [2, 3]. The significant risk factors associated with C. auris candidemia included admission in over-capacity pu",
+      "document_id": "ICMR_Guideline_2017-candida-auris-advisory_b2288d5d",
+      "guideline_title": "2017-Candida Auris Advisory",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_Guideline_2017-candida-auris-advisory_b2288d5d",
+          "guideline_title": "2017-Candida Auris Advisory",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "2011 [2, 3, 10]. The conventional phenotypic methods fail to identify the species and require molecular techniques. Globally several warnings and advisories have been provided : Centers for Disease Control and Prevention (CDC), Atlanta; Public Health England (PHE), London; European Centre for Disease Prevention and Control (ECDC), Europe. The present advisory note is for all hospitals of this country The emergence of C. auris in India was noted in sporadic outbreaks and in a multicentre study of"
+        }
+      ],
+      "properties": {
+        "text": "2011 [2, 3, 10]. The conventional phenotypic methods fail to identify the species and require molecular techniques. Globally several warnings and advisories have been provided : Centers for Disease Control and Prevention (CDC), Atlanta; Public Health England (PHE), London; European Centre for Disease Prevention and Control (ECDC), Europe. The present advisory note is for all hospitals of this country The emergence of C. auris in India was noted in sporadic outbreaks and in a multicentre study of candidemia across 27 ICUs in 2011 [2-3, 10-11].The fungus was the causative agent in 5.3% (74/1400) of these episodes, ranking fifth of the agents causing candidemia[10, 11]. The isolates from India had been found to be clonal and genotypically distinct from Japanese and Korean isolates [2, 3]. The significant risk factors associated with C. auris candidemia included admission in over-capacity pu",
+        "status": "extracted"
+      }
+    },
+    {
+      "id": "clinicalchunk:22f535187cccb2f00024c6fa",
+      "label": "ClinicalChunk",
+      "name": "blic sector hospitals, previous antifungal exposure, respiratory illness, vascular surgery and multiple interventions. The multiple medical interventions in ICU patients may account for high rate of the disease even in less morbid patients. Other than blood, the fungus has been isolated from a young girl with vulvovaginitis and a case of fatal pericarditis with end stage liver disease [20, 21]. Healthcare providers need to be vigilant for C. auris infections and colonization particularly in those patients who have long ICU stay and are previously exposed to antifungals. Identification and susceptibility testing Rapid and accurate identification of C. auris and adherence to infection control practices, along with ongoing public health surveillance and investigations, are needed to combat the spread of C. auris in India. The agent requires specialized method of identification, ascommonly u",
+      "document_id": "ICMR_Guideline_2017-candida-auris-advisory_b2288d5d",
+      "guideline_title": "2017-Candida Auris Advisory",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_Guideline_2017-candida-auris-advisory_b2288d5d",
+          "guideline_title": "2017-Candida Auris Advisory",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "blic sector hospitals, previous antifungal exposure, respiratory illness, vascular surgery and multiple interventions. The multiple medical interventions in ICU patients may account for high rate of the disease even in less morbid patients. Other than blood, the fungus has been isolated from a young girl with vulvovaginitis and a case of fatal pericarditis with end stage liver disease [20, 21]. Healthcare providers need to be vigilant for C. auris infections and colonization particularly in thos"
+        }
+      ],
+      "properties": {
+        "text": "blic sector hospitals, previous antifungal exposure, respiratory illness, vascular surgery and multiple interventions. The multiple medical interventions in ICU patients may account for high rate of the disease even in less morbid patients. Other than blood, the fungus has been isolated from a young girl with vulvovaginitis and a case of fatal pericarditis with end stage liver disease [20, 21]. Healthcare providers need to be vigilant for C. auris infections and colonization particularly in those patients who have long ICU stay and are previously exposed to antifungals. Identification and susceptibility testing Rapid and accurate identification of C. auris and adherence to infection control practices, along with ongoing public health surveillance and investigations, are needed to combat the spread of C. auris in India. The agent requires specialized method of identification, ascommonly u",
+        "status": "extracted"
+      }
+    },
+    {
+      "id": "clinicalchunk:7948ef519056286fd2c17834",
+      "label": "ClinicalChunk",
+      "name": "sed automated phenotypic systems like Vitek 2, API20C-AUX, Auxacolor, Phoenix and Microscancanlabel C. auris as C. haemulonii, C. famata, C. sake, S. cerevisiae, R. glutinis, C. lusitaniae, C.guilliermondiior C. parapsilosis[18,19].Reliable identification is given by either MALDI-TOF with upgraded database or sequencing of internal transcribed spacer and D/D2 regions of ribosomal DNA. However, it has been",
+      "document_id": "ICMR_Guideline_2017-candida-auris-advisory_b2288d5d",
+      "guideline_title": "2017-Candida Auris Advisory",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_Guideline_2017-candida-auris-advisory_b2288d5d",
+          "guideline_title": "2017-Candida Auris Advisory",
+          "page_number": 1,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "sed automated phenotypic systems like Vitek 2, API20C-AUX, Auxacolor, Phoenix and Microscancanlabel C. auris as C. haemulonii, C. famata, C. sake, S. cerevisiae, R. glutinis, C. lusitaniae, C.guilliermondiior C. parapsilosis[18,19].Reliable identification is given by either MALDI-TOF with upgraded database or sequencing of internal transcribed spacer and D/D2 regions of ribosomal DNA. However, it has been"
+        }
+      ],
+      "properties": {
+        "text": "sed automated phenotypic systems like Vitek 2, API20C-AUX, Auxacolor, Phoenix and Microscancanlabel C. auris as C. haemulonii, C. famata, C. sake, S. cerevisiae, R. glutinis, C. lusitaniae, C.guilliermondiior C. parapsilosis[18,19].Reliable identification is given by either MALDI-TOF with upgraded database or sequencing of internal transcribed spacer and D/D2 regions of ribosomal DNA. However, it has been",
+        "status": "extracted"
+      }
+    },
+    {
+      "id": "clinicalchunk:9f4dd1c7f8f6cdf6c5e66f9e",
+      "label": "ClinicalChunk",
+      "name": "2 observed that C. auris grows at 42° C, but fails to grow in presence of 0.01% or 0.1% cycloheximide, and can ferment dextrose, dulcitol, mannitol [22, 23]. There are challenges in antifungal susceptibility testing for C. auris. Epidemiological cut off values (ECVs) or clinical breakpoints are still not defined, and variation has been noted by different methods of susceptibility testing [24]. Treatment Candida auris is often multidrug resistant and can lead to high mortality (33-72%) in candidemia[11, 18, 19].At present, overall resistance pattern is seen as: Resistance to fluconazole - >90%, voriconazole ~ 50%, Amphotericin B –>30%, Echinocandins – 7-10% [2-19]. • There is no consensus for optimal treatment due to variation of susceptibility. • Uniform opinion – fluconazole should be avoided. • Antifungal susceptibility testing is highly desirable. • Echinocandins remain the first-line",
+      "document_id": "ICMR_Guideline_2017-candida-auris-advisory_b2288d5d",
+      "guideline_title": "2017-Candida Auris Advisory",
+      "page_number": 2,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_Guideline_2017-candida-auris-advisory_b2288d5d",
+          "guideline_title": "2017-Candida Auris Advisory",
+          "page_number": 2,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "2 observed that C. auris grows at 42° C, but fails to grow in presence of 0.01% or 0.1% cycloheximide, and can ferment dextrose, dulcitol, mannitol [22, 23]. There are challenges in antifungal susceptibility testing for C. auris. Epidemiological cut off values (ECVs) or clinical breakpoints are still not defined, and variation has been noted by different methods of susceptibility testing [24]. Treatment Candida auris is often multidrug resistant and can lead to high mortality (33-72%) in candide"
+        }
+      ],
+      "properties": {
+        "text": "2 observed that C. auris grows at 42° C, but fails to grow in presence of 0.01% or 0.1% cycloheximide, and can ferment dextrose, dulcitol, mannitol [22, 23]. There are challenges in antifungal susceptibility testing for C. auris. Epidemiological cut off values (ECVs) or clinical breakpoints are still not defined, and variation has been noted by different methods of susceptibility testing [24]. Treatment Candida auris is often multidrug resistant and can lead to high mortality (33-72%) in candidemia[11, 18, 19].At present, overall resistance pattern is seen as: Resistance to fluconazole - >90%, voriconazole ~ 50%, Amphotericin B –>30%, Echinocandins – 7-10% [2-19]. • There is no consensus for optimal treatment due to variation of susceptibility. • Uniform opinion – fluconazole should be avoided. • Antifungal susceptibility testing is highly desirable. • Echinocandins remain the first-line",
+        "status": "extracted"
+      }
+    },
+    {
+      "id": "clinicalchunk:ae16d4cc8cdfd3a316b0f357",
+      "label": "ClinicalChunk",
+      "name": "therapy for C. auris infection, however, caspofungin shown to be inactive against C. auris biofilms. • Flucytosine (MIC50, 0.125–1 μg/ml) has shown good activity for urinary tract infection, but the drug should not be used alone. • Posaconazole (range, 0.06–1 μg/ml) shows excellent in vitro activity against C. auris, but no data available on use in patients. Prevention and Infection control [25-27] Candida auris has caused outbreaks in many hospitals. Patients can get rapidly colonized by the yeast after admission in healthcare facilities. Colonization occurs most commonly in the axilla, followed by the groin and rectum. Patients with diarrhoea in intensive care unit may be at a higher risk for persistent colonization. Patient care-articles that are shared between patients have a high chance of getting contaminated after use on infected and colonized patients. Temperature probes and ECG",
+      "document_id": "ICMR_Guideline_2017-candida-auris-advisory_b2288d5d",
+      "guideline_title": "2017-Candida Auris Advisory",
+      "page_number": 2,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_Guideline_2017-candida-auris-advisory_b2288d5d",
+          "guideline_title": "2017-Candida Auris Advisory",
+          "page_number": 2,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "therapy for C. auris infection, however, caspofungin shown to be inactive against C. auris biofilms. • Flucytosine (MIC50, 0.125–1 µg/ml) has shown good activity for urinary tract infection, but the drug should not be used alone. • Posaconazole (range, 0.06–1 µg/ml) shows excellent in vitro activity against C. auris, but no data available on use in patients. Prevention and Infection control [25-27] Candida auris has caused outbreaks in many hospitals. Patients can get rapidly colonized by the ye"
+        }
+      ],
+      "properties": {
+        "text": "therapy for C. auris infection, however, caspofungin shown to be inactive against C. auris biofilms. • Flucytosine (MIC50, 0.125–1 µg/ml) has shown good activity for urinary tract infection, but the drug should not be used alone. • Posaconazole (range, 0.06–1 µg/ml) shows excellent in vitro activity against C. auris, but no data available on use in patients. Prevention and Infection control [25-27] Candida auris has caused outbreaks in many hospitals. Patients can get rapidly colonized by the yeast after admission in healthcare facilities. Colonization occurs most commonly in the axilla, followed by the groin and rectum. Patients with diarrhoea in intensive care unit may be at a higher risk for persistent colonization. Patient care-articles that are shared between patients have a high chance of getting contaminated after use on infected and colonized patients. Temperature probes and ECG",
+        "status": "extracted"
+      }
+    },
+    {
+      "id": "clinicalchunk:bed09194776a2fcc98d40025",
+      "label": "ClinicalChunk",
+      "name": "and other leads attached to ventilator have been reported in studies to get contaminated and help in spread to non-colonized patients. Infection Prevention Measures for the infected or colonized patient: Standard as well as contact precautions should be implemented while caring for patients with suspected or confirmed C. auris infection • Wherever feasible, these patients should be kept in isolated rooms or with other patients with the same infection. Patients with diarrhoea may be at a higher risk to transmit the organism to other patients and self-colonization at multiple sites. It may be useful to cohort or semi-cohort these patients away from other patients. • Hand-hygiene using WHO recommended all six steps should be followed strictly by all staff and patient attendants before and after contact. Both soap and water and alcohol hand sanitisers with or without chlorhexidine have been",
+      "document_id": "ICMR_Guideline_2017-candida-auris-advisory_b2288d5d",
+      "guideline_title": "2017-Candida Auris Advisory",
+      "page_number": 2,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_Guideline_2017-candida-auris-advisory_b2288d5d",
+          "guideline_title": "2017-Candida Auris Advisory",
+          "page_number": 2,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "and other leads attached to ventilator have been reported in studies to get contaminated and help in spread to non-colonized patients. Infection Prevention Measures for the infected or colonized patient: Standard as well as contact precautions should be implemented while caring for patients with suspected or confirmed C. auris infection • Wherever feasible, these patients should be kept in isolated rooms or with other patients with the same infection. Patients with diarrhoea may be at a higher r"
+        }
+      ],
+      "properties": {
+        "text": "and other leads attached to ventilator have been reported in studies to get contaminated and help in spread to non-colonized patients. Infection Prevention Measures for the infected or colonized patient: Standard as well as contact precautions should be implemented while caring for patients with suspected or confirmed C. auris infection • Wherever feasible, these patients should be kept in isolated rooms or with other patients with the same infection. Patients with diarrhoea may be at a higher risk to transmit the organism to other patients and self-colonization at multiple sites. It may be useful to cohort or semi-cohort these patients away from other patients. • Hand-hygiene using WHO recommended all six steps should be followed strictly by all staff and patient attendants before and after contact. Both soap and water and alcohol hand sanitisers with or without chlorhexidine have been",
+        "status": "extracted"
+      }
+    },
+    {
+      "id": "clinicalchunk:4d02ccedbd410d72716c58cb",
+      "label": "ClinicalChunk",
+      "name": "found to be equally effective in eradicating hand carriage of C. auris. Wearing of gloves should not be used as a substitute for hand hygiene. • There should be a dedicated routine equipment for these infectious individuals (ventilators etc.) • Catheter care bundles and care of tracheostomy sites. • If a procedure (e.g. dialysis) has to be performed on an infected or a colonized patient, then he/she should be the last patient of the day, if possible. Environmental control measures: As C. auris is known to persist in environment for long time, it is important to disinfect surfaces around infected and colonized patients. The routinely used disinfectants (hypochlorite, hydrogen peroxide, quaternary ammonium compounds, phenol and alcohols) are effective to remove C. auris from environmental surfaces. However, it is important that the manufacturers’ recommended concentration and contact time",
+      "document_id": "ICMR_Guideline_2017-candida-auris-advisory_b2288d5d",
+      "guideline_title": "2017-Candida Auris Advisory",
+      "page_number": 2,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_Guideline_2017-candida-auris-advisory_b2288d5d",
+          "guideline_title": "2017-Candida Auris Advisory",
+          "page_number": 2,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "found to be equally effective in eradicating hand carriage of C. auris. Wearing of gloves should not be used as a substitute for hand hygiene. • There should be a dedicated routine equipment for these infectious individuals (ventilators etc.) • Catheter care bundles and care of tracheostomy sites. • If a procedure (e.g. dialysis) has to be performed on an infected or a colonized patient, then he/she should be the last patient of the day, if possible. Environmental control measures: As C. auris i"
+        }
+      ],
+      "properties": {
+        "text": "found to be equally effective in eradicating hand carriage of C. auris. Wearing of gloves should not be used as a substitute for hand hygiene. • There should be a dedicated routine equipment for these infectious individuals (ventilators etc.) • Catheter care bundles and care of tracheostomy sites. • If a procedure (e.g. dialysis) has to be performed on an infected or a colonized patient, then he/she should be the last patient of the day, if possible. Environmental control measures: As C. auris is known to persist in environment for long time, it is important to disinfect surfaces around infected and colonized patients. The routinely used disinfectants (hypochlorite, hydrogen peroxide, quaternary ammonium compounds, phenol and alcohols) are effective to remove C. auris from environmental surfaces. However, it is important that the manufacturers’ recommended concentration and contact time",
+        "status": "extracted"
+      }
+    },
+    {
+      "id": "clinicalchunk:d108c0f08eb77f7c1e251d73",
+      "label": "ClinicalChunk",
+      "name": "be followed strictly. The two-bowl or three-bowl method should be adopted for the disinfection of surfaces. For terminal cleaning, fogging by hydrogen peroxide vaporshas been used to disinfect patient rooms.",
+      "document_id": "ICMR_Guideline_2017-candida-auris-advisory_b2288d5d",
+      "guideline_title": "2017-Candida Auris Advisory",
+      "page_number": 2,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_Guideline_2017-candida-auris-advisory_b2288d5d",
+          "guideline_title": "2017-Candida Auris Advisory",
+          "page_number": 2,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "be followed strictly. The two-bowl or three-bowl method should be adopted for the disinfection of surfaces. For terminal cleaning, fogging by hydrogen peroxide vaporshas been used to disinfect patient rooms."
+        }
+      ],
+      "properties": {
+        "text": "be followed strictly. The two-bowl or three-bowl method should be adopted for the disinfection of surfaces. For terminal cleaning, fogging by hydrogen peroxide vaporshas been used to disinfect patient rooms.",
+        "status": "extracted"
+      }
+    },
+    {
+      "id": "medication:fluconazole",
+      "label": "Medication",
+      "name": "fluconazole",
+      "document_id": "ICMR_Guideline_2017-candida-auris-advisory_b2288d5d",
+      "guideline_title": "2017-Candida Auris Advisory",
+      "page_number": 2,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_Guideline_2017-candida-auris-advisory_b2288d5d",
+          "guideline_title": "2017-Candida Auris Advisory",
+          "page_number": 2,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "candidemia[11, 18, 19].At present, overall resistance pattern is seen as: Resistance to fluconazole - >90%,"
+        },
+        {
+          "document_id": "ICMR_Guideline_2017-candida-auris-advisory_b2288d5d",
+          "guideline_title": "2017-Candida Auris Advisory",
+          "page_number": 2,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Uniform opinion – fluconazole should be avoided."
+        },
+        {
+          "document_id": "ICMR_Guideline_2017-candida-auris-advisory_b2288d5d",
+          "guideline_title": "2017-Candida Auris Advisory",
+          "page_number": 3,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "If the Candida appears to be resistant to fluconazole & high MIC to voriconazole"
+        },
+        {
+          "document_id": "ICMR_Guideline_2017-candida-auris-advisory_b2288d5d",
+          "guideline_title": "2017-Candida Auris Advisory",
+          "page_number": 4,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Sarma S, Kumar N, Sharma S, et al. Candidemia caused by amphotericin B and fluconazole resistantCandida auris."
+        },
+        {
+          "document_id": "ICMR_Guideline_2017-candida-auris-advisory_b2288d5d",
+          "guideline_title": "2017-Candida Auris Advisory",
+          "page_number": 4,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Khillan V, Rathore N, Kathuria S, et al. A rare case of breakthrough fungal pericarditis due to fluconazole resistant"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "medication:amphotericin",
+      "label": "Medication",
+      "name": "amphotericin",
+      "document_id": "ICMR_Guideline_2017-candida-auris-advisory_b2288d5d",
+      "guideline_title": "2017-Candida Auris Advisory",
+      "page_number": 2,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_Guideline_2017-candida-auris-advisory_b2288d5d",
+          "guideline_title": "2017-Candida Auris Advisory",
+          "page_number": 2,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "voriconazole ~ 50%, Amphotericin B –>30%, Echinocandins – 7-10% [2-19]."
+        },
+        {
+          "document_id": "ICMR_Guideline_2017-candida-auris-advisory_b2288d5d",
+          "guideline_title": "2017-Candida Auris Advisory",
+          "page_number": 4,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Sarma S, Kumar N, Sharma S, et al. Candidemia caused by amphotericin B and fluconazole resistantCandida auris."
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "disease:urinary-tract-infection",
+      "label": "Disease",
+      "name": "urinary tract infection",
+      "document_id": "ICMR_Guideline_2017-candida-auris-advisory_b2288d5d",
+      "guideline_title": "2017-Candida Auris Advisory",
+      "page_number": 2,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_Guideline_2017-candida-auris-advisory_b2288d5d",
+          "guideline_title": "2017-Candida Auris Advisory",
+          "page_number": 2,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "Flucytosine (MIC50, 0.125–1 μg/ml) has shown good activity for urinary tract infection, but the drug"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "symptom:diarrhoea",
+      "label": "Symptom",
+      "name": "diarrhoea",
+      "document_id": "ICMR_Guideline_2017-candida-auris-advisory_b2288d5d",
+      "guideline_title": "2017-Candida Auris Advisory",
+      "page_number": 2,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_Guideline_2017-candida-auris-advisory_b2288d5d",
+          "guideline_title": "2017-Candida Auris Advisory",
+          "page_number": 2,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "commonly in the axilla, followed by the groin and rectum. Patients with diarrhoea in intensive care unit may"
+        },
+        {
+          "document_id": "ICMR_Guideline_2017-candida-auris-advisory_b2288d5d",
+          "guideline_title": "2017-Candida Auris Advisory",
+          "page_number": 2,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "same infection. Patients with diarrhoea may be at a higher risk to transmit the organism to other"
+        },
+        {
+          "document_id": "ICMR_Guideline_2017-candida-auris-advisory_b2288d5d",
+          "guideline_title": "2017-Candida Auris Advisory",
+          "page_number": 3,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "rectum. Patients with diarrhoea may be at a higher risk for persistent colonization.Suggested screening sites"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "diagnostictest:electrocardiogram",
+      "label": "DiagnosticTest",
+      "name": "electrocardiogram",
+      "document_id": "ICMR_Guideline_2017-candida-auris-advisory_b2288d5d",
+      "guideline_title": "2017-Candida Auris Advisory",
+      "page_number": 2,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_Guideline_2017-candida-auris-advisory_b2288d5d",
+          "guideline_title": "2017-Candida Auris Advisory",
+          "page_number": 2,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "ECG and other leads attached to ventilator have been reported in studies to get contaminated and help in"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "treatment:dialysis",
+      "label": "Treatment",
+      "name": "dialysis",
+      "document_id": "ICMR_Guideline_2017-candida-auris-advisory_b2288d5d",
+      "guideline_title": "2017-Candida Auris Advisory",
+      "page_number": 2,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_Guideline_2017-candida-auris-advisory_b2288d5d",
+          "guideline_title": "2017-Candida Auris Advisory",
+          "page_number": 2,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "If a procedure (e.g. dialysis) has to be performed on an infected or a colonized patient, then he/she"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "clinicalchunk:f3e764f8cd1c1f6bd793d8c6",
+      "label": "ClinicalChunk",
+      "name": "3 All patient care equipment should be cleaned and disinfected daily. Single use devices should be preferred. Autoclaving or ethylene oxide/gas plasma sterilization should be preferred over high-level disinfection of reusable items, especially semi-critical and critical instruments, which come into contact with mucous membranes orsterile tissues.In case of any spill of body fluids such as saliva, there should be prompt removal of the same followed by routine disinfection. Colonization screening: Colonization occurs most commonly in the axilla, followed by the groin and rectum. Patients with diarrhoea may be at a higher risk for persistent colonization.Suggested screening sites based on the predilection of Candida spp. to colonize the skin and mucosal surfaces are: o axilla o groin o oral mucosa o urine/urethral swab o perineal or low vaginal swab o sputum/endotracheal secretions o drain",
+      "document_id": "ICMR_Guideline_2017-candida-auris-advisory_b2288d5d",
+      "guideline_title": "2017-Candida Auris Advisory",
+      "page_number": 3,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_Guideline_2017-candida-auris-advisory_b2288d5d",
+          "guideline_title": "2017-Candida Auris Advisory",
+          "page_number": 3,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "3 All patient care equipment should be cleaned and disinfected daily. Single use devices should be preferred. Autoclaving or ethylene oxide/gas plasma sterilization should be preferred over high-level disinfection of reusable items, especially semi-critical and critical instruments, which come into contact with mucous membranes orsterile tissues.In case of any spill of body fluids such as saliva, there should be prompt removal of the same followed by routine disinfection. Colonization screening:"
+        }
+      ],
+      "properties": {
+        "text": "3 All patient care equipment should be cleaned and disinfected daily. Single use devices should be preferred. Autoclaving or ethylene oxide/gas plasma sterilization should be preferred over high-level disinfection of reusable items, especially semi-critical and critical instruments, which come into contact with mucous membranes orsterile tissues.In case of any spill of body fluids such as saliva, there should be prompt removal of the same followed by routine disinfection. Colonization screening: Colonization occurs most commonly in the axilla, followed by the groin and rectum. Patients with diarrhoea may be at a higher risk for persistent colonization.Suggested screening sites based on the predilection of Candida spp. to colonize the skin and mucosal surfaces are: o axilla o groin o oral mucosa o urine/urethral swab o perineal or low vaginal swab o sputum/endotracheal secretions o drain",
+        "status": "extracted"
+      }
+    },
+    {
+      "id": "clinicalchunk:2698fafc0064a4fe0240c6c4",
+      "label": "ClinicalChunk",
+      "name": "fluid (abdominal/pelvic/mediastinal) o cannula entry sites o wounds At least the axilla and the groin and the body site from which C. auris was previously isolated, should be tested at periodic intervals. A composite swab of the axilla and groin may reduce resources utilized. If a site is positive, there is no need to test for three months [28].For decolonization of skin, patients should be sponged with 2% chlorhexidine gluconate (Annexure I). Oral decolonization can be done by using 0.2% chlorhexidine mouthwash or 1% chlorhexidine dental gel in patients on ventilator support. Oral nystatin has been used in oropharyngeal colonization. Chlorhexidine-impregnated protective disks for central vascular catheter exit sites may be used to reduce line- associated C. auris bloodstream infections. When you should suspect C. auris? • If the patient is from ICU or high-dependency area • Transferred",
+      "document_id": "ICMR_Guideline_2017-candida-auris-advisory_b2288d5d",
+      "guideline_title": "2017-Candida Auris Advisory",
+      "page_number": 3,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_Guideline_2017-candida-auris-advisory_b2288d5d",
+          "guideline_title": "2017-Candida Auris Advisory",
+          "page_number": 3,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "fluid (abdominal/pelvic/mediastinal) o cannula entry sites o wounds At least the axilla and the groin and the body site from which C. auris was previously isolated, should be tested at periodic intervals. A composite swab of the axilla and groin may reduce resources utilized. If a site is positive, there is no need to test for three months [28].For decolonization of skin, patients should be sponged with 2% chlorhexidine gluconate (Annexure I). Oral decolonization can be done by using 0.2% chlorh"
+        }
+      ],
+      "properties": {
+        "text": "fluid (abdominal/pelvic/mediastinal) o cannula entry sites o wounds At least the axilla and the groin and the body site from which C. auris was previously isolated, should be tested at periodic intervals. A composite swab of the axilla and groin may reduce resources utilized. If a site is positive, there is no need to test for three months [28].For decolonization of skin, patients should be sponged with 2% chlorhexidine gluconate (Annexure I). Oral decolonization can be done by using 0.2% chlorhexidine mouthwash or 1% chlorhexidine dental gel in patients on ventilator support. Oral nystatin has been used in oropharyngeal colonization. Chlorhexidine-impregnated protective disks for central vascular catheter exit sites may be used to reduce line- associated C. auris bloodstream infections. When you should suspect C. auris? • If the patient is from ICU or high-dependency area • Transferred",
+        "status": "extracted"
+      }
+    },
+    {
+      "id": "clinicalchunk:d1717dff2d8529a9d7dc4644",
+      "label": "ClinicalChunk",
+      "name": "from another hospital after a long stay • Multiple intervention & prior antifungal exposure in any patient • If one identifies in a commercial system -Candida haemulonii, C. famata,C. guilliermondii, C. lusitaniae, C. parapsilosis, Rhodotorulaglutinis, Candida sake, Saccharomyces cerevisiae • If the Candida appears to be resistant to fluconazole & high MIC to voriconazole Notification Whenever there is a suspected or confirmed case of C. auris infection or C. auriscolonization in the hospital, the details should be notified toProf.ArunalokeChakrabarti, Professor and Head, Mycology Reference Laboratory, Department of Medical Microbiology, PGIMER, Chandigarh. The suspected C.auris isolates can be sent tolabs at PGIMER Chandigarh and/or Vallabhbhai Patel Chest Institute, University of Delhi, Delhi 110 007 for identification and characterisation as per the details given below: o Prof.Arunalo",
+      "document_id": "ICMR_Guideline_2017-candida-auris-advisory_b2288d5d",
+      "guideline_title": "2017-Candida Auris Advisory",
+      "page_number": 3,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_Guideline_2017-candida-auris-advisory_b2288d5d",
+          "guideline_title": "2017-Candida Auris Advisory",
+          "page_number": 3,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "from another hospital after a long stay • Multiple intervention & prior antifungal exposure in any patient • If one identifies in a commercial system -Candida haemulonii, C. famata,C. guilliermondii, C. lusitaniae, C. parapsilosis, Rhodotorulaglutinis, Candida sake, Saccharomyces cerevisiae • If the Candida appears to be resistant to fluconazole & high MIC to voriconazole Notification Whenever there is a suspected or confirmed case of C. auris infection or C. auriscolonization in the hospital, t"
+        }
+      ],
+      "properties": {
+        "text": "from another hospital after a long stay • Multiple intervention & prior antifungal exposure in any patient • If one identifies in a commercial system -Candida haemulonii, C. famata,C. guilliermondii, C. lusitaniae, C. parapsilosis, Rhodotorulaglutinis, Candida sake, Saccharomyces cerevisiae • If the Candida appears to be resistant to fluconazole & high MIC to voriconazole Notification Whenever there is a suspected or confirmed case of C. auris infection or C. auriscolonization in the hospital, the details should be notified toProf.ArunalokeChakrabarti, Professor and Head, Mycology Reference Laboratory, Department of Medical Microbiology, PGIMER, Chandigarh. The suspected C.auris isolates can be sent tolabs at PGIMER Chandigarh and/or Vallabhbhai Patel Chest Institute, University of Delhi, Delhi 110 007 for identification and characterisation as per the details given below: o Prof.Arunalo",
+        "status": "extracted"
+      }
+    },
+    {
+      "id": "clinicalchunk:c78d103aea944097ab2e278d",
+      "label": "ClinicalChunk",
+      "name": "keChakrabarti, Professor and Head, Mycology Reference Laboratory, Department of Medical Microbiology, PGIMER, Chandigarh 160012arunaloke@hotmail.com o Prof Anuradha Chowdhary, Department of Medical Mycology , ESCMID Collaborative Centre, Vallabhbhai Patel Chest Institute, University of Delhi, Delhi 110007 Email: dranuradha@hotmail.com; chowdhary.anuradha@gmail.com Phone: 91-11-27667560",
+      "document_id": "ICMR_Guideline_2017-candida-auris-advisory_b2288d5d",
+      "guideline_title": "2017-Candida Auris Advisory",
+      "page_number": 3,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_Guideline_2017-candida-auris-advisory_b2288d5d",
+          "guideline_title": "2017-Candida Auris Advisory",
+          "page_number": 3,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "keChakrabarti, Professor and Head, Mycology Reference Laboratory, Department of Medical Microbiology, PGIMER, Chandigarh 160012arunaloke@hotmail.com o Prof Anuradha Chowdhary, Department of Medical Mycology , ESCMID Collaborative Centre, Vallabhbhai Patel Chest Institute, University of Delhi, Delhi 110007 Email: dranuradha@hotmail.com; chowdhary.anuradha@gmail.com Phone: 91-11-27667560"
+        }
+      ],
+      "properties": {
+        "text": "keChakrabarti, Professor and Head, Mycology Reference Laboratory, Department of Medical Microbiology, PGIMER, Chandigarh 160012arunaloke@hotmail.com o Prof Anuradha Chowdhary, Department of Medical Mycology , ESCMID Collaborative Centre, Vallabhbhai Patel Chest Institute, University of Delhi, Delhi 110007 Email: dranuradha@hotmail.com; chowdhary.anuradha@gmail.com Phone: 91-11-27667560",
+        "status": "extracted"
+      }
+    },
+    {
+      "id": "section:2017-candida-auris-advisory-diagnosis",
+      "label": "Section",
+      "name": "2017-Candida Auris Advisory — Diagnosis",
+      "document_id": "ICMR_Guideline_2017-candida-auris-advisory_b2288d5d",
+      "guideline_title": "2017-Candida Auris Advisory",
+      "page_number": 4,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_Guideline_2017-candida-auris-advisory_b2288d5d",
+          "guideline_title": "2017-Candida Auris Advisory",
+          "page_number": 4,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "diagnosis"
+        }
+      ],
+      "properties": {
+        "section_type": "Diagnosis"
+      }
+    },
+    {
+      "id": "section:2017-candida-auris-advisory-management",
+      "label": "Section",
+      "name": "2017-Candida Auris Advisory — Management",
+      "document_id": "ICMR_Guideline_2017-candida-auris-advisory_b2288d5d",
+      "guideline_title": "2017-Candida Auris Advisory",
+      "page_number": 4,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_Guideline_2017-candida-auris-advisory_b2288d5d",
+          "guideline_title": "2017-Candida Auris Advisory",
+          "page_number": 4,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "management"
+        }
+      ],
+      "properties": {
+        "section_type": "Management"
+      }
+    },
+    {
+      "id": "clinicalchunk:5407f1f3d97b070aaa3de686",
+      "label": "ClinicalChunk",
+      "name": "4 Further reading: 1. SatohK,MakimuraK,HasumiY, et al.Candida aurissp. nov., a novel ascomycetous yeast isolated from the external ear canal of an inpatient in aJapanese hospital.MicrobiolImmunol2009;53:41–4. 2. Chowdhary A, Anil Kumar V, Sharma C, et al. Multidrug-resistant endemic clonal strain ofCandida aurisin India. Eur J ClinMicrobiol Infect Dis2014;33:919–26. 3. Chowdhary A, Sharma C, Duggal S, et al. New clonal strain ofCandida auris, Delhi, India.Emerg Infect Dis2013;19: 1670–3. 4. Emara M, Ahmad S, Khan Z, et al. Candida auriscandidemia in Kuwait,2014.Emerg Infect Dis2015;21: 1091–2. 5. Magobo RE, Corcoran C, Seetharam S, et al.Candida auris–associated candidemia, South Africa.Emerg Infect Dis2014; 20: 1250–1. 6. Kim MN, Shin JH, Sung H, et al.Candida haemuloniiand closely related species at 5 university hospitals in Korea: identification, antifungal susceptibility,and clinical",
+      "document_id": "ICMR_Guideline_2017-candida-auris-advisory_b2288d5d",
+      "guideline_title": "2017-Candida Auris Advisory",
+      "page_number": 4,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_Guideline_2017-candida-auris-advisory_b2288d5d",
+          "guideline_title": "2017-Candida Auris Advisory",
+          "page_number": 4,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "4 Further reading: 1. SatohK,MakimuraK,HasumiY, et al.Candida aurissp. nov., a novel ascomycetous yeast isolated from the external ear canal of an inpatient in aJapanese hospital.MicrobiolImmunol2009;53:41–4. 2. Chowdhary A, Anil Kumar V, Sharma C, et al. Multidrug-resistant endemic clonal strain ofCandida aurisin India. Eur J ClinMicrobiol Infect Dis2014;33:919–26. 3. Chowdhary A, Sharma C, Duggal S, et al. New clonal strain ofCandida auris, Delhi, India.Emerg Infect Dis2013;19: 1670–3. 4. Emar"
+        }
+      ],
+      "properties": {
+        "text": "4 Further reading: 1. SatohK,MakimuraK,HasumiY, et al.Candida aurissp. nov., a novel ascomycetous yeast isolated from the external ear canal of an inpatient in aJapanese hospital.MicrobiolImmunol2009;53:41–4. 2. Chowdhary A, Anil Kumar V, Sharma C, et al. Multidrug-resistant endemic clonal strain ofCandida aurisin India. Eur J ClinMicrobiol Infect Dis2014;33:919–26. 3. Chowdhary A, Sharma C, Duggal S, et al. New clonal strain ofCandida auris, Delhi, India.Emerg Infect Dis2013;19: 1670–3. 4. Emara M, Ahmad S, Khan Z, et al. Candida auriscandidemia in Kuwait,2014.Emerg Infect Dis2015;21: 1091–2. 5. Magobo RE, Corcoran C, Seetharam S, et al.Candida auris–associated candidemia, South Africa.Emerg Infect Dis2014; 20: 1250–1. 6. Kim MN, Shin JH, Sung H, et al.Candida haemuloniiand closely related species at 5 university hospitals in Korea: identification, antifungal susceptibility,and clinical",
+        "status": "extracted"
+      }
+    },
+    {
+      "id": "clinicalchunk:bd8cfbc9906aabfc5fc11f97",
+      "label": "ClinicalChunk",
+      "name": "features.Clin Infect Dis2009;48: e57–61. 7. Lee WG, Shin JH, Uh Y, et al. First three reported cases of nosocomial fungemia caused byCandida auris.JClinMicrobiol2011;49: 3139–42. 8. Sarma S, Kumar N, Sharma S, et al. Candidemia caused by amphotericin B and fluconazole resistantCandida auris. Indian J Med Microbiol2013;31:90–1. 9. Schelenz S, Hagen F, Rhodes JL, et al. First hospital outbreak of the globally emergingCandida aurisin a European hospital. Antimicrob Resist Infect Control2016;5:35. 10. Chakrabarti A, Sood P, Rudramurthy SM, et al. Incidence, characteristics and outcome of ICU-acquired candidemia in India.Intensive Care Med2015;41: 285–95. 11. Rudramurthy SM,Chakrabarti A, Paul RA, et al.Candida auriscandidaemia in Indian ICUs: Analysis of risk factors.J. Antimicrob. Chemother. 2017, 72, 1794–1801. 12. Morales-Lopez SE, Parra-Giraldo CM, Ceballos-Garzon A, et al. Invasive inf",
+      "document_id": "ICMR_Guideline_2017-candida-auris-advisory_b2288d5d",
+      "guideline_title": "2017-Candida Auris Advisory",
+      "page_number": 4,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_Guideline_2017-candida-auris-advisory_b2288d5d",
+          "guideline_title": "2017-Candida Auris Advisory",
+          "page_number": 4,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "features.Clin Infect Dis2009;48: e57–61. 7. Lee WG, Shin JH, Uh Y, et al. First three reported cases of nosocomial fungemia caused byCandida auris.JClinMicrobiol2011;49: 3139–42. 8. Sarma S, Kumar N, Sharma S, et al. Candidemia caused by amphotericin B and fluconazole resistantCandida auris. Indian J Med Microbiol2013;31:90–1. 9. Schelenz S, Hagen F, Rhodes JL, et al. First hospital outbreak of the globally emergingCandida aurisin a European hospital. Antimicrob Resist Infect Control2016;5:35. 1"
+        }
+      ],
+      "properties": {
+        "text": "features.Clin Infect Dis2009;48: e57–61. 7. Lee WG, Shin JH, Uh Y, et al. First three reported cases of nosocomial fungemia caused byCandida auris.JClinMicrobiol2011;49: 3139–42. 8. Sarma S, Kumar N, Sharma S, et al. Candidemia caused by amphotericin B and fluconazole resistantCandida auris. Indian J Med Microbiol2013;31:90–1. 9. Schelenz S, Hagen F, Rhodes JL, et al. First hospital outbreak of the globally emergingCandida aurisin a European hospital. Antimicrob Resist Infect Control2016;5:35. 10. Chakrabarti A, Sood P, Rudramurthy SM, et al. Incidence, characteristics and outcome of ICU-acquired candidemia in India.Intensive Care Med2015;41: 285–95. 11. Rudramurthy SM,Chakrabarti A, Paul RA, et al.Candida auriscandidaemia in Indian ICUs: Analysis of risk factors.J. Antimicrob. Chemother. 2017, 72, 1794–1801. 12. Morales-Lopez SE, Parra-Giraldo CM, Ceballos-Garzon A, et al. Invasive inf",
+        "status": "extracted"
+      }
+    },
+    {
+      "id": "clinicalchunk:eb0db2d1cb4a177688a84eee",
+      "label": "ClinicalChunk",
+      "name": "ections with multidrug-resistant yeastCandida auris, Colombia.Emerg Infect Dis2017;23: 162–4. 13. Vallabhaneni S, Kallen A, Tsay S, et al. Investigation of the first seven reported cases ofCandida auris, a globally emerging invasive, multidrugresistant fungus—United States, May 2013—August 2016.Am J Transplant 2017;17: 296– 9. 14. Lockhart SR, Etienne KA, Vallabhaneni S, et al.Simultaneousemergence of multidrug-resistantCandida aurison 3 continents confirmed by wholegenome sequencing and epidemiological analyses.Clin Infect Dis2017;64:34–40 15. Ben-Ami R, Berman J, Novikov A, Bash E, et al.Multidrug-Resistant Candida haemuloniiand C. auris, Tel Aviv, Israel. Emerg Infect Dis. 2017; 23. doi: 10.3201/eid2302.161486 16. Mohsin J, Hagen F, Al-Balushi ZAM, et al.The first cases of Candida auriscandidaemia in Oman. Mycoses. 2017; Jul 7. doi: 10.1111/myc.12647. 17. Al-Siyabi T, Al Busaidi I, Ba",
+      "document_id": "ICMR_Guideline_2017-candida-auris-advisory_b2288d5d",
+      "guideline_title": "2017-Candida Auris Advisory",
+      "page_number": 4,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_Guideline_2017-candida-auris-advisory_b2288d5d",
+          "guideline_title": "2017-Candida Auris Advisory",
+          "page_number": 4,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "ections with multidrug-resistant yeastCandida auris, Colombia.Emerg Infect Dis2017;23: 162–4. 13. Vallabhaneni S, Kallen A, Tsay S, et al. Investigation of the first seven reported cases ofCandida auris, a globally emerging invasive, multidrugresistant fungus—United States, May 2013—August 2016.Am J Transplant 2017;17: 296– 9. 14. Lockhart SR, Etienne KA, Vallabhaneni S, et al.Simultaneousemergence of multidrug-resistantCandida aurison 3 continents confirmed by wholegenome sequencing and epidemi"
+        }
+      ],
+      "properties": {
+        "text": "ections with multidrug-resistant yeastCandida auris, Colombia.Emerg Infect Dis2017;23: 162–4. 13. Vallabhaneni S, Kallen A, Tsay S, et al. Investigation of the first seven reported cases ofCandida auris, a globally emerging invasive, multidrugresistant fungus—United States, May 2013—August 2016.Am J Transplant 2017;17: 296– 9. 14. Lockhart SR, Etienne KA, Vallabhaneni S, et al.Simultaneousemergence of multidrug-resistantCandida aurison 3 continents confirmed by wholegenome sequencing and epidemiological analyses.Clin Infect Dis2017;64:34–40 15. Ben-Ami R, Berman J, Novikov A, Bash E, et al.Multidrug-Resistant Candida haemuloniiand C. auris, Tel Aviv, Israel. Emerg Infect Dis. 2017; 23. doi: 10.3201/eid2302.161486 16. Mohsin J, Hagen F, Al-Balushi ZAM, et al.The first cases of Candida auriscandidaemia in Oman. Mycoses. 2017; Jul 7. doi: 10.1111/myc.12647. 17. Al-Siyabi T, Al Busaidi I, Ba",
+        "status": "extracted"
+      }
+    },
+    {
+      "id": "clinicalchunk:065b13b0c5eb72dbed3d6dd3",
+      "label": "ClinicalChunk",
+      "name": "lkhair A, et al.First report of Candida auris in Oman: Clinical and microbiological description of five candidemia cases. J Infect. 2017;Jun 1. pii: S0163-4453(17)30164-0. doi: 10.1016/j.jinf.2017.05.016 18. Chowdhary A, Voss A, Meis JF.Multidrug-resistant Candida auris: 'new kid on the block' in hospital-associated infections? J Hosp Infect. 2016;94: 209-12. 19. Chowdhary A, Sharma C, Meis JF. Candida auris: A rapidly emerging cause of hospital-acquired multidrug-resistant fungal infections globally. PLoSPathog. 2017;May 18; 13:e1006290. doi: 10.1371/journal.ppat.1006290 20. Kumar D, Banerjee T, Pratap CB, et al. Itraconazole-resistant Candida auris with phospholipase, proteinase and hemolysin activity from a case of vulvovaginitis. J Infect Dev Ctries. 2015; 9: 435-7. 21. Khillan V, Rathore N, Kathuria S, et al. A rare case of breakthrough fungal pericarditis due to fluconazole resista",
+      "document_id": "ICMR_Guideline_2017-candida-auris-advisory_b2288d5d",
+      "guideline_title": "2017-Candida Auris Advisory",
+      "page_number": 4,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_Guideline_2017-candida-auris-advisory_b2288d5d",
+          "guideline_title": "2017-Candida Auris Advisory",
+          "page_number": 4,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "lkhair A, et al.First report of Candida auris in Oman: Clinical and microbiological description of five candidemia cases. J Infect. 2017;Jun 1. pii: S0163-4453(17)30164-0. doi: 10.1016/j.jinf.2017.05.016 18. Chowdhary A, Voss A, Meis JF.Multidrug-resistant Candida auris: 'new kid on the block' in hospital-associated infections? J Hosp Infect. 2016;94: 209-12. 19. Chowdhary A, Sharma C, Meis JF. Candida auris: A rapidly emerging cause of hospital-acquired multidrug-resistant fungal infections glo"
+        }
+      ],
+      "properties": {
+        "text": "lkhair A, et al.First report of Candida auris in Oman: Clinical and microbiological description of five candidemia cases. J Infect. 2017;Jun 1. pii: S0163-4453(17)30164-0. doi: 10.1016/j.jinf.2017.05.016 18. Chowdhary A, Voss A, Meis JF.Multidrug-resistant Candida auris: 'new kid on the block' in hospital-associated infections? J Hosp Infect. 2016;94: 209-12. 19. Chowdhary A, Sharma C, Meis JF. Candida auris: A rapidly emerging cause of hospital-acquired multidrug-resistant fungal infections globally. PLoSPathog. 2017;May 18; 13:e1006290. doi: 10.1371/journal.ppat.1006290 20. Kumar D, Banerjee T, Pratap CB, et al. Itraconazole-resistant Candida auris with phospholipase, proteinase and hemolysin activity from a case of vulvovaginitis. J Infect Dev Ctries. 2015; 9: 435-7. 21. Khillan V, Rathore N, Kathuria S, et al. A rare case of breakthrough fungal pericarditis due to fluconazole resista",
+        "status": "extracted"
+      }
+    },
+    {
+      "id": "clinicalchunk:32e623007754d7490724a983",
+      "label": "ClinicalChunk",
+      "name": "nt Candida auris in a patient with chronic liver disease. 2014, JMM Case Reports 1: doi: 10.1099/jmmcr.0.T00018 22. Welsh RM, Bentz ML, Shams A, et al. Survival, persistence, and isolation of the emerging multidrug-resistant pathogenic yeast Candida auris on a plastic healthcare surface. J ClinMicrobiol. 2017 Jul 26. pii: JCM.00921-17. doi: 10.1128/JCM.00921-17 23. Kordalewska M, Zhao Y, Lockhart SR, et al. Rapid and accurate molecular identification of the emerging multidrug- resistant pathogen Candida auris. J ClinMicrobiol. 2017;55: 2445-52. 24. Kathuria S, Singh PK, Sharma C, et al. Multidrug-resistant Candida auris misidentified as Candida haemulonii: Characterization by Matrix-Assisted Laser Desorption Ionization-Time of Flight Mass Spectrometry and DNA sequencing and its antifungal susceptibility profile variability by Vitek 2, CLSI Broth microdilution, and Etest method. J ClinMic",
+      "document_id": "ICMR_Guideline_2017-candida-auris-advisory_b2288d5d",
+      "guideline_title": "2017-Candida Auris Advisory",
+      "page_number": 4,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_Guideline_2017-candida-auris-advisory_b2288d5d",
+          "guideline_title": "2017-Candida Auris Advisory",
+          "page_number": 4,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "nt Candida auris in a patient with chronic liver disease. 2014, JMM Case Reports 1: doi: 10.1099/jmmcr.0.T00018 22. Welsh RM, Bentz ML, Shams A, et al. Survival, persistence, and isolation of the emerging multidrug-resistant pathogenic yeast Candida auris on a plastic healthcare surface. J ClinMicrobiol. 2017 Jul 26. pii: JCM.00921-17. doi: 10.1128/JCM.00921-17 23. Kordalewska M, Zhao Y, Lockhart SR, et al. Rapid and accurate molecular identification of the emerging multidrug- resistant pathogen"
+        }
+      ],
+      "properties": {
+        "text": "nt Candida auris in a patient with chronic liver disease. 2014, JMM Case Reports 1: doi: 10.1099/jmmcr.0.T00018 22. Welsh RM, Bentz ML, Shams A, et al. Survival, persistence, and isolation of the emerging multidrug-resistant pathogenic yeast Candida auris on a plastic healthcare surface. J ClinMicrobiol. 2017 Jul 26. pii: JCM.00921-17. doi: 10.1128/JCM.00921-17 23. Kordalewska M, Zhao Y, Lockhart SR, et al. Rapid and accurate molecular identification of the emerging multidrug- resistant pathogen Candida auris. J ClinMicrobiol. 2017;55: 2445-52. 24. Kathuria S, Singh PK, Sharma C, et al. Multidrug-resistant Candida auris misidentified as Candida haemulonii: Characterization by Matrix-Assisted Laser Desorption Ionization-Time of Flight Mass Spectrometry and DNA sequencing and its antifungal susceptibility profile variability by Vitek 2, CLSI Broth microdilution, and Etest method. J ClinMic",
+        "status": "extracted"
+      }
+    },
+    {
+      "id": "clinicalchunk:0b4d623d5f41bb09e90dd1d2",
+      "label": "ClinicalChunk",
+      "name": "robiol 2015;53: 1823-30. 25. Global Emergence of Invasive Infections Caused by the Multidrug-Resistant Yeast Candida auris. Clinical Alert to U.S. Healthcare Facilities - June 2016. https://www.cdc.gov/fungal/diseases/candidiasis/candida-auris-alert.html. 26. The characteristics, diagnosis and management of Candida auris (C. auris).Gov. UK (2016).https://www.gov.uk/government/collections/candida-auris. 27. CDC (2016). Candida auris: Questions and Answers.https://www.cdc.gov/fungal/diseases/candidiasis/candida-auris- qanda.html. 28. CDC (2017) Recommendations for Infection Control for Candida auris. https://www.cdc.gov/fungal/diseases/candidiasis/c-auris-infection-control.html",
+      "document_id": "ICMR_Guideline_2017-candida-auris-advisory_b2288d5d",
+      "guideline_title": "2017-Candida Auris Advisory",
+      "page_number": 4,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_Guideline_2017-candida-auris-advisory_b2288d5d",
+          "guideline_title": "2017-Candida Auris Advisory",
+          "page_number": 4,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "robiol 2015;53: 1823-30. 25. Global Emergence of Invasive Infections Caused by the Multidrug-Resistant Yeast Candida auris. Clinical Alert to U.S. Healthcare Facilities - June 2016. https://www.cdc.gov/fungal/diseases/candidiasis/candida-auris-alert.html. 26. The characteristics, diagnosis and management of Candida auris (C. auris).Gov. UK (2016).https://www.gov.uk/government/collections/candida-auris. 27. CDC (2016). Candida auris: Questions and Answers.https://www.cdc.gov/fungal/diseases/candi"
+        }
+      ],
+      "properties": {
+        "text": "robiol 2015;53: 1823-30. 25. Global Emergence of Invasive Infections Caused by the Multidrug-Resistant Yeast Candida auris. Clinical Alert to U.S. Healthcare Facilities - June 2016. https://www.cdc.gov/fungal/diseases/candidiasis/candida-auris-alert.html. 26. The characteristics, diagnosis and management of Candida auris (C. auris).Gov. UK (2016).https://www.gov.uk/government/collections/candida-auris. 27. CDC (2016). Candida auris: Questions and Answers.https://www.cdc.gov/fungal/diseases/candidiasis/candida-auris- qanda.html. 28. CDC (2017) Recommendations for Infection Control for Candida auris. https://www.cdc.gov/fungal/diseases/candidiasis/c-auris-infection-control.html",
+        "status": "extracted"
+      }
+    },
+    {
+      "id": "treatment:cdc-2016-candida-auris-questions-and-answers-https-www-cdc-gov-fungal-diseases-candidiasis-candida-auris",
+      "label": "Treatment",
+      "name": "CDC (2016). Candida auris: Questions and Answers.https://www.cdc.gov/fungal/diseases/candidiasis/candida-auris",
+      "document_id": "ICMR_Guideline_2017-candida-auris-advisory_b2288d5d",
+      "guideline_title": "2017-Candida Auris Advisory",
+      "page_number": 4,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_Guideline_2017-candida-auris-advisory_b2288d5d",
+          "guideline_title": "2017-Candida Auris Advisory",
+          "page_number": 4,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "27. CDC (2016). Candida auris: Questions and Answers.https://www.cdc.gov/fungal/diseases/candidiasis/candida-auris-"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "treatment:cdc",
+      "label": "Treatment",
+      "name": "CDC",
+      "document_id": "ICMR_Guideline_2017-candida-auris-advisory_b2288d5d",
+      "guideline_title": "2017-Candida Auris Advisory",
+      "page_number": 4,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_Guideline_2017-candida-auris-advisory_b2288d5d",
+          "guideline_title": "2017-Candida Auris Advisory",
+          "page_number": 4,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "28. CDC"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "id": "clinicalchunk:f0a5cc74fde9fb6e141ad67d",
+      "label": "ClinicalChunk",
+      "name": "5 Annexure I Protocol for Chlorhexidine (CHG 2%) body wash: ATC ICU 1. Bring the articles to bed side : Gloves Gauze pieces 5 each for area abdomen, arms, back, legs and groin Two towels Bowl to make CHG solution Bowl for fresh water Chlorhexidine 2% [1 (CHG 4%): 1 (RO water)] Clean gown 2. Maintain privacy 3. Wet the areas with towel 4. Apply CHG 2% with different gauze pieces to respective areas using the following sequence Area I. Neck to trunk (Front) II. Fingers to axilla (both arms) III. Toes to thigh IV. Neck to trunk (Back) V. Buttocks to groin 5. Pay special attention to axilla and groin. 6. Make sure that all areas have minimum contact period of two minutes. 7. Start wiping the area with 2nd wet towel using the same sequence (I to V) 8. Put fresh gown to the patient. 9. Terminate the procedure.",
+      "document_id": "ICMR_Guideline_2017-candida-auris-advisory_b2288d5d",
+      "guideline_title": "2017-Candida Auris Advisory",
+      "page_number": 5,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": [
+        {
+          "document_id": "ICMR_Guideline_2017-candida-auris-advisory_b2288d5d",
+          "guideline_title": "2017-Candida Auris Advisory",
+          "page_number": 5,
+          "extraction_method": "rule_nlp_extracted",
+          "source_text": "5 Annexure I Protocol for Chlorhexidine (CHG 2%) body wash: ATC ICU 1. Bring the articles to bed side : Gloves Gauze pieces 5 each for area abdomen, arms, back, legs and groin Two towels Bowl to make CHG solution Bowl for fresh water Chlorhexidine 2% [1 (CHG 4%): 1 (RO water)] Clean gown 2. Maintain privacy 3. Wet the areas with towel 4. Apply CHG 2% with different gauze pieces to respective areas using the following sequence Area I. Neck to trunk (Front) II. Fingers to axilla (both arms) III. T"
+        }
+      ],
+      "properties": {
+        "text": "5 Annexure I Protocol for Chlorhexidine (CHG 2%) body wash: ATC ICU 1. Bring the articles to bed side : Gloves Gauze pieces 5 each for area abdomen, arms, back, legs and groin Two towels Bowl to make CHG solution Bowl for fresh water Chlorhexidine 2% [1 (CHG 4%): 1 (RO water)] Clean gown 2. Maintain privacy 3. Wet the areas with towel 4. Apply CHG 2% with different gauze pieces to respective areas using the following sequence Area I. Neck to trunk (Front) II. Fingers to axilla (both arms) III. Toes to thigh IV. Neck to trunk (Back) V. Buttocks to groin 5. Pay special attention to axilla and groin. 6. Make sure that all areas have minimum contact period of two minutes. 7. Start wiping the area with 2nd wet towel using the same sequence (I to V) 8. Put fresh gown to the patient. 9. Terminate the procedure.",
+        "status": "extracted"
+      }
+    }
+  ],
+  "relationships": [
+    {
+      "id": "07c607d89885620d0223d3a16fee2b0f05d0eebb7efaf8f30d682f4bc83563de",
+      "type": "PUBLISHED_BY",
+      "source_id": "guideline:2017-candida-auris-advisory",
+      "source_label": "Guideline",
+      "target_id": "organization:indian-council-of-medical-research",
+      "target_label": "Organization",
+      "document_id": "ICMR_Guideline_2017-candida-auris-advisory_b2288d5d",
+      "guideline_title": "2017-Candida Auris Advisory",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_Guideline_2017-candida-auris-advisory_b2288d5d",
+        "guideline_title": "2017-Candida Auris Advisory",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "infections with high mortality. Indian Council of Medical Research(ICMR) is aware of the numerous"
+      },
+      "source_text": "infections with high mortality. Indian Council of Medical Research(ICMR) is aware of the numerous"
+    },
+    {
+      "id": "f95272f093ac68cb4b7a9dd5a2a6d1e9c161afc28e721263491e74a005e3907f",
+      "type": "HAS_CHUNK",
+      "source_id": "guideline:2017-candida-auris-advisory",
+      "source_label": "Guideline",
+      "target_id": "clinicalchunk:904d65742afb3789d94affc6",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_Guideline_2017-candida-auris-advisory_b2288d5d",
+      "guideline_title": "2017-Candida Auris Advisory",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_Guideline_2017-candida-auris-advisory_b2288d5d",
+        "guideline_title": "2017-Candida Auris Advisory",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "1 Background: Candida auris, a multi-drug resistant yeast, has been reported to cause cutaneous and invasive infections with high mortality. Indian Council of Medical Research(ICMR) is aware of the numerous outbreaks of C. auris reported globally and from India. Since 2009, the infection has been reported globally from many countries within a short period of time [1-18]. The whole genome sequence analysis of the isolates collected from different geographical locations showed minimal difference a"
+      },
+      "source_text": "1 Background: Candida auris, a multi-drug resistant yeast, has been reported to cause cutaneous and invasive infections with high mortality. Indian Council of Medical Research(ICMR) is aware of the numerous outbreaks of C. auris reported globally and from India. Since 2009, the infection has been reported globally from many countries within a short period of time [1-18]. The whole genome sequence analysis of the isolates collected from different geographical locations showed minimal difference a"
+    },
+    {
+      "id": "3ea8bf409d92c7004005a15dfbe047ed05ae093368b7040edfc3923d6cd9e792",
+      "type": "HAS_CHUNK",
+      "source_id": "guideline:2017-candida-auris-advisory",
+      "source_label": "Guideline",
+      "target_id": "clinicalchunk:b9aa87fa8e36cf700c30dc28",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_Guideline_2017-candida-auris-advisory_b2288d5d",
+      "guideline_title": "2017-Candida Auris Advisory",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_Guideline_2017-candida-auris-advisory_b2288d5d",
+        "guideline_title": "2017-Candida Auris Advisory",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "or longer time in environment in addition to its thermotolerant and salt tolerant properties. It has the ability to adhere to polymeric surfaces forming biofilms and resist the activity of antifungal drugs. The yeast is misidentified by common phenotypic automated systems as C. haemulonii, C. famata, C. sake, Saccharomyces cerevisiae, Rhodotorulaglutinis, C. lusitaniae, C.guilliermondiior C. parapsilosis. [18, 19]. Definite confirmation of the species can be done by either MALDI-TOF with upgrade"
+      },
+      "source_text": "or longer time in environment in addition to its thermotolerant and salt tolerant properties. It has the ability to adhere to polymeric surfaces forming biofilms and resist the activity of antifungal drugs. The yeast is misidentified by common phenotypic automated systems as C. haemulonii, C. famata, C. sake, Saccharomyces cerevisiae, Rhodotorulaglutinis, C. lusitaniae, C.guilliermondiior C. parapsilosis. [18, 19]. Definite confirmation of the species can be done by either MALDI-TOF with upgrade"
+    },
+    {
+      "id": "392bf99a53bcb15212d7b2a32a1b2926700ccef3cd447c273037ae0744112462",
+      "type": "HAS_CHUNK",
+      "source_id": "guideline:2017-candida-auris-advisory",
+      "source_label": "Guideline",
+      "target_id": "clinicalchunk:8c936e4757cf1ea40c4ac168",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_Guideline_2017-candida-auris-advisory_b2288d5d",
+      "guideline_title": "2017-Candida Auris Advisory",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_Guideline_2017-candida-auris-advisory_b2288d5d",
+        "guideline_title": "2017-Candida Auris Advisory",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "2011 [2, 3, 10]. The conventional phenotypic methods fail to identify the species and require molecular techniques. Globally several warnings and advisories have been provided : Centers for Disease Control and Prevention (CDC), Atlanta; Public Health England (PHE), London; European Centre for Disease Prevention and Control (ECDC), Europe. The present advisory note is for all hospitals of this country The emergence of C. auris in India was noted in sporadic outbreaks and in a multicentre study of"
+      },
+      "source_text": "2011 [2, 3, 10]. The conventional phenotypic methods fail to identify the species and require molecular techniques. Globally several warnings and advisories have been provided : Centers for Disease Control and Prevention (CDC), Atlanta; Public Health England (PHE), London; European Centre for Disease Prevention and Control (ECDC), Europe. The present advisory note is for all hospitals of this country The emergence of C. auris in India was noted in sporadic outbreaks and in a multicentre study of"
+    },
+    {
+      "id": "664bc9eeffc7774b1a5feeed3181c4615215b6cd6936184597566484c810eb4f",
+      "type": "HAS_CHUNK",
+      "source_id": "guideline:2017-candida-auris-advisory",
+      "source_label": "Guideline",
+      "target_id": "clinicalchunk:22f535187cccb2f00024c6fa",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_Guideline_2017-candida-auris-advisory_b2288d5d",
+      "guideline_title": "2017-Candida Auris Advisory",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_Guideline_2017-candida-auris-advisory_b2288d5d",
+        "guideline_title": "2017-Candida Auris Advisory",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "blic sector hospitals, previous antifungal exposure, respiratory illness, vascular surgery and multiple interventions. The multiple medical interventions in ICU patients may account for high rate of the disease even in less morbid patients. Other than blood, the fungus has been isolated from a young girl with vulvovaginitis and a case of fatal pericarditis with end stage liver disease [20, 21]. Healthcare providers need to be vigilant for C. auris infections and colonization particularly in thos"
+      },
+      "source_text": "blic sector hospitals, previous antifungal exposure, respiratory illness, vascular surgery and multiple interventions. The multiple medical interventions in ICU patients may account for high rate of the disease even in less morbid patients. Other than blood, the fungus has been isolated from a young girl with vulvovaginitis and a case of fatal pericarditis with end stage liver disease [20, 21]. Healthcare providers need to be vigilant for C. auris infections and colonization particularly in thos"
+    },
+    {
+      "id": "1a75e8c2456fd4eb01fcd53a4453c08c03e72fc0f5311652fe985315416dc542",
+      "type": "HAS_CHUNK",
+      "source_id": "guideline:2017-candida-auris-advisory",
+      "source_label": "Guideline",
+      "target_id": "clinicalchunk:7948ef519056286fd2c17834",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_Guideline_2017-candida-auris-advisory_b2288d5d",
+      "guideline_title": "2017-Candida Auris Advisory",
+      "page_number": 1,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_Guideline_2017-candida-auris-advisory_b2288d5d",
+        "guideline_title": "2017-Candida Auris Advisory",
+        "page_number": 1,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "sed automated phenotypic systems like Vitek 2, API20C-AUX, Auxacolor, Phoenix and Microscancanlabel C. auris as C. haemulonii, C. famata, C. sake, S. cerevisiae, R. glutinis, C. lusitaniae, C.guilliermondiior C. parapsilosis[18,19].Reliable identification is given by either MALDI-TOF with upgraded database or sequencing of internal transcribed spacer and D/D2 regions of ribosomal DNA. However, it has been"
+      },
+      "source_text": "sed automated phenotypic systems like Vitek 2, API20C-AUX, Auxacolor, Phoenix and Microscancanlabel C. auris as C. haemulonii, C. famata, C. sake, S. cerevisiae, R. glutinis, C. lusitaniae, C.guilliermondiior C. parapsilosis[18,19].Reliable identification is given by either MALDI-TOF with upgraded database or sequencing of internal transcribed spacer and D/D2 regions of ribosomal DNA. However, it has been"
+    },
+    {
+      "id": "bcd526674f628298bc0ceaf03d24d3b1e3ad8b03d1f4db57e25603cf9d2d3f86",
+      "type": "HAS_CHUNK",
+      "source_id": "guideline:2017-candida-auris-advisory",
+      "source_label": "Guideline",
+      "target_id": "clinicalchunk:9f4dd1c7f8f6cdf6c5e66f9e",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_Guideline_2017-candida-auris-advisory_b2288d5d",
+      "guideline_title": "2017-Candida Auris Advisory",
+      "page_number": 2,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_Guideline_2017-candida-auris-advisory_b2288d5d",
+        "guideline_title": "2017-Candida Auris Advisory",
+        "page_number": 2,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "2 observed that C. auris grows at 42° C, but fails to grow in presence of 0.01% or 0.1% cycloheximide, and can ferment dextrose, dulcitol, mannitol [22, 23]. There are challenges in antifungal susceptibility testing for C. auris. Epidemiological cut off values (ECVs) or clinical breakpoints are still not defined, and variation has been noted by different methods of susceptibility testing [24]. Treatment Candida auris is often multidrug resistant and can lead to high mortality (33-72%) in candide"
+      },
+      "source_text": "2 observed that C. auris grows at 42° C, but fails to grow in presence of 0.01% or 0.1% cycloheximide, and can ferment dextrose, dulcitol, mannitol [22, 23]. There are challenges in antifungal susceptibility testing for C. auris. Epidemiological cut off values (ECVs) or clinical breakpoints are still not defined, and variation has been noted by different methods of susceptibility testing [24]. Treatment Candida auris is often multidrug resistant and can lead to high mortality (33-72%) in candide"
+    },
+    {
+      "id": "b477af462e75f7994581c26525b96619de02a1dbc359f95b56aacc32c2e2c66d",
+      "type": "HAS_CHUNK",
+      "source_id": "guideline:2017-candida-auris-advisory",
+      "source_label": "Guideline",
+      "target_id": "clinicalchunk:ae16d4cc8cdfd3a316b0f357",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_Guideline_2017-candida-auris-advisory_b2288d5d",
+      "guideline_title": "2017-Candida Auris Advisory",
+      "page_number": 2,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_Guideline_2017-candida-auris-advisory_b2288d5d",
+        "guideline_title": "2017-Candida Auris Advisory",
+        "page_number": 2,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "therapy for C. auris infection, however, caspofungin shown to be inactive against C. auris biofilms. • Flucytosine (MIC50, 0.125–1 µg/ml) has shown good activity for urinary tract infection, but the drug should not be used alone. • Posaconazole (range, 0.06–1 µg/ml) shows excellent in vitro activity against C. auris, but no data available on use in patients. Prevention and Infection control [25-27] Candida auris has caused outbreaks in many hospitals. Patients can get rapidly colonized by the ye"
+      },
+      "source_text": "therapy for C. auris infection, however, caspofungin shown to be inactive against C. auris biofilms. • Flucytosine (MIC50, 0.125–1 µg/ml) has shown good activity for urinary tract infection, but the drug should not be used alone. • Posaconazole (range, 0.06–1 µg/ml) shows excellent in vitro activity against C. auris, but no data available on use in patients. Prevention and Infection control [25-27] Candida auris has caused outbreaks in many hospitals. Patients can get rapidly colonized by the ye"
+    },
+    {
+      "id": "5dad0ccd13e705a46e5c4f0d3e140bd0d5a91d9333e807b6f26ee7acb7096513",
+      "type": "HAS_CHUNK",
+      "source_id": "guideline:2017-candida-auris-advisory",
+      "source_label": "Guideline",
+      "target_id": "clinicalchunk:bed09194776a2fcc98d40025",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_Guideline_2017-candida-auris-advisory_b2288d5d",
+      "guideline_title": "2017-Candida Auris Advisory",
+      "page_number": 2,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_Guideline_2017-candida-auris-advisory_b2288d5d",
+        "guideline_title": "2017-Candida Auris Advisory",
+        "page_number": 2,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "and other leads attached to ventilator have been reported in studies to get contaminated and help in spread to non-colonized patients. Infection Prevention Measures for the infected or colonized patient: Standard as well as contact precautions should be implemented while caring for patients with suspected or confirmed C. auris infection • Wherever feasible, these patients should be kept in isolated rooms or with other patients with the same infection. Patients with diarrhoea may be at a higher r"
+      },
+      "source_text": "and other leads attached to ventilator have been reported in studies to get contaminated and help in spread to non-colonized patients. Infection Prevention Measures for the infected or colonized patient: Standard as well as contact precautions should be implemented while caring for patients with suspected or confirmed C. auris infection • Wherever feasible, these patients should be kept in isolated rooms or with other patients with the same infection. Patients with diarrhoea may be at a higher r"
+    },
+    {
+      "id": "af32472e8d00fc3b5d7998b780293f99e2500f1b1eff724cd5b410b569215f76",
+      "type": "HAS_CHUNK",
+      "source_id": "guideline:2017-candida-auris-advisory",
+      "source_label": "Guideline",
+      "target_id": "clinicalchunk:4d02ccedbd410d72716c58cb",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_Guideline_2017-candida-auris-advisory_b2288d5d",
+      "guideline_title": "2017-Candida Auris Advisory",
+      "page_number": 2,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_Guideline_2017-candida-auris-advisory_b2288d5d",
+        "guideline_title": "2017-Candida Auris Advisory",
+        "page_number": 2,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "found to be equally effective in eradicating hand carriage of C. auris. Wearing of gloves should not be used as a substitute for hand hygiene. • There should be a dedicated routine equipment for these infectious individuals (ventilators etc.) • Catheter care bundles and care of tracheostomy sites. • If a procedure (e.g. dialysis) has to be performed on an infected or a colonized patient, then he/she should be the last patient of the day, if possible. Environmental control measures: As C. auris i"
+      },
+      "source_text": "found to be equally effective in eradicating hand carriage of C. auris. Wearing of gloves should not be used as a substitute for hand hygiene. • There should be a dedicated routine equipment for these infectious individuals (ventilators etc.) • Catheter care bundles and care of tracheostomy sites. • If a procedure (e.g. dialysis) has to be performed on an infected or a colonized patient, then he/she should be the last patient of the day, if possible. Environmental control measures: As C. auris i"
+    },
+    {
+      "id": "49f72f0c259c61e11eb9d7049e9656a4b42e9f2b7493a3daaaf4d13b4a36333a",
+      "type": "HAS_CHUNK",
+      "source_id": "guideline:2017-candida-auris-advisory",
+      "source_label": "Guideline",
+      "target_id": "clinicalchunk:d108c0f08eb77f7c1e251d73",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_Guideline_2017-candida-auris-advisory_b2288d5d",
+      "guideline_title": "2017-Candida Auris Advisory",
+      "page_number": 2,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_Guideline_2017-candida-auris-advisory_b2288d5d",
+        "guideline_title": "2017-Candida Auris Advisory",
+        "page_number": 2,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "be followed strictly. The two-bowl or three-bowl method should be adopted for the disinfection of surfaces. For terminal cleaning, fogging by hydrogen peroxide vaporshas been used to disinfect patient rooms."
+      },
+      "source_text": "be followed strictly. The two-bowl or three-bowl method should be adopted for the disinfection of surfaces. For terminal cleaning, fogging by hydrogen peroxide vaporshas been used to disinfect patient rooms."
+    },
+    {
+      "id": "f110455a814ace936a81012d92ea132c5f1b5b7b588547a076fb3994471394f1",
+      "type": "SUPPORTED_BY",
+      "source_id": "medication:fluconazole",
+      "source_label": "Medication",
+      "target_id": "clinicalchunk:9f4dd1c7f8f6cdf6c5e66f9e",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_Guideline_2017-candida-auris-advisory_b2288d5d",
+      "guideline_title": "2017-Candida Auris Advisory",
+      "page_number": 2,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_Guideline_2017-candida-auris-advisory_b2288d5d",
+        "guideline_title": "2017-Candida Auris Advisory",
+        "page_number": 2,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "candidemia[11, 18, 19].At present, overall resistance pattern is seen as: Resistance to fluconazole - >90%,"
+      },
+      "source_text": "candidemia[11, 18, 19].At present, overall resistance pattern is seen as: Resistance to fluconazole - >90%,"
+    },
+    {
+      "id": "69fa8f85509430a10eb56a7b9e919702042c81c9136efabd7a2041371721a71c",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:9f4dd1c7f8f6cdf6c5e66f9e",
+      "source_label": "ClinicalChunk",
+      "target_id": "medication:fluconazole",
+      "target_label": "Medication",
+      "document_id": "ICMR_Guideline_2017-candida-auris-advisory_b2288d5d",
+      "guideline_title": "2017-Candida Auris Advisory",
+      "page_number": 2,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_Guideline_2017-candida-auris-advisory_b2288d5d",
+        "guideline_title": "2017-Candida Auris Advisory",
+        "page_number": 2,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "candidemia[11, 18, 19].At present, overall resistance pattern is seen as: Resistance to fluconazole - >90%,"
+      },
+      "source_text": "candidemia[11, 18, 19].At present, overall resistance pattern is seen as: Resistance to fluconazole - >90%,"
+    },
+    {
+      "id": "48a8246f6b753f6106270f0750c8b3b5453375d0160f5ce09151f842e84e79eb",
+      "type": "SUPPORTED_BY",
+      "source_id": "medication:amphotericin",
+      "source_label": "Medication",
+      "target_id": "clinicalchunk:9f4dd1c7f8f6cdf6c5e66f9e",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_Guideline_2017-candida-auris-advisory_b2288d5d",
+      "guideline_title": "2017-Candida Auris Advisory",
+      "page_number": 2,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_Guideline_2017-candida-auris-advisory_b2288d5d",
+        "guideline_title": "2017-Candida Auris Advisory",
+        "page_number": 2,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "voriconazole ~ 50%, Amphotericin B –>30%, Echinocandins – 7-10% [2-19]."
+      },
+      "source_text": "voriconazole ~ 50%, Amphotericin B –>30%, Echinocandins – 7-10% [2-19]."
+    },
+    {
+      "id": "7a45e27283bcaca51ae029f09edac8e12dfd0f948c821f2a728f4792af8e0389",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:9f4dd1c7f8f6cdf6c5e66f9e",
+      "source_label": "ClinicalChunk",
+      "target_id": "medication:amphotericin",
+      "target_label": "Medication",
+      "document_id": "ICMR_Guideline_2017-candida-auris-advisory_b2288d5d",
+      "guideline_title": "2017-Candida Auris Advisory",
+      "page_number": 2,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_Guideline_2017-candida-auris-advisory_b2288d5d",
+        "guideline_title": "2017-Candida Auris Advisory",
+        "page_number": 2,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "voriconazole ~ 50%, Amphotericin B –>30%, Echinocandins – 7-10% [2-19]."
+      },
+      "source_text": "voriconazole ~ 50%, Amphotericin B –>30%, Echinocandins – 7-10% [2-19]."
+    },
+    {
+      "id": "52b68c47134a78960408a23adeb32a2fb6d30e52cf4c44fad0fddda14ca1efd3",
+      "type": "SUPPORTED_BY",
+      "source_id": "disease:urinary-tract-infection",
+      "source_label": "Disease",
+      "target_id": "clinicalchunk:ae16d4cc8cdfd3a316b0f357",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_Guideline_2017-candida-auris-advisory_b2288d5d",
+      "guideline_title": "2017-Candida Auris Advisory",
+      "page_number": 2,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_Guideline_2017-candida-auris-advisory_b2288d5d",
+        "guideline_title": "2017-Candida Auris Advisory",
+        "page_number": 2,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Flucytosine (MIC50, 0.125–1 μg/ml) has shown good activity for urinary tract infection, but the drug"
+      },
+      "source_text": "Flucytosine (MIC50, 0.125–1 μg/ml) has shown good activity for urinary tract infection, but the drug"
+    },
+    {
+      "id": "48de037d511abdc91c8755d52439b399ef2991d169c00dbbd124ad966594c298",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:ae16d4cc8cdfd3a316b0f357",
+      "source_label": "ClinicalChunk",
+      "target_id": "disease:urinary-tract-infection",
+      "target_label": "Disease",
+      "document_id": "ICMR_Guideline_2017-candida-auris-advisory_b2288d5d",
+      "guideline_title": "2017-Candida Auris Advisory",
+      "page_number": 2,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_Guideline_2017-candida-auris-advisory_b2288d5d",
+        "guideline_title": "2017-Candida Auris Advisory",
+        "page_number": 2,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Flucytosine (MIC50, 0.125–1 μg/ml) has shown good activity for urinary tract infection, but the drug"
+      },
+      "source_text": "Flucytosine (MIC50, 0.125–1 μg/ml) has shown good activity for urinary tract infection, but the drug"
+    },
+    {
+      "id": "95f97bf837543c2c00bb10a6ae51121288eb74e6dd5fc154e7b40facb570984b",
+      "type": "SUPPORTED_BY",
+      "source_id": "symptom:diarrhoea",
+      "source_label": "Symptom",
+      "target_id": "clinicalchunk:ae16d4cc8cdfd3a316b0f357",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_Guideline_2017-candida-auris-advisory_b2288d5d",
+      "guideline_title": "2017-Candida Auris Advisory",
+      "page_number": 2,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_Guideline_2017-candida-auris-advisory_b2288d5d",
+        "guideline_title": "2017-Candida Auris Advisory",
+        "page_number": 2,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "commonly in the axilla, followed by the groin and rectum. Patients with diarrhoea in intensive care unit may"
+      },
+      "source_text": "commonly in the axilla, followed by the groin and rectum. Patients with diarrhoea in intensive care unit may"
+    },
+    {
+      "id": "21ec78326062e54bbc82a4bd76e9eece83fd2ba40d6b3a0b1f27f8a723f837be",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:ae16d4cc8cdfd3a316b0f357",
+      "source_label": "ClinicalChunk",
+      "target_id": "symptom:diarrhoea",
+      "target_label": "Symptom",
+      "document_id": "ICMR_Guideline_2017-candida-auris-advisory_b2288d5d",
+      "guideline_title": "2017-Candida Auris Advisory",
+      "page_number": 2,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_Guideline_2017-candida-auris-advisory_b2288d5d",
+        "guideline_title": "2017-Candida Auris Advisory",
+        "page_number": 2,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "commonly in the axilla, followed by the groin and rectum. Patients with diarrhoea in intensive care unit may"
+      },
+      "source_text": "commonly in the axilla, followed by the groin and rectum. Patients with diarrhoea in intensive care unit may"
+    },
+    {
+      "id": "4ae9370581f3db5dcfaab428276579bda722b1d83dabd95fd16641b97531e2e8",
+      "type": "SUPPORTED_BY",
+      "source_id": "diagnostictest:electrocardiogram",
+      "source_label": "DiagnosticTest",
+      "target_id": "clinicalchunk:9f4dd1c7f8f6cdf6c5e66f9e",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_Guideline_2017-candida-auris-advisory_b2288d5d",
+      "guideline_title": "2017-Candida Auris Advisory",
+      "page_number": 2,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_Guideline_2017-candida-auris-advisory_b2288d5d",
+        "guideline_title": "2017-Candida Auris Advisory",
+        "page_number": 2,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "ECG and other leads attached to ventilator have been reported in studies to get contaminated and help in"
+      },
+      "source_text": "ECG and other leads attached to ventilator have been reported in studies to get contaminated and help in"
+    },
+    {
+      "id": "d84f9a1fdba781d54d84f1ca0fbab9d54427aec819a126a3e0a0cf503e5e96a1",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:9f4dd1c7f8f6cdf6c5e66f9e",
+      "source_label": "ClinicalChunk",
+      "target_id": "diagnostictest:electrocardiogram",
+      "target_label": "DiagnosticTest",
+      "document_id": "ICMR_Guideline_2017-candida-auris-advisory_b2288d5d",
+      "guideline_title": "2017-Candida Auris Advisory",
+      "page_number": 2,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_Guideline_2017-candida-auris-advisory_b2288d5d",
+        "guideline_title": "2017-Candida Auris Advisory",
+        "page_number": 2,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "ECG and other leads attached to ventilator have been reported in studies to get contaminated and help in"
+      },
+      "source_text": "ECG and other leads attached to ventilator have been reported in studies to get contaminated and help in"
+    },
+    {
+      "id": "04a1f902169798896fdafb63f03930de0e633ac4c26a950365b83da0529cd126",
+      "type": "SUPPORTED_BY",
+      "source_id": "treatment:dialysis",
+      "source_label": "Treatment",
+      "target_id": "clinicalchunk:4d02ccedbd410d72716c58cb",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_Guideline_2017-candida-auris-advisory_b2288d5d",
+      "guideline_title": "2017-Candida Auris Advisory",
+      "page_number": 2,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_Guideline_2017-candida-auris-advisory_b2288d5d",
+        "guideline_title": "2017-Candida Auris Advisory",
+        "page_number": 2,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "If a procedure (e.g. dialysis) has to be performed on an infected or a colonized patient, then he/she"
+      },
+      "source_text": "If a procedure (e.g. dialysis) has to be performed on an infected or a colonized patient, then he/she"
+    },
+    {
+      "id": "df45812363aeb73f4347fd0f1f54d2cea8879553d3a9fe154ffde054b4f59731",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:4d02ccedbd410d72716c58cb",
+      "source_label": "ClinicalChunk",
+      "target_id": "treatment:dialysis",
+      "target_label": "Treatment",
+      "document_id": "ICMR_Guideline_2017-candida-auris-advisory_b2288d5d",
+      "guideline_title": "2017-Candida Auris Advisory",
+      "page_number": 2,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_Guideline_2017-candida-auris-advisory_b2288d5d",
+        "guideline_title": "2017-Candida Auris Advisory",
+        "page_number": 2,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "If a procedure (e.g. dialysis) has to be performed on an infected or a colonized patient, then he/she"
+      },
+      "source_text": "If a procedure (e.g. dialysis) has to be performed on an infected or a colonized patient, then he/she"
+    },
+    {
+      "id": "f1ee41c728169dce981cdb93d61bcb0a23c2708d6491321b10215a6e98e0b808",
+      "type": "HAS_CHUNK",
+      "source_id": "guideline:2017-candida-auris-advisory",
+      "source_label": "Guideline",
+      "target_id": "clinicalchunk:f3e764f8cd1c1f6bd793d8c6",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_Guideline_2017-candida-auris-advisory_b2288d5d",
+      "guideline_title": "2017-Candida Auris Advisory",
+      "page_number": 3,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_Guideline_2017-candida-auris-advisory_b2288d5d",
+        "guideline_title": "2017-Candida Auris Advisory",
+        "page_number": 3,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "3 All patient care equipment should be cleaned and disinfected daily. Single use devices should be preferred. Autoclaving or ethylene oxide/gas plasma sterilization should be preferred over high-level disinfection of reusable items, especially semi-critical and critical instruments, which come into contact with mucous membranes orsterile tissues.In case of any spill of body fluids such as saliva, there should be prompt removal of the same followed by routine disinfection. Colonization screening:"
+      },
+      "source_text": "3 All patient care equipment should be cleaned and disinfected daily. Single use devices should be preferred. Autoclaving or ethylene oxide/gas plasma sterilization should be preferred over high-level disinfection of reusable items, especially semi-critical and critical instruments, which come into contact with mucous membranes orsterile tissues.In case of any spill of body fluids such as saliva, there should be prompt removal of the same followed by routine disinfection. Colonization screening:"
+    },
+    {
+      "id": "7468f75587f663d0660e61034ffac9f3ce19b60fb7e6929b9070f59307a7bc41",
+      "type": "HAS_CHUNK",
+      "source_id": "guideline:2017-candida-auris-advisory",
+      "source_label": "Guideline",
+      "target_id": "clinicalchunk:2698fafc0064a4fe0240c6c4",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_Guideline_2017-candida-auris-advisory_b2288d5d",
+      "guideline_title": "2017-Candida Auris Advisory",
+      "page_number": 3,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_Guideline_2017-candida-auris-advisory_b2288d5d",
+        "guideline_title": "2017-Candida Auris Advisory",
+        "page_number": 3,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "fluid (abdominal/pelvic/mediastinal) o cannula entry sites o wounds At least the axilla and the groin and the body site from which C. auris was previously isolated, should be tested at periodic intervals. A composite swab of the axilla and groin may reduce resources utilized. If a site is positive, there is no need to test for three months [28].For decolonization of skin, patients should be sponged with 2% chlorhexidine gluconate (Annexure I). Oral decolonization can be done by using 0.2% chlorh"
+      },
+      "source_text": "fluid (abdominal/pelvic/mediastinal) o cannula entry sites o wounds At least the axilla and the groin and the body site from which C. auris was previously isolated, should be tested at periodic intervals. A composite swab of the axilla and groin may reduce resources utilized. If a site is positive, there is no need to test for three months [28].For decolonization of skin, patients should be sponged with 2% chlorhexidine gluconate (Annexure I). Oral decolonization can be done by using 0.2% chlorh"
+    },
+    {
+      "id": "7235806b93a07d9150e3d06a3878d9eddefced5e9738cadb9d07bea499a2b21a",
+      "type": "HAS_CHUNK",
+      "source_id": "guideline:2017-candida-auris-advisory",
+      "source_label": "Guideline",
+      "target_id": "clinicalchunk:d1717dff2d8529a9d7dc4644",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_Guideline_2017-candida-auris-advisory_b2288d5d",
+      "guideline_title": "2017-Candida Auris Advisory",
+      "page_number": 3,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_Guideline_2017-candida-auris-advisory_b2288d5d",
+        "guideline_title": "2017-Candida Auris Advisory",
+        "page_number": 3,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "from another hospital after a long stay • Multiple intervention & prior antifungal exposure in any patient • If one identifies in a commercial system -Candida haemulonii, C. famata,C. guilliermondii, C. lusitaniae, C. parapsilosis, Rhodotorulaglutinis, Candida sake, Saccharomyces cerevisiae • If the Candida appears to be resistant to fluconazole & high MIC to voriconazole Notification Whenever there is a suspected or confirmed case of C. auris infection or C. auriscolonization in the hospital, t"
+      },
+      "source_text": "from another hospital after a long stay • Multiple intervention & prior antifungal exposure in any patient • If one identifies in a commercial system -Candida haemulonii, C. famata,C. guilliermondii, C. lusitaniae, C. parapsilosis, Rhodotorulaglutinis, Candida sake, Saccharomyces cerevisiae • If the Candida appears to be resistant to fluconazole & high MIC to voriconazole Notification Whenever there is a suspected or confirmed case of C. auris infection or C. auriscolonization in the hospital, t"
+    },
+    {
+      "id": "90847315a78bc0592fb690b8cd32bd4bd8d5ec201ba44640c53cd8dca90dfbee",
+      "type": "HAS_CHUNK",
+      "source_id": "guideline:2017-candida-auris-advisory",
+      "source_label": "Guideline",
+      "target_id": "clinicalchunk:c78d103aea944097ab2e278d",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_Guideline_2017-candida-auris-advisory_b2288d5d",
+      "guideline_title": "2017-Candida Auris Advisory",
+      "page_number": 3,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_Guideline_2017-candida-auris-advisory_b2288d5d",
+        "guideline_title": "2017-Candida Auris Advisory",
+        "page_number": 3,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "keChakrabarti, Professor and Head, Mycology Reference Laboratory, Department of Medical Microbiology, PGIMER, Chandigarh 160012arunaloke@hotmail.com o Prof Anuradha Chowdhary, Department of Medical Mycology , ESCMID Collaborative Centre, Vallabhbhai Patel Chest Institute, University of Delhi, Delhi 110007 Email: dranuradha@hotmail.com; chowdhary.anuradha@gmail.com Phone: 91-11-27667560"
+      },
+      "source_text": "keChakrabarti, Professor and Head, Mycology Reference Laboratory, Department of Medical Microbiology, PGIMER, Chandigarh 160012arunaloke@hotmail.com o Prof Anuradha Chowdhary, Department of Medical Mycology , ESCMID Collaborative Centre, Vallabhbhai Patel Chest Institute, University of Delhi, Delhi 110007 Email: dranuradha@hotmail.com; chowdhary.anuradha@gmail.com Phone: 91-11-27667560"
+    },
+    {
+      "id": "0028b188ff2085061cd5bc2a23a2c512cc3a1b6c4588bf0d5809b955819018d0",
+      "type": "SUPPORTED_BY",
+      "source_id": "symptom:diarrhoea",
+      "source_label": "Symptom",
+      "target_id": "clinicalchunk:f3e764f8cd1c1f6bd793d8c6",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_Guideline_2017-candida-auris-advisory_b2288d5d",
+      "guideline_title": "2017-Candida Auris Advisory",
+      "page_number": 3,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_Guideline_2017-candida-auris-advisory_b2288d5d",
+        "guideline_title": "2017-Candida Auris Advisory",
+        "page_number": 3,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "rectum. Patients with diarrhoea may be at a higher risk for persistent colonization.Suggested screening sites"
+      },
+      "source_text": "rectum. Patients with diarrhoea may be at a higher risk for persistent colonization.Suggested screening sites"
+    },
+    {
+      "id": "babc2612c9c6b7aa2376056974105ba2c91bc1cb72ade4f772b0cb5a53ce3bd2",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:f3e764f8cd1c1f6bd793d8c6",
+      "source_label": "ClinicalChunk",
+      "target_id": "symptom:diarrhoea",
+      "target_label": "Symptom",
+      "document_id": "ICMR_Guideline_2017-candida-auris-advisory_b2288d5d",
+      "guideline_title": "2017-Candida Auris Advisory",
+      "page_number": 3,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_Guideline_2017-candida-auris-advisory_b2288d5d",
+        "guideline_title": "2017-Candida Auris Advisory",
+        "page_number": 3,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "rectum. Patients with diarrhoea may be at a higher risk for persistent colonization.Suggested screening sites"
+      },
+      "source_text": "rectum. Patients with diarrhoea may be at a higher risk for persistent colonization.Suggested screening sites"
+    },
+    {
+      "id": "4bf85857aa6c74fa7fa8b2449b1b10c36d501f68c6bc7604bda4a45651b7b378",
+      "type": "SUPPORTED_BY",
+      "source_id": "medication:fluconazole",
+      "source_label": "Medication",
+      "target_id": "clinicalchunk:d1717dff2d8529a9d7dc4644",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_Guideline_2017-candida-auris-advisory_b2288d5d",
+      "guideline_title": "2017-Candida Auris Advisory",
+      "page_number": 3,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_Guideline_2017-candida-auris-advisory_b2288d5d",
+        "guideline_title": "2017-Candida Auris Advisory",
+        "page_number": 3,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "If the Candida appears to be resistant to fluconazole & high MIC to voriconazole"
+      },
+      "source_text": "If the Candida appears to be resistant to fluconazole & high MIC to voriconazole"
+    },
+    {
+      "id": "5077f01daa375af30192e71ffbef4fda3a751f3227b25350d2b744cece487cd8",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:d1717dff2d8529a9d7dc4644",
+      "source_label": "ClinicalChunk",
+      "target_id": "medication:fluconazole",
+      "target_label": "Medication",
+      "document_id": "ICMR_Guideline_2017-candida-auris-advisory_b2288d5d",
+      "guideline_title": "2017-Candida Auris Advisory",
+      "page_number": 3,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_Guideline_2017-candida-auris-advisory_b2288d5d",
+        "guideline_title": "2017-Candida Auris Advisory",
+        "page_number": 3,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "If the Candida appears to be resistant to fluconazole & high MIC to voriconazole"
+      },
+      "source_text": "If the Candida appears to be resistant to fluconazole & high MIC to voriconazole"
+    },
+    {
+      "id": "69441fda474a2e980c38ce26dd8f3dc12f251105d538abb68f8da04919ec8f1a",
+      "type": "HAS_SECTION",
+      "source_id": "guideline:2017-candida-auris-advisory",
+      "source_label": "Guideline",
+      "target_id": "section:2017-candida-auris-advisory-diagnosis",
+      "target_label": "Section",
+      "document_id": "ICMR_Guideline_2017-candida-auris-advisory_b2288d5d",
+      "guideline_title": "2017-Candida Auris Advisory",
+      "page_number": 4,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_Guideline_2017-candida-auris-advisory_b2288d5d",
+        "guideline_title": "2017-Candida Auris Advisory",
+        "page_number": 4,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "diagnosis"
+      },
+      "source_text": "diagnosis"
+    },
+    {
+      "id": "e7355d050620f3da84590b81ffe249b01ed6ec3cf9686388b0ead18749d56969",
+      "type": "HAS_SECTION",
+      "source_id": "guideline:2017-candida-auris-advisory",
+      "source_label": "Guideline",
+      "target_id": "section:2017-candida-auris-advisory-management",
+      "target_label": "Section",
+      "document_id": "ICMR_Guideline_2017-candida-auris-advisory_b2288d5d",
+      "guideline_title": "2017-Candida Auris Advisory",
+      "page_number": 4,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_Guideline_2017-candida-auris-advisory_b2288d5d",
+        "guideline_title": "2017-Candida Auris Advisory",
+        "page_number": 4,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "management"
+      },
+      "source_text": "management"
+    },
+    {
+      "id": "418b12f9ad3474752a06741f0234854f4072789882fd6c9a64397e9317485c90",
+      "type": "HAS_CHUNK",
+      "source_id": "guideline:2017-candida-auris-advisory",
+      "source_label": "Guideline",
+      "target_id": "clinicalchunk:5407f1f3d97b070aaa3de686",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_Guideline_2017-candida-auris-advisory_b2288d5d",
+      "guideline_title": "2017-Candida Auris Advisory",
+      "page_number": 4,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_Guideline_2017-candida-auris-advisory_b2288d5d",
+        "guideline_title": "2017-Candida Auris Advisory",
+        "page_number": 4,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "4 Further reading: 1. SatohK,MakimuraK,HasumiY, et al.Candida aurissp. nov., a novel ascomycetous yeast isolated from the external ear canal of an inpatient in aJapanese hospital.MicrobiolImmunol2009;53:41–4. 2. Chowdhary A, Anil Kumar V, Sharma C, et al. Multidrug-resistant endemic clonal strain ofCandida aurisin India. Eur J ClinMicrobiol Infect Dis2014;33:919–26. 3. Chowdhary A, Sharma C, Duggal S, et al. New clonal strain ofCandida auris, Delhi, India.Emerg Infect Dis2013;19: 1670–3. 4. Emar"
+      },
+      "source_text": "4 Further reading: 1. SatohK,MakimuraK,HasumiY, et al.Candida aurissp. nov., a novel ascomycetous yeast isolated from the external ear canal of an inpatient in aJapanese hospital.MicrobiolImmunol2009;53:41–4. 2. Chowdhary A, Anil Kumar V, Sharma C, et al. Multidrug-resistant endemic clonal strain ofCandida aurisin India. Eur J ClinMicrobiol Infect Dis2014;33:919–26. 3. Chowdhary A, Sharma C, Duggal S, et al. New clonal strain ofCandida auris, Delhi, India.Emerg Infect Dis2013;19: 1670–3. 4. Emar"
+    },
+    {
+      "id": "949bb6c85e64eed64d9147d2bd56b9cf65d2e0938efbded51487cb02e080fc77",
+      "type": "HAS_CHUNK",
+      "source_id": "guideline:2017-candida-auris-advisory",
+      "source_label": "Guideline",
+      "target_id": "clinicalchunk:bd8cfbc9906aabfc5fc11f97",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_Guideline_2017-candida-auris-advisory_b2288d5d",
+      "guideline_title": "2017-Candida Auris Advisory",
+      "page_number": 4,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_Guideline_2017-candida-auris-advisory_b2288d5d",
+        "guideline_title": "2017-Candida Auris Advisory",
+        "page_number": 4,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "features.Clin Infect Dis2009;48: e57–61. 7. Lee WG, Shin JH, Uh Y, et al. First three reported cases of nosocomial fungemia caused byCandida auris.JClinMicrobiol2011;49: 3139–42. 8. Sarma S, Kumar N, Sharma S, et al. Candidemia caused by amphotericin B and fluconazole resistantCandida auris. Indian J Med Microbiol2013;31:90–1. 9. Schelenz S, Hagen F, Rhodes JL, et al. First hospital outbreak of the globally emergingCandida aurisin a European hospital. Antimicrob Resist Infect Control2016;5:35. 1"
+      },
+      "source_text": "features.Clin Infect Dis2009;48: e57–61. 7. Lee WG, Shin JH, Uh Y, et al. First three reported cases of nosocomial fungemia caused byCandida auris.JClinMicrobiol2011;49: 3139–42. 8. Sarma S, Kumar N, Sharma S, et al. Candidemia caused by amphotericin B and fluconazole resistantCandida auris. Indian J Med Microbiol2013;31:90–1. 9. Schelenz S, Hagen F, Rhodes JL, et al. First hospital outbreak of the globally emergingCandida aurisin a European hospital. Antimicrob Resist Infect Control2016;5:35. 1"
+    },
+    {
+      "id": "3e695ff1ae533895023b883e7fb6cd89002b2fd09d6a78c304938f3e00c5158c",
+      "type": "HAS_CHUNK",
+      "source_id": "guideline:2017-candida-auris-advisory",
+      "source_label": "Guideline",
+      "target_id": "clinicalchunk:eb0db2d1cb4a177688a84eee",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_Guideline_2017-candida-auris-advisory_b2288d5d",
+      "guideline_title": "2017-Candida Auris Advisory",
+      "page_number": 4,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_Guideline_2017-candida-auris-advisory_b2288d5d",
+        "guideline_title": "2017-Candida Auris Advisory",
+        "page_number": 4,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "ections with multidrug-resistant yeastCandida auris, Colombia.Emerg Infect Dis2017;23: 162–4. 13. Vallabhaneni S, Kallen A, Tsay S, et al. Investigation of the first seven reported cases ofCandida auris, a globally emerging invasive, multidrugresistant fungus—United States, May 2013—August 2016.Am J Transplant 2017;17: 296– 9. 14. Lockhart SR, Etienne KA, Vallabhaneni S, et al.Simultaneousemergence of multidrug-resistantCandida aurison 3 continents confirmed by wholegenome sequencing and epidemi"
+      },
+      "source_text": "ections with multidrug-resistant yeastCandida auris, Colombia.Emerg Infect Dis2017;23: 162–4. 13. Vallabhaneni S, Kallen A, Tsay S, et al. Investigation of the first seven reported cases ofCandida auris, a globally emerging invasive, multidrugresistant fungus—United States, May 2013—August 2016.Am J Transplant 2017;17: 296– 9. 14. Lockhart SR, Etienne KA, Vallabhaneni S, et al.Simultaneousemergence of multidrug-resistantCandida aurison 3 continents confirmed by wholegenome sequencing and epidemi"
+    },
+    {
+      "id": "fb4355ea71d2f7cffed988e31bdcd864f6a72de39e61f63f1b0c41adc5562e46",
+      "type": "HAS_CHUNK",
+      "source_id": "guideline:2017-candida-auris-advisory",
+      "source_label": "Guideline",
+      "target_id": "clinicalchunk:065b13b0c5eb72dbed3d6dd3",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_Guideline_2017-candida-auris-advisory_b2288d5d",
+      "guideline_title": "2017-Candida Auris Advisory",
+      "page_number": 4,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_Guideline_2017-candida-auris-advisory_b2288d5d",
+        "guideline_title": "2017-Candida Auris Advisory",
+        "page_number": 4,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "lkhair A, et al.First report of Candida auris in Oman: Clinical and microbiological description of five candidemia cases. J Infect. 2017;Jun 1. pii: S0163-4453(17)30164-0. doi: 10.1016/j.jinf.2017.05.016 18. Chowdhary A, Voss A, Meis JF.Multidrug-resistant Candida auris: 'new kid on the block' in hospital-associated infections? J Hosp Infect. 2016;94: 209-12. 19. Chowdhary A, Sharma C, Meis JF. Candida auris: A rapidly emerging cause of hospital-acquired multidrug-resistant fungal infections glo"
+      },
+      "source_text": "lkhair A, et al.First report of Candida auris in Oman: Clinical and microbiological description of five candidemia cases. J Infect. 2017;Jun 1. pii: S0163-4453(17)30164-0. doi: 10.1016/j.jinf.2017.05.016 18. Chowdhary A, Voss A, Meis JF.Multidrug-resistant Candida auris: 'new kid on the block' in hospital-associated infections? J Hosp Infect. 2016;94: 209-12. 19. Chowdhary A, Sharma C, Meis JF. Candida auris: A rapidly emerging cause of hospital-acquired multidrug-resistant fungal infections glo"
+    },
+    {
+      "id": "73191c3d4b5d3a4b31741fd8cb7469df96d474306a87d9a3026b4bfda5afbe02",
+      "type": "HAS_CHUNK",
+      "source_id": "guideline:2017-candida-auris-advisory",
+      "source_label": "Guideline",
+      "target_id": "clinicalchunk:32e623007754d7490724a983",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_Guideline_2017-candida-auris-advisory_b2288d5d",
+      "guideline_title": "2017-Candida Auris Advisory",
+      "page_number": 4,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_Guideline_2017-candida-auris-advisory_b2288d5d",
+        "guideline_title": "2017-Candida Auris Advisory",
+        "page_number": 4,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "nt Candida auris in a patient with chronic liver disease. 2014, JMM Case Reports 1: doi: 10.1099/jmmcr.0.T00018 22. Welsh RM, Bentz ML, Shams A, et al. Survival, persistence, and isolation of the emerging multidrug-resistant pathogenic yeast Candida auris on a plastic healthcare surface. J ClinMicrobiol. 2017 Jul 26. pii: JCM.00921-17. doi: 10.1128/JCM.00921-17 23. Kordalewska M, Zhao Y, Lockhart SR, et al. Rapid and accurate molecular identification of the emerging multidrug- resistant pathogen"
+      },
+      "source_text": "nt Candida auris in a patient with chronic liver disease. 2014, JMM Case Reports 1: doi: 10.1099/jmmcr.0.T00018 22. Welsh RM, Bentz ML, Shams A, et al. Survival, persistence, and isolation of the emerging multidrug-resistant pathogenic yeast Candida auris on a plastic healthcare surface. J ClinMicrobiol. 2017 Jul 26. pii: JCM.00921-17. doi: 10.1128/JCM.00921-17 23. Kordalewska M, Zhao Y, Lockhart SR, et al. Rapid and accurate molecular identification of the emerging multidrug- resistant pathogen"
+    },
+    {
+      "id": "f28b7b2be455d7a36ae5bacc25fc6cd08101501eeb48762bb627ab0e9a94b041",
+      "type": "HAS_CHUNK",
+      "source_id": "guideline:2017-candida-auris-advisory",
+      "source_label": "Guideline",
+      "target_id": "clinicalchunk:0b4d623d5f41bb09e90dd1d2",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_Guideline_2017-candida-auris-advisory_b2288d5d",
+      "guideline_title": "2017-Candida Auris Advisory",
+      "page_number": 4,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_Guideline_2017-candida-auris-advisory_b2288d5d",
+        "guideline_title": "2017-Candida Auris Advisory",
+        "page_number": 4,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "robiol 2015;53: 1823-30. 25. Global Emergence of Invasive Infections Caused by the Multidrug-Resistant Yeast Candida auris. Clinical Alert to U.S. Healthcare Facilities - June 2016. https://www.cdc.gov/fungal/diseases/candidiasis/candida-auris-alert.html. 26. The characteristics, diagnosis and management of Candida auris (C. auris).Gov. UK (2016).https://www.gov.uk/government/collections/candida-auris. 27. CDC (2016). Candida auris: Questions and Answers.https://www.cdc.gov/fungal/diseases/candi"
+      },
+      "source_text": "robiol 2015;53: 1823-30. 25. Global Emergence of Invasive Infections Caused by the Multidrug-Resistant Yeast Candida auris. Clinical Alert to U.S. Healthcare Facilities - June 2016. https://www.cdc.gov/fungal/diseases/candidiasis/candida-auris-alert.html. 26. The characteristics, diagnosis and management of Candida auris (C. auris).Gov. UK (2016).https://www.gov.uk/government/collections/candida-auris. 27. CDC (2016). Candida auris: Questions and Answers.https://www.cdc.gov/fungal/diseases/candi"
+    },
+    {
+      "id": "83548a7f261ee7824a67dfbbd85daf9e3376c197ab336b5182ca57d1af8089d9",
+      "type": "HAS_CHUNK",
+      "source_id": "section:2017-candida-auris-advisory-diagnosis",
+      "source_label": "Section",
+      "target_id": "clinicalchunk:0b4d623d5f41bb09e90dd1d2",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_Guideline_2017-candida-auris-advisory_b2288d5d",
+      "guideline_title": "2017-Candida Auris Advisory",
+      "page_number": 4,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_Guideline_2017-candida-auris-advisory_b2288d5d",
+        "guideline_title": "2017-Candida Auris Advisory",
+        "page_number": 4,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "robiol 2015;53: 1823-30. 25. Global Emergence of Invasive Infections Caused by the Multidrug-Resistant Yeast Candida auris. Clinical Alert to U.S. Healthcare Facilities - June 2016. https://www.cdc.gov/fungal/diseases/candidiasis/candida-auris-alert.html. 26. The characteristics, diagnosis and management of Candida auris (C. auris).Gov. UK (2016).https://www.gov.uk/government/collections/candida-auris. 27. CDC (2016). Candida auris: Questions and Answers.https://www.cdc.gov/fungal/diseases/candi"
+      },
+      "source_text": "robiol 2015;53: 1823-30. 25. Global Emergence of Invasive Infections Caused by the Multidrug-Resistant Yeast Candida auris. Clinical Alert to U.S. Healthcare Facilities - June 2016. https://www.cdc.gov/fungal/diseases/candidiasis/candida-auris-alert.html. 26. The characteristics, diagnosis and management of Candida auris (C. auris).Gov. UK (2016).https://www.gov.uk/government/collections/candida-auris. 27. CDC (2016). Candida auris: Questions and Answers.https://www.cdc.gov/fungal/diseases/candi"
+    },
+    {
+      "id": "cb0a09cda651632f31fe98e610f443ed9bc25ffc22bd214b5f487f8a7394f1b7",
+      "type": "HAS_CHUNK",
+      "source_id": "section:2017-candida-auris-advisory-management",
+      "source_label": "Section",
+      "target_id": "clinicalchunk:0b4d623d5f41bb09e90dd1d2",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_Guideline_2017-candida-auris-advisory_b2288d5d",
+      "guideline_title": "2017-Candida Auris Advisory",
+      "page_number": 4,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_Guideline_2017-candida-auris-advisory_b2288d5d",
+        "guideline_title": "2017-Candida Auris Advisory",
+        "page_number": 4,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "robiol 2015;53: 1823-30. 25. Global Emergence of Invasive Infections Caused by the Multidrug-Resistant Yeast Candida auris. Clinical Alert to U.S. Healthcare Facilities - June 2016. https://www.cdc.gov/fungal/diseases/candidiasis/candida-auris-alert.html. 26. The characteristics, diagnosis and management of Candida auris (C. auris).Gov. UK (2016).https://www.gov.uk/government/collections/candida-auris. 27. CDC (2016). Candida auris: Questions and Answers.https://www.cdc.gov/fungal/diseases/candi"
+      },
+      "source_text": "robiol 2015;53: 1823-30. 25. Global Emergence of Invasive Infections Caused by the Multidrug-Resistant Yeast Candida auris. Clinical Alert to U.S. Healthcare Facilities - June 2016. https://www.cdc.gov/fungal/diseases/candidiasis/candida-auris-alert.html. 26. The characteristics, diagnosis and management of Candida auris (C. auris).Gov. UK (2016).https://www.gov.uk/government/collections/candida-auris. 27. CDC (2016). Candida auris: Questions and Answers.https://www.cdc.gov/fungal/diseases/candi"
+    },
+    {
+      "id": "cb932f22f3d64aaa8bb16d20f7954f3ba7bccf541ce329fda629229abc0a7ab1",
+      "type": "SUPPORTED_BY",
+      "source_id": "medication:fluconazole",
+      "source_label": "Medication",
+      "target_id": "clinicalchunk:bd8cfbc9906aabfc5fc11f97",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_Guideline_2017-candida-auris-advisory_b2288d5d",
+      "guideline_title": "2017-Candida Auris Advisory",
+      "page_number": 4,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_Guideline_2017-candida-auris-advisory_b2288d5d",
+        "guideline_title": "2017-Candida Auris Advisory",
+        "page_number": 4,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Sarma S, Kumar N, Sharma S, et al. Candidemia caused by amphotericin B and fluconazole resistantCandida auris."
+      },
+      "source_text": "Sarma S, Kumar N, Sharma S, et al. Candidemia caused by amphotericin B and fluconazole resistantCandida auris."
+    },
+    {
+      "id": "4e087d27a76f300782746469ef4b1684a346b3761ac56da658a41010c60e6576",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:bd8cfbc9906aabfc5fc11f97",
+      "source_label": "ClinicalChunk",
+      "target_id": "medication:fluconazole",
+      "target_label": "Medication",
+      "document_id": "ICMR_Guideline_2017-candida-auris-advisory_b2288d5d",
+      "guideline_title": "2017-Candida Auris Advisory",
+      "page_number": 4,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_Guideline_2017-candida-auris-advisory_b2288d5d",
+        "guideline_title": "2017-Candida Auris Advisory",
+        "page_number": 4,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Sarma S, Kumar N, Sharma S, et al. Candidemia caused by amphotericin B and fluconazole resistantCandida auris."
+      },
+      "source_text": "Sarma S, Kumar N, Sharma S, et al. Candidemia caused by amphotericin B and fluconazole resistantCandida auris."
+    },
+    {
+      "id": "ee407f0a3c75e48c665ce8aee5aeff54f13c074871e1816e3762d9cc6ed957a0",
+      "type": "SUPPORTED_BY",
+      "source_id": "medication:amphotericin",
+      "source_label": "Medication",
+      "target_id": "clinicalchunk:bd8cfbc9906aabfc5fc11f97",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_Guideline_2017-candida-auris-advisory_b2288d5d",
+      "guideline_title": "2017-Candida Auris Advisory",
+      "page_number": 4,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_Guideline_2017-candida-auris-advisory_b2288d5d",
+        "guideline_title": "2017-Candida Auris Advisory",
+        "page_number": 4,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Sarma S, Kumar N, Sharma S, et al. Candidemia caused by amphotericin B and fluconazole resistantCandida auris."
+      },
+      "source_text": "Sarma S, Kumar N, Sharma S, et al. Candidemia caused by amphotericin B and fluconazole resistantCandida auris."
+    },
+    {
+      "id": "4a9a08995d8be4912a298343448870fd76fe8b3eb519e596705726f4714127c5",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:bd8cfbc9906aabfc5fc11f97",
+      "source_label": "ClinicalChunk",
+      "target_id": "medication:amphotericin",
+      "target_label": "Medication",
+      "document_id": "ICMR_Guideline_2017-candida-auris-advisory_b2288d5d",
+      "guideline_title": "2017-Candida Auris Advisory",
+      "page_number": 4,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_Guideline_2017-candida-auris-advisory_b2288d5d",
+        "guideline_title": "2017-Candida Auris Advisory",
+        "page_number": 4,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "Sarma S, Kumar N, Sharma S, et al. Candidemia caused by amphotericin B and fluconazole resistantCandida auris."
+      },
+      "source_text": "Sarma S, Kumar N, Sharma S, et al. Candidemia caused by amphotericin B and fluconazole resistantCandida auris."
+    },
+    {
+      "id": "dd9118cfb55860e38b0a88f5f3e182b75ecc91655011c2a268bd98ea9a279fa7",
+      "type": "SUPPORTED_BY",
+      "source_id": "treatment:cdc-2016-candida-auris-questions-and-answers-https-www-cdc-gov-fungal-diseases-candidiasis-candida-auris",
+      "source_label": "Treatment",
+      "target_id": "clinicalchunk:0b4d623d5f41bb09e90dd1d2",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_Guideline_2017-candida-auris-advisory_b2288d5d",
+      "guideline_title": "2017-Candida Auris Advisory",
+      "page_number": 4,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_Guideline_2017-candida-auris-advisory_b2288d5d",
+        "guideline_title": "2017-Candida Auris Advisory",
+        "page_number": 4,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "27. CDC (2016). Candida auris: Questions and Answers.https://www.cdc.gov/fungal/diseases/candidiasis/candida-auris-"
+      },
+      "source_text": "27. CDC (2016). Candida auris: Questions and Answers.https://www.cdc.gov/fungal/diseases/candidiasis/candida-auris-"
+    },
+    {
+      "id": "e7d9d7ff721b81c1d5a67fefebd357835c7360eef360fa949f7cf55ecad7e775",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:0b4d623d5f41bb09e90dd1d2",
+      "source_label": "ClinicalChunk",
+      "target_id": "treatment:cdc-2016-candida-auris-questions-and-answers-https-www-cdc-gov-fungal-diseases-candidiasis-candida-auris",
+      "target_label": "Treatment",
+      "document_id": "ICMR_Guideline_2017-candida-auris-advisory_b2288d5d",
+      "guideline_title": "2017-Candida Auris Advisory",
+      "page_number": 4,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_Guideline_2017-candida-auris-advisory_b2288d5d",
+        "guideline_title": "2017-Candida Auris Advisory",
+        "page_number": 4,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "27. CDC (2016). Candida auris: Questions and Answers.https://www.cdc.gov/fungal/diseases/candidiasis/candida-auris-"
+      },
+      "source_text": "27. CDC (2016). Candida auris: Questions and Answers.https://www.cdc.gov/fungal/diseases/candidiasis/candida-auris-"
+    },
+    {
+      "id": "64e955b0b333e97653b9babafeae94e788f97607bd949b68ae1654e77781b450",
+      "type": "SUPPORTED_BY",
+      "source_id": "treatment:cdc",
+      "source_label": "Treatment",
+      "target_id": "clinicalchunk:0b4d623d5f41bb09e90dd1d2",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_Guideline_2017-candida-auris-advisory_b2288d5d",
+      "guideline_title": "2017-Candida Auris Advisory",
+      "page_number": 4,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_Guideline_2017-candida-auris-advisory_b2288d5d",
+        "guideline_title": "2017-Candida Auris Advisory",
+        "page_number": 4,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "28. CDC"
+      },
+      "source_text": "28. CDC"
+    },
+    {
+      "id": "ed3db05406c1075fe2ed08a8ceaf4fb17095738b97a8acd622cc1523e92c2bd3",
+      "type": "MENTIONS",
+      "source_id": "clinicalchunk:0b4d623d5f41bb09e90dd1d2",
+      "source_label": "ClinicalChunk",
+      "target_id": "treatment:cdc",
+      "target_label": "Treatment",
+      "document_id": "ICMR_Guideline_2017-candida-auris-advisory_b2288d5d",
+      "guideline_title": "2017-Candida Auris Advisory",
+      "page_number": 4,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_Guideline_2017-candida-auris-advisory_b2288d5d",
+        "guideline_title": "2017-Candida Auris Advisory",
+        "page_number": 4,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "28. CDC"
+      },
+      "source_text": "28. CDC"
+    },
+    {
+      "id": "a6664aea9fe835f94e19086ed7b765945f918adf4bb803ce46874689430bbfdc",
+      "type": "HAS_CHUNK",
+      "source_id": "guideline:2017-candida-auris-advisory",
+      "source_label": "Guideline",
+      "target_id": "clinicalchunk:f0a5cc74fde9fb6e141ad67d",
+      "target_label": "ClinicalChunk",
+      "document_id": "ICMR_Guideline_2017-candida-auris-advisory_b2288d5d",
+      "guideline_title": "2017-Candida Auris Advisory",
+      "page_number": 5,
+      "extraction_method": "rule_nlp_extracted",
+      "source_provenance": {
+        "document_id": "ICMR_Guideline_2017-candida-auris-advisory_b2288d5d",
+        "guideline_title": "2017-Candida Auris Advisory",
+        "page_number": 5,
+        "extraction_method": "rule_nlp_extracted",
+        "source_text": "5 Annexure I Protocol for Chlorhexidine (CHG 2%) body wash: ATC ICU 1. Bring the articles to bed side : Gloves Gauze pieces 5 each for area abdomen, arms, back, legs and groin Two towels Bowl to make CHG solution Bowl for fresh water Chlorhexidine 2% [1 (CHG 4%): 1 (RO water)] Clean gown 2. Maintain privacy 3. Wet the areas with towel 4. Apply CHG 2% with different gauze pieces to respective areas using the following sequence Area I. Neck to trunk (Front) II. Fingers to axilla (both arms) III. T"
+      },
+      "source_text": "5 Annexure I Protocol for Chlorhexidine (CHG 2%) body wash: ATC ICU 1. Bring the articles to bed side : Gloves Gauze pieces 5 each for area abdomen, arms, back, legs and groin Two towels Bowl to make CHG solution Bowl for fresh water Chlorhexidine 2% [1 (CHG 4%): 1 (RO water)] Clean gown 2. Maintain privacy 3. Wet the areas with towel 4. Apply CHG 2% with different gauze pieces to respective areas using the following sequence Area I. Neck to trunk (Front) II. Fingers to axilla (both arms) III. T"
+    }
+  ]
+}

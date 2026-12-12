@@ -1,0 +1,912 @@
+{
+  "connected_database": "773dd1c1",
+  "embedding_model": "sentence-transformers/all-MiniLM-L6-v2",
+  "question_count": 55,
+  "in_scope_question_count": 50,
+  "out_of_scope_question_count": 5,
+  "question_categories": {
+    "out_of_scope": 5,
+    "standard": 35,
+    "synonym": 11,
+    "typo": 4
+  },
+  "recall_at_5": 0.98,
+  "precision_at_5": 0.864,
+  "mrr": 0.98,
+  "top_1_guideline_selection_rate": 0.98,
+  "out_of_scope_abstention_rate": 1.0,
+  "correct_out_of_scope_abstentions": 5,
+  "method": "A relevant result is a page-cited evidence passage from an expected official document ID. Recall@5, Precision@5, MRR, and Top-1 use in-scope questions; out-of-scope cases are evaluated separately by evidence abstention.",
+  "per_question": [
+    {
+      "question": "How should acute heart failure with breathlessness be assessed and managed?",
+      "category": "synonym",
+      "expected_document_ids": [
+        "ICMR_STW_heart-failure_c8e184e3"
+      ],
+      "retrieved_document_ids": [
+        "ICMR_STW_heart-failure_c8e184e3",
+        "ICMR_STW_heart-failure_c8e184e3",
+        "ICMR_STW_heart-failure_c8e184e3",
+        "ICMR_STW_heart-failure_c8e184e3",
+        "ICMR_STW_heart-failure_c8e184e3"
+      ],
+      "hit_at_5": true,
+      "rank_of_first_relevant": 1,
+      "abstained": false
+    },
+    {
+      "question": "How do I manage symptomatic bradyarythmia with dizziness?",
+      "category": "typo",
+      "expected_document_ids": [
+        "ICMR_STW_bradyarrythmias_24935cb6"
+      ],
+      "retrieved_document_ids": [
+        "ICMR_STW_bradyarrythmias_24935cb6",
+        "ICMR_STW_bradyarrythmias_24935cb6",
+        "ICMR_STW_bradyarrythmias_24935cb6",
+        "ICMR_STW_bradyarrythmias_24935cb6",
+        "ICMR_STW_bradyarrythmias_24935cb6"
+      ],
+      "hit_at_5": true,
+      "rank_of_first_relevant": 1,
+      "abstained": false
+    },
+    {
+      "question": "How should a heart attack with ST elevation be managed urgently?",
+      "category": "synonym",
+      "expected_document_ids": [
+        "ICMR_STW_stemi_a3022e08"
+      ],
+      "retrieved_document_ids": [
+        "ICMR_STW_stemi_a3022e08",
+        "ICMR_STW_stemi_a3022e08",
+        "ICMR_STW_stemi_a3022e08",
+        "ICMR_STW_stemi_a3022e08",
+        "ICMR_STW_stemi_a3022e08"
+      ],
+      "hit_at_5": true,
+      "rank_of_first_relevant": 1,
+      "abstained": false
+    },
+    {
+      "question": "What is the treatment pathway for NSTEMI and non-ST elevation acute coronary syndrome?",
+      "category": "standard",
+      "expected_document_ids": [
+        "ICMR_STW_nstemi_cbbedf71"
+      ],
+      "retrieved_document_ids": [
+        "ICMR_STW_nstemi_cbbedf71",
+        "ICMR_STW_nstemi_cbbedf71",
+        "ICMR_STW_nstemi_cbbedf71",
+        "ICMR_STW_nstemi_cbbedf71",
+        "ICMR_STW_nstemi_cbbedf71"
+      ],
+      "hit_at_5": true,
+      "rank_of_first_relevant": 1,
+      "abstained": false
+    },
+    {
+      "question": "How is hypertention evaluated and managed in adults?",
+      "category": "typo",
+      "expected_document_ids": [
+        "ICMR_STW_hypertension-in-adults_618f0f3e"
+      ],
+      "retrieved_document_ids": [
+        "ICMR_STW_hypertension-in-adults_618f0f3e",
+        "ICMR_STW_hypertension-in-adults_618f0f3e",
+        "ICMR_STW_hypertension-in-adults_618f0f3e",
+        "ICMR_STW_hypertension-in-adults_618f0f3e",
+        "ICMR_STW_hypertension-in-adults_618f0f3e"
+      ],
+      "hit_at_5": true,
+      "rank_of_first_relevant": 1,
+      "abstained": false
+    },
+    {
+      "question": "What investigations and care are recommended for glomerular disease?",
+      "category": "standard",
+      "expected_document_ids": [
+        "ICMR_STW_glomerular-diseases_1e7a941b"
+      ],
+      "retrieved_document_ids": [
+        "ICMR_STW_glomerular-diseases_1e7a941b",
+        "ICMR_STW_glomerular-diseases_1e7a941b",
+        "ICMR_STW_glomerular-diseases_1e7a941b",
+        "ICMR_STW_glomerular-diseases_1e7a941b",
+        "ICMR_STW_glomerular-diseases_1e7a941b"
+      ],
+      "hit_at_5": true,
+      "rank_of_first_relevant": 1,
+      "abstained": false
+    },
+    {
+      "question": "How should a urinary tract infection (UTI) be investigated and treated?",
+      "category": "synonym",
+      "expected_document_ids": [
+        "ICMR_STW_urinary-tract-infection-uti_d331c04f"
+      ],
+      "retrieved_document_ids": [
+        "ICMR_STW_urinary-tract-infection-uti_d331c04f",
+        "ICMR_STW_urinary-tract-infection-uti_d331c04f",
+        "ICMR_STW_urinary-tract-infection-uti_d331c04f",
+        "ICMR_STW_urinary-tract-infection-uti_d331c04f",
+        "ICMR_STW_urinary-tract-infection-uti_d331c04f"
+      ],
+      "hit_at_5": true,
+      "rank_of_first_relevant": 1,
+      "abstained": false
+    },
+    {
+      "question": "What are the ICMR recommendations for initiating and monitoring hemodialysis?",
+      "category": "standard",
+      "expected_document_ids": [
+        "ICMR_STW_hemodialysis_6c9baa9e"
+      ],
+      "retrieved_document_ids": [
+        "ICMR_STW_hemodialysis_6c9baa9e",
+        "ICMR_STW_hemodialysis_6c9baa9e",
+        "ICMR_STW_hemodialysis_6c9baa9e",
+        "ICMR_STW_hemodialysis_6c9baa9e",
+        "ICMR_STW_hemodialysis_6c9baa9e"
+      ],
+      "hit_at_5": true,
+      "rank_of_first_relevant": 1,
+      "abstained": false
+    },
+    {
+      "question": "How is peritoneal dialysis delivered and monitored?",
+      "category": "standard",
+      "expected_document_ids": [
+        "ICMR_STW_peritoneal-dialysis_71a63fe8"
+      ],
+      "retrieved_document_ids": [
+        "ICMR_STW_peritoneal-dialysis_71a63fe8",
+        "ICMR_STW_peritoneal-dialysis_71a63fe8",
+        "ICMR_STW_peritoneal-dialysis_71a63fe8",
+        "ICMR_STW_peritoneal-dialysis_71a63fe8",
+        "ICMR_STW_peritoneal-dialysis_71a63fe8"
+      ],
+      "hit_at_5": true,
+      "rank_of_first_relevant": 1,
+      "abstained": false
+    },
+    {
+      "question": "What is the emergency assessment pathway for sudden acute paralysis?",
+      "category": "standard",
+      "expected_document_ids": [
+        "ICMR_STW_acute-paralysis_2b5cb3aa"
+      ],
+      "retrieved_document_ids": [
+        "ICMR_STW_acute-paralysis_2b5cb3aa",
+        "ICMR_STW_acute-paralysis_2b5cb3aa",
+        "ICMR_STW_acute-paralysis_2b5cb3aa",
+        "ICMR_STW_acute-paralysis_2b5cb3aa",
+        "ICMR_STW_Volume_1"
+      ],
+      "hit_at_5": true,
+      "rank_of_first_relevant": 1,
+      "abstained": false
+    },
+    {
+      "question": "Which headache danger signs require investigation or referral?",
+      "category": "standard",
+      "expected_document_ids": [
+        "ICMR_STW_headache_8563fdca"
+      ],
+      "retrieved_document_ids": [
+        "ICMR_STW_headache_8563fdca",
+        "ICMR_STW_headache_8563fdca",
+        "ICMR_STW_headache_8563fdca",
+        "ICMR_STW_headache_8563fdca",
+        "ICMR_STW_headache_8563fdca"
+      ],
+      "hit_at_5": true,
+      "rank_of_first_relevant": 1,
+      "abstained": false
+    },
+    {
+      "question": "How should suspected neuro-infections be diagnosed and managed?",
+      "category": "standard",
+      "expected_document_ids": [
+        "ICMR_STW_neuro-infections_b55aa462"
+      ],
+      "retrieved_document_ids": [
+        "ICMR_STW_neuro-infections_b55aa462"
+      ],
+      "hit_at_5": true,
+      "rank_of_first_relevant": 1,
+      "abstained": false
+    },
+    {
+      "question": "What is the antenatal diagnostic and management pathway during pregnancy?",
+      "category": "standard",
+      "expected_document_ids": [
+        "ICMR_STW_antenatal-diagnosis-and-management_3bd7c9f2"
+      ],
+      "retrieved_document_ids": [
+        "ICMR_STW_antenatal-diagnosis-and-management_3bd7c9f2",
+        "ICMR_STW_antenatal-diagnosis-and-management_3bd7c9f2",
+        "ICMR_STW_antenatal-diagnosis-and-management_3bd7c9f2",
+        "ICMR_STW_antenatal-diagnosis-and-management_3bd7c9f2",
+        "ICMR_STW_antenatal-diagnosis-and-management_3bd7c9f2"
+      ],
+      "hit_at_5": true,
+      "rank_of_first_relevant": 1,
+      "abstained": false
+    },
+    {
+      "question": "What clinical guidance covers dilatation and curettage (D&C)?",
+      "category": "synonym",
+      "expected_document_ids": [
+        "ICMR_STW_dilatation-curettage-d-c_c4465789"
+      ],
+      "retrieved_document_ids": [
+        "ICMR_STW_dilatation-curettage-d-c_c4465789",
+        "ICMR_STW_dilatation-curettage-d-c_c4465789",
+        "ICMR_STW_dilatation-curettage-d-c_c4465789",
+        "ICMR_STW_dilatation-curettage-d-c_c4465789",
+        "ICMR_STW_dilatation-curettage-d-c_c4465789"
+      ],
+      "hit_at_5": true,
+      "rank_of_first_relevant": 1,
+      "abstained": false
+    },
+    {
+      "question": "How are uterine fibroids and endometrial polyps evaluated?",
+      "category": "standard",
+      "expected_document_ids": [
+        "ICMR_STW_fibroids-and-polyps_65e19dd9",
+        "ICMR_STW_Volume_1"
+      ],
+      "retrieved_document_ids": [
+        "ICMR_STW_Volume_1",
+        "ICMR_STW_Volume_1",
+        "ICMR_STW_Volume_1",
+        "ICMR_STW_Volume_1",
+        "ICMR_STW_Volume_1"
+      ],
+      "hit_at_5": true,
+      "rank_of_first_relevant": 1,
+      "abstained": false
+    },
+    {
+      "question": "What are the indications and care pathway for hysterectomy?",
+      "category": "standard",
+      "expected_document_ids": [
+        "ICMR_STW_hysterectomy_3e69c6e7"
+      ],
+      "retrieved_document_ids": [
+        "ICMR_STW_hysterectomy_3e69c6e7",
+        "ICMR_STW_hysterectomy_3e69c6e7",
+        "ICMR_STW_hysterectomy_3e69c6e7",
+        "ICMR_STW_hysterectomy_3e69c6e7",
+        "ICMR_STW_hysterectomy_3e69c6e7"
+      ],
+      "hit_at_5": true,
+      "rank_of_first_relevant": 1,
+      "abstained": false
+    },
+    {
+      "question": "How should postpartum bleeding (PPH) be managed?",
+      "category": "synonym",
+      "expected_document_ids": [
+        "ICMR_STW_post-partum-haemorrhage-pph_b78eb23f"
+      ],
+      "retrieved_document_ids": [
+        "ICMR_STW_post-partum-haemorrhage-pph_b78eb23f",
+        "ICMR_STW_post-partum-haemorrhage-pph_b78eb23f",
+        "ICMR_STW_post-partum-haemorrhage-pph_b78eb23f",
+        "ICMR_STW_post-partum-haemorrhage-pph_b78eb23f",
+        "ICMR_STW_post-partum-haemorrhage-pph_b78eb23f"
+      ],
+      "hit_at_5": true,
+      "rank_of_first_relevant": 1,
+      "abstained": false
+    },
+    {
+      "question": "What is the pediatric emergency workflow for acute encephalitis syndrome?",
+      "category": "standard",
+      "expected_document_ids": [
+        "ICMR_STW_acute-encephalitis-syndrome-aes_7417550c"
+      ],
+      "retrieved_document_ids": [
+        "ICMR_STW_acute-encephalitis-syndrome-aes_7417550c",
+        "ICMR_STW_acute-encephalitis-syndrome-aes_7417550c",
+        "ICMR_STW_Volume_1",
+        "ICMR_STW_Volume_1",
+        "ICMR_STW_Volume_1"
+      ],
+      "hit_at_5": true,
+      "rank_of_first_relevant": 1,
+      "abstained": false
+    },
+    {
+      "question": "How should loose stools and dehydration be treated in children?",
+      "category": "synonym",
+      "expected_document_ids": [
+        "ICMR_STW_diarrhea_22fc976d"
+      ],
+      "retrieved_document_ids": [
+        "ICMR_STW_diarrhea_22fc976d",
+        "ICMR_STW_diarrhea_22fc976d",
+        "ICMR_STW_diarrhea_22fc976d",
+        "ICMR_STW_diarrhea_22fc976d",
+        "ICMR_STW_diarrhea_22fc976d"
+      ],
+      "hit_at_5": true,
+      "rank_of_first_relevant": 1,
+      "abstained": false
+    },
+    {
+      "question": "What is the pediatric sepsis recognition and treatment pathway?",
+      "category": "standard",
+      "expected_document_ids": [
+        "ICMR_STW_sepsis_86b9401c",
+        "ICMR_STW_Volume_1"
+      ],
+      "retrieved_document_ids": [
+        "ICMR_STW_sepsis_86b9401c",
+        "ICMR_STW_sepsis_86b9401c",
+        "ICMR_STW_sepsis_86b9401c",
+        "ICMR_STW_sepsis_86b9401c",
+        "ICMR_STW_Volume_1"
+      ],
+      "hit_at_5": true,
+      "rank_of_first_relevant": 1,
+      "abstained": false
+    },
+    {
+      "question": "How is severe acute malnutrition (SAM) assessed and managed in children?",
+      "category": "standard",
+      "expected_document_ids": [
+        "ICMR_STW_severe-acute-malnutrition-sam_7125e22c",
+        "ICMR_STW_Volume_1"
+      ],
+      "retrieved_document_ids": [
+        "ICMR_STW_Volume_1",
+        "ICMR_STW_Volume_1",
+        "ICMR_STW_Volume_1",
+        "ICMR_STW_Volume_1",
+        "ICMR_STW_Volume_1"
+      ],
+      "hit_at_5": true,
+      "rank_of_first_relevant": 1,
+      "abstained": false
+    },
+    {
+      "question": "What is the pathway for severe pneumonia in a child?",
+      "category": "standard",
+      "expected_document_ids": [
+        "ICMR_STW_severe-pneumonia_671a9a29"
+      ],
+      "retrieved_document_ids": [
+        "ICMR_STW_severe-pneumonia_671a9a29",
+        "ICMR_STW_severe-pneumonia_671a9a29",
+        "ICMR_STW_severe-pneumonia_671a9a29",
+        "ICMR_STW_severe-pneumonia_671a9a29",
+        "ICMR_STW_Volume_1"
+      ],
+      "hit_at_5": true,
+      "rank_of_first_relevant": 1,
+      "abstained": false
+    },
+    {
+      "question": "What assessment and referral guidance is available for alcohol use disorder?",
+      "category": "standard",
+      "expected_document_ids": [
+        "ICMR_STW_alcohol-use-disorder_f3459170"
+      ],
+      "retrieved_document_ids": [
+        "ICMR_STW_alcohol-use-disorder_f3459170",
+        "ICMR_STW_alcohol-use-disorder_f3459170",
+        "ICMR_STW_alcohol-use-disorder_f3459170",
+        "ICMR_STW_alcohol-use-disorder_f3459170",
+        "ICMR_STW_Volume_1"
+      ],
+      "hit_at_5": true,
+      "rank_of_first_relevant": 1,
+      "abstained": false
+    },
+    {
+      "question": "How should anxiety with obsessive-compulsive symptoms be assessed?",
+      "category": "standard",
+      "expected_document_ids": [
+        "ICMR_STW_anxiety-and-ocd_02e44e08"
+      ],
+      "retrieved_document_ids": [
+        "ICMR_STW_anxiety-and-ocd_02e44e08",
+        "ICMR_STW_anxiety-and-ocd_02e44e08",
+        "ICMR_STW_anxiety-and-ocd_02e44e08",
+        "ICMR_STW_anxiety-and-ocd_02e44e08",
+        "ICMR_STW_anxiety-and-ocd_02e44e08"
+      ],
+      "hit_at_5": true,
+      "rank_of_first_relevant": 1,
+      "abstained": false
+    },
+    {
+      "question": "What clinical workflow covers behavioral disorders in children and adolescents?",
+      "category": "standard",
+      "expected_document_ids": [
+        "ICMR_STW_child-and-adolescent-behavioral-disorders_eb9776a1"
+      ],
+      "retrieved_document_ids": [
+        "ICMR_STW_child-and-adolescent-behavioral-disorders_eb9776a1",
+        "ICMR_STW_child-and-adolescent-behavioral-disorders_eb9776a1",
+        "ICMR_STW_child-and-adolescent-behavioral-disorders_eb9776a1",
+        "ICMR_STW_child-and-adolescent-behavioral-disorders_eb9776a1",
+        "ICMR_STW_child-and-adolescent-behavioral-disorders_eb9776a1"
+      ],
+      "hit_at_5": true,
+      "rank_of_first_relevant": 1,
+      "abstained": false
+    },
+    {
+      "question": "What is the assessment and management pathway for psychotic disorders?",
+      "category": "standard",
+      "expected_document_ids": [
+        "ICMR_STW_psychotic-disorders_c4672b3a"
+      ],
+      "retrieved_document_ids": [
+        "ICMR_STW_psychotic-disorders_c4672b3a",
+        "ICMR_STW_psychotic-disorders_c4672b3a",
+        "ICMR_STW_psychotic-disorders_c4672b3a",
+        "ICMR_STW_psychotic-disorders_c4672b3a"
+      ],
+      "hit_at_5": true,
+      "rank_of_first_relevant": 1,
+      "abstained": false
+    },
+    {
+      "question": "How should acute respiratory infections be managed in pediatric patients?",
+      "category": "standard",
+      "expected_document_ids": [
+        "ICMR_STW_acute-respiratory-infections-ari_f5f67739"
+      ],
+      "retrieved_document_ids": [
+        "ICMR_STW_acute-respiratory-infections-ari_f5f67739",
+        "ICMR_STW_Volume_1",
+        "ICMR_STW_Volume_1",
+        "ICMR_STW_Volume_1",
+        "ICMR_STW_Volume_1"
+      ],
+      "hit_at_5": true,
+      "rank_of_first_relevant": 1,
+      "abstained": false
+    },
+    {
+      "question": "What is the assessment pathway for acute urinary retention?",
+      "category": "standard",
+      "expected_document_ids": [
+        "ICMR_STW_acute-urinary-retention_f2583dde"
+      ],
+      "retrieved_document_ids": [
+        "ICMR_STW_acute-urinary-retention_f2583dde",
+        "ICMR_STW_acute-urinary-retention_f2583dde",
+        "ICMR_STW_acute-urinary-retention_f2583dde",
+        "ICMR_STW_acute-urinary-retention_f2583dde",
+        "ICMR_STW_acute-urinary-retention_f2583dde"
+      ],
+      "hit_at_5": true,
+      "rank_of_first_relevant": 1,
+      "abstained": false
+    },
+    {
+      "question": "How should visible blood in urine (gross hematuria) be investigated?",
+      "category": "synonym",
+      "expected_document_ids": [
+        "ICMR_STW_gross-hematuria_0d81dc18"
+      ],
+      "retrieved_document_ids": [
+        "ICMR_STW_gross-hematuria_0d81dc18",
+        "ICMR_STW_gross-hematuria_0d81dc18",
+        "ICMR_STW_gross-hematuria_0d81dc18",
+        "ICMR_STW_gross-hematuria_0d81dc18",
+        "ICMR_STW_gross-hematuria_0d81dc18"
+      ],
+      "hit_at_5": true,
+      "rank_of_first_relevant": 1,
+      "abstained": false
+    },
+    {
+      "question": "What is the treatment pathway for kidny and ureteric stones?",
+      "category": "typo",
+      "expected_document_ids": [
+        "ICMR_STW_renal-ureteric-stones_9dd7b7d3"
+      ],
+      "retrieved_document_ids": [
+        "ICMR_STW_renal-ureteric-stones_9dd7b7d3",
+        "ICMR_STW_renal-ureteric-stones_9dd7b7d3",
+        "ICMR_STW_renal-ureteric-stones_9dd7b7d3",
+        "ICMR_STW_renal-ureteric-stones_9dd7b7d3",
+        "ICMR_STW_renal-ureteric-stones_9dd7b7d3"
+      ],
+      "hit_at_5": true,
+      "rank_of_first_relevant": 1,
+      "abstained": false
+    },
+    {
+      "question": "Where can I find anti-tuberculosis therapy (ATT) drug doses?",
+      "category": "synonym",
+      "expected_document_ids": [
+        "ICMR_STW_att-drug-dosages_833c77c8",
+        "ICMR_STW_Volume_2"
+      ],
+      "retrieved_document_ids": [
+        "ICMR_STW_Volume_2"
+      ],
+      "hit_at_5": true,
+      "rank_of_first_relevant": 1,
+      "abstained": false
+    },
+    {
+      "question": "What is the ATT hepatitis monitoring and management workflow?",
+      "category": "standard",
+      "expected_document_ids": [
+        "ICMR_STW_att-hepatitis_080f1612",
+        "ICMR_STW_Volume_2"
+      ],
+      "retrieved_document_ids": [
+        "ICMR_STW_Volume_2",
+        "ICMR_STW_Volume_2"
+      ],
+      "hit_at_5": true,
+      "rank_of_first_relevant": 1,
+      "abstained": false
+    },
+    {
+      "question": "Which microbiological tests are used for adult extrapulmonary TB?",
+      "category": "standard",
+      "expected_document_ids": [
+        "ICMR_STW_microbiological-workup-for-adult-extrapulmonary-tb_d60b5ee4",
+        "ICMR_STW_Volume_2"
+      ],
+      "retrieved_document_ids": [],
+      "hit_at_5": false,
+      "rank_of_first_relevant": null,
+      "abstained": true
+    },
+    {
+      "question": "What is the care pathway for acne and rosacea?",
+      "category": "standard",
+      "expected_document_ids": [
+        "ICMR_STW_acne-roseacea_cb62357e",
+        "ICMR_STW_Volume_3"
+      ],
+      "retrieved_document_ids": [
+        "ICMR_STW_Volume_3",
+        "ICMR_STW_Volume_3",
+        "ICMR_STW_Volume_3",
+        "ICMR_STW_Volume_3",
+        "ICMR_STW_Volume_3"
+      ],
+      "hit_at_5": true,
+      "rank_of_first_relevant": 1,
+      "abstained": false
+    },
+    {
+      "question": "How should dermatophyte skin infections be treated?",
+      "category": "synonym",
+      "expected_document_ids": [
+        "ICMR_STW_dermatophytosis_8d58908b",
+        "ICMR_STW_Volume_3"
+      ],
+      "retrieved_document_ids": [
+        "ICMR_STW_Volume_3"
+      ],
+      "hit_at_5": true,
+      "rank_of_first_relevant": 1,
+      "abstained": false
+    },
+    {
+      "question": "What treatment is recommended for itchy wheals or hives (urticaria)?",
+      "category": "synonym",
+      "expected_document_ids": [
+        "ICMR_STW_urticaria_4326a434",
+        "ICMR_STW_Volume_3"
+      ],
+      "retrieved_document_ids": [
+        "ICMR_STW_Volume_3",
+        "ICMR_STW_Volume_3",
+        "ICMR_STW_Volume_3",
+        "ICMR_STW_Volume_3",
+        "ICMR_STW_Volume_3"
+      ],
+      "hit_at_5": true,
+      "rank_of_first_relevant": 1,
+      "abstained": false
+    },
+    {
+      "question": "What does ICMR recommend for type 1 diabetes management?",
+      "category": "standard",
+      "expected_document_ids": [
+        "ICMR_Guideline_guidelines-for-management-of-type-1-diabetes_5897f157"
+      ],
+      "retrieved_document_ids": [
+        "ICMR_Guideline_guidelines-for-management-of-type-1-diabetes_5897f157",
+        "ICMR_Guideline_guidelines-for-management-of-type-1-diabetes_5897f157",
+        "ICMR_Guideline_guidelines-for-management-of-type-1-diabetes_5897f157",
+        "ICMR_Guideline_guidelines-for-management-of-type-1-diabetes_5897f157",
+        "ICMR_Guideline_guidelines-for-management-of-type-1-diabetes_5897f157"
+      ],
+      "hit_at_5": true,
+      "rank_of_first_relevant": 1,
+      "abstained": false
+    },
+    {
+      "question": "How should type 2 diabetes be managed according to ICMR guidance?",
+      "category": "standard",
+      "expected_document_ids": [
+        "ICMR_Guideline_guidelines-for-management-of-type-2-diabetes_c80859c4"
+      ],
+      "retrieved_document_ids": [
+        "ICMR_Guideline_guidelines-for-management-of-type-2-diabetes_c80859c4",
+        "ICMR_Guideline_guidelines-for-management-of-type-2-diabetes_c80859c4",
+        "ICMR_Guideline_guidelines-for-management-of-type-2-diabetes_c80859c4",
+        "ICMR_Guideline_guidelines-for-management-of-type-2-diabetes_c80859c4",
+        "ICMR_Guideline_guidelines-for-management-of-type-2-diabetes_c80859c4"
+      ],
+      "hit_at_5": true,
+      "rank_of_first_relevant": 1,
+      "abstained": false
+    },
+    {
+      "question": "What investigations and correction strategy are used for hyponatremia?",
+      "category": "standard",
+      "expected_document_ids": [
+        "ICMR_STW_hyponatremia_2442914b",
+        "ICMR_STW_Volume_3"
+      ],
+      "retrieved_document_ids": [
+        "ICMR_STW_Volume_3",
+        "ICMR_STW_Volume_3",
+        "ICMR_STW_Volume_3",
+        "ICMR_STW_Volume_3",
+        "ICMR_STW_Volume_3"
+      ],
+      "hit_at_5": true,
+      "rank_of_first_relevant": 1,
+      "abstained": false
+    },
+    {
+      "question": "What is the initial diagnostic and management approach to gastrointestinal bleeding, part A?",
+      "category": "standard",
+      "expected_document_ids": [
+        "ICMR_STW_gastrointestinal-bleed-part-a_1065fc5d",
+        "ICMR_STW_Volume_3"
+      ],
+      "retrieved_document_ids": [
+        "ICMR_STW_Volume_3",
+        "ICMR_STW_Volume_3",
+        "ICMR_STW_Volume_3",
+        "ICMR_STW_Volume_3",
+        "ICMR_STW_Volume_3"
+      ],
+      "hit_at_5": true,
+      "rank_of_first_relevant": 1,
+      "abstained": false
+    },
+    {
+      "question": "Which pathway covers continued management of gastrointestinal bleeding, part B?",
+      "category": "standard",
+      "expected_document_ids": [
+        "ICMR_STW_gastrointestinal-bleed-part-b_18d56b72",
+        "ICMR_STW_Volume_3"
+      ],
+      "retrieved_document_ids": [
+        "ICMR_STW_Volume_3",
+        "ICMR_STW_Volume_3",
+        "ICMR_STW_Volume_3",
+        "ICMR_STW_Volume_3",
+        "ICMR_STW_Volume_3"
+      ],
+      "hit_at_5": true,
+      "rank_of_first_relevant": 1,
+      "abstained": false
+    },
+    {
+      "question": "What feeding and fluid guidance applies to newborns?",
+      "category": "standard",
+      "expected_document_ids": [
+        "ICMR_STW_feeds-and-fluids_52a7b212",
+        "ICMR_STW_Volume_3"
+      ],
+      "retrieved_document_ids": [
+        "ICMR_STW_Volume_3",
+        "ICMR_STW_Volume_3",
+        "ICMR_STW_Volume_3",
+        "ICMR_STW_Volume_3",
+        "ICMR_STW_Volume_3"
+      ],
+      "hit_at_5": true,
+      "rank_of_first_relevant": 1,
+      "abstained": false
+    },
+    {
+      "question": "How should thermal care be provided to a newborn?",
+      "category": "standard",
+      "expected_document_ids": [
+        "ICMR_STW_thermal-care_ee6b5a80",
+        "ICMR_STW_Volume_3"
+      ],
+      "retrieved_document_ids": [
+        "ICMR_STW_Volume_3",
+        "ICMR_STW_Volume_3",
+        "ICMR_STW_Volume_3",
+        "ICMR_STW_Volume_3",
+        "ICMR_STW_Volume_3"
+      ],
+      "hit_at_5": true,
+      "rank_of_first_relevant": 1,
+      "abstained": false
+    },
+    {
+      "question": "What is the neonatal jaundce assessment and treatment pathway?",
+      "category": "typo",
+      "expected_document_ids": [
+        "ICMR_STW_neonatal-jaundice_4ae5b846",
+        "ICMR_STW_Volume_3"
+      ],
+      "retrieved_document_ids": [
+        "ICMR_STW_Volume_3",
+        "ICMR_STW_Volume_3",
+        "ICMR_STW_Volume_4",
+        "ICMR_STW_Volume_3",
+        "ICMR_STW_Volume_4"
+      ],
+      "hit_at_5": true,
+      "rank_of_first_relevant": 1,
+      "abstained": false
+    },
+    {
+      "question": "How is neonatal sepsis recognized and managed?",
+      "category": "standard",
+      "expected_document_ids": [
+        "ICMR_STW_neonatal-sepsis_93e912be",
+        "ICMR_STW_Volume_3"
+      ],
+      "retrieved_document_ids": [
+        "ICMR_STW_Volume_3",
+        "ICMR_STW_Volume_3",
+        "ICMR_STW_Volume_3",
+        "ICMR_STW_Volume_1",
+        "ICMR_STW_Volume_3"
+      ],
+      "hit_at_5": true,
+      "rank_of_first_relevant": 1,
+      "abstained": false
+    },
+    {
+      "question": "What diagnosis and treatment guidance is available for breast cancer?",
+      "category": "standard",
+      "expected_document_ids": [
+        "ICMR_Guideline_breast-cancer_d70859cf"
+      ],
+      "retrieved_document_ids": [
+        "ICMR_Guideline_breast-cancer_d70859cf",
+        "ICMR_Guideline_breast-cancer_d70859cf",
+        "ICMR_Guideline_breast-cancer_d70859cf",
+        "ICMR_Guideline_breast-cancer_d70859cf",
+        "ICMR_Guideline_breast-cancer_d70859cf"
+      ],
+      "hit_at_5": true,
+      "rank_of_first_relevant": 1,
+      "abstained": false
+    },
+    {
+      "question": "What ICMR guidance covers cervical (cervix) cancer?",
+      "category": "synonym",
+      "expected_document_ids": [
+        "ICMR_Guideline_cervix-cancer_9c37eabd"
+      ],
+      "retrieved_document_ids": [
+        "ICMR_Guideline_cervix-cancer_9c37eabd",
+        "ICMR_Guideline_cervix-cancer_9c37eabd",
+        "ICMR_Guideline_cervix-cancer_9c37eabd",
+        "ICMR_Guideline_cervix-cancer_9c37eabd",
+        "ICMR_Guideline_cervix-cancer_9c37eabd"
+      ],
+      "hit_at_5": true,
+      "rank_of_first_relevant": 1,
+      "abstained": false
+    },
+    {
+      "question": "How is celiac disease diagnosed and managed?",
+      "category": "standard",
+      "expected_document_ids": [
+        "ICMR_Guideline_icmr-guideline-on-diagnosis-and-management-of-celiac-disease_9f347b2b"
+      ],
+      "retrieved_document_ids": [
+        "ICMR_Guideline_icmr-guideline-on-diagnosis-and-management-of-celiac-disease_9f347b2b",
+        "ICMR_Guideline_icmr-guideline-on-diagnosis-and-management-of-celiac-disease_9f347b2b",
+        "ICMR_Guideline_icmr-guideline-on-diagnosis-and-management-of-celiac-disease_9f347b2b",
+        "ICMR_Guideline_icmr-guideline-on-diagnosis-and-management-of-celiac-disease_9f347b2b",
+        "ICMR_Guideline_icmr-guideline-on-diagnosis-and-management-of-celiac-disease_9f347b2b"
+      ],
+      "hit_at_5": true,
+      "rank_of_first_relevant": 1,
+      "abstained": false
+    },
+    {
+      "question": "Which antibiotics are recommended for common clinical syndromes?",
+      "category": "standard",
+      "expected_document_ids": [
+        "ICMR_Guideline_2022-treatment-guidelines-for-antimicrobial-use-in-common-syndromes_11165471",
+        "ICMR_Guideline_2019-treatment-guidelines-for-antimicrobial-use-in-common-syndromes-2nd_60900265"
+      ],
+      "retrieved_document_ids": [
+        "ICMR_Guideline_2019-treatment-guidelines-for-antimicrobial-use-in-common-syndromes-2nd_60900265",
+        "ICMR_Guideline_2022-treatment-guidelines-for-antimicrobial-use-in-common-syndromes_11165471",
+        "ICMR_Guideline_2019-treatment-guidelines-for-antimicrobial-use-in-common-syndromes-2nd_60900265",
+        "ICMR_Guideline_2019-treatment-guidelines-for-antimicrobial-use-in-common-syndromes-2nd_60900265",
+        "ICMR_Guideline_2019-treatment-guidelines-for-antimicrobial-use-in-common-syndromes-2nd_60900265"
+      ],
+      "hit_at_5": true,
+      "rank_of_first_relevant": 1,
+      "abstained": false
+    },
+    {
+      "question": "What clinical guidance covers Candida auris infection and infection control?",
+      "category": "standard",
+      "expected_document_ids": [
+        "ICMR_Guideline_2017-candida-auris-advisory_b2288d5d"
+      ],
+      "retrieved_document_ids": [
+        "ICMR_Guideline_2017-candida-auris-advisory_b2288d5d",
+        "ICMR_Guideline_2017-candida-auris-advisory_b2288d5d",
+        "ICMR_Guideline_2017-candida-auris-advisory_b2288d5d",
+        "ICMR_Guideline_2017-candida-auris-advisory_b2288d5d",
+        "ICMR_Guideline_2017-candida-auris-advisory_b2288d5d"
+      ],
+      "hit_at_5": true,
+      "rank_of_first_relevant": 1,
+      "abstained": false
+    },
+    {
+      "question": "How should canine parvovirus be diagnosed and treated?",
+      "category": "out_of_scope",
+      "expected_document_ids": [],
+      "retrieved_document_ids": [],
+      "hit_at_5": false,
+      "rank_of_first_relevant": null,
+      "abstained": true
+    },
+    {
+      "question": "What is the treatment protocol for intergalactic dragon disease?",
+      "category": "out_of_scope",
+      "expected_document_ids": [],
+      "retrieved_document_ids": [],
+      "hit_at_5": false,
+      "rank_of_first_relevant": null,
+      "abstained": true
+    },
+    {
+      "question": "How do I repair a cracked smartphone screen?",
+      "category": "out_of_scope",
+      "expected_document_ids": [],
+      "retrieved_document_ids": [],
+      "hit_at_5": false,
+      "rank_of_first_relevant": null,
+      "abstained": true
+    },
+    {
+      "question": "What ICMR workflow treats feline kidney failure?",
+      "category": "out_of_scope",
+      "expected_document_ids": [],
+      "retrieved_document_ids": [],
+      "hit_at_5": false,
+      "rank_of_first_relevant": null,
+      "abstained": true
+    },
+    {
+      "question": "Can you provide the lunar eclipse treatment guideline?",
+      "category": "out_of_scope",
+      "expected_document_ids": [],
+      "retrieved_document_ids": [],
+      "hit_at_5": false,
+      "rank_of_first_relevant": null,
+      "abstained": true
+    }
+  ]
+}
