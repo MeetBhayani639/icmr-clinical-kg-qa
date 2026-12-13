@@ -21,7 +21,7 @@ The Streamlit app has three tabs: Clinical Q&A, 3D / 2D Knowledge Graph, and Ben
 
 ### Static graph explorer
 
-Open the [interactive 3D Graph & Benchmarks page](docs/index.html) from GitHub Pages after configuring Pages to publish the repository's `docs/` folder, or open it in the Streamlit Knowledge Graph tab. FastAPI also serves the standalone page at [http://127.0.0.1:8000/explorer](http://127.0.0.1:8000/explorer). The page loads a compact static snapshot from `docs/data/` and does not write to Neo4j. `graph_3d.json` uses deflate-compressed indexed arrays and is transparently decoded by the browser.
+Open the [interactive 3D Graph & Benchmarks page](docs/index.html) from GitHub Pages after configuring Pages to publish the repository's `docs/` folder, or run Streamlit and open [http://localhost:8501](http://localhost:8501) to select its Knowledge Graph tab. The page loads a compact static snapshot from `docs/data/` and does not write to Neo4j. `graph_3d.json` uses deflate-compressed indexed arrays and is transparently decoded by the browser.
 
 To refresh the snapshot from the currently configured live AuraDB graph, run:
 

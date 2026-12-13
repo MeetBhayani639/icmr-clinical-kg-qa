@@ -73,15 +73,12 @@ def test_retriever_factory_reuses_the_cached_instance(monkeypatch):
 def test_health_reports_actual_storage_backend(monkeypatch):
     monkeypatch.setattr(main, "get_store", lambda: FakeStore())
     response = TestClient(main.app).get("/health")
-    explorer_response = TestClient(main.app).get("/explorer")
 
     assert response.json() == {
         "status": "ok",
         "database": "773dd1c1",
         "backend": "neo4j",
     }
-    assert explorer_response.status_code == 200
-    assert "ICMR Clinical Knowledge Graph Explorer" in explorer_response.text
 
 
 def test_dashboard_includes_the_official_pdf_count(monkeypatch):
