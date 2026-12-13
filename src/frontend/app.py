@@ -1,12 +1,19 @@
 import json
 import os
+from pathlib import Path
 import urllib.error
 import urllib.request
 
+import pandas as pd
 import streamlit as st
+
+from src.frontend.static_assets import sync_static_directory
 
 
 API_URL = os.getenv("CLINICAL_API_URL", "http://localhost:8000").rstrip("/")
+ROOT = Path(__file__).resolve().parents[2]
+DOCS_DIR = ROOT / "docs"
+STATIC_EXPLORER_DIR = Path(__file__).resolve().parent / "static" / "explorer"
 
 st.set_page_config(page_title="ICMR Clinical Q&A", layout="wide")
 st.title("ICMR Knowledge Graph-Based Clinical Q&A")
@@ -20,6 +27,23 @@ st.info(
 @st.cache_resource
 def _api_client():
     return urllib.request.build_opener()
+
+
+@st.cache_resource
+def _sync_explorer_static_files() -> str:
+    return str(sync_static_directory(DOCS_DIR, STATIC_EXPLORER_DIR))
+
+
+@st.cache_data(show_spinner=False)
+def _load_benchmarks() -> dict:
+    report_path = DOCS_DIR / "data" / "benchmarks.json"
+    try:
+        report = json.loads(report_path.read_text(encoding="utf-8"))
+    except (OSError, json.JSONDecodeError) as exc:
+        raise RuntimeError(f"Could not load the static benchmark report at {report_path}.") from exc
+    if not isinstance(report, dict):
+        raise RuntimeError("The static benchmark report must contain a JSON object.")
+    return report
 
 
 def _request_json(api_url: str, endpoint: str, payload: dict | None = None, timeout: int = 30):
@@ -115,6 +139,202 @@ def _show_citations(citations: list[dict]):
             st.divider()
 
 
+def _format_percent(value):
+    return "—" if value is None else f"{value:.0%}"
+
+
+def _render_benchmarks():
+    try:
+        report = _load_benchmarks()
+    except RuntimeError as exc:
+        st.error(str(exc))
+        return
+
+    graph = report.get("graph", {})
+    corpus = report.get("corpus", {})
+    retrieval = report.get("retrieval", {})
+    live_qa = report.get("live_qa", {})
+    tests = report.get("tests", {})
+
+    kpis = [
+        ("Nodes", f"{graph.get('total_unique_nodes', 0):,}", "Unique Neo4j nodes"),
+        ("Edges", f"{graph.get('total_relationships', 0):,}", "Neo4j relationships"),
+        (
+            "Official PDFs / Pages",
+            f"{corpus.get('total_official_pdfs', 0):,} / "
+            f"{corpus.get('total_official_pdf_pages', 0):,}",
+            "PDFs / pages",
+        ),
+        (
+            "Missing provenance",
+            f"{graph.get('nodes_missing_source_provenance', 0):,}",
+            "Verified graph nodes",
+        ),
+        (
+            "Recall@5 / Top-1",
+            f"{_format_percent(retrieval.get('recall_at_5'))} / "
+            f"{_format_percent(retrieval.get('top_1_guideline_selection_rate'))}",
+            "Live retrieval evaluation",
+        ),
+        (
+            "Out-of-scope abstention",
+            _format_percent(retrieval.get("out_of_scope_abstention_rate")),
+            "Unsupported questions",
+        ),
+        (
+            "Live Q&A Passed",
+            f"{live_qa.get('passed_count', 0)}/{live_qa.get('question_count', 0)}",
+            "Verification checks passed",
+        ),
+        (
+            "Tests",
+            f"{tests.get('passed', 0)}/{tests.get('total', 0)}",
+            "Verified baseline suite; added static-sync tests pass too",
+        ),
+    ]
+    for start in range(0, len(kpis), 4):
+        columns = st.columns(4)
+        for column, (label, value, help_text) in zip(columns, kpis[start:start + 4]):
+            column.metric(label, value, help=help_text)
+
+    progression = report.get("retrieval_progression", [])
+    progression_frame = pd.DataFrame(
+        {"Recall@5": [item.get("recall_at_5", 0) for item in progression]},
+        index=[item.get("stage", "Unknown") for item in progression],
+    )
+    categories = retrieval.get("categories", {})
+    category_names = ("standard", "synonym", "typo", "out_of_scope")
+    category_rows = [
+        {
+            "Category": category.replace("_", " ").title(),
+            "Count": categories.get(category, {}).get("count", 0),
+            "Recall@5": _format_percent(categories.get(category, {}).get("recall_at_5")),
+            "Top-1": _format_percent(categories.get(category, {}).get("top1")),
+            "MRR": _format_percent(categories.get(category, {}).get("mrr")),
+            "Abstention": _format_percent(categories.get(category, {}).get("abstention_rate")),
+        }
+        for category in category_names
+    ]
+    left, right = st.columns(2)
+    with left:
+        st.subheader("Retrieval progression")
+        st.bar_chart(progression_frame)
+    with right:
+        st.subheader("Category performance matrix")
+        st.dataframe(pd.DataFrame(category_rows), hide_index=True, use_container_width=True)
+
+    node_counts = graph.get("node_count_by_label", {})
+    relationship_counts = graph.get("relationship_count_by_type", {})
+    node_frame = pd.DataFrame.from_dict(node_counts, orient="index", columns=["Nodes"])
+    node_frame.index.name = "Label"
+    node_frame = node_frame.sort_values("Nodes", ascending=False)
+    relationship_frame = pd.DataFrame.from_dict(
+        relationship_counts,
+        orient="index",
+        columns=["Relationships"],
+    )
+    relationship_frame.index.name = "Relationship type"
+    relationship_frame = relationship_frame.sort_values("Relationships", ascending=False)
+    left, right = st.columns(2)
+    with left:
+        st.subheader(f"Node distribution by label ({len(node_counts)} labels)")
+        st.bar_chart(node_frame)
+        st.dataframe(node_frame, use_container_width=True)
+    with right:
+        st.subheader(
+            f"Relationship distribution by type ({len(relationship_counts)} types)"
+        )
+        st.bar_chart(relationship_frame)
+        st.dataframe(relationship_frame, use_container_width=True)
+
+    retrieval_cases = retrieval.get("cases", [])
+    retrieval_categories = ["All categories"] + sorted({
+        item.get("category", "unknown") for item in retrieval_cases
+    })
+    search_col, category_col = st.columns([2, 1])
+    with search_col:
+        retrieval_query = st.text_input(
+            "Search retrieval questions and guidelines",
+            key="retrieval_case_search",
+        ).strip().casefold()
+    with category_col:
+        retrieval_category = st.selectbox(
+            "Filter retrieval category",
+            retrieval_categories,
+            key="retrieval_case_category",
+        )
+    filtered_retrieval = [
+        item for item in retrieval_cases
+        if (not retrieval_query or retrieval_query in json.dumps(item, ensure_ascii=False).casefold())
+        and (retrieval_category == "All categories" or item.get("category") == retrieval_category)
+    ]
+    retrieval_rows = [
+        {
+            "Question": item.get("question", ""),
+            "Category": item.get("category", "").replace("_", " ").title(),
+            "Specialty": item.get("specialty") or "",
+            "Expected guideline(s)": "; ".join(item.get("expected_titles", [])),
+            "Retrieved document(s)": "; ".join(dict.fromkeys(item.get("retrieved_document_ids", []))),
+            "Recall@5": "Yes" if item.get("hit_at_5") else "No",
+            "First relevant rank": item.get("rank_of_first_relevant"),
+            "Top-1": "—" if item.get("top1") is None else ("Yes" if item["top1"] else "No"),
+            "Abstained": bool(item.get("abstained")),
+        }
+        for item in filtered_retrieval
+    ]
+    st.subheader(f"Retrieval evaluation cases ({len(filtered_retrieval)}/{len(retrieval_cases)})")
+    if retrieval_rows:
+        st.dataframe(pd.DataFrame(retrieval_rows), hide_index=True, use_container_width=True)
+    else:
+        st.info("No retrieval cases match those filters.")
+
+    qa_cases = live_qa.get("cases", [])
+    qa_scopes = ["All scopes"] + sorted({
+        item.get("expected_scope", "unknown") for item in qa_cases
+    })
+    search_col, scope_col = st.columns([2, 1])
+    with search_col:
+        qa_query = st.text_input(
+            "Search live Q&A questions, answers, and citations",
+            key="qa_case_search",
+        ).strip().casefold()
+    with scope_col:
+        qa_scope = st.selectbox("Filter Q&A scope", qa_scopes, key="qa_case_scope")
+    filtered_qa = [
+        item for item in qa_cases
+        if (not qa_query or qa_query in json.dumps(item, ensure_ascii=False).casefold())
+        and (qa_scope == "All scopes" or item.get("expected_scope") == qa_scope)
+    ]
+    qa_rows = [
+        {
+            "Question": item.get("question", ""),
+            "Scope": item.get("expected_scope", "").replace("_", " ").title(),
+            "Answer": item.get("answer", ""),
+            "Matched guideline": item.get("matched_guideline") or "",
+            "Matched workflows": "; ".join(item.get("matched_workflows", [])),
+            "Graph entities": item.get("retrieved_graph_entity_count", 0),
+            "Graph relationships": item.get("retrieved_graph_relationship_count", 0),
+            "Citations": "; ".join(item.get("unique_citations", [])),
+            "Latency (ms)": item.get("latency_ms"),
+            "Abstained": bool(item.get("abstained")),
+            "Passed": bool(item.get("passed")),
+        }
+        for item in filtered_qa
+    ]
+    st.subheader(f"Live Q&A verification answers ({len(filtered_qa)}/{len(qa_cases)})")
+    if qa_rows:
+        st.dataframe(pd.DataFrame(qa_rows), hide_index=True, use_container_width=True)
+    else:
+        st.info("No live Q&A cases match those filters.")
+
+
+try:
+    _sync_explorer_static_files()
+    static_explorer_error = ""
+except OSError as exc:
+    static_explorer_error = str(exc)
+
+
 try:
     dashboard_data = _dashboard(API_URL)
 except (urllib.error.URLError, TimeoutError, OSError, json.JSONDecodeError) as exc:
@@ -137,9 +357,16 @@ with st.sidebar:
             f"Online retrieval indexes: {dashboard_data.get('online_retrieval_indexes', 0)}"
         )
     else:
-        st.error(f"Live dashboard unavailable. Start FastAPI first. ({dashboard_error})")
+        st.warning(
+            "Live Neo4j status and clinical answers require FastAPI. The Streamlit "
+            f"explorer and benchmark snapshot remain available. ({dashboard_error})"
+        )
 
-tabs = st.tabs(["Clinical Q&A", "Knowledge Graph Dashboard", "Source Documents"])
+tabs = st.tabs([
+    "Clinical Q&A",
+    "3D / 2D Knowledge Graph",
+    "Benchmarks & Performance Matrix",
+])
 
 with tabs[0]:
     question = st.text_area("Ask a clinical question", height=120)
@@ -165,24 +392,14 @@ with tabs[0]:
                 st.error(f"Could not reach the FastAPI Q&A service: {exc}")
 
 with tabs[1]:
-    if dashboard_data:
-        st.subheader(f"Neo4j database `{dashboard_data.get('database', 'unknown')}`")
-        columns = st.columns(5)
-        columns[0].metric("Unique nodes", dashboard_data.get("total_unique_nodes", 0))
-        columns[1].metric("Clinical entities", dashboard_data.get("clinical_entity_nodes", 0))
-        columns[2].metric("Structural/chunk nodes", dashboard_data.get("structural_and_chunk_nodes", 0))
-        columns[3].metric("Relationships", dashboard_data.get("total_relationships", 0))
-        columns[4].metric("Official PDFs", dashboard_data.get("official_pdf_count", 0))
-        st.caption(
-            f"Missing node provenance: {dashboard_data.get('nodes_missing_source_provenance', 'unknown')} | "
-            f"Embedded nodes: {dashboard_data.get('embedded_nodes', 0)} | "
-            f"Online indexes: {dashboard_data.get('online_retrieval_indexes', 0)}"
-        )
-        st.bar_chart(dashboard_data.get("node_count_by_label", {}))
+    if static_explorer_error:
+        st.error(f"Could not sync the static graph explorer: {static_explorer_error}")
     else:
-        st.error(f"Dashboard unavailable. ({dashboard_error})")
+        st.components.v1.iframe(
+            "/app/static/explorer/index.html?embed=1&view=graph",
+            height=820,
+            scrolling=False,
+        )
 
 with tabs[2]:
-    if dashboard_data:
-        st.metric("Registered processed official ICMR PDFs", dashboard_data.get("official_pdf_count", 0))
-    st.info("The document registry is maintained in `data/registry/documents.json`.")
+    _render_benchmarks()

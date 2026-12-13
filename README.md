@@ -17,6 +17,20 @@ $env:CLINICAL_API_URL = "http://127.0.0.1:8000"
 streamlit run src/frontend/app.py
 ```
 
+The Streamlit app has three tabs: Clinical Q&A, 3D / 2D Knowledge Graph, and Benchmarks & Performance Matrix. The graph and benchmark tabs use the checked-in `docs/` snapshot; the graph assets are synced on Streamlit startup into the ignored `src/frontend/static/explorer/` directory and served by Streamlit itself. The explorer works without FastAPI; the Clinical Q&A tab still requires the FastAPI service.
+
+### Static graph explorer
+
+Open the [interactive 3D Graph & Benchmarks page](docs/index.html) from GitHub Pages after configuring Pages to publish the repository's `docs/` folder, or open it in the Streamlit Knowledge Graph tab. FastAPI also serves the standalone page at [http://127.0.0.1:8000/explorer](http://127.0.0.1:8000/explorer). The page loads a compact static snapshot from `docs/data/` and does not write to Neo4j. `graph_3d.json` uses deflate-compressed indexed arrays and is transparently decoded by the browser.
+
+To refresh the snapshot from the currently configured live AuraDB graph, run:
+
+```powershell
+python scripts/export_web_viz.py
+```
+
+The exporter verifies the live database and exact graph counts before replacing the static JSON assets. It uses read-only Cypher queries and combines existing verification, retrieval evaluation, and live Q&A reports; it does not rerun extraction, ingestion, indexing, or retrieval evaluation.
+
 FastAPI keeps one Neo4j driver and hybrid retriever per process; the local MiniLM model is cached once on CPU. Streamlit caches its API client and dashboard response and uses the FastAPI singleton rather than loading a second model or opening a second AuraDB driver. The configured answer provider receives only the question, retrieved graph context, and up to three short cited ICMR passages. Use an OpenAI API key with `OPENAI_BASE_URL` unset, or configure a compatible endpoint URL and supported model in `.env` (for example Groq). Retrieval stays local; answer generation requires the configured provider.
 
 For the local, zero-cost ICMR corpus expansion and AuraDB graph ingestion, run:

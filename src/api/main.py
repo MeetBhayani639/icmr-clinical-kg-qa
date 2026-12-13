@@ -4,6 +4,8 @@ import json
 from pathlib import Path
 
 from fastapi import FastAPI, HTTPException
+from fastapi.responses import RedirectResponse
+from fastapi.staticfiles import StaticFiles
 from neo4j.exceptions import Neo4jError
 
 from src.graph.neo4j_store import Neo4jStore
@@ -48,6 +50,7 @@ async def lifespan(_app):
 
 
 app = FastAPI(title="ICMR Clinical Knowledge Graph Q&A", lifespan=lifespan)
+DOCS_DIR = Path(__file__).resolve().parents[2] / "docs"
 
 
 @app.get("/health")
@@ -88,3 +91,11 @@ def ask(payload: dict):
         return generate_answer(question, retrieval)
     except (RuntimeError, Neo4jError) as exc:
         raise _service_unavailable(exc) from exc
+
+
+@app.get("/explorer", include_in_schema=False)
+def explorer():
+    return RedirectResponse("/explorer/", status_code=307)
+
+
+app.mount("/explorer", StaticFiles(directory=DOCS_DIR, html=True), name="explorer-static")

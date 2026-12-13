@@ -1,0 +1,140 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101827">
+  <title>ICMR Clinical Knowledge Graph Explorer</title>
+  <link rel="stylesheet" href="./assets/styles.css">
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.7/dist/chart.umd.min.js"></script>
+  <script type="importmap">
+    {
+      "imports": {
+        "three": "https://cdn.jsdelivr.net/npm/three@0.164.1/build/three.module.js",
+        "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.164.1/examples/jsm/"
+      }
+    }
+  </script>
+  <script type="module" src="./assets/app.js"></script>
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="./" aria-label="ICMR explorer home">
+      <span class="brand-mark">IC</span>
+      <span><strong>Clinical Knowledge Graph</strong><small>ICMR evidence explorer</small></span>
+    </a>
+    <nav class="main-nav" aria-label="Main views">
+      <button class="nav-button active" data-view="graph-view">3D / 2D Knowledge Graph</button>
+      <button class="nav-button" data-view="benchmarks-view">Benchmarks &amp; Performance Matrix</button>
+    </nav>
+    <span class="live-badge"><i></i> STATIC SNAPSHOT</span>
+  </header>
+
+  <main>
+    <section id="graph-view" class="view active-view">
+      <div class="page-heading">
+        <div>
+          <p class="eyebrow">LIVE GRAPH SNAPSHOT · READ-ONLY EXPORT</p>
+          <h1>Explore the ICMR knowledge graph</h1>
+          <p class="subheading">Navigate clinical workflows, evidence chunks, and cross-specialty relationships.</p>
+        </div>
+        <div class="heading-stat"><strong id="graph-count">Loading graph…</strong><span>nodes · relationships</span></div>
+      </div>
+
+      <div class="graph-layout">
+        <aside class="control-panel panel">
+          <div class="panel-title"><span>Graph controls</span><button id="reset-view" class="text-button">Reset view</button></div>
+          <div class="control-group">
+            <label for="node-search">Find a node</label>
+            <div class="search-row">
+              <input id="node-search" type="search" placeholder="Search name or document">
+              <button id="search-node" class="icon-button" aria-label="Search nodes">↵</button>
+            </div>
+            <p id="search-status" class="hint">Search matches node names and source document titles.</p>
+          </div>
+          <div class="control-group">
+            <span class="control-label">View preset</span>
+            <div class="segmented">
+              <button class="preset-button active" data-preset="all">All 16,095 Nodes</button>
+              <button class="preset-button" data-preset="clinical">5,352 Clinical Entities Only</button>
+            </div>
+          </div>
+          <div class="control-row">
+            <label for="camera-mode">2D camera</label>
+            <input id="camera-mode" type="checkbox" class="switch">
+          </div>
+          <div class="control-group">
+            <label for="specialty-filter">Specialty</label>
+            <select id="specialty-filter"><option value="">All specialties</option></select>
+          </div>
+          <div class="control-group">
+            <div class="label-heading"><span class="control-label">Node labels</span><button id="toggle-labels" class="text-button">All</button></div>
+            <div id="label-filters" class="label-filters"></div>
+          </div>
+          <div class="control-group slider-group">
+            <label for="edge-opacity">Edge opacity <output id="edge-opacity-value">18%</output></label>
+            <input id="edge-opacity" type="range" min="0" max="60" value="18">
+          </div>
+          <div class="graph-legend"><span><i class="legend-dot entity-dot"></i>Clinical entity</span><span><i class="legend-dot structure-dot"></i>Structure / evidence</span></div>
+        </aside>
+
+        <section class="graph-stage panel" aria-label="Interactive knowledge graph">
+          <div id="graph-loading" class="graph-loading"><span class="loader"></span><strong>Loading graph snapshot</strong><small>Building the 3D scene…</small></div>
+          <canvas id="graph-canvas" aria-label="3D knowledge graph"></canvas>
+          <div class="canvas-caption"><span>Drag to orbit · scroll to zoom · click a node to inspect</span><span id="visible-count"></span></div>
+        </section>
+
+        <aside class="inspector-panel panel">
+          <div class="panel-title"><span>Node inspector</span><span class="inspector-icon">⌕</span></div>
+          <div id="node-details" class="node-details empty-state">
+            <div class="empty-icon">◇</div>
+            <strong>Select a graph node</strong>
+            <p>Click a point in the graph or search for a clinical concept to inspect its provenance and neighbors.</p>
+          </div>
+        </aside>
+      </div>
+      <p class="snapshot-note">This interactive view uses a static, read-only snapshot of the verified AuraDB graph. No graph data is changed by this page.</p>
+    </section>
+
+    <section id="benchmarks-view" class="view">
+      <div class="page-heading">
+        <div>
+          <p class="eyebrow">EVALUATION SNAPSHOT · 55 RETRIEVAL CASES · 6 LIVE Q&amp;A CHECKS</p>
+          <h1>Benchmarks &amp; performance matrix</h1>
+          <p class="subheading">Measured retrieval performance, graph composition, and grounded answer verification.</p>
+        </div>
+      </div>
+      <div id="kpi-grid" class="kpi-grid"></div>
+      <div class="benchmark-grid">
+        <article class="panel chart-card"><div class="panel-title"><span>Retrieval progression</span><small>Recall@5</small></div><div class="chart-wrap"><canvas id="progression-chart"></canvas></div></article>
+        <article class="panel chart-card"><div class="panel-title"><span>Node distribution</span><small>17 labels</small></div><div class="chart-wrap"><canvas id="node-chart"></canvas></div></article>
+        <article class="panel chart-card"><div class="panel-title"><span>Relationship distribution</span><small>16 types</small></div><div class="chart-wrap tall-chart"><canvas id="relationship-chart"></canvas></div></article>
+        <article class="panel chart-card"><div class="panel-title"><span>Live Q&amp;A latency &amp; citations</span><small>milliseconds / unique citations</small></div><div class="chart-wrap"><canvas id="qa-chart"></canvas></div></article>
+      </div>
+
+      <div class="panel table-panel">
+        <div class="panel-title"><span>Performance matrix by question category</span><small>Evaluation report metrics</small></div>
+        <div class="table-scroll"><table><thead><tr><th>Category</th><th>Count</th><th>Recall@5</th><th>Top-1</th><th>MRR</th><th>Abstention</th></tr></thead><tbody id="category-metrics"></tbody></table></div>
+      </div>
+      <div class="panel table-panel">
+        <div class="panel-title"><span>In-scope vs out-of-scope outcomes</span><small>Evidence retrieval and abstention</small></div>
+        <div class="table-scroll"><table><thead><tr><th>Scope</th><th>Cases</th><th>Evidence retrieved</th><th>Top-1 correct</th><th>Abstained</th><th>Outcome</th></tr></thead><tbody id="outcome-matrix"></tbody></table></div>
+      </div>
+
+      <div class="panel table-panel">
+        <div class="panel-title"><span>Retrieval evaluation cases</span><small id="retrieval-table-count">55 cases</small></div>
+        <div class="table-tools"><input id="retrieval-search" type="search" placeholder="Filter by question, title, specialty…"><select id="retrieval-category"><option value="">All categories</option><option value="standard">Standard</option><option value="synonym">Synonym</option><option value="typo">Typo</option><option value="out_of_scope">Out of scope</option></select></div>
+        <div class="table-scroll"><table><thead><tr><th>Question</th><th>Category</th><th>Expected guideline(s)</th><th>Recall@5</th><th>First relevant</th><th>Top-1</th></tr></thead><tbody id="retrieval-cases"></tbody></table></div>
+      </div>
+
+      <div class="panel table-panel">
+        <div class="panel-title"><span>Live grounded Q&amp;A verification</span><small id="qa-table-count">6 checks</small></div>
+        <div class="table-tools"><input id="qa-search" type="search" placeholder="Filter by question, guideline, answer…"><select id="qa-scope"><option value="">All scopes</option><option value="in_scope">In scope</option><option value="out_of_scope">Out of scope</option></select></div>
+        <div class="table-scroll"><table><thead><tr><th>Question / answer</th><th>Scope</th><th>Matched guideline</th><th>Graph evidence</th><th>Citations</th><th>Latency</th><th>Status</th></tr></thead><tbody id="qa-cases"></tbody></table></div>
+      </div>
+      <p class="snapshot-note">Retrieval metrics measure document-level page-citation matching; they do not establish clinical correctness, citation accuracy, or answer faithfulness. This explorer is not a diagnostic or treatment system.</p>
+    </section>
+  </main>
+  <footer><span>ICMR Clinical Knowledge Graph Q&amp;A</span><span>Static visualization · source data exported read-only from Neo4j AuraDB</span></footer>
+</body>
+</html>
