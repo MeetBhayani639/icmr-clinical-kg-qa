@@ -1,68 +1,29 @@
-# ICMR Corpus and Neo4j Verification Report
+# Implementation notes
 
-## Verified corpus and extraction
+These notes capture the current corpus, live graph, and retrieval checks. The JSON files beside this report contain the detailed counts and per-question results.
 
-- Processed 122 official ICMR PDFs (4 original STW volumes, 66 additional STW PDFs, and 52 guidelines), totaling 3,277 pages.
-- Extracted page text and tables locally with PyMuPDF. Eighty-six low-text pages are marked `ocr_required`; OCR was not run because Tesseract and pytesseract are unavailable.
-- Bulk entity and relationship extraction is deterministic and local in Python; no LLM API was called.
-- Current extraction contains 16,095 globally deduplicated node candidates: 5,352 clinical entities and 10,743 structural/chunk nodes, with 48,078 relationship candidates. All candidates include source provenance.
-- The candidate graph exceeds the 14,000-node target by 2,095 nodes.
+## Corpus and extraction
 
-## Live AuraDB verification
+The registry has 122 processed official ICMR PDFs: four original STW volumes, 66 additional STW PDFs, and 52 guidelines, for 3,277 pages total. PyMuPDF extracted page text and tables. Eighty-six low-text pages are still marked `ocr_required`; Tesseract and pytesseract were not installed when extraction ran.
 
-AuraDB connectivity was verified against database `773dd1c1`; no SQLite fallback was used. The live graph contains **16,095 unique nodes**, **48,102 relationships**, and **zero nodes or relationships missing source provenance**.
+Entity extraction is deterministic and local. It produced 16,095 deduplicated node candidates (5,352 clinical entities and 10,743 structural or chunk nodes) and 48,078 relationship candidates. No LLM API was used for bulk extraction.
 
-| Node label | Live count |
-|---|---:|
-| Organization | 2 |
-| Specialty | 9 |
-| Guideline | 121 |
-| Workflow | 164 |
-| Section | 784 |
-| ClinicalChunk | 9,663 |
-| Disease | 185 |
-| ICD10Code | 128 |
-| Symptom | 442 |
-| ClinicalFinding | 561 |
-| DiagnosticTest | 582 |
-| Medication | 223 |
-| Treatment | 801 |
-| Recommendation | 528 |
-| Contraindication | 350 |
-| RedFlag | 546 |
-| ReferralCriteria | 1,006 |
+## Live AuraDB
 
-Clinical entities account for 5,352 nodes; structural and chunk nodes account for 10,743.
+Connectivity was verified against database `773dd1c1`. The live graph contains 16,095 unique nodes and 48,102 relationships. No nodes or relationships are missing required source provenance. There are 10,133 embedded nodes and five online retrieval indexes.
 
-| Relationship type | Live count |
-|---|---:|
-| PUBLISHED_BY | 188 |
-| BELONGS_TO_SPECIALTY | 130 |
-| PART_OF_GUIDELINE | 233 |
-| HAS_SECTION | 1,254 |
-| HAS_CHUNK | 11,410 |
-| MENTIONS | 12,717 |
-| HAS_SYMPTOM | 1,148 |
-| HAS_FINDING | 1,078 |
-| DIAGNOSED_BY | 126 |
-| REQUIRES_TEST | 1,185 |
-| TREATED_WITH | 1,005 |
-| HAS_RECOMMENDATION | 1,041 |
-| CONTRAINDICATED_IN | 261 |
-| HAS_RED_FLAG | 698 |
-| REFER_IF | 1,000 |
-| SUPPORTED_BY | 14,628 |
+The detailed label and relationship-type counts are in [verification.json](./verification.json). The live graph has 24 more `HAS_CHUNK` relationships than the current extraction candidates. They remain because they are source-backed and connect current section/chunk nodes. Sixty obsolete or malformed nodes from earlier output, along with incident relationships, were removed after comparison with the current candidates.
 
-There are 24 additional live `HAS_CHUNK` relationships beyond the current extraction candidates. They have source provenance and connect current section/chunk nodes; they were retained rather than deleting edges that remain source-backed. Sixty obsolete or malformed nodes from earlier extraction output, and their incident relationships, were removed after confirming they were absent from the current candidates.
+## Retrieval and answer checks
 
-The machine-readable counts are in [verification.json](./verification.json).
+The live 55-question retrieval run measured Recall@5 **0.98**, Precision@5 **0.864**, MRR **0.98**, and Top-1 guideline selection **0.98**. All five out-of-scope questions abstained. One in-scope miss remains: microbiological tests for adult extrapulmonary tuberculosis. The detailed cases are in [evaluation.json](./evaluation.json).
 
-## Final retrieval and runtime verification
+The recorded Q&A run passed all six checks. Four in-scope questions returned page-cited answers; canine parvovirus and smartphone repair were answered with abstentions and no LLM calls. The run used a process-only model override because the configured Groq-compatible model was unavailable; `.env` was not changed. Confirm the local endpoint and model setting before expecting normal answer generation. Per-question results are in [qa_verification.json](./qa_verification.json).
 
-- The processed corpus contains **122 official ICMR PDFs** totaling **3,277 pages**. Eighty-six low-text pages remain marked `ocr_required`; OCR was unavailable because Tesseract and pytesseract are not installed.
-- Read-only live verification on AuraDB database `773dd1c1` confirmed **16,095 unique nodes** (5,352 clinical entities; 10,743 structural/chunk nodes), **48,102 relationships**, **zero nodes and relationships missing provenance**, **10,133 embedded nodes**, and **five online retrieval indexes**.
-- The live 55-question hybrid retrieval evaluation measured **Recall@5 0.98**, **Precision@5 0.864**, **MRR 0.98**, **Top-1 guideline selection 0.98**, and **out-of-scope abstention 100% (5/5)**. One in-scope miss remains: microbiological tests for adult extrapulmonary tuberculosis. These document-level retrieval metrics do not establish clinical correctness, citation accuracy, or answer faithfulness.
-- Live six-case Q&A verification passed **6/6**: all four in-scope questions received generated answers with citations validated against retrieved title/page pairs; canine parvovirus and smartphone repair both abstained with no evidence, citations, or LLM calls. The final per-question answers, matched roots, graph counts, citations, latency, and abstention statuses are in [qa_verification.json](./qa_verification.json). The configured Groq-compatible model was unavailable, so the user approved a process-only model override for verification; the local `.env` was not changed and must be updated to a model supported by the endpoint before normal answer generation.
-- The Neo4j driver uses `NotificationMinimumSeverity.OFF` as its default notification threshold. The dashboard reads live graph statistics and the local processed-document registry. FastAPI caches a single Neo4j store and retriever; Streamlit reuses the API and caches its client and dashboard response.
-- `python -m pytest -q`: **38 passed**. FastAPI `/health` and `/dashboard` returned the live database `773dd1c1` and verified graph counts. Streamlit returned HTTP 200. Both temporary servers were stopped after verification.
-- Run the API with `python -m uvicorn src.api.main:app --host 127.0.0.1 --port 8000`; in another terminal set `$env:CLINICAL_API_URL = "http://127.0.0.1:8000"` and run `streamlit run src/frontend/app.py`. Run `python scripts/verify_qa.py` for the six-case live Q&A check and `python -m pytest -q` for the test suite.
+These evaluation numbers are retrieval and integration checks only. They do not establish clinical correctness, citation accuracy, or that a generated answer is faithful to every retrieved passage.
+
+## Running and tests
+
+For local use, start FastAPI with `python -m uvicorn src.api.main:app --host 127.0.0.1 --port 8000`, then run `streamlit run src/frontend/app.py` in another terminal with `CLINICAL_API_URL` set to that address. The graph explorer and benchmark view use the static `docs/` snapshot; live Q&A and graph status require the API and AuraDB.
+
+The latest `python -m pytest -q` run passed **44 tests**. FastAPI's `/health` and `/dashboard` endpoints were checked against the live database during the recorded verification. See the [README](../README.md) for setup and the corpus/indexing commands.

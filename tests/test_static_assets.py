@@ -3,7 +3,18 @@ from pathlib import Path
 
 import pytest
 
-from src.frontend.static_assets import sync_static_directory
+from src.frontend.static_assets import (
+    DEFAULT_EXPLORER_URL,
+    LOCAL_EXPLORER_URL,
+    explorer_embed_url,
+    sync_static_directory,
+)
+
+
+def test_explorer_url_uses_configured_or_local_or_hosted_url():
+    assert explorer_embed_url("https://example.test/graph", True) == "https://example.test/graph"
+    assert explorer_embed_url("", True) == LOCAL_EXPLORER_URL
+    assert explorer_embed_url("", False) == DEFAULT_EXPLORER_URL
 
 
 def test_sync_static_directory_copies_missing_and_newer_files(tmp_path, monkeypatch):

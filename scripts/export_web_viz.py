@@ -397,7 +397,7 @@ def build_benchmarks(
             "out_of_scope_count": qa_report.get("out_of_scope_count"),
             "cases": qa_cases,
         },
-        "tests": {"passed": 38, "total": 38, "source": "final python -m pytest -q run"},
+        "tests": {"passed": 44, "total": 44, "source": "latest python -m pytest -q run"},
     }
 
 

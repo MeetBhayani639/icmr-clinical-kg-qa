@@ -393,15 +393,18 @@ def _lexical_root_hits(session, analysis: dict, limit: int = 20) -> list[dict]:
 
 
 class HybridRetriever:
-    def __init__(self, store, model=None):
+    def __init__(self, store, model=None, allow_model_download: bool = False):
         if not hasattr(store, "driver") or not hasattr(store, "database"):
             raise TypeError("HybridRetriever requires a live Neo4jStore; SQLite fallback is disabled.")
         self.store = store
         self.model = model
+        self.allow_model_download = allow_model_download
 
     def _query_vector(self, question: str) -> list[float]:
         if self.model is None:
-            self.model = load_sentence_transformer()
+            self.model = load_sentence_transformer(
+                allow_download=self.allow_model_download
+            )
         encoded = self.model.encode(
             [question],
             batch_size=1,

@@ -1,10 +1,11 @@
-fastapi>=0.115
-uvicorn>=0.30
-streamlit>=1.40
-PyMuPDF>=1.24
+--extra-index-url https://download.pytorch.org/whl/cpu
+
+streamlit>=1.50
+pandas>=2.2,<3
 neo4j>=5.27
-pytest>=8.3
-httpx>=0.28
 openai>=2.0
 python-dotenv>=1.0
 sentence-transformers>=5.1,<6
+# Linux deploys use the smaller CPU wheel; Windows gets its normal CPU wheel.
+torch==2.8.0+cpu; platform_system == "Linux"
+torch>=2.8.0; platform_system == "Windows"

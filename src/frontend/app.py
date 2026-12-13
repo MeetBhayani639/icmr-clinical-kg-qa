@@ -1,17 +1,34 @@
 import json
 import os
 from pathlib import Path
+import sys
 import urllib.error
 import urllib.request
 
+ROOT = Path(__file__).resolve().parents[2]
+if str(ROOT) not in sys.path:
+    sys.path.insert(0, str(ROOT))
+
 import pandas as pd
 import streamlit as st
+from dotenv import load_dotenv
 
-from src.frontend.static_assets import sync_static_directory
+from src.frontend.cloud_config import load_runtime_secrets
+
+load_runtime_secrets()
+load_dotenv(ROOT / ".env")
+
+from neo4j.exceptions import Neo4jError
+
+from src.graph.neo4j_store import Neo4jStore
+from src.frontend.static_assets import explorer_embed_url, sync_static_directory
+from src.qa.answer import generate_answer
+from src.qa.openai_provider import OpenAIProvider
+from src.retrieval.hybrid import HybridRetriever
 
 
-API_URL = os.getenv("CLINICAL_API_URL", "http://localhost:8000").rstrip("/")
-ROOT = Path(__file__).resolve().parents[2]
+API_URL = os.getenv("CLINICAL_API_URL", "").strip().rstrip("/")
+EXPLORER_EMBED_URL = os.getenv("EXPLORER_EMBED_URL", "").strip()
 DOCS_DIR = ROOT / "docs"
 STATIC_EXPLORER_DIR = Path(__file__).resolve().parent / "static" / "explorer"
 
@@ -61,6 +78,54 @@ def _request_json(api_url: str, endpoint: str, payload: dict | None = None, time
 @st.cache_data(ttl=60, show_spinner=False)
 def _dashboard(api_url: str):
     return _request_json(api_url, "/dashboard", timeout=8)
+
+
+@st.cache_resource
+def _direct_store() -> Neo4jStore:
+    return Neo4jStore()
+
+
+@st.cache_resource
+def _direct_retriever() -> HybridRetriever:
+    return HybridRetriever(_direct_store(), allow_model_download=True)
+
+
+@st.cache_resource
+def _answer_provider() -> OpenAIProvider:
+    return OpenAIProvider()
+
+
+@st.cache_data(show_spinner=False)
+def _official_pdf_count() -> int:
+    registry_path = ROOT / "data" / "registry" / "documents.json"
+    try:
+        documents = json.loads(registry_path.read_text(encoding="utf-8"))
+    except (OSError, json.JSONDecodeError) as exc:
+        raise RuntimeError("The processed official ICMR document registry is unavailable.") from exc
+    return sum(
+        item.get("status", item.get("processing_status")) == "processed"
+        for item in documents
+    )
+
+
+@st.cache_data(ttl=300, show_spinner=False)
+def _direct_dashboard() -> dict:
+    counts = _direct_store().verification_counts()
+    counts["official_pdf_count"] = _official_pdf_count()
+    return counts
+
+
+def _dashboard_data() -> dict:
+    if API_URL:
+        return _dashboard(API_URL)
+    return _direct_dashboard()
+
+
+def _answer_question(question: str) -> dict:
+    if API_URL:
+        return _request_json(API_URL, "/ask", {"question": question})
+    retrieval = _direct_retriever().search(question)
+    return generate_answer(question, retrieval, provider=_answer_provider())
 
 
 def _show_graph_evidence(result: dict):
@@ -221,7 +286,7 @@ def _render_benchmarks():
         st.bar_chart(progression_frame)
     with right:
         st.subheader("Category performance matrix")
-        st.dataframe(pd.DataFrame(category_rows), hide_index=True, use_container_width=True)
+        st.dataframe(pd.DataFrame(category_rows), hide_index=True, width="stretch")
 
     node_counts = graph.get("node_count_by_label", {})
     relationship_counts = graph.get("relationship_count_by_type", {})
@@ -239,13 +304,13 @@ def _render_benchmarks():
     with left:
         st.subheader(f"Node distribution by label ({len(node_counts)} labels)")
         st.bar_chart(node_frame)
-        st.dataframe(node_frame, use_container_width=True)
+        st.dataframe(node_frame, width="stretch")
     with right:
         st.subheader(
             f"Relationship distribution by type ({len(relationship_counts)} types)"
         )
         st.bar_chart(relationship_frame)
-        st.dataframe(relationship_frame, use_container_width=True)
+        st.dataframe(relationship_frame, width="stretch")
 
     retrieval_cases = retrieval.get("cases", [])
     retrieval_categories = ["All categories"] + sorted({
@@ -284,7 +349,7 @@ def _render_benchmarks():
     ]
     st.subheader(f"Retrieval evaluation cases ({len(filtered_retrieval)}/{len(retrieval_cases)})")
     if retrieval_rows:
-        st.dataframe(pd.DataFrame(retrieval_rows), hide_index=True, use_container_width=True)
+        st.dataframe(pd.DataFrame(retrieval_rows), hide_index=True, width="stretch")
     else:
         st.info("No retrieval cases match those filters.")
 
@@ -323,23 +388,34 @@ def _render_benchmarks():
     ]
     st.subheader(f"Live Q&A verification answers ({len(filtered_qa)}/{len(qa_cases)})")
     if qa_rows:
-        st.dataframe(pd.DataFrame(qa_rows), hide_index=True, use_container_width=True)
+        st.dataframe(pd.DataFrame(qa_rows), hide_index=True, width="stretch")
     else:
         st.info("No live Q&A cases match those filters.")
 
 
-try:
-    _sync_explorer_static_files()
-    static_explorer_error = ""
-except OSError as exc:
-    static_explorer_error = str(exc)
+static_explorer_error = ""
+if not EXPLORER_EMBED_URL:
+    try:
+        _sync_explorer_static_files()
+    except OSError:
+        static_explorer_error = "Local static files could not be copied."
 
 
 try:
-    dashboard_data = _dashboard(API_URL)
-except (urllib.error.URLError, TimeoutError, OSError, json.JSONDecodeError) as exc:
+    dashboard_data = _dashboard_data()
+except (
+    Neo4jError,
+    RuntimeError,
+    urllib.error.URLError,
+    TimeoutError,
+    OSError,
+    json.JSONDecodeError,
+):
     dashboard_data = None
-    dashboard_error = str(exc)
+    if API_URL:
+        dashboard_error = "FastAPI is unavailable. Check CLINICAL_API_URL and the API process."
+    else:
+        dashboard_error = "Neo4j is unavailable. Check the Streamlit secrets and database connection."
 else:
     dashboard_error = ""
 
@@ -357,10 +433,7 @@ with st.sidebar:
             f"Online retrieval indexes: {dashboard_data.get('online_retrieval_indexes', 0)}"
         )
     else:
-        st.warning(
-            "Live Neo4j status and clinical answers require FastAPI. The Streamlit "
-            f"explorer and benchmark snapshot remain available. ({dashboard_error})"
-        )
+        st.warning(f"{dashboard_error} The explorer and benchmark snapshot are still available.")
 
 tabs = st.tabs([
     "Clinical Q&A",
@@ -375,7 +448,7 @@ with tabs[0]:
             st.warning("Enter a clinical question.")
         else:
             try:
-                result = _request_json(API_URL, "/ask", {"question": question})
+                result = _answer_question(question)
                 st.subheader("Grounded answer")
                 st.markdown(result.get("answer", "No answer was returned."))
                 if result.get("generation_status") == "unavailable":
@@ -388,18 +461,27 @@ with tabs[0]:
                     st.caption(f"Answer provider: {result['model']}")
                 _show_graph_evidence(result)
                 _show_citations(result.get("citations") or [])
-            except (urllib.error.URLError, TimeoutError, OSError, json.JSONDecodeError) as exc:
-                st.error(f"Could not reach the FastAPI Q&A service: {exc}")
+            except (
+                Neo4jError,
+                RuntimeError,
+                urllib.error.URLError,
+                TimeoutError,
+                OSError,
+                json.JSONDecodeError,
+            ):
+                if API_URL:
+                    st.error("Could not reach the FastAPI Q&A service.")
+                else:
+                    st.error("Could not retrieve live Neo4j evidence. Check the database connection.")
 
 with tabs[1]:
-    if static_explorer_error:
-        st.error(f"Could not sync the static graph explorer: {static_explorer_error}")
-    else:
-        st.components.v1.iframe(
-            "/app/static/explorer/index.html?embed=1&view=graph",
-            height=820,
-            scrolling=False,
-        )
+    explorer_url = explorer_embed_url(
+        EXPLORER_EMBED_URL,
+        local_assets_ready=not static_explorer_error,
+    )
+    if static_explorer_error and not EXPLORER_EMBED_URL:
+        st.caption("Using the hosted explorer because local static files could not be copied.")
+    st.iframe(explorer_url, height=820)
 
 with tabs[2]:
     _render_benchmarks()

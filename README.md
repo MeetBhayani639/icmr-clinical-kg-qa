@@ -1,39 +1,70 @@
 # ICMR Clinical Knowledge Graph Q&A
 
-Evidence-grounded retrieval over the live ICMR Neo4j AuraDB graph. Retrieval embeddings and question vectors use the local `sentence-transformers/all-MiniLM-L6-v2` model; the API does not fall back to SQLite when Neo4j is unavailable. Answer generation supports OpenAI Responses API by default and OpenAI-compatible Chat Completions endpoints such as Groq when `OPENAI_BASE_URL` is configured.
+This project turns ICMR Standard Treatment Workflows and clinical guidelines into a page-cited knowledge graph. It combines local, rule-based extraction with Neo4j retrieval and a small Streamlit interface. I built it to explore whether a graph can make guideline evidence easier to find; it is a prototype, not a clinical decision system.
+
+Bulk extraction runs locally in Python and does not call an LLM API. Live Q&A uses Neo4j AuraDB and sends the question plus a bounded amount of retrieved evidence to the configured answer provider. There is no automatic SQLite fallback.
 
 ## Setup
 
+The commands below are for PowerShell. Create a virtual environment, install the project dependencies, then copy the example settings file and replace its placeholders:
+
 ```powershell
-python -m pip install -r requirements.txt
-# Configure Neo4j and LLM settings in a local .env (use config/openai.env.example as a placeholder template).
+python -m venv .venv
+.\.venv\Scripts\Activate.ps1
+python -m pip install -r requirements-dev.txt
+Copy-Item config\openai.env.example .env
+```
+
+The development requirements add the local FastAPI service, PDF tools, and test dependencies to the smaller app install. Set `NEO4J_URI`, `NEO4J_USERNAME`, and `NEO4J_PASSWORD` in `.env`. For generated answers, set `OPENAI_API_KEY`; OpenAI is used when `OPENAI_BASE_URL` is empty. A compatible endpoint such as Groq can be configured with `OPENAI_BASE_URL` and `OPENAI_MODEL`. Keep real credentials in `.env`, not in source control.
+
+## Running
+
+Start the API in one terminal:
+
+```powershell
 python -m uvicorn src.api.main:app --host 127.0.0.1 --port 8000
 ```
 
-In another PowerShell terminal:
+Then start Streamlit in another:
 
 ```powershell
 $env:CLINICAL_API_URL = "http://127.0.0.1:8000"
 streamlit run src/frontend/app.py
 ```
 
-The Streamlit app has three tabs: Clinical Q&A, 3D / 2D Knowledge Graph, and Benchmarks & Performance Matrix. The graph and benchmark tabs use the checked-in `docs/` snapshot; the graph assets are synced on Streamlit startup into the ignored `src/frontend/static/explorer/` directory and served by Streamlit itself. The explorer works without FastAPI; the Clinical Q&A tab still requires the FastAPI service.
+Open [http://localhost:8501](http://localhost:8501). The app has Clinical Q&A, Knowledge Graph, and Benchmarks tabs. The graph tab and standalone [explorer page](docs/index.html) use the checked-in snapshot in `docs/data/`; neither writes to Neo4j. The snapshot can also be published with GitHub Pages from the `docs/` folder.
 
-### Static graph explorer
+FastAPI is optional. If `CLINICAL_API_URL` is set, Streamlit uses that service; if it is unset, Streamlit connects to Neo4j and retrieves answers in-process. The graph and benchmark tabs use the static snapshot either way. Live Q&A needs Neo4j, and generated answers also need a working answer-provider configuration.
 
-Open the [interactive 3D Graph & Benchmarks page](docs/index.html) from GitHub Pages after configuring Pages to publish the repository's `docs/` folder, or run Streamlit and open [http://localhost:8501](http://localhost:8501) to select its Knowledge Graph tab. The page loads a compact static snapshot from `docs/data/` and does not write to Neo4j. `graph_3d.json` uses deflate-compressed indexed arrays and is transparently decoded by the browser.
-
-To refresh the snapshot from the currently configured live AuraDB graph, run:
+To run Streamlit without FastAPI locally, clear that variable before starting the app:
 
 ```powershell
-python scripts/export_web_viz.py
+Remove-Item Env:CLINICAL_API_URL -ErrorAction SilentlyContinue
+streamlit run src/frontend/app.py
 ```
 
-The exporter verifies the live database and exact graph counts before replacing the static JSON assets. It uses read-only Cypher queries and combines existing verification, retrieval evaluation, and live Q&A reports; it does not rerun extraction, ingestion, indexing, or retrieval evaluation.
+## Deploying on Streamlit Community Cloud
 
-FastAPI keeps one Neo4j driver and hybrid retriever per process; the local MiniLM model is cached once on CPU. Streamlit caches its API client and dashboard response and uses the FastAPI singleton rather than loading a second model or opening a second AuraDB driver. The configured answer provider receives only the question, retrieved graph context, and up to three short cited ICMR passages. Use an OpenAI API key with `OPENAI_BASE_URL` unset, or configure a compatible endpoint URL and supported model in `.env` (for example Groq). Retrieval stays local; answer generation requires the configured provider.
+Create a Community Cloud app from this repository and set the app file to `src/frontend/app.py`. Choose Python 3.11 in Advanced settings. Cloud installs the runtime packages from `requirements.txt`; the Linux PyTorch entry points at the CPU wheel index.
 
-For the local, zero-cost ICMR corpus expansion and AuraDB graph ingestion, run:
+Add these values under the app's **Settings → Secrets**, replacing the placeholders:
+
+```toml
+NEO4J_URI = "neo4j+s://your-aura-host"
+NEO4J_USERNAME = "your-neo4j-user"
+NEO4J_PASSWORD = "your-neo4j-password"
+NEO4J_DATABASE = "neo4j"
+OPENAI_API_KEY = "your-provider-key"
+OPENAI_BASE_URL = ""
+OPENAI_MODEL = "gpt-4o-mini"
+EXPLORER_EMBED_URL = "https://meetbhayani639.github.io/icmr-clinical-kg-qa/?embed=1&view=graph"
+```
+
+Leave `CLINICAL_API_URL` out to let Streamlit connect to Neo4j and answer in-process. Set it only when you have a FastAPI service reachable from the Cloud app; the local two-process setup above still works. Without an answer-provider key, the app can still retrieve and show evidence, but it won't generate a free-form answer.
+
+## Working with the corpus
+
+The processed corpus and registry are under `data/`. The extraction pipeline is resumable; use these commands only when you intend to refresh or rebuild the graph:
 
 ```powershell
 python scripts/expand_icmr_corpus.py --refresh-existing
@@ -42,28 +73,18 @@ python scripts/ingest_neo4j.py
 python scripts/verify_graph.py
 ```
 
-Corpus expansion discovers PDF links from official ICMR listings, filters already-covered STWs and aggregate bundles, deduplicates downloads by title and SHA-256, and records source metadata and page counts in `data/registry/documents.json`. PyMuPDF extracts page text and table rows; local pytesseract OCR is attempted only for low-text pages when both pytesseract and the Tesseract executable are installed. Otherwise those pages remain marked as requiring OCR.
+Corpus discovery uses official ICMR pages. Extraction uses PyMuPDF and local Python rules over section headings, bullets, tables, and clinical terms. OCR is attempted only when the optional Tesseract tools are installed. Neo4j ingestion requires a working AuraDB connection and changes the live graph.
 
-Entity extraction is deterministic and local in Python; it does not call OpenAI or another LLM API. It uses section-scoped bullets, table rows, local clinical vocabularies, and source-page provenance. Per-document results are resumable under `data/processed/entities/`. Neo4j ingestion and verification require a successful connection using `NEO4J_URI`, `NEO4J_USERNAME`, and `NEO4J_PASSWORD`; they do not fall back to SQLite.
+For an existing corpus, `python scripts/index_neo4j.py` fills missing embeddings and creates the retrieval indexes. This also writes to Neo4j, so it is not needed for ordinary app startup. `python scripts/evaluate.py` runs the live retrieval evaluation; `python scripts/verify_qa.py` runs the live answer and abstention checks. `python scripts/export_web_viz.py` refreshes the static graph and benchmark snapshot from live Neo4j and the local reports.
 
-For an already-ingested corpus, do not rerun corpus expansion or entity extraction to enable retrieval. `python scripts/index_neo4j.py` fills missing embeddings on `Workflow`, `Guideline`, `Disease`, and `ClinicalChunk` nodes and creates the vector/full-text indexes when explicitly requested. Run `python scripts/evaluate.py` for the live, 55-question hybrid retrieval evaluation, and `python scripts/verify_qa.py` for six live grounded-answer and abstention checks.
+## Current status
 
-Do not submit patient-identifiable details. Common email, phone, Aadhaar-like number, MRN, date-of-birth, and titled-name patterns are blocked before an external request. The question, bounded graph context, and up to three short retrieved excerpts are sent to the configured LLM provider. The app does not intentionally send patient identifiers, but pattern checks cannot guarantee detection of every identifying detail.
+The registry lists 122 processed official PDFs (3,277 pages). The live graph snapshot records 16,095 unique nodes and 48,102 relationships, with no missing source provenance. The latest recorded 55-question retrieval evaluation reports Recall@5 0.98, Precision@5 0.864, MRR 0.98, Top-1 guideline selection 0.98, and 5/5 out-of-scope abstentions. Six live Q&A checks passed in the recorded run. These figures are useful checks on retrieval and wiring, not evidence that answers are clinically correct.
 
-The unsafe root `.env.example` was removed. Use the placeholder-only `config/openai.env.example` as a local template; keep real credentials only in the ignored `.env` file and rotate any credential that may have been exposed previously. Never copy credentials into chat or source files.
+The current extraction marks 86 low-text pages as `ocr_required`; OCR was not run because Tesseract and pytesseract were unavailable. The recorded Q&A verification used a process-only model override after the configured model was unavailable. Check `OPENAI_MODEL` and the endpoint in `.env` before relying on live generation. The latest local test run passed 44 tests; `requirements-dev.txt` has the test dependencies.
 
-## Current verification
+## Safety and limitations
 
-The processed official corpus contains 122 PDFs and 3,277 pages: 4 original STW volumes, 66 additional STW PDFs, and 52 official guidelines. Page text and tables were extracted locally. Eighty-six low-text pages are marked `ocr_required`; OCR was unavailable because Tesseract and pytesseract are not installed.
+This is guideline retrieval, not diagnosis or patient-specific treatment advice. Do not enter patient-identifiable details. Common name, phone, email, Aadhaar-like number, MRN, and date-of-birth patterns are blocked before an external answer-generation request, but pattern checks cannot catch every identifier. A question and selected evidence are sent to the configured provider for answer generation.
 
-The deterministic Python extractor produced 16,095 deduplicated node candidates (5,352 clinical entities and 10,743 structural/chunk nodes) and 48,078 relationship candidates. AuraDB database `773dd1c1` currently has 16,095 unique nodes, 48,102 relationships, 10,133 embedded nodes, five online retrieval indexes, and zero nodes or relationships missing source provenance. The corpus registry contains 122 processed official ICMR PDFs totaling 3,277 pages. Bulk extraction did not call an LLM API, and graph ingestion does not fall back to SQLite. Detailed label counts are in [reports/verification.json](reports/verification.json).
-
-The live 55-question evaluation was run against AuraDB database `773dd1c1` with local `all-MiniLM-L6-v2` embeddings: 50 in-scope questions and 5 out-of-scope abstention cases across standard topics, synonyms, and typos. Evaluation labels are checked against both `Guideline` and page-cited `ClinicalChunk` provenance; official STW volume documents are included when the matching page is sourced from a volume rather than a standalone workflow PDF. Measured Recall@5 is 0.98, Precision@5 is 0.864, MRR is 0.98, Top-1 guideline selection is 0.98, and out-of-scope abstention is 1.00 (5/5). One in-scope miss remains: adult extrapulmonary tuberculosis microbiological tests. Detailed per-question results are in [reports/evaluation.json](reports/evaluation.json).
-
-The six-case live Q&A verification is recorded in [reports/qa_verification.json](reports/qa_verification.json): all six checks passed, with four in-scope answers generated and page-cited, and both out-of-scope questions abstaining without an LLM call. The configured Groq-compatible model was not available, so verification used a user-approved process-only model override; `.env` was not changed and its configured model must be updated locally before normal answer generation. `python -m pytest -q` passes **38 tests**.
-
-These retrieval metrics measure document-level page-citation matching only; they do not establish clinical correctness, citation accuracy, or answer faithfulness.
-
-## Safety
-
-This is a guideline-retrieval assistant, not a diagnostic or treatment system. Answers are not patient-specific recommendations.
+Retrieval metrics compare document-level citations against evaluation labels; they do not measure clinical correctness, citation accuracy, or answer faithfulness. Some scanned or low-text pages may have incomplete extraction until OCR is run. The graph and Q&A also depend on third-party Neo4j and model-provider availability.

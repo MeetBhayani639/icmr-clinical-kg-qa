@@ -201,6 +201,21 @@ def test_hybrid_abstains_for_nonhuman_population():
     assert response["evidence"] == []
 
 
+def test_model_download_is_opt_in_and_lazy(monkeypatch):
+    calls = []
+
+    def load_model(*, allow_download):
+        calls.append(allow_download)
+        return FakeModel()
+
+    monkeypatch.setattr("src.retrieval.hybrid.load_sentence_transformer", load_model)
+    retriever = HybridRetriever(FakeStore(), allow_model_download=True)
+
+    assert calls == []
+    assert len(retriever._query_vector("heart failure")) == 384
+    assert calls == [True]
+
+
 def test_hybrid_retriever_rejects_sqlite_backend():
     with pytest.raises(TypeError, match="live Neo4jStore"):
         HybridRetriever(object())

@@ -2,6 +2,20 @@ import shutil
 from pathlib import Path
 
 
+DEFAULT_EXPLORER_URL = (
+    "https://meetbhayani639.github.io/icmr-clinical-kg-qa/?embed=1&view=graph"
+)
+LOCAL_EXPLORER_URL = "/app/static/explorer/index.html?embed=1&view=graph"
+
+
+def explorer_embed_url(configured_url: str, local_assets_ready: bool) -> str:
+    if configured_url:
+        return configured_url
+    if local_assets_ready:
+        return LOCAL_EXPLORER_URL
+    return DEFAULT_EXPLORER_URL
+
+
 def sync_static_directory(source: Path, destination: Path) -> Path:
     if not source.is_dir():
         raise FileNotFoundError(f"Static asset source directory does not exist: {source}")
