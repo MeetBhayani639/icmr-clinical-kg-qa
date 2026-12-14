@@ -435,13 +435,18 @@ with st.sidebar:
     else:
         st.warning(f"{dashboard_error} The explorer and benchmark snapshot are still available.")
 
-tabs = st.tabs([
+selected_view = st.radio(
+    "Application view",
+    [
     "Clinical Q&A",
     "3D / 2D Knowledge Graph",
     "Benchmarks & Performance Matrix",
-])
+    ],
+    horizontal=True,
+    label_visibility="collapsed",
+)
 
-with tabs[0]:
+if selected_view == "Clinical Q&A":
     question = st.text_area("Ask a clinical question", height=120)
     if st.button("Submit", type="primary"):
         if not question.strip():
@@ -474,14 +479,17 @@ with tabs[0]:
                 else:
                     st.error("Could not retrieve live Neo4j evidence. Check the database connection.")
 
-with tabs[1]:
+elif selected_view == "3D / 2D Knowledge Graph":
     explorer_url = explorer_embed_url(
         EXPLORER_EMBED_URL,
         local_assets_ready=not static_explorer_error,
     )
     if static_explorer_error and not EXPLORER_EMBED_URL:
         st.caption("Using the hosted explorer because local static files could not be copied.")
+    st.link_button(
+        "Open Fullscreen Explorer",
+        "https://meetbhayani639.github.io/icmr-clinical-kg-qa/",
+    )
     st.iframe(explorer_url, height=820)
-
-with tabs[2]:
+else:
     _render_benchmarks()

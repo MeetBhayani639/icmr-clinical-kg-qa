@@ -47,7 +47,7 @@ function safeOfficialUrl(value) {
 }
 
 export class GraphExplorer {
-  constructor(data) {
+  constructor(data, onStatus = () => {}) {
     this.data = data;
     this.nodes = data.nodes.map((row) => ({
       id: row[0],
@@ -61,11 +61,7 @@ export class GraphExplorer {
       position: new THREE.Vector3(row[8], row[9], row[10]),
     }));
     this.edges = data.relationships;
-    this.adjacency = Array.from({ length: this.nodes.length }, () => []);
-    for (const [source, target, type] of this.edges) {
-      this.adjacency[source].push([target, type]);
-      this.adjacency[target].push([source, type]);
-    }
+    this.adjacency = [];
     this.selectedLabels = new Set(data.labels);
     this.selectedSpecialty = "";
     this.preset = "all";
@@ -94,13 +90,25 @@ export class GraphExplorer {
     this.createControls();
     this.createFilters();
     this.resize();
+    this.resizeObserver = new ResizeObserver(() => this.resize());
+    this.resizeObserver.observe(this.canvas.parentElement);
     window.addEventListener("resize", () => this.resize());
     this.canvas.addEventListener("click", (event) => this.pick(event));
-    this.rebuild();
-    document.getElementById("graph-loading").hidden = true;
+    this.updateVisibleNodes();
+    this.rebuildNodes();
+    this.renderer.render(this.scene, this.camera);
+    requestAnimationFrame(() => {
+      requestAnimationFrame(() => {
+        onStatus(`Building ${data.counts.relationships.toLocaleString()} relationships...`);
+        this.buildAdjacency();
+        this.rebuildEdges();
+        this.renderer.render(this.scene, this.camera);
+        document.getElementById("graph-loading").hidden = true;
+        this.animate();
+      });
+    });
     document.getElementById("graph-count").textContent =
       `${data.counts.nodes.toLocaleString()} · ${data.counts.relationships.toLocaleString()}`;
-    this.animate();
   }
 
   createControls() {
@@ -187,6 +195,12 @@ export class GraphExplorer {
   }
 
   rebuild() {
+    this.updateVisibleNodes();
+    this.rebuildNodes();
+    this.rebuildEdges();
+  }
+
+  updateVisibleNodes() {
     const visible = [];
     this.visibleSet.fill(0);
     for (let index = 0; index < this.nodes.length; index += 1) {
@@ -196,6 +210,10 @@ export class GraphExplorer {
       }
     }
     this.renderToNode = visible;
+  }
+
+  rebuildNodes() {
+    const visible = this.renderToNode;
     const positions = new Float32Array(visible.length * 3);
     const colors = new Float32Array(visible.length * 3);
     const highlighted = new Set();
@@ -228,6 +246,10 @@ export class GraphExplorer {
     );
     this.scene.add(this.pointCloud);
 
+    this.updateVisibleCount();
+  }
+
+  rebuildEdges() {
     const linePositions = [];
     for (const [source, target] of this.edges) {
       if (!this.visibleSet[source] || !this.visibleSet[target]) continue;
@@ -243,15 +265,28 @@ export class GraphExplorer {
     lineGeometry.setAttribute("position", new THREE.Float32BufferAttribute(linePositions, 3));
     this.lines = new THREE.LineSegments(lineGeometry, this.lineMaterial);
     this.scene.add(this.lines);
+    this.updateVisibleCount();
+  }
+
+  buildAdjacency() {
+    this.adjacency = Array.from({ length: this.nodes.length }, () => []);
+    for (const [source, target, type] of this.edges) {
+      this.adjacency[source].push([target, type]);
+      this.adjacency[target].push([source, type]);
+    }
+  }
+
+  updateVisibleCount() {
     document.getElementById("visible-count").textContent =
-      `${visible.length.toLocaleString()} nodes · ${(linePositions.length / 6).toLocaleString()} edges visible`;
+      `${this.renderToNode.length.toLocaleString()} nodes · ${this.lines?.geometry.getAttribute("position").count / 2 || 0} edges visible`;
     document.getElementById("toggle-labels").textContent =
       this.selectedLabels.size === this.data.labels.length ? "None" : "All";
   }
 
   resize() {
-    const width = Math.max(1, this.canvas.clientWidth);
-    const height = Math.max(1, this.canvas.clientHeight);
+    const width = this.canvas.clientWidth;
+    const height = this.canvas.clientHeight;
+    if (!width || !height) return;
     this.renderer.setSize(width, height, false);
     this.camera.aspect = width / height;
     this.camera.updateProjectionMatrix();
